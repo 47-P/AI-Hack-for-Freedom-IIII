@@ -105,7 +105,8 @@ def _client():
 
 def _ask(system: str, prompt: str, shape: type[BaseModel], effort: str) -> BaseModel:
     client = _client()
-    response = client.beta.messages.parse(
+    # Streamed: the SDK refuses non-streaming calls this large (they can outlast an idle connection).
+    with client.beta.messages.stream(
         model=config.MODEL,
         max_tokens=32000,
         betas=["server-side-fallback-2026-07-01"],
@@ -114,7 +115,8 @@ def _ask(system: str, prompt: str, shape: type[BaseModel], effort: str) -> BaseM
         system=system,
         messages=[{"role": "user", "content": prompt}],
         output_format=shape,
-    )
+    ) as stream:
+        response = stream.get_final_message()
     if response.stop_reason == "refusal":
         raise RuntimeError(f"Claude declined: {response.stop_details}")
     if response.stop_reason == "max_tokens":
