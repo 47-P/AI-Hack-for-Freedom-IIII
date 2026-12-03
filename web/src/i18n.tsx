@@ -185,7 +185,8 @@ const STR = {
   topicNews: { ar: 'أخبار {t}', en: '{t} news' },
   readMore: { ar: 'المزيد', en: 'Read more' },
   whenTitle: { ar: 'من نشر أولاً', en: 'Who reported first' },
-  whenSub: { ar: 'كل نقطة مقال في موضع وقت نشره. اضغط على نقطة لفتح المقال.', en: 'Each dot is an article, placed at the time it was published. Click a dot to open it.' },
+  whenSub: { ar: 'المعسكرات بترتيب أول تغطية لكل منها. يمتد الشريط من أول مقال إلى آخر مقال، والرقم عدد المقالات، والوقت هو المدة بعد أول خبر.', en: 'Each camp in the order it first reported. The bar runs from its first article to its last, the number is how many it published, and the time is how long after the first report it joined.' },
+  whenFirst: { ar: 'الأول', en: 'First' },
 } as const
 
 export type StrKey = keyof typeof STR

@@ -11,7 +11,7 @@ const PALETTE: [RegExp, string][] = [
   [/turk/, '#3FB5B0'],
   [/russia/, '#AC9683'],
   [/china/, '#DC8EA3'],
-  [/west/, '#5E8BD6'],
+  [/europ|west/, '#5E8BD6'],
   [/israel/, '#8CCBF0'],
   [/gov/, '#93AD7C'],
   [/party|faction/, '#BE84B2'],

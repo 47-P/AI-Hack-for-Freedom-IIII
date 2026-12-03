@@ -201,53 +201,73 @@ export function CampVolume({ stories }: { stories: StorySummary[] }) {
   )
 }
 
-/* ---------- Story page: who reported when ---------- */
+/* ---------- Story page: who reported first ---------- */
 
-export function ReportTimeline({ articles }: { articles: Article[] }) {
-  const { lang } = useI18n()
-  const names = useNames()
-  const meta = useMeta()
-  const dated = articles.filter((a) => a.published_at && !isNaN(Date.parse(a.published_at)))
-  if (dated.length < 2) return null
-  const times = dated.map((a) => Date.parse(a.published_at))
-  const t0 = Math.min(...times)
-  const t1 = Math.max(...times)
-  const span = Math.max(1, t1 - t0)
-  const campOf = (a: Article) => meta.outlet(a.outlet_id)?.camp || 'unknown'
-  const camps = [...new Set(dated.map(campOf))].sort((a, b) => {
-    const fa = Math.min(...dated.filter((x) => campOf(x) === a).map((x) => Date.parse(x.published_at)))
-    const fb = Math.min(...dated.filter((x) => campOf(x) === b).map((x) => Date.parse(x.published_at)))
-    return fa - fb
-  })
-  const fmt = new Intl.DateTimeFormat(lang === 'ar' ? 'ar' : 'en-GB', { weekday: 'short', hour: 'numeric', minute: '2-digit' })
-  return (
-    <div className="timeline">
-      {camps.map((c) => (
-        <div key={c} className="tl-row">
-          <span className="tl-name"><CampDot id={c} />{names.camp(c)}</span>
-          <span className="tl-track">
-            {dated
-              .filter((a) => campOf(a) === c)
-              .map((a, i) => (
-                <a
-                  key={i}
-                  href={a.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="tl-dot"
-                  style={{ insetInlineStart: `${((Date.parse(a.published_at) - t0) / span) * 100}%`, background: campColor(c) }}
-                  title={`${names.outlet(a.outlet_id)} · ${fmt.format(new Date(a.published_at))}`}
-                  aria-label={`${names.outlet(a.outlet_id)} · ${fmt.format(new Date(a.published_at))}`}
-                />
-              ))}
-          </span>
-        </div>
-      ))}
-      <div className="tl-axis small muted">
-        <span>{fmt.format(new Date(t0))}</span>
-        <span>{fmt.format(new Date(t1))}</span>
-      </div>
-    </div>
-  )
+function gap(ms: number, lang: string) {
+  const m = Math.round(ms / 60000)
+  const h = Math.floor(m / 60)
+  const r = m % 60
+  if (lang === 'ar') return h ? `+${h} س${r ? ` ${r} د` : ''}` : `+${r} د`
+  return h ? `+${h}h${r ? ` ${r}m` : ''}` : `+${r}m`
 }
 
+/**
+ * Each camp in the order it first reported. The bar runs from that camp's first article to its last,
+ * the number is how many it published, and the gap is how long after the very first report it joined.
+ */
+export function ReportTimeline({ articles }: { articles: Article[] }) {
+  const { t, tn, lang } = useI18n()
+  const names = useNames()
+  const meta = useMeta()
+  const dated = articles
+    .filter((a) => a.published_at && !isNaN(Date.parse(a.published_at)))
+    .sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at))
+  if (dated.length < 2) return null
+  const t0 = Date.parse(dated[0].published_at)
+  const t1 = Date.parse(dated[dated.length - 1].published_at)
+  const span = Math.max(1, t1 - t0)
+  const pos = (ms: number) => ((ms - t0) / span) * 100
+  const campOf = (a: Article) => meta.outlet(a.outlet_id)?.camp || 'unknown'
+  const rows: { camp: string; list: Article[] }[] = []
+  for (const a of dated) {
+    const c = campOf(a)
+    const row = rows.find((r) => r.camp === c)
+    if (row) row.list.push(a)
+    else rows.push({ camp: c, list: [a] })
+  }
+  const fmt = new Intl.DateTimeFormat(lang === 'ar' ? 'ar' : 'en-GB', { weekday: 'short', hour: 'numeric', minute: '2-digit' })
+  return (
+    <ol className="relay">
+      {rows.map(({ camp, list }, i) => {
+        const first = list[0]
+        const a = Date.parse(first.published_at)
+        const b = Date.parse(list[list.length - 1].published_at)
+        const color = campColor(camp)
+        return (
+          <li key={camp} className="relay-row">
+            <span className="relay-n" style={{ borderColor: color }}>{i + 1}</span>
+            <span className="relay-who">
+              <b>{names.camp(camp)}</b>
+              <a href={first.url} target="_blank" rel="noopener noreferrer" className="small muted">
+                {names.outlet(first.outlet_id)} · {fmt.format(new Date(a))}
+              </a>
+            </span>
+            <span className="relay-track" title={`${names.camp(camp)}: ${tn('articles', list.length)}`}>
+              <span
+                className="relay-bar"
+                style={{ insetInlineStart: `min(${pos(a)}%, calc(100% - 26px))`, width: `max(26px, ${pos(b) - pos(a)}%)`, background: color }}
+              >
+                {list.length}
+              </span>
+            </span>
+            <span className={`relay-gap${i === 0 ? ' first' : ''}`}>{i === 0 ? t('whenFirst') : gap(a - t0, lang)}</span>
+          </li>
+        )
+      })}
+      <li className="relay-axis small muted" aria-hidden="true">
+        <span>{fmt.format(new Date(t0))}</span>
+        <span>{fmt.format(new Date(t1))}</span>
+      </li>
+    </ol>
+  )
+}

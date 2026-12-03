@@ -22,6 +22,9 @@ import {
 
 type Rec = Record<string, unknown>
 
+const NONE = /^(none|nobody|no one|n\/a|unclear|لا أحد|لا يوجد|لا شيء|غير محدد|—|-)(\s+(explicitly|stated|صراحةً|صراحة))?[.。]?$/i
+const isNone = (v: string) => !v || NONE.test(v)
+
 export function Story({ id }: { id: string }) {
   const st = useLoad(() => loadStory(id), `story:${id}`)
   if (st.status === 'loading') return <Status kind="loading" />
@@ -44,6 +47,20 @@ function StoryView({ s }: { s: StoryDetail }) {
   const grouped = [...groups.entries()].sort((a, b) => b[1].length - a[1].length)
   const emotions = Object.entries(s.emotion_by_camp).sort((a, b) => b[1] - a[1])
   useEffect(() => prefs.visit(s.id), [s.id])
+
+  // Blame map: leave out "none" answers, rows with nothing to say, and columns that are empty everywhere.
+  const roles = ['villain', 'victim', 'hero'] as const
+  const blameRows = s.blame_map
+    .map((b) => {
+      const row = { camp: b.camp } as { camp: string } & Record<(typeof roles)[number], string>
+      for (const k of roles) {
+        const v = (pick(b as unknown as Rec, k) || '').trim()
+        row[k] = isNone(v) ? '' : v
+      }
+      return row
+    })
+    .filter((r) => roles.some((k) => r[k]))
+  const blameCols = roles.filter((k) => blameRows.some((r) => r[k]))
 
   return (
     <div className="stack gap24">
@@ -142,25 +159,21 @@ function StoryView({ s }: { s: StoryDetail }) {
             </Section>
           )}
 
-          {s.blame_map.length > 0 && (
+          {blameRows.length > 0 && (
             <Section id="blame" title={t('blame')} sub={t('blameSub')}>
               <div className="table-box">
                 <table>
                   <thead>
                     <tr>
                       <th scope="col">{t('camp')}</th>
-                      <th scope="col">{t('villain')}</th>
-                      <th scope="col">{t('victim')}</th>
-                      <th scope="col">{t('hero')}</th>
+                      {blameCols.map((k) => <th key={k} scope="col">{t(k)}</th>)}
                     </tr>
                   </thead>
                   <tbody>
-                    {s.blame_map.map((b, i) => (
+                    {blameRows.map((b, i) => (
                       <tr key={i}>
                         <td><CampChip id={b.camp} /></td>
-                        <td>{pick(b as unknown as Rec, 'villain') || '—'}</td>
-                        <td>{pick(b as unknown as Rec, 'victim') || '—'}</td>
-                        <td>{pick(b as unknown as Rec, 'hero') || '—'}</td>
+                        {blameCols.map((k) => <td key={k}>{b[k]}</td>)}
                       </tr>
                     ))}
                   </tbody>

@@ -313,7 +313,15 @@ th { font-weight: 600; color: var(--muted); background: var(--surface-2); white-
 
 /* Who covered it: donut */
 .pie-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 32px; }
-.pie { width: 200px; height: 200px; flex: none; }
+.pie-box { position: relative; flex: none; }
+.pie { width: 390px; max-width: 100%; height: auto; aspect-ratio: 324 / 216; display: block; overflow: visible; }
+.pie-out-label { fill: var(--ink-2); font-family: var(--font); font-weight: 600; }
+.pie-out { pointer-events: none; transition: opacity 0.15s; }
+.pie path[tabindex], .pie circle[tabindex] { cursor: pointer; outline: none; }
+.pie path:focus-visible { stroke: var(--ink); stroke-width: 2.5; }
+.pie-label { fill: #111; font-family: var(--font); font-weight: 700; pointer-events: none; }
+.pie-measure { visibility: hidden; }
+.pie-tip { white-space: nowrap; }
 .pie path { transition: opacity 0.15s; cursor: default; }
 .pie-big { fill: var(--ink); font-size: 34px; font-weight: 700; font-family: var(--font); }
 .pie-small { fill: var(--muted); font-size: 13px; font-family: var(--font); }
@@ -359,7 +367,9 @@ th { font-weight: 600; color: var(--muted); background: var(--surface-2); white-
 .why-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: var(--ink-2); }
 
 @media (max-width: 760px) {
-  .pie { width: 170px; height: 170px; margin-inline: auto; }
+  .pie-box { margin-inline: auto; }
+  .pie-box { width: 100%; }
+  .pie { width: 100%; }
   .side { padding: 12px; }
   .emo-head { grid-template-columns: minmax(90px, 1fr) 1fr 28px 18px; gap: 8px; }
 }
@@ -507,13 +517,21 @@ html[dir='rtl'] .matrix-camp-name { transform: none; }
 .topic-sec { border-top: 1px solid var(--line); padding-top: 28px; }
 
 /* Story timeline */
-.timeline { display: flex; flex-direction: column; gap: 10px; }
-.tl-row { display: grid; grid-template-columns: minmax(110px, 170px) 1fr; gap: 12px; align-items: center; font-size: 14px; }
-.tl-name { display: inline-flex; align-items: center; gap: 8px; }
-.tl-track { position: relative; height: 22px; border-radius: 11px; background: var(--surface-2); margin-inline: 8px; }
-.tl-dot { position: absolute; top: 50%; width: 14px; height: 14px; margin-inline-start: -7px; transform: translateY(-50%); border-radius: 50%; border: 2px solid var(--surface); }
-.tl-dot:hover { transform: translateY(-50%) scale(1.35); }
-.tl-axis { display: flex; justify-content: space-between; padding-inline-start: calc(min(170px, 30%) + 20px); }
+.relay { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.relay-row { display: grid; grid-template-columns: 28px minmax(130px, 210px) 1fr 76px; gap: 14px; align-items: center; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+.relay-row:nth-last-child(2) { border-bottom: 0; }
+.relay-n { width: 28px; height: 28px; border-radius: 50%; border: 2px solid; display: grid; place-items: center; font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.relay-who { display: flex; flex-direction: column; min-width: 0; line-height: 1.35; }
+.relay-who b { font-size: 15px; }
+.relay-who a { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-decoration: none; }
+.relay-who a:hover { text-decoration: underline; color: var(--ink); }
+.relay-track { position: relative; height: 26px; border-radius: 13px; background: var(--surface-2); }
+.relay-bar { position: absolute; top: 0; bottom: 0; border-radius: 13px; display: flex; align-items: center; justify-content: center; color: #111; font-size: 12px; font-weight: 700; max-width: 100%; }
+.relay-gap { text-align: end; font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.relay-gap.first { color: var(--ink); }
+.relay-axis { display: grid; grid-template-columns: 28px minmax(130px, 210px) 1fr 76px; gap: 14px; padding: 2px 4px 0; }
+.relay-axis span:first-child { grid-column: 3; }
+.relay-axis span:last-child { grid-column: 3; justify-self: end; grid-row: 1; }
 
 /* Front page on smaller screens */
 @media (max-width: 760px) {
@@ -527,8 +545,10 @@ html[dir='rtl'] .matrix-camp-name { transform: none; }
   .story-banner { aspect-ratio: 16 / 7; }
   .volume li { grid-template-columns: minmax(90px, 120px) 1fr 28px; }
   .vol-s { display: none; }
-  .tl-row { grid-template-columns: minmax(84px, 110px) 1fr; }
-  .tl-axis { padding-inline-start: 120px; }
+  .relay-row, .relay-axis { grid-template-columns: 24px minmax(0, 1fr) 64px; row-gap: 6px; }
+  .relay-track { grid-column: 2 / 4; grid-row: 2; }
+  .relay-row .relay-gap { grid-column: 3; grid-row: 1; }
+  .relay-axis span:first-child, .relay-axis span:last-child { grid-column: 2 / 4; }
   .hero-h { font-size: 30px; }
 }
 @media (prefers-reduced-motion: reduce) {

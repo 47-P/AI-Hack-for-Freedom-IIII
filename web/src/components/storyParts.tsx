@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react'
+import { useId, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { campColor, emotionColor } from '../camps'
 import { useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
@@ -16,35 +16,133 @@ function arc(cx: number, cy: number, r0: number, r1: number, a0: number, a1: num
   return `M ${p(r1, a0)} A ${r1} ${r1} 0 ${large} 1 ${p(r1, a1)} L ${p(r0, a1)} A ${r0} ${r0} 0 ${large} 0 ${p(r0, a0)} Z`
 }
 
+/** An arc at radius r from angle a0 to a1 (0 = top, clockwise), used as a path for curved text. */
+function textArc(cx: number, cy: number, r: number, a0: number, a1: number) {
+  const p = (a: number) => [cx + r * Math.sin(a), cy - r * Math.cos(a)].map((v) => v.toFixed(2)).join(' ')
+  const large = Math.abs(a1 - a0) > Math.PI ? 1 : 0
+  return `M ${p(a0)} A ${r} ${r} 0 ${large} ${a1 > a0 ? 1 : 0} ${p(a1)}`
+}
+
 export function CoveragePie({ coverage, missing }: { coverage: Record<string, number>; missing: string[] }) {
-  const { t, tn, list } = useI18n()
+  const { t, tn, list, lang } = useI18n()
   const names = useNames()
   const [hot, setHot] = useState<string | null>(null)
+  const [widths, setWidths] = useState<Record<string, number>>({})
+  const measure = useRef<SVGGElement>(null)
+  const uid = useId().replace(/:/g, '')
   const entries = coverageEntries(coverage)
   const total = entries.reduce((n, [, v]) => n + v, 0)
   const pct = (n: number) => Math.round((n / Math.max(total, 1)) * 100)
   const C = 100
-  const R1 = 92
-  const R0 = 58
+  const R1 = 95
+  const R0 = 54
+  const RM = (R0 + R1) / 2
+  const FS = 9.5
+  const LH = 12
+  const VB = { x: -62, y: -8, w: 324, h: 216 }
   let a = 0
   const slices = entries.map(([c, n]) => {
     const a0 = a
     a += (n / total) * Math.PI * 2
     return { c, n, a0, a1: a }
   })
-  const focus = hot ? entries.find(([c]) => c === hot) : null
+  const focus = hot ? slices.find((s) => s.c === hot) : null
+  const tipText = (c: string, n: number) => `${names.camp(c)}: ${tn('articles', n)} (${pct(n)}%)`
+
+  // Measure each camp name in SVG units, so a label is drawn only where it fits its own slice.
+  const labelKey = entries.map(([c]) => c).join('|') + lang
+  useLayoutEffect(() => {
+    const g = measure.current
+    if (!g) return
+    const out: Record<string, number> = {}
+    g.querySelectorAll('text').forEach((el) => (out[el.dataset.c || ''] = el.getComputedTextLength()))
+    setWidths(out)
+  }, [labelKey])
+
+  type Slice = (typeof slices)[number]
+  // Measured along the lower edge of the text band, with padding at both ends of the slice.
+  const fits = (s: Slice) => !!widths[s.c] && widths[s.c] + 6 <= (RM - FS * 0.6) * (s.a1 - s.a0)
+
+  const label = (s: Slice) => {
+    if (!widths[s.c]) return null
+    if (!fits(s)) return null
+    const mid = (s.a0 + s.a1) / 2
+    const bottom = mid > Math.PI / 2 && mid < (Math.PI * 3) / 2
+    // Upright text: run clockwise on the top half and anticlockwise on the bottom half, with the
+    // baseline nudged so the letters sit centred in the ring either way.
+    const r = bottom ? RM + FS * 0.35 : RM - FS * 0.35
+    const d = bottom ? textArc(C, C, r, s.a1, s.a0) : textArc(C, C, r, s.a0, s.a1)
+    const id = `pl-${uid}-${s.c}`
+    return (
+      <g key={`l-${s.c}`} aria-hidden="true" className="pie-label-g" opacity={hot && hot !== s.c ? 0.3 : 1}>
+        <path id={id} d={d} fill="none" />
+        <text className="pie-label" style={{ fontSize: FS }}>
+          <textPath href={`#${id}`} startOffset="50%" textAnchor="middle">
+            {names.camp(s.c)}
+          </textPath>
+        </text>
+      </g>
+    )
+  }
+
+  // Slices too thin for their name get it just outside the ring, joined by a short line,
+  // nudged apart vertically so neighbours never overlap.
+  const outside = slices.length > 1 && Object.keys(widths).length ? slices.filter((s) => !fits(s)) : []
+  const placed = outside.map((s) => {
+    const mid = (s.a0 + s.a1) / 2
+    const sx = Math.sin(mid)
+    const cy = -Math.cos(mid)
+    return { s, right: sx >= 0, ax: C + (R1 + 1) * sx, ay: C + (R1 + 1) * cy, y: C + (R1 + 12) * cy, ex: C + (R1 + 12) * sx }
+  })
+  for (const right of [true, false]) {
+    const side = placed.filter((p) => p.right === right).sort((a, b) => a.y - b.y)
+    for (let i = 1; i < side.length; i++) side[i].y = Math.max(side[i].y, side[i - 1].y + LH)
+    for (let i = side.length - 1; i >= 0; i--) {
+      side[i].y = Math.min(side[i].y, VB.y + VB.h - 4 - (side.length - 1 - i) * LH)
+      if (i < side.length - 1) side[i].y = Math.min(side[i].y, side[i + 1].y - LH)
+    }
+  }
+
+  const tipAt = focus
+    ? (() => {
+        const mid = (focus.a0 + focus.a1) / 2
+        return {
+          left: `${((C + R1 * Math.sin(mid) - VB.x) / VB.w) * 100}%`,
+          top: `${((C - R1 * Math.cos(mid) - VB.y) / VB.h) * 100}%`,
+        }
+      })()
+    : null
 
   return (
     <div className="pie-wrap">
+      <div className="pie-box">
       <svg
-        viewBox="0 0 200 200"
+        viewBox={`${VB.x} ${VB.y} ${VB.w} ${VB.h}`}
         className="pie"
         role="img"
         aria-label={`${t('coverageLabel')}: ${list(entries.map(([c, n]) => `${names.camp(c)} ${n} (${pct(n)}%)`))}`}
         onMouseLeave={() => setHot(null)}
       >
+        <g ref={measure} className="pie-measure" aria-hidden="true">
+          {entries.map(([c]) => (
+            <text key={c} data-c={c} className="pie-label" style={{ fontSize: FS }}>{names.camp(c)}</text>
+          ))}
+        </g>
         {slices.length === 1 ? (
-          <circle cx={C} cy={C} r={(R0 + R1) / 2} fill="none" stroke={campColor(slices[0].c)} strokeWidth={R1 - R0} />
+          <circle
+            cx={C}
+            cy={C}
+            r={RM}
+            fill="none"
+            stroke={campColor(slices[0].c)}
+            strokeWidth={R1 - R0}
+            tabIndex={0}
+            onMouseEnter={() => setHot(slices[0].c)}
+            onFocus={() => setHot(slices[0].c)}
+            onBlur={() => setHot(null)}
+          >
+            <title>{tipText(slices[0].c, slices[0].n)}</title>
+          </circle>
         ) : (
           slices.map((s) => (
             <path
@@ -55,19 +153,54 @@ export function CoveragePie({ coverage, missing }: { coverage: Record<string, nu
               strokeWidth="2"
               strokeLinejoin="round"
               opacity={hot && hot !== s.c ? 0.3 : 1}
+              tabIndex={0}
+              aria-label={tipText(s.c, s.n)}
               onMouseEnter={() => setHot(s.c)}
+              onFocus={() => setHot(s.c)}
+              onBlur={() => setHot(null)}
+              onClick={() => setHot(hot === s.c ? null : s.c)}
             >
-              <title>{`${names.camp(s.c)}: ${tn('articles', s.n)} (${pct(s.n)}%)`}</title>
+              <title>{tipText(s.c, s.n)}</title>
             </path>
           ))
         )}
+        {slices.length === 1 ? (
+          <text className="pie-label" style={{ fontSize: FS }} x={C} y={C - RM + FS * 0.35} textAnchor="middle" aria-hidden="true">
+            {names.camp(slices[0].c)}
+          </text>
+        ) : (
+          slices.map(label)
+        )}
+        {placed.map((p) => {
+          const tx = p.right ? Math.max(p.ex, C + R1 + 6) : Math.min(p.ex, C - R1 - 6)
+          return (
+            <g key={`o-${p.s.c}`} aria-hidden="true" className="pie-out" opacity={hot && hot !== p.s.c ? 0.3 : 1}>
+              <polyline
+                points={`${p.ax},${p.ay} ${p.ex},${p.y} ${tx + (p.right ? 2 : -2)},${p.y}`}
+                fill="none"
+                stroke={campColor(p.s.c)}
+                strokeWidth="1"
+              />
+              <text x={tx + (p.right ? 5 : -5)} y={p.y} dy="0.35em" textAnchor={p.right ? 'start' : 'end'} className="pie-out-label" style={{ fontSize: FS }}>
+                {names.camp(p.s.c)}
+              </text>
+            </g>
+          )
+        })}
         <text x={C} y={C - 4} textAnchor="middle" className="pie-big">
-          {focus ? `${pct(focus[1])}%` : total}
+          {focus ? `${pct(focus.n)}%` : total}
         </text>
         <text x={C} y={C + 18} textAnchor="middle" className="pie-small">
-          {focus ? names.camp(focus[0]) : tn('articles', total).replace(/^\d+\s*/, '')}
+          {focus ? tn('articles', focus.n) : tn('articles', total).replace(/^\d+\s*/, '')}
         </text>
       </svg>
+      {focus && tipAt && (
+        <div className="tip pie-tip" style={tipAt} role="status">
+          <b>{names.camp(focus.c)}</b>
+          <span>{tn('articles', focus.n)} · {pct(focus.n)}%</span>
+        </div>
+      )}
+      </div>
       <ul className="pie-legend">
         {entries.map(([c, n]) => (
           <li
