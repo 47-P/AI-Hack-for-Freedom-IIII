@@ -24,7 +24,7 @@ export function Blindspots() {
       </section>
 
       {missedCamps.length > 0 && (
-        <div role="group" aria-label={t('filterCamp')} className="row wrap gap8">
+        <div role="group" aria-label={t('filterCamp')} className="row wrap gap8 filters">
           <button type="button" className={`filter${camp === null ? ' on' : ''}`} aria-pressed={camp === null} onClick={() => setCamp(null)}>
             {t('allCamps')}
           </button>

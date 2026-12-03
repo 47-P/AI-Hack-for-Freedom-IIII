@@ -111,7 +111,7 @@ export function BlindspotBadge({ story }: { story: StorySummary }) {
 }
 
 export function StoryCard({ story }: { story: StorySummary }) {
-  const { t, pick, lang } = useI18n()
+  const { t, tn, pick, lang } = useI18n()
   const names = useNames()
   const camps = Object.values(story.coverage).filter((n) => n > 0).length
   return (
@@ -129,7 +129,7 @@ export function StoryCard({ story }: { story: StorySummary }) {
         <CoverageBar coverage={story.coverage} />
         <div className="row between small muted wrap gap6">
           <span>
-            {t('articles', { n: story.article_count })} · {t('outletsN', { n: story.outlet_count })} · {t('campsN', { n: camps })}
+            {tn('articles', story.article_count)} · {tn('outletsN', story.outlet_count)} · {tn('campsN', camps)}
           </span>
           <span>
             {t('missing')}: {story.missing_camps.length ? story.missing_camps.map(names.camp).join('، ') : t('none')}

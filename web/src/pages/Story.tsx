@@ -26,7 +26,7 @@ export function Story({ id }: { id: string }) {
 }
 
 function StoryView({ s }: { s: StoryDetail }) {
-  const { t, pick, lang } = useI18n()
+  const { t, tn, pick, lang } = useI18n()
   const names = useNames()
   const meta = useMeta()
   const campOf = (outletId: string) => meta.outlet(outletId)?.camp || 'unknown'
@@ -52,7 +52,7 @@ function StoryView({ s }: { s: StoryDetail }) {
             <span key={tag} className="tag">{tag}</span>
           ))}
           <span>
-            {t('articles', { n: s.article_count })} · {t('outletsN', { n: s.outlet_count })} · {t('updated')} {timeAgo(s.last_updated, lang)}
+            {tn('articles', s.article_count)} · {tn('outletsN', s.outlet_count)} · {t('updated')} {timeAgo(s.last_updated, lang)}
           </span>
           <BlindspotBadge story={s} />
         </div>

@@ -5,7 +5,7 @@ import { CampDot, Status, StoryCard } from '../components/ui'
 import { useNames } from '../meta'
 
 export function Home() {
-  const { t, lang } = useI18n()
+  const { t, tn, lang } = useI18n()
   const names = useNames()
   const st = useLoad(loadStories, 'stories')
   const [camp, setCamp] = useState<string | null>(null)
@@ -23,11 +23,11 @@ export function Home() {
           <p className="lead">{t('homeIntro')}</p>
         </div>
         <p className="small muted">
-          {t('updated')}: {timeAgo(generated_at, lang)} · {t('lastHours', { n: window_hours })}
+          {t('updated')}: {timeAgo(generated_at, lang)} · {tn('lastHours', window_hours)}
         </p>
       </section>
 
-      <div role="group" aria-label={t('filterCamp')} className="row wrap gap8">
+      <div role="group" aria-label={t('filterCamp')} className="row wrap gap8 filters">
         <button type="button" className={`filter${camp === null ? ' on' : ''}`} aria-pressed={camp === null} onClick={() => setCamp(null)}>
           {t('allCamps')}
         </button>

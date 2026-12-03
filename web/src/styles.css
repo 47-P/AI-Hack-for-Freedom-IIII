@@ -191,6 +191,8 @@ th { font-weight: 600; color: var(--muted); background: #F8F9F7; white-space: no
   .story-card, .blind-row { padding: 16px; }
   .facts-grid { grid-template-columns: minmax(0, 1fr); padding: 16px; }
   .lead { font-size: 16px; }
+  .row.wrap.filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding: 2px 16px 6px; scrollbar-width: thin; }
+  .filter { flex: none; }
   .h2 { font-size: 18px; }
 }
 

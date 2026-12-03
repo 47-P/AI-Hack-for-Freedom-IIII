@@ -19,10 +19,6 @@ const STR = {
     en: 'We group coverage from 20 Arabic-language news outlets for each story, and show who funds them, what everyone agrees on, and where the accounts differ.',
   },
   updated: { ar: 'آخر تحديث', en: 'Updated' },
-  lastHours: { ar: 'آخر {n} ساعة', en: 'last {n} hours' },
-  articles: { ar: '{n} مقالاً', en: '{n} articles' },
-  outletsN: { ar: '{n} منفذاً', en: '{n} outlets' },
-  campsN: { ar: '{n} معسكرات', en: '{n} camps' },
   missing: { ar: 'غائب', en: 'Missing' },
   none: { ar: 'لا أحد', en: 'none' },
   emotion: { ar: 'النبرة العاطفية', en: 'Emotional tone' },
@@ -95,10 +91,33 @@ const STR = {
 
 export type StrKey = keyof typeof STR
 
+// Arabic counts change form with the number (1, 2, 3-10, 11-99, 100+).
+type Forms = Partial<Record<Intl.LDMLPluralRule, string>> & { other: string }
+const PLURALS: Record<string, { ar: Forms; en: Forms }> = {
+  articles: {
+    ar: { zero: 'لا مقالات', one: 'مقال واحد', two: 'مقالان', few: '{n} مقالات', many: '{n} مقالاً', other: '{n} مقال' },
+    en: { one: '1 article', other: '{n} articles' },
+  },
+  outletsN: {
+    ar: { zero: 'لا منافذ', one: 'منفذ واحد', two: 'منفذان', few: '{n} منافذ', many: '{n} منفذاً', other: '{n} منفذ' },
+    en: { one: '1 outlet', other: '{n} outlets' },
+  },
+  campsN: {
+    ar: { zero: 'لا معسكرات', one: 'معسكر واحد', two: 'معسكران', few: '{n} معسكرات', many: '{n} معسكراً', other: '{n} معسكر' },
+    en: { one: '1 camp', other: '{n} camps' },
+  },
+  lastHours: {
+    ar: { one: 'آخر ساعة', two: 'آخر ساعتين', few: 'آخر {n} ساعات', many: 'آخر {n} ساعة', other: 'آخر {n} ساعة' },
+    en: { one: 'last hour', other: 'last {n} hours' },
+  },
+}
+export type PluralKey = keyof typeof PLURALS
+
 interface Ctx {
   lang: Lang
   setLang: (l: Lang) => void
   t: (k: StrKey, vars?: Record<string, string | number>) => string
+  tn: (k: PluralKey, n: number) => string
   pick: <T extends Record<string, unknown>>(o: T, base: string) => string
   label: (l: Label | undefined, fallbackId: string) => string
 }
@@ -117,6 +136,11 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     if (vars) for (const [n, v] of Object.entries(vars)) s = s.replace(`{${n}}`, String(v))
     return s
   }
+  const tn: Ctx['tn'] = (k, n) => {
+    const forms = PLURALS[k][lang]
+    const rule = new Intl.PluralRules(lang).select(n)
+    return (forms[rule] ?? forms.other).replace('{n}', String(n))
+  }
   // Picks `${base}_ar` / `${base}_en`, falling back to the other language.
   const pick: Ctx['pick'] = (o, base) => {
     const own = o[`${base}_${lang}`]
@@ -124,7 +148,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     return String(own || other || '')
   }
   const label: Ctx['label'] = (l, id) => (l ? (lang === 'ar' ? l.name_ar || l.name_en : l.name_en) : id)
-  return <I18n.Provider value={{ lang, setLang, t, pick, label }}>{children}</I18n.Provider>
+  return <I18n.Provider value={{ lang, setLang, t, tn, pick, label }}>{children}</I18n.Provider>
 }
 
 export function useI18n() {
