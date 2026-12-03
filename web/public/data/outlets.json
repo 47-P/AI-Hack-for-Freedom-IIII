@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:00:00Z",
+ "generated_at": "2026-12-03T21:44:26Z",
  "camps": [
   {
    "id": "qatar",
@@ -37,14 +37,9 @@
    "name_ar": "روسيا"
   },
   {
-   "id": "china",
-   "name_en": "China",
-   "name_ar": "الصين"
-  },
-  {
    "id": "western",
    "name_en": "Western",
-   "name_ar": "غربي"
+   "name_ar": "الإعلام الغربي"
   },
   {
    "id": "israel",
@@ -52,19 +47,9 @@
    "name_ar": "إسرائيل"
   },
   {
-   "id": "local-government",
-   "name_en": "Local government",
-   "name_ar": "حكومة محلية"
-  },
-  {
-   "id": "local-party-or-faction",
-   "name_en": "Local party or faction",
-   "name_ar": "حزب أو فصيل محلي"
-  },
-  {
    "id": "local-private-owner",
    "name_en": "Local private owner",
-   "name_ar": "مالك محلي خاص"
+   "name_ar": "مالك خاص محلي"
   },
   {
    "id": "independent",
@@ -106,7 +91,7 @@
   {
    "id": "undisclosed-disputed",
    "name_en": "Undisclosed / disputed",
-   "name_ar": "غير معلنة أو متنازع عليها"
+   "name_ar": "غير معلن أو متنازع عليه"
   }
  ],
  "outlets": [
@@ -119,9 +104,13 @@
    "control": "public-broadcaster",
    "affiliation": "Western public broadcaster",
    "owner": "BBC (UK public broadcaster)",
+   "owner_ar": "هيئة الإذاعة البريطانية (BBC)، هيئة بث عامة في المملكة المتحدة",
    "based_in": "London",
+   "based_in_ar": "لندن",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Publicly funded; editorially independent of the UK government. BBC Arabic radio was shut down in 2023 in World Service cuts; TV and digital continue.",
+   "notes_ar": "ممولة من المال العام، ومستقلة تحريرياً عن الحكومة البريطانية. أُغلقت إذاعة بي بي سي عربي عام 2023 ضمن تقليص الخدمة العالمية، واستمر التلفزيون والموقع.",
    "sources": [
     "Orient XXI",
     "Public record"
@@ -129,7 +118,9 @@
    "source_links": [
     "https://orientxxi.info/magazine/end-of-an-era-for-many-as-bbc-arabic-radio-closes-down,6220"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 12
   },
   {
    "id": "france-24-arabic",
@@ -140,9 +131,13 @@
    "control": "public-broadcaster",
    "affiliation": "Western public broadcaster",
    "owner": "France Médias Monde (French state), which also runs Monte Carlo Doualiya radio",
+   "owner_ar": "فرانس ميديا موند (الدولة الفرنسية)، التي تدير أيضاً إذاعة مونت كارلو الدولية",
    "based_in": "Paris",
+   "based_in_ar": "باريس",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Arabic service since 2007.",
+   "notes_ar": "الخدمة العربية تعمل منذ عام 2007.",
    "sources": [
     "Wikipedia",
     "France Médias Monde"
@@ -150,7 +145,9 @@
    "source_links": [
     "https://en.wikipedia.org/wiki/France_24"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 22
   },
   {
    "id": "dw-arabic",
@@ -161,16 +158,22 @@
    "control": "public-broadcaster",
    "affiliation": "Western public broadcaster",
    "owner": "Deutsche Welle, funded from Germany's federal budget",
+   "owner_ar": "دويتشه فيله، ممولة من الميزانية الاتحادية الألمانية",
    "based_in": "Berlin / Bonn",
+   "based_in_ar": "برلين / بون",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "German law requires DW to be editorially independent of the government.",
+   "notes_ar": "يُلزم القانون الألماني دويتشه فيله بالاستقلال التحريري عن الحكومة.",
    "sources": [
     "IJNet"
    ],
    "source_links": [
     "https://ijnet.org/fa/node/1778"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 18
   },
   {
    "id": "makan-33",
@@ -181,16 +184,22 @@
    "control": "state-owned",
    "affiliation": "Israeli state",
    "owner": "Kan – Israeli Public Broadcasting Corporation",
+   "owner_ar": "كان – هيئة البث العامة الإسرائيلية",
    "based_in": "Jerusalem",
+   "based_in_ar": "القدس",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Kan's Arabic channel since 2017, replacing the old IBA Channel 33; mainly serves Arab citizens of Israel.",
+   "notes_ar": "قناة كان الناطقة بالعربية منذ عام 2017، خلفاً للقناة 33 السابقة، وتخدم أساساً المواطنين العرب في إسرائيل.",
    "sources": [
     "Wikipedia"
    ],
    "source_links": [
     "https://en.wikipedia.org/wiki/Kan_33"
    ],
-   "label_note": ""
+   "label_note": "Kan is a public broadcaster by law; this app lists it under its Israeli state backer.",
+   "label_note_ar": "كان هيئة بث عامة بحكم القانون؛ يدرجها هذا التطبيق تحت الجهة الإسرائيلية الرسمية الداعمة لها.",
+   "articles_collected": 38
   },
   {
    "id": "al-jazeera-arabic",
@@ -201,9 +210,13 @@
    "control": "state-funded",
    "affiliation": "Qatari state / funded",
    "owner": "Al Jazeera Media Network, funded by the Qatari state",
+   "owner_ar": "شبكة الجزيرة الإعلامية، الممولة من دولة قطر",
    "based_in": "Doha",
+   "based_in_ar": "الدوحة",
    "status": "Active; banned in Israel",
+   "status_ar": "نشطة؛ محظورة في إسرائيل",
    "notes": "Saudi Arabia, the UAE and Egypt accuse it of a pro-Muslim Brotherhood line. The PA banned it in the West Bank from Jan to May 2025; Israel shut its operations in 2024 and extended its foreign-media ban law to the end of 2027.",
+   "notes_ar": "تتهمها السعودية والإمارات ومصر بتبني خط مؤيد للإخوان المسلمين. حظرتها السلطة الفلسطينية في الضفة الغربية من يناير إلى مايو 2025، وأغلقت إسرائيل مكاتبها عام 2024 ومددت قانون حظر الإعلام الأجنبي حتى نهاية 2027.",
    "sources": [
     "CPJ: PA ban",
     "CPJ: ban lifted",
@@ -215,20 +228,26 @@
     "https://cpj.org/2025/01/cpj-urges-palestinian-authority-to-lift-ban-on-al-jazeeras-operations-in-west-bank/",
     "https://dawn.com/news/1255010/iraq-shuts-al-jazeera-bureau-for-instigating-violence"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 25
   },
   {
    "id": "al-araby-tv-al-araby-al-jadeed",
    "name_en": "Al-Araby TV / Al-Araby Al-Jadeed",
    "name_ar": "التلفزيون العربي / العربي الجديد",
-   "website": "https://alaraby.com",
+   "website": "https://alaraby.co.uk",
    "camp": "qatar",
    "control": "state-funded",
    "affiliation": "Qatari state / funded",
    "owner": "Fadaat Media (Qatari)",
+   "owner_ar": "فضاءات ميديا (قطرية)",
    "based_in": "London",
+   "based_in_ar": "لندن",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Launched in 2015 as a counterweight to Al Jazeera, under Azmi Bishara. The same group owns Syria TV and Al-Modon.",
+   "notes_ar": "أُطلقت عام 2015 ثقلاً موازياً للجزيرة بإشراف عزمي بشارة. تملك المجموعة نفسها تلفزيون سوريا وموقع المدن.",
    "sources": [
     "Wikipedia",
     "Fadaat Media"
@@ -236,7 +255,9 @@
    "source_links": [
     "https://en.wikipedia.org/wiki/The_New_Arab"
    ],
-   "label_note": ""
+   "label_note": "Qatari funding is widely reported rather than officially stated.",
+   "label_note_ar": "التمويل القطري متداول على نطاق واسع لكنه غير معلن رسمياً.",
+   "articles_collected": 60
   },
   {
    "id": "al-arabiya",
@@ -247,9 +268,13 @@
    "control": "state-owned",
    "affiliation": "Saudi state",
    "owner": "MBC Group (Saudi state-owned)",
+   "owner_ar": "مجموعة MBC (مملوكة للدولة السعودية)",
    "based_in": "Riyadh / Dubai",
+   "based_in_ar": "الرياض / دبي",
    "status": "Active; suspended in Sudan (2024)",
+   "status_ar": "نشطة؛ موقوفة في السودان (2024)",
    "notes": "Launched in 2003 as Saudi Arabia's answer to Al Jazeera. Sudan's army-run government suspended it in April 2024.",
+   "notes_ar": "أُطلقت عام 2003 رداً سعودياً على الجزيرة. أوقفتها الحكومة التي يديرها الجيش في السودان في أبريل 2024.",
    "sources": [
     "Wikipedia",
     "CPJ",
@@ -259,7 +284,9 @@
    "source_links": [
     "https://en.wikipedia.org/wiki/Al_Arabiya"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 60
   },
   {
    "id": "asharq-al-awsat",
@@ -270,16 +297,22 @@
    "control": "state-owned",
    "affiliation": "Saudi state",
    "owner": "SRMG (PIF-controlled)",
+   "owner_ar": "المجموعة السعودية للأبحاث والإعلام (SRMG)، تحت سيطرة صندوق الاستثمارات العامة",
    "based_in": "London / Riyadh",
+   "based_in_ar": "لندن / الرياض",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Flagship Saudi pan-Arab daily since 1978.",
+   "notes_ar": "الصحيفة السعودية العربية الدولية الرئيسية منذ عام 1978.",
    "sources": [
     "State Media Monitor"
    ],
    "source_links": [
     "https://statemediamonitor.com/2026/06/saudi-research-and-media-group-srmg/"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 60
   },
   {
    "id": "independent-arabia",
@@ -290,9 +323,13 @@
    "control": "state-owned",
    "affiliation": "Saudi state",
    "owner": "SRMG, in partnership with The Independent (UK)",
+   "owner_ar": "المجموعة السعودية للأبحاث والإعلام (SRMG)، بترخيص من صحيفة الإندبندنت البريطانية",
    "based_in": "London / Riyadh",
+   "based_in_ar": "لندن / الرياض",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Launched by SRMG in 2019.",
+   "notes_ar": "أطلقتها المجموعة السعودية للأبحاث والإعلام عام 2019.",
    "sources": [
     "SRMG",
     "NewscastStudio"
@@ -300,7 +337,9 @@
    "source_links": [
     "https://srmg.com/en/about"
    ],
-   "label_note": ""
+   "label_note": "Readers may assume it is British; it is owned by a Saudi state-controlled group.",
+   "label_note_ar": "قد يظنها القراء بريطانية، لكنها مملوكة لمجموعة تسيطر عليها الدولة السعودية.",
+   "articles_collected": 5
   },
   {
    "id": "sky-news-arabia",
@@ -311,9 +350,13 @@
    "control": "state-owned",
    "affiliation": "Emirati state / UAE-backed",
    "owner": "Abu Dhabi ruling family (Sheikh Mansour bin Zayed); Sky is giving up its 50% stake (2026)",
+   "owner_ar": "الأسرة الحاكمة في أبوظبي (الشيخ منصور بن زايد)؛ سكاي تتخلى عن حصتها البالغة 50% (2026)",
    "based_in": "Abu Dhabi",
+   "based_in_ar": "أبوظبي",
    "status": "Active; suspended in Sudan (2024)",
+   "status_ar": "نشطة؛ موقوفة في السودان (2024)",
    "notes": "Its Sudan war coverage reportedly played a part in Sky's decision to exit. Sudan's army-run government suspended it in 2024.",
+   "notes_ar": "يُقال إن تغطيتها لحرب السودان كانت من أسباب قرار سكاي الانسحاب. أوقفتها الحكومة التي يديرها الجيش في السودان عام 2024.",
    "sources": [
     "Wikipedia",
     "Al-Monitor",
@@ -322,7 +365,9 @@
    "source_links": [
     "https://en.wikipedia.org/wiki/Sky_News_Arabia"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 60
   },
   {
    "id": "anadolu-agency-arabic",
@@ -333,14 +378,20 @@
    "control": "state-owned",
    "affiliation": "Turkish state",
    "owner": "Turkish state news agency",
+   "owner_ar": "وكالة الأنباء الرسمية التركية",
    "based_in": "Ankara",
+   "based_in_ar": "أنقرة",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Turkey's state wire.",
+   "notes_ar": "وكالة الأنباء الرسمية لتركيا.",
    "sources": [
     "Public record"
    ],
    "source_links": [],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 30
   },
   {
    "id": "rt-arabic",
@@ -351,9 +402,13 @@
    "control": "state-owned",
    "affiliation": "Russian state",
    "owner": "TV-Novosti (owned by the Russian state)",
+   "owner_ar": "تي في نوفوستي (مملوكة للدولة الروسية)",
    "based_in": "Moscow",
+   "based_in_ar": "موسكو",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "On air since 2007. The Atlantic Council found RT and Sputnik Arabic post more on X than BBC Arabic and Al Jazeera.",
+   "notes_ar": "تبث منذ عام 2007. وجد المجلس الأطلسي أن آر تي وسبوتنيك عربي تنشران على منصة إكس أكثر من بي بي سي عربي والجزيرة.",
    "sources": [
     "Wikipedia",
     "Atlantic Council"
@@ -361,7 +416,9 @@
    "source_links": [
     "https://en.wikipedia.org/wiki/RT_Arabic"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 60
   },
   {
    "id": "al-ahram",
@@ -372,16 +429,22 @@
    "control": "state-owned",
    "affiliation": "Egyptian state",
    "owner": "National Press Authority (state)",
+   "owner_ar": "الهيئة الوطنية للصحافة (الدولة المصرية)",
    "based_in": "Cairo",
+   "based_in_ar": "القاهرة",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Egypt's flagship state daily.",
+   "notes_ar": "الصحيفة الرسمية الأبرز في مصر.",
    "sources": [
     "State Media Monitor"
    ],
    "source_links": [
     "https://statemediamonitor.com/egypt/"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 60
   },
   {
    "id": "lbci",
@@ -392,9 +455,13 @@
    "control": "businessman-owned",
    "affiliation": "Lebanese party / family",
    "owner": "Pierre Daher (Daher-Saad family), who broke with the Lebanese Forces",
+   "owner_ar": "بيار الضاهر (عائلة الضاهر-سعد)، الذي انفصل عن حزب القوات اللبنانية",
    "based_in": "Beirut",
+   "based_in_ar": "بيروت",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "One of Lebanon's three most-watched channels.",
+   "notes_ar": "إحدى أكثر ثلاث قنوات مشاهدة في لبنان.",
    "sources": [
     "RSF",
     "Countercurrents"
@@ -402,7 +469,9 @@
    "source_links": [
     "https://rsf.org/en/country/lebanon"
    ],
-   "label_note": ""
+   "label_note": "Family-owned; historically linked to the Lebanese Forces party.",
+   "label_note_ar": "مملوكة لعائلة، وارتبطت تاريخياً بحزب القوات اللبنانية.",
+   "articles_collected": 20
   },
   {
    "id": "al-mayadeen",
@@ -413,9 +482,13 @@
    "control": "undisclosed-disputed",
    "affiliation": "Iran-aligned (Axis)",
    "owner": "Ghassan bin Jiddo; funders undisclosed",
+   "owner_ar": "غسان بن جدو؛ مصادر التمويل غير معلنة",
    "based_in": "Beirut",
+   "based_in_ar": "بيروت",
    "status": "Active; banned in Israel",
+   "status_ar": "نشطة؛ محظورة في إسرائيل",
    "notes": "Widely described as Iran-aligned and pro-Hezbollah; denies Iranian funding. Israel blocked its broadcasts and ordered its assets seized.",
+   "notes_ar": "توصف على نطاق واسع بأنها قريبة من إيران ومؤيدة لحزب الله، وتنفي تلقي تمويل إيراني. حجبت إسرائيل بثها وأمرت بمصادرة أصولها.",
    "sources": [
     "Wikipedia",
     "Agenzia Nova",
@@ -424,7 +497,9 @@
    "source_links": [
     "https://en.wikipedia.org/wiki/Al_Mayadeen"
    ],
-   "label_note": ""
+   "label_note": "Listed as aligned with Iran, not owned by it: its funding is not disclosed.",
+   "label_note_ar": "مُدرجة بوصفها قريبة من إيران لا مملوكة لها، لأن تمويلها غير معلن.",
+   "articles_collected": 60
   },
   {
    "id": "al-alam",
@@ -435,9 +510,13 @@
    "control": "state-owned",
    "affiliation": "Iranian state",
    "owner": "IRIB (Iran's state broadcaster)",
+   "owner_ar": "هيئة الإذاعة والتلفزيون الإيرانية (IRIB)",
    "based_in": "Tehran",
+   "based_in_ar": "طهران",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Iran's main Arabic news channel. The Washington Institute says IRIB World Service works closely with the IRGC-Quds Force.",
+   "notes_ar": "القناة الإخبارية العربية الرئيسية لإيران. يقول معهد واشنطن إن الخدمة العالمية للهيئة تعمل بتنسيق وثيق مع فيلق القدس التابع للحرس الثوري.",
    "sources": [
     "Wikipedia",
     "Washington Institute"
@@ -445,7 +524,9 @@
    "source_links": [
     "https://en.wikipedia.org/wiki/Al-Alam_News_Network"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 60
   },
   {
    "id": "irna-arabic",
@@ -456,29 +537,39 @@
    "control": "state-owned",
    "affiliation": "Iranian state",
    "owner": "Iran's Ministry of Culture and Islamic Guidance",
+   "owner_ar": "وزارة الثقافة والإرشاد الإسلامي الإيرانية",
    "based_in": "Tehran",
+   "based_in_ar": "طهران",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Iran's oldest and most official news agency; fully government-funded.",
+   "notes_ar": "أقدم وكالات الأنباء الإيرانية وأكثرها رسمية؛ ممولة بالكامل من الحكومة.",
    "sources": [
     "L'Orient-Le Jour"
    ],
    "source_links": [
     "https://today.lorientlejour.com/article/1466001/fars-tasnim-irib-irna-what-are-the-different-iranian-news-agencies.html"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 30
   },
   {
    "id": "al-masirah",
    "name_en": "Al-Masirah",
    "name_ar": "قناة المسيرة",
-   "website": "https://masirahtv.net",
+   "website": "https://almasirah.net.ye",
    "camp": "iran-allies",
    "control": "party-or-armed-faction",
    "affiliation": "Iran-aligned (Axis)",
    "owner": "Houthi movement (Ansarallah); board chaired by Houthi spokesman Mohammed Abdulsalam",
+   "owner_ar": "حركة أنصار الله (الحوثيون)؛ يرأس مجلس إدارتها المتحدث باسم الحركة محمد عبد السلام",
    "based_in": "Beirut",
+   "based_in_ar": "بيروت",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Founded in 2012 next to Al-Manar in Beirut. The US designated the Houthis a Specially Designated Global Terrorist group in 2024.",
+   "notes_ar": "تأسست عام 2012 بجوار قناة المنار في بيروت. صنّفت الولايات المتحدة الحوثيين جماعة إرهابية عالمية مصنفة تصنيفاً خاصاً عام 2024.",
    "sources": [
     "Wikipedia",
     "US Treasury"
@@ -486,7 +577,9 @@
    "source_links": [
     "https://en.wikipedia.org/wiki/Al-Masirah"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 26
   },
   {
    "id": "daraj-media",
@@ -497,16 +590,22 @@
    "control": "independent",
    "affiliation": "Independent",
    "owner": "Independent digital outlet",
+   "owner_ar": "منصة رقمية مستقلة",
    "based_in": "Beirut",
+   "based_in_ar": "بيروت",
    "status": "Active",
+   "status_ar": "نشطة",
    "notes": "Pan-Arab investigative platform highlighted by the Global Investigative Journalism Network.",
+   "notes_ar": "منصة استقصائية عربية أبرزتها الشبكة العالمية للصحافة الاستقصائية.",
    "sources": [
     "GIJN"
    ],
    "source_links": [
     "https://gijn.org/stories/mena-focus-investigative-journalism-regional-overview/"
    ],
-   "label_note": ""
+   "label_note": "Funded by donors and grants; the full funder list should be confirmed.",
+   "label_note_ar": "تموّلها جهات مانحة ومنح؛ ينبغي التحقق من القائمة الكاملة للممولين.",
+   "articles_collected": 7
   },
   {
    "id": "mada-masr",
@@ -517,9 +616,13 @@
    "control": "independent",
    "affiliation": "Independent",
    "owner": "Independent newsroom (editor-in-chief Lina Attalah)",
+   "owner_ar": "غرفة أخبار مستقلة (رئيسة التحرير لينا عطا الله)",
    "based_in": "Cairo",
+   "based_in_ar": "القاهرة",
    "status": "Court-ordered closure (Oct 2026)",
+   "status_ar": "إغلاق بأمر قضائي (أكتوبر 2026)",
    "notes": "Blocked in Egypt since 2017. On 27 Oct 2026 a Cairo court ordered it closed and fined Attalah; rights groups call it one of Egypt's last independent newsrooms.",
+   "notes_ar": "محجوبة في مصر منذ عام 2017. في 27 أكتوبر 2026 أمرت محكمة في القاهرة بإغلاقها وغرّمت عطا الله، وتصفها منظمات حقوقية بأنها من آخر غرف الأخبار المستقلة في مصر.",
    "sources": [
     "Al Jazeera",
     "The New Arab"
@@ -527,7 +630,9 @@
    "source_links": [
     "https://aljazeera.com/news/2026/10/27/egypt-orders-closure-of-leading-independent-news-site-mada-masr"
    ],
-   "label_note": ""
+   "label_note": "",
+   "label_note_ar": "",
+   "articles_collected": 5
   }
  ]
 }

@@ -109,7 +109,7 @@ def _join(items, lang):
     return items[0] if len(items) == 1 else "، ".join(items[:-1]) + " و" + items[-1]
 
 
-def blindspot(coverage: dict, all_camps: list[str]):
+def blindspot(coverage: dict, all_camps: list[str], camp_sizes: dict | None = None):
     covering = [c for c in all_camps if coverage.get(c)]
     total = sum(coverage.values())
     ph = config.CAMP_OUTLETS_PHRASE
@@ -117,7 +117,11 @@ def blindspot(coverage: dict, all_camps: list[str]):
         return {"kind": "only", "camps": covering,
                 "note_en": f"Covered almost only by {_join([ph[c][0] for c in covering], 'en')}.",
                 "note_ar": f"غطّتها بشكل شبه حصري {_join([ph[c][1] for c in covering], 'ar')}."}
-    missing = [c for c in config.BACKER_CAMPS if c in all_camps and not coverage.get(c)]
+    # A camp with a single outlet in the app often misses stories for feed reasons,
+    # so only camps with two or more outlets count as having ignored a story.
+    sizes = camp_sizes or {}
+    missing = [c for c in config.BACKER_CAMPS
+               if c in all_camps and not coverage.get(c) and sizes.get(c, 0) >= 2]
     if len(covering) >= 5 and 1 <= len(missing) <= 3:
         return {"kind": "ignored", "camps": missing,
                 "note_en": f"Widely covered, but not by {_join([ph[c][0] for c in missing], 'en')}.",
@@ -164,8 +168,8 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
             en, ar = config.CAMP_BACKER_PHRASE[c]
             flags.append({
                 "outlet_id": oid,
-                "reason_en": f"{o['name']} is backed by {en}, a party to this story ({p.role_en.rstrip('.')}).",
-                "reason_ar": f"{o['name_ar']} مدعومة من {ar}، وهي طرف في هذه القصة ({p.role_ar.rstrip('.')}).",
+                "reason_en": f"Backed by {en}, a party to this story ({p.role_en.rstrip('.')}).",
+                "reason_ar": f"مدعومة من {ar}، وهي طرف في هذه القصة ({p.role_ar.rstrip('.')}).",
             })
 
     times = sorted(a["published_at"] for a in arts)
@@ -177,10 +181,13 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
         "article_count": len(arts), "outlet_count": len(valid),
         "coverage": dict(coverage),
         "missing_camps": [c for c in all_camps if not coverage.get(c)],
-        "blindspot": blindspot(coverage, all_camps),
+        "blindspot": blindspot(coverage, all_camps,
+                               Counter(o["camp_id"] for o in outlets.values())),
         "emotion_avg": round(sum(all_emotions) / len(all_emotions)) if all_emotions else 0,
         "emotion_by_camp": {c: round(sum(v) / len(v)) for c, v in emo_by_camp.items()},
         "tags": res.tags[:4],
+        "tags_ar": (res.tags_ar if len(res.tags_ar) == len(res.tags)
+                    else [config.TAG_AR.get(t, t) for t in res.tags])[:4],
         "articles": articles_out,
         "agreed_facts": [f.model_dump() for f in res.agreed_facts],
         "disputed_claims": [{
@@ -201,7 +208,7 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
 
 SUMMARY_KEYS = ["id", "headline_ar", "headline_en", "summary_ar", "summary_en", "first_seen",
                 "last_updated", "article_count", "outlet_count", "coverage", "missing_camps",
-                "blindspot", "emotion_avg", "emotion_by_camp", "tags"]
+                "blindspot", "emotion_avg", "emotion_by_camp", "tags", "tags_ar"]
 
 
 def write_outputs(stories, outlets, report):

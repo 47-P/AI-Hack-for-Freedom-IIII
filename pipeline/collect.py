@@ -132,7 +132,9 @@ def fetch_body(url: str) -> str:
         if r.status_code != 200:
             return ""
         text = trafilatura.extract(r.text, include_comments=False, include_tables=False) or ""
-        return re.sub(r"\s+", " ", text).strip()[:4000]
+        text = re.sub(r"\s+", " ", text).strip()
+        # Very short extractions are redirect or consent pages, not articles.
+        return text[:4000] if len(text) >= 300 else ""
     except Exception:
         return ""
 

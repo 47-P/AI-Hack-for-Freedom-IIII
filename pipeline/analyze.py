@@ -87,6 +87,7 @@ class StoryAnalysis(BaseModel):
     summary_ar: str = Field(description="2-3 neutral sentences: what happened, according to the coverage")
     summary_en: str
     tags: list[str] = Field(description="2-4 short English topic tags, e.g. 'Yemen', 'Gaza', 'Economy'")
+    tags_ar: list[str] = Field(default_factory=list, description="The same tags in Arabic, in the same order")
     agreed_facts: list[Fact] = Field(description="Facts every camp that covered the story reports or does not contest")
     disputed_claims: list[DisputedClaim]
     word_choices: list[WordChoice] = Field(description="Concepts that different outlets name differently; empty if none")

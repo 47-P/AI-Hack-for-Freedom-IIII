@@ -1,0 +1,572 @@
+{
+ "id": "c6d38ca8a137",
+ "headline_ar": "الحوثيون يعلنون أربع هجمات على مواقع سعودية وإصابة أربعة أشخاص بشظايا صاروخ في الرياض",
+ "headline_en": "Houthis claim four attacks on Saudi sites; four people hurt by missile debris in Riyadh",
+ "summary_ar": "أعلن الحوثيون تنفيذ أربع عمليات قالوا إنها استهدفت مطار الملك خالد ومنشآت نفطية وكهربائية ومعسكرات في جيزان وعسير. وأعلن الدفاع المدني السعودي إصابة أربعة أشخاص بشظايا صاروخ كروز اعترضته الدفاعات الجوية فوق برج مكتبي في الرياض، فيما أدان الأردن ومجلس التعاون الخليجي الهجوم.",
+ "summary_en": "The Houthis said they carried out four operations targeting King Khalid airport, oil and power facilities, and military camps in Jizan and Asir. Saudi civil defence said four people were injured when debris from an intercepted cruise missile fell on an office tower in Riyadh, and Jordan and the Gulf Cooperation Council condemned the attack.",
+ "first_seen": "2026-12-03T02:02:10Z",
+ "last_updated": "2026-12-03T20:49:31Z",
+ "article_count": 10,
+ "outlet_count": 8,
+ "coverage": {
+  "western": 3,
+  "egypt": 1,
+  "saudi-arabia": 2,
+  "iran-allies": 2,
+  "russia": 1,
+  "turkey": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "uae",
+  "israel",
+  "local-private-owner",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+ },
+ "emotion_avg": 36,
+ "emotion_by_camp": {
+  "western": 20,
+  "egypt": 10,
+  "saudi-arabia": 55,
+  "iran-allies": 58,
+  "russia": 30,
+  "turkey": 35
+ },
+ "tags": [
+  "Yemen",
+  "Saudi Arabia",
+  "Houthis",
+  "Missile attacks"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "السعودية",
+  "الحوثيون",
+  "هجمات صاروخية"
+ ],
+ "articles": [
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261203-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A8%D8%B1%D8%AC-%D9%81%D9%8A-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A8%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86",
+   "title": "لأول مرة...إصابة برج في وسط العاصمة السعودية الرياض بهجوم للحوثيين",
+   "published_at": "2026-12-03T20:49:31Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يبرز الخبر سابقة إصابة وسط الرياض لأول مرة منذ تدخل السعودية في اليمن عام 2015.",
+   "framing_en": "Highlights that this is the first such hit in central Riyadh since Saudi Arabia intervened in Yemen in 2015."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261203-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86-%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D9%88%D9%85%D9%82%D9%8A%D9%85%D9%8A%D9%86-%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86-%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D8%A8%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%A3%D8%B7%D9%84%D9%82%D9%87-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86",
+   "title": "السعودية / الرياض: إصابة سعوديين اثنين ومقيمين مصريين اثنين بشظايا صاروخ أطلقه الحوثيون",
+   "published_at": "2026-12-03T20:40:27Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الحوثيون المدعومون من إيران",
+     "why_ar": "يربط الحوثيين بإيران في وصفهم.",
+     "why_en": "Ties the Houthis to Iran in describing them."
+    }
+   ],
+   "framing_ar": "ينقل الرواية الرسمية السعودية عن الإصابات واعتراض الصاروخ.",
+   "framing_en": "Relays the official Saudi account of the injuries and the interception."
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/الحوثيون-يعلنون-استهداف-منشآت-سعودية-منها-هدف-حساس-بالرياض/live-80125650?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "الحوثيون يعلنون استهداف منشآت سعودية منها \"هدف حساس\" بالرياض",
+   "published_at": "2026-12-03T19:05:00Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الميليشيا الحوثية الإرهابية",
+     "why_ar": "وصف منقول عن الدفاع المدني السعودي.",
+     "why_en": "Label quoted from Saudi civil defence."
+    },
+    {
+     "text": "عدوان سعودي",
+     "why_ar": "وصف منقول عن قناة المسيرة.",
+     "why_en": "Label quoted from Al-Masirah."
+    }
+   ],
+   "framing_ar": "يعرض روايتي الطرفين جنبا إلى جنب، بما فيها ضحايا يمنيون وفق المسيرة ومقتل ضباط سوريين.",
+   "framing_en": "Sets both sides' accounts side by side, including Yemeni casualties per Al-Masirah and the Syrian officers' deaths."
+  },
+  {
+   "outlet_id": "al-ahram",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JZ1ZjcGh6Uk5Ec1NQakUwam1XcE90VmJZOXNyMnBWTF9kOGh0VTVHNlZnbkpWWm1xNDNvb0U3czNGR2ljUEhkWTJndXpmOGVMRlB2Q0d3?oc=5",
+   "title": "تحالف دعم الشرعية باليمن: اعتراض وتدمير مسيّرة أطلقها الحوثيون باتجاه المنطقة الجنوبية بالسعودية",
+   "published_at": "2026-12-03T18:51:00Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تحالف دعم الشرعية",
+     "why_ar": "يعتمد التسمية الرسمية للتحالف.",
+     "why_en": "Adopts the coalition's own name for itself."
+    }
+   ],
+   "framing_ar": "ينقل العنوان بيان التحالف عن اعتراض المسيرة.",
+   "framing_en": "The headline relays the coalition's statement on intercepting the drone."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5348740",
+   "title": "هيئة كبار العلماء السعودية: الحوثيون وجه للإرهاب... ومصيرهم الزوال",
+   "published_at": "2026-12-03T18:02:46Z",
+   "via": "rss",
+   "emotion": 80,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "وجه للإرهاب",
+     "why_ar": "يساوي الحوثيين بالإرهاب.",
+     "why_en": "Equates the Houthis with terrorism."
+    },
+    {
+     "text": "موضع العبرة والعار",
+     "why_ar": "لغة تحقير وإدانة.",
+     "why_en": "Language of disgrace and condemnation."
+    },
+    {
+     "text": "منهجها الضال وعقيدتها الفاسدة",
+     "why_ar": "إدانة دينية عقدية.",
+     "why_en": "Religious condemnation of their beliefs."
+    }
+   ],
+   "framing_ar": "يؤطر الحوثيين كجماعة إرهابية منحرفة دينيا عبر بيان هيئة كبار العلماء.",
+   "framing_en": "Frames the Houthis as a religiously deviant terrorist group through the Senior Scholars' statement."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tNVZjUTlEd1VpM056c1BEYWJJMFBrUjNLaUFxZDYxZkZIMWVJcncyWWxlNjNCMGZ0ZkFSR25wNkVaMHlVamN2bw?oc=5",
+   "title": "القوات المسلحة تعلن تنفيذ 4 عمليات نوعيّة استهدفت مواقع حساسة في العمق السعودي خلفت أضرارًا وخسائر بشرية ومادية",
+   "published_at": "2026-12-03T16:49:39Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "عمليات نوعيّة",
+     "why_ar": "يمجد الهجمات بوصفها نوعية.",
+     "why_en": "Glorifies the attacks as high-quality operations."
+    },
+    {
+     "text": "القوات المسلحة",
+     "why_ar": "يقدم قوات الحوثيين كجيش وطني.",
+     "why_en": "Presents Houthi forces as the national army."
+    }
+   ],
+   "framing_ar": "يقدم الهجمات كعمليات ناجحة للقوات المسلحة اليمنية أوقعت خسائر.",
+   "framing_en": "Presents the attacks as successful operations by Yemen's armed forces that inflicted losses."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xMDd2TWplWlMxZ0M5Wk5acHRvR3BlWlplZmdXTEVUdmF1SWpzS0NydWpYS1BGSHNaR3BpbDNoMTkzMXEtalBBRA?oc=5",
+   "title": "العمليات اليمنية تربك العدو السعودي وتكشف إخفاق دفاعاته وتصدع تحشيداته",
+   "published_at": "2026-12-03T02:02:10Z",
+   "via": "google_news",
+   "emotion": 70,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "العدو السعودي",
+     "why_ar": "يصف السعودية بالعدو.",
+     "why_en": "Calls Saudi Arabia the enemy."
+    },
+    {
+     "text": "تكشف إخفاق دفاعاته",
+     "why_ar": "تقييم يستخف بالطرف الآخر.",
+     "why_en": "Belittles the other side's defences."
+    }
+   ],
+   "framing_ar": "يصور الهجمات كضربة أربكت السعودية وكشفت ضعف دفاعاتها.",
+   "framing_en": "Portrays the attacks as having rattled Saudi Arabia and exposed its weak defences."
+  },
+  {
+   "outlet_id": "rt-arabic",
+   "url": "https://rtarabic.com/middle_east/1860102-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D8%B9%D9%84%D9%86%D9%88%D9%86-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-4-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%85%D9%82-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D8%AC%D9%8A%D8%B2%D8%A7%D9%86-%D9%88%D8%B9%D8%B3%D9%8A%D8%B1/",
+   "title": "الحوثيون يعلنون تنفيذ 4 عمليات عسكرية في العمق السعودي بينها مواقع في الرياض وجيزان وعسير",
+   "published_at": "2026-12-03T16:19:32Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "العدوان السعودي على اليمن",
+     "why_ar": "وصف منقول عن المتحدث الحوثي.",
+     "why_en": "Label quoted from the Houthi spokesman."
+    },
+    {
+     "text": "الحصار بالحصار والتصعيد بالتصعيد",
+     "why_ar": "شعار تصعيدي منقول.",
+     "why_en": "Quoted escalatory slogan."
+    }
+   ],
+   "framing_ar": "يعرض بيان الحوثيين بالتفصيل ويضعه في سياق مبادرة سلام حوثية لم ترد عليها الرياض.",
+   "framing_en": "Relays the Houthi statement in detail, set against a Houthi peace offer Riyadh has not answered."
+  },
+  {
+   "outlet_id": "anadolu-agency-arabic",
+   "url": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%88%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A-%D9%8A%D8%AF%D9%8A%D9%86%D8%A7%D9%86-%D9%87%D8%AC%D9%88%D9%85%D8%A7-%D8%AD%D9%88%D8%AB%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/4146728",
+   "title": "الأردن ومجلس التعاون الخليجي يدينان هجوما حوثيا على الرياض",
+   "published_at": "2026-12-03T12:20:22Z",
+   "via": "rss",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "ميليشيا الحوثي الإرهابية",
+     "why_ar": "وصف منقول عن الخارجية الأردنية.",
+     "why_en": "Label quoted from Jordan's foreign ministry."
+    },
+    {
+     "text": "انتهاكا صارخا لسيادة السعودية",
+     "why_ar": "لغة إدانة منقولة.",
+     "why_en": "Quoted condemnation."
+    }
+   ],
+   "framing_ar": "يركز على الإدانات الإقليمية والتضامن مع السعودية.",
+   "framing_en": "Focuses on regional condemnation and solidarity with Saudi Arabia."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxPa1dYWEVQUGZ6bVRuVXBBYUZ1U01GYncya0ZuSVZuWWNwYXlnNUJSVzlPYnZ2aDNrN0Q1aFlNdUtkcFA4SXM0QWpKU0YxR0Fpc1VqUVpzTTlzemlPUU9EZ2FOWnR0UE9LaUptVWUzRnBWeGVrTU1VNGxvSnBQVHRNZ1ZTNzVJNWdpcTN4ZmxaS2R3bV81TTBKRFJFblN0YjZEWDFrbTgtNEwzY1ZySDRTcVl4U1ptV1hxQmFsTFdvSzFXeGFMYVlQRHczVDBDWlpSU2hTYWwtNGRHcWVFaTF5LV9Wd3ktLUJ6UnhNT01PWC1CUDQ2aVZsRGJEXzFfU2VPTE9MYTlwOUhGMWlLTVFXaVY5MkdLZDVYamgyNWl0YlBqMFRJRWpmcXRvU3JLMXZodzFZb2I1V2JHWDFPOGpuLU8yRTZIeTItSVMteUdSXzVvS2pKclRPSG1mOVVBeXBCNzVhNnVFRWdYOC1haUlidjRMSW1ZT0xHbFBVc3VzbjB0THk1d2s2V0g0NTFOSjdDdzhCdjF2eVhMQlp3Y0ppTHZmOVZ6RGk3N3lhWW1LMHUwM053SUxSczByWlp2VDhLMm5CUlF5ZFRxdzhwWGZ3Nktjb0ttZFZsOXBmRUg2MGo2QU94Nm01YUNQWVJiZVdvVGxIWkpsNGtBdFlfZW5ZY0dqYmc2R3pBQTdZMTBLc1dvbjNCYnVJSG1aNNIBoARBVV95cUxONnIwTmNIY2pIelpkeDFhbzl5amIxT3FkQnNfMV9UaHl2TDNjdUMzdGNtUTVwcEpMcGtVR253dER3bTBzRkUxbUJUVU14RDdxd0EycWoxRUxXOGVta3Frb0t6elI3OGU4MVMyTFl2V0dxd3RYeUpCTGdfV0RyM0JIa3FUUi10aFE4cDVCRzZmeWdxemI3MlpJUzNmc1ZSU09hRF9hVzZBNVdYR3NCa0JKNTRtR2drSHhvQ25NcVBaT1hUa3NOeXplT1dLT0t6a2dDSVF0c2wzN3V0ZnAta090bk9RWGxaMG5ZU202Q1dCZExVQWxMM3hZY0pudC1iQXR3N2psVUdaTVRBWEpoY2NYRVZVd3BWNk1EWXV3ajllcUdPeFl3T2diYU11R0VDVWVXOXpCLWlVMnJNcnVNdmZkNnZ4LXk2ZC1BNy1sUXRsNGF4N2lhTzBVem1tXzZfTjIxS0NXak16dGJodEdGTkJ6MlMxS3Fia1k3TTY5RjhaQUhqSUtEbks1V1ViTzNNZVM2c01iMkhEYTAzaFV6bjZiZzY1ZGlkdjZqMFRUUFNub2hTVXE2bEtIaWxjVmpkXzlJVUlnLUQ4RndKbmJlcXhGY2M0NjNQNUZITWlnNVgzT3M0anlWV1ZVVDdkT0JLZlNQUnp4MzA0QVRUTFF4eksydTRIN3U4djRVdVpYb3pFenFXUFZSSE04NVpOeG5Qb3Y2?oc=5",
+   "title": "\"التعاون الخليجي\" يدين الاعتداء الحوثي على الرياض وإصابة مدنيين",
+   "published_at": "2026-12-03T10:59:00Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الاعتداء الحوثي",
+     "why_ar": "يصف الهجوم بالاعتداء.",
+     "why_en": "Calls the attack an aggression."
+    }
+   ],
+   "framing_ar": "يبرز العنوان إدانة مجلس التعاون وإصابة مدنيين.",
+   "framing_en": "The headline stresses the GCC's condemnation and the civilian injuries."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "أطلق الحوثيون يوم الخميس هجمات باتجاه السعودية شملت العاصمة الرياض.",
+   "text_en": "On Thursday the Houthis launched attacks toward Saudi Arabia, including the capital Riyadh."
+  },
+  {
+   "text_ar": "أصيب أربعة أشخاص، سعوديان ومقيمان مصريان، بشظايا صاروخ كروز اعتُرض فوق برج مكتبي في الرياض.",
+   "text_en": "Four people, two Saudis and two Egyptian residents, were hurt by debris from a cruise missile intercepted over an office tower in Riyadh."
+  },
+  {
+   "text_ar": "قال التحالف بقيادة السعودية إنه اعترض ودمر طائرة مسيرة حوثية باتجاه المنطقة الجنوبية.",
+   "text_en": "The Saudi-led coalition said it intercepted and destroyed a Houthi drone heading for the southern region."
+  },
+  {
+   "text_ar": "أعلن المتحدث العسكري للحوثيين يحيى سريع أربع عمليات استهدفت مواقع في الرياض وجيزان وعسير.",
+   "text_en": "Houthi military spokesman Yahya Saree announced four operations against sites in Riyadh, Jizan and Asir."
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "حققت الهجمات الحوثية إصابات دقيقة وأوقعت عددا كبيرا من القتلى والجرحى في صفوف القوات السعودية.",
+   "claim_en": "The Houthi attacks hit their targets precisely and killed or wounded many Saudi troops.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "egypt",
+    "turkey",
+    "western"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah"
+   ],
+   "disputed_by_outlets": [
+    "al-ahram",
+    "anadolu-agency-arabic",
+    "dw-arabic",
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الهجمات رد على «العدوان السعودي» والحصار المفروض على اليمن.",
+   "claim_en": "The attacks are a response to \"Saudi aggression\" and the blockade on Yemen.",
+   "asserted_by": [
+    "iran-allies",
+    "russia"
+   ],
+   "disputed_by": [
+    "saudi-arabia",
+    "turkey"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "rt-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-arabiya",
+    "anadolu-agency-arabic",
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "قُتل أربعة عسكريين سوريين في السعودية جراء هجوم حوثي على قاعدة عسكرية.",
+   "claim_en": "Four Syrian military personnel in Saudi Arabia were killed in a Houthi attack on a base.",
+   "asserted_by": [
+    "russia"
+   ],
+   "disputed_by": [
+    "western"
+   ],
+   "asserted_by_outlets": [
+    "rt-arabic"
+   ],
+   "disputed_by_outlets": [
+    "dw-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الحوثيون",
+   "concept_en": "The Houthis",
+   "terms": [
+    {
+     "term": "الحوثيون",
+     "camps": [
+      "egypt",
+      "russia",
+      "western"
+     ],
+     "outlets": [
+      "al-ahram",
+      "dw-arabic",
+      "france-24-arabic",
+      "rt-arabic"
+     ]
+    },
+    {
+     "term": "ميليشيا الحوثي الإرهابية",
+     "camps": [
+      "saudi-arabia",
+      "turkey"
+     ],
+     "outlets": [
+      "anadolu-agency-arabic",
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "القوات المسلحة",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الهجمات",
+   "concept_en": "The attacks",
+   "terms": [
+    {
+     "term": "عمليات نوعيّة",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "عمليات عسكرية",
+     "camps": [
+      "russia",
+      "western"
+     ],
+     "outlets": [
+      "dw-arabic",
+      "rt-arabic"
+     ]
+    },
+    {
+     "term": "هجوم",
+     "camps": [
+      "turkey",
+      "western"
+     ],
+     "outlets": [
+      "anadolu-agency-arabic",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "الاعتداء الحوثي",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "السعودية بوصفها طرفا",
+   "concept_en": "Saudi Arabia as a party",
+   "terms": [
+    {
+     "term": "العدو السعودي",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "العمق السعودي",
+     "camps": [
+      "iran-allies",
+      "russia",
+      "western"
+     ],
+     "outlets": [
+      "al-masirah",
+      "dw-arabic",
+      "rt-arabic"
+     ]
+    },
+    {
+     "term": "المملكة العربية السعودية",
+     "camps": [
+      "turkey"
+     ],
+     "outlets": [
+      "anadolu-agency-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "التحالف العسكري",
+   "concept_en": "The military coalition",
+   "terms": [
+    {
+     "term": "تحالف دعم الشرعية",
+     "camps": [
+      "egypt",
+      "russia",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-ahram",
+      "asharq-al-awsat",
+      "rt-arabic"
+     ]
+    },
+    {
+     "term": "التحالف بقيادة السعودية",
+     "camps": [
+      "turkey",
+      "western"
+     ],
+     "outlets": [
+      "anadolu-agency-arabic",
+      "dw-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "western",
+   "villain_ar": "الحوثيون بوصفهم مطلقي الصاروخ، بلغة محايدة",
+   "villain_en": "The Houthis as the attackers, in neutral terms",
+   "victim_ar": "المصابون الأربعة في الرياض، وأطفال صعدة وفق المسيرة",
+   "victim_en": "The four injured in Riyadh, and children in Saada per Al-Masirah",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "egypt",
+   "villain_ar": "الحوثيون",
+   "villain_en": "The Houthis",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "التحالف الذي اعترض المسيرة",
+   "hero_en": "The coalition, which intercepted the drone"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "«الميليشيا الحوثية الإرهابية»",
+   "villain_en": "The \"terrorist Houthi militia\"",
+   "victim_ar": "السعودية والمدنيون في الرياض",
+   "victim_en": "Saudi Arabia and civilians in Riyadh",
+   "hero_ar": "العلماء ومجلس التعاون المدينون للهجمات",
+   "hero_en": "Scholars and the GCC who condemned the attacks"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "«العدو السعودي»",
+   "villain_en": "The \"Saudi enemy\"",
+   "victim_ar": "اليمن",
+   "victim_en": "Yemen",
+   "hero_ar": "القوات المسلحة اليمنية التابعة للحوثيين",
+   "hero_en": "The Houthi-led Yemeni armed forces"
+  },
+  {
+   "camp": "russia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "turkey",
+   "villain_ar": "الحوثيون، عبر بيانات الإدانة المنقولة",
+   "villain_en": "The Houthis, via the condemnations it quotes",
+   "victim_ar": "السعودية والمدنيون المصابون",
+   "victim_en": "Saudi Arabia and the injured civilians",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-arabiya",
+   "reason_en": "Backed by Saudi Arabia, a party to this story (Saudi Arabia is the target of the attacks and leads the coalition against the Houthis).",
+   "reason_ar": "مدعومة من السعودية، وهي طرف في هذه القصة (السعودية هدف الهجمات وتقود التحالف ضد الحوثيين)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis carried out the attacks).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون هم منفذو الهجمات)."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "reason_en": "Backed by Saudi Arabia, a party to this story (Saudi Arabia is the target of the attacks and leads the coalition against the Houthis).",
+   "reason_ar": "مدعومة من السعودية، وهي طرف في هذه القصة (السعودية هدف الهجمات وتقود التحالف ضد الحوثيين)."
+  }
+ ]
+}

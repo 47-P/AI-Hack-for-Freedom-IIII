@@ -48,7 +48,7 @@ function StoryView({ s }: { s: StoryDetail }) {
 
       <section className="stack gap12 narrow">
         <div className="row wrap gap6 small muted">
-          {s.tags.map((tag) => (
+          {(lang === 'ar' && s.tags_ar?.length ? s.tags_ar : s.tags).map((tag) => (
             <span key={tag} className="tag">{tag}</span>
           ))}
           <span>

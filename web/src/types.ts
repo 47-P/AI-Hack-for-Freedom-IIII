@@ -61,6 +61,7 @@ export interface StorySummary {
   emotion_avg: number
   emotion_by_camp: Record<string, number>
   tags: string[]
+  tags_ar?: string[]
 }
 
 export interface StoriesFile {

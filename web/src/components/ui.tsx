@@ -117,7 +117,7 @@ export function StoryCard({ story }: { story: StorySummary }) {
   return (
     <article className="card story-card">
       <div className="row wrap gap6">
-        {story.tags.slice(0, 3).map((tag) => (
+        {(lang === 'ar' && story.tags_ar?.length ? story.tags_ar : story.tags).slice(0, 3).map((tag) => (
           <span key={tag} className="tag">{tag}</span>
         ))}
         <BlindspotBadge story={story} />

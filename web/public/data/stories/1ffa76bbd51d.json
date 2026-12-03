@@ -1,0 +1,164 @@
+{
+ "id": "1ffa76bbd51d",
+ "headline_ar": "طهران تستضيف قمة منظمة التعاون الاقتصادي (إيكو) ولقاءات مع قادة المنطقة",
+ "headline_en": "Tehran hosts Economic Cooperation Organization summit and meetings with regional leaders",
+ "summary_ar": "تستضيف طهران قمة منظمة التعاون الاقتصادي (إيكو)، ويلتقي الرئيس الإيراني مسعود بزشكيان قادة زائرين بينهم رئيس وزراء باكستان. وتقدّم وسائل الإعلام الإيرانية القمة دليلاً على فشل عزل إيران ودعوة إلى الوحدة والتعاون مع الجيران، بينما تتناول العربية زيارة رئيس الوزراء الباكستاني وما تحمله.",
+ "summary_en": "Tehran is hosting an Economic Cooperation Organization (ECO) summit, and Iranian President Masoud Pezeshkian is meeting visiting leaders including Pakistan's prime minister. Iranian media present the summit as proof that efforts to isolate Iran have failed and as a call for unity and cooperation with neighbours, while Al Arabiya looks at what the Pakistani premier's visit carries.",
+ "first_seen": "2026-12-02T21:44:11Z",
+ "last_updated": "2026-12-03T15:53:20Z",
+ "article_count": 5,
+ "outlet_count": 3,
+ "coverage": {
+  "iran-allies": 4,
+  "saudi-arabia": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "uae",
+  "egypt",
+  "turkey",
+  "russia",
+  "western",
+  "israel",
+  "local-private-owner",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "saudi-arabia",
+   "iran-allies"
+  ],
+  "note_en": "Covered almost only by Saudi-backed outlets and outlets aligned with Iran and its allies.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
+ },
+ "emotion_avg": 20,
+ "emotion_by_camp": {
+  "iran-allies": 22,
+  "saudi-arabia": 10
+ },
+ "tags": [
+  "Iran",
+  "ECO",
+  "Diplomacy",
+  "Pakistan"
+ ],
+ "tags_ar": [
+  "إيران",
+  "منظمة التعاون الاقتصادي",
+  "دبلوماسية",
+  "باكستان"
+ ],
+ "articles": [
+  {
+   "outlet_id": "irna-arabic",
+   "url": "https://ar.irna.ir/news/86339780/%D9%82%D9%85%D8%A9-%D8%A7%D9%83%D9%88-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%81%D8%B4%D9%84-%D8%AE%D8%B7%D8%A9-%D8%B9%D8%B2%D9%84-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A7-%D9%88%D9%81%D8%B1%D8%B5%D8%A9-%D9%84%D8%AA%D9%85%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D8%AF%D9%84",
+   "title": "قمة اكو، رسالة فشل خطة عزل ايران اقتصاديا وفرصة لتمتين التبادل بالمنطقة",
+   "published_at": "2026-12-03T15:53:20Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "فشل خطة عزل ايران",
+     "why_ar": "يقدّم القمة انتصاراً على خصوم إيران.",
+     "why_en": "Presents the summit as a win over Iran's adversaries."
+    }
+   ],
+   "framing_ar": "يقدّم القمة رسالة سياسية على فشل عزل إيران وفرصة لتعزيز التبادل الإقليمي.",
+   "framing_en": "Frames the summit as a political message that isolating Iran has failed and a chance to boost regional trade."
+  },
+  {
+   "outlet_id": "irna-arabic",
+   "url": "https://ar.irna.ir/news/86339766/%D8%A8%D8%B2%D8%B4%D9%83%D9%8A%D8%A7%D9%86-%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D8%AA%D9%85%D9%87%D8%AF-%D9%84%D8%B9%D8%B2%D8%A9-%D8%B4%D8%B9%D9%88%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%B1%D9%81%D8%A7%D9%87%D9%8A%D8%AA%D9%87%D8%A7",
+   "title": "بزشكيان: وحدة الدول الاسلامية، تمهد لعزة شعوب المنطقة ورفاهيتها",
+   "published_at": "2026-12-03T15:28:12Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل دعوة بزشكيان إلى وحدة الدول الإسلامية بوصفها طريقاً لرفاه شعوب المنطقة.",
+   "framing_en": "Relays Pezeshkian's call for Muslim-country unity as a path to regional prosperity."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxPRU52N3N1d1E2Vmt5dnBUNkFVcld2ZF9kUktBMWllUGNvZXI0WnBULXU2LTIxNzh1UnNxSkZjQVNQZG5zcFd4Wlp5cWkxRHZMNk1OZnFfZmxaV2JLeXRGSlUzRTJvakowMzJoTHFlNVl2QkVUdEg0cXVaOVF1cWpPa0Nma0U0ZkJBOC1XR1BZUlViMVpvQ09FQ05HNmdrM2FCNU5mcldzbGtGWklxX0Zncl8yQUs0bzR1VUJFenBxcy00NjQ2cDJSMVhScDNfQ0NmYkZ6OUhNUnRscGpmUTFaQkxLMlpEQmFfZDNNLTdSeERkSU1sNndBYXBXT2hXam9Hd3B1T2RjcWRHV2czWTFWZWFGWk5CMk1oeVIyejBGMExiU1NacmlsV2JKam9XY09tYTlEV25XeXZfNGF3aTFIVVkxakJadlZ6MDZJYUxaODNmYmcybm1leGkyNG14T1gtSDUzcHBQeDhaM25SZE90Tl8yVVdYc0tEZ1dQZFFNZ3lqOTBpbEpXMjg2dzN5UUgxR3hCbFJ5LXZMN3lXaGRQd0wyX0Z3WnRLSzcwRjBoX3VoOXJHM3A1TURKZW1CQmszMGk3RFQyS0FqQ0tTUlAwX3A3c1RZU2NHRnQtSi1FTlVhZ0dmSHR1SjR3N1JNbFJlX0I2MUF4bnV4MlFLaEd0ZV9NanBqZ3I0cFpkWWVRNU1IVFVaRzlHSnE4M25xeVN1NWVV0gGoBEFVX3lxTE9UMXVheHNNY2s5NC1WWTRRSjFJQ0ZoQ1hKYms3amlpekZ2ZTdNUU5lenpVLWRHQVo3TDZmdUpsaEEtQUZBTE1GWTBsWlZOS1lIOHZqUWNXZm9tZXBKdTRpcEF5dlV5Sm5ocGY3RWNnSjd2ZWV5LXVCS0U5MmJhYW1odmNPRGMtdlRkS2VhOWtqX3FKXzlPWVpaWkFYSGRMY1hQMk9UNFF1b0FNQkR0b09FRjA0Q01pU2xZQjhIcUpaeElvOExuQWdsc2ZCeUtPSDVYYmJTVVRBYzRqVDRaeDhiUjF2TkFSMk9pTTl6T2hSMnFwTUVNRUNwRjlIUVhxSnk2d2VVbnBrTFlSTVFtdVFJSTE4OXIyNkNXR1dscVExZldod2lwaDI0aURaNnYzaldHVHNyLWdxa3hPTUlubWYxQWFpTlRmZWJOMkxtVFJ2el9GT1ZPV2pYcS1fXzBLdTZnX09CSUlwOThYdGFncUhvZ2pReGsyZVhHRG9ueHJKTzhIbUJNaDhGV3IzWmZZUXdOSzNHOE1fWkc5M05qV3pqVUtTTGFUOG15bHdVMVI4cVphMDhVcm14TGhsSnZiWlJXYTlxU180ME0wUkEtd3BoLUdvTDlxSmFTMXI4RFZ4clBUVUNwNUFUT1M5emtsNnNVblRJOVdYYUx3REpMNzJyNnQ4QllZcU9Pd0NaVVcxU1pFNTd3dm50SGVpcmNPNWNMLVlzMHZuRw?oc=5",
+   "title": "رئيس وزراء باكستان يلتقي بزشكيان غداً.. ماذا تحمل زيارته؟",
+   "published_at": "2026-12-03T13:17:00Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يتناول زيارة رئيس الوزراء الباكستاني ولقاءه بزشكيان بصيغة استفهامية محايدة دون ذكر القمة.",
+   "framing_en": "Covers the Pakistani premier's visit and meeting with Pezeshkian in a neutral question, without naming the summit."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxQaW9FRE1SMGc3MHN0SXJ2VTdndWNpam1VQnFYenp0cl9IcV9XNE1qVV9hdVZ4MUxsWGx4emVITjNBQ1dpd05mM183R0hIc1Jybzh6cDFkMlZGaGRqa3VOdGdmOUJWaGV5a1g1RTZnWkpLazRPMG45WmpERDdYRFBZSDE5YW5DT2drNGhvS08zaDd3U1ZwNl83WmtIdGdiRDZjaFJKTlQ4emZ0M19oYTVGYkdFdEx2ejBTaEM5elVzM25OZEVYS0ZJWGU1OWh6cEhjVWI3Z0hwbGhMUXI0M3NQdnd1N0NZX2NaeFVPeUhkbHNuVkMyLXoxUF95SVlDTy0yUC1KS3lYRmNXZl9mM2ozMEFiZldRSjhFSk5icXltWXY1dTZwbTYyaTU5U1gtS0xZZTRuMklRMUlxYy10ZDdUdWk0Ry1wT2JvWS0waFJRclhVNWhac1pQMEI5UVlRdWtBdlYzcGNIQXByOVlEVzlvUElUUXV2dklhWENSUG9kVEM5MloyejVTdFN2cHotdmRUaVl0Y0dIdEpEVkNucFczRTJlekFmUHhYNkZtd00yRWJWUTFqeFRaWTZ1SlFLZ1Bndl9VQ0p5Z0FKdXBCU2xBY2N1TTktZmFXeGtLZVpYQlh1c21rV1BqM3NQWFAxLV9hNE9BZnF3V3U2YjY2V1VGUUtocVhhQkJtVENhMElFYndmb1lRWTQ4NFFEdkM?oc=5",
+   "title": "بزشكيان: سياستنا الإقليمية هي الحوار والتعاون البنّاء لبناء مستقبل مشترك",
+   "published_at": "2026-12-03T04:49:25Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل تأكيد بزشكيان أن سياسة إيران الإقليمية قائمة على الحوار والتعاون.",
+   "framing_en": "Relays Pezeshkian's statement that Iran's regional policy rests on dialogue and cooperation."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNSHBhRmM1QzBUcjNnUnJRNXZDLUhSd2p2WThZSVUxNXZpUkhPSjkzMHNIOUpNUlR5aEJOYmtrOEhKcGR6WW9JTmx1aVRuMWYzMXlmSVpkbmpFVUNtTlYxMFprdWxaa1l0dThWdXl5aUdJcVhkcmxPd2hoQ3ZIOFZRQ3NZV1FHWTRCOFAwQ0p0T1RBNGR1cTMxelBOU0ZCSFh0Y0x0cFIwMW0tNC1IYmU4bDUwZ0J5YUtPaWdUTi1uVE5NYnBydnVwUVlyZHNqZ0pIYXN1OXdzaUVkTWJhT3RHd1pnVU56Mm1rQ1Zab3BMcFM2dFFBYmdERm5uR2VSaVhndzRFZnBPUVZaajhGZGk5WFdfRGJaM1BxMkpMV2VRYm1meW5pTEhtRVB5M3BvQTYxOGdSNjhQZlU0RzY4WDRlcXpnRThjZmFCTjF0TXZVWDVOLVcyQWQxQmdnbnZqdUtObW1oVkxYX1pKdktBbVNmMWZiUWFOSXhZYUp6TjdPNjZxdnA0Q1JJQUpIY3VMelNnNjBiT2xpdkUtNGhYT285WFZNWktBZ3FzMkVkMXhoaFg0UU51M2lTeC1yYS1YWjVkRlVyWGt6Ylo1QQ?oc=5",
+   "title": "عراقجي: جيراننا يمثلون الأولوية القصوى لتطوير العلاقات",
+   "published_at": "2026-12-02T21:44:11Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل قول عراقجي إن الجيران أولوية قصوى في علاقات إيران.",
+   "framing_en": "Relays Araghchi's statement that neighbours are Iran's top priority."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "يلتقي الرئيس الإيراني مسعود بزشكيان قادة من دول المنطقة.",
+   "text_en": "Iranian President Masoud Pezeshkian is meeting leaders from regional countries."
+  },
+  {
+   "text_ar": "رئيس وزراء باكستان من بين المسؤولين الذين يلتقون بزشكيان، ولم تعترض أي وسيلة على ذلك.",
+   "text_en": "Pakistan's prime minister is among those meeting Pezeshkian; no outlet disputes this."
+  }
+ ],
+ "disputed_claims": [],
+ "word_choices": [],
+ "blame_map": [
+  {
+   "camp": "iran-allies",
+   "villain_ar": "من سعوا إلى عزل إيران اقتصادياً",
+   "villain_en": "Those who sought to isolate Iran economically",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "إيران ودبلوماسيتها الإقليمية",
+   "hero_en": "Iran and its regional diplomacy"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is the summit's host).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران هي الدولة المضيفة للقمة)."
+  },
+  {
+   "outlet_id": "irna-arabic",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is the summit's host).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران هي الدولة المضيفة للقمة)."
+  }
+ ]
+}

@@ -1,53 +1,30 @@
 import { useEffect, useState } from 'react'
 import type { OutletsFile, StoriesFile, StoryDetail } from './types'
-import mockOutlets from './mock/outlets.json'
-import { mockStories, mockStory } from './mock/stories'
-
 const BASE = `${import.meta.env.BASE_URL}data/`
 const cache = new Map<string, Promise<unknown>>()
 
-// Set once any page falls back to the sample data, so the app can say so.
-let usingMock = false
-const mockListeners = new Set<() => void>()
-function markMock() {
-  if (usingMock) return
-  usingMock = true
-  mockListeners.forEach((f) => f())
-}
-export function useUsingMock(): boolean {
-  const [v, setV] = useState(usingMock)
-  useEffect(() => {
-    const f = () => setV(true)
-    mockListeners.add(f)
-    if (usingMock) setV(true)
-    return () => void mockListeners.delete(f)
-  }, [])
-  return v
-}
-
-async function getJson<T>(path: string, fallback: () => T | null): Promise<T | null> {
+// Returns null when a file is missing or unreadable; pages show their error state.
+// There is deliberately no sample-data fallback, so the site never shows invented stories.
+async function getJson<T>(path: string): Promise<T | null> {
   try {
     const res = await fetch(BASE + path, { cache: 'no-cache' })
-    if (!res.ok) throw new Error(String(res.status))
+    if (!res.ok) return null
     const type = res.headers.get('content-type') || ''
-    if (type.includes('text/html')) throw new Error('not json')
+    if (type.includes('text/html')) return null
     return (await res.json()) as T
   } catch {
-    const fb = fallback()
-    if (fb) markMock()
-    return fb
+    return null
   }
 }
 
-function load<T>(path: string, fallback: () => T | null): Promise<T | null> {
-  if (!cache.has(path)) cache.set(path, getJson<T>(path, fallback))
+function load<T>(path: string): Promise<T | null> {
+  if (!cache.has(path)) cache.set(path, getJson<T>(path))
   return cache.get(path) as Promise<T | null>
 }
 
-export const loadOutlets = () => load<OutletsFile>('outlets.json', () => mockOutlets as OutletsFile)
-export const loadStories = () => load<StoriesFile>('stories.json', () => mockStories)
-export const loadStory = (id: string) =>
-  load<StoryDetail>(`stories/${encodeURIComponent(id)}.json`, () => mockStory(id))
+export const loadOutlets = () => load<OutletsFile>('outlets.json')
+export const loadStories = () => load<StoriesFile>('stories.json')
+export const loadStory = (id: string) => load<StoryDetail>(`stories/${encodeURIComponent(id)}.json`)
 
 export type Loadable<T> = { status: 'loading' } | { status: 'error' } | { status: 'ready'; data: T }
 

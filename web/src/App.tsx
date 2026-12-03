@@ -1,6 +1,6 @@
 import { Header } from './components/Header'
 import { Status } from './components/ui'
-import { loadOutlets, useLoad, useUsingMock } from './data'
+import { loadOutlets, useLoad } from './data'
 import { I18nProvider, useI18n } from './i18n'
 import { MetaProvider } from './meta'
 import { useRoute } from './router'
@@ -14,7 +14,6 @@ function Shell() {
   const route = useRoute()
   const { t } = useI18n()
   const outlets = useLoad(loadOutlets, 'outlets')
-  const usingMock = useUsingMock()
   let page
   if (outlets.status !== 'ready') page = <Status kind={outlets.status} />
   else
@@ -35,7 +34,6 @@ function Shell() {
         {t('skip')}
       </a>
       <Header route={route} />
-      {usingMock && <div className="sample-banner" role="note">{t('sample')}</div>}
       <main id="main" tabIndex={-1} className="wrap main">
         {page}
       </main>

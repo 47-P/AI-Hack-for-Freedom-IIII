@@ -99,6 +99,8 @@ CAMP_OUTLETS_PHRASE = {
     "local-private-owner": ("privately owned local outlets", "وسائل الإعلام المحلية الخاصة"),
     "independent": ("independent outlets", "وسائل الإعلام المستقلة"),
 }
+# "western" is left out on purpose: it groups several governments, so a story
+# involving France says nothing about a conflict of interest at the BBC or DW.
 CAMP_BACKER_PHRASE = {
     "qatar": ("Qatar", "قطر"),
     "saudi-arabia": ("Saudi Arabia", "السعودية"),
@@ -108,8 +110,24 @@ CAMP_BACKER_PHRASE = {
     "turkey": ("the Turkish state", "الدولة التركية"),
     "russia": ("the Russian state", "الدولة الروسية"),
     "china": ("the Chinese state", "الدولة الصينية"),
-    "western": ("a Western government", "حكومة غربية"),
     "israel": ("the Israeli state", "الدولة الإسرائيلية"),
     "local-government": ("a local government", "حكومة محلية"),
     "local-party-faction": ("a local party or faction", "حزب أو فصيل محلي"),
+}
+
+# Arabic for common topic tags, used when an analysis has no Arabic tags of its own.
+TAG_AR = {
+    "China": "الصين", "Coalition politics": "تحالفات سياسية", "Debt": "الديون", "Diplomacy": "دبلوماسية",
+    "Drones": "مسيّرات", "ECO": "منظمة التعاون الاقتصادي", "Elections": "انتخابات", "Energy": "الطاقة",
+    "Export controls": "قيود التصدير", "Federalism": "الفيدرالية", "France": "فرنسا", "Gaza": "غزة",
+    "Hezbollah": "حزب الله", "Houthis": "الحوثيون", "Humanitarian aid": "المساعدات الإنسانية",
+    "Iran": "إيران", "Iraq": "العراق", "Israel": "إسرائيل", "Judiciary": "القضاء", "Justice": "العدالة",
+    "Kurdistan": "كردستان", "Lebanon": "لبنان", "Military": "الشؤون العسكرية", "Missile attacks": "هجمات صاروخية",
+    "Naval blockade": "حصار بحري", "Netanyahu": "نتنياهو", "Oil": "النفط", "Pakistan": "باكستان",
+    "Palestine": "فلسطين", "Protests": "احتجاجات", "Russia": "روسيا", "Saudi Arabia": "السعودية",
+    "Shipping": "الملاحة", "Strait of Hormuz": "مضيق هرمز", "Syria": "سوريا", "Technology": "التكنولوجيا",
+    "UK": "بريطانيا", "Ukraine": "أوكرانيا", "Ukraine war": "حرب أوكرانيا", "United States": "الولايات المتحدة",
+    "Weather": "الطقس", "Yemen": "اليمن", "Egypt": "مصر", "Qatar": "قطر", "UAE": "الإمارات", "Turkey": "تركيا",
+    "Jordan": "الأردن", "Sudan": "السودان", "Libya": "ليبيا", "Economy": "الاقتصاد", "Human rights": "حقوق الإنسان",
+    "Media": "الإعلام", "Refugees": "اللاجئون", "Security": "الأمن", "West Bank": "الضفة الغربية",
 }
