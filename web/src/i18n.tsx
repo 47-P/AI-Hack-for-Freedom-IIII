@@ -193,6 +193,8 @@ interface Ctx {
   tn: (k: PluralKey, n: number) => string
   pick: <T extends Record<string, unknown>>(o: T, base: string) => string
   label: (l: Label | undefined, fallbackId: string) => string
+  /** Joins names with the comma of the current language. */
+  list: (items: string[]) => string
 }
 
 const I18n = createContext<Ctx | null>(null)
@@ -221,7 +223,8 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     return String(own || other || '')
   }
   const label: Ctx['label'] = (l, id) => (l ? (lang === 'ar' ? l.name_ar || l.name_en : l.name_en) : id)
-  return <I18n.Provider value={{ lang, setLang, t, tn, pick, label }}>{children}</I18n.Provider>
+  const list: Ctx['list'] = (items) => items.join(lang === 'ar' ? '، ' : ', ')
+  return <I18n.Provider value={{ lang, setLang, t, tn, pick, label, list }}>{children}</I18n.Provider>
 }
 
 export function useI18n() {

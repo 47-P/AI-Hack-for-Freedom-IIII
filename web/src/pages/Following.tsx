@@ -17,7 +17,7 @@ function Chevron() {
 }
 
 export function Following() {
-  const { t, lang } = useI18n()
+  const { t, lang, list } = useI18n()
   const names = useNames()
   const p = usePrefs()
   const st = useLoad(loadStories, 'stories')
@@ -59,7 +59,7 @@ export function Following() {
           <p className="muted">{t('balanceEmpty')}</p>
         ) : (
           <>
-            <div className="covbar" style={{ height: 12 }} role="img" aria-label={reads.map(([c, n]) => `${names.camp(c)} ${n}`).join('، ')}>
+            <div className="covbar" style={{ height: 12 }} role="img" aria-label={list(reads.map(([c, n]) => `${names.camp(c)} ${n}`))}>
               {reads.map(([c, n]) => <span key={c} style={{ flex: n, background: campColor(c), borderRadius: 6 }} />)}
             </div>
             <ul className="balance-list">

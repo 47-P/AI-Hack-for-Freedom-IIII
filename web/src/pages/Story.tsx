@@ -30,7 +30,7 @@ export function Story({ id }: { id: string }) {
 }
 
 function StoryView({ s }: { s: StoryDetail }) {
-  const { t, tn, pick, lang } = useI18n()
+  const { t, tn, pick, lang, list } = useI18n()
   const names = useNames()
   const meta = useMeta()
   const campOf = (outletId: string) => meta.outlet(outletId)?.camp || 'unknown'
@@ -97,7 +97,7 @@ function StoryView({ s }: { s: StoryDetail }) {
                           <span className="muted">{t('assertedBy')}:</span>
                           {c.asserted_by.map((cid) => <CampChip key={cid} id={cid} />)}
                           {!!c.asserted_by_outlets?.length && (
-                            <span className="muted">({c.asserted_by_outlets.map(names.outlet).join('، ')})</span>
+                            <span className="muted">({list(c.asserted_by_outlets.map(names.outlet))})</span>
                           )}
                         </>
                       )}
@@ -106,7 +106,7 @@ function StoryView({ s }: { s: StoryDetail }) {
                           <span className="muted push">{t('disputedBy')}:</span>
                           {c.disputed_by.map((cid) => <CampChip key={cid} id={cid} dashed />)}
                           {!!c.disputed_by_outlets?.length && (
-                            <span className="muted">({c.disputed_by_outlets.map(names.outlet).join('، ')})</span>
+                            <span className="muted">({list(c.disputed_by_outlets.map(names.outlet))})</span>
                           )}
                         </>
                       )}
@@ -145,7 +145,7 @@ function StoryView({ s }: { s: StoryDetail }) {
                             <div className="row wrap gap6">
                               {term.camps.map((cid) => <CampChip key={cid} id={cid} />)}
                               {term.outlets.length > 0 && (
-                                <span className="small muted">{term.outlets.map(names.outlet).join('، ')}</span>
+                                <span className="small muted">{list(term.outlets.map(names.outlet))}</span>
                               )}
                             </div>
                           </td>
@@ -283,7 +283,7 @@ function ArticleRow({ a }: { a: Article }) {
             <span className="phrases">
               <span className="muted">{t('loadedPhrases')}:</span>{' '}
               {a.loaded_phrases.map((p, i) => (
-                <Loaded key={i} text={lang === 'en' && p.text_en ? p.text_en : p.text} original={lang === 'en' && p.text_en ? p.text : undefined} why={pick(p as unknown as Rec, 'why')} />
+                <Loaded key={i} text={p.text} en={lang === 'en' ? p.text_en || undefined : undefined} why={pick(p as unknown as Rec, 'why')} />
               ))}
             </span>
           )}

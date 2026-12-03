@@ -43,10 +43,10 @@ export function coverageEntries(coverage: Record<string, number>): [string, numb
 }
 
 export function CoverageBar({ coverage, height = 8 }: { coverage: Record<string, number>; height?: number }) {
-  const { t } = useI18n()
+  const { t, list } = useI18n()
   const names = useNames()
   const entries = coverageEntries(coverage)
-  const label = `${t('coverageLabel')}: ${entries.map(([c, n]) => `${names.camp(c)} ${n}`).join('، ')}`
+  const label = `${t('coverageLabel')}: ${list(entries.map(([c, n]) => `${names.camp(c)} ${n}`))}`
   return (
     <div className="covbar" role="img" aria-label={label} style={{ height }}>
       {entries.map(([c, n]) => (
@@ -57,7 +57,7 @@ export function CoverageBar({ coverage, height = 8 }: { coverage: Record<string,
 }
 
 export function CoverageLegend({ coverage, missing }: { coverage: Record<string, number>; missing?: string[] }) {
-  const { t } = useI18n()
+  const { t, list } = useI18n()
   const names = useNames()
   return (
     <div className="legend">
@@ -70,7 +70,7 @@ export function CoverageLegend({ coverage, missing }: { coverage: Record<string,
       {missing && missing.length > 0 && (
         <span className="legend-item muted">
           <span className="dot hollow" aria-hidden="true" />
-          {t('notCovered')}: {missing.map(names.camp).join('، ')}
+          {t('notCovered')}: {list(missing.map(names.camp))}
         </span>
       )}
     </div>
@@ -116,11 +116,11 @@ export function BlindIcon({ size = 16 }: { size?: number }) {
 
 /** Short label for a story's blindspot, built from its camps (the pipeline's longer note shows on the story page). */
 export function useBlindLabel() {
-  const { t } = useI18n()
+  const { t, list } = useI18n()
   const names = useNames()
   return (s: StorySummary) => {
     if (!s.blindspot) return ''
-    const camps = s.blindspot.camps.map(names.camp).join('، ')
+    const camps = list(s.blindspot.camps.map(names.camp))
     return s.blindspot.kind === 'only' ? t('onlyCoveredBy', { c: camps }) : t('notCoveredBy', { c: camps })
   }
 }
@@ -211,19 +211,15 @@ export function Empty({ children }: { children: ReactNode }) {
 }
 
 /** A phrase that explains itself on hover and on tap (for touch screens). */
-export function Loaded({ text, why, original }: { text: string; why: string; original?: string }) {
+export function Loaded({ text, en, why }: { text: string; en?: string; why: string }) {
   const [open, setOpen] = useState(false)
   return (
     <span className="loaded-wrap">
       <button type="button" className="loaded" title={why} aria-expanded={open} onClick={() => setOpen(!open)}>
-        <bdi>{text}</bdi>
+        <bdi lang="ar" dir="rtl">«{text}»</bdi>
+        {en && <span> ({en})</span>}
       </button>
-      {open && (why || original) && (
-        <span className="loaded-why">
-          {original && <bdi lang="ar" dir="rtl" className="strong">«{original}» </bdi>}
-          {why}
-        </span>
-      )}
+      {open && why && <span className="loaded-why">{why}</span>}
     </span>
   )
 }
