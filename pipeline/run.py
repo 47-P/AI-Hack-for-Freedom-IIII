@@ -151,6 +151,16 @@ def fact_out(f) -> dict:
     return {"text_ar": text_ar, "text_en": text_en, "highlights_ar": hl_ar, "highlights_en": hl_en}
 
 
+def story_image(arts, coverage, camp_of) -> dict | None:
+    """The story's photo, credited to its outlet: from the most-covered camp if it has one, else any article."""
+    ranked = sorted((a for a in arts if a.get("image")),
+                    key=lambda a: (-coverage[camp_of(a["outlet_id"])], a["published_at"]))
+    if not ranked:
+        return None
+    a = ranked[0]
+    return {"url": a["image"], "outlet_id": a["outlet_id"], "article_url": a["url"]}
+
+
 def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
     arts = sel["articles"]
     valid = {a["outlet_id"] for a in arts}
@@ -169,6 +179,7 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
         articles_out.append({
             "outlet_id": a["outlet_id"], "url": a["url"], "title": a["title"],
             "title_en": x.title_en if x else "",
+            "image": a.get("image", ""),
             "published_at": a["published_at"], "via": a["via"],
             "emotion": emotion if emotion is not None else 0,
             "emotion_label": x.emotion_label if x else "calm",
@@ -206,6 +217,7 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
         "tags": res.tags[:4],
         "tags_ar": (res.tags_ar if len(res.tags_ar) == len(res.tags)
                     else [config.TAG_AR.get(t, t) for t in res.tags])[:4],
+        "image": story_image(arts, coverage, camp_of),
         "articles": articles_out,
         "agreed_facts": [fact_out(f) for f in res.agreed_facts],
         "disputed_claims": [{
@@ -226,7 +238,7 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
 
 SUMMARY_KEYS = ["id", "headline_ar", "headline_en", "summary_ar", "summary_en", "first_seen",
                 "last_updated", "article_count", "outlet_count", "coverage", "missing_camps",
-                "blindspot", "emotion_avg", "emotion_by_camp", "tags", "tags_ar"]
+                "blindspot", "emotion_avg", "emotion_by_camp", "tags", "tags_ar", "image"]
 
 
 def write_outputs(stories, outlets, report):
