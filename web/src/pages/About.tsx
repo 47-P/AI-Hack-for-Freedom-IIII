@@ -13,7 +13,7 @@ const TEXT = {
     controlsH: 'أنواع السيطرة',
     howH: 'كيف نصنع كل قصة',
     how: [
-      'نجمع عناوين آخر 48 ساعة من مواقع 20 منفذاً إخبارياً.',
+      'نجمع عناوين آخر 48 ساعة من 20 منفذاً إخبارياً، من خلاصاتها الإخبارية مباشرة، أو عبر بحث أخبار Google في الموقع حين يحجب القراءة الآلية.',
       'نجمع المقالات التي تتحدث عن الحدث نفسه في قصة واحدة.',
       'يقرأ نموذج ذكاء اصطناعي (Claude من Anthropic) كل مقال ليستخرج الوقائع والادعاءات والمصطلحات ودرجة النبرة العاطفية.',
       'نعرض أولاً ما يتفق عليه الجميع، ثم أين تختلف الروايات، ثم كل مقال بجانب الجهة التي تملك منفذه.',
@@ -33,7 +33,7 @@ const TEXT = {
     controlsH: 'Control types',
     howH: 'How each story is made',
     how: [
-      'We collect the last 48 hours of headlines from the websites of 20 news outlets.',
+      'We collect the last 48 hours of headlines from 20 news outlets, from their own news feeds or, where a site blocks automated readers, through a Google News search of that site.',
       'Articles about the same event are grouped into one story.',
       'An AI model (Claude, by Anthropic) reads each article to pull out facts, claims, word choices and an emotional-tone score.',
       'We show what everyone agrees on first, then where the accounts differ, then every article next to who owns its outlet.',
