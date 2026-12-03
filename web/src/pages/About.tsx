@@ -21,7 +21,7 @@ const TEXT = {
     limitsH: 'حدود هذه الأداة',
     limits: 'التحليل الآلي قد يخطئ، فاقرأ المقالات الأصلية قبل الحكم. النبرة العاطفية تقيس اللغة لا الصدق. غياب منفذ عن قصة قد يعني أن موقعه لم يكن متاحاً لنا، لا أنه تجاهلها. نعرض العناوين والروابط فقط، والمقالات الكاملة على مواقعها الأصلية.',
     fundH: 'من يموّل «خلف الخبر»',
-    fund: 'لا يموّل «خلف الخبر» أحد حتى الآن. بُني خلال هاكاثون «AI Hack for Freedom»، ولا يتلقى أموالاً من أي حكومة أو حزب أو شركة. إن تغيّر ذلك فسنذكر الممولين هنا. لا يجمع الموقع بيانات القرّاء ولا يتتبع ما تقرأ، ويُحفظ اختيار اللغة على جهازك فقط.',
+    fund: 'لا يموّل «خلف الخبر» أحد حتى الآن. بُني خلال هاكاثون «AI Hack for Freedom»، ولا يتلقى أموالاً من أي حكومة أو حزب أو شركة. إن تغيّر ذلك فسنذكر الممولين هنا. لا يجمع الموقع بيانات القرّاء ولا يتتبع ما تقرأ، ويُحفظ اختيار اللغة على جهازك فقط. تُحمَّل صور القصص مباشرة من المنفذ الذي نشرها، مع ذكر مصدر كل صورة، لذا يرى خادم ذلك المنفذ أن متصفحك طلب الصورة.',
   },
   en: {
     title: 'How we work',
@@ -41,7 +41,7 @@ const TEXT = {
     limitsH: 'Limits of this tool',
     limits: 'Automated analysis can be wrong, so read the original articles before you judge. The emotion score measures language, not truth. An outlet missing from a story may mean we could not reach its site, not that it ignored the story. We show headlines and links only; full articles stay on their own sites.',
     fundH: 'Who funds Behind the News',
-    fund: 'Behind the News has no funders yet. It was built at the AI Hack for Freedom hackathon and takes no money from any government, party or company. If that changes, the funders will be listed here. The site collects no reader data and does not track what you read; your language choice is stored only on your device.',
+    fund: 'Behind the News has no funders yet. It was built at the AI Hack for Freedom hackathon and takes no money from any government, party or company. If that changes, the funders will be listed here. The site collects no reader data and does not track what you read; your language choice is stored only on your device. Story photos load directly from the outlet that published them and are credited on each photo, so the outlet can see that your browser asked for the picture.',
   },
 }
 

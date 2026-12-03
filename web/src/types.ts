@@ -45,6 +45,13 @@ export interface Blindspot {
   note_en: string
 }
 
+/** A photo from one of the story's articles, shown with a credit to its outlet. */
+export interface StoryImage {
+  url: string
+  outlet_id: string
+  article_url: string
+}
+
 export interface StorySummary {
   id: string
   headline_ar: string
@@ -62,6 +69,7 @@ export interface StorySummary {
   emotion_by_camp: Record<string, number>
   tags: string[]
   tags_ar?: string[]
+  image?: StoryImage | null
 }
 
 export interface StoriesFile {
@@ -86,6 +94,8 @@ export interface Article {
   title: string
   /** English translation of the headline, when the pipeline provides it. */
   title_en?: string
+  /** Lead image URL from the outlet (optional). */
+  image?: string
   published_at: string
   emotion: number
   emotion_label: EmotionLabel

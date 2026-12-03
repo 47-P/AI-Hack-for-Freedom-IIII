@@ -1,6 +1,7 @@
-import type { CSSProperties, ReactNode } from 'react'
+import { useState, type CSSProperties, type ReactNode } from 'react'
 import { campColor } from '../camps'
 import { useI18n } from '../i18n'
+import { useNames } from '../meta'
 import type { StorySummary } from '../types'
 import { coverageEntries, storyTags } from './ui'
 
@@ -47,15 +48,33 @@ export function StoryArt({
   children?: ReactNode
 }) {
   const { lang } = useI18n()
+  const [broken, setBroken] = useState(false)
   const tag = storyTags(story, lang)[0]?.label
   const style: CSSProperties = { backgroundImage: coverageGradient(story.id, story.coverage) }
+  const photo = story.image?.url && !broken ? story.image : null
   return (
-    <div className={`art ${className}`} aria-hidden={children ? undefined : true}>
-      <div className={`art-light${animate ? ' drift' : ''}`} style={style} />
-      <div className="art-grain" />
-      <CoverageRing seed={story.id} coverage={story.coverage} />
-      {watermark && tag && <span className="art-mark">{tag}</span>}
+    <div className={`art ${className}${photo ? ' has-photo' : ''}`}>
+      {photo ? (
+        <img
+          className={`art-photo${animate ? ' zoom' : ''}`}
+          src={photo.url}
+          alt=""
+          loading="lazy"
+          decoding="async"
+          referrerPolicy="no-referrer"
+          onError={() => setBroken(true)}
+        />
+      ) : (
+        <>
+          <div className={`art-light${animate ? ' drift' : ''}`} style={style} />
+          <div className="art-grain" />
+          <CoverageRing seed={story.id} coverage={story.coverage} />
+          {watermark && tag && <span className="art-mark" aria-hidden="true">{tag}</span>}
+        </>
+      )}
+      {photo && <div className="photo-shade" />}
       {children}
+      {photo && <PhotoCredit outlet={photo.outlet_id} url={photo.article_url} />}
     </div>
   )
 }
@@ -97,5 +116,21 @@ function CoverageRing({ seed, coverage }: { seed: string; coverage: Record<strin
       </g>
       <circle cx={cx} cy={cy} r="2" fill="rgba(255,255,255,0.6)" />
     </svg>
+  )
+}
+
+/** Every photo names and links the outlet it came from. */
+export function PhotoCredit({ outlet, url }: { outlet: string; url: string }) {
+  const { t } = useI18n()
+  const names = useNames()
+  const text = t('photoBy', { o: names.outlet(outlet) })
+  return (
+    <a className="credit" href={url} target="_blank" rel="noopener noreferrer" title={text}>
+      <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round">
+        <path d="M4 8h3l2-3h6l2 3h3v11H4z" />
+        <circle cx="12" cy="13" r="3.5" />
+      </svg>
+      <span>{text}</span>
+    </a>
   )
 }

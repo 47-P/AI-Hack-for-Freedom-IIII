@@ -1,10 +1,10 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { loadStory, useLoad } from '../data'
 import { timeAgo, useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
 import { href } from '../router'
 import { campColor } from '../camps'
-import { StoryArt } from '../components/art'
+import { PhotoCredit, StoryArt } from '../components/art'
 import { ReportTimeline } from '../components/charts'
 import { ClaimCard, CoveragePie, EmotionByCamp, Highlighted } from '../components/storyParts'
 import { prefs } from '../store'
@@ -240,7 +240,8 @@ function ArticleRow({ a }: { a: Article }) {
   const framing = pick(a as unknown as Rec, 'framing')
   const showEn = lang === 'en' && !!a.title_en
   return (
-    <article className="inner stack gap8">
+    <article className="inner stack gap8 article-row">
+      {a.image && <ArticlePhoto src={a.image} url={a.url} outlet={a.outlet_id} />}
       <div className="row wrap gap8 center small muted">
         <a href={href.outlet(a.outlet_id)} className="strong">{names.outlet(a.outlet_id)}</a>
         {o && <span className="pill">{names.control(o.control)}</span>}
@@ -270,5 +271,16 @@ function ArticleRow({ a }: { a: Article }) {
         </p>
       )}
     </article>
+  )
+}
+
+function ArticlePhoto({ src, url, outlet }: { src: string; url: string; outlet: string }) {
+  const [broken, setBroken] = useState(false)
+  if (broken) return null
+  return (
+    <figure className="article-photo">
+      <img src={src} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setBroken(true)} />
+      <PhotoCredit outlet={outlet} url={url} />
+    </figure>
   )
 }

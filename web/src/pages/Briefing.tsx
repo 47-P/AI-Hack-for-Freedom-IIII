@@ -58,8 +58,8 @@ function FrontPage({ stories, hours }: { stories: StorySummary[]; hours: number 
   const { t, lang } = useI18n()
   const top = [...stories].sort(byCoverage)
   const lead = top[0]
-  const rows = top.slice(1, 6)
-  const blinds = stories.filter((s) => s.blindspot).sort(byCoverage).slice(0, 2)
+  const rows = top.slice(1, 7)
+  const blinds = stories.filter((s) => s.blindspot).sort(byCoverage).slice(0, 3)
   const topics = topicsOf(stories, lang).filter((x) => x.count >= 2).slice(0, 2)
   if (!lead) return <Empty>{t('noStories')}</Empty>
   return (
@@ -72,26 +72,38 @@ function FrontPage({ stories, hours }: { stories: StorySummary[]; hours: number 
         <StatsRibbon stories={stories} />
       </section>
 
-      <div className="front">
-        <aside className="front-recap">
-          <Recap stories={top} />
-        </aside>
-        <section className="front-lead" aria-label={t('topStory')}>
-          <LeadStory s={lead} />
-          <div className="rows">
-            {rows.map((s) => <StoryRow key={s.id} s={s} />)}
+      <div className="top-row">
+        <LeadStory s={lead} />
+        <Recap stories={top} />
+      </div>
+
+      <section className="stack gap16" aria-labelledby="top-h">
+        <header>
+          <h2 id="top-h" className="display-2">{t('topStories')}</h2>
+          <p className="muted">{t('topStoriesSub')}</p>
+        </header>
+        <div className="card-grid">
+          {rows.map((s) => <StoryTile key={s.id} s={s} />)}
+        </div>
+      </section>
+
+      {blinds.length > 0 && (
+        <section className="stack gap16 blind-sec" aria-labelledby="fb-h">
+          <header className="row between center wrap gap12">
+            <div className="stack gap4">
+              <div className="blind-head">
+                <BlindIcon size={26} />
+                <h2 id="fb-h">{t('blindTitle')}</h2>
+              </div>
+              <p className="muted">{t('blindShort')}</p>
+            </div>
+            <a href={href.blindspots} className="ghost-btn">{t('seeAll')}</a>
+          </header>
+          <div className="card-grid">
+            {blinds.map((s) => <BlindCard key={s.id} s={s} />)}
           </div>
         </section>
-        <aside className="front-blind" aria-labelledby="fb-h">
-          <div className="blind-head">
-            <BlindIcon size={26} />
-            <h2 id="fb-h">{t('blindTitle')}</h2>
-          </div>
-          <p className="small muted">{t('blindShort')}</p>
-          {blinds.map((s) => <BlindCard key={s.id} s={s} />)}
-          <a href={href.blindspots} className="ghost-btn center-btn">{t('seeAll')}</a>
-        </aside>
-      </div>
+      )}
 
       <section className="stack gap16" aria-labelledby="data-h">
         <header>
@@ -215,22 +227,6 @@ function LeadStory({ s }: { s: StorySummary }) {
   )
 }
 
-function StoryRow({ s }: { s: StorySummary }) {
-  const { pick, lang } = useI18n()
-  return (
-    <article className="row-story">
-      <div className="grow stack gap6">
-        <p className="eyebrow">{storyTags(s, lang).slice(0, 2).map((x) => x.label).join(' · ')}</p>
-        <h3 className="row-h">
-          <a href={href.story(s.id)} className="stretched">{pick(s as unknown as Rec, 'headline')}</a>
-        </h3>
-        <TopShare s={s} />
-      </div>
-      <StoryArt story={s} className="thumb" watermark={false} />
-    </article>
-  )
-}
-
 function BlindCard({ s }: { s: StorySummary }) {
   const { t, tn, pick } = useI18n()
   const label = useBlindLabel()
@@ -253,11 +249,12 @@ function BlindCard({ s }: { s: StorySummary }) {
 }
 
 function StoryTile({ s }: { s: StorySummary }) {
-  const { pick } = useI18n()
+  const { pick, lang } = useI18n()
   return (
     <article className="tile">
       <StoryArt story={s} className="tile-art" />
       <div className="stack gap8 tile-body">
+        <p className="eyebrow">{storyTags(s, lang).slice(0, 2).map((x) => x.label).join(' · ')}</p>
         <h3 className="row-h">
           <a href={href.story(s.id)} className="stretched">{pick(s as unknown as Rec, 'headline')}</a>
         </h3>
