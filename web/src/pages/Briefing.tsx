@@ -63,7 +63,7 @@ function FrontPage({ stories, hours }: { stories: StorySummary[]; hours: number 
   const topics = topicsOf(stories, lang).filter((x) => x.count >= 2).slice(0, 2)
   if (!lead) return <Empty>{t('noStories')}</Empty>
   return (
-    <div className="stack gap40">
+    <div className="stack gap40 front-page">
       <section className="hero">
         <div className="hero-text">
           <h2 className="hero-h">{t('heroTitle')}</h2>
