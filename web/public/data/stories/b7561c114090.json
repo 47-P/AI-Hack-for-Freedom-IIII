@@ -2,21 +2,21 @@
  "id": "b7561c114090",
  "headline_ar": "بغداد وأربيل تتفقان على تسوية ثلاث من أربع قضايا خلافية",
  "headline_en": "Baghdad and Erbil agree to settle three of four disputed issues",
- "summary_ar": "أُعلن عقب اجتماع للحوار الوطني في بغداد في الأول من ديسمبر 2026 برعاية مجلس القضاء الأعلى التوافق على تسوية ثلاث من أصل أربع قضايا خلافية بين الحكومة الاتحادية وإقليم كردستان، مع بقاء قضية عالقة وتشكيل لجنة لمتابعة التنفيذ. ولم يكشف البيان الرسمي عن القضايا أو جدول التنفيذ، فيما تباينت التغطيات بين قراءة الاتفاق هدنة قابلة للتعثر وبين وصفه تحولا نحو حسم الخلافات.",
- "summary_en": "After a national dialogue meeting in Baghdad on 1 December 2026 under the Supreme Judicial Council, it was announced that the federal government and the Kurdistan Region agreed to settle three of four disputed issues, with one left pending and a committee formed to follow up. The official statement did not name the issues or set a timeline; coverage differed on whether the deal is a fragile truce or a turning point.",
+ "summary_ar": "أُعلن عقب اجتماع للحوار الوطني في بغداد التوافق بين الحكومة الاتحادية وإقليم كردستان على تسوية ثلاث قضايا خلافية من أصل أربع، وتشكيل لجنة لمتابعة التنفيذ. ولم يكشف البيان الرسمي عن طبيعة القضايا، فيما تباينت التغطيات بين من يراه خطوة نحو الحل ومن يراه هدنة قابلة للتعثر.",
+ "summary_en": "After a national dialogue meeting in Baghdad, the federal government and the Kurdistan Region were announced to have agreed on settling three of four disputed issues and forming a follow-up committee. The official statement did not name the issues, and coverage split between seeing it as a step toward resolution and as a fragile truce.",
  "first_seen": "2026-12-02T08:51:28Z",
- "last_updated": "2026-12-03T18:10:49Z",
- "article_count": 5,
- "outlet_count": 4,
+ "last_updated": "2026-12-03T18:25:13Z",
+ "article_count": 8,
+ "outlet_count": 6,
  "coverage": {
+  "iran-allies": 2,
   "qatar": 3,
   "uae": 1,
+  "saudi-arabia": 1,
   "western": 1
  },
  "missing_camps": [
-  "saudi-arabia",
   "egypt",
-  "iran-allies",
   "turkey",
   "russia",
   "israel",
@@ -24,11 +24,13 @@
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 17,
+ "emotion_avg": 22,
  "emotion_by_camp": {
-  "qatar": 13,
-  "uae": 25,
-  "western": 20
+  "iran-allies": 18,
+  "qatar": 20,
+  "uae": 30,
+  "saudi-arabia": 40,
+  "western": 10
  },
  "tags": [
   "Iraq",
@@ -42,120 +44,180 @@
   "النفط",
   "الفدرالية"
  ],
+ "image": {
+  "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796328535.jpg?resize=1920%2C1080&quality=80",
+  "outlet_id": "al-jazeera-arabic",
+  "article_url": "https://www.aljazeera.net/video/scenarios/2026/12/3/%d8%a7%d8%aa%d9%81%d8%a7%d9%82-%d8%a8%d8%ba%d8%af%d8%a7%d8%af-%d9%88%d8%a3%d8%b1%d8%a8%d9%8a%d9%84-%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%aa%d8%af%d8%b1%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a3%d9%85?traffic_source=rss"
+ },
  "articles": [
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOSzM5bmdoWUZ0REdXb3JkeWR0N3UxQkpod3Q5X2I4dDFVYUFJVWhDdVc0LXhzTHIwV19BbFFfU3ZaWVBEMlR4SktXM2xHYmZiOHV2MlAtLXNLRlF1SlVTTTI0UnlPREZjT3FkV2hNWTZIRndFbmRhMmtpZDlRUzZOYnlqLVA3SHhWaGpCcDNOQ1dQaGN3NEhfNmZDSjV0SDZrZVdvcS1yTGtHTkFySjg5SllGdWFkZUdVMlhSb0Fybmp2R1o4ZEU4Qng1NkJycFlTOVJuV0k2VzQ1TDREeXRsRGtUTkliR2JNZ3dhVUQ2MUt1Rzg3ZFF6WkFaenJVTDJEYnB6QzYyMHo3anhJR3ZyWTN6M3N0eU5nci1KTUZ3cE1GZ3F0UUdqVmQtRDFBTmVNMlpMcnRxU3E4RDAwaUZnYnB0M0VPTjZxcGtZX01ibjR6NVRCLUdKRjVrdjROQkx0Ulk4YjZTZG9FelVVWnpuWE1YNVJrajlYNzdRT0VMVXZwY1FmeGQtRU80cHdmcGtVSEduYV91c0VrSTRYaXlxVGFidk5kMlZqT1VXaEV4NC1Senp2VzUzTjdiOEZVekNJVm1BSm8zX2ZwMEJZVlNjUFhfQ2RuZ3pma1h1QWZjQWZITkZtczVZbW51akNoZ0U1NmFKOWhPOUo?oc=5",
+   "title": "العراق: رئيس هيئة الحشد الشعبي فالح الفياض: سلوك رئيس الوزراء والإطار التنسيقي تجاه الإقليم كان باتجاه الحل ولا توجد أي نوايا سيئة",
+   "title_en": "Iraq: PMF chairman Falih al-Fayyadh: the conduct of the PM and the Coordination Framework toward the Region was aimed at a solution, with no ill intentions",
+   "image": "",
+   "published_at": "2026-12-03T18:25:13Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "لا توجد أي نوايا سيئة",
+     "text_en": "there are no ill intentions whatsoever",
+     "why_ar": "ينفي مسبقا اتهامات ضمنية ضد بغداد",
+     "why_en": "Pre-emptively denies implied accusations against Baghdad"
+    }
+   ],
+   "framing_ar": "يقدم موقف قوى الإطار التنسيقي بوصفها ساعية للحل وحسنة النية.",
+   "framing_en": "Presents the Coordination Framework camp as well-intentioned and solution-oriented."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxNeDl3NDhYUEFMS3diMmxheGR6YTJQTm9XWkVXTzJvNllfc2hocF9pY1FZanp3R0NoRjU1TFhDaV8zYlo5Z0tsOWc3Sno3d3N6Z3l1VVNkRGpOekc2SzJLNXBDRldoSzN0Y2czdExmQTFwY3JydzZ0SFJpa1hsMUdTTTByUnFpdEJHQllSWmFCLW9CZ2hGc1B1V09lenZOdWVETHVNcVlHRF8xU000V2ZlRnhteUtuZEJiS3BlZHEtM1c1QXYtWVljT0VyZERUcEFUX25PVk5kT3EzbVhwMlhRdU80TGViUTZIWWNoalh1NWo3bmZMcWlGWWpiREc0MTVQeVQ4SXFXUTQtajdicThJN0xVMG4tXzQwZkdLLTljSDVXWThmQXZPQ2RteDkxOXFkZ3hhQ1UtdFgyZGw0VjJaMERvWXpRWVpCNkpJMkVhUTlNREJWeEdHUVoxcmkwWTNXdmtOZU9zZmJYS1h5aFFIQmlSVmk3d20tUnF3VTZLbVNDWVlZb2tnRjdxNDBGSnYxMk5xUmZqR3RHTkl6SkcwZTBtU1FGdW9JRXlxQWxfT1RmUXF3TlM4UFE4QVM1aFh0cUh3WDYyMjRTN3YyRFF1MXpCaE1PRE9DZS1fd3hwQkI1ejhaampDQXQzamp2aC1qVkctSkp5dUt0UQ?oc=5",
+   "title": "العراق: طالباني: يجب تنفيذ مواد الدستور كافة لحل المشاكل بين المركز والإقليم",
+   "title_en": "Iraq: Talabani: all articles of the constitution must be implemented to resolve problems between the centre and the Region",
+   "image": "",
+   "published_at": "2026-12-03T09:48:06Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يبرز موقفا كرديا يطالب بتطبيق الدستور كاملا.",
+   "framing_en": "Highlights a Kurdish demand for full implementation of the constitution."
+  },
   {
    "outlet_id": "al-jazeera-arabic",
    "url": "https://www.aljazeera.net/politics/2026/12/4/%d8%a7%d8%aa%d9%81%d8%a7%d9%82-%d8%a8%d8%ba%d8%af%d8%a7%d8%af-%d9%88%d8%a3%d8%b1%d8%a8%d9%8a%d9%84-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%b1%d8%ac%d8%ad?traffic_source=rss",
    "title": "اتفاق بغداد وأربيل.. ما الذي يرجّح سيناريو الهدنة المتعثرة؟",
-   "title_en": "Baghdad-Erbil deal: what makes the faltering-truce scenario likely?",
+   "title_en": "The Baghdad-Erbil deal: what makes a faltering truce the likelier scenario?",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/edited-2-1796329910.jpg?resize=1920%2C1080&quality=80",
    "published_at": "2026-12-03T18:10:49Z",
    "via": "rss",
-   "emotion": 15,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "الهدنة المتعثرة",
      "text_en": "the faltering truce",
-     "why_ar": "يصوّر الاتفاق مؤقتا وهشا",
-     "why_en": "Frames the deal as temporary and fragile"
+     "why_ar": "يصف الاتفاق بالهدنة لا بالحل",
+     "why_en": "Labels the deal a truce rather than a settlement"
     }
    ],
-   "framing_ar": "يقدم الاتفاق إعلانا عاما بلا تفاصيل يُرجح أن يتعثر عند التنفيذ.",
-   "framing_en": "Frames the deal as a vague announcement likely to stall in implementation."
+   "framing_ar": "يرى الاتفاق إعلانا عاما يخفي خلافا على الصلاحيات والأموال مرجحا للتعثر.",
+   "framing_en": "Sees the deal as general wording masking disputes over powers and money, likely to falter."
   },
   {
    "outlet_id": "al-jazeera-arabic",
    "url": "https://www.aljazeera.net/video/scenarios/2026/12/3/%d8%a7%d8%aa%d9%81%d8%a7%d9%82-%d8%a8%d8%ba%d8%af%d8%a7%d8%af-%d9%88%d8%a3%d8%b1%d8%a8%d9%8a%d9%84-%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%aa%d8%af%d8%b1%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a3%d9%85?traffic_source=rss",
    "title": "اتفاق بغداد وأربيل.. تسوية تدريجية أم تأجيل للخلاف؟",
-   "title_en": "Baghdad-Erbil deal: gradual settlement or postponing the dispute?",
+   "title_en": "The Baghdad-Erbil deal: gradual settlement or postponing the dispute?",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796328535.jpg?resize=1920%2C1080&quality=80",
    "published_at": "2026-12-03T17:39:47Z",
    "via": "rss",
-   "emotion": 15,
+   "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "إرجاء للأزمة أكثر مما هي مثلا حل للأزمة",
-     "text_en": "a postponement of the crisis more than a solution",
+     "text": "إرجاء للأزمة",
+     "text_en": "postponement of the crisis",
      "why_ar": "اقتباس يشكك في جدوى لجنة المتابعة",
      "why_en": "Quote casting doubt on the follow-up committee"
     }
    ],
-   "framing_ar": "يعرض سيناريوهات متعددة ويرجح اتفاقا مرحليا يخفف التوتر دون حسم.",
-   "framing_en": "Lays out scenarios, favouring an interim deal that eases tension without resolution."
+   "framing_ar": "يعرض الاتفاق كتسوية مرحلية بين حل شامل صعب وانهيار مستبعد.",
+   "framing_en": "Presents the deal as an interim step between an unlikely full solution and avoidable collapse."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1908745-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%AA%D9%81%D8%A7%D9%87%D9%85%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%88%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%84%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81%D8%A7%D8%AA",
    "title": "بغداد وأربيل.. تفاهمات جديدة واختبار لحسم الخلافات",
    "title_en": "Baghdad and Erbil: new understandings and a test for settling disputes",
+   "image": "https://www.skynewsarabia.com/images/v2/2026/11/25/1906893/1200/630/1-1906893.JPG",
    "published_at": "2026-12-03T09:52:22Z",
    "via": "rss",
-   "emotion": 25,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "بسط سلطة الدولة",
-     "text_en": "extending state authority",
-     "why_ar": "يتبنى صياغة بغداد لإجراءاتها",
-     "why_en": "Adopts Baghdad's framing of its measures"
+     "text": "قد تمهد لإنهاء سنوات من الخلافات",
+     "text_en": "may pave the way to ending years of disputes",
+     "why_ar": "تأطير متفائل للاتفاق",
+     "why_en": "Optimistic framing of the deal"
     },
     {
-     "text": "التسويف والمزايدات السياسية ومحاولات \"التسقيط\"",
-     "text_en": "procrastination, political outbidding and 'smear' attempts",
-     "why_ar": "اقتباس يُدين معرقلي المبادرة",
-     "why_en": "Quote condemning those obstructing the initiative"
+     "text": "محاولات التسقيط",
+     "text_en": "attempts at character assassination",
+     "why_ar": "يصم المنتقدين بالتشويه",
+     "why_en": "Casts critics as smear campaigners"
     }
    ],
-   "framing_ar": "يقدم الاتفاق خطوة قد تنهي سنوات الخلاف بدعم أميركي ومبادرة قضائية.",
-   "framing_en": "Presents the deal as a possible end to years of dispute, backed by the US and a judicial initiative."
+   "framing_ar": "يقدم الاتفاق تحولا نحو معالجة جوهر الخلافات بدعم أميركي ومبادرة قضائية.",
+   "framing_en": "Frames the deal as a shift to core issues, backed by US pressure and a judicial initiative."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPMlc1NVdoUnVNTWFPUkFmdUZ1MzhFUTlkQ0w5a3NXRDNnb25KN0N1ZlNwUDdSajhxM1MwNVh0alNnRUFMdU9ZM0MzV2ZlODBFNVp1RnlGZ2l0YmhSM3VRbTdLUHI4MDk2V1RmelZnTXNGM1Fkc2M4RVNFRUtVT0F2WVhZWE5FX1pmZVJnYXc0VDhuX04wdUFRWnRGOFJIY3N1aVN4cER2RWpTZFNXTms0ZmwyWDZPcTVLal94MEZsQktUMzNMQVk3d3ZxX1dacnpoY1RYd1JKd0tNSjRWNkNtbWJGakgzMFpHblpWQWN5eG1rbDZuZV9FcVRMR1A4bGRzSGpna3U5RkpTaHJlb0hQZnFvUFFIZndkQ3hIT0NldnNabWVTZEZGaGItZ09qV1l6ay13a0I2MWZNTlhrRVZCLW8tcnplOHNsTll3cGtPTnd1Wl8wWVJKd1hlQXU4U0tIWWl1a0RIQ1VsTm8xZWt5LXpTU01mMGZMbWFrMjRac1BEMWxweTJCVjhpODVoMEIxbmttVG5hR0xLZC1LcTdpNzNHdFoyMWo0T0dLckRBT2RnbG5HU2w3WUF5OE1aZmFoc1ljUmtaRjhpY01WeS1vWFhjcnRqbUJiNUoxTzFtWWNBcnd0WVd4V3dB0gHvA0FVX3lxTE9hSXlRMW1NbTlDdnozRFJ1RkZUZm5tRHRqaDBxdnN3WnlCYlBrdG9FVV9GM2l3V1BybU0zTklmakc0VlpyazNWVnVMZ2FzQ0lndl9LbEJQTkI2anE1N2V2bVIzTjdsTmlLSGs4WU5CNDJadTA2ajR3c3A2d0ZHcWd1dTVtcUQwbVgwYXNkTno5dnNjd1hHZVhaSWF3RVZXaWViU1RJUklJMDAxTmNYMFBFLVN2dHFZYktNZUo1em9DQ3ZQQy1HbmhpVGVvYUdDcnhCSTd0dkprYjAxZkpNLVRVYUNOWU5BT21kVzJLaFZvandqQlo5NExPRExvQzFiV0luX2lieU8yYVhDeUJROWJ1bmc0SDJUNWVSR292SFpBUC15RlcyRFFrdmFkaWJZbmhpYzZfTVZhUll3RHNWXy1Ma2VXc3NNYnpNX1dCRWVMMGZWVnFBM0Vzd19hTmYxU3hLUUlRcVh0c2ZVRzhNMkpybWM4WFF2RVVlMmFIYlBjM0RPa2dSaFpyNFdIVEMzYXRIWkFNM1Fmd29jRTVCWm1QT1BtcVc0eDJNZWE0UXVySkI5ZkhyS0NhQ3NxVnZhVXFIb1V3QkJrWmswYmQzWWp6ODQzWXRQMV9tVTI4dzhkQWVDaWlwN3RfdmdKckJRVQ?oc=5",
+   "title": "كردستان يرفض نشر الجيش.. والزيدي يلوح بالتصويت البرلماني",
+   "title_en": "Kurdistan rejects army deployment... and al-Zaidi brandishes a parliamentary vote",
+   "image": "",
+   "published_at": "2026-12-03T09:49:00Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "يلوح بالتصويت البرلماني",
+     "text_en": "brandishes a parliamentary vote",
+     "why_ar": "يوحي بالتهديد والمواجهة",
+     "why_en": "Implies threat and confrontation"
+    }
+   ],
+   "framing_ar": "يركز على نقطة الخلاف والمواجهة بشأن نشر الجيش.",
+   "framing_en": "Focuses on the standoff over army deployment."
   },
   {
    "outlet_id": "al-araby-tv-al-araby-al-jadeed",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX3RwQjNPaFlCaTBYbVdhbFpRZG9zSzRqZWI5MzE5VExTUW1xdkNtR2pCYUhfSFk0d0JRUlhMNWZOR0g4aXR6OU44VUd4NDE5QlZrbVhZeU15SWZnb2kxS2FLeF9PVTVMNzBFdjVEVHNVdnRhZERGYnN2YWU5MmtFLS16MXR6cHFoS2twc3h4MWQtSjQ?oc=5",
    "title": "تفاهمات غير شاملة بين بغداد وأربيل",
    "title_en": "Non-comprehensive understandings between Baghdad and Erbil",
+   "image": "",
    "published_at": "2026-12-03T01:01:14Z",
    "via": "google_news",
-   "emotion": 10,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يبرز محدودية التفاهمات وعدم شمولها.",
-   "framing_en": "Highlights the limited, partial nature of the understandings."
+   "framing_ar": "يبرز محدودية الاتفاق وعدم شموله.",
+   "framing_en": "Emphasises the deal's limited, partial nature."
   },
   {
    "outlet_id": "bbc-news-arabic",
    "url": "https://www.bbc.com/arabic/articles/cmp3veyr1y34o?at_medium=RSS&at_campaign=rss",
    "title": "الحكومة العراقية تعلن الاتفاق مع إقليم كردستان على تسوية ثلاث قضايا خلافية وبقاء قضية عالقة",
-   "title_en": "Iraqi government announces agreement with Kurdistan Region to settle three disputed issues, one remains pending",
+   "title_en": "Iraqi government announces agreement with Kurdistan Region to settle three disputed issues, one remains outstanding",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/e97f/live/b1b8e340-e9c1-11f1-8d2a-f5d2aabc11cb.jpg",
    "published_at": "2026-12-02T08:51:28Z",
    "via": "rss",
-   "emotion": 20,
+   "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "قرارات عسكرية",
      "text_en": "military decisions",
-     "why_ar": "اقتباس كردي يصف إجراءات بغداد بالقسرية",
-     "why_en": "Kurdish quote casting Baghdad's measures as coercive"
-    },
-    {
-     "text": "الحقوق الدستورية لشعب كردستان",
-     "text_en": "the constitutional rights of the people of Kurdistan",
-     "why_ar": "اقتباس يؤطر الموقف الكردي دفاعا عن الحقوق",
-     "why_en": "Quote framing the Kurdish stance as defending rights"
+     "why_ar": "اقتباس كردي يصف إجراءات بغداد بالعسكرية",
+     "why_en": "Kurdish quote portraying Baghdad's measures as militarised"
     }
    ],
-   "framing_ar": "ينقل الإعلان الحكومي ويعرض موقفي بغداد والأطراف الكردية بالتوازي.",
-   "framing_en": "Relays the government announcement and sets Baghdad's and Kurdish positions side by side."
+   "framing_ar": "ينقل الإعلان الحكومي ويعرض روايتي بغداد والأطراف الكردية بالتوازي.",
+   "framing_en": "Relays the government announcement and sets Baghdad's and Kurdish views side by side."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "أُعلن التوافق على تسوية ثلاث قضايا من أصل أربع بين بغداد وأربيل، وبقيت قضية رابعة عالقة.",
-   "text_en": "Baghdad and Erbil agreed to settle three of four disputed issues, with a fourth left pending.",
+   "text_ar": "توصلت بغداد وأربيل إلى اتفاق على تسوية ثلاث قضايا من أصل أربع.",
+   "text_en": "Baghdad and Erbil agreed to settle three of four disputed issues.",
    "highlights_ar": [
-    "ثلاث قضايا من أصل أربع",
-    "بغداد وأربيل"
+    "بغداد وأربيل",
+    "ثلاث قضايا من أصل أربع"
    ],
    "highlights_en": [
     "Baghdad and Erbil",
@@ -173,38 +235,32 @@
    ]
   },
   {
-   "text_ar": "أكد الاجتماع وحدة العراق ونظامه الاتحادي ومرجعية الدستور واحترام القضاء واعتماد الحوار.",
-   "text_en": "The meeting affirmed Iraq's unity, its federal system, the constitution as reference, respect for the judiciary and dialogue.",
+   "text_ar": "أكد الطرفان مرجعية الدستور ووحدة العراق ونظامه الاتحادي واحترام القضاء.",
+   "text_en": "Both sides affirmed the constitution as reference, Iraq's unity and federal system, and respect for the judiciary.",
    "highlights_ar": [
-    "وحدة العراق",
-    "نظامه الاتحادي",
-    "مرجعية الدستور"
+    "مرجعية الدستور",
+    "وحدة العراق"
    ],
    "highlights_en": [
-    "Iraq's unity",
-    "federal system",
-    "the constitution"
+    "the constitution as reference",
+    "Iraq's unity"
    ]
   },
   {
-   "text_ar": "الخلافات تدور حول النفط والمنافذ الحدودية والصلاحيات.",
-   "text_en": "The disputes centre on oil, border crossings and division of powers.",
+   "text_ar": "تبقى قضية رابعة عالقة دون تسوية.",
+   "text_en": "A fourth issue remains unresolved.",
    "highlights_ar": [
-    "النفط",
-    "المنافذ الحدودية",
-    "الصلاحيات"
+    "قضية رابعة عالقة"
    ],
    "highlights_en": [
-    "oil",
-    "border crossings",
-    "division of powers"
+    "fourth issue remains unresolved"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "القضايا الثلاث المتفق عليها تشمل الإدارة المشتركة للمنافذ والحقول في المناطق المتنازع عليها ودورا رقابيا لبغداد على حقول الإقليم",
-   "claim_en": "The three agreed issues include joint management of crossings and fields in disputed areas and a Baghdad oversight role over Kurdish oil fields",
+   "claim_ar": "شملت التفاهمات الإدارة المشتركة للمنافذ الحدودية والحقول النفطية في المناطق المتنازع عليها ودورا رقابيا لبغداد على حقول الإقليم",
+   "claim_en": "The deal covers joint management of border crossings and oil fields in disputed areas and a Baghdad oversight role on Kurdish oil fields",
    "asserted_by": [
     "uae"
    ],
@@ -221,20 +277,28 @@
    ]
   },
   {
-   "claim_ar": "القضية الرابعة العالقة تتعلق بنشر القوات الاتحادية على حدود الإقليم",
-   "claim_en": "The pending fourth issue concerns deploying federal forces along the region's borders",
+   "claim_ar": "القضية العالقة تتعلق بنشر القوات الاتحادية الذي يرفضه الإقليم",
+   "claim_en": "The unresolved issue concerns deployment of federal forces, which the Region rejects",
    "asserted_by": [
+    "saudi-arabia",
     "uae"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "qatar",
+    "western"
+   ],
    "asserted_by_outlets": [
+    "al-arabiya",
     "sky-news-arabia"
    ],
-   "disputed_by_outlets": []
+   "disputed_by_outlets": [
+    "al-jazeera-arabic",
+    "bbc-news-arabic"
+   ]
   },
   {
-   "claim_ar": "الاتفاق مرجح أن يكون هدنة تتعثر مع الوقت",
-   "claim_en": "The deal is likely a truce that will falter over time",
+   "claim_ar": "الاتفاق هدنة مرجحة للتعثر لا حل نهائي",
+   "claim_en": "The deal is a truce likely to falter rather than a final solution",
    "asserted_by": [
     "qatar"
    ],
@@ -242,6 +306,7 @@
     "uae"
    ],
    "asserted_by_outlets": [
+    "al-araby-tv-al-araby-al-jadeed",
     "al-jazeera-arabic"
    ],
    "disputed_by_outlets": [
@@ -249,22 +314,26 @@
    ]
   },
   {
-   "claim_ar": "واشنطن تضغط على الطرفين وترامب يدعم جهود الزيدي",
-   "claim_en": "Washington is pressing both sides and Trump backs al-Zaidi's efforts",
+   "claim_ar": "سلوك رئيس الوزراء والإطار التنسيقي تجاه الإقليم كان باتجاه الحل دون نوايا سيئة",
+   "claim_en": "The PM and Coordination Framework acted toward a solution with no ill intentions toward the Region",
    "asserted_by": [
-    "uae"
+    "iran-allies"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "western"
+   ],
    "asserted_by_outlets": [
-    "sky-news-arabia"
+    "al-mayadeen"
    ],
-   "disputed_by_outlets": []
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "وصف الاتفاق",
-   "concept_en": "Characterising the deal",
+   "concept_ar": "طبيعة الاتفاق",
+   "concept_en": "Nature of the deal",
    "terms": [
     {
      "term": "الهدنة المتعثرة",
@@ -274,16 +343,6 @@
      ],
      "outlets": [
       "al-jazeera-arabic"
-     ]
-    },
-    {
-     "term": "تفاهمات جديدة",
-     "term_en": "new understandings",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
      ]
     },
     {
@@ -297,8 +356,18 @@
      ]
     },
     {
-     "term": "تسوية ثلاث قضايا خلافية",
-     "term_en": "settlement of three disputed issues",
+     "term": "تفاهمات جديدة",
+     "term_en": "new understandings",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "الاتفاق",
+     "term_en": "the agreement",
      "camps": [
       "western"
      ],
@@ -309,43 +378,74 @@
    ]
   },
   {
-   "concept_ar": "إجراءات بغداد في الإقليم",
-   "concept_en": "Baghdad's measures in the region",
+   "concept_ar": "القوات المراد نشرها",
+   "concept_en": "Forces to be deployed",
    "terms": [
     {
-     "term": "بسط سلطة الدولة",
-     "term_en": "extending state authority",
+     "term": "نشر الجيش",
+     "term_en": "deploying the army",
      "camps": [
-      "uae"
+      "saudi-arabia"
      ],
      "outlets": [
-      "sky-news-arabia"
+      "al-arabiya"
      ]
     },
     {
-     "term": "قرارات عسكرية",
-     "term_en": "military decisions",
+     "term": "قوات اتحادية",
+     "term_en": "federal forces",
      "camps": [
+      "uae",
       "western"
      ],
      "outlets": [
-      "bbc-news-arabic"
+      "bbc-news-arabic",
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الحكومة في بغداد",
+   "concept_en": "The Baghdad government",
+   "terms": [
+    {
+     "term": "المركز",
+     "term_en": "the centre",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
      ]
     },
     {
-     "term": "استعادة صلاحيات",
-     "term_en": "reclaiming powers",
+     "term": "الحكومة الاتحادية",
+     "term_en": "the federal government",
      "camps": [
-      "qatar"
+      "qatar",
+      "uae",
+      "western"
      ],
      "outlets": [
-      "al-jazeera-arabic"
+      "al-jazeera-arabic",
+      "bbc-news-arabic",
+      "sky-news-arabia"
      ]
     }
    ]
   }
  ],
  "blame_map": [
+  {
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "رئيس الوزراء والإطار التنسيقي",
+   "hero_en": "The PM and the Coordination Framework"
+  },
   {
    "camp": "qatar",
    "villain_ar": "لا أحد",
@@ -358,11 +458,20 @@
   {
    "camp": "uae",
    "villain_ar": "التسويف والمزايدات السياسية",
-   "villain_en": "political procrastination and outbidding",
+   "villain_en": "Procrastination and political point-scoring",
    "victim_ar": "المواطنون العراقيون",
    "victim_en": "Iraqi citizens",
-   "hero_ar": "مبادرة فائق زيدان ودعم واشنطن",
-   "hero_en": "Faiq Zaidan's initiative and US backing"
+   "hero_ar": "مبادرة فائق زيدان ورئيس الوزراء الزيدي",
+   "hero_en": "Faiq Zaidan's initiative and PM al-Zaidi"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
   },
   {
    "camp": "western",

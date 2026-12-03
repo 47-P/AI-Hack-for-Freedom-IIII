@@ -1,0 +1,344 @@
+{
+ "id": "bfb84f535215",
+ "headline_ar": "انفجار وحريق في ناقلة نفط شرق مضيق هرمز",
+ "headline_en": "Explosion and fire on oil tanker east of Strait of Hormuz",
+ "summary_ar": "أعلنت القوة البحرية للحرس الثوري الإيراني أن ناقلة نفط انفجرت واشتعلت فيها النيران شرق مضيق هرمز إثر اصطدامها بلغم بحري. وقال الحرس إن الناقلة كانت تعبر مسارا جنوبيا غير مصرح به. وتنقل جميع التغطيات الرواية الإيرانية دون مصدر مستقل.",
+ "summary_en": "The IRGC Navy announced that an oil tanker exploded and caught fire east of the Strait of Hormuz after hitting a sea mine. The IRGC said the tanker was using an unauthorized southern route. All coverage relays the Iranian account with no independent source.",
+ "first_seen": "2026-12-03T08:51:24Z",
+ "last_updated": "2026-12-03T09:48:35Z",
+ "article_count": 4,
+ "outlet_count": 3,
+ "coverage": {
+  "uae": 1,
+  "iran-allies": 3
+ },
+ "missing_camps": [
+  "qatar",
+  "saudi-arabia",
+  "egypt",
+  "turkey",
+  "russia",
+  "western",
+  "israel",
+  "local-private-owner",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "uae",
+   "iran-allies"
+  ],
+  "note_en": "Covered almost only by UAE-backed outlets and outlets aligned with Iran and its allies.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام المحسوبة على إيران وحلفائها."
+ },
+ "emotion_avg": 26,
+ "emotion_by_camp": {
+  "uae": 20,
+  "iran-allies": 28
+ },
+ "tags": [
+  "Iran",
+  "Strait of Hormuz",
+  "Shipping",
+  "Oil"
+ ],
+ "tags_ar": [
+  "إيران",
+  "مضيق هرمز",
+  "الملاحة",
+  "النفط"
+ ],
+ "image": {
+  "url": "https://img9.irna.ir/d/r2/2026/12/03/4/173282000.jpg",
+  "outlet_id": "irna-arabic",
+  "article_url": "https://ar.irna.ir/news/86339480/%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D8%B4%D8%B1%D9%82-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2"
+ },
+ "articles": [
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1908757-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%88%D8%AD%D8%B1%D9%8A%D9%82-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D8%B4%D8%B1%D9%82%D9%8A-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+   "title": "انفجار وحريق في ناقلة نفط شرقي مضيق هرمز",
+   "title_en": "Explosion and fire on oil tanker east of Strait of Hormuz",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/03/1908755/1200/630/1-1908755.jpg",
+   "published_at": "2026-12-03T09:48:35Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "المسار الجنوبي غير المصرح به",
+     "text_en": "the unauthorized southern route",
+     "why_ar": "عبارة الحرس منقولة بين علامتي تنصيص لإبعاد المسافة عنها",
+     "why_en": "IRGC wording quoted in marks, signalling distance"
+    },
+    {
+     "text": "عواقب وخيمة لا يمكن تداركها",
+     "text_en": "dire consequences that cannot be undone",
+     "why_ar": "تحذير ضمني منقول عن الحرس",
+     "why_en": "Implied threat relayed from the IRGC"
+    }
+   ],
+   "framing_ar": "تنقل الرواية الإيرانية مع نسبتها بوضوح إلى الحرس الثوري وتبرز ذكر الغطاء الجوي الأميركي.",
+   "framing_en": "Relays the Iranian account with clear attribution to the IRGC, highlighting the US air-cover mention."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQekNxWU4tQ2U3RmdnNzVsZWF4dHRwbnRrWVdnNXNRVE1FSnRLWWliTzlIQTRzSjQ4eTR6Ml9JVjY4NGk5Y0dOZFE3NTVNZDhOa3o0eVpUODFXT21HVzNZNmZiUUtMdEZvOVZHX0hHYmdBMkJfdkh5bU9wSWZCcENtQ1ZDTWV1S0ttRXZrNFBzNUNLWWh3Q2cxMnFYdEdxTVMyZVhtcEV3aGFOTHhzRzEtcFh2eUU5WFdVTnpjZHJIbk9RS1FiQlVaODZGTWJJVlZHLU4tem5GeVYxSUdWUkxncVBzQVIzZFNvaXg2TEh0N0xnbDRRSUV5U1hTMC1xSXdwWXBSdFhRRTM3N2pWc1AybVdBS283X09vWkdha0xwcGtjQ3RYS0NHbkl5YlZpY3ZNeVBqUTh3NDJsNlptOVR2N1M5cFVRbkIxZzRtbjh5LWRWTWtROWZBZXk4c0szNzdvcUdLRnl2UjJGSGNMdFFJRHZaS0hhLTZLN3k5bnczaEt2aEw4anlMS1BZS0JRcmJUcDYyRmRQcXlXamhkeVAtdmd4RWhJQXZtTWdrQTJCc0FhWEVDZUFfbDhtSTVDWWEzcm53c3R3RU05dXFoZ2FBSmN6THVBTE9oWlB4ZDBTaEZkU1dndlMwMktwblptd01k?oc=5",
+   "title": "حرس الثورة: انفجار واحتراق ناقلة نفط مخالِفة بلغم بحري شرق مضيق هرمز",
+   "title_en": "Revolutionary Guard: violating oil tanker explodes and burns from sea mine east of Strait of Hormuz",
+   "image": "",
+   "published_at": "2026-12-03T09:14:11Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ناقلة نفط مخالِفة",
+     "text_en": "violating oil tanker",
+     "why_ar": "يتبنى وصف الحرس ويحمّل الناقلة المسؤولية",
+     "why_en": "Adopts the IRGC label, putting blame on the tanker"
+    }
+   ],
+   "framing_ar": "تقدم الحادث كنتيجة لمخالفة الناقلة لقواعد الحرس.",
+   "framing_en": "Presents the incident as the result of the tanker breaking IRGC rules."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPM0xyRld3Ti04RExERGJvb3J5N3V2Q1JLNmV6a2R5Tk1wY1ZKdDA2R2UzZi1PZVJWRHoxY0NXbWxLa05FZzczbXZqOGdPUWNaZHNIRWZFRGU2eTlsU1M3RHdHWlNkZnl0N2hzSzdJbmpnWjlHdmxURGtNdE5Gb1ZtbFdnaExQamtGVGJRQU9OZ0pSQVBXMTc3aGF6eHp3VUliWVQ2UFJWdjJVRzhvLW1jU1dtRkRJa1RkaUItemVTU05ySXM3OUtpNlFjQkJ2VWRsQUdkZEY3enhBRFZwT2JfSW5MdWlwZTFSRExnZ085QkVjYVFVLXM3VklnMVdwZC0wRWtJRVhXU3lYTTB6LW1sUDBmQnhiSTg2YkxYMFdzQm5nSUNEeUlZYU82ZG5MMXI1N0ZCZHdEUDNFczlpdnhkMU82VmFtQUVyamNKNmRXeTQ3Q1plaXp3bU0wTE43dGFpbnlLNXRYd3FZOG5TOFd0Z0w3SXBuckVFN3RyZkFwWTFRWFRiaUVFMlMzZHQxbGpwc3NLUndaUllHLXZ0aTR2QlNSa1JkZ3d5cFpnTUoxTHVmMmJaWUhjbUsyRXItWW9fWFZnRDgxUDE1ZGRMdzhmMWlYV3pZaGF0bUdod2xRV3BEdDF3d2ZQT0VTbkVIV2hrR25USDN0YXdvdw?oc=5",
+   "title": "إيران: بحرية حرس الثورة: انفجار ناقلة نفط مخالفة شرق مضيق هرمز",
+   "title_en": "Iran: Revolutionary Guard Navy: violating oil tanker explodes east of Strait of Hormuz",
+   "image": "",
+   "published_at": "2026-12-03T08:51:24Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ناقلة نفط مخالفة",
+     "text_en": "violating oil tanker",
+     "why_ar": "يصف الناقلة بالمخالفة دون مسافة",
+     "why_en": "Labels the tanker a violator without distance"
+    }
+   ],
+   "framing_ar": "عنوان ينقل بيان الحرس ويصف الناقلة بالمخالفة.",
+   "framing_en": "Headline relaying the IRGC statement and casting the tanker as a violator."
+  },
+  {
+   "outlet_id": "irna-arabic",
+   "url": "https://ar.irna.ir/news/86339480/%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D8%B4%D8%B1%D9%82-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+   "title": "حرس الثورة: انفجار ناقلة نفط مخالفة شرق \"مضيق هرمز\"",
+   "title_en": "Revolutionary Guard: violating oil tanker explodes east of \"Strait of Hormuz\"",
+   "image": "https://img9.irna.ir/d/r2/2026/12/03/4/173282000.jpg",
+   "published_at": "2026-12-03T09:13:35Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ناقلة نفط مخالفة",
+     "text_en": "violating oil tanker",
+     "why_ar": "يتبنى رواية الحرس في وصف الناقلة",
+     "why_en": "Adopts the IRGC description of the tanker"
+    },
+    {
+     "text": "المنطقة المحظورة الجنوبية",
+     "text_en": "the southern prohibited zone",
+     "why_ar": "يقدم القيود الإيرانية كأمر قائم ومشروع",
+     "why_en": "Presents Iranian restrictions as established and legitimate"
+    }
+   ],
+   "framing_ar": "تصور الحادث كعاقبة لدخول ناقلة مخالفة منطقة محظورة.",
+   "framing_en": "Frames the blast as the consequence of a violating tanker entering a prohibited zone."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "وقع انفجار وحريق في ناقلة نفط شرق مضيق هرمز.",
+   "text_en": "An explosion and fire hit an oil tanker east of the Strait of Hormuz.",
+   "highlights_ar": [
+    "انفجار وحريق",
+    "ناقلة نفط",
+    "مضيق هرمز"
+   ],
+   "highlights_en": [
+    "explosion and fire",
+    "oil tanker",
+    "Strait of Hormuz"
+   ]
+  },
+  {
+   "text_ar": "أعلنت القوة البحرية للحرس الثوري أن الناقلة اصطدمت بلغم بحري.",
+   "text_en": "The IRGC Navy said the tanker struck a sea mine.",
+   "highlights_ar": [
+    "القوة البحرية للحرس الثوري",
+    "بلغم بحري"
+   ],
+   "highlights_en": [
+    "IRGC Navy",
+    "sea mine"
+   ]
+  },
+  {
+   "text_ar": "قال الحرس إن الناقلة كانت في مسار أو منطقة جنوبية غير مسموح بها.",
+   "text_en": "The IRGC said the tanker was in a southern route or zone it does not permit.",
+   "highlights_ar": [
+    "مسار أو منطقة جنوبية"
+   ],
+   "highlights_en": [
+    "southern route or zone"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الناقلة \"مخالفة\" دخلت منطقة محظورة",
+   "claim_en": "The tanker was a \"violator\" that entered a restricted zone",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-mayadeen",
+    "irna-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "مقاتلات أميركية وفرت غطاء جويا للناقلة أثناء محاولتها العبور سرا",
+   "claim_en": "US fighter jets provided air cover to the tanker as it tried to slip through secretly",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف الناقلة",
+   "concept_en": "Description of the tanker",
+   "terms": [
+    {
+     "term": "ناقلة نفط مخالفة",
+     "term_en": "violating oil tanker",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "irna-arabic"
+     ]
+    },
+    {
+     "term": "ناقلة نفط",
+     "term_en": "oil tanker",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "المسار الذي عبرته الناقلة",
+   "concept_en": "The route the tanker used",
+   "terms": [
+    {
+     "term": "المسار الجنوبي غير المصرح به",
+     "term_en": "the unauthorized southern route",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "مسار زائف",
+     "term_en": "a \"fake\" route",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "المنطقة المحظورة الجنوبية",
+     "term_en": "the southern prohibited zone",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "irna-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "تسمية الحرس الثوري",
+   "concept_en": "Naming the IRGC",
+   "terms": [
+    {
+     "term": "الحرس الثوري الإيراني",
+     "term_en": "Iranian Revolutionary Guard",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "حرس الثورة الإسلامية",
+     "term_en": "Guardians of the Islamic Revolution",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "irna-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "الناقلة",
+   "victim_en": "the tanker",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الناقلة المخالفة",
+   "villain_en": "the violating tanker",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "بحرية حرس الثورة",
+   "hero_en": "the IRGC Navy"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran's IRGC enforces navigation limits in the strait and is the sole source of the account).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحرس الثوري الإيراني يفرض قيود الملاحة في المضيق ومصدر الرواية الوحيد)."
+  },
+  {
+   "outlet_id": "irna-arabic",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran's IRGC enforces navigation limits in the strait and is the sole source of the account).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحرس الثوري الإيراني يفرض قيود الملاحة في المضيق ومصدر الرواية الوحيد)."
+  }
+ ]
+}
