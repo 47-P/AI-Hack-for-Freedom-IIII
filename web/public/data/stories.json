@@ -1,62 +1,125 @@
 {
- "generated_at": "2026-12-03T22:31:05Z",
+ "generated_at": "2026-12-03T22:49:53Z",
  "window_hours": 48,
  "stories": [
   {
-   "id": "0ae1d3b13116",
-   "headline_ar": "مقتل أربعة ضباط سوريين بينهم قائد البحرية في السعودية: حادث تدريب أم ضربة حوثية؟",
-   "headline_en": "Four Syrian officers, including navy commander, killed in Saudi Arabia: training accident or Houthi strike?",
-   "summary_ar": "أعلنت وزارة الدفاع السورية مقتل أربعة ضباط بينهم قائد القوى البحرية اللواء محمد السعود خلال تدريب عسكري مشترك في السعودية، ووصفت ما جرى بـ\"خطأ عرضي\". وأعلنت الرياض تشكيل لجنة تحقيق مشتركة دون تحديد الأسباب، بينما قال مسؤولون حوثيون إن الضباط قتلوا بضربة صاروخية يمنية، وهو ما نفته الرئاسة السورية بحسب العربية.",
-   "summary_en": "Syria's defence ministry announced that four officers, including navy commander Maj. Gen. Mohammed al-Saoud, were killed during joint military training in Saudi Arabia, calling it an \"accidental error\". Riyadh formed a joint investigation committee without naming a cause, while Houthi officials said the officers died in a Yemeni missile strike, which the Syrian presidency denied according to Al Arabiya.",
-   "first_seen": "2026-12-03T11:52:43Z",
-   "last_updated": "2026-12-03T21:12:00Z",
-   "article_count": 11,
-   "outlet_count": 9,
+   "id": "923720908687",
+   "headline_ar": "مقتل أربعة ضباط سوريين بينهم قائد البحرية في السعودية: خطأ تدريبي أم ضربة حوثية؟",
+   "headline_en": "Four Syrian officers including navy chief killed in Saudi Arabia: training error or Houthi strike?",
+   "summary_ar": "أعلنت وزارة الدفاع السورية مقتل أربعة ضباط بينهم قائد القوات البحرية اللواء محمد السعود وإصابة آخرين خلال تدريب عسكري مشترك في السعودية، ووصفت السبب أولاً بأنه \"خطأ عرضي\". وأعلنت الرياض ودمشق تشكيل لجنة تحقيق مشتركة، فيما قال مسؤولون حوثيون إن الضباط قتلوا بضربة صاروخية للجماعة.",
+   "summary_en": "Syria's defence ministry announced that four officers, including navy commander Maj. Gen. Mohammed al-Saoud, were killed and others injured during joint military training in Saudi Arabia, initially citing an \"accidental error\". Riyadh and Damascus formed a joint investigation committee, while Houthi officials said the officers died in a Houthi missile strike.",
+   "first_seen": "2026-12-03T11:18:00Z",
+   "last_updated": "2026-12-03T22:41:56Z",
+   "article_count": 10,
+   "outlet_count": 8,
    "coverage": {
-    "turkey": 2,
     "western": 1,
+    "turkey": 2,
     "iran-allies": 3,
-    "saudi-arabia": 2,
     "israel": 1,
-    "qatar": 1,
+    "saudi-arabia": 2,
     "uae": 1
    },
    "missing_camps": [
+    "qatar",
     "egypt",
     "russia",
     "local-private-owner",
     "independent"
    ],
-   "blindspot": null,
-   "emotion_avg": 16,
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+   },
+   "emotion_avg": 17,
    "emotion_by_camp": {
-    "turkey": 10,
     "western": 20,
-    "iran-allies": 22,
-    "saudi-arabia": 15,
-    "israel": 15,
-    "qatar": 20,
-    "uae": 5
+    "turkey": 15,
+    "iran-allies": 25,
+    "israel": 25,
+    "saudi-arabia": 5,
+    "uae": 10
    },
    "tags": [
     "Syria",
     "Saudi Arabia",
     "Houthis",
-    "Military"
+    "Yemen"
    ],
    "tags_ar": [
     "سوريا",
     "السعودية",
     "الحوثيون",
-    "عسكري"
+    "اليمن"
+   ]
+  },
+  {
+   "id": "db0384190c58",
+   "headline_ar": "انشقاق ستة نواب عن بينيت يعيد رسم مساعي آيزنكوت لتشكيل الحكومة قبل انتهاء المهلة",
+   "headline_en": "Six MKs break from Bennett, reshaping Eisenkot's bid to form a government before the deadline",
+   "summary_ar": "أعلن ستة نواب من حزب بينيت مواصلة التفاوض بشكل مستقل مع غادي آيزنكوت المكلف بتشكيل الحكومة، بعد رفض بينيت دعم حكومة أقلية تعتمد على دعم الأحزاب العربية من الخارج. وتتواصل المفاوضات مع حزب يهدوت هتوراة بشأن تجنيد الحريديم، فيما تنتهي مهلة التكليف الأحد مع إمكانية التمديد.",
+   "summary_en": "Six MKs from Bennett's party said they would negotiate independently with Gadi Eisenkot, the designated prime minister, after Bennett refused to back a minority government relying on outside support from Arab parties. Talks with United Torah Judaism over the Haredi draft continue, and Eisenkot's mandate expires Sunday, with a possible extension.",
+   "first_seen": "2026-12-03T06:15:41Z",
+   "last_updated": "2026-12-03T21:58:15Z",
+   "article_count": 11,
+   "outlet_count": 8,
+   "coverage": {
+    "local-private-owner": 1,
+    "turkey": 1,
+    "saudi-arabia": 1,
+    "uae": 2,
+    "iran-allies": 2,
+    "egypt": 1,
+    "israel": 2,
+    "western": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "russia",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+   },
+   "emotion_avg": 22,
+   "emotion_by_camp": {
+    "local-private-owner": 10,
+    "turkey": 20,
+    "saudi-arabia": 25,
+    "uae": 32,
+    "iran-allies": 20,
+    "egypt": 25,
+    "israel": 8,
+    "western": 40
+   },
+   "tags": [
+    "Israel",
+    "Israeli politics",
+    "Coalition talks",
+    "Haredi draft"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "السياسة الإسرائيلية",
+    "مفاوضات الائتلاف",
+    "تجنيد الحريديم"
    ]
   },
   {
    "id": "a0fd4bf4b221",
-   "headline_ar": "احتجاجات أنصار حزب الله في بيروت لليوم الثالث رفضاً لإحالة قضية ضهر البيدر، وعون وسلام يردّان",
-   "headline_en": "Hezbollah supporters protest in Beirut for a third day over the Dahr al-Baidar referral; Aoun and Salam respond",
-   "summary_ar": "تظاهر أنصار حزب الله في بيروت لأيام متتالية رفضاً لقرار الحكومة إحالة قضية شاحنة متفجرات ضُبطت في ضهر البيدر إلى المجلس العدلي، وأعلن الجيش توقيف أشخاص. انتقد الرئيس عون التحركات، وقال رئيس الحكومة سلام إن قطع الطرق سيُواجَه، فيما وصفت كتلة الحزب قرارات السلطة بالخطيرة ودعت إلى اعتصامات بعد صلاة الجمعة.",
-   "summary_en": "Hezbollah supporters protested in Beirut for several days against the government's decision to refer the case of an explosives truck seized at Dahr al-Baidar to the Judicial Council, and the army announced arrests. President Aoun criticised the street action and PM Salam said road-blocking would be confronted, while Hezbollah's bloc called the authorities' decisions dangerous and called for sit-ins after Friday prayers.",
+   "headline_ar": "أنصار حزب الله يحتجون في بيروت لليوم الثالث على إحالة قضية شاحنة ضهر البيدر إلى المجلس العدلي",
+   "headline_en": "Hezbollah supporters protest in Beirut for a third day over referral of Dahr al-Baidar explosives case",
+   "summary_ar": "أحال مجلس الوزراء اللبناني قضية شاحنة متفجرات ضُبطت في ضهر البيدر وأقر حزب الله بملكيتها إلى المجلس العدلي، فخرج مناصرو الحزب في تحركات ليلية في بيروت تخللتها مواجهات مع القوى الأمنية قرب السراي الحكومي وتوقيفات. وانتقد الرئيس عون التحركات، فيما دعا الحزب إلى اعتصامات بعد صلاة الجمعة.",
+   "summary_en": "Lebanon's cabinet referred the case of an explosives truck seized at Dahr al-Baidar, which Hezbollah admits owning, to the Judicial Council. Hezbollah supporters staged nightly protests in Beirut with clashes and arrests near the Grand Serail. President Aoun criticised the street action, while Hezbollah called for sit-ins after Friday prayers.",
    "first_seen": "2026-12-02T18:35:36Z",
    "last_updated": "2026-12-03T21:22:26Z",
    "article_count": 11,
@@ -65,12 +128,12 @@
     "local-private-owner": 2,
     "turkey": 1,
     "russia": 1,
-    "iran-allies": 4,
+    "qatar": 1,
     "western": 1,
+    "iran-allies": 3,
     "uae": 2
    },
    "missing_camps": [
-    "qatar",
     "saudi-arabia",
     "egypt",
     "israel",
@@ -79,20 +142,20 @@
    "blindspot": {
     "kind": "ignored",
     "camps": [
-     "qatar",
      "saudi-arabia"
     ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets and Saudi-backed outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من السعودية."
+    "note_en": "Widely covered, but not by Saudi-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية."
    },
-   "emotion_avg": 32,
+   "emotion_avg": 29,
    "emotion_by_camp": {
-    "local-private-owner": 22,
+    "local-private-owner": 18,
     "turkey": 10,
     "russia": 20,
-    "iran-allies": 49,
-    "western": 10,
-    "uae": 35
+    "qatar": 35,
+    "western": 15,
+    "iran-allies": 42,
+    "uae": 38
    },
    "tags": [
     "Lebanon",
@@ -108,20 +171,67 @@
    ]
   },
   {
+   "id": "c5c0e6df22c2",
+   "headline_ar": "إصابة أربعة أشخاص في الرياض بشظايا صاروخ حوثي معترض",
+   "headline_en": "Four injured in Riyadh by debris from intercepted Houthi missile",
+   "summary_ar": "أعلنت السلطات السعودية إصابة أربعة أشخاص في الرياض بشظايا صاروخ كروز أطلقه الحوثيون واعترضته الدفاعات الجوية. وأعلن الحوثيون تنفيذ أربع عمليات في السعودية قالوا إنها أصابت أهدافاً حساسة. ودان الأردن ومجلس التعاون الخليجي الهجوم.",
+   "summary_en": "Saudi authorities said four people in Riyadh were hurt by debris from a Houthi cruise missile intercepted by air defences. The Houthis announced four operations in Saudi Arabia they said hit sensitive targets. Jordan and the GCC condemned the attack.",
+   "first_seen": "2026-12-03T10:59:00Z",
+   "last_updated": "2026-12-03T20:49:31Z",
+   "article_count": 8,
+   "outlet_count": 7,
+   "coverage": {
+    "western": 3,
+    "qatar": 1,
+    "iran-allies": 2,
+    "turkey": 1,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "uae",
+    "egypt",
+    "russia",
+    "israel",
+    "local-private-owner",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 29,
+   "emotion_by_camp": {
+    "western": 15,
+    "qatar": 20,
+    "iran-allies": 48,
+    "turkey": 35,
+    "saudi-arabia": 35
+   },
+   "tags": [
+    "Yemen",
+    "Saudi Arabia",
+    "Houthis",
+    "Missile attack"
+   ],
+   "tags_ar": [
+    "اليمن",
+    "السعودية",
+    "الحوثيون",
+    "هجوم صاروخي"
+   ]
+  },
+  {
    "id": "be7a10f569a8",
-   "headline_ar": "رئيس إنفيديا يقر أمام مجلس الشيوخ الأميركي بتهريب أجهزة تحتوي رقائق الشركة",
-   "headline_en": "Nvidia CEO admits before US Senate that computers with company chips are smuggled",
-   "summary_ar": "مثل جنسن هوانغ، الرئيس التنفيذي لإنفيديا، أمام مجلس الشيوخ الأميركي في جلسة علنية، وأقر بأن أجهزة تحتوي رقائق الشركة تُهرَّب إلى خارج الولايات المتحدة. تأتي الجلسة بعد استجواب مغلق في مجلس النواب، وسط اتهامات بتهريب رقائق إلى الصين وعلاقته بأليس هوانغ المشتبه بصلتها بالاستخبارات الصينية.",
-   "summary_en": "Nvidia CEO Jensen Huang appeared at a public US Senate hearing and acknowledged that computers containing company chips are being smuggled out of the US. The hearing followed closed-door House questioning amid allegations of chip smuggling to China and his relationship with Alice Huang, suspected of ties to Chinese intelligence.",
+   "headline_ar": "رئيس إنفيديا جنسن هوانغ يقر أمام مجلس الشيوخ بتهريب رقائق الشركة",
+   "headline_en": "Nvidia CEO Jensen Huang admits before the Senate that the company's chips are smuggled",
+   "summary_ar": "مثل الرئيس التنفيذي لإنفيديا جنسن هوانغ أمام مجلس الشيوخ الأميركي، بعد جلسات مغلقة في مجلس النواب. وأقر بأن أجهزة تحتوي على رقائق الشركة تُهرَّب. ويأتي ذلك وسط تحقيقات في تهريب رقائق إلى الصين وعلاقته بأليس هوانغ، المشتبه بصلاتها بالاستخبارات الصينية.",
+   "summary_en": "Nvidia CEO Jensen Huang testified before the US Senate after closed-door House sessions. He admitted that computers containing the company's chips are being smuggled. This comes amid probes into chip smuggling to China and his relationship with Alice Huang, suspected of ties to Chinese intelligence.",
    "first_seen": "2026-12-02T08:30:00Z",
    "last_updated": "2026-12-03T21:40:02Z",
-   "article_count": 8,
+   "article_count": 10,
    "outlet_count": 6,
    "coverage": {
     "uae": 2,
     "western": 3,
-    "saudi-arabia": 1,
-    "egypt": 1,
+    "saudi-arabia": 2,
+    "egypt": 2,
     "iran-allies": 1
    },
    "missing_camps": [
@@ -140,33 +250,33 @@
     "note_en": "Widely covered, but not by Qatari-backed outlets.",
     "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
    },
-   "emotion_avg": 26,
+   "emotion_avg": 29,
    "emotion_by_camp": {
-    "uae": 42,
-    "western": 30,
-    "saudi-arabia": 20,
-    "egypt": 5,
+    "uae": 45,
+    "western": 37,
+    "saudi-arabia": 30,
+    "egypt": 10,
     "iran-allies": 10
    },
    "tags": [
     "Nvidia",
     "US-China",
     "Technology",
-    "US Congress"
+    "US Politics"
    ],
    "tags_ar": [
     "إنفيديا",
     "أميركا والصين",
     "التكنولوجيا",
-    "الكونغرس الأميركي"
+    "السياسة الأميركية"
    ]
   },
   {
    "id": "87edb7ff22ab",
-   "headline_ar": "فرنسا توجه اتهامات لبسام الحسن مستشار الأسد السابق بعد تسلمه من لبنان",
-   "headline_en": "France charges former Assad aide Bassam al-Hassan after handover from Lebanon",
-   "summary_ar": "وجّه القضاء الفرنسي إلى اللواء السوري السابق بسام الحسن تهمة التواطؤ في جرائم ضد الإنسانية وجرائم حرب، وأودعه الحبس الاحتياطي. جاء ذلك بعد أن أوقفته السلطات اللبنانية في بيروت بموجب مذكرة توقيف فرنسية صادرة عام 2023 عمّمها الإنتربول، ثم سلّمته إلى فرنسا. وتتعلق التهم بالهجمات الكيميائية في دوما وعدرا والغوطة الشرقية في آب/أغسطس 2013.",
-   "summary_en": "French judges charged former Syrian general Bassam al-Hassan with complicity in crimes against humanity and war crimes, and placed him in pretrial detention. This followed his arrest in Beirut by Lebanese authorities on a 2023 French warrant circulated by Interpol, and his handover to France. The charges relate to the August 2013 chemical attacks in Douma, Adra and Eastern Ghouta.",
+   "headline_ar": "لبنان يسلم اللواء السوري السابق بسام الحسن لفرنسا والقضاء الفرنسي يوجه له اتهامات",
+   "headline_en": "Lebanon hands former Syrian general Bassam al-Hassan to France, which charges him",
+   "summary_ar": "وجّه القضاء الفرنسي إلى اللواء السوري السابق بسام الحسن، المستشار السابق لبشار الأسد، تهمة التواطؤ في جرائم ضد الإنسانية وجرائم حرب، وأودعه الحبس الاحتياطي. جاء ذلك بعد أن أوقفته السلطات اللبنانية في بيروت وسلّمته لفرنسا بموجب مذكرة توقيف فرنسية صادرة عام 2023 عمّمها الإنتربول. وترتبط التهم بالهجمات الكيميائية في الغوطة الشرقية في آب/أغسطس 2013.",
+   "summary_en": "French judges charged former Syrian general Bassam al-Hassan, an ex-adviser to Bashar al-Assad, with complicity in crimes against humanity and war crimes, and placed him in pre-trial detention. This followed his arrest in Beirut and handover by Lebanon under a 2023 French warrant circulated by Interpol. The charges relate to the August 2013 chemical attacks in Eastern Ghouta.",
    "first_seen": "2026-12-02T09:08:16Z",
    "last_updated": "2026-12-03T19:08:12Z",
    "article_count": 6,
@@ -194,42 +304,42 @@
     "note_en": "Widely covered, but not by outlets aligned with Iran and its allies.",
     "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها."
    },
-   "emotion_avg": 22,
+   "emotion_avg": 23,
    "emotion_by_camp": {
-    "western": 11,
-    "uae": 18,
-    "qatar": 45,
+    "western": 12,
+    "uae": 20,
+    "qatar": 40,
     "saudi-arabia": 10,
-    "independent": 38
+    "independent": 45
    },
    "tags": [
     "Syria",
-    "France",
     "Lebanon",
+    "France",
     "Chemical weapons"
    ],
    "tags_ar": [
     "سوريا",
-    "فرنسا",
     "لبنان",
+    "فرنسا",
     "الأسلحة الكيميائية"
    ]
   },
   {
    "id": "bc4a294f7764",
-   "headline_ar": "شركات تكنولوجيا كبرى تدعو إلى تسريع الانتقال للتشفير ما بعد الكم وسط مخاوف من الذكاء الاصطناعي",
-   "headline_en": "Major tech firms urge faster shift to post-quantum encryption amid AI fears",
-   "summary_ar": "أصدرت ثماني شركات تكنولوجيا كبرى، بينها أنثروبيك وأوبن إيه آي وغوغل ومايكروسوفت، بيانا مشتركا يدعم توجيهات وكالة الأمن القومي الأمريكية بتسريع الانتقال إلى معايير التشفير ما بعد الكم. وجاء ذلك بعد إعلان أنثروبيك نتائج أبحاث رياضية في التشفير توصلت إليها بمساعدة نماذج ذكاء اصطناعي غير معلنة. وأكدت جهات رسمية أن الخطر ليس فوريا.",
-   "summary_en": "Eight major tech firms, including Anthropic, OpenAI, Google and Microsoft, issued a joint statement backing US National Security Agency guidance to speed the move to post-quantum encryption. It followed Anthropic's announcement of cryptography research results reached with unreleased AI models. Officials said the threat is not immediate.",
+   "headline_ar": "شركات التكنولوجيا الكبرى تحذر من تهديد الذكاء الاصطناعي لأنظمة التشفير",
+   "headline_en": "Major tech firms warn of AI threat to encryption",
+   "summary_ar": "أصدرت ثماني شركات تكنولوجيا كبرى، بينها أنثروبيك وأوبن إيه آي وغوغل ومايكروسوفت، بيانا مشتركا يدعو المؤسسات إلى الانتقال سريعا إلى معايير التشفير ما بعد الكم، دعما لتحذير من وكالة الأمن القومي الأمريكية. وجاء ذلك بعد أبحاث لأنثروبيك استعانت فيها بنماذج ذكاء اصطناعي، وتزامن مع تراجع حاد في أسعار العملات المشفرة.",
+   "summary_en": "Eight major tech firms, including Anthropic, OpenAI, Google and Microsoft, issued a joint statement urging organisations to move quickly to post-quantum encryption, backing a US National Security Agency warning. It followed Anthropic research aided by AI models and coincided with a sharp fall in cryptocurrency prices.",
    "first_seen": "2026-12-03T08:49:40Z",
    "last_updated": "2026-12-03T21:26:00Z",
-   "article_count": 5,
+   "article_count": 7,
    "outlet_count": 5,
    "coverage": {
     "western": 2,
     "russia": 1,
-    "uae": 1,
-    "qatar": 1
+    "qatar": 2,
+    "uae": 2
    },
    "missing_camps": [
     "saudi-arabia",
@@ -241,48 +351,48 @@
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 31,
+   "emotion_avg": 34,
    "emotion_by_camp": {
-    "western": 30,
+    "western": 28,
     "russia": 40,
-    "uae": 20,
-    "qatar": 35
+    "qatar": 38,
+    "uae": 32
    },
    "tags": [
-    "Technology",
-    "Cybersecurity",
     "Artificial Intelligence",
-    "Encryption"
+    "Cybersecurity",
+    "Encryption",
+    "Cryptocurrency"
    ],
    "tags_ar": [
-    "تكنولوجيا",
-    "الأمن السيبراني",
     "الذكاء الاصطناعي",
-    "التشفير"
+    "الأمن السيبراني",
+    "التشفير",
+    "العملات المشفرة"
    ]
   },
   {
-   "id": "b4a52716cd3a",
-   "headline_ar": "ستة نواب من حزب بينيت يواصلون التفاوض مع آيزنكوت بمعزل عنه",
-   "headline_en": "Six Bennett party MKs continue talks with Eisenkot independently of him",
-   "summary_ar": "أعلن ستة نواب من حزب نفتالي بينيت مواصلة التفاوض مع غادي آيزنكوت بشكل مستقل لتشكيل حكومة، بعد أن وضع بينيت شروطاً صارمة ورفض حكومة أقلية مدعومة من القائمة العربية. وتصف التغطية الخطوة بأنها تعزز موقف آيزنكوت في مفاوضاته مع الأحزاب الحريدية قبل انتهاء مهلته الأحد.",
-   "summary_en": "Six MKs from Naftali Bennett's party announced they would keep negotiating with Gadi Eisenkot independently to form a government, after Bennett set strict conditions and rejected a minority government backed by the Arab list. Coverage says the move strengthens Eisenkot's hand in talks with ultra-Orthodox parties before his Sunday deadline.",
-   "first_seen": "2026-12-03T07:38:20Z",
-   "last_updated": "2026-12-03T21:13:02Z",
-   "article_count": 6,
+   "id": "e59c7699cd98",
+   "headline_ar": "ألمانيا تستدعي السفير الروسي وتزود أوكرانيا بصواريخ دفاع جوي بعد تضرر سفارتها في كييف",
+   "headline_en": "Germany summons Russian envoy and sends air defense missiles to Ukraine after embassy damage in Kyiv",
+   "summary_ar": "أعلنت ألمانيا أنها ستزود أوكرانيا بصواريخ دفاع جوي إضافية من طراز إيريس-تي إس إل إم من مخزون جيشها دون تحديد كميتها. وتربط بعض التغطيات الخطوة بتضرر السفارة الألمانية في كييف خلال هجوم بمسيرات، واستدعاء برلين السفير الروسي، فيما نفى السفير وجود أدلة على مسؤولية روسيا.",
+   "summary_en": "Germany announced it will supply Ukraine with additional IRIS-T SLM air defense missiles from Bundeswehr stocks, without specifying the number. Some coverage links the move to damage to the German embassy in Kyiv during a drone attack and Berlin's summoning of the Russian ambassador, who said no evidence of Russian responsibility was presented.",
+   "first_seen": "2026-12-03T10:19:00Z",
+   "last_updated": "2026-12-03T20:31:00Z",
+   "article_count": 5,
    "outlet_count": 5,
    "coverage": {
-    "turkey": 1,
+    "egypt": 1,
+    "uae": 1,
+    "russia": 1,
     "saudi-arabia": 1,
-    "uae": 2,
-    "iran-allies": 1,
-    "israel": 1
+    "western": 1
    },
    "missing_camps": [
     "qatar",
-    "egypt",
-    "russia",
-    "western",
+    "iran-allies",
+    "turkey",
+    "israel",
     "local-private-owner",
     "independent"
    ],
@@ -290,128 +400,130 @@
     "kind": "ignored",
     "camps": [
      "qatar",
-     "western"
+     "iran-allies"
     ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets and Western public broadcasters.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر وهيئات البث العامة الغربية."
+    "note_en": "Widely covered, but not by Qatari-backed outlets and outlets aligned with Iran and its allies.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
    },
-   "emotion_avg": 20,
+   "emotion_avg": 26,
    "emotion_by_camp": {
-    "turkey": 20,
-    "saudi-arabia": 25,
-    "uae": 20,
-    "iran-allies": 30,
-    "israel": 5
+    "egypt": 10,
+    "uae": 30,
+    "russia": 25,
+    "saudi-arabia": 20,
+    "western": 45
    },
    "tags": [
-    "Israel",
-    "Israeli Politics",
-    "Coalition Talks"
+    "Ukraine",
+    "Russia",
+    "Germany",
+    "Air Defense"
    ],
    "tags_ar": [
-    "إسرائيل",
-    "السياسة الإسرائيلية",
-    "مفاوضات الائتلاف"
+    "أوكرانيا",
+    "روسيا",
+    "ألمانيا",
+    "الدفاع الجوي"
    ]
   },
   {
-   "id": "b28306acc53d",
-   "headline_ar": "منخفض جوي يغرق خيام النازحين في غزة",
-   "headline_en": "Storm floods displaced people's tents in Gaza",
-   "summary_ar": "يضرب منخفض جوي قطاع غزة ويفاقم أوضاع النازحين في الخيام. وحذرت بلدية غزة من طفح بركة الشيخ رضوان بعد توقف مضخاتها، فيما حذرت الأمم المتحدة ومنظمات حقوقية من مخاطر إنسانية متزايدة.",
-   "summary_en": "A winter storm is hitting the Gaza Strip and worsening conditions for displaced people in tents. Gaza's municipality warned the Sheikh Radwan pool could overflow after its pumps stopped, while the UN and rights groups warned of growing humanitarian risks.",
-   "first_seen": "2026-12-02T15:46:43Z",
-   "last_updated": "2026-12-03T21:08:43Z",
-   "article_count": 7,
+   "id": "9b4020ef7dc6",
+   "headline_ar": "قوة الاستقرار الدولية تعتزم نشر 500 جندي في غزة خلال 60 يوماً",
+   "headline_en": "International stabilization force plans to deploy 500 troops in Gaza within 60 days",
+   "summary_ar": "أعلن قائد قوة الاستقرار الدولية في غزة، الجنرال الأميركي جاسبر جيفرز، خطة انتشار تدريجي تبدأ بنحو 500 جندي خلال 60 يوماً، تتركز أولاً في رفح. وتتباين التغطية بين عرض تفاصيل الخطة، والتركيز على صعوبة نزع السلاح، والتشكيك في دور القوة وصلاحياتها.",
+   "summary_en": "The US commander of the international stabilization force in Gaza, Gen. Jasper Jeffers, announced a phased deployment starting with up to 500 troops within 60 days, initially in Rafah. Coverage ranges from detailing the plan, to stressing how hard disarmament is, to questioning the force's role and powers.",
+   "first_seen": "2026-12-02T06:17:35Z",
+   "last_updated": "2026-12-03T18:40:33Z",
+   "article_count": 5,
    "outlet_count": 5,
    "coverage": {
-    "turkey": 1,
-    "egypt": 1,
-    "iran-allies": 4,
-    "uae": 1
+    "israel": 1,
+    "iran-allies": 2,
+    "uae": 1,
+    "saudi-arabia": 1
    },
    "missing_camps": [
     "qatar",
-    "saudi-arabia",
+    "egypt",
+    "turkey",
     "russia",
+    "western",
+    "local-private-owner",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 18,
+   "emotion_by_camp": {
+    "israel": 20,
+    "iran-allies": 20,
+    "uae": 20,
+    "saudi-arabia": 10
+   },
+   "tags": [
+    "Gaza",
+    "Stabilization Force",
+    "Disarmament",
+    "US"
+   ],
+   "tags_ar": [
+    "غزة",
+    "قوة الاستقرار",
+    "نزع السلاح",
+    "الولايات المتحدة"
+   ]
+  },
+  {
+   "id": "fb2e7a66d09a",
+   "headline_ar": "تسريب محادثة منسوبة لماكرون وبيرنهام يدفع موسكو لاستدعاء سفيري فرنسا وبريطانيا",
+   "headline_en": "Leak of conversation attributed to Macron and Burnham prompts Moscow to summon French and British envoys",
+   "summary_ar": "نُشر نص محادثة منسوب إلى الرئيس الفرنسي ماكرون ورئيس الوزراء البريطاني بيرنهام يتناول إطالة حرب أوكرانيا حتى 2029 وخسارة روسيا للقرم وكالينينغراد. اعتبرت موسكو النص صحيحاً واستدعت سفيري البلدين، فيما نفت باريس ولندن صحته ووصفته باريس بأنه تزوير ودعاية روسية.",
+   "summary_en": "A transcript attributed to French President Macron and British PM Burnham circulated, discussing prolonging the Ukraine war to 2029 and Russia losing Crimea and Kaliningrad. Moscow called it genuine and summoned both countries' ambassadors, while Paris and London denied it, with Paris calling it a forgery and Russian propaganda.",
+   "first_seen": "2026-12-03T07:57:41Z",
+   "last_updated": "2026-12-03T22:34:44Z",
+   "article_count": 5,
+   "outlet_count": 4,
+   "coverage": {
+    "russia": 2,
+    "saudi-arabia": 1,
+    "uae": 1,
+    "iran-allies": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "egypt",
+    "turkey",
     "western",
     "israel",
     "local-private-owner",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 45,
+   "emotion_avg": 42,
    "emotion_by_camp": {
-    "turkey": 25,
-    "egypt": 30,
-    "iran-allies": 52,
-    "uae": 50
+    "russia": 58,
+    "saudi-arabia": 15,
+    "uae": 35,
+    "iran-allies": 45
    },
    "tags": [
-    "Gaza",
-    "Humanitarian",
-    "Weather",
-    "Displacement"
+    "Russia",
+    "Ukraine War",
+    "France",
+    "UK"
    ],
    "tags_ar": [
-    "غزة",
-    "إنساني",
-    "الطقس",
-    "النزوح"
-   ]
-  },
-  {
-   "id": "c287ec26a948",
-   "headline_ar": "الحوثيون يعلنون تنفيذ أربع عمليات في العمق السعودي",
-   "headline_en": "Houthis claim four attacks inside Saudi Arabia",
-   "summary_ar": "أعلن المتحدث العسكري باسم الحوثيين يحيى سريع تنفيذ أربع عمليات استهدفت مطار الملك خالد و\"هدفاً حساساً\" في الرياض ومنشآت نفطية وكهربائية ومعسكرات في جيزان وعسير. وأكد وقوع أضرار وخسائر بشرية. وتزامن ذلك مع تصعيد بين الحوثيين والقوات الحكومية اليمنية المدعومة من التحالف بقيادة السعودية.",
-   "summary_en": "Houthi military spokesman Yahya Saree announced four operations targeting King Khalid Airport, a \"sensitive target\" in Riyadh, oil and power facilities, and military camps in Jazan and Asir. He claimed damage and casualties. The claims came amid escalation between the Houthis and Yemeni government forces backed by the Saudi-led coalition.",
-   "first_seen": "2026-12-03T16:19:32Z",
-   "last_updated": "2026-12-03T19:05:00Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "western": 1,
-    "qatar": 1,
-    "iran-allies": 2,
-    "russia": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "uae",
-    "egypt",
-    "turkey",
-    "israel",
-    "local-private-owner",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 36,
-   "emotion_by_camp": {
-    "western": 15,
-    "qatar": 30,
-    "iran-allies": 52,
-    "russia": 30
-   },
-   "tags": [
-    "Yemen",
-    "Saudi Arabia",
-    "Houthis",
-    "Cross-border attacks"
-   ],
-   "tags_ar": [
-    "اليمن",
-    "السعودية",
-    "الحوثيون",
-    "هجمات عابرة للحدود"
+    "روسيا",
+    "حرب أوكرانيا",
+    "فرنسا",
+    "بريطانيا"
    ]
   },
   {
    "id": "80971a9baeb7",
-   "headline_ar": "غارات جوية على صنعاء ومحافظات يمنية توقع قتلى وجرحى",
-   "headline_en": "Airstrikes on Sanaa and other Yemeni provinces kill and wound people",
-   "summary_ar": "أفادت التغطية بأن غارات جوية استهدفت صنعاء وضواحيها ومناطق يمنية أخرى، وأسفرت عن قتلى وجرحى وأضرار في المنازل. تنسب منافذ محور إيران الغارات إلى السعودية، بينما تنقل RT الحصيلة عن صحة الحوثيين دون تسمية الجهة المنفذة.",
-   "summary_en": "Coverage reports that airstrikes hit Sanaa, its outskirts and other Yemeni areas, killing and wounding people and damaging homes. Iran-aligned outlets attribute the strikes to Saudi Arabia, while RT relays the toll from the Houthi health ministry without naming the attacker.",
+   "headline_ar": "غارات جوية على صنعاء وصعدة توقع قتلى وجرحى",
+   "headline_en": "Air strikes on Sanaa and Saada cause deaths and injuries",
+   "summary_ar": "تفيد التغطية بأن غارات جوية استهدفت صنعاء وضواحيها، وتذكر بعض المنافذ صعدة ومحافظات أخرى، وأسفرت عن قتلى وجرحى. وتنسب المنافذ الموالية لإيران الغارات إلى السعودية، بينما تنقل RT أرقام وزارة الصحة في حكومة الحوثيين دون تسمية الجهة المنفذة.",
+   "summary_en": "Coverage reports air strikes on Sanaa and its outskirts, with some outlets also citing Saada and other provinces, causing deaths and injuries. Iran-aligned outlets attribute the strikes to Saudi Arabia, while RT relays figures from the Houthi government's health ministry without naming the attacker.",
    "first_seen": "2026-12-01T23:14:04Z",
    "last_updated": "2026-12-03T21:37:33Z",
    "article_count": 5,
@@ -440,168 +552,75 @@
     "note_en": "Covered almost only by outlets aligned with Iran and its allies and Russian state outlets.",
     "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الرسمية الروسية."
    },
-   "emotion_avg": 44,
+   "emotion_avg": 41,
    "emotion_by_camp": {
     "russia": 15,
-    "iran-allies": 51
+    "iran-allies": 48
    },
    "tags": [
     "Yemen",
-    "Sanaa",
-    "Airstrikes",
-    "Saudi Arabia"
+    "Saudi Arabia",
+    "Air strikes",
+    "Houthis"
    ],
    "tags_ar": [
     "اليمن",
-    "صنعاء",
+    "السعودية",
     "غارات جوية",
-    "السعودية"
+    "الحوثيون"
    ]
   },
   {
-   "id": "fb2e7a66d09a",
-   "headline_ar": "موسكو تتمسك بصحة محادثة مسربة منسوبة لماكرون وبيرنهام ولندن وباريس تنفيان",
-   "headline_en": "Moscow insists leaked Macron-Burnham conversation is genuine as London and Paris deny it",
-   "summary_ar": "تداولت وسائل إعلام نصاً منسوباً لمحادثة بين الرئيس الفرنسي ماكرون ورئيس الوزراء البريطاني بيرنهام يتناول إطالة حرب أوكرانيا حتى 2029 والقرم وكالينينغراد. أكد الكرملين والخارجية الروسية عدم الشك في صحته واستدعت موسكو سفيري البلدين، بينما وصفته باريس ولندن بالمزيف والدعاية الروسية.",
-   "summary_en": "A text attributed to a call between French President Macron and British PM Burnham circulated, discussing prolonging the Ukraine war to 2029, Crimea and Kaliningrad. The Kremlin and Russian foreign ministry said they had no doubt it was genuine and Moscow summoned both ambassadors, while Paris and London called it fake and Russian propaganda.",
-   "first_seen": "2026-12-03T07:57:41Z",
-   "last_updated": "2026-12-03T20:32:35Z",
-   "article_count": 5,
+   "id": "b28306acc53d",
+   "headline_ar": "منخفض جوي يغرق خيام النازحين في غزة ويفاقم الأزمة الإنسانية",
+   "headline_en": "Winter storm floods displaced people's tents in Gaza, deepening humanitarian crisis",
+   "summary_ar": "ضرب منخفض جوي قطاع غزة، فأغرق أكثر من 20 ألف خيمة للنازحين، وأفيد بوفاة طفل وإصابة آخرين. وحذرت بلدية غزة من طفح بركة الشيخ رضوان بسبب توقف المضخات لنقص الزيوت والفلاتر، فيما طالبت منظمات حقوقية بتحرك دولي لإدخال المساعدات.",
+   "summary_en": "A winter storm hit the Gaza Strip, flooding more than 20,000 displaced people's tents; a child was reported dead and others injured. Gaza municipality warned the Sheikh Radwan pond could overflow after pumps stopped for lack of oil and filters, while rights groups urged international action to let aid in.",
+   "first_seen": "2026-12-02T15:46:43Z",
+   "last_updated": "2026-12-03T21:08:43Z",
+   "article_count": 6,
    "outlet_count": 4,
    "coverage": {
-    "russia": 2,
-    "saudi-arabia": 1,
-    "uae": 1,
-    "iran-allies": 1
+    "turkey": 1,
+    "iran-allies": 4,
+    "uae": 1
    },
    "missing_camps": [
     "qatar",
+    "saudi-arabia",
     "egypt",
-    "turkey",
-    "western",
-    "israel",
-    "local-private-owner",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 39,
-   "emotion_by_camp": {
-    "russia": 52,
-    "saudi-arabia": 15,
-    "uae": 30,
-    "iran-allies": 45
-   },
-   "tags": [
-    "Russia",
-    "Ukraine",
-    "France",
-    "UK"
-   ],
-   "tags_ar": [
-    "روسيا",
-    "أوكرانيا",
-    "فرنسا",
-    "بريطانيا"
-   ]
-  },
-  {
-   "id": "b8f82781f24b",
-   "headline_ar": "ألمانيا تزود أوكرانيا بصواريخ دفاع جوي إضافية من طراز آيريس-تي",
-   "headline_en": "Germany to supply Ukraine with additional IRIS-T air defense missiles",
-   "summary_ar": "أعلنت وزارة الدفاع الألمانية أنها ستزود أوكرانيا قريباً بصواريخ دفاع جوي إضافية من طراز آيريس-تي إس إل إم من مخزون الجيش الألماني، دون تحديد عددها. وربطت بعض التغطيات الخطوة بهجوم بمسيّرة ألحق أضراراً بالسفارة الألمانية في كييف، فيما ركزت أخرى على حجم المساعدات الألمانية والموقف الروسي من تسليح كييف.",
-   "summary_en": "Germany's defense ministry announced it will soon supply Ukraine with additional IRIS-T SLM air defense missiles from Bundeswehr stocks, without specifying the number. Some coverage linked the move to a drone attack that damaged the German embassy in Kyiv, while other coverage focused on the scale of German aid and Russia's position on arming Kyiv.",
-   "first_seen": "2026-12-03T18:49:00Z",
-   "last_updated": "2026-12-03T20:31:00Z",
-   "article_count": 4,
-   "outlet_count": 4,
-   "coverage": {
-    "egypt": 1,
-    "uae": 1,
-    "russia": 1,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "turkey",
-    "western",
-    "israel",
-    "local-private-owner",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 22,
-   "emotion_by_camp": {
-    "egypt": 15,
-    "uae": 35,
-    "russia": 25,
-    "saudi-arabia": 15
-   },
-   "tags": [
-    "Ukraine",
-    "Germany",
-    "Russia",
-    "Air Defense"
-   ],
-   "tags_ar": [
-    "أوكرانيا",
-    "ألمانيا",
-    "روسيا",
-    "الدفاع الجوي"
-   ]
-  },
-  {
-   "id": "924b4df2fd88",
-   "headline_ar": "قوة الاستقرار الدولية تعتزم نشر 500 جندي في غزة خلال 60 يوماً",
-   "headline_en": "International stabilization force plans to deploy 500 troops in Gaza within 60 days",
-   "summary_ar": "أعلن قائد قوة الاستقرار الدولية في غزة، الجنرال الأميركي جاسبر جيفرز، خطة انتشار تدريجي تبدأ بنحو 500 جندي خلال 60 يوماً، وتتركز أولاً في رفح. وقال إن الانتشار مرهون بالتزام الأطراف، خاصة بنزع السلاح، الذي وصفه بأنه مهمة معقدة للغاية.",
-   "summary_en": "The commander of the international stabilization force in Gaza, US General Jasper Jeffers, announced a phased deployment starting with up to 500 troops within 60 days, initially in Rafah. He said deployment depends on the parties' compliance, especially on disarmament, which he called a very complex task.",
-   "first_seen": "2026-12-03T10:31:00Z",
-   "last_updated": "2026-12-03T18:40:33Z",
-   "article_count": 4,
-   "outlet_count": 4,
-   "coverage": {
-    "israel": 1,
-    "iran-allies": 1,
-    "uae": 1,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "egypt",
-    "turkey",
     "russia",
     "western",
+    "israel",
     "local-private-owner",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 16,
+   "emotion_avg": 42,
    "emotion_by_camp": {
-    "israel": 20,
-    "iran-allies": 15,
-    "uae": 15,
-    "saudi-arabia": 15
+    "turkey": 45,
+    "iran-allies": 41,
+    "uae": 40
    },
    "tags": [
     "Gaza",
-    "Stabilization Force",
-    "Disarmament",
-    "United States"
+    "Humanitarian crisis",
+    "Weather",
+    "Displacement"
    ],
    "tags_ar": [
     "غزة",
-    "قوة الاستقرار",
-    "نزع السلاح",
-    "الولايات المتحدة"
+    "أزمة إنسانية",
+    "طقس",
+    "نزوح"
    ]
   },
   {
    "id": "b7561c114090",
    "headline_ar": "بغداد وأربيل تتفقان على تسوية ثلاث من أربع قضايا خلافية",
    "headline_en": "Baghdad and Erbil agree to settle three of four disputed issues",
-   "summary_ar": "أُعلن بعد اجتماع للحوار الوطني في بغداد برعاية مجلس القضاء الأعلى عن اتفاق بين الحكومة الاتحادية وإقليم كردستان على تسوية ثلاث قضايا من أصل أربع، مع تشكيل لجنة لمتابعة التنفيذ. لم يكشف البيان الرسمي عن طبيعة القضايا، وتتباين التغطية في تقدير فرص صمود الاتفاق.",
-   "summary_en": "After a national dialogue meeting in Baghdad sponsored by the Supreme Judicial Council, the federal government and the Kurdistan Region were announced to have agreed to settle three of four disputed issues and to form a follow-up committee. The official statement did not name the issues, and coverage differs on the deal's prospects.",
+   "summary_ar": "أُعلن عقب اجتماع للحوار الوطني في بغداد في الأول من ديسمبر 2026 برعاية مجلس القضاء الأعلى التوافق على تسوية ثلاث من أصل أربع قضايا خلافية بين الحكومة الاتحادية وإقليم كردستان، مع بقاء قضية عالقة وتشكيل لجنة لمتابعة التنفيذ. ولم يكشف البيان الرسمي عن القضايا أو جدول التنفيذ، فيما تباينت التغطيات بين قراءة الاتفاق هدنة قابلة للتعثر وبين وصفه تحولا نحو حسم الخلافات.",
+   "summary_en": "After a national dialogue meeting in Baghdad on 1 December 2026 under the Supreme Judicial Council, it was announced that the federal government and the Kurdistan Region agreed to settle three of four disputed issues, with one left pending and a committee formed to follow up. The official statement did not name the issues or set a timeline; coverage differed on whether the deal is a fragile truce or a turning point.",
    "first_seen": "2026-12-02T08:51:28Z",
    "last_updated": "2026-12-03T18:10:49Z",
    "article_count": 5,
@@ -622,10 +641,10 @@
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 20,
+   "emotion_avg": 17,
    "emotion_by_camp": {
-    "qatar": 17,
-    "uae": 30,
+    "qatar": 13,
+    "uae": 25,
     "western": 20
    },
    "tags": [
@@ -642,11 +661,63 @@
    ]
   },
   {
+   "id": "5f611e7f441b",
+   "headline_ar": "إثيوبيا تقر تعديلات دستورية تمهد لتولي آبي أحمد الرئاسة",
+   "headline_en": "Ethiopia approves constitutional changes paving way for Abiy Ahmed presidency",
+   "summary_ar": "أقر البرلمان الإثيوبي يوم الخميس تعديلات دستورية تنقل البلاد من النظام البرلماني إلى نظام رئاسي بصلاحيات تنفيذية، استناداً إلى توصيات حوار وطني. ويُتوقع أن يتولى رئيس الوزراء آبي أحمد المنصب الجديد، فيما تختلف التغطية حول موعد التنفيذ وتقييم الخطوة.",
+   "summary_en": "Ethiopia's parliament on Thursday approved constitutional amendments shifting the country from a parliamentary to a presidential system with executive powers, based on a national dialogue's recommendations. Prime Minister Abiy Ahmed is expected to take the new post, while coverage differs on timing and on how to assess the move.",
+   "first_seen": "2026-12-03T14:22:00Z",
+   "last_updated": "2026-12-03T19:28:40Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "russia": 1,
+    "saudi-arabia": 2
+   },
+   "missing_camps": [
+    "qatar",
+    "uae",
+    "egypt",
+    "iran-allies",
+    "turkey",
+    "western",
+    "israel",
+    "local-private-owner",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "saudi-arabia",
+     "russia"
+    ],
+    "note_en": "Covered almost only by Saudi-backed outlets and Russian state outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الرسمية الروسية."
+   },
+   "emotion_avg": 12,
+   "emotion_by_camp": {
+    "russia": 10,
+    "saudi-arabia": 12
+   },
+   "tags": [
+    "Ethiopia",
+    "Constitution",
+    "Abiy Ahmed",
+    "Horn of Africa"
+   ],
+   "tags_ar": [
+    "إثيوبيا",
+    "الدستور",
+    "آبي أحمد",
+    "القرن الأفريقي"
+   ]
+  },
+  {
    "id": "7e794aa69a6a",
-   "headline_ar": "اليونسكو تدرج فن الزليج في قائمة التراث غير المادي بملف جزائري",
-   "headline_en": "UNESCO adds zellige to intangible heritage list on Algeria's file",
-   "summary_ar": "أدرجت اليونسكو فن الزليج ضمن قائمة التراث الثقافي غير المادي للبشرية بناءً على ملف قدمته الجزائر. رحّبت الجزائر بالقرار، فيما أشارت الصحافة المغربية إلى أن القرار لا يعني إقراراً بالأصل أو الملكية الحصرية. وتتراوح التغطية بين تقديم الحدث كنجاح جزائري وتصويره كفصل جديد في خلاف هوياتي بين الجزائر والمغرب.",
-   "summary_en": "UNESCO added the art of zellige to its list of the Intangible Cultural Heritage of Humanity, based on a file submitted by Algeria. Algeria welcomed the decision, while Moroccan media stressed that it does not recognise origin or exclusive ownership. Coverage ranges from presenting it as an Algerian success to framing it as a new round in an Algeria-Morocco identity dispute.",
+   "headline_ar": "اليونسكو تدرج فن الزليج ضمن التراث غير المادي بملف جزائري",
+   "headline_en": "UNESCO lists zellige as intangible heritage on an Algerian file",
+   "summary_ar": "أدرجت اليونسكو فن الزليج في قائمة التراث الثقافي غير المادي للبشرية بناءً على ملف قدمته الجزائر. رحبت الجزائر بالقرار، فيما أشارت صحف مغربية إلى أن الإدراج لا يعني إقرارًا بالأصل أو الملكية الحصرية. ويأتي ذلك وسط تنافس ثقافي وأزمة دبلوماسية بين البلدين.",
+   "summary_en": "UNESCO added zellige to its list of intangible cultural heritage of humanity, based on a file submitted by Algeria. Algeria welcomed the decision, while Moroccan media noted the listing does not recognise origin or exclusive ownership. It comes amid cultural rivalry and a diplomatic crisis between the two countries.",
    "first_seen": "2026-12-03T09:48:00Z",
    "last_updated": "2026-12-03T18:04:00Z",
    "article_count": 3,
@@ -675,16 +746,16 @@
     "note_en": "Covered almost only by Saudi-backed outlets and Western public broadcasters.",
     "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية وهيئات البث العامة الغربية."
    },
-   "emotion_avg": 22,
+   "emotion_avg": 23,
    "emotion_by_camp": {
-    "western": 22,
+    "western": 25,
     "saudi-arabia": 20
    },
    "tags": [
     "UNESCO",
     "Algeria",
     "Morocco",
-    "Cultural Heritage"
+    "Cultural heritage"
    ],
    "tags_ar": [
     "اليونسكو",
@@ -695,10 +766,10 @@
   },
   {
    "id": "6c1376a3e2c7",
-   "headline_ar": "الإمارات تنسحب من المجموعة الرباعية المعنية بالسودان",
-   "headline_en": "UAE withdraws from the Quad group on Sudan",
-   "summary_ar": "أعلنت الإمارات انسحابها الفوري من المجموعة الرباعية المعنية بإنهاء الحرب في السودان. وتقول أبوظبي إن السبب غياب التوافق داخل المجموعة، بينما رحبت الحكومة السودانية بالخطوة. وتطرح التغطية تساؤلات عن أثر القرار على جهود الوساطة.",
-   "summary_en": "The UAE announced its immediate withdrawal from the Quad group working to end Sudan's war. Abu Dhabi cited a lack of consensus within the group, and the Sudanese government welcomed the move. Coverage asks how the decision will affect mediation efforts.",
+   "headline_ar": "الإمارات تنسحب من الرباعية المعنية بالسودان",
+   "headline_en": "UAE withdraws from the Sudan Quad group",
+   "summary_ar": "أعلنت الإمارات انسحابها الفوري من المجموعة الرباعية الساعية إلى إنهاء الحرب في السودان. وتتناول التغطية دوافع الخطوة وأثرها على جهود الوساطة المتعثرة.",
+   "summary_en": "The UAE announced its immediate withdrawal from the Quad group seeking to end the war in Sudan. Coverage examines the motives behind the move and its effect on stalled mediation efforts.",
    "first_seen": "2026-12-03T10:46:19Z",
    "last_updated": "2026-12-03T17:25:14Z",
    "article_count": 3,
@@ -727,74 +798,22 @@
     "note_en": "Covered almost only by outlets aligned with Iran and its allies and Western public broadcasters.",
     "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها وهيئات البث العامة الغربية."
    },
-   "emotion_avg": 13,
+   "emotion_avg": 17,
    "emotion_by_camp": {
-    "western": 18,
+    "western": 22,
     "iran-allies": 5
    },
    "tags": [
     "Sudan",
     "UAE",
     "Diplomacy",
-    "Quad"
+    "Sudan Quad"
    ],
    "tags_ar": [
     "السودان",
     "الإمارات",
     "دبلوماسية",
     "الرباعية"
-   ]
-  },
-  {
-   "id": "4e37b544a0bc",
-   "headline_ar": "طهران تستضيف قمة منظمة التعاون الاقتصادي (إيكو)",
-   "headline_en": "Tehran hosts the Economic Cooperation Organization (ECO) summit",
-   "summary_ar": "تستضيف طهران قمة منظمة التعاون الاقتصادي (إيكو) بمشاركة قادة ومسؤولين من دول أعضاء وغير أعضاء. ركزت وسائل الإعلام الإيرانية على التعاون الاقتصادي وعلى القمة كدليل على فشل عزل إيران، بينما ركزت العربية على لقاء رئيس وزراء باكستان بالرئيس بزشكيان.",
-   "summary_en": "Tehran is hosting the Economic Cooperation Organization (ECO) summit with leaders and officials from member and non-member states. Iranian outlets stressed economic cooperation and cast the summit as proof that efforts to isolate Iran have failed, while Al Arabiya focused on Pakistan's prime minister meeting President Pezeshkian.",
-   "first_seen": "2026-12-02T12:17:17Z",
-   "last_updated": "2026-12-03T15:53:20Z",
-   "article_count": 5,
-   "outlet_count": 3,
-   "coverage": {
-    "iran-allies": 4,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "uae",
-    "egypt",
-    "turkey",
-    "russia",
-    "western",
-    "israel",
-    "local-private-owner",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "saudi-arabia",
-     "iran-allies"
-    ],
-    "note_en": "Covered almost only by Saudi-backed outlets and outlets aligned with Iran and its allies.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
-   },
-   "emotion_avg": 21,
-   "emotion_by_camp": {
-    "iran-allies": 24,
-    "saudi-arabia": 10
-   },
-   "tags": [
-    "Iran",
-    "ECO",
-    "Regional Diplomacy",
-    "Economy"
-   ],
-   "tags_ar": [
-    "إيران",
-    "إيكو",
-    "الدبلوماسية الإقليمية",
-    "الاقتصاد"
    ]
   }
  ]

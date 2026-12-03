@@ -1,22 +1,22 @@
 {
  "id": "b28306acc53d",
- "headline_ar": "منخفض جوي يغرق خيام النازحين في غزة",
- "headline_en": "Storm floods displaced people's tents in Gaza",
- "summary_ar": "يضرب منخفض جوي قطاع غزة ويفاقم أوضاع النازحين في الخيام. وحذرت بلدية غزة من طفح بركة الشيخ رضوان بعد توقف مضخاتها، فيما حذرت الأمم المتحدة ومنظمات حقوقية من مخاطر إنسانية متزايدة.",
- "summary_en": "A winter storm is hitting the Gaza Strip and worsening conditions for displaced people in tents. Gaza's municipality warned the Sheikh Radwan pool could overflow after its pumps stopped, while the UN and rights groups warned of growing humanitarian risks.",
+ "headline_ar": "منخفض جوي يغرق خيام النازحين في غزة ويفاقم الأزمة الإنسانية",
+ "headline_en": "Winter storm floods displaced people's tents in Gaza, deepening humanitarian crisis",
+ "summary_ar": "ضرب منخفض جوي قطاع غزة، فأغرق أكثر من 20 ألف خيمة للنازحين، وأفيد بوفاة طفل وإصابة آخرين. وحذرت بلدية غزة من طفح بركة الشيخ رضوان بسبب توقف المضخات لنقص الزيوت والفلاتر، فيما طالبت منظمات حقوقية بتحرك دولي لإدخال المساعدات.",
+ "summary_en": "A winter storm hit the Gaza Strip, flooding more than 20,000 displaced people's tents; a child was reported dead and others injured. Gaza municipality warned the Sheikh Radwan pond could overflow after pumps stopped for lack of oil and filters, while rights groups urged international action to let aid in.",
  "first_seen": "2026-12-02T15:46:43Z",
  "last_updated": "2026-12-03T21:08:43Z",
- "article_count": 7,
- "outlet_count": 5,
+ "article_count": 6,
+ "outlet_count": 4,
  "coverage": {
   "turkey": 1,
-  "egypt": 1,
   "iran-allies": 4,
   "uae": 1
  },
  "missing_camps": [
   "qatar",
   "saudi-arabia",
+  "egypt",
   "russia",
   "western",
   "israel",
@@ -24,64 +24,56 @@
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 45,
+ "emotion_avg": 42,
  "emotion_by_camp": {
-  "turkey": 25,
-  "egypt": 30,
-  "iran-allies": 52,
-  "uae": 50
+  "turkey": 45,
+  "iran-allies": 41,
+  "uae": 40
  },
  "tags": [
   "Gaza",
-  "Humanitarian",
+  "Humanitarian crisis",
   "Weather",
   "Displacement"
  ],
  "tags_ar": [
   "غزة",
-  "إنساني",
-  "الطقس",
-  "النزوح"
+  "أزمة إنسانية",
+  "طقس",
+  "نزوح"
  ],
  "articles": [
   {
    "outlet_id": "anadolu-agency-arabic",
    "url": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%AA%D9%88%D9%82%D9%81-%D9%85%D8%B6%D8%AE%D8%A7%D8%AA-%D8%A8%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B1%D8%B6%D9%88%D8%A7%D9%86-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%B7%D9%81%D8%AD%D9%87%D8%A7-%D9%88%D8%BA%D8%B1%D9%82-%D9%85%D8%AD%D9%8A%D8%B7%D9%87%D8%A7/4147284",
    "title": "بلدية غزة: توقف مضخات بركة الشيخ رضوان يهدد بطفحها وغرق محيطها",
-   "title_en": "Gaza Municipality: Halt of Sheikh Radwan pool pumps threatens overflow and flooding of its surroundings",
+   "title_en": "Gaza municipality: halted Sheikh Radwan pond pumps threaten overflow and flooding of surroundings",
    "published_at": "2026-12-03T21:08:43Z",
    "via": "rss",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يقدم الأزمة كمشكلة خدمات بلدية ناجمة عن نقص قطع التشغيل.",
-   "framing_en": "Frames the crisis as a municipal services problem caused by missing operating supplies."
-  },
-  {
-   "outlet_id": "al-ahram",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VdTRpeGV5aG1tVjZ2X1Q0OEhWcGJwQmp3b2FmbkFDUEFzekpoRUpxd1UwWm01NW0tWFlpY2JScWI0elVuTXlqSzZCRThFQUJPYTBEVENn?oc=5",
-   "title": "الأمم المتحدة تحذر من مخاطر هائلة في غزة حال تجدد الفيضانات",
-   "title_en": "UN warns of enormous risks in Gaza if flooding recurs",
-   "published_at": "2026-12-03T19:41:00Z",
-   "via": "google_news",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يقدم الحدث عبر تحذير أممي من خطر مستقبلي.",
-   "framing_en": "Frames the event through a UN warning of future risk."
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxNcFVNUUhQbHh5ZjVzenI1Mm5ocFF1Y0xURDRvdGxiUFp2Rnk2TUROcWhJS3NieVQ4ZXNMa0Fpdmt0RzM5dm01QksyYm16eWI4UlJrWHA0NktEMmFsZmgzNm1KRS1rWW1zZk51ZEZ0MHR1dHd6ZmtiLUN5dERmRkY1MjFzSjhhb25WQ2llb2ZiMGlaTUVGMEU5R0swdHRsWHU5ck0yYm5iUk5vdXVLZ1dQbzUtU29nb2VRWmRDMmR5MFhQU1VhVEpIWE96MTBNcVotQXhoQmFTN3FZX1R1UWkwZHFidDItdjJ3VEpSVnVvVVNPTmFseUJVTkgyZkpKbUh6Qm9NdkNxbjFtcWxBUlhzbHFNWjJmX2J5OXh5WGhMXzQ3a0xIc1FIcVhkUUNmdmRiVjZuNWhETk5fc05tb1I5dTViajNHQUxsZDRfV1RCUlVqa2FLWmg2NmpHOGxZMmhzN195ZmJ3bDhIVE9VM2FKX0lZZnIzUENNQm95WVpHUzAxbXRENExiS3o0WFdqaFI0OGVESHdZXzNGTF9zNFBDOUxlWTBZNU1pV2VHRkdsTXE4dFF0bGoxZjQ5M25CdmMzLThJdFhUckR0aDhMeGdyM2VVREhoT0FKWWRPdDg1M1dsYkFJdVY4Q0RBX3NxZkkyb1dKX1lhUkpCZjgtUmNTZDlLYkRuRXFlb1hFZGdIX19LaDE0c2lsaW5pZVNRX3lIMkJRZ3hCdUZNOFBaQ3NJTjZYSmhiU1RYcDVjeU9TMmd5MmZxd0tNbXFiTHU?oc=5",
-   "title": "أزمات انسانية في غزة جراء الشتاء وتعقيدات متزايدة تواجه تأليف الحكومة الإسرائيلية",
-   "title_en": "Humanitarian crises in Gaza due to winter, and growing complications facing formation of the Israeli government",
-   "published_at": "2026-12-03T14:00:00Z",
-   "via": "google_news",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يضع معاناة غزة الشتوية إلى جانب الأزمة السياسية الإسرائيلية.",
-   "framing_en": "Places Gaza's winter suffering alongside Israel's political troubles."
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "حرب الإبادة الجماعية الإسرائيلية",
+     "text_en": "Israeli genocidal war",
+     "why_ar": "توصيف قانوني وسياسي حاد يتبناه صوت الوكالة نفسها",
+     "why_en": "Strong legal-political label used in the agency's own voice"
+    },
+    {
+     "text": "في العراء دون أدنى مقومات الحماية",
+     "text_en": "in the open without the slightest means of protection",
+     "why_ar": "صياغة تستدعي التعاطف",
+     "why_en": "Wording designed to evoke sympathy"
+    },
+    {
+     "text": "ساعدونا على منع الكارثة قبل وقوعها",
+     "text_en": "Help us prevent the disaster before it happens",
+     "why_ar": "نداء استغاثة مقتبس يعزز الإلحاح",
+     "why_en": "Quoted plea that heightens urgency"
+    }
+   ],
+   "framing_ar": "يؤطر الأزمة كخطر بيئي وصحي ناجم عن نقص المستلزمات وتقاعس دولي في سياق إبادة إسرائيلية.",
+   "framing_en": "Frames the crisis as an environmental and health threat caused by supply shortages and international inaction amid Israeli genocide."
   },
   {
    "outlet_id": "al-mayadeen",
@@ -90,50 +82,57 @@
    "title_en": "Gaza: 226,000 people in the open amid harsh humanitarian conditions",
    "published_at": "2026-12-03T12:00:00Z",
    "via": "google_news",
-   "emotion": 40,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "في العراء",
-     "text_en": "in the open",
-     "why_ar": "يبرز التشرد الكامل وانعدام المأوى.",
-     "why_en": "Stresses total homelessness and lack of shelter."
+     "text": "ظروف إنسانية قاسية",
+     "text_en": "harsh humanitarian conditions",
+     "why_ar": "وصف عاطفي معتدل",
+     "why_en": "Mildly emotive description"
     }
    ],
-   "framing_ar": "يركز على حجم المشردين بالأرقام.",
-   "framing_en": "Focuses on the scale of the homeless through numbers."
+   "framing_ar": "يركز على حجم المتضررين بالأرقام.",
+   "framing_en": "Focuses on the scale of those affected through numbers."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPOFViMngxOHZsMGdWRkJXRHhidUlFTGhCMTJZUGRubDRyQjhwNVZaaWcxQlAxOVBrQ2I4RHhpNjY5ZmRBemR1RnlmNlprWDFqNTJ1Rk1GX1NCUU0yZEt3b1FUa043dVN4RFVDd25RY2k1YzRZMkxKYXlULWkxSmprVzdhNFpyekpsUkpFQlJpYjZaSEpBa3FsOVlBZ0Voa0w0dkhyamVGNEIzaVRURlBlMXk4XzZpTFJYRGEyeXd5VkxIdmEtUWFkTmFEaENyX0pmanVybXV2d2h4NTV6RFlTSWdfZmY3MkNQTkVrbHRZNUpsTy1SZUNHVDdCQmFCVm9oU1JfcHJsbjBZSHZxaGgzQ0lVTEtDV1dlNW5BSjJmWjVUVmdZWTl1NkVUdndlV0NLMVpDZG9ENmZoQ1FnZkxPVTg1VDJyZE40TjhJREFPc1NtNWRJb3pDMjBGdXpjWmEyTENCTE1iaVhzVjlaZ0hwZXNQN1JlcXhlcE9TNDB3OHp0ZjlMSlFHcV9zRVNocFJmN0JUdk1JSUlSSkNfWURENGFQZmVYR0VXRGlwNElXNFRSV3U5Z2FGakt1VENsMFRCdlZCb3VFU0M1REItTnNXOFZiLUd0dHdLWVV5SFBlTFBvcjhqTGVzRW1B?oc=5",
+   "title": "وفاة طفل وإصابة آخرين في قطاع غزة من جراء المنخفض الجوي.. وغرق أكثر من 20 ألف خيمة",
+   "title_en": "Child dies, others injured in Gaza Strip due to storm.. more than 20,000 tents flooded",
+   "published_at": "2026-12-03T11:40:54Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير إخباري مباشر عن الخسائر البشرية والمادية.",
+   "framing_en": "Straight news report on human and material losses."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1908765-%D8%BA%D8%B2%D8%A9-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%B4%D8%AA%D8%A7%D8%A1-%D9%82%D8%A7%D8%B3%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9",
    "title": "غزة تواجه شتاء قاسيا.. تحذيرات من كارثة إنسانية",
-   "title_en": "Gaza faces a harsh winter.. warnings of a humanitarian catastrophe",
+   "title_en": "Gaza faces a harsh winter.. warnings of humanitarian catastrophe",
    "published_at": "2026-12-03T10:10:13Z",
    "via": "rss",
-   "emotion": 50,
+   "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "كارثة إنسانية",
      "text_en": "humanitarian catastrophe",
-     "why_ar": "وصف قوي يرفع حدة الخطر.",
-     "why_en": "Strong label that heightens the sense of danger."
+     "why_ar": "تهويل مأخوذ من تحذيرات المنظمات",
+     "why_en": "Alarm term drawn from rights groups' warnings"
     },
     {
-     "text": "محاسبة إسرائيل",
-     "text_en": "holding Israel accountable",
-     "why_ar": "يحمّل إسرائيل المسؤولية صراحة عبر المنظمات.",
-     "why_en": "Explicitly assigns responsibility to Israel via the groups."
-    },
-    {
-     "text": "أمر غير مقبول",
-     "text_en": "unacceptable",
-     "why_ar": "حكم قيمي منقول عن المنظمات.",
-     "why_en": "A value judgement quoted from the groups."
+     "text": "ما وصفته بانتهاكات",
+     "text_en": "what it described as violations",
+     "why_ar": "نسب التوصيف للمنظمات مع إبقاء مسافة",
+     "why_en": "Attributes the label to the groups, keeping distance"
     }
    ],
-   "framing_ar": "يربط معاناة الشتاء بالهجمات الإسرائيلية وقيود المساعدات وغياب المحاسبة الدولية.",
-   "framing_en": "Links winter suffering to Israeli attacks, aid restrictions and lack of international accountability."
+   "framing_ar": "يؤطر الشتاء ضمن أزمة إنسانية أوسع سببها الهجمات الإسرائيلية وقيود المساعدات، عبر صوت منظمات أميركية.",
+   "framing_en": "Frames winter within a wider humanitarian crisis caused by Israeli attacks and aid restrictions, via US rights groups."
   },
   {
    "outlet_id": "al-alam",
@@ -142,18 +141,18 @@
    "title_en": "Fuel crisis and a harsh storm… Gaza faces a \"double death\"",
    "published_at": "2026-12-02T20:55:47Z",
    "via": "google_news",
-   "emotion": 70,
+   "emotion": 60,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "موتاً مزدوجاً",
-     "text_en": "a double death",
-     "why_ar": "تعبير درامي يصور الخطر كموت محتوم.",
-     "why_en": "Dramatic phrase depicting the danger as certain death."
+     "text_en": "double death",
+     "why_ar": "تعبير درامي يضاعف الإحساس بالخطر",
+     "why_en": "Dramatic phrase amplifying the sense of danger"
     }
    ],
-   "framing_ar": "يقدم الطقس ونقص الوقود كخطرين قاتلين متزامنين.",
-   "framing_en": "Presents weather and fuel shortage as twin deadly threats."
+   "framing_ar": "يربط أزمة الوقود بالمنخفض كتهديد مضاعف للحياة.",
+   "framing_en": "Links the fuel crisis and storm as a compounded threat to life."
   },
   {
    "outlet_id": "al-alam",
@@ -162,128 +161,170 @@
    "title_en": "Gaza drowns in rain.. and the displaced face death inside the tents",
    "published_at": "2026-12-02T15:46:43Z",
    "via": "google_news",
-   "emotion": 70,
+   "emotion": 60,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "غزّة تغرق",
      "text_en": "Gaza drowns",
-     "why_ar": "تعميم مجازي يصور القطاع كله غارقًا.",
-     "why_en": "Metaphorical generalisation depicting the whole Strip as drowning."
+     "why_ar": "تعميم مجازي درامي",
+     "why_en": "Dramatic metaphorical generalization"
     },
     {
      "text": "يواجهون الموت داخل الخيام",
      "text_en": "face death inside the tents",
-     "why_ar": "يضخم الخطر إلى مستوى الموت.",
-     "why_en": "Escalates the risk to the level of death."
+     "why_ar": "تصوير مأساوي للنازحين",
+     "why_en": "Tragic portrayal of the displaced"
     }
    ],
    "framing_ar": "يصور النازحين كضحايا يواجهون الموت بسبب الأمطار.",
-   "framing_en": "Portrays the displaced as victims facing death from the rains."
+   "framing_en": "Portrays the displaced as victims facing death from the rain."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "منخفض جوي وشتاء قاسٍ يضربان قطاع غزة.",
-   "text_en": "A storm and harsh winter are hitting the Gaza Strip."
+   "text_ar": "يواجه النازحون في غزة ظروفاً شتوية قاسية تهدد حياتهم.",
+   "text_en": "Displaced people in Gaza face harsh winter conditions that threaten their lives.",
+   "highlights_ar": [
+    "النازحون في غزة",
+    "شتوية قاسية"
+   ],
+   "highlights_en": [
+    "Displaced people in Gaza",
+    "harsh winter conditions"
+   ]
   },
   {
-   "text_ar": "النازحون في غزة يعيشون ظروفًا إنسانية صعبة تتفاقم بسبب الطقس.",
-   "text_en": "Displaced people in Gaza face severe humanitarian conditions worsened by the weather."
+   "text_ar": "أدى المنخفض الجوي إلى غرق أكثر من 20 ألف خيمة.",
+   "text_en": "The winter storm flooded more than 20,000 tents.",
+   "highlights_ar": [
+    "المنخفض الجوي",
+    "أكثر من 20 ألف خيمة"
+   ],
+   "highlights_en": [
+    "winter storm",
+    "more than 20,000 tents"
+   ]
   },
   {
-   "text_ar": "جهات محلية ودولية تحذر من تفاقم المخاطر.",
-   "text_en": "Local and international bodies are warning of growing risks."
+   "text_ar": "أفيد بـوفاة طفل وإصابة آخرين جراء المنخفض.",
+   "text_en": "A child died and others were injured due to the storm.",
+   "highlights_ar": [
+    "وفاة طفل",
+    "إصابة آخرين"
+   ],
+   "highlights_en": [
+    "child died",
+    "others were injured"
+   ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الهجمات الإسرائيلية والقيود على المساعدات سبب رئيسي لتفاقم الأزمة، ويجب محاسبة إسرائيل.",
-   "claim_en": "Israeli attacks and aid restrictions are a main cause of the worsening crisis, and Israel should be held accountable.",
+   "claim_ar": "226 ألف شخص باتوا في العراء.",
+   "claim_en": "226,000 people have been left in the open.",
    "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "turkey"
+   ],
+   "asserted_by_outlets": [
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "anadolu-agency-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الأزمة ناتجة عن الهجمات الإسرائيلية والقيود على دخول المساعدات.",
+   "claim_en": "The crisis stems from Israeli attacks and restrictions on aid entry.",
+   "asserted_by": [
+    "turkey",
     "uae"
    ],
    "disputed_by": [],
    "asserted_by_outlets": [
+    "anadolu-agency-arabic",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": []
   },
   {
-   "claim_ar": "نقص زيوت المحركات والفلاتر أوقف مضخات بركة الشيخ رضوان.",
-   "claim_en": "A shortage of engine oil and filters stopped the Sheikh Radwan pool pumps.",
+   "claim_ar": "ما يجري في غزة حرب إبادة جماعية إسرائيلية.",
+   "claim_en": "What is happening in Gaza is an Israeli genocidal war.",
    "asserted_by": [
+    "turkey"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "anadolu-agency-arabic"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "نقص الوقود ومستلزمات التشغيل يفاقم الكارثة.",
+   "claim_en": "Shortage of fuel and operating supplies is worsening the disaster.",
+   "asserted_by": [
+    "iran-allies",
     "turkey"
    ],
    "disputed_by": [],
    "asserted_by_outlets": [
+    "al-alam",
     "anadolu-agency-arabic"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "أزمة الوقود تضاعف خطر المنخفض الجوي على السكان.",
-   "claim_en": "A fuel crisis compounds the storm's danger to residents.",
-   "asserted_by": [
-    "iran-allies"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-alam"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "226 ألف شخص في العراء.",
-   "claim_en": "226,000 people are in the open.",
-   "asserted_by": [
-    "iran-allies"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-mayadeen"
    ],
    "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "وصف الوضع الإنساني",
-   "concept_en": "Describing the humanitarian situation",
+   "concept_ar": "الحرب الإسرائيلية على غزة",
+   "concept_en": "Israel's war on Gaza",
    "terms": [
     {
-     "term": "موتاً مزدوجاً",
-     "term_en": "a double death",
+     "term": "حرب الإبادة الجماعية الإسرائيلية",
+     "term_en": "Israeli genocidal war",
      "camps": [
-      "iran-allies"
+      "turkey"
      ],
      "outlets": [
-      "al-alam"
+      "anadolu-agency-arabic"
      ]
     },
     {
-     "term": "كارثة إنسانية",
-     "term_en": "humanitarian catastrophe",
+     "term": "الهجمات الإسرائيلية",
+     "term_en": "Israeli attacks",
      "camps": [
       "uae"
      ],
      "outlets": [
       "sky-news-arabia"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "concept_ar": "موت الطفل والمخاطر على النازحين",
+   "concept_en": "The child's death and danger to the displaced",
+   "terms": [
     {
-     "term": "مخاطر هائلة",
-     "term_en": "enormous risks",
+     "term": "مصرع طفل",
+     "term_en": "a child perished",
      "camps": [
-      "egypt"
+      "turkey"
      ],
      "outlets": [
-      "al-ahram"
+      "anadolu-agency-arabic"
      ]
     },
     {
-     "term": "أزمات انسانية",
-     "term_en": "humanitarian crises",
+     "term": "وفاة طفل",
+     "term_en": "death of a child",
      "camps": [
       "iran-allies"
      ],
@@ -291,22 +332,6 @@
       "al-mayadeen"
      ]
     },
-    {
-     "term": "يزداد خطورة",
-     "term_en": "growing more dangerous",
-     "camps": [
-      "turkey"
-     ],
-     "outlets": [
-      "anadolu-agency-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "وضع النازحين",
-   "concept_en": "Situation of the displaced",
-   "terms": [
     {
      "term": "يواجهون الموت داخل الخيام",
      "term_en": "facing death inside the tents",
@@ -316,26 +341,6 @@
      "outlets": [
       "al-alam"
      ]
-    },
-    {
-     "term": "في العراء",
-     "term_en": "out in the open",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen"
-     ]
-    },
-    {
-     "term": "تهدد حياة آلاف العائلات الفلسطينية النازحة",
-     "term_en": "threaten the lives of thousands of displaced Palestinian families",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
     }
    ]
   }
@@ -343,26 +348,17 @@
  "blame_map": [
   {
    "camp": "turkey",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "سكان مدينة غزة",
-   "victim_en": "Residents of Gaza City",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "egypt",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "سكان غزة",
-   "victim_en": "Gaza's residents",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
+   "villain_ar": "الحرب الإسرائيلية وضعف استجابة الجهات الدولية",
+   "villain_en": "Israel's war and weak response by international bodies",
+   "victim_ar": "النازحون في غزة وسكان محيط البركة",
+   "victim_en": "Gaza's displaced and residents near the pond",
+   "hero_ar": "طواقم بلدية غزة",
+   "hero_en": "Gaza municipality crews"
   },
   {
    "camp": "iran-allies",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
+   "villain_ar": "لا أحد (أزمة الوقود دون تسمية مسؤول)",
+   "villain_en": "none (fuel crisis, no party named)",
    "victim_ar": "النازحون في الخيام",
    "victim_en": "Displaced people in tents",
    "hero_ar": "لا أحد",
@@ -370,12 +366,12 @@
   },
   {
    "camp": "uae",
-   "villain_ar": "إسرائيل",
-   "villain_en": "Israel",
+   "villain_ar": "إسرائيل وغياب المحاسبة الدولية",
+   "villain_en": "Israel and lack of international accountability",
    "victim_ar": "العائلات الفلسطينية النازحة",
    "victim_en": "Displaced Palestinian families",
    "hero_ar": "منظمات حقوقية أميركية",
-   "hero_en": "US human rights groups"
+   "hero_en": "US rights organizations"
   }
  ],
  "conflict_flags": []

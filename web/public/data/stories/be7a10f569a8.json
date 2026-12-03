@@ -1,18 +1,18 @@
 {
  "id": "be7a10f569a8",
- "headline_ar": "رئيس إنفيديا يقر أمام مجلس الشيوخ الأميركي بتهريب أجهزة تحتوي رقائق الشركة",
- "headline_en": "Nvidia CEO admits before US Senate that computers with company chips are smuggled",
- "summary_ar": "مثل جنسن هوانغ، الرئيس التنفيذي لإنفيديا، أمام مجلس الشيوخ الأميركي في جلسة علنية، وأقر بأن أجهزة تحتوي رقائق الشركة تُهرَّب إلى خارج الولايات المتحدة. تأتي الجلسة بعد استجواب مغلق في مجلس النواب، وسط اتهامات بتهريب رقائق إلى الصين وعلاقته بأليس هوانغ المشتبه بصلتها بالاستخبارات الصينية.",
- "summary_en": "Nvidia CEO Jensen Huang appeared at a public US Senate hearing and acknowledged that computers containing company chips are being smuggled out of the US. The hearing followed closed-door House questioning amid allegations of chip smuggling to China and his relationship with Alice Huang, suspected of ties to Chinese intelligence.",
+ "headline_ar": "رئيس إنفيديا جنسن هوانغ يقر أمام مجلس الشيوخ بتهريب رقائق الشركة",
+ "headline_en": "Nvidia CEO Jensen Huang admits before the Senate that the company's chips are smuggled",
+ "summary_ar": "مثل الرئيس التنفيذي لإنفيديا جنسن هوانغ أمام مجلس الشيوخ الأميركي، بعد جلسات مغلقة في مجلس النواب. وأقر بأن أجهزة تحتوي على رقائق الشركة تُهرَّب. ويأتي ذلك وسط تحقيقات في تهريب رقائق إلى الصين وعلاقته بأليس هوانغ، المشتبه بصلاتها بالاستخبارات الصينية.",
+ "summary_en": "Nvidia CEO Jensen Huang testified before the US Senate after closed-door House sessions. He admitted that computers containing the company's chips are being smuggled. This comes amid probes into chip smuggling to China and his relationship with Alice Huang, suspected of ties to Chinese intelligence.",
  "first_seen": "2026-12-02T08:30:00Z",
  "last_updated": "2026-12-03T21:40:02Z",
- "article_count": 8,
+ "article_count": 10,
  "outlet_count": 6,
  "coverage": {
   "uae": 2,
   "western": 3,
-  "saudi-arabia": 1,
-  "egypt": 1,
+  "saudi-arabia": 2,
+  "egypt": 2,
   "iran-allies": 1
  },
  "missing_camps": [
@@ -31,32 +31,32 @@
   "note_en": "Widely covered, but not by Qatari-backed outlets.",
   "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
  },
- "emotion_avg": 26,
+ "emotion_avg": 29,
  "emotion_by_camp": {
-  "uae": 42,
-  "western": 30,
-  "saudi-arabia": 20,
-  "egypt": 5,
+  "uae": 45,
+  "western": 37,
+  "saudi-arabia": 30,
+  "egypt": 10,
   "iran-allies": 10
  },
  "tags": [
   "Nvidia",
   "US-China",
   "Technology",
-  "US Congress"
+  "US Politics"
  ],
  "tags_ar": [
   "إنفيديا",
   "أميركا والصين",
   "التكنولوجيا",
-  "الكونغرس الأميركي"
+  "السياسة الأميركية"
  ],
  "articles": [
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/world/1908895-%D9%85%D8%AD%D8%A7%D9%85%D9%8A-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D8%A7%D9%84%D8%B9%D8%B4%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%B7%D9%84%D8%A8%D8%AA-%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9",
    "title": "محامي إنفيديا: \"العشيقة الصينية\" طلبت الانضمام لفريق الشركة",
-   "title_en": "Nvidia lawyer: 'Chinese mistress' asked to join company's team",
+   "title_en": "Nvidia lawyer: the \"Chinese mistress\" asked to join the company's team",
    "published_at": "2026-12-03T21:40:02Z",
    "via": "rss",
    "emotion": 45,
@@ -65,69 +65,70 @@
     {
      "text": "العشيقة الصينية",
      "text_en": "the Chinese mistress",
-     "why_ar": "وصف شخصي مثير يركز على الجانب الغرامي والجنسية.",
-     "why_en": "Sensational personal label stressing romance and nationality."
-    },
-    {
-     "text": "عشيقها",
-     "text_en": "her lover",
-     "why_ar": "يبرز الطابع الفضائحي للعلاقة.",
-     "why_en": "Highlights the scandalous nature of the relationship."
+     "why_ar": "وصف شخصي مثير يربط الجنس بالجنسية",
+     "why_en": "Sensational label tying sex to nationality"
     },
     {
      "text": "التجسس الصيني",
      "text_en": "Chinese espionage",
-     "why_ar": "منقول عن مشرع ويفترض وجود تجسس.",
-     "why_en": "Quoted from a lawmaker; presumes espionage."
+     "why_ar": "اتهام يُنقل دون إثبات",
+     "why_en": "Accusation relayed without proof"
     }
    ],
-   "framing_ar": "تؤطر القضية كفضيحة شخصية تكشف ضعف رقابة إنفيديا على الامتثال.",
-   "framing_en": "Frames the case as a personal scandal exposing Nvidia's weak compliance oversight."
+   "framing_ar": "يركز على كشف الجلسات المغلقة لضعف الامتثال وعلاقة هوانغ الشخصية.",
+   "framing_en": "Focuses on closed-door revelations of weak compliance and Huang's personal relationship.The"
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/world/1908875-%D8%B4%D8%A8%D9%87%D8%A9-%D8%AA%D8%AC%D8%B3%D8%B3-%D9%88%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A",
    "title": "شبهة تجسس وتهريب رقائق.. رئيس \"إنفيديا\" أمام الشيوخ الأميركي",
-   "title_en": "Suspected espionage and chip smuggling... Nvidia chief before US Senate",
+   "title_en": "Suspicion of espionage and chip smuggling.. Nvidia chief before the US Senate",
    "published_at": "2026-12-03T19:03:02Z",
    "via": "rss",
-   "emotion": 40,
+   "emotion": 45,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "فضيحة التجسس والتهريب التي تحاصر عملاق الذكاء الاصطناعي",
      "text_en": "the espionage and smuggling scandal besieging the AI giant",
-     "why_ar": "صياغة درامية توحي بالحصار والفضيحة.",
-     "why_en": "Dramatic wording implying siege and scandal."
+     "why_ar": "لغة درامية تصف الشركة بالمحاصرة",
+     "why_en": "Dramatic language casting the firm as besieged"
     },
     {
      "text": "شريكا في التستر",
      "text_en": "a partner in the cover-up",
-     "why_ar": "اقتباس اتهامي من رئيس اللجنة.",
-     "why_en": "Accusatory quote from the committee chair."
+     "why_ar": "اقتباس اتهامي من رئيس اللجنة",
+     "why_en": "Accusatory quote from the committee chair"
     }
    ],
-   "framing_ar": "تقدم الجلسة كمواجهة بين الكونغرس وهوانغ مع عرض دفاعه ونفي بكين.",
-   "framing_en": "Presents the hearing as a confrontation between Congress and Huang, including his defence and Beijing's denial."
+   "framing_ar": "يقدم القصة فضيحة تجسس وتهريب مع عرض دفاع هوانغ وانتقادات المشرعين.",
+   "framing_en": "Frames the story as a spying and smuggling scandal, giving Huang's defence and lawmakers' criticism."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261203-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D8%AC%D9%86%D8%B3%D9%86-%D9%87%D9%88%D8%A7%D9%86%D8%BA-%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A",
    "title": "رئيس \"إنفيديا\" يقر بحصول تهريب رقائق الشركة وسط اتهامات بتهديد الأمن القومي الأمريكي",
-   "title_en": "Nvidia chief admits company chips smuggled amid accusations of threatening US national security",
+   "title_en": "Nvidia chief admits company chips are smuggled amid accusations of threatening US national security",
    "published_at": "2026-12-03T21:16:48Z",
    "via": "rss",
-   "emotion": 20,
+   "emotion": 30,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تقرير مقتضب يربط الإقرار بالتهريب باتهامات تهديد الأمن القومي.",
-   "framing_en": "Brief report linking the smuggling admission to national security accusations."
+   "loaded_phrases": [
+    {
+     "text": "تهديد الأمن القومي الأمريكي",
+     "text_en": "threatening US national security",
+     "why_ar": "يرفع سقف الاتهام في العنوان",
+     "why_en": "Raises the stakes of the accusation in the headline"
+    }
+   ],
+   "framing_ar": "يعرض الإقرار بالتهريب في سياق الجدل حول الصين والأمن القومي.",
+   "framing_en": "Presents the smuggling admission within the China and national security controversy."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261203-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D8%AE%D9%86%D8%AA-%D8%B2%D9%88%D8%AC%D8%AA%D9%8A-%D9%88%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D8%AA%D9%87%D8%B1%D9%91%D9%8E%D8%A8-%D8%A5%D9%84%D9%89-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
    "title": "رئيس شركة إنفيديا أمام مجلس الشيوخ: \"خنت زوجتي ورقائق إنفيديا تهرَّب إلى خارج الولايات المتحدة\"",
-   "title_en": "Nvidia CEO before Senate: 'I cheated on my wife and Nvidia chips are smuggled out of the US'",
+   "title_en": "Nvidia chief before the Senate: \"I cheated on my wife and Nvidia chips are smuggled out of the US\"",
    "published_at": "2026-12-03T20:50:18Z",
    "via": "rss",
    "emotion": 40,
@@ -136,103 +137,162 @@
     {
      "text": "خنت زوجتي",
      "text_en": "I cheated on my wife",
-     "why_ar": "إبراز الجانب الشخصي المثير في العنوان.",
-     "why_en": "Foregrounds the sensational personal angle in the headline."
+     "why_ar": "يبرز الجانب الشخصي المثير في العنوان",
+     "why_en": "Headlines the sensational personal angle"
     }
    ],
-   "framing_ar": "تجمع بين الاعتراف الشخصي والإقرار بتهريب الرقائق عبر سلسلة الإمداد.",
-   "framing_en": "Combines a personal confession with the admission of smuggling via the supply chain."
+   "framing_ar": "يجمع بين الاعتراف الشخصي والإقرار بتهريب الرقائق عبر سلسلة الإمداد.",
+   "framing_en": "Pairs a personal confession with the admission of smuggling via the supply chain."
   },
   {
    "outlet_id": "al-arabiya",
    "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxNejRqb1IwelBlQk8zTjlVNjIwWnlFcGE5Z2RmX3RhcVRLWk9YXy12VzF1cGZ3N2ZFamZTUk4zQ3VmN2RGOEF4d1FLZ3YzUXhUcEw1Ml9lS0syeHhtZGRsQXZYamd1M2xUWER0elFCbl8taGpYdkZlTGhRQzRreDZuRlpJU2pCcDlOZ2pGelBJWk02WEhyWDQ4OHl0b2dKaEZjV25GaTNjLTR5bDN2eWVFa1d5anRfcElLcG54eHlkSlBuU21CYUh1Zzc5aF9xMXhrV1pSb2ZuOGVJd0tRUmNwLUhubk9Fc3JWdHhlWHprck1Rdk91MzZEV3pDbE8xdl8tSi1pUExjWkROYTlmZ3Y1eVFuZXRNVWZYSHhLS000UklMM0w3SzVqRWNNYy1XMFpVRkNrbkNtaFVpdF9rQ252NENlaWVreDdtbklITnVkQ1c2eEQ1MXdTeS1QdTVnc2V2dnBQUi1rMGM0T05DX2hLbzVGZWIxbmhidThYZV9Zalk1aUZLcFd4ZlZUajhfQnhKbXowUHhweVd3UTJUZGtVTlRLdU9aQWhUVFJCX0lBTlZ1MEdOaGtLRFY5UlZJYk9PNVRtakJobXlERzlfTmc5ZmxhZmNGMkpuSEx3cm5FSEFQaVhrQU5pWV81ZENscmM3OUhmdHdNQmtjdC1UV0Q1Q19JYnVVcXdaWmlHbHJrc1MydC13WUFRMVpkMkVfRFlUWjNtSHJBb3NXT0FUYkRGTTczMEVSZ2PSAbwEQVVfeXFMTU1mdGVBc3NHVGY3VU1oNmpHcHBVME9PMUxMNnlPd1Njd0p6Y28zeUYwMU56Sndfb29oN2hHUWc0TENsd0Z4bWl5NWJwa1JYbFJtVEdZcHI5cU51aDltRmNIMW1lbldwS3ZSMEZFTWZyR3BFSVllZk5ra3lVdFFZQ3JyZXpLd09WOFFFMjFUV1hIYzFLR1VuUHZqN3ZZTXNxdk9odWk1My13U0NhZXpHMDB3ODZqekRSbjFOeWdxREM3eF9DZDYwa19fclUyZTJvMmtWTDNHR296QXBxYzZqSHc4N0ttVjVjcUMyTkdCNnFlR3habDVKV1h5RjhLVzh5cktlYU1IdUszRmxxellRbGxwZDkzR19saVBhZS1yVEYzNnhCUUYwOUF0X29lRzFhU0VmZHRtQ0tnUk1MS0pVZzQzbWVYb2NyRVpubzIxU1oyNDV5dGhrY0pQUXJhUmpfMUZETXVMYU1NSWZpUHdSWE9KdTdOYmRaNnJsbGR6TmVCc2RNckRuRFdYTFVJNnVDTnRJLTFLVWpLa1BZYi1oZjFpLTlmMm8yTmVNY2hsNmNzSUczalBxaDY4LUdlcjhrSGJjcFdjcDhTQm4yUzhYTi0yblk1ZHBJajRsbDJYUEo3VlE0WUJHUTV3UHMwZ1JtT19ZM3U4Sm1ZZXl5TGVBOVJnTVRGNmNNYXdJQWNlT3pEZnV3dUppV0o5R1N1MEg3U1JQZGhTYTFwaFNhNWhvOElyLW9xWkNqOXFpaXg?oc=5",
    "title": "رئيس \"إنفيديا\": أشعر بسوء شديد إزاء تقارير استخدام رقائقنا عسكرياً",
-   "title_en": "Nvidia chief: I feel terrible about reports of our chips being used militarily",
+   "title_en": "Nvidia chief: I feel very bad about reports of our chips being used militarily",
    "published_at": "2026-12-03T18:53:00Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تركز على أسف هوانغ إزاء الاستخدام العسكري لرقائق الشركة.",
-   "framing_en": "Focuses on Huang's regret over military use of the company's chips."
+   "framing_ar": "يبرز تعبير هوانغ عن الندم إزاء الاستخدام العسكري للرقائق.",
+   "framing_en": "Highlights Huang's regret over military use of the chips."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOaHFGWWNrSHJ5MW9PSXJkRmFWUDNXTS1iUG1kcUw0M0M1MHZRN21GeXZ3LTRhbm1nWVlzSEdPYlZEWmtjUkp1cVU4NHFzbDZGU19lZUY1aUVaS2g1SEhteG81RXZoWU93YUk0M0Q5ZW50bDZTUUpqYXRmZjIwRXBfcVlzb1pTRm1JeVRnUnBHUGR5aW9Xd1lVNUdEZG1qQnNZdXRKZ3I0QUZQRlNpU2syandnM0hPc2NJS3JVajBIc2U3ZXJGN0lOQ0lZUHBWaUktWm9kVjZrTzdTVXZ2SEthaU9welJ1Tk8yX1Bfd0Q1THVPVEtVdjlSaEtKekhPaGxOVlI2WHotbDB6ZXFpaW1KY1JaOEt6WmdxdVBuWnl5ZjB5OEptQTJFWTdYWUVKQTFiQXdpdDdxRkQ1bjl6cDM0a2tJUjhOX21pazlKT1FRcld3ckFOSDZMd0tfWW1nUF9USXRpd2lQNmJQTUpfRFlIRjNtX18yT1RiQzBKUnJBZmFkZzhFX2ZwUzZ1azdsQ0RNVjRSbnowenlVS1pXY0RVeFRkUUNhZDl2Nnl6R2sxdTRPczlYUUxDWnljaFpwZHdKQndaOXBmMVNNTjkzYXN6OXBUOW96T2vSAdwDQVVfeXFMTXJBRnlSZFcwTXJRY1JIZDlCaHZGZ0U3SEx1UEVqcURFQmNuNHBfRTVQYV9hckpaVVIzT1owVkd6QlQ4YUdidktwQmJ1cTFwSVlqMVlQRkhGMW41WnV4ZmxLUnBzM0doSzFGSU0ydXEzdlJ3ckFsdDZBQXE0c2RtTWNaUlVHNGw0QURMbG5vcThOd25BaHl1TVJBeEdNM0dhejZwRHhjTnBVUTJIdlM3a24zaGRSMTJaaG4wZ05mUHoyZGYwNGZCLVUtOTFyakw5TVF6VnRYcFI0SDJELUtLWFNfalBzdXRFNFBURXdwbGhHZUktWjhuQzFPUHFrUlRQdW9fY3BwUXVUZzFUWW5kTkYtUXI5TXIydEUtblRxQmdScVRHYVlKY0xXczZ1UHhaNzU0NWo3WkJadTltQ3dLS1d6bks2dUpyUkhURk5fVmdFOFBEUElPUW1Ja0c5MXNlRFNoUnJ1YjlxcmoxX1ZZdGRZMndqdEp6cVQxMzBSOU9LZnU2MUR5WE81QW51V0ZwREFEbzlpMzg3ZF9xWGNCeVQwZU9SVmlZUWZ6T3g4azhnWnBqRTRQS1Z3VjQ0TzJtUkZPVzNjanM1dERKX0VnY3dmbVZOWlN0YWZVdks?oc=5",
+   "title": "جنسن هوانغ يعترف بعلاقة مع موظفة في \"إنفيديا\" خلال جلسة ساخنة بمجلس الشيوخ",
+   "title_en": "Jensen Huang confesses to a relationship with an Nvidia employee during a heated Senate session",
+   "published_at": "2026-12-03T15:16:00Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "جلسة ساخنة",
+     "text_en": "heated session",
+     "why_ar": "يضفي طابع التوتر على الجلسة",
+     "why_en": "Adds a tone of tension to the hearing"
+    }
+   ],
+   "framing_ar": "يركز على العلاقة الشخصية دون ذكر شبهة التجسس.",
+   "framing_en": "Focuses on the personal relationship without mentioning espionage suspicions."
+  },
+  {
+   "outlet_id": "al-ahram",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TNXRBQjJ6SGFRVHVTcDk3c0NEelhQdjVod1BwcG1wZmRyRnhLOE1BUmJBbXpmTnNuaUJwZ0JscW13Skwtc1ZoMXFVWWZoMXhUc3dFZVpn?oc=5",
+   "title": "ترامب: يجب السماح لجينسن هوانج بقيادة إنفيديا إذا لم يكشف التحقيق عن مخالفات مهمة",
+   "title_en": "Trump: Jensen Huang should be allowed to lead Nvidia if the probe reveals no significant violations",
+   "published_at": "2026-12-03T17:11:00Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدم موقف ترامب الداعم لهوانغ بشروط.",
+   "framing_en": "Presents Trump's conditional support for Huang."
   },
   {
    "outlet_id": "al-ahram",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rcHRZX0pfTFl6dHdINzdCLV9Xb1ZkWi1ITFY5UjVMZ2lKeVJTT0dWSnhPVS1RZHBZSktCTUdxZ1YxNlNmd1hxRkE4dFdxMmFGSWFRQUJB?oc=5",
    "title": "وول ستريت تفتح على انخفاض مع اقتراب جلسة استماع جنسن هوانج",
-   "title_en": "Wall Street opens lower as Jensen Huang hearing approaches",
+   "title_en": "Wall Street opens lower as Jensen Huang's hearing approaches",
    "published_at": "2026-12-03T16:20:00Z",
    "via": "google_news",
-   "emotion": 5,
+   "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تؤطر الحدث من زاوية تأثيره على الأسواق المالية.",
-   "framing_en": "Frames the event through its impact on financial markets."
+   "framing_ar": "يتناول القصة من زاوية أثرها على الأسواق.",
+   "framing_en": "Treats the story through its market impact."
   },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNZG1rekxYMnFOb3JWTnl2dUpJNmxaVHhIZ05Xcm5GaElXVE9tNnFXblRod1YtYjg5ZUw3ZUxWVDB4d2V6OUZSSUVDT24wLVQtSEEzS1FpWDFmd2IyWGt5RVJDdUJpVU9veE41ZnBqNlRUUXh6Z1NUeGxQdGRmZlExRlpzVGctLUN5NjV4M1M0SmsyTjhBRDV4bkNyQ3lCdG1UaDMwVkZ2Q2hiVjl6dDBWbXdocDduN0JOdzJnR2VjT1FPM2c4bS1YaFEtTGtZTEkyM1JYUjBTYk5tcmRjSmxiVlVnNTRieG1sVnlQS0FQNE9ZU0duN2hYWWxvOGdBUWozQ0JqVktiTlo2Tmc3R0ZUOXJoTF9DUllTVmdLR2s1RGx4bERSWk8tNDBXNWVBLWloS3pIVHMyUnltV1k2ZWpHZGVuZXhkbWFnWENqcWxzTHN5SGlKM0FraW9lVzJCbWd3M21odXNjV0EyazZXUFc3Q0M0M250TlVKTUwyangzdjJNbW96Qlpucmx5OHhWa0xoVjM2bG5WdWFPSUFLTjRuX2pfZ0pMbU54VnhabHRNYnZLR1VYV19pYkVSU2VCdV9ZX0FwM01oSHViTmVYUGdNV1pKVk16U0FNS1d5Qy1pMkRDZldMY3lwRGh6azJVVWFhcHFKOGZ3?oc=5",
    "title": "رئيس \"إنفيديا\" يواجه استجواباً علنياً أمام مجلس الشيوخ الأميركي",
-   "title_en": "Nvidia chief faces public questioning before US Senate",
+   "title_en": "Nvidia chief faces public questioning before the US Senate",
    "published_at": "2026-12-03T08:07:31Z",
    "via": "google_news",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر محايد عن مثول هوانغ أمام مجلس الشيوخ.",
-   "framing_en": "Neutral item on Huang's appearance before the Senate."
+   "framing_ar": "خبر مقتضب عن مثول هوانغ دون تفاصيل.",
+   "framing_en": "Brief report of Huang's appearance without detail."
   },
   {
    "outlet_id": "dw-arabic",
    "url": "https://www.dw.com/ar/•-علاقة-عاطفية-أم-ثغرة-أمنية؟-الكونغرس-يشكك-في-رواية-رئيس-إنفيديا/a-80113368?maca=ara-rss-ar-all-1125-xml-mrss",
    "title": "• علاقة عاطفية أم ثغرة أمنية؟ الكونغرس يشكك في رواية رئيس \"إنفيديا\"",
-   "title_en": "Romance or security breach? Congress doubts Nvidia chief's account",
+   "title_en": "Romantic relationship or security breach? Congress doubts Nvidia chief's account",
    "published_at": "2026-12-02T08:30:00Z",
    "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
+   "emotion": 40,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "التعامي المتعمد",
-     "text_en": "wilful blindness",
-     "why_ar": "اقتباس اتهامي من مشرع جمهوري.",
-     "why_en": "Accusatory quote from a Republican lawmaker."
+     "text_en": "willful blindness",
+     "why_ar": "اتهام مباشر من مشرع يتصدر التغطية",
+     "why_en": "A lawmaker's direct accusation given prominence"
     },
     {
      "text": "ساذجاً للغاية إزاء الحزب الشيوعي الصيني",
-     "text_en": "extremely naive towards the Chinese Communist Party",
-     "why_ar": "اقتباس يصور هوانغ كضعيف أمام الصين.",
-     "why_en": "Quote casting Huang as weak towards China."
+     "text_en": "very naive toward the Chinese Communist Party",
+     "why_ar": "وصف تحقيري ينقل موقفا حزبيا",
+     "why_en": "Disparaging label relaying a partisan view"
     }
    ],
-   "framing_ar": "تشكك في رواية هوانغ وتسلط الضوء على دعم ترامب وتبرع قاعة البيت الأبيض.",
-   "framing_en": "Questions Huang's account and highlights Trump's support and the White House ballroom donation."
+   "framing_ar": "يطرح القصة كتساؤل أمني ويربطها بتبرع لترامب وقرار بيع الرقائق للصين.",
+   "framing_en": "Frames the story as a security question and links it to a Trump donation and chip sales to China."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "مثل جنسن هوانغ أمام مجلس الشيوخ الأميركي في جلسة استجواب علنية.",
-   "text_en": "Jensen Huang faced public questioning before the US Senate."
+   "text_ar": "مثل جنسن هوانغ في جلسة استجواب علنية أمام مجلس الشيوخ الأميركي.",
+   "text_en": "Jensen Huang faced a public hearing before the US Senate.",
+   "highlights_ar": [
+    "جنسن هوانغ",
+    "جلسة استجواب علنية",
+    "مجلس الشيوخ الأميركي"
+   ],
+   "highlights_en": [
+    "Jensen Huang",
+    "public hearing",
+    "US Senate"
+   ]
   },
   {
-   "text_ar": "أقر هوانغ بأن أجهزة كمبيوتر تحتوي رقائق إنفيديا تُهرَّب إلى خارج الولايات المتحدة.",
-   "text_en": "Huang acknowledged that computers containing Nvidia chips are being smuggled out of the US."
+   "text_ar": "أقر هوانغ بأن أجهزة تحتوي على رقائق إنفيديا تُهرَّب إلى خارج الولايات المتحدة.",
+   "text_en": "Huang admitted that devices containing Nvidia chips are being smuggled out of the US.",
+   "highlights_ar": [
+    "رقائق إنفيديا",
+    "تُهرَّب"
+   ],
+   "highlights_en": [
+    "Nvidia chips",
+    "smuggled"
+   ]
   },
   {
-   "text_ar": "تدور القضية حول وصول رقائق ذكاء اصطناعي متطورة إلى الصين رغم القيود الأميركية.",
-   "text_en": "The case centres on advanced AI chips reaching China despite US restrictions."
+   "text_ar": "يدعم الرئيس دونالد ترامب بقاء هوانغ على رأس إنفيديا.",
+   "text_en": "President Donald Trump backs Huang staying at the head of Nvidia.",
+   "highlights_ar": [
+    "دونالد ترامب",
+    "رأس إنفيديا"
+   ],
+   "highlights_en": [
+    "Donald Trump",
+    "head of Nvidia"
+   ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "أليس هوانغ يُشتبه بأنها جاسوسة صينية أو مرتبطة بالاستخبارات الصينية.",
-   "claim_en": "Alice Huang is suspected of being a Chinese spy or linked to Chinese intelligence.",
+   "claim_ar": "المرأة التي ارتبط بها هوانغ، أليس هوانغ، يُشتبه في أنها جاسوسة صينية.",
+   "claim_en": "The woman Huang was involved with, Alice Huang, is suspected of being a Chinese spy.",
    "asserted_by": [
     "uae",
     "western"
    ],
    "disputed_by": [
-    "uae"
+    "saudi-arabia"
    ],
    "asserted_by_outlets": [
     "dw-arabic",
@@ -240,30 +300,12 @@
     "sky-news-arabia"
    ],
    "disputed_by_outlets": [
-    "sky-news-arabia"
+    "al-arabiya"
    ]
   },
   {
-   "claim_ar": "إنفيديا تمتثل لكل القوانين الأميركية المتعلقة بالأمن القومي والرقابة على الصادرات.",
-   "claim_en": "Nvidia complies with all US national security and export control laws.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "uae",
-    "western"
-   ],
-   "asserted_by_outlets": [
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "dw-arabic",
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "تبرع إنفيديا بـ25 مليون دولار لقاعة احتفالات البيت الأبيض سبق قرار السماح ببيع رقائقها للصين.",
-   "claim_en": "Nvidia's $25m donation to the White House ballroom preceded the decision to allow its chip sales to China.",
+   "claim_ar": "طلبت إدارة ترامب من إنفيديا تبرعًا بقيمة 25 مليون دولار لقاعة احتفالات البيت الأبيض، أعقبه السماح ببيع رقائقها للصين.",
+   "claim_en": "The Trump administration asked Nvidia for a $25 million donation to the White House ballroom, followed by permission to sell its chips to China.",
    "asserted_by": [
     "western"
    ],
@@ -272,35 +314,25 @@
     "dw-arabic"
    ],
    "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "لم يكن لدى إنفيديا مسؤول فعلي عن الامتثال لقواعد التصدير.",
+   "claim_en": "Nvidia had no real person responsible for export-control compliance.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "أليس هوانغ وعلاقتها بجنسن هوانغ",
-   "concept_en": "Alice Huang and her relationship with Jensen Huang",
+   "concept_ar": "علاقة هوانغ بأليس هوانغ",
+   "concept_en": "Huang's relationship with Alice Huang",
    "terms": [
-    {
-     "term": "العشيقة الصينية",
-     "term_en": "the Chinese mistress",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "امرأة يشتبه في أنها جاسوسة صينية",
-     "term_en": "a woman suspected of being a Chinese spy",
-     "camps": [
-      "uae",
-      "western"
-     ],
-     "outlets": [
-      "dw-arabic",
-      "sky-news-arabia"
-     ]
-    },
     {
      "term": "علاقة غرامية",
      "term_en": "love affair",
@@ -322,71 +354,133 @@
      "outlets": [
       "dw-arabic"
      ]
+    },
+    {
+     "term": "علاقة مع موظفة",
+     "term_en": "relationship with an employee",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya"
+     ]
+    },
+    {
+     "term": "خنت زوجتي",
+     "term_en": "I cheated on my wife",
+     "camps": [
+      "western"
+     ],
+     "outlets": [
+      "france-24-arabic"
+     ]
     }
    ]
   },
   {
-   "concept_ar": "منتجات إنفيديا",
-   "concept_en": "Nvidia's products",
+   "concept_ar": "أليس هوانغ",
+   "concept_en": "Alice Huang",
    "terms": [
     {
-     "term": "رقائق",
-     "term_en": "chips",
+     "term": "العشيقة الصينية",
+     "term_en": "the Chinese mistress",
      "camps": [
-      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "جاسوسة صينية",
+     "term_en": "Chinese spy",
+     "camps": [
       "uae",
       "western"
      ],
      "outlets": [
-      "al-arabiya",
+      "dw-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "موظفة في إنفيديا",
+     "term_en": "an Nvidia employee",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "إقرار هوانغ",
+   "concept_en": "Huang's admission",
+   "terms": [
+    {
+     "term": "يقر",
+     "term_en": "acknowledges",
+     "camps": [
+      "uae",
+      "western"
+     ],
+     "outlets": [
       "france-24-arabic",
       "sky-news-arabia"
      ]
     },
     {
-     "term": "شرائح إلكترونية",
-     "term_en": "electronic chips/wafers",
+     "term": "يعترف",
+     "term_en": "confesses",
      "camps": [
-      "western"
+      "saudi-arabia"
      ],
      "outlets": [
-      "dw-arabic"
+      "al-arabiya"
      ]
     }
    ]
   },
   {
-   "concept_ar": "الطرف الصيني",
-   "concept_en": "The Chinese side",
+   "concept_ar": "جلسة الكونغرس",
+   "concept_en": "The congressional session",
    "terms": [
     {
-     "term": "التجسس الصيني",
-     "term_en": "Chinese espionage",
+     "term": "استجواب علني",
+     "term_en": "public interrogation",
      "camps": [
-      "uae"
+      "iran-allies",
+      "uae",
+      "western"
      ],
      "outlets": [
+      "al-mayadeen",
+      "france-24-arabic",
       "sky-news-arabia"
      ]
     },
     {
-     "term": "الحزب الشيوعي الصيني",
-     "term_en": "the Chinese Communist Party",
+     "term": "جلسة استماع",
+     "term_en": "hearing",
      "camps": [
+      "egypt",
       "western"
      ],
      "outlets": [
+      "al-ahram",
       "dw-arabic"
      ]
     },
     {
-     "term": "بكين",
-     "term_en": "Beijing",
+     "term": "جلسة ساخنة",
+     "term_en": "heated session",
      "camps": [
-      "uae"
+      "saudi-arabia"
      ],
      "outlets": [
-      "sky-news-arabia"
+      "al-arabiya"
      ]
     }
    ]
@@ -395,8 +489,8 @@
  "blame_map": [
   {
    "camp": "uae",
-   "villain_ar": "قصور رقابة إنفيديا وشبهة التجسس الصيني",
-   "villain_en": "Nvidia's weak compliance and suspected Chinese espionage",
+   "villain_ar": "ضعف رقابة إنفيديا والتجسس الصيني",
+   "villain_en": "Nvidia's lax oversight and Chinese espionage",
    "victim_ar": "الأمن القومي الأميركي",
    "victim_en": "US national security",
    "hero_ar": "المشرعون الأميركيون",
@@ -404,8 +498,8 @@
   },
   {
    "camp": "western",
-   "villain_ar": "هوانغ وتعاميه، مع تساؤلات عن دور ترامب",
-   "villain_en": "Huang's alleged wilful blindness, with questions over Trump's role",
+   "villain_ar": "هوانغ وإنفيديا وصلة تبرع ترامب",
+   "villain_en": "Huang, Nvidia and the Trump donation link",
    "victim_ar": "الأمن القومي الأميركي",
    "victim_en": "US national security",
    "hero_ar": "الكونغرس",
@@ -424,8 +518,8 @@
    "camp": "egypt",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "الأسواق",
-   "victim_en": "Markets",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },

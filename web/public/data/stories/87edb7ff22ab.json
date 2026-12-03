@@ -1,9 +1,9 @@
 {
  "id": "87edb7ff22ab",
- "headline_ar": "فرنسا توجه اتهامات لبسام الحسن مستشار الأسد السابق بعد تسلمه من لبنان",
- "headline_en": "France charges former Assad aide Bassam al-Hassan after handover from Lebanon",
- "summary_ar": "وجّه القضاء الفرنسي إلى اللواء السوري السابق بسام الحسن تهمة التواطؤ في جرائم ضد الإنسانية وجرائم حرب، وأودعه الحبس الاحتياطي. جاء ذلك بعد أن أوقفته السلطات اللبنانية في بيروت بموجب مذكرة توقيف فرنسية صادرة عام 2023 عمّمها الإنتربول، ثم سلّمته إلى فرنسا. وتتعلق التهم بالهجمات الكيميائية في دوما وعدرا والغوطة الشرقية في آب/أغسطس 2013.",
- "summary_en": "French judges charged former Syrian general Bassam al-Hassan with complicity in crimes against humanity and war crimes, and placed him in pretrial detention. This followed his arrest in Beirut by Lebanese authorities on a 2023 French warrant circulated by Interpol, and his handover to France. The charges relate to the August 2013 chemical attacks in Douma, Adra and Eastern Ghouta.",
+ "headline_ar": "لبنان يسلم اللواء السوري السابق بسام الحسن لفرنسا والقضاء الفرنسي يوجه له اتهامات",
+ "headline_en": "Lebanon hands former Syrian general Bassam al-Hassan to France, which charges him",
+ "summary_ar": "وجّه القضاء الفرنسي إلى اللواء السوري السابق بسام الحسن، المستشار السابق لبشار الأسد، تهمة التواطؤ في جرائم ضد الإنسانية وجرائم حرب، وأودعه الحبس الاحتياطي. جاء ذلك بعد أن أوقفته السلطات اللبنانية في بيروت وسلّمته لفرنسا بموجب مذكرة توقيف فرنسية صادرة عام 2023 عمّمها الإنتربول. وترتبط التهم بالهجمات الكيميائية في الغوطة الشرقية في آب/أغسطس 2013.",
+ "summary_en": "French judges charged former Syrian general Bassam al-Hassan, an ex-adviser to Bashar al-Assad, with complicity in crimes against humanity and war crimes, and placed him in pre-trial detention. This followed his arrest in Beirut and handover by Lebanon under a 2023 French warrant circulated by Interpol. The charges relate to the August 2013 chemical attacks in Eastern Ghouta.",
  "first_seen": "2026-12-02T09:08:16Z",
  "last_updated": "2026-12-03T19:08:12Z",
  "article_count": 6,
@@ -31,24 +31,24 @@
   "note_en": "Widely covered, but not by outlets aligned with Iran and its allies.",
   "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها."
  },
- "emotion_avg": 22,
+ "emotion_avg": 23,
  "emotion_by_camp": {
-  "western": 11,
-  "uae": 18,
-  "qatar": 45,
+  "western": 12,
+  "uae": 20,
+  "qatar": 40,
   "saudi-arabia": 10,
-  "independent": 38
+  "independent": 45
  },
  "tags": [
   "Syria",
-  "France",
   "Lebanon",
+  "France",
   "Chemical weapons"
  ],
  "tags_ar": [
   "سوريا",
-  "فرنسا",
   "لبنان",
+  "فرنسا",
   "الأسلحة الكيميائية"
  ],
  "articles": [
@@ -59,76 +59,76 @@
    "title_en": "Bassam al-Hassan: What do we know about the former Syrian general handed by Lebanese authorities to France?",
    "published_at": "2026-12-03T19:08:12Z",
    "via": "rss",
-   "emotion": 12,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تقرير تعريفي يعرض التهم ومسيرة الحسن وصلته بقضية تايس وتحقيق بي بي سي.",
-   "framing_en": "An explainer setting out the charges, Hassan's career and the Tice link from BBC's own investigation."
+   "framing_ar": "تقرير تعريفي يركز على التهم وسيرة الحسن والترتيب الأمريكي اللبناني الذي كشفه تحقيق بي بي سي.",
+   "framing_en": "An explainer focused on the charges, al-Hassan's career and the US-Lebanese arrangement revealed by a BBC investigation."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1908869-%D8%AA%D8%B3%D9%84%D9%85%D9%87-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82",
    "title": "بعد تسلمه من لبنان.. فرنسا تحقق مع مستشار الأسد السابق",
-   "title_en": "After his handover from Lebanon.. France investigates Assad's former adviser",
+   "title_en": "After receiving him from Lebanon.. France investigates Assad's former adviser",
    "published_at": "2026-12-03T18:39:44Z",
    "via": "rss",
-   "emotion": 18,
+   "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "الرئيس السوري المخلوع",
-     "text_en": "the ousted Syrian president",
-     "why_ar": "وصف يبرز الإطاحة بالأسد.",
-     "why_en": "Stresses Assad's overthrow."
+     "text": "الرئيس السوري المخلوع بشار الأسد",
+     "text_en": "the deposed Syrian president Bashar al-Assad",
+     "why_ar": "وصف \"المخلوع\" يحمل حكماً على الأسد.",
+     "why_en": "\"Deposed\" carries a judgement on Assad."
     }
    ],
-   "framing_ar": "إجراء قضائي فرنسي مع سرد الوقائع، مع التشكيك في رواية الحسن عن تايس.",
-   "framing_en": "A French legal procedure, factually told, with doubts raised over Hassan's Tice account."
+   "framing_ar": "تقرير إجرائي عن التهم والتسليم، مع التشكيك في رواية الحسن حول أوستن تايس.",
+   "framing_en": "A procedural report on the charges and handover, noting doubts about al-Hassan's Tice account."
   },
   {
    "outlet_id": "al-jazeera-arabic",
    "url": "https://www.aljazeera.net/news/2026/12/3/%d9%83%d9%8a%d9%85%d9%8a%d8%a7%d9%88%d9%8a-%d8%a7%d9%84%d8%ba%d9%88%d8%b7%d8%a9-%d9%8a%d9%84%d8%a7%d8%ad%d9%82-%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d8%a3%d8%b3%d8%af?traffic_source=rss",
    "title": "\"كيميائي الغوطة\" يلاحق نظام الأسد.. فرنسا تحبس بسام الحسن",
-   "title_en": "\"Ghouta chemical attack\" haunts the Assad regime.. France jails Bassam al-Hassan",
+   "title_en": "\"Ghouta's chemical\" haunts the Assad regime.. France jails Bassam al-Hassan",
    "published_at": "2026-12-03T16:55:39Z",
    "via": "rss",
-   "emotion": 45,
+   "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "\"كيميائي الغوطة\" يلاحق نظام الأسد",
-     "text_en": "\"Ghouta chemical attack\" haunts the Assad regime",
-     "why_ar": "عنوان يصوّر القضية ملاحقة للنظام كله.",
-     "why_en": "Frames the case as pursuit of the whole regime."
+     "text_en": "\"Ghouta's chemical\" haunts the Assad regime",
+     "why_ar": "عنوان يصوّر القضية كمحاسبة للنظام كله.",
+     "why_en": "Headline casts the case as reckoning for the whole regime."
     },
     {
      "text": "الفرقة الرابعة سيئة السمعة",
      "text_en": "the notorious Fourth Division",
-     "why_ar": "وصف حكمي سلبي.",
-     "why_en": "Judgmental negative label."
+     "why_ar": "وصف قدحي لوحدة عسكرية.",
+     "why_en": "A pejorative label for a military unit."
     },
     {
      "text": "الرئيس المخلوع",
-     "text_en": "the ousted president",
-     "why_ar": "يبرز سقوط الأسد.",
-     "why_en": "Stresses Assad's fall."
+     "text_en": "the deposed president",
+     "why_ar": "يؤكد الإطاحة بالأسد بصيغة حكمية.",
+     "why_en": "Stresses Assad's overthrow in judgemental terms."
     }
    ],
-   "framing_ar": "خطوة في محاسبة نظام الأسد على جرائمه خلال الثورة السورية.",
-   "framing_en": "A step toward holding the Assad regime accountable for crimes during the Syrian revolution."
+   "framing_ar": "يقدّم الاتهام خطوة نحو إنهاء إفلات نظام الأسد من العقاب، مع إبراز الضحايا والثورة السورية.",
+   "framing_en": "Frames the charge as a step against the Assad regime's impunity, highlighting victims and the Syrian revolution."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261203-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D8%A8%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D8%A8%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D8%AD%D8%B3%D9%86-%D8%AA%D9%87%D9%85-%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%AD%D8%B1%D8%A8-%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9",
    "title": "فرنسا: التحقيق مع بسام الحسن المستشار السابق لبشار الأسد بتهم التواطؤ بجرائم حرب وجرائم ضد الإنسانية",
-   "title_en": "France: Bassam al-Hassan, former adviser to Bashar al-Assad, investigated on charges of complicity in war crimes and crimes against humanity",
+   "title_en": "France: Investigation of Bassam al-Hassan, Bashar al-Assad's former adviser, on charges of complicity in war crimes and crimes against humanity",
    "published_at": "2026-12-03T16:43:18Z",
    "via": "rss",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر قضائي مقتضب يقتصر على التهم.",
-   "framing_en": "A brief legal news item limited to the charges."
+   "framing_ar": "عنوان خبري مباشر عن التحقيق الفرنسي.",
+   "framing_en": "A straight news headline on the French investigation."
   },
   {
    "outlet_id": "al-arabiya",
@@ -140,8 +140,8 @@
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر قضائي مقتضب يقتصر على التهم.",
-   "framing_en": "A brief legal news item limited to the charges."
+   "framing_ar": "عنوان خبري مقتضب عن التحقيق الفرنسي.",
+   "framing_en": "A brief news headline on the French investigation."
   },
   {
    "outlet_id": "daraj-media",
@@ -150,68 +150,122 @@
    "title_en": "Everything we (don't) know about Bassam Hassan",
    "published_at": "2026-12-02T09:08:16Z",
    "via": "rss",
-   "emotion": 38,
+   "emotion": 45,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "ميليشيات الدفاع الوطني",
      "text_en": "National Defence militias",
-     "why_ar": "تسمية القوات بالميليشيات.",
-     "why_en": "Labels the forces as militias."
+     "why_ar": "تسمية \"ميليشيات\" تنزع الشرعية عن القوات.",
+     "why_en": "\"Militias\" delegitimises the forces."
     },
     {
      "text": "سجونه الجانبية",
      "text_en": "his side prisons",
-     "why_ar": "ينسب إليه شخصياً منظومة سجون سرية.",
-     "why_en": "Personally ties him to a secret prison network."
+     "why_ar": "تنسب السجون السرية إليه شخصياً.",
+     "why_en": "Attributes secret prisons to him personally."
     },
     {
-     "text": "الرجل الثاني في سلسلة القيادة",
-     "text_en": "the second man in the chain of command",
-     "why_ar": "يضخّم موقعه في هرم النظام.",
-     "why_en": "Elevates his place in the regime hierarchy."
+     "text": "الرجل الذي يبدأ الأسد يومه معه",
+     "text_en": "the man with whom Assad begins his day",
+     "why_ar": "صياغة درامية تبرز قربه من الأسد.",
+     "why_en": "Dramatic phrasing stressing his closeness to Assad."
     }
    ],
-   "framing_ar": "تحقيق يرى أن الاهتمام الفرنسي والأمريكي يغفل معظم دور الحسن في حياة السوريين.",
-   "framing_en": "An investigative profile arguing French and US interest overlooks most of Hassan's role in Syrians' lives."
+   "framing_ar": "يرسم صورة الحسن كرجل ظل نافذ في نظام الأسد، ويرى أن الاهتمام الغربي لا يغطي إلا جانبين من أفعاله.",
+   "framing_en": "Portrays al-Hassan as a powerful shadow figure of the Assad regime, arguing Western interest covers only two aspects of his record."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "القضاء الفرنسي يلاحق بسام الحسن بتهم التواطؤ في جرائم حرب وجرائم ضد الإنسانية.",
-   "text_en": "French judges are pursuing Bassam al-Hassan for complicity in war crimes and crimes against humanity."
+   "text_ar": "القضاء الفرنسي يحقق مع بسام الحسن بتهم جرائم حرب وجرائم ضد الإنسانية.",
+   "text_en": "French judiciary is investigating Bassam al-Hassan on charges of war crimes and crimes against humanity.",
+   "highlights_ar": [
+    "القضاء الفرنسي",
+    "بسام الحسن",
+    "جرائم حرب وجرائم ضد الإنسانية"
+   ],
+   "highlights_en": [
+    "French judiciary",
+    "Bassam al-Hassan",
+    "war crimes and crimes against humanity"
+   ]
   },
   {
-   "text_ar": "أوقفته السلطات اللبنانية بموجب مذكرة فرنسية صادرة عام 2023 وسلّمته إلى فرنسا.",
-   "text_en": "Lebanese authorities arrested him on a 2023 French warrant and handed him over to France."
+   "text_ar": "السلطات اللبنانية أوقفت الحسن في بيروت بناءً على مذكرة توقيف فرنسية صادرة عام 2023 وعمّمها الإنتربول.",
+   "text_en": "Lebanese authorities arrested al-Hassan in Beirut under a French arrest warrant issued in 2023 and circulated by Interpol.",
+   "highlights_ar": [
+    "السلطات اللبنانية",
+    "بيروت",
+    "مذكرة توقيف فرنسية"
+   ],
+   "highlights_en": [
+    "Lebanese authorities",
+    "Beirut",
+    "French arrest warrant"
+   ]
   },
   {
-   "text_ar": "التهم مرتبطة بالهجمات الكيميائية في الغوطة الشرقية في آب/أغسطس 2013.",
-   "text_en": "The charges relate to the August 2013 chemical attacks in Eastern Ghouta."
+   "text_ar": "ترتبط الاتهامات بـالهجمات الكيميائية في دمشق وريفها في آب/أغسطس 2013.",
+   "text_en": "The accusations relate to the chemical attacks around Damascus in August 2013.",
+   "highlights_ar": [
+    "الهجمات الكيميائية",
+    "دمشق وريفها",
+    "آب/أغسطس 2013"
+   ],
+   "highlights_en": [
+    "chemical attacks",
+    "Damascus",
+    "August 2013"
+   ]
   },
   {
-   "text_ar": "كان الحسن من الدائرة المقربة من بشار الأسد ومستشاراً له.",
-   "text_en": "Hassan was part of Bashar al-Assad's inner circle and served as his adviser."
+   "text_ar": "الحسن كان مستشاراً مقرباً من بشار الأسد في القصر الجمهوري.",
+   "text_en": "Al-Hassan was a close adviser to Bashar al-Assad at the presidential palace.",
+   "highlights_ar": [
+    "مستشاراً مقرباً",
+    "بشار الأسد"
+   ],
+   "highlights_en": [
+    "close adviser",
+    "Bashar al-Assad"
+   ]
+  },
+  {
+   "text_ar": "ارتبط اسم الحسن بقضية الصحفي الأمريكي أوستن تايس المختفي منذ 2012.",
+   "text_en": "Al-Hassan's name is linked to the case of missing US journalist Austin Tice, missing since 2012.",
+   "highlights_ar": [
+    "الصحفي الأمريكي أوستن تايس",
+    "2012"
+   ],
+   "highlights_en": [
+    "US journalist Austin Tice",
+    "2012"
+   ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الحسن حصل على حماية وتمويل من السلطات الأمريكية واللبنانية مقابل معلومات عن أوستن تايس.",
-   "claim_en": "Hassan received protection and funding from US and Lebanese authorities in exchange for information on Austin Tice.",
+   "claim_ar": "حصل الحسن على تمويل وحماية من السلطات الأمريكية واللبنانية مقابل معلومات عن أوستن تايس.",
+   "claim_en": "Al-Hassan received funding and protection from US and Lebanese authorities in exchange for information on Austin Tice.",
    "asserted_by": [
     "qatar",
     "western"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "independent"
+   ],
    "asserted_by_outlets": [
     "al-jazeera-arabic",
     "bbc-news-arabic"
    ],
-   "disputed_by_outlets": []
+   "disputed_by_outlets": [
+    "daraj-media"
+   ]
   },
   {
-   "claim_ar": "الحسن قال إن الأسد أمر بإعدام الصحفي أوستن تايس.",
-   "claim_en": "Hassan said Assad ordered the execution of journalist Austin Tice.",
+   "claim_ar": "قال الحسن إن الأسد أمر بإعدام أوستن تايس، وهي رواية تُعرض دون تشكيك.",
+   "claim_en": "Al-Hassan said Assad ordered Austin Tice's execution, an account presented without caveat.",
    "asserted_by": [
     "qatar"
    ],
@@ -224,26 +278,44 @@
    "disputed_by_outlets": [
     "sky-news-arabia"
    ]
+  },
+  {
+   "claim_ar": "الاسم الكامل للواء هو بسام مرهج الحسن.",
+   "claim_en": "The general's full name is Bassam Merhej al-Hassan.",
+   "asserted_by": [
+    "western"
+   ],
+   "disputed_by": [
+    "independent"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "daraj-media"
+   ]
   }
  ],
  "word_choices": [
   {
    "concept_ar": "وصف بشار الأسد",
-   "concept_en": "How Bashar al-Assad is described",
+   "concept_en": "Description of Bashar al-Assad",
    "terms": [
     {
      "term": "الرئيس السوري السابق",
      "term_en": "former Syrian president",
      "camps": [
+      "uae",
       "western"
      ],
      "outlets": [
-      "bbc-news-arabic"
+      "bbc-news-arabic",
+      "sky-news-arabia"
      ]
     },
     {
      "term": "الرئيس المخلوع",
-     "term_en": "the ousted/deposed president",
+     "term_en": "the deposed president",
      "camps": [
       "qatar",
       "uae"
@@ -284,8 +356,8 @@
    ]
   },
   {
-   "concept_ar": "أحداث سوريا منذ 2011",
-   "concept_en": "Syria's events since 2011",
+   "concept_ar": "الصراع في سوريا منذ 2011",
+   "concept_en": "The conflict in Syria since 2011",
    "terms": [
     {
      "term": "الثورة السورية",
@@ -308,40 +380,68 @@
      ]
     }
    ]
+  },
+  {
+   "concept_ar": "الحكم السوري السابق",
+   "concept_en": "The former Syrian government",
+   "terms": [
+    {
+     "term": "النظام السوري السابق",
+     "term_en": "the former Syrian regime",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "نظام الأسد",
+     "term_en": "the Assad regime",
+     "camps": [
+      "independent",
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "daraj-media"
+     ]
+    }
+   ]
   }
  ],
  "blame_map": [
   {
    "camp": "western",
-   "villain_ar": "الحسن بوصفه متهماً ودائرة الأسد",
-   "villain_en": "Hassan as accused, and Assad's inner circle",
-   "victim_ar": "سكان دوما وعدرا والغوطة الشرقية",
-   "victim_en": "Residents of Douma, Adra and Eastern Ghouta",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
+   "villain_ar": "بسام الحسن والدائرة الضيقة للأسد",
+   "villain_en": "Bassam al-Hassan and Assad's inner circle",
+   "victim_ar": "المدنيون في دوما وعدرا والغوطة الشرقية",
+   "victim_en": "Civilians in Douma, Adra and Eastern Ghouta",
+   "hero_ar": "القضاء الفرنسي",
+   "hero_en": "The French judiciary"
   },
   {
    "camp": "uae",
-   "villain_ar": "القوات السورية في عهد الأسد المخلوع",
-   "villain_en": "Syrian forces under the ousted Assad",
+   "villain_ar": "بسام الحسن وقوات الأسد",
+   "villain_en": "Bassam al-Hassan and Assad's forces",
    "victim_ar": "أكثر من 1400 قتيل في الغوطة",
-   "victim_en": "Over 1,400 killed in Ghouta",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
+   "victim_en": "More than 1,400 killed in Ghouta",
+   "hero_ar": "القضاء الفرنسي",
+   "hero_en": "The French judiciary"
   },
   {
    "camp": "qatar",
-   "villain_ar": "نظام الأسد",
-   "villain_en": "The Assad regime",
+   "villain_ar": "نظام الأسد وبسام الحسن",
+   "villain_en": "The Assad regime and Bassam al-Hassan",
    "victim_ar": "ضحايا الغوطة ومنهم أكثر من 400 طفل",
    "victim_en": "Ghouta victims, including over 400 children",
-   "hero_ar": "الأطراف المدنية ومحاموها في مكافحة الإفلات من العقاب",
-   "hero_en": "Civil parties and their lawyers fighting impunity"
+   "hero_ar": "القضاء الفرنسي ومحامو الأطراف المدنية",
+   "hero_en": "The French judiciary and civil-party lawyers"
   },
   {
    "camp": "saudi-arabia",
-   "villain_ar": "الحسن بوصفه متهماً",
-   "villain_en": "Hassan as accused",
+   "villain_ar": "بسام الحسن (متهم)",
+   "villain_en": "Bassam al-Hassan (accused)",
    "victim_ar": "لا أحد",
    "victim_en": "none",
    "hero_ar": "لا أحد",
@@ -349,10 +449,10 @@
   },
   {
    "camp": "independent",
-   "villain_ar": "الحسن ونظام الأسد",
-   "villain_en": "Hassan and the Assad regime",
-   "victim_ar": "السوريون ومعتقلو السجون السرية وذووهم",
-   "victim_en": "Syrians, secret-prison detainees and their relatives",
+   "villain_ar": "بسام الحسن ومنظومة نظام الأسد",
+   "villain_en": "Bassam al-Hassan and the Assad regime's apparatus",
+   "victim_ar": "آلاف السوريين ومعتقلو السجون السرية",
+   "victim_en": "Thousands of Syrians and secret-prison detainees",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }

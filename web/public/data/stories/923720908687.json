@@ -1,0 +1,578 @@
+{
+ "id": "923720908687",
+ "headline_ar": "مقتل أربعة ضباط سوريين بينهم قائد البحرية في السعودية: خطأ تدريبي أم ضربة حوثية؟",
+ "headline_en": "Four Syrian officers including navy chief killed in Saudi Arabia: training error or Houthi strike?",
+ "summary_ar": "أعلنت وزارة الدفاع السورية مقتل أربعة ضباط بينهم قائد القوات البحرية اللواء محمد السعود وإصابة آخرين خلال تدريب عسكري مشترك في السعودية، ووصفت السبب أولاً بأنه \"خطأ عرضي\". وأعلنت الرياض ودمشق تشكيل لجنة تحقيق مشتركة، فيما قال مسؤولون حوثيون إن الضباط قتلوا بضربة صاروخية للجماعة.",
+ "summary_en": "Syria's defence ministry announced that four officers, including navy commander Maj. Gen. Mohammed al-Saoud, were killed and others injured during joint military training in Saudi Arabia, initially citing an \"accidental error\". Riyadh and Damascus formed a joint investigation committee, while Houthi officials said the officers died in a Houthi missile strike.",
+ "first_seen": "2026-12-03T11:18:00Z",
+ "last_updated": "2026-12-03T22:41:56Z",
+ "article_count": 10,
+ "outlet_count": 8,
+ "coverage": {
+  "western": 1,
+  "turkey": 2,
+  "iran-allies": 3,
+  "israel": 1,
+  "saudi-arabia": 2,
+  "uae": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "egypt",
+  "russia",
+  "local-private-owner",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+ },
+ "emotion_avg": 17,
+ "emotion_by_camp": {
+  "western": 20,
+  "turkey": 15,
+  "iran-allies": 25,
+  "israel": 25,
+  "saudi-arabia": 5,
+  "uae": 10
+ },
+ "tags": [
+  "Syria",
+  "Saudi Arabia",
+  "Houthis",
+  "Yemen"
+ ],
+ "tags_ar": [
+  "سوريا",
+  "السعودية",
+  "الحوثيون",
+  "اليمن"
+ ],
+ "articles": [
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c30rk4qp954lo?at_medium=RSS&at_campaign=rss",
+   "title": "دمشق تنعى أربعة ضباط سوريين في السعودية والحوثيون يقولون إنهم قتلوا بضربة صاروخية",
+   "title_en": "Damascus mourns four Syrian officers in Saudi Arabia, and the Houthis say they were killed in a missile strike",
+   "published_at": "2026-12-03T22:41:56Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ارتقى شهيداً",
+     "text_en": "rose as a martyr",
+     "why_ar": "صيغة تمجيد منقولة عن نعي الوزارة",
+     "why_en": "Glorifying wording quoted from the ministry's obituary"
+    },
+    {
+     "text": "جماعة الحوثيين المدعومة من إيران",
+     "text_en": "the Iran-backed Houthi group",
+     "why_ar": "تربط الجماعة بإيران",
+     "why_en": "Links the group to Iran"
+    }
+   ],
+   "framing_ar": "يعرض الروايتين الرسمية والحوثية مع مصادر تدعم فرضية الضربة الصاروخية.",
+   "framing_en": "Presents both the official and Houthi versions, citing sources backing the missile-strike account."
+  },
+  {
+   "outlet_id": "anadolu-agency-arabic",
+   "url": "https://www.aa.com.tr/ar/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%91%D9%82-%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D8%A7%D8%AA-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%AD%D8%AF%D8%A7%D8%AF%D8%A7-%D8%B9%D9%84%D9%89-4-%D8%B6%D8%A8%D8%A7%D8%B7/4147296",
+   "title": "سوريا تعلّق احتفالات عيد التحرير الجمعة حدادا على 4 ضباط",
+   "title_en": "Syria suspends Liberation Day celebrations on Friday in mourning for 4 officers",
+   "published_at": "2026-12-03T21:12:00Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "استشهدوا أثناء أداء واجبهم",
+     "text_en": "were martyred while performing their duty",
+     "why_ar": "لغة تمجيد منقولة عن الرئاسة السورية",
+     "why_en": "Honorific language quoted from the Syrian presidency"
+    }
+   ],
+   "framing_ar": "يركز على الحداد الرسمي السوري ويقدم الحادث كحادث تدريب دون ذكر الحوثيين.",
+   "framing_en": "Focuses on Syrian official mourning, presenting a training incident with no mention of the Houthis."
+  },
+  {
+   "outlet_id": "anadolu-agency-arabic",
+   "url": "https://www.aa.com.tr/ar/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7/%D8%AF%D9%88%D8%B1%D8%A7%D9%86-%D9%8A%D8%B9%D8%B2%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%81%D9%8A-%D9%81%D9%82%D8%AF%D8%A7%D9%86-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D9%8A%D9%86-%D9%84%D8%AD%D9%8A%D8%A7%D8%AA%D9%87%D9%85-%D8%A8%D8%AD%D8%A7%D8%AF%D8%AB-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/4147222",
+   "title": "دوران يعزي سوريا في فقدان عسكريين لحياتهم بحادث تدريب في السعودية",
+   "title_en": "Duran offers condolences to Syria over military personnel who lost their lives in a training accident in Saudi Arabia",
+   "published_at": "2026-12-03T19:03:10Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الشعب السوري الصديق والشقيق",
+     "text_en": "the friendly and brotherly Syrian people",
+     "why_ar": "عبارة تضامن دبلوماسية منقولة",
+     "why_en": "Quoted diplomatic solidarity phrase"
+    }
+   ],
+   "framing_ar": "يقدم الحدث كحادث تدريب عبر تعزية تركية رسمية.",
+   "framing_en": "Frames the event as a training accident through official Turkish condolences."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RZV9nOVpFNXcxTG9kdWpvSUFZS3lvU1NyUUlhcFRKeGE4bk1BdVpOUE5BdklIOFJDdktzUDM5cjdvUDB5TDFpSA?oc=5",
+   "title": "أسوشيتد برس: مقتل 4 قادة عسكريين سوريين في هجوم يمني على قاعدة بالسعودية",
+   "title_en": "Associated Press: 4 Syrian military commanders killed in Yemeni attack on base in Saudi Arabia",
+   "published_at": "2026-12-03T20:25:46Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "هجوم يمني",
+     "text_en": "Yemeni attack",
+     "why_ar": "ينسب فعل الحوثيين إلى اليمن ككل",
+     "why_en": "Attributes the Houthi action to Yemen as a whole"
+    }
+   ],
+   "framing_ar": "يستند إلى وكالة غربية لتأكيد أن الضباط قتلوا بهجوم يمني.",
+   "framing_en": "Uses a Western agency to confirm the officers died in a Yemeni attack."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CWTRTWkYtdTU4WWJHcERETWpqVVRaS1MxZkNaZU5OYm13dUx5REU2Z3VKVWlFMWNLRWVNbmRNU0l6NDVfaVU3NEw4RUxMSXNCZGxNTnhKeFR3a0pPVDZwVDRaT2NqUXl4QkZ4VGxpU0tYM1U?oc=5",
+   "title": "مقتل قائد البحرية السورية في هجوم حوثي بالسعودية",
+   "title_en": "Syrian navy commander killed in Houthi attack in Saudi Arabia",
+   "published_at": "2026-12-03T17:54:02Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "هجوم حوثي",
+     "text_en": "Houthi attack",
+     "why_ar": "يتبنى رواية الهجوم بدل الخطأ العرضي",
+     "why_en": "Adopts the attack version over the accident one"
+    }
+   ],
+   "framing_ar": "يقدم الحادث كهجوم حوثي مؤكد دون إسناد.",
+   "framing_en": "Presents the incident as a Houthi attack, without attribution."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOcU1mbEpqV3Z6MW5ydzhmem44MmtXV2hWN3BWdExHSzN4OF9ZaWR3MTV4U3NZcktqbHpKWU9jRVVaVF9BTTJCX0lfT2xxeFpwOEZZYVBZaHhWUTdnaDlFWElkZkN6LVFkOUYyLWx2Zl9sZFE2SDB3bUVLSkRBY3FNMXRQaFBiX1B4T19nSHJCX3l1dlVCSUlrRVZEYzlNamJKWkpvZHhBOTNFVVNIbkZlV2dMbWtNYlRNdTdhWXdSSm11QnRyWDBrNWF3bktOOWwzNzRtalRJSFA0NHBmVjVtelJ2LXFobVUwUTRPaFZQTXBHaE1mSzAxcjZLZ2xWUXA1RV8tVHNtMVJuX0xrUnExM1NfTHhWMWRjblpfS1hzNkVlTzJaaUxuS2MxQXJYSHFUY1JURExuUU9nbDJua3hVTFl2c3RVcU9md0pNOTh0Y3lqWS1MZEVfR0s1Znp5UmtMdTNTcmtUVDl1LTcwYnAyd2VUbDFhVzhNQzVSWjV1OGdVZWk0UTNwZ2pIejRnSFFDR05FcS1CUzFUZFZydnZvUVZVMA?oc=5",
+   "title": "تأكيد رسمي لمقتل ضباط سوريين على الأراضي السعودية",
+   "title_en": "Official confirmation of Syrian officers' killing on Saudi soil",
+   "published_at": "2026-12-03T15:08:38Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "على الأراضي السعودية",
+     "text_en": "on Saudi soil",
+     "why_ar": "يبرز الموقع السعودي للحادث",
+     "why_en": "Highlights the Saudi location of the deaths"
+    }
+   ],
+   "framing_ar": "يركز على التأكيد الرسمي للمقتل ومكانه في السعودية.",
+   "framing_en": "Stresses official confirmation of the deaths and their Saudi location."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOLXg4aUMyZXpPX0NWa2JrOU1fbmVXcTFwY2NiZDRuZEVOX2h0ZnlkcTFHRWM2aUJ3YUotRENyMVdnVndkZDhiMHpGbldtVGc2WkkxS1Z1dno0VVBmOV9xRWNxSXFFeEhMMW9SYy0xbE5OQndHZzZxWHE2WnhaT1NEcEt5b2o4YnkyTFh1aTRhZ2MxRHBjdEFuaGNXeWRTTC1IZDE5QVR2ZDltUTNKd2JqVm1tMm1FcXhIMFVNSmZ3UUVKS0RDcnVkMmJLaGFfX0FLcHFyeWlfd19UZUVEclZRUmkxUWxyblRfUmpTSEVsRjV2M1ptRG1qNEVGNVNjX2Flc01DRVdMZ29rZHdXYWVpQ2FTc3duaGhLeTZ6c0JxbEpnbFhIZmxmTkdvMDktMEZWZ2JQZGZEM3lqdEozVTZTTEM0V1NRNjRSOUxCYnIyOGJ5WlJpTGxVWHlsRXNXcjRZUl9JWVk3NlVIOGpkQ0hzd3JfdERMLXBoUFFWTUxIc0tOV044MHNtR3ZIcjdGdzFud0E1U1NqX0pSeDZaZUhHcWlCMDh4enNISE5MaVJ4Y1BvUTh1STdnMURIb052ZW1GUkHSAccDQVVfeXFMTnRDZkJEZl9TTnZNSVotYkYxSmdoVWJJeEgwb0VMRzhiMlFNTUNMQ0luejE5QXlQUkpPbGNfVUx4aWc0NjBBMHpSSlM1REx5UGFfTkV6OWxRSWd5aFdDUGc3VW1nRDN1TzJ1MW5FOXY4MmZqWlN2c0ZBX00xdVI1OU9uTG5IOUl4ZEU4VXhHbks3UEtuSDk3Mm9aV2NPSnN0OVh0cU91WEVCODdiQzlvcU9KWFQ5OUlaQ0tFZlFud19nampHWmdnQ3VnRWdFWE5fUTZtTVpSdHJJYlN3QXZvR2tPNTdXSnNtUHBJbHZ0WDNwdkdKMU0xdWx0a2c3cFRzWG1NMzNZcHd2Y09oWFpsdVFpTmNyeHZNTnBjb3NuMzNlTXQwU0JlRnpVUWFMRHk1VWwxMXpBTldzX05Na2JvNUVHX0Q5dkxacC1hTm9hdm52U29zQjJ0ZG9VVXFBazVpMEpRNzdSMFRMbEZyeW5nMnk3RjNNZmdXb1ZSY0lnT185SkFfLXM3SzBlbzJTX24xamFBbldGRTJnazRQc2JUOGsya05Iei1vS0MtVnk3WDNQUGRCbEZ5WUZVaFljWU45OXVIbEthWEU?oc=5",
+   "title": "وفاة ضباط سوريين أثناء تدريب بحري مشترك في السعودية",
+   "title_en": "Syrian officers die during joint naval training in Saudi Arabia",
+   "published_at": "2026-12-03T12:00:00Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "وفاة",
+     "text_en": "death",
+     "why_ar": "لفظ محايد يخفف من طابع العنف",
+     "why_en": "Soft term that downplays violence"
+    }
+   ],
+   "framing_ar": "يقدم الحدث كوفاة أثناء تدريب مشترك دون ذكر أي هجوم.",
+   "framing_en": "Frames it as deaths during joint training, with no mention of an attack."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxPSnpmUUpwWVJkYV9VU29CTzQ3ZHZkYmNMOGNXVWZ3MXJKZU5tcmlqZEVaU3VSNk5rdXlZSkV0LWluVlB6VWZGZGpSV051bWw1NEpPQUs4Y2J2cUIyVVVtUllOUS05MWVqM3pLazRTN1UzeVd6SFJaVkdDQThYYnZyd1hpMHA4QWpLVi1yNS1iOHNUOE9CSEZxS2R4MExfODQ5cnJESWpXZHpXRzU3OHZDV3kwV200Q0RHalBxcHNRX0NMdW5HMldBVUhIdS14RU9BbGgzQmNra2FEVV9EWlZVbXotU09tSlNfODBKWlB1TmVGNXFidW15WlJzOWRGdVBLbWVtcjI5RHY2S1pmY1hfdzh4Tk9jbWhEZEo5WDlTVFpjU0RlR3NmWE9tZzNEOC1teWN6S1lZdURkSXBBS0cyMk5HYkVBaV9nYWVIekpRODJxMkxvQnllM0Z3MlE0VkNtMGlzZ3BsamFkZF9WZGg2aEwtTk9Cc3hmQXdlSmNlX0duYTdkQzVWWHMweGZXRFI5RlUzVmZIRjlSN3Jjbmx5U3VuQ1VwNkNybmViNU5GY1JKSzZsYmRfdjNlcG1JbWtOMlN4a0Fjc1FjcWPSAdADQVVfeXFMTXNaME9sSW1WT2R5ZUpHV25ZVXBIZXFWTUJYQmhaVUxsT1pkTEd3X0JNOEg2WUJiX2xOMTF2ZXlvMFo2LWJ5TGRkRzhFUGtrRmF1S1JUUGlXamhoNGo3WUZTQ2RhU3RtQnZrTXExMHVoWEowUFR0NjZDRjZmckJ2VnZrdldYcll0TnkzcjBBdjk0Um9kckRJOXp6MGNWcmpvYlB5TDBxd3h5ZHhlNXZOLUFfMFFhR3VHV01VeFhKUWJ0bFNncUVmcExDTk9zeFNmWk9fbm1xR3BuVGlPRkdUdnNhV0xadFZodW8ybU1ZZVhaNWVmSlB5NloxbGxBMUJfVHF2M01FRHQ3Y2hfaUFYYmU1S2JBczAwNkFPRFA0Zk95RjlYOE5SVmtKYjV0UWFQblhjYXZGWkx2VTlEaXc5eFZnbkFVNVJkRDctNFgySEdaQS01WjJET09wWXFyYWJXMjd3clozVkRDR3pGam9ob012bnUzSmF2eW42NjhlcmxQT0ZSNW5RZzZ2d1hYcm9GNk1EbXdvQXFaWTVDd0VjNDBENVN3MWpkRXpnMFczVTJCSVl2WXVjRUlSbWx6WnlwbHowdUtjYTBGQ01kSWwtaTE?oc=5",
+   "title": "وفاة ضباط سوريين خلال تدريبات بالسعودية إثر خطأ عرضي",
+   "title_en": "Syrian officers die during training in Saudi Arabia due to accidental error",
+   "published_at": "2026-12-03T11:18:00Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "خطأ عرضي",
+     "text_en": "accidental error",
+     "why_ar": "يتبنى التفسير الرسمي الأولي كسبب",
+     "why_en": "Adopts the initial official explanation as the cause"
+    }
+   ],
+   "framing_ar": "يعزو الوفيات إلى خطأ عرضي في التدريب.",
+   "framing_en": "Attributes the deaths to an accidental training error."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxORWZTQ0RTR1VOUHpURWo2NDd6TktITFk2NnpCRGNEOERQR3NJODRFYjk3d0xiQUxpVVlrQlk1NDZtbnJicnRTYWVES2lLSkhVTWxFVmtpbE5LTEtTMTlFRHVjZDNHVkY1LWZSRUd2RGhDaXhjYm40dHp5SXN5MFlmMkRNcXB2bGpiLW1CajRza3A1ME8zbzlrZFBXeVN6MVlPcWtrTWI2SU40Q0ZhQ2NMMjBWelhsNWZPNEJuTVBPNURVSnM4Vy1reGFjdFBwQnpCT0lUR3RhaUlCZFRsNWcwTjdQM04xd2FGa1VfeVFFYy1BaUtOT21KclVwY0d6YlQ2Tmt1dkJ3MFZEVEhGa05KRldYVUFYR2tJZHg4YzM0Rjh1aVIzMVNMYjJDbVd3SHZEaWIyS1BqZUFOVGdUMmJHYUpnNEhZU0s3VVBRM21WYnVCdUtXYURIalhranVkUURRR1JRaXhsNEZ3MzFkQlJtaTR5eFJRTENibVhCUnFhTW9admhqS1VqWkU2ZTFaSndqeWpVY2l5YlF2d2c4bkYyaFRJWlRvMk02ZmpvRGtNb2hTcGZ6MFUwdzRRU04tSzY5d3duZ015UkN6TDVMNUg3bW5fb19kcklFcnd0LW9ORzNoYlQwcWlPdWxGSFFmdGc?oc=5",
+   "title": "الدفاع السورية تعلن مقتل ضباط وإصابة آخرين \"خلال تدريب عسكري\" في السعودية",
+   "title_en": "Syrian Defence Ministry announces officers killed and others injured \"during military training\" in Saudi Arabia",
+   "published_at": "2026-12-03T11:56:18Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "\"خلال تدريب عسكري\"",
+     "text_en": "\"during military training\"",
+     "why_ar": "علامات التنصيص توحي بالتشكيك في الرواية الرسمية",
+     "why_en": "Scare quotes suggest doubt about the official account"
+    }
+   ],
+   "framing_ar": "ينقل الرواية الرسمية السورية مع إشارة ضمنية للتشكيك فيها.",
+   "framing_en": "Relays the Syrian official version while implicitly casting doubt on it."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1908786-%D9%85%D9%82%D8%AA%D9%84-%D8%B6%D8%A8%D8%A7%D8%B7-%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D9%84%D8%AC%D9%86%D8%A9-%D8%AA%D8%AD%D9%82%D9%8A%D9%82",
+   "title": "مقتل ضباط سوريين خلال تدريب بالسعودية.. وتشكيل لجنة تحقيق",
+   "title_en": "Syrian officers killed during training in Saudi Arabia.. and investigation committee formed",
+   "published_at": "2026-12-03T11:52:43Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يعتمد على البيانين السعودي والسوري ويبرز التعاون ولجنة التحقيق دون ذكر الحوثيين.",
+   "framing_en": "Relies on Saudi and Syrian statements, highlighting cooperation and the inquiry, with no mention of the Houthis."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "قُتل ضباط سوريون على الأراضي السعودية.",
+   "text_en": "Syrian officers were killed on Saudi soil.",
+   "highlights_ar": [
+    "ضباط سوريون",
+    "الأراضي السعودية"
+   ],
+   "highlights_en": [
+    "Syrian officers",
+    "Saudi soil"
+   ]
+  },
+  {
+   "text_ar": "من بين القتلى قائد القوات البحرية السورية اللواء محمد السعود.",
+   "text_en": "The dead include Syria's navy commander, Maj. Gen. Mohammed al-Saoud.",
+   "highlights_ar": [
+    "قائد القوات البحرية السورية",
+    "محمد السعود"
+   ],
+   "highlights_en": [
+    "Syria's navy commander",
+    "Mohammed al-Saoud"
+   ]
+  },
+  {
+   "text_ar": "أعلنت وزارة الدفاع السورية مقتل الضباط خلال تدريب عسكري مشترك في السعودية، مع إصابة آخرين.",
+   "text_en": "Syria's defence ministry announced the deaths during joint military training in Saudi Arabia, with others injured.",
+   "highlights_ar": [
+    "وزارة الدفاع السورية",
+    "تدريب عسكري مشترك",
+    "إصابة آخرين"
+   ],
+   "highlights_en": [
+    "Syria's defence ministry",
+    "joint military training",
+    "others injured"
+   ]
+  },
+  {
+   "text_ar": "جرى تشكيل لجنة تحقيق مشتركة سعودية سورية لكشف أسباب الحادث.",
+   "text_en": "A joint Saudi-Syrian investigation committee was formed to determine the cause of the incident.",
+   "highlights_ar": [
+    "لجنة تحقيق مشتركة",
+    "أسباب الحادث"
+   ],
+   "highlights_en": [
+    "joint Saudi-Syrian investigation committee",
+    "cause of the incident"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "قُتل الضباط جراء ضربة صاروخية حوثية على قاعدة سعودية.",
+   "claim_en": "The officers were killed by a Houthi missile strike on a Saudi base.",
+   "asserted_by": [
+    "iran-allies",
+    "israel",
+    "western"
+   ],
+   "disputed_by": [
+    "saudi-arabia",
+    "turkey",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "bbc-news-arabic",
+    "makan-33"
+   ],
+   "disputed_by_outlets": [
+    "al-arabiya",
+    "anadolu-agency-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "وقعت الوفيات بسبب \"خطأ عرضي\" خلال مشروع عسكري تدريبي.",
+   "claim_en": "The deaths were caused by an \"accidental error\" during a training exercise.",
+   "asserted_by": [
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "al-arabiya",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah",
+    "makan-33"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف موت الضباط",
+   "concept_en": "Describing the officers' deaths",
+   "terms": [
+    {
+     "term": "مقتل",
+     "term_en": "killing",
+     "camps": [
+      "iran-allies",
+      "israel",
+      "uae",
+      "western"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah",
+      "al-mayadeen",
+      "bbc-news-arabic",
+      "makan-33",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "وفاة",
+     "term_en": "death / passing",
+     "camps": [
+      "saudi-arabia",
+      "turkey"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "anadolu-agency-arabic"
+     ]
+    },
+    {
+     "term": "استشهدوا / ارتقى شهيداً",
+     "term_en": "were martyred / rose as a martyr",
+     "camps": [
+      "turkey",
+      "western"
+     ],
+     "outlets": [
+      "anadolu-agency-arabic",
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "مصرع",
+     "term_en": "demise",
+     "camps": [
+      "turkey"
+     ],
+     "outlets": [
+      "anadolu-agency-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "سبب الحادث",
+   "concept_en": "Cause of the incident",
+   "terms": [
+    {
+     "term": "خطأ عرضي",
+     "term_en": "accidental error",
+     "camps": [
+      "saudi-arabia",
+      "uae",
+      "western"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "bbc-news-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "حادث تدريب",
+     "term_en": "training accident",
+     "camps": [
+      "turkey"
+     ],
+     "outlets": [
+      "anadolu-agency-arabic"
+     ]
+    },
+    {
+     "term": "هجوم يمني",
+     "term_en": "Yemeni attack",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "هجوم حوثي",
+     "term_en": "Houthi attack",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "تسمية الجهة المنفذة",
+   "concept_en": "Naming the attacker",
+   "terms": [
+    {
+     "term": "يمني",
+     "term_en": "Yemeni",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "حوثي",
+     "term_en": "Houthi",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
+    {
+     "term": "جماعة الحوثيين المدعومة من إيران",
+     "term_en": "the Iran-backed Houthi group",
+     "camps": [
+      "western"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "western",
+   "villain_ar": "الحوثيون، وفق إعلانهم ومصادر",
+   "villain_en": "The Houthis, per their claim and sources",
+   "victim_ar": "الضباط السوريون",
+   "victim_en": "The Syrian officers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "turkey",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "الضباط السوريون والشعب السوري",
+   "victim_en": "The Syrian officers and Syrian people",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "القوات السعودية ضمنياً بوصفها الهدف",
+   "villain_en": "Saudi forces, implicitly, as the target",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "القوات اليمنية ضمنياً",
+   "hero_en": "Yemeni forces, implicitly"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "الحوثيون",
+   "villain_en": "The Houthis",
+   "victim_ar": "قائد البحرية السورية",
+   "victim_en": "Syria's navy commander",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "الضباط السوريون",
+   "victim_en": "The Syrian officers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "الضباط السوريون",
+   "victim_en": "The Syrian officers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis, owners of Al-Masirah, claim to have carried out the strike).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون، مالكو قناة المسيرة، يعلنون تنفيذ الضربة)."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "reason_en": "Backed by Saudi Arabia, a party to this story (Host of the training and site of the incident; co-runs the investigation).",
+   "reason_ar": "مدعومة من السعودية، وهي طرف في هذه القصة (البلد المضيف للتدريب وموقع الحادث، وشريك في لجنة التحقيق)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis, owners of Al-Masirah, claim to have carried out the strike).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون، مالكو قناة المسيرة، يعلنون تنفيذ الضربة)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis, owners of Al-Masirah, claim to have carried out the strike).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون، مالكو قناة المسيرة، يعلنون تنفيذ الضربة)."
+  }
+ ]
+}
