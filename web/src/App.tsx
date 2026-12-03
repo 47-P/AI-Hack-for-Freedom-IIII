@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { BottomNav, Header } from './components/Header'
+import { BottomNav, Header, Sidebar } from './components/Header'
 import { Status } from './components/ui'
 import { loadOutlets, useLoad } from './data'
 import { I18nProvider, useI18n } from './i18n'
@@ -25,6 +25,7 @@ function Shell() {
   }, [route])
 
   const welcome = route.page === 'welcome'
+  const front = route.page === 'briefing' && route.tab === 'latest'
   let page
   if (outlets.status !== 'ready') page = <Status kind={outlets.status} />
   else
@@ -49,10 +50,15 @@ function Shell() {
       <a href="#main" className="skip" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>
         {t('skip')}
       </a>
-      {!welcome && <Header route={route} />}
-      <main id="main" tabIndex={-1} className={`main${route.page === 'story' ? ' wide' : ''}${welcome ? ' bare' : ''}`}>
-        {page}
-      </main>
+      <div className={welcome ? '' : 'shell'}>
+        {!welcome && outlets.status === 'ready' && <Sidebar route={route} />}
+        <div className="content">
+          {!welcome && <Header route={route} />}
+          <main id="main" tabIndex={-1} className={`main${route.page === 'story' ? ' wide' : ''}${front ? ' front-main' : ''}${welcome ? ' bare' : ''}`}>
+            {page}
+          </main>
+        </div>
+      </div>
       {!welcome && <BottomNav route={route} />}
     </>
   )

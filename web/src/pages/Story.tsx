@@ -4,6 +4,8 @@ import { timeAgo, useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
 import { href } from '../router'
 import { campColor } from '../camps'
+import { StoryArt } from '../components/art'
+import { ReportTimeline } from '../components/charts'
 import { ClaimCard, CoveragePie, EmotionByCamp, Highlighted } from '../components/storyParts'
 import { prefs } from '../store'
 import type { Article, StoryDetail } from '../types'
@@ -65,6 +67,8 @@ function StoryView({ s }: { s: StoryDetail }) {
         )}
         <p className="lead">{pick(s as unknown as Rec, 'summary')}</p>
       </section>
+
+      <StoryArt story={s} className="story-banner" animate />
 
       <Section id="cov" title={t('whoCovered')} sub={t('whoCoveredSub')}>
         <CoveragePie coverage={s.coverage} missing={s.missing_camps} />
@@ -194,6 +198,12 @@ function StoryView({ s }: { s: StoryDetail }) {
         </aside>
         )}
       </div>
+
+      {s.articles.length > 1 && (
+        <Section id="when" title={t('whenTitle')} sub={t('whenSub')}>
+          <ReportTimeline articles={s.articles} />
+        </Section>
+      )}
 
       {emotions.length > 0 && (
         <Section id="emo" title={t('emotionByCamp')} sub={t('emotionSub')}>

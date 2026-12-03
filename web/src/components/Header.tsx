@@ -1,5 +1,9 @@
+import type { ReactNode } from 'react'
+import { loadStories, useLoad } from '../data'
 import { useI18n } from '../i18n'
 import { href, type Route } from '../router'
+import { usePrefs } from '../store'
+import { topicsOf } from '../topics'
 
 function Mark() {
   return (
@@ -91,5 +95,63 @@ export function BottomNav({ route }: { route: Route }) {
         </a>
       ))}
     </nav>
+  )
+}
+
+/** Desktop navigation down the side, in place of the top bar and bottom tabs. */
+export function Sidebar({ route }: { route: Route }) {
+  const { t, lang, setLang } = useI18n()
+  const p = usePrefs()
+  const st = useLoad(loadStories, 'stories')
+  const topics = st.status === 'ready' ? topicsOf(st.data.stories, lang) : []
+  const followed = topics.filter((x) => p.topics.includes(x.key))
+  const trending = topics.filter((x) => !p.topics.includes(x.key)).slice(0, 6)
+  const pg = route.page
+  const tab = route.page === 'briefing' ? route.tab : null
+  const items: { key: string; href: string; label: string; on: boolean; icon: ReactNode }[] = [
+    { key: 'b', href: href.home, label: t('briefing'), on: tab === 'latest' || pg === 'story', icon: <path d="M4 5h16v14H4zM8 9h8M8 13h8M8 17h5" /> },
+    { key: 'f', href: href.foryou, label: t('tabForYou'), on: tab === 'foryou', icon: <><circle cx="12" cy="12" r="8.5" /><path d="M15.5 8.5l-2 5-5 2 2-5z" /></> },
+    { key: 'bl', href: href.blindspots, label: t('blindTitle'), on: tab === 'blindspots', icon: <><circle cx="8" cy="12" r="4.5" fill="currentColor" /><circle cx="16" cy="12" r="4.5" /></> },
+    { key: 'e', href: href.explore, label: t('explore'), on: pg === 'explore' || pg === 'topic', icon: <><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></> },
+    { key: 'fo', href: href.following, label: t('following'), on: pg === 'following' || pg === 'saved' || pg === 'history', icon: <path d="M6 3h12v18l-6-4-6 4z" /> },
+    { key: 'o', href: href.outlets, label: t('whoOwns'), on: pg === 'outlets' || pg === 'outlet', icon: <path d="M4 20V10M10 20V4M16 20v-7M21 20H3" /> },
+    { key: 'a', href: href.about, label: t('navAbout'), on: pg === 'about', icon: <><circle cx="12" cy="12" r="8.5" /><path d="M12 11v5M12 8h.01" /></> },
+  ]
+  return (
+    <aside className="sidebar" aria-label={t('menu')}>
+      <a href={href.home} className="brand side-brand">
+        <Mark />
+        <span className="brand-name">{lang === 'ar' ? 'خلف الخبر' : 'Behind the News'}</span>
+      </a>
+      <a href={href.explore} className="side-search">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></svg>
+        {t('searchLabel')}
+      </a>
+      <nav className="side-nav">
+        {items.map((it) => (
+          <a key={it.key} href={it.href} className={it.on ? 'on' : ''} aria-current={it.on ? 'page' : undefined}>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">{it.icon}</svg>
+            {it.label}
+          </a>
+        ))}
+      </nav>
+      {followed.length > 0 && (
+        <div className="side-group">
+          <p className="side-h">{t('followedTopics')}</p>
+          {followed.slice(0, 6).map((x) => <a key={x.key} href={href.topic(x.key)} className="side-topic"><span>#</span>{x.label}</a>)}
+        </div>
+      )}
+      {trending.length > 0 && (
+        <div className="side-group">
+          <p className="side-h">{t('trending')}</p>
+          {trending.map((x) => <a key={x.key} href={href.topic(x.key)} className="side-topic"><span>#</span>{x.label}</a>)}
+        </div>
+      )}
+      <div className="side-foot">
+        <button type="button" className="chip-btn" lang={lang === 'ar' ? 'en' : 'ar'} aria-label={t('switchLangLabel')} onClick={() => setLang(lang === 'ar' ? 'en' : 'ar')}>
+          {t('switchLang')}
+        </button>
+      </div>
+    </aside>
   )
 }

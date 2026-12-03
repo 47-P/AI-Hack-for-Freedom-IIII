@@ -5,6 +5,7 @@ import { useNames } from '../meta'
 import { href } from '../router'
 import { prefs, usePrefs } from '../store'
 import type { StorySummary } from '../types'
+import { StoryArt } from './art'
 
 type Rec = Record<string, unknown>
 
@@ -161,9 +162,12 @@ export function StoryCard({ story, label }: { story: StorySummary; label?: React
   return (
     <article className="card story-card">
       {label ?? <BlindspotBadge story={story} />}
-      <h3 className="story-title">
-        <a href={href.story(story.id)} className="stretched">{pick(story as unknown as Rec, 'headline')}</a>
-      </h3>
+      <div className="sc-top">
+        <h3 className="story-title">
+          <a href={href.story(story.id)} className="stretched">{pick(story as unknown as Rec, 'headline')}</a>
+        </h3>
+        <StoryArt story={story} className="thumb sm" watermark={false} />
+      </div>
       <CoverageBar coverage={story.coverage} />
       <div className="card-meta">
         <span>{timeAgo(story.last_updated, lang)}</span>
