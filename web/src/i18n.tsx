@@ -77,7 +77,7 @@ const STR = {
   labelDisclaimer: { ar: 'التصنيف يصف الملكية والتمويل، لا دقة التغطية.', en: 'The label describes ownership and funding, not accuracy.' },
   recentStories: { ar: 'قصص حديثة غطّاها هذا المنفذ', en: 'Recent stories this outlet covered' },
   noRecent: { ar: 'لم يظهر هذا المنفذ في قصص الفترة الحالية.', en: 'This outlet does not appear in the current stories.' },
-  englishNote: { ar: 'المالك والملاحظات والمصادر مأخوذة من جدول البحث، وهي مكتوبة بالإنجليزية.', en: 'Owner, notes and sources come from our research sheet, written in English.' },
+  englishNote: { ar: 'بعض هذه المعلومات مأخوذة من جدول البحث كما كُتبت بالإنجليزية.', en: 'Owner, notes and sources come from our research sheet, written in English.' },
   blindTitle: { ar: 'النقاط العمياء', en: 'Blindspots' },
   blindIntro: { ar: 'قصص غطّاها طرف بكثافة بينما تجاهلها آخرون. إن كنت تتابع معسكراً واحداً، فهذه أخبار ربما لم تصلك.', en: 'Stories one side covered heavily while others ignored them. If you follow one camp, these may never have reached you.' },
   missedBy: { ar: 'لم يصل إلى جمهور', en: 'Missed by' },
@@ -87,6 +87,9 @@ const STR = {
   kindIgnored: { ar: 'تجاهلها معسكر', en: 'Ignored by a camp' },
   noBlind: { ar: 'لا توجد نقاط عمياء في هذه الفترة.', en: 'No blindspots in this period.' },
   website: { ar: 'الموقع', en: 'Website' },
+  collected: { ar: 'مقالات جُمعت في هذه الفترة', en: 'Articles collected this period' },
+  viaGoogle: { ar: 'عبر أخبار Google', en: 'via Google News' },
+  viaGoogleTitle: { ar: 'وجدنا هذا المقال عبر أخبار Google؛ الرابط يمرّ بها ثم يفتح المقال الأصلي.', en: 'Found through Google News; the link passes through Google News, then opens the original article.' },
 } as const
 
 export type StrKey = keyof typeof STR

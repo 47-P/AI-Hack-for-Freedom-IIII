@@ -88,12 +88,18 @@ function StoryView({ s }: { s: StoryDetail }) {
                         <>
                           <span className="muted">{t('assertedBy')}:</span>
                           {c.asserted_by.map((cid) => <CampChip key={cid} id={cid} />)}
+                          {!!c.asserted_by_outlets?.length && (
+                            <span className="muted">({c.asserted_by_outlets.map(names.outlet).join('، ')})</span>
+                          )}
                         </>
                       )}
                       {c.disputed_by.length > 0 && (
                         <>
                           <span className="muted push">{t('disputedBy')}:</span>
                           {c.disputed_by.map((cid) => <CampChip key={cid} id={cid} dashed />)}
+                          {!!c.disputed_by_outlets?.length && (
+                            <span className="muted">({c.disputed_by_outlets.map(names.outlet).join('، ')})</span>
+                          )}
                         </>
                       )}
                     </div>
@@ -247,6 +253,7 @@ function ArticleRow({ a }: { a: Article }) {
         <a href={href.outlet(a.outlet_id)} className="strong">{names.outlet(a.outlet_id)}</a>
         {o && <span className="pill">{names.control(o.control)}</span>}
         {a.published_at && <span>{timeAgo(a.published_at, lang)}</span>}
+        {a.via === 'google_news' && <span title={t('viaGoogleTitle')}>{t('viaGoogle')}</span>}
         <span className="push"><EmotionChip value={a.emotion} /></span>
       </div>
       <a href={a.url} className="article-title" target="_blank" rel="noopener noreferrer" lang="ar" dir="rtl" title={t('readOriginal')}>

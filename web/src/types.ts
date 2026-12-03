@@ -21,6 +21,14 @@ export interface Outlet {
   sources: string[]
   source_links: string[]
   label_note: string
+  // Optional Arabic versions, shown in Arabic mode when present.
+  owner_ar?: string
+  based_in_ar?: string
+  status_ar?: string
+  notes_ar?: string
+  label_note_ar?: string
+  /** Articles the collector found for this outlet in the current window. */
+  articles_collected?: number
 }
 
 export interface OutletsFile {
@@ -79,6 +87,8 @@ export interface Article {
   loaded_phrases: LoadedPhrase[]
   framing_ar: string
   framing_en: string
+  /** How the collector found it; google_news links are Google News redirects. */
+  via?: 'rss' | 'google_news'
 }
 
 export interface AgreedFact {
@@ -91,6 +101,8 @@ export interface DisputedClaim {
   claim_en: string
   asserted_by: string[]
   disputed_by: string[]
+  asserted_by_outlets?: string[]
+  disputed_by_outlets?: string[]
 }
 
 export interface WordChoice {

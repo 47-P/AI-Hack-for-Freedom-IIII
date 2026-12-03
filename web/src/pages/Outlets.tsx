@@ -7,7 +7,7 @@ import { CampDot, Section, Status } from '../components/ui'
 import type { Outlet, StoryDetail } from '../types'
 
 export function Outlets() {
-  const { t } = useI18n()
+  const { t, tn } = useI18n()
   const meta = useMeta()
   const names = useNames()
   // Group outlets by camp, in the order the camps are listed.
@@ -32,6 +32,7 @@ export function Outlets() {
               <a key={o.id} href={href.outlet(o.id)} className="card outlet-tile">
                 <span className="strong">{names.outlet(o.id)}</span>
                 <span className="small muted">{names.control(o.control)}</span>
+                {o.articles_collected != null && <span className="small muted">{tn('articles', o.articles_collected)}</span>}
               </a>
             ))}
           </div>
@@ -42,7 +43,7 @@ export function Outlets() {
 }
 
 export function OutletPage({ id }: { id: string }) {
-  const { t, lang, pick } = useI18n()
+  const { t, tn, lang, pick } = useI18n()
   const meta = useMeta()
   const names = useNames()
   const o = meta.outlet(id)
@@ -60,6 +61,19 @@ export function OutletPage({ id }: { id: string }) {
   const initial = (lang === 'ar' ? o.name_ar : o.name_en).replace(/^(ال|Al[- ])/i, '').trim().charAt(0)
   const host = o.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')
   const recent = stories.status === 'ready' ? stories.data : []
+  // In Arabic mode use the Arabic version of a research field when the data has one.
+  type Field = 'owner' | 'based_in' | 'status' | 'notes' | 'label_note'
+  const field = (k: Field) => {
+    const ar = o[`${k}_ar` as const]
+    return lang === 'ar' && ar ? { text: ar, lang: 'ar' } : { text: o[k], lang: 'en' }
+  }
+  const F = (k: Field) => {
+    const f = field(k)
+    return <span lang={f.lang} dir="auto">{f.text || '—'}</span>
+  }
+  const notes = field('notes')
+  const labelNote = field('label_note')
+  const anyEnglish = lang === 'ar' && (['owner', 'based_in', 'status', 'notes'] as Field[]).some((k) => o[k] && field(k).lang === 'en')
 
   return (
     <div className="stack gap24">
@@ -79,11 +93,14 @@ export function OutletPage({ id }: { id: string }) {
       </section>
 
       <div className="split">
-        <section className="card split-main facts-grid" lang={lang === 'ar' ? 'en' : undefined}>
-          <div><p className="k">{t('owner')}</p><p className="v" lang="en" dir="auto">{o.owner || '—'}</p></div>
-          <div><p className="k">{t('basedIn')}</p><p className="v" lang="en" dir="auto">{o.based_in || '—'}</p></div>
-          <div><p className="k">{t('status')}</p><p className="v" lang="en" dir="auto">{o.status || '—'}</p></div>
+        <section className="card split-main facts-grid">
+          <div><p className="k">{t('owner')}</p><p className="v">{F('owner')}</p></div>
+          <div><p className="k">{t('basedIn')}</p><p className="v">{F('based_in')}</p></div>
+          <div><p className="k">{t('status')}</p><p className="v">{F('status')}</p></div>
           <div><p className="k">{t('affiliation')}</p><p className="v" lang="en" dir="auto">{o.affiliation || '—'}</p></div>
+          {o.articles_collected != null && (
+            <div><p className="k">{t('collected')}</p><p className="v">{tn('articles', o.articles_collected)}</p></div>
+          )}
         </section>
         <section className="card split-side stack gap10">
           <h2 className="h3">{t('sources')}</h2>
@@ -102,15 +119,15 @@ export function OutletPage({ id }: { id: string }) {
         </section>
       </div>
 
-      {(o.notes || o.label_note) && (
+      {(notes.text || labelNote.text) && (
         <Section id="notes" title={t('notes')} tone="warn">
-          {o.notes && <p className="body" lang="en" dir="auto">{o.notes}</p>}
-          {o.label_note && (
-            <p className="body small"><span className="muted">{t('labelNote')}:</span> <span lang="en" dir="auto">{o.label_note}</span></p>
+          {notes.text && <p className="body" lang={notes.lang} dir="auto">{notes.text}</p>}
+          {labelNote.text && (
+            <p className="body small"><span className="muted">{t('labelNote')}:</span> <span lang={labelNote.lang} dir="auto">{labelNote.text}</span></p>
           )}
-          {lang === 'ar' && <p className="small muted">{t('englishNote')}</p>}
         </Section>
       )}
+      {anyEnglish && <p className="small muted">{t('englishNote')}</p>}
 
       <Section id="recent" title={t('recentStories')}>
         {recent.length === 0 ? (
