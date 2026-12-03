@@ -1,0 +1,125 @@
+// Data contract shared with the pipeline, which writes these files into web/public/data/.
+
+export interface Label {
+  id: string
+  name_en: string
+  name_ar: string
+}
+
+export interface Outlet {
+  id: string
+  name_en: string
+  name_ar: string
+  website: string
+  camp: string
+  control: string
+  affiliation: string
+  owner: string
+  based_in: string
+  status: string
+  notes: string
+  sources: string[]
+  source_links: string[]
+  label_note: string
+}
+
+export interface OutletsFile {
+  generated_at: string
+  camps: Label[]
+  controls: Label[]
+  outlets: Outlet[]
+}
+
+export interface Blindspot {
+  kind: 'only' | 'ignored'
+  camps: string[]
+  note_ar: string
+  note_en: string
+}
+
+export interface StorySummary {
+  id: string
+  headline_ar: string
+  headline_en: string
+  summary_ar: string
+  summary_en: string
+  first_seen: string
+  last_updated: string
+  article_count: number
+  outlet_count: number
+  coverage: Record<string, number>
+  missing_camps: string[]
+  blindspot: Blindspot | null
+  emotion_avg: number
+  emotion_by_camp: Record<string, number>
+  tags: string[]
+}
+
+export interface StoriesFile {
+  generated_at: string
+  window_hours: number
+  stories: StorySummary[]
+}
+
+export type EmotionLabel = 'calm' | 'charged' | 'inflammatory'
+
+export interface LoadedPhrase {
+  text: string
+  why_ar: string
+  why_en: string
+}
+
+export interface Article {
+  outlet_id: string
+  url: string
+  title: string
+  published_at: string
+  emotion: number
+  emotion_label: EmotionLabel
+  loaded_phrases: LoadedPhrase[]
+  framing_ar: string
+  framing_en: string
+}
+
+export interface AgreedFact {
+  text_ar: string
+  text_en: string
+}
+
+export interface DisputedClaim {
+  claim_ar: string
+  claim_en: string
+  asserted_by: string[]
+  disputed_by: string[]
+}
+
+export interface WordChoice {
+  concept_ar: string
+  concept_en: string
+  terms: { term: string; camps: string[]; outlets: string[] }[]
+}
+
+export interface BlameRow {
+  camp: string
+  villain_ar: string
+  villain_en: string
+  victim_ar: string
+  victim_en: string
+  hero_ar: string
+  hero_en: string
+}
+
+export interface ConflictFlag {
+  outlet_id: string
+  reason_ar: string
+  reason_en: string
+}
+
+export interface StoryDetail extends StorySummary {
+  articles: Article[]
+  agreed_facts: AgreedFact[]
+  disputed_claims: DisputedClaim[]
+  word_choices: WordChoice[]
+  blame_map: BlameRow[]
+  conflict_flags: ConflictFlag[]
+}
