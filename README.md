@@ -8,8 +8,9 @@ outlets backed by different states and groups reported it: who covered it and wh
 side blames, how emotionally charged each article is, and when an outlet's own backer is part of
 the story. The aim is to help readers see past their own echo chamber.
 
-It currently follows 20 outlets (the `Top 20` sheet of
-`Arab world media outlets and their affiliations 20.xlsx`).
+It currently follows 20 outlets in seven funder groups (Saudi, Qatari, Emirati, Iran and its
+allies, Israeli, European, Independent), from the `Newest List` sheet of
+`Updated Categories for the Pie Chart.xlsx`. Each outlet's group is set in `pipeline/config.py`.
 
 ## How it works
 

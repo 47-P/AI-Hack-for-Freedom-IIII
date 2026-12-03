@@ -18,7 +18,6 @@ from datetime import datetime, timezone
 
 from . import analyze, collect, config
 
-CAMP_BY_NAME = {name: cid for cid, name, _ in config.CAMPS}
 CAMP_NAMES = {cid: (en, ar) for cid, en, ar in config.CAMPS}
 CONTROL_BY_NAME = {name: cid for cid, name, _ in config.CONTROLS}
 ARTICLES_CACHE = config.CACHE_DIR / "articles.json"
@@ -49,7 +48,7 @@ def load_outlets() -> dict:
             "label_note_ar": ar.get("label_note_ar", ""),
             "id": m["id"], "name": m["name"], "name_ar": m["name_ar"],
             "website": cfg.get("website", m["website"]),
-            "camp_id": CAMP_BY_NAME[m["camp"]], "control_id": CONTROL_BY_NAME[m["control"]],
+            "camp_id": cfg["camp"], "control_id": CONTROL_BY_NAME[m["control"]],
             "affiliation": m["affiliation"], "owner": m["owner"], "based_in": m["based_in"],
             "status": m["status"], "notes": m["notes"], "sources": m["sources"],
             "source_links": m["source_links"],

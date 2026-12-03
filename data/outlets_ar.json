@@ -1,5 +1,5 @@
 {
-  "_about": "Arabic text for the 20 outlets in the app, plus label notes from the Top 20 sheet. run.py merges this into web/public/data/outlets.json.",
+  "_about": "Arabic text for the 20 outlets in the app, plus label notes. run.py merges this into web/public/data/outlets.json.",
   "bbc-news-arabic": {
     "owner_ar": "هيئة الإذاعة البريطانية (BBC)، هيئة بث عامة في المملكة المتحدة",
     "based_in_ar": "لندن",
@@ -131,5 +131,43 @@
     "based_in_ar": "القاهرة",
     "status_ar": "إغلاق بأمر قضائي (أكتوبر 2026)",
     "notes_ar": "محجوبة في مصر منذ عام 2017. في 27 أكتوبر 2026 أمرت محكمة في القاهرة بإغلاقها وغرّمت عطا الله، وتصفها منظمات حقوقية بأنها من آخر غرف الأخبار المستقلة في مصر."
+  },
+  "qatar-news-agency": {
+    "owner_ar": "الدولة القطرية",
+    "based_in_ar": "الدوحة",
+    "status_ar": "نشطة",
+    "notes_ar": "وكالة الأنباء الرسمية لدولة قطر."
+  },
+  "al-ain-news": {
+    "owner_ar": "مقرها أبوظبي؛ يُقال إنها مرتبطة بالدولة الإماراتية (بانتظار التأكيد)",
+    "based_in_ar": "أبوظبي",
+    "status_ar": "نشطة",
+    "notes_ar": "الملكية متداولة وغير مؤكدة.",
+    "label_note_en": "Listed with Emirati-backed outlets; its owner is still to be confirmed.",
+    "label_note_ar": "مُدرجة مع وسائل الإعلام المدعومة إماراتياً؛ ولا يزال مالكها بانتظار التأكيد."
+  },
+  "erem-news": {
+    "owner_ar": "مقرها أبوظبي؛ المالك غير مؤكد",
+    "based_in_ar": "أبوظبي",
+    "status_ar": "نشطة",
+    "notes_ar": "مُدرجة مع وسائل الإعلام المدعومة إماراتياً، ولا يزال مالكها بانتظار التأكيد.",
+    "label_note_en": "Listed with Emirati-backed outlets; its owner is still to be confirmed.",
+    "label_note_ar": "مُدرجة مع وسائل الإعلام المدعومة إماراتياً؛ ولا يزال مالكها بانتظار التأكيد."
+  },
+  "i24news-arabic": {
+    "owner_ar": "باتريك دراهي (ملياردير فرنسي-إسرائيلي)",
+    "based_in_ar": "تل أبيب (يافا)",
+    "status_ar": "نشطة",
+    "notes_ar": "قناة مقرها إسرائيل تبث بالعربية والإنجليزية والفرنسية، ومتاحة في الإمارات منذ التطبيع.",
+    "label_note_en": "Privately owned; listed with Israeli outlets.",
+    "label_note_ar": "مملوكة ملكية خاصة؛ مُدرجة مع وسائل الإعلام الإسرائيلية."
+  },
+  "raseef22": {
+    "owner_ar": "منصة رقمية مستقلة؛ مصادر التمويل بانتظار التأكيد",
+    "based_in_ar": "بيروت",
+    "status_ar": "نشطة",
+    "notes_ar": "لا تزال مصادر تمويلها بانتظار التأكيد.",
+    "label_note_en": "Funding sources are still to be confirmed.",
+    "label_note_ar": "لا تزال مصادر تمويلها بانتظار التأكيد."
   }
 }

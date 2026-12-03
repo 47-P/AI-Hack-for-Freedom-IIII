@@ -23,48 +23,53 @@ def google_news(domain: str) -> str:
     return f"https://news.google.com/rss/search?q={q}&hl=ar&gl=EG&ceid=EG:ar"
 
 
-# The 20 outlets in scope (ids match data/outlets.json). Each lists the feeds
+# The 20 outlets in scope, from the "Newest List" sheet (ids match data/outlets.json).
+# Each has its camp and the feeds
 # to read; "google" feeds give headlines only, with Google News redirect links.
-OUTLETS = [
-    {"id": "bbc-news-arabic", "feeds": ["https://feeds.bbci.co.uk/arabic/rss.xml"]},
-    {"id": "france-24-arabic", "feeds": ["https://www.france24.com/ar/rss"]},
-    {"id": "dw-arabic", "feeds": ["https://rss.dw.com/xml/rss-ar-all"]},
-    {"id": "makan-33", "feeds": [google_news("makan.org.il")]},
-    {"id": "al-jazeera-arabic", "feeds": ["https://www.aljazeera.net/rss"]},
-    {"id": "al-araby-tv-al-araby-al-jadeed", "website": "https://alaraby.co.uk",
+OUTLETS = [  # grouped as in the "Newest List" sheet
+    # Saudi
+    {"id": "al-arabiya", "camp": "saudi-arabia", "feeds": [google_news("alarabiya.net")]},
+    {"id": "asharq-al-awsat", "camp": "saudi-arabia", "feeds": ["https://aawsat.com/feed"]},
+    {"id": "independent-arabia", "camp": "saudi-arabia", "feeds": ["https://www.independentarabia.com/rss.xml"]},
+    # Qatari
+    {"id": "al-jazeera-arabic", "camp": "qatar", "feeds": ["https://www.aljazeera.net/rss"]},
+    {"id": "al-araby-tv-al-araby-al-jadeed", "camp": "qatar", "website": "https://alaraby.co.uk",
      "feeds": [google_news("alaraby.co.uk")]},
-    {"id": "al-arabiya", "feeds": [google_news("alarabiya.net")]},
-    {"id": "asharq-al-awsat", "feeds": ["https://aawsat.com/feed"]},
-    {"id": "independent-arabia", "feeds": ["https://www.independentarabia.com/rss.xml"]},
-    {"id": "sky-news-arabia", "feeds": ["https://www.skynewsarabia.com/rss"]},
-    {"id": "anadolu-agency-arabic", "feeds": ["https://www.aa.com.tr/ar/rss/default?cat=guncel"]},
-    {"id": "rt-arabic", "feeds": ["https://arabic.rt.com/rss/"]},
-    {"id": "al-ahram", "feeds": [google_news("ahram.org.eg")]},
-    {"id": "lbci", "feeds": ["https://www.lbcgroup.tv/Rss/latest-news/ar"]},
-    {"id": "al-mayadeen", "feeds": [google_news("almayadeen.net")]},
-    {"id": "al-alam", "feeds": [google_news("alalam.ir")]},
-    {"id": "irna-arabic", "feeds": ["https://ar.irna.ir/rss"]},
-    {"id": "al-masirah", "website": "https://almasirah.net.ye",
+    {"id": "qatar-news-agency", "camp": "qatar", "feeds": [google_news("qna.org.qa")]},
+    # Emirati
+    {"id": "sky-news-arabia", "camp": "uae", "feeds": ["https://www.skynewsarabia.com/rss"]},
+    {"id": "al-ain-news", "camp": "uae", "feeds": [google_news("al-ain.com")]},
+    {"id": "erem-news", "camp": "uae", "feeds": [google_news("eremnews.com")]},  # its own feeds return 403
+    # Iran and its allies
+    {"id": "al-alam", "camp": "iran-allies", "feeds": [google_news("alalam.ir")]},
+    {"id": "al-mayadeen", "camp": "iran-allies", "feeds": [google_news("almayadeen.net")]},
+    {"id": "al-masirah", "camp": "iran-allies", "website": "https://almasirah.net.ye",
      "feeds": ["https://www.almasirah.net.ye/rss.php", google_news("almasirah.net.ye"),
                google_news("masirahtv.net")]},
-    {"id": "daraj-media", "feeds": ["https://daraj.media/feed/"]},
-    {"id": "mada-masr", "feeds": ["https://www.madamasr.com/feed/"]},
+    # Israeli ("Israel Speaks Arabic" is left out: it posts on social media, with no feed to read)
+    {"id": "makan-33", "camp": "israel", "feeds": [google_news("makan.org.il")]},
+    {"id": "i24news-arabic", "camp": "israel", "website": "https://i24news.tv/ar",
+     "feeds": [google_news("i24news.tv")]},
+    # European
+    {"id": "bbc-news-arabic", "camp": "european", "feeds": ["https://feeds.bbci.co.uk/arabic/rss.xml"]},
+    {"id": "france-24-arabic", "camp": "european", "feeds": ["https://www.france24.com/ar/rss"]},
+    {"id": "dw-arabic", "camp": "european", "feeds": ["https://rss.dw.com/xml/rss-ar-all"]},
+    # Independent
+    {"id": "daraj-media", "camp": "independent", "feeds": ["https://daraj.media/feed/"]},
+    {"id": "mada-masr", "camp": "independent", "feeds": ["https://www.madamasr.com/feed/"]},
+    {"id": "raseef22", "camp": "independent", "feeds": ["https://raseef22.net/feed", google_news("raseef22.net")]},
 ]
 
-CAMPS = [  # id, name in the master sheet, Arabic name
-    ("qatar", "Qatar", "قطر"),
-    ("saudi-arabia", "Saudi Arabia", "السعودية"),
-    ("uae", "UAE", "الإمارات"),
-    ("egypt", "Egypt", "مصر"),
+# The app's funder groups ("camps"), from the "Newest List" sheet of
+# "Updated Categories for the Pie Chart.xlsx". Each outlet's camp is set in OUTLETS below;
+# the master sheet keeps its own, finer labels.
+CAMPS = [  # id, English name, Arabic name
+    ("saudi-arabia", "Saudi", "السعودية"),
+    ("qatar", "Qatari", "قطر"),
+    ("uae", "Emirati", "الإمارات"),
     ("iran-allies", "Iran & allies", "إيران وحلفاؤها"),
-    ("turkey", "Turkey", "تركيا"),
-    ("russia", "Russia", "روسيا"),
-    ("china", "China", "الصين"),
-    ("western", "Western", "الإعلام الغربي"),
-    ("israel", "Israel", "إسرائيل"),
-    ("local-government", "Local government", "حكومة محلية"),
-    ("local-party-faction", "Local party or faction", "حزب أو فصيل محلي"),
-    ("local-private-owner", "Local private owner", "مالك خاص محلي"),
+    ("israel", "Israeli", "إسرائيل"),
+    ("european", "European", "أوروبا"),
     ("independent", "Independent", "مستقل"),
 ]
 CONTROLS = [
@@ -76,43 +81,29 @@ CONTROLS = [
     ("independent", "Independent", "مستقلة"),
     ("undisclosed-disputed", "Undisclosed / disputed", "غير معلن أو متنازع عليه"),
 ]
-# Camps that are foreign or regional state backers; a story that ignores one of
-# these while most others cover it is flagged as a blindspot.
-BACKER_CAMPS = ["qatar", "saudi-arabia", "uae", "egypt", "iran-allies", "turkey",
-                "russia", "western", "israel"]
+# Camps that are state backers; a story that ignores one of these while most
+# others cover it is flagged as a blindspot.
+BACKER_CAMPS = ["saudi-arabia", "qatar", "uae", "iran-allies", "israel", "european"]
 
 # How notes refer to a camp's outlets ("Covered almost only by ...") and to the
 # backer itself ("... is backed by ..."), in English and grammatical Arabic.
 CAMP_OUTLETS_PHRASE = {
-    "qatar": ("Qatari-backed outlets", "وسائل الإعلام المدعومة من قطر"),
     "saudi-arabia": ("Saudi-backed outlets", "وسائل الإعلام المدعومة من السعودية"),
-    "uae": ("UAE-backed outlets", "وسائل الإعلام المدعومة من الإمارات"),
-    "egypt": ("Egyptian state outlets", "وسائل الإعلام الرسمية المصرية"),
+    "qatar": ("Qatari-backed outlets", "وسائل الإعلام المدعومة من قطر"),
+    "uae": ("Emirati-backed outlets", "وسائل الإعلام المدعومة من الإمارات"),
     "iran-allies": ("outlets aligned with Iran and its allies", "وسائل الإعلام المحسوبة على إيران وحلفائها"),
-    "turkey": ("Turkish state outlets", "وسائل الإعلام الرسمية التركية"),
-    "russia": ("Russian state outlets", "وسائل الإعلام الرسمية الروسية"),
-    "china": ("Chinese state outlets", "وسائل الإعلام الرسمية الصينية"),
-    "western": ("Western public broadcasters", "هيئات البث العامة الغربية"),
     "israel": ("Israeli outlets", "وسائل الإعلام الإسرائيلية"),
-    "local-government": ("local government outlets", "وسائل الإعلام الحكومية المحلية"),
-    "local-party-faction": ("party or faction outlets", "وسائل الإعلام الحزبية أو الفصائلية"),
-    "local-private-owner": ("privately owned local outlets", "وسائل الإعلام المحلية الخاصة"),
+    "european": ("European public broadcasters", "هيئات البث العامة الأوروبية"),
     "independent": ("independent outlets", "وسائل الإعلام المستقلة"),
 }
-# "western" is left out on purpose: it groups several governments, so a story
+# "european" is left out on purpose: it groups several governments, so a story
 # involving France says nothing about a conflict of interest at the BBC or DW.
 CAMP_BACKER_PHRASE = {
-    "qatar": ("Qatar", "قطر"),
     "saudi-arabia": ("Saudi Arabia", "السعودية"),
+    "qatar": ("Qatar", "قطر"),
     "uae": ("the UAE", "الإمارات"),
-    "egypt": ("the Egyptian state", "الدولة المصرية"),
     "iran-allies": ("Iran and its allies", "إيران وحلفائها"),
-    "turkey": ("the Turkish state", "الدولة التركية"),
-    "russia": ("the Russian state", "الدولة الروسية"),
-    "china": ("the Chinese state", "الدولة الصينية"),
     "israel": ("the Israeli state", "الدولة الإسرائيلية"),
-    "local-government": ("a local government", "حكومة محلية"),
-    "local-party-faction": ("a local party or faction", "حزب أو فصيل محلي"),
 }
 
 # Arabic for common topic tags, used when an analysis has no Arabic tags of its own.

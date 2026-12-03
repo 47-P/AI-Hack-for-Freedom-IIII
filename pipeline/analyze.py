@@ -192,8 +192,8 @@ def analyse_story(group: StoryGroup, arts: list[dict], outlets: dict) -> StoryAn
 
 def analysis_key(arts: list[dict]) -> str:
     """Cache key analyse_story uses; exposed so cached results can be produced elsewhere."""
-    # v2: translations of headlines, phrases and terms. v3: highlights in agreed facts.
-    return _key({"v": 3, "story": sorted(a["id"] for a in arts), "bodies": [bool(a.get("body")) for a in arts]})
+    # v2: translations. v3: highlights in agreed facts. v4: the Newest List camps.
+    return _key({"v": 4, "story": sorted(a["id"] for a in arts), "bodies": [bool(a.get("body")) for a in arts]})
 
 
 def cluster_key(articles: list[dict]) -> str:
