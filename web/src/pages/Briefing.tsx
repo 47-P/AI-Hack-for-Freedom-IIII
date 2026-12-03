@@ -9,6 +9,7 @@ import { byCoverage, byLatest, topicLabel, topicsOf } from '../topics'
 import type { StorySummary } from '../types'
 import { BlindIcon, CampDot, CoverageBar, Empty, Status, StoryCard, coverageEntries, storyTags, useBlindLabel } from '../components/ui'
 import { StoryArt, coverageGradient } from '../components/art'
+import { BriefingBadge, BriefingRail } from '../components/briefing'
 import { CampVolume, CoverageMatrix, EmotionScatter } from '../components/charts'
 import { FollowButton } from './Explore'
 
@@ -45,7 +46,7 @@ export function Briefing({ tab }: { tab: Tab }) {
         ))}
       </nav>
 
-      {tab === 'latest' && <FrontPage stories={stories} hours={window_hours} />}
+      {tab === 'latest' && <FrontPage stories={stories} pinned={st.data.pinned || []} hours={window_hours} />}
       {tab === 'blindspots' && <BlindFeed stories={stories} />}
       {tab === 'foryou' && <ForYou stories={stories} />}
     </div>
@@ -54,7 +55,7 @@ export function Briefing({ tab }: { tab: Tab }) {
 
 /* ---------- Front page ---------- */
 
-function FrontPage({ stories, hours }: { stories: StorySummary[]; hours: number }) {
+function FrontPage({ stories, pinned, hours }: { stories: StorySummary[]; pinned: StorySummary[]; hours: number }) {
   const { t, lang } = useI18n()
   const top = [...stories].sort(byCoverage)
   const lead = top[0]
@@ -75,6 +76,8 @@ function FrontPage({ stories, hours }: { stories: StorySummary[]; hours: number 
         <LeadStory s={lead} />
         <Recap stories={top} />
       </div>
+
+      <BriefingRail stories={[...stories, ...pinned]} />
 
       <section className="stack gap16" aria-labelledby="top-h">
         <header>
@@ -247,6 +250,7 @@ function LeadStory({ s }: { s: StorySummary }) {
   return (
     <article className="lead-story">
       <StoryArt story={s} className="lead-art" animate>
+        <BriefingBadge id={s.id} />
         <div className="lead-overlay">
           <p className="eyebrow light">{storyTags(s, lang).slice(0, 2).map((x) => x.label).join(' · ')}</p>
           <h2 className="lead-h">
@@ -269,6 +273,7 @@ function BlindCard({ s }: { s: StorySummary }) {
         <div className="row gap6 wrap">
           <span className="badge on">{t('blindspot')}</span>
           <span className="badge">{tn('sourcesP', s.outlet_count)}</span>
+          <BriefingBadge id={s.id} />
         </div>
         <h3 className="row-h">
           <a href={href.story(s.id)} className="stretched">{pick(s as unknown as Rec, 'headline')}</a>
@@ -284,7 +289,9 @@ function StoryTile({ s }: { s: StorySummary }) {
   const { pick, lang } = useI18n()
   return (
     <article className="tile">
-      <StoryArt story={s} className="tile-art" />
+      <StoryArt story={s} className="tile-art">
+        <BriefingBadge id={s.id} />
+      </StoryArt>
       <div className="stack gap8 tile-body">
         <p className="eyebrow">{storyTags(s, lang).slice(0, 2).map((x) => x.label).join(' · ')}</p>
         <h3 className="row-h">

@@ -5,6 +5,7 @@ import { useMeta, useNames } from '../meta'
 import { href } from '../router'
 import { campColor } from '../camps'
 import { PhotoCredit, StoryArt } from '../components/art'
+import { BriefingPlayer, useBriefings } from '../components/briefing'
 import { ReportTimeline } from '../components/charts'
 import { ClaimCard, CoveragePie, EmotionByCamp, Highlighted } from '../components/storyParts'
 import { prefs } from '../store'
@@ -47,6 +48,7 @@ function StoryView({ s }: { s: StoryDetail }) {
   const grouped = [...groups.entries()].sort((a, b) => b[1].length - a[1].length)
   const emotions = Object.entries(s.emotion_by_camp).sort((a, b) => b[1] - a[1])
   useEffect(() => prefs.visit(s.id), [s.id])
+  const briefing = useBriefings().find((b) => b.story_id === s.id)
 
   // Blame map: leave out "none" answers, rows with nothing to say, and columns that are empty everywhere.
   const roles = ['villain', 'victim', 'hero'] as const
@@ -85,7 +87,7 @@ function StoryView({ s }: { s: StoryDetail }) {
         <p className="lead">{pick(s as unknown as Rec, 'summary')}</p>
       </section>
 
-      <StoryArt story={s} className="story-banner" animate />
+      {briefing ? <BriefingPlayer b={briefing} story={s} /> : <StoryArt story={s} className="story-banner" animate />}
 
       <Section id="cov" title={t('whoCovered')} sub={t('whoCoveredSub')}>
         <CoveragePie coverage={s.coverage} missing={s.missing_camps} />

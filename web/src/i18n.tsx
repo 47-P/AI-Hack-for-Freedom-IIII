@@ -187,6 +187,14 @@ const STR = {
   whenTitle: { ar: 'من نشر أولاً', en: 'Who reported first' },
   whenSub: { ar: 'المعسكرات بترتيب أول تغطية لكل منها. يمتد الشريط من أول مقال إلى آخر مقال، والرقم عدد المقالات، والوقت هو المدة بعد أول خبر.', en: 'Each camp in the order it first reported. The bar runs from its first article to its last, the number is how many it published, and the time is how long after the first report it joined.' },
   whenFirst: { ar: 'الأول', en: 'First' },
+  watchBriefing: { ar: 'شاهد الموجز في دقيقة', en: 'Watch the 1-minute briefing' },
+  briefingAsOf: { ar: 'الموجز حتى {d}', en: 'Briefing as of {d}' },
+  englishOnly: { ar: 'بالإنجليزية فقط', en: 'English only' },
+  arabicOnly: { ar: 'بالعربية فقط', en: 'Arabic only' },
+  videoBriefings: { ar: 'موجزات مصوّرة', en: 'Video briefings' },
+  videoBriefingsSub: { ar: 'كل قصة في دقيقة واحدة، تعرض ما قاله كل طرف دون أن تنحاز لأحد.', en: 'Each story in one minute, showing what each side said without taking one.' },
+  briefingBadge: { ar: 'موجز مصوّر', en: 'Video briefing' },
+  playBriefing: { ar: 'تشغيل الموجز المصوّر: {h}', en: 'Play the video briefing: {h}' },
 } as const
 
 export type StrKey = keyof typeof STR

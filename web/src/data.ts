@@ -1,13 +1,16 @@
 import { useEffect, useState } from 'react'
-import type { OutletsFile, StoriesFile, StoryDetail } from './types'
+import type { BriefingsFile, OutletsFile, StoriesFile, StoryDetail } from './types'
 const BASE = `${import.meta.env.BASE_URL}data/`
+
+/** A path from a data file (e.g. "videos/x.mp4"), made relative to where the site is served. */
+export const asset = (path: string) => (/^https?:/.test(path) ? path : `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`)
 const cache = new Map<string, Promise<unknown>>()
 
 // Returns null when a file is missing or unreadable; pages show their error state.
 // There is deliberately no sample-data fallback, so the site never shows invented stories.
 async function getJson<T>(path: string): Promise<T | null> {
   try {
-    const res = await fetch(BASE + path, { cache: 'no-cache' })
+    const res = await fetch(path.startsWith('/') || path.startsWith('http') ? path : BASE + path, { cache: 'no-cache' })
     if (!res.ok) return null
     const type = res.headers.get('content-type') || ''
     if (type.includes('text/html')) return null
@@ -23,7 +26,19 @@ function load<T>(path: string): Promise<T | null> {
 }
 
 export const loadOutlets = () => load<OutletsFile>('outlets.json')
-export const loadStories = () => load<StoriesFile>('stories.json')
+/**
+ * Stories that a briefing video pins can be older than the collection window. They are moved to
+ * `pinned`, so every "last N hours" list and count stays true; the video rail and direct links still reach them.
+ */
+let storiesP: Promise<StoriesFile | null> | null = null
+export const loadStories = () =>
+  (storiesP ??= load<StoriesFile>('stories.json').then((f) => {
+    if (!f) return f
+    const cutoff = Date.parse(f.generated_at) - f.window_hours * 3600_000
+    const old = (s: StoriesFile['stories'][number]) => !isNaN(cutoff) && Date.parse(s.last_updated) < cutoff
+    return { ...f, stories: f.stories.filter((s) => !old(s)), pinned: f.stories.filter(old) }
+  }))
+export const loadBriefings = () => load<BriefingsFile>(`${import.meta.env.BASE_URL}videos/briefings.json`)
 export const loadStory = (id: string) => load<StoryDetail>(`stories/${encodeURIComponent(id)}.json`)
 
 export type Loadable<T> = { status: 'loading' } | { status: 'error' } | { status: 'ready'; data: T }

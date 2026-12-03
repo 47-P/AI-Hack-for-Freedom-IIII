@@ -76,6 +76,23 @@ export interface StoriesFile {
   generated_at: string
   window_hours: number
   stories: StorySummary[]
+  /** Stories kept only because a briefing video is built on them; older than the window. Filled in by the loader. */
+  pinned?: StorySummary[]
+}
+
+export type Lang2 = 'ar' | 'en'
+
+export interface Briefing {
+  story_id: string
+  as_of: string
+  videos: Partial<Record<Lang2, string>>
+  poster?: string
+  captions?: Partial<Record<Lang2, string>>
+  duration_s?: number
+}
+
+export interface BriefingsFile {
+  briefings: Briefing[]
 }
 
 export type EmotionLabel = 'calm' | 'charged' | 'inflammatory'

@@ -6,6 +6,7 @@ import { href } from '../router'
 import { prefs, usePrefs } from '../store'
 import type { StorySummary } from '../types'
 import { StoryArt } from './art'
+import { BriefingBadge } from './briefing'
 
 type Rec = Record<string, unknown>
 
@@ -161,7 +162,10 @@ export function StoryCard({ story, label }: { story: StorySummary; label?: React
   const { tn, pick, lang } = useI18n()
   return (
     <article className="card story-card">
-      {label ?? <BlindspotBadge story={story} />}
+      <div className="row wrap gap6 center sc-badges">
+        {label ?? <BlindspotBadge story={story} />}
+        <BriefingBadge id={story.id} />
+      </div>
       <div className="sc-top">
         <h3 className="story-title">
           <a href={href.story(story.id)} className="stretched">{pick(story as unknown as Rec, 'headline')}</a>
