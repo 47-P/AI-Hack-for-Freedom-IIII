@@ -2,8 +2,8 @@
  "id": "cb504c163e25",
  "headline_ar": "أنصار حزب الله يحتجون على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
  "headline_en": "Hezbollah supporters protest referral of Dahr al-Baidar explosives case to the Judicial Council",
- "summary_ar": "أحالت الحكومة اللبنانية قضية شاحنة متفجرات ضُبطت في ضهر البيدر، وأقرّ حزب الله بملكيتها، إلى المجلس العدلي، فخرج أنصار الحزب إلى شوارع بيروت لليالٍ متتالية. ورافقت الاحتجاجات قطع طرق ومواجهات مع القوى الأمنية وتوقيفات. وانتقد الرئيس جوزاف عون التحركات، فيما دعا الحزب إلى اعتصامات أمام المساجد بعد صلاة الجمعة.",
- "summary_en": "Lebanon's government referred the case of an explosives truck seized at Dahr al-Baidar, which Hezbollah admitted owning, to the Judicial Council, and the party's supporters took to Beirut's streets for several nights. The protests involved road closures, clashes with security forces and arrests. President Joseph Aoun criticised the street action, while Hezbollah called for sit-ins at mosques after Friday prayers.",
+ "summary_ar": "في الأول من ديسمبر أحالت الحكومة اللبنانية قضية شاحنة المتفجرات التي ضُبطت في ضهر البيدر في أكتوبر، ويقول حزب الله إنها له، إلى المجلس العدلي، وهو محكمة خاصة بالجرائم الماسة بأمن الدولة لا تقبل أحكامها الطعن. واحتج مناصرو الحزب ثلاث أمسيات وقطعوا طرقاً، ويقول الجيش إنه أوقف سبعة أشخاص بتهمة رمي الحجارة والمفرقعات على العسكريين. وقُتل جندي صدمته سيارة على طريق المطار، وقال مسؤول أمني لأسوشييتد برس إن السائق لم يكن من المحتجين. وانتقد الرئيس عون ورئيس الحكومة سلام التحركات، فيما دعا حزب الله إلى اعتصامات أمام المساجد بعد صلاة الجمعة.",
+ "summary_en": "On 1 December Lebanon's government referred the case of an explosives truck seized at Dahr al-Baidar in October, which Hezbollah says was its own, to the Judicial Council, a special state-security court whose rulings cannot be appealed. Hezbollah supporters protested on three evenings, blocking roads; the army says it arrested seven people for throwing stones and fireworks at soldiers. A soldier was killed when a car hit him on the airport road; a security official told AP the driver was not a protester. President Aoun and PM Salam criticised the street action; Hezbollah called for sit-ins at mosques after Friday prayers.",
  "first_seen": "2026-12-02T20:19:09Z",
  "last_updated": "2026-12-03T19:27:13Z",
  "article_count": 12,
@@ -16,17 +16,9 @@
   "israel": 2
  },
  "missing_camps": [
-  "saudi-arabia",
   "independent"
  ],
- "blindspot": {
-  "kind": "ignored",
-  "camps": [
-   "saudi-arabia"
-  ],
-  "note_en": "Widely covered, but not by Saudi-backed outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية."
- },
+ "blindspot": null,
  "emotion_avg": 39,
  "emotion_by_camp": {
   "iran-allies": 48,
@@ -359,49 +351,31 @@
   },
   {
    "text_ar": "وصفت كتلة الوفاء للمقاومة قرارات السلطة بأنها تجعلها فاقدة للأهلية.",
-   "text_en": "The Loyalty to the Resistance bloc said the authorities' decisions made them unfit to govern.",
+   "text_en": "The Loyalty to the Resistance bloc said the government's decisions leave it lacking standing (\"فاقدة للأهلية\").",
    "highlights_ar": [
     "الوفاء للمقاومة",
     "فاقدة للأهلية"
    ],
    "highlights_en": [
     "Loyalty to the Resistance",
-    "unfit to govern"
+    "lacking standing"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "عدد الموقوفين من المحتجين في محيط السراي الحكومي بلغ 5 أشخاص.",
-   "claim_en": "The number of protesters arrested near the Grand Serail reached 5.",
+   "claim_ar": "رمى المحتجون زجاجات حارقة (بحسب الوكالة الوطنية للإعلام، كما نقلتها الجزيرة). ولا يذكر بيان الجيش سوى الحجارة والمفرقعات.",
+   "claim_en": "Protesters threw Molotov cocktails (Lebanon's National News Agency, carried by Al Jazeera). The army's statement mentions only stones and fireworks.",
    "asserted_by": [
-    "qatar"
-   ],
-   "disputed_by": [
+    "qatar",
     "uae"
    ],
+   "disputed_by": [],
    "asserted_by_outlets": [
-    "al-jazeera-arabic"
-   ],
-   "disputed_by_outlets": [
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "المحتجون رشقوا العسكريين بالحجارة والزجاجات الحارقة وأُصيب عسكري.",
-   "claim_en": "Protesters pelted soldiers with stones and Molotov cocktails, injuring a soldier.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "qatar"
-   ],
-   "asserted_by_outlets": [
+    "al-jazeera-arabic",
     "sky-news-arabia"
    ],
-   "disputed_by_outlets": [
-    "al-jazeera-arabic"
-   ]
+   "disputed_by_outlets": []
   },
   {
    "claim_ar": "الشعب نزل إلى الشارع لمنع السلطة من الانزلاق نحو الأسوأ.",
@@ -519,7 +493,7 @@
    "terms": [
     {
      "term": "أعمال شغب",
-     "term_en": "riots",
+     "term_en": "riots (also PM Nawaf Salam's word)",
      "camps": [
       "uae"
      ],
@@ -612,5 +586,7 @@
    "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, an Iranian ally, is the protesting party and the truck's owner).",
    "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف إيران، هو الطرف المحتج وصاحب الشاحنة)."
   }
- ]
+ ],
+ "editor_note_en": "Checked by hand against the articles on 4 December 2026; the AI analysis was corrected where it was wrong.",
+ "editor_note_ar": "رُوجعت يدوياً مقابل نصوص المقالات في 4 ديسمبر 2026، وصُحّح التحليل الآلي حيث أخطأ."
 }

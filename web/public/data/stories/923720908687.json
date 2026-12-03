@@ -2,31 +2,23 @@
  "id": "923720908687",
  "headline_ar": "مقتل ضباط سوريين بينهم قائد البحرية في السعودية: خطأ عرضي أم ضربة حوثية؟",
  "headline_en": "Syrian officers including navy commander killed in Saudi Arabia: accident or Houthi strike?",
- "summary_ar": "أعلنت وزارة الدفاع السورية مقتل أربعة ضباط، بينهم قائد القوات البحرية، وإصابة آخرين خلال تدريب عسكري مشترك في السعودية، ووصفت الحادث بأنه \"خطأ عرضي\". وأعلنت الرياض تشكيل لجنة تحقيق مشتركة دون تحديد الأسباب، بينما قال مسؤولون حوثيون إن الضباط قُتلوا بضربة صاروخية يمنية.",
- "summary_en": "Syria's defence ministry announced that four officers, including the navy commander, were killed and others wounded during joint military training in Saudi Arabia, calling it an \"accidental error\". Riyadh announced a joint investigation without naming a cause, while Houthi officials said the officers died in a Yemeni missile strike.",
+ "summary_ar": "قالت وزارة الدفاع السورية إن أربعة ضباط، بينهم قائد القوى البحرية اللواء محمد السعود، قُتلوا وأصيب آخرون جراء «خطأ عرضي» في معسكر بحري سعودي خلال تدريب مشترك. ولم تحدد السعودية سبباً، وشكّلت لجنة تحقيق مشتركة. وقال مسؤولون حوثيون لوكالة فرانس برس إن ضربة صاروخية يمنية قتلتهم، وقال مسؤولون سوريون طلبوا عدم ذكر أسمائهم لرويترز وأسوشييتد برس الشيء نفسه، فيما قالت الرئاسة السورية إن هذه الرواية لا صحة لها.",
+ "summary_en": "Syria's defence ministry said four officers, including the navy commander, Maj. Gen. Mohammed al-Saud, were killed and others wounded in an \"accidental error\" at a Saudi naval camp during joint training. Saudi Arabia named no cause and formed a joint investigation committee. Houthi officials told AFP a Yemeni missile strike killed them, and anonymous Syrian officials told Reuters and AP the same; Syria's presidency said the claim was untrue.",
  "first_seen": "2026-12-03T11:18:00Z",
  "last_updated": "2026-12-03T23:11:54Z",
- "article_count": 11,
+ "article_count": 10,
  "outlet_count": 9,
  "coverage": {
   "european": 2,
   "iran-allies": 2,
-  "israel": 3,
+  "israel": 2,
   "uae": 2,
   "saudi-arabia": 2
  },
  "missing_camps": [
-  "qatar",
   "independent"
  ],
- "blindspot": {
-  "kind": "ignored",
-  "camps": [
-   "qatar"
-  ],
-  "note_en": "Widely covered, but not by Qatari-backed outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
- },
+ "blindspot": null,
  "emotion_avg": 12,
  "emotion_by_camp": {
   "european": 18,
@@ -135,20 +127,6 @@
    "loaded_phrases": [],
    "framing_ar": "يقدم الهجوم الحوثي كسبب مؤكد للمقتل.",
    "framing_en": "States a Houthi attack as the definite cause of death."
-  },
-  {
-   "outlet_id": "i24news-arabic",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcDVvT3NvaF95Ykxlc3NLZWRseWlLTF9lUE5iRnBrYVlDbWVpUHgzeVdNMmt0M015eVBHNTZob3UySWJVRS1BdlNzZnVFMy1lclpVNmlMdEJ2dTNpcUpNQ0ZMMEtYYlp5S3VjVFBIQmtwOExid3Q2X0cyRERmV0lxNTlaelk1UXFvM3lETXdId1RiVHA2alNj?oc=5",
-   "title": "ضباط سوريين والأخبار والعناوين الرئيسية الأخيرة",
-   "title_en": "Syrian officers: latest news and headlines",
-   "image": "",
-   "published_at": "2026-12-03T17:53:38Z",
-   "via": "google_news",
-   "emotion": 5,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "عنوان تجميعي لا يتبنى رواية محددة.",
-   "framing_en": "Aggregator headline with no specific framing."
   },
   {
    "outlet_id": "i24news-arabic",
@@ -315,34 +293,29 @@
  ],
  "disputed_claims": [
   {
-   "claim_ar": "قُتل الضباط بضربة صاروخية حوثية/يمنية استهدفت قاعدة سعودية.",
-   "claim_en": "The officers were killed by a Houthi/Yemeni missile strike on a Saudi base.",
+   "claim_en": "A Houthi missile strike killed the officers (Houthi officials to AFP; anonymous Syrian officials to Reuters and AP). Syria's presidency called this untrue, speaking to Al Arabiya. BBC Arabic and France 24 reported the claim with attribution.",
+   "claim_ar": "قتلت ضربة صاروخية حوثية الضباط (بحسب مسؤولين حوثيين لفرانس برس، ومسؤولين سوريين لم يُكشف عن أسمائهم لرويترز وأسوشييتد برس). ونفت الرئاسة السورية ذلك في حديث للعربية. ونقلت بي بي سي عربي وفرانس 24 الرواية منسوبة إلى أصحابها.",
    "asserted_by": [
-    "european",
     "iran-allies",
     "israel"
    ],
    "disputed_by": [
-    "saudi-arabia",
-    "uae"
+    "saudi-arabia"
    ],
    "asserted_by_outlets": [
     "al-masirah",
-    "bbc-news-arabic",
-    "france-24-arabic",
     "i24news-arabic",
     "makan-33"
    ],
    "disputed_by_outlets": [
-    "al-ain-news",
-    "al-arabiya",
-    "sky-news-arabia"
+    "al-arabiya"
    ]
   },
   {
-   "claim_ar": "قُتل الضباط جراء \"خطأ عرضي\" أثناء مشروع عسكري.",
-   "claim_en": "The officers died due to an \"accidental error\" during a military exercise.",
+   "claim_en": "The officers died in an \"accidental error\" during training. This is Syria's defence ministry's wording; Saudi Arabia named no cause.",
+   "claim_ar": "قضى الضباط جراء «خطأ عرضي» خلال التدريب. وهذه عبارة وزارة الدفاع السورية؛ ولم تحدد السعودية أي سبب.",
    "asserted_by": [
+    "iran-allies",
     "saudi-arabia",
     "uae"
    ],
@@ -353,6 +326,7 @@
    "asserted_by_outlets": [
     "al-ain-news",
     "al-arabiya",
+    "al-mayadeen",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": [
@@ -362,22 +336,18 @@
    ]
   },
   {
-   "claim_ar": "وقع الحادث في قاعدة في جيزان أو ميناء سعودي، لا في مجرد معسكر تدريب بحري.",
-   "claim_en": "The incident happened at a base in Jizan or a Saudi port, not simply at a naval training camp.",
+   "claim_en": "The camp was in Jizan (AFP's anonymous sources) or at a port (one i24NEWS source). Officially, only \"a Saudi naval camp\".",
+   "claim_ar": "المعسكر في جازان (بحسب مصادر فرانس برس غير المسمّاة) أو في ميناء (بحسب مصدر واحد لآي 24 نيوز). ورسمياً لم يُذكر سوى «معسكر بحري سعودي».",
    "asserted_by": [
     "european",
     "israel"
    ],
-   "disputed_by": [
-    "uae"
-   ],
+   "disputed_by": [],
    "asserted_by_outlets": [
     "bbc-news-arabic",
     "i24news-arabic"
    ],
-   "disputed_by_outlets": [
-    "sky-news-arabia"
-   ]
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
@@ -466,7 +436,7 @@
     },
     {
      "term": "ارتقى شهيداً",
-     "term_en": "rose as a martyr",
+     "term_en": "rose as a martyr (BBC quoting the Syrian ministry)",
      "camps": [
       "european"
      ],
@@ -586,8 +556,10 @@
   },
   {
    "outlet_id": "al-mayadeen",
-   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis, owners of Al-Masirah, claimed the attack).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون، مالكو المسيرة، تبنوا الهجوم)."
+   "reason_en": "Backed by Iran and its allies, a party to this story (Houthi officials, allies of Iran, said their missile killed the officers).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (قال مسؤولون حوثيون، حلفاء إيران، إن صاروخهم قتل الضباط)."
   }
- ]
+ ],
+ "editor_note_en": "Checked by hand against the articles on 4 December 2026; the AI analysis was corrected where it was wrong.",
+ "editor_note_ar": "رُوجعت يدوياً مقابل نصوص المقالات في 4 ديسمبر 2026، وصُحّح التحليل الآلي حيث أخطأ."
 }
