@@ -1,33 +1,61 @@
-# AI Hack for Freedom IIII
+# AI Hack for Freedom IIII: Middle East media comparison
 
-A news comparison app for the Middle East. It groups coverage of the same story and shows how
-differently backed media reported it, so readers can see past their own echo chamber.
+A news app for Arabic-language readers. It groups the day's coverage of each story and shows how
+outlets backed by different states and groups reported it: who covered it and who ignored it
+(blindspots), what everyone agrees on and where they differ, the words each side chose, who each
+side blames, how emotionally charged each article is, and when an outlet's own backer is part of
+the story. The aim is to help readers see past their own echo chamber.
+
+It currently follows 20 outlets (the `Top 20` sheet of
+`Arab world media outlets and their affiliations 20.xlsx`).
+
+## How it works
+
+```
+feeds (RSS / Google News)  ->  pipeline/collect.py   headlines from the last 48 hours
+                           ->  pipeline/analyze.py   Claude groups headlines into stories,
+                                                     then analyses each story's coverage
+                           ->  pipeline/run.py       writes web/public/data/*.json
+web/ (static React app)    <-  reads /data/outlets.json, /data/stories.json, /data/stories/<id>.json
+```
+
+There is no server or database. The site is static; a GitHub Action refreshes the data every
+6 hours and commits it, which redeploys the site.
+
+## Deploy
+
+1. **Vercel** (recommended): import this GitHub repository at vercel.com/new. Leave the root
+   directory as the repository root; `vercel.json` already sets the build
+   (`cd web && npm ci && npm run build`) and output (`web/dist`). Netlify works too
+   (`netlify.toml`).
+2. **Automatic news refresh**: in GitHub, open Settings -> Secrets and variables -> Actions and add
+   a secret named `ANTHROPIC_API_KEY`. The `Refresh news data` workflow then runs every 6 hours
+   (or run it by hand from the Actions tab). Optional: set a repository variable `NEWS_MODEL` to
+   use a different Claude model (default `claude-opus-5-5`).
+
+Cost: each refresh makes one grouping call and up to 16 analysis calls; stories whose articles
+have not changed reuse cached results.
+
+## Run locally
+
+```
+pip install -r requirements.txt
+python -m pipeline.run            # needs ANTHROPIC_API_KEY
+cd web && npm install && npm run dev
+```
+
+`python -m pipeline.run --offline` makes no API calls: it writes each pending Claude request to
+`data/cache/requests/` (with the path its answer belongs at) and builds from whatever is cached.
 
 ## Outlet data
 
 | File | What it is |
 |---|---|
-| `data/outlets_master.xlsx` | The master list of 106 outlets. **Edit this one.** |
-| `data/outlets.json` | The same list in the format the app reads. Generated, do not edit. |
-| `media outlets and their affiliations.xlsx` | Original Iraq research sheet (50 outlets). |
-| `Arab world media outlets and their affiliations.xlsx` | Original Arab world research sheet (69 outlets). |
+| `data/outlets_master.xlsx` | Master list of 106 outlets. **Edit this one.** |
+| `data/outlets.json` | The master list as JSON. Regenerate with `python scripts/export_outlets.py`. |
+| `data/outlets_ar.json` | Arabic owner, status and notes for the 20 outlets in the app. |
+| `pipeline/config.py` | Which outlets the app follows and the feeds it reads for each. |
 
-Each outlet carries two labels:
-
-- **Camp**: whose line it follows (Qatar, Saudi Arabia, UAE, Egypt, Iran & allies, Turkey, Russia,
-  China, Western, Israel, Local government, Local party or faction, Local private owner, Independent).
-- **Control**: how the backer holds it (State-owned, State-funded, Public broadcaster,
-  Party or armed faction, Businessman-owned, Independent, Undisclosed / disputed).
-
-The definitions are on the `Label guide` sheet of the master workbook.
-
-After editing the master workbook, regenerate the JSON:
-
-```
-python scripts/export_outlets.py
-```
-
-`scripts/merge_outlets.py` built the master workbook from the two original sheets. Running it
-again overwrites hand edits to the master workbook.
-
-Requires Python 3.10+ and `openpyxl` (`pip install openpyxl`).
+Each outlet has a **camp** (whose line it follows) and a **control** type (how the backer holds
+it). Labels describe ownership and funding, not accuracy. Definitions are on the `Label guide`
+sheet of the master workbook.

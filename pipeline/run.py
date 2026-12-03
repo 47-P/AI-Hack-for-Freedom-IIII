@@ -59,15 +59,26 @@ def load_outlets() -> dict:
 
 
 def install_offline_mode():
-    """Replace the Claude call with one that saves the request for someone to answer."""
+    """Instead of calling Claude, save each uncached request with the path its answer
+    must be written to. Answer them (by hand or another Claude) and rerun."""
     def ask(system, prompt, shape, effort):
-        key = analyze._key(prompt)
-        REQUESTS_DIR.mkdir(parents=True, exist_ok=True)
-        (REQUESTS_DIR / f"{shape.__name__}-{key}.json").write_text(json.dumps({
-            "system": system, "prompt": prompt, "schema": shape.model_json_schema()},
-            ensure_ascii=False, indent=2), encoding="utf-8")
-        raise Pending(shape.__name__)
+        raise Pending(system, prompt, shape)
+
+    original_cached = analyze._cached
+
+    def cached(dirpath, key, shape, make):
+        try:
+            return original_cached(dirpath, key, shape, make)
+        except Pending as p:
+            system, prompt, _ = p.args
+            REQUESTS_DIR.mkdir(parents=True, exist_ok=True)
+            (REQUESTS_DIR / f"{shape.__name__}-{key}.json").write_text(json.dumps({
+                "output_path": str(dirpath / f"{key}.json"), "system": system, "prompt": prompt,
+                "schema": shape.model_json_schema()}, ensure_ascii=False, indent=2), encoding="utf-8")
+            raise
+
     analyze._ask = ask
+    analyze._cached = cached
 
 
 def select_stories(clusters, articles, outlets):
