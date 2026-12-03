@@ -29,7 +29,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       # Reuse earlier Claude results so unchanged stories are not paid for twice.
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
           path: data/cache
           key: news-cache-${{ github.run_id }}
@@ -41,6 +41,13 @@ jobs:
           NEWS_MODEL: ${{ vars.NEWS_MODEL || 'claude-opus-5-5' }}
         run: python -m pipeline.run
 
+      # Saved even if a later step fails or the run is cancelled, so paid-for results are kept.
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: data/cache
+          key: news-cache-${{ github.run_id }}
+
       - name: Commit new data
         run: |
           git config user.name "news-refresh-bot"
@@ -50,5 +57,9 @@ jobs:
             echo "No changes"
           else
             git commit -m "Refresh news data"
-            git push
+            # main may have moved while the pipeline ran; replay this commit on top and retry.
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 5
+            done
           fi
