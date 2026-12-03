@@ -92,7 +92,7 @@ export function CoveragePie({ coverage, missing }: { coverage: Record<string, nu
     const mid = (s.a0 + s.a1) / 2
     const sx = Math.sin(mid)
     const cy = -Math.cos(mid)
-    return { s, right: sx >= 0, ax: C + (R1 + 1) * sx, ay: C + (R1 + 1) * cy, y: C + (R1 + 12) * cy, ex: C + (R1 + 12) * sx }
+    return { s, right: sx >= 0, cap: Math.abs(cy) > 0.75, ax: C + (R1 + 1) * sx, ay: C + (R1 + 1) * cy, y: C + (R1 + 12) * cy, ex: C + (R1 + 12) * sx }
   })
   for (const right of [true, false]) {
     const side = placed.filter((p) => p.right === right).sort((a, b) => a.y - b.y)
@@ -172,7 +172,8 @@ export function CoveragePie({ coverage, missing }: { coverage: Record<string, nu
           slices.map(label)
         )}
         {placed.map((p) => {
-          const tx = p.right ? Math.max(p.ex, C + R1 + 6) : Math.min(p.ex, C - R1 - 6)
+          // Near the top or bottom the label clears the ring by height alone; at the sides it steps outward.
+          const tx = p.cap ? p.ex : p.right ? Math.max(p.ex, C + R1 + 6) : Math.min(p.ex, C - R1 - 6)
           return (
             <g key={`o-${p.s.c}`} aria-hidden="true" className="pie-out" opacity={hot && hot !== p.s.c ? 0.3 : 1}>
               <polyline
