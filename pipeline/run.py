@@ -134,6 +134,23 @@ def story_id(arts) -> str:
     return first["id"]
 
 
+HIGHLIGHT_RE = re.compile(r"\*\*(.+?)\*\*")
+
+
+def split_highlights(text: str) -> tuple[str, list[str]]:
+    """Claude marks key phrases in agreed facts as **phrase**: return the plain text and the phrases."""
+    marks = [m.strip() for m in HIGHLIGHT_RE.findall(text or "")]
+    plain = HIGHLIGHT_RE.sub(r"\1", text or "").replace("**", "")
+    return plain, [m for m in marks if m and m in plain][:3]
+
+
+def fact_out(f) -> dict:
+    """An agreed fact as the UI reads it: plain text plus up to 3 phrases to bold."""
+    text_ar, hl_ar = split_highlights(f.text_ar)
+    text_en, hl_en = split_highlights(f.text_en)
+    return {"text_ar": text_ar, "text_en": text_en, "highlights_ar": hl_ar, "highlights_en": hl_en}
+
+
 def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
     arts = sel["articles"]
     valid = {a["outlet_id"] for a in arts}
@@ -190,12 +207,7 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
         "tags_ar": (res.tags_ar if len(res.tags_ar) == len(res.tags)
                     else [config.TAG_AR.get(t, t) for t in res.tags])[:4],
         "articles": articles_out,
-        "agreed_facts": [{
-            "text_ar": f.text_ar, "text_en": f.text_en,
-            # Keep only highlights that really occur in the text, so the UI can bold them.
-            "highlights_ar": [h for h in f.highlights_ar if h and h in f.text_ar][:3],
-            "highlights_en": [h for h in f.highlights_en if h and h in f.text_en][:3],
-        } for f in res.agreed_facts],
+        "agreed_facts": [fact_out(f) for f in res.agreed_facts],
         "disputed_claims": [{
             "claim_ar": d.claim_ar, "claim_en": d.claim_en,
             "asserted_by": camps_of(d.asserted_by), "disputed_by": camps_of(d.disputed_by),
