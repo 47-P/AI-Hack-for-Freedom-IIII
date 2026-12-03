@@ -103,22 +103,25 @@ def select_stories(clusters, articles, outlets):
     return main + lopsided[:4]
 
 
+def _join(items, lang):
+    if lang == "en":
+        return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+    return items[0] if len(items) == 1 else "، ".join(items[:-1]) + " و" + items[-1]
+
+
 def blindspot(coverage: dict, all_camps: list[str]):
     covering = [c for c in all_camps if coverage.get(c)]
     total = sum(coverage.values())
+    ph = config.CAMP_OUTLETS_PHRASE
     if total >= 3 and len(covering) <= 2:
-        names_en = " and ".join(CAMP_NAMES[c][0] for c in covering)
-        names_ar = " و".join(CAMP_NAMES[c][1] for c in covering)
         return {"kind": "only", "camps": covering,
-                "note_en": f"Covered almost only by outlets backed by {names_en}.",
-                "note_ar": f"غطّته بشكل شبه حصري وسائل إعلام تابعة لـ{names_ar}."}
+                "note_en": f"Covered almost only by {_join([ph[c][0] for c in covering], 'en')}.",
+                "note_ar": f"غطّتها بشكل شبه حصري {_join([ph[c][1] for c in covering], 'ar')}."}
     missing = [c for c in config.BACKER_CAMPS if c in all_camps and not coverage.get(c)]
     if len(covering) >= 5 and 1 <= len(missing) <= 3:
-        names_en = ", ".join(CAMP_NAMES[c][0] for c in missing)
-        names_ar = "، ".join(CAMP_NAMES[c][1] for c in missing)
         return {"kind": "ignored", "camps": missing,
-                "note_en": f"Widely covered, but not by outlets backed by {names_en}.",
-                "note_ar": f"تغطية واسعة، لكن غابت عنها وسائل الإعلام التابعة لـ{names_ar}."}
+                "note_en": f"Widely covered, but not by {_join([ph[c][0] for c in missing], 'en')}.",
+                "note_ar": f"حظيت بتغطية واسعة، لكن غابت عنها {_join([ph[c][1] for c in missing], 'ar')}."}
     return None
 
 
@@ -156,12 +159,13 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
     flags = []
     for oid in sorted(valid):
         c = camp_of(oid)
-        if c in involved and c not in ("independent", "local-private-owner"):
+        if c in involved and c in config.CAMP_BACKER_PHRASE:
             o, p = outlets[oid], involved[c]
+            en, ar = config.CAMP_BACKER_PHRASE[c]
             flags.append({
                 "outlet_id": oid,
-                "reason_en": f"{o['name']} is backed by {CAMP_NAMES[c][0]}, which is a party to this story: {p.role_en}",
-                "reason_ar": f"{o['name_ar']} تابعة لـ{CAMP_NAMES[c][1]}، وهي طرف في هذه القصة: {p.role_ar}",
+                "reason_en": f"{o['name']} is backed by {en}, a party to this story ({p.role_en.rstrip('.')}).",
+                "reason_ar": f"{o['name_ar']} مدعومة من {ar}، وهي طرف في هذه القصة ({p.role_ar.rstrip('.')}).",
             })
 
     times = sorted(a["published_at"] for a in arts)

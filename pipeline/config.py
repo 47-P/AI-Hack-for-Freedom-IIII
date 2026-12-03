@@ -80,3 +80,36 @@ CONTROLS = [
 # these while most others cover it is flagged as a blindspot.
 BACKER_CAMPS = ["qatar", "saudi-arabia", "uae", "egypt", "iran-allies", "turkey",
                 "russia", "western", "israel"]
+
+# How notes refer to a camp's outlets ("Covered almost only by ...") and to the
+# backer itself ("... is backed by ..."), in English and grammatical Arabic.
+CAMP_OUTLETS_PHRASE = {
+    "qatar": ("Qatari-backed outlets", "وسائل الإعلام المدعومة من قطر"),
+    "saudi-arabia": ("Saudi-backed outlets", "وسائل الإعلام المدعومة من السعودية"),
+    "uae": ("UAE-backed outlets", "وسائل الإعلام المدعومة من الإمارات"),
+    "egypt": ("Egyptian state outlets", "وسائل الإعلام الرسمية المصرية"),
+    "iran-allies": ("outlets aligned with Iran and its allies", "وسائل الإعلام المحسوبة على إيران وحلفائها"),
+    "turkey": ("Turkish state outlets", "وسائل الإعلام الرسمية التركية"),
+    "russia": ("Russian state outlets", "وسائل الإعلام الرسمية الروسية"),
+    "china": ("Chinese state outlets", "وسائل الإعلام الرسمية الصينية"),
+    "western": ("Western public broadcasters", "هيئات البث العامة الغربية"),
+    "israel": ("Israeli outlets", "وسائل الإعلام الإسرائيلية"),
+    "local-government": ("local government outlets", "وسائل الإعلام الحكومية المحلية"),
+    "local-party-faction": ("party or faction outlets", "وسائل الإعلام الحزبية أو الفصائلية"),
+    "local-private-owner": ("privately owned local outlets", "وسائل الإعلام المحلية الخاصة"),
+    "independent": ("independent outlets", "وسائل الإعلام المستقلة"),
+}
+CAMP_BACKER_PHRASE = {
+    "qatar": ("Qatar", "قطر"),
+    "saudi-arabia": ("Saudi Arabia", "السعودية"),
+    "uae": ("the UAE", "الإمارات"),
+    "egypt": ("the Egyptian state", "الدولة المصرية"),
+    "iran-allies": ("Iran and its allies", "إيران وحلفائها"),
+    "turkey": ("the Turkish state", "الدولة التركية"),
+    "russia": ("the Russian state", "الدولة الروسية"),
+    "china": ("the Chinese state", "الدولة الصينية"),
+    "western": ("a Western government", "حكومة غربية"),
+    "israel": ("the Israeli state", "الدولة الإسرائيلية"),
+    "local-government": ("a local government", "حكومة محلية"),
+    "local-party-faction": ("a local party or faction", "حزب أو فصيل محلي"),
+}
