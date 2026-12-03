@@ -1,0 +1,9 @@
+# Alternative to Vercel: deploy the same static site on Netlify.
+[build]
+  command = "cd web && npm ci && npm run build"
+  publish = "web/dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

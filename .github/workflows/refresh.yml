@@ -1,0 +1,54 @@
+name: Refresh news data
+
+# Collects the latest articles, asks Claude to group and analyse them, and
+# commits the result to web/public/data. Each commit redeploys the site.
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-news
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      # Reuse earlier Claude results so unchanged stories are not paid for twice.
+      - uses: actions/cache@v4
+        with:
+          path: data/cache
+          key: news-cache-${{ github.run_id }}
+          restore-keys: news-cache-
+
+      - name: Run pipeline
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NEWS_MODEL: ${{ vars.NEWS_MODEL || 'claude-opus-5-5' }}
+        run: python -m pipeline.run
+
+      - name: Commit new data
+        run: |
+          git config user.name "news-refresh-bot"
+          git config user.email "news-refresh-bot@users.noreply.github.com"
+          git add web/public/data
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Refresh news data"
+            git push
+          fi
