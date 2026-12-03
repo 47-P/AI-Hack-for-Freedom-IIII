@@ -47,6 +47,8 @@ class ArticleAnalysis(BaseModel):
 class Fact(BaseModel):
     text_ar: str
     text_en: str
+    highlights_ar: list[str] = Field(default_factory=list, description="1-3 key words or phrases copied exactly from text_ar: who, what, where, numbers")
+    highlights_en: list[str] = Field(default_factory=list, description="1-3 key words or phrases copied exactly from text_en: who, what, where, numbers")
 
 
 class DisputedClaim(BaseModel):
@@ -164,6 +166,7 @@ Your readers live in the Middle East and want to see past their own media bubble
 - Describe, don't judge. Never say which outlet is right; report what each says and how.
 - Ground every point in the articles given. Do not add outside facts.
 - "Agreed facts" are things every camp that covered the story reports or leaves unchallenged. Lead with common ground.
+- For each agreed fact, pick 1-3 key words or phrases (who, what, where, numbers) to highlight, copied exactly from its text in each language.
 - "Disputed claims" are claims some outlets make and others contradict or leave out in favour of a different version.
 - "Word choices" capture loaded vocabulary: e.g. "martyr" vs "killed", "resistance" vs "militia", "occupation" vs a place name.
 - The blame map gives, per camp, who its outlets cast as villain, victim and hero. Write "none" when an outlet assigns no such role.
@@ -191,8 +194,8 @@ def analyse_story(group: StoryGroup, arts: list[dict], outlets: dict) -> StoryAn
 
 def analysis_key(arts: list[dict]) -> str:
     """Cache key analyse_story uses; exposed so cached results can be produced elsewhere."""
-    # v2: analyses also translate headlines, phrases and terms into English.
-    return _key({"v": 2, "story": sorted(a["id"] for a in arts), "bodies": [bool(a.get("body")) for a in arts]})
+    # v2: translations of headlines, phrases and terms. v3: highlights in agreed facts.
+    return _key({"v": 3, "story": sorted(a["id"] for a in arts), "bodies": [bool(a.get("body")) for a in arts]})
 
 
 def cluster_key(articles: list[dict]) -> str:

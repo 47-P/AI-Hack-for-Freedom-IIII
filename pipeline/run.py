@@ -190,7 +190,12 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
         "tags_ar": (res.tags_ar if len(res.tags_ar) == len(res.tags)
                     else [config.TAG_AR.get(t, t) for t in res.tags])[:4],
         "articles": articles_out,
-        "agreed_facts": [f.model_dump() for f in res.agreed_facts],
+        "agreed_facts": [{
+            "text_ar": f.text_ar, "text_en": f.text_en,
+            # Keep only highlights that really occur in the text, so the UI can bold them.
+            "highlights_ar": [h for h in f.highlights_ar if h and h in f.text_ar][:3],
+            "highlights_en": [h for h in f.highlights_en if h and h in f.text_en][:3],
+        } for f in res.agreed_facts],
         "disputed_claims": [{
             "claim_ar": d.claim_ar, "claim_en": d.claim_en,
             "asserted_by": camps_of(d.asserted_by), "disputed_by": camps_of(d.disputed_by),
