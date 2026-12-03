@@ -49,32 +49,37 @@ export function StoryArt({
 }) {
   const { lang } = useI18n()
   const [broken, setBroken] = useState(false)
+  const [ready, setReady] = useState(false)
   const tag = storyTags(story, lang)[0]?.label
   const style: CSSProperties = { backgroundImage: coverageGradient(story.id, story.coverage) }
   const photo = story.image?.url && !broken ? story.image : null
+  // The generated art is always drawn; a photo fades in over it once it has loaded,
+  // so a slow or blocked image never leaves a black box.
   return (
-    <div className={`art ${className}${photo ? ' has-photo' : ''}`}>
-      {photo ? (
+    <div className={`art ${className}${photo && ready ? ' has-photo' : ''}`}>
+      <div className={`art-light${animate ? ' drift' : ''}`} style={style} />
+      <div className="art-grain" />
+      {!(photo && ready) && (
+        <>
+          <CoverageRing seed={story.id} coverage={story.coverage} />
+          {watermark && tag && <span className="art-mark" aria-hidden="true">{tag}</span>}
+        </>
+      )}
+      {photo && (
         <img
-          className={`art-photo${animate ? ' zoom' : ''}`}
+          className={`art-photo${animate ? ' zoom' : ''}${ready ? ' ready' : ''}`}
           src={photo.url}
           alt=""
           loading="lazy"
           decoding="async"
           referrerPolicy="no-referrer"
+          onLoad={(e) => (e.currentTarget.naturalWidth > 0 ? setReady(true) : setBroken(true))}
           onError={() => setBroken(true)}
         />
-      ) : (
-        <>
-          <div className={`art-light${animate ? ' drift' : ''}`} style={style} />
-          <div className="art-grain" />
-          <CoverageRing seed={story.id} coverage={story.coverage} />
-          {watermark && tag && <span className="art-mark" aria-hidden="true">{tag}</span>}
-        </>
       )}
-      {photo && <div className="photo-shade" />}
+      {photo && ready && <div className="photo-shade" />}
       {children}
-      {photo && <PhotoCredit outlet={photo.outlet_id} url={photo.article_url} />}
+      {photo && ready && <PhotoCredit outlet={photo.outlet_id} url={photo.article_url} />}
     </div>
   )
 }

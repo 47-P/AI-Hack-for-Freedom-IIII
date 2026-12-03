@@ -90,7 +90,7 @@ export function CoverageMatrix({ stories }: { stories: StorySummary[] }) {
                 <span
                   key={c}
                   role="cell"
-                  className={`cell${n ? '' : ' empty'}`}
+                  className={`cell${n ? '' : ' blank'}`}
                   title={label}
                   aria-label={label}
                   style={n ? { background: rgba(campColor(c), 0.35 + 0.65 * (n / max)) } : undefined}
