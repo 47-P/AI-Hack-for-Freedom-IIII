@@ -1,16 +1,16 @@
 {
  "id": "fb2e7a66d09a",
- "headline_ar": "موسكو وباريس ولندن تتبادل المواقف حول محضر محادثة مسرب منسوب لماكرون وبيرنهام",
- "headline_en": "Moscow, Paris and London clash over a leaked transcript attributed to Macron and Burnham",
- "summary_ar": "تداولت وسائل إعلام نص محادثة منسوبة للرئيس الفرنسي ماكرون ورئيس الوزراء البريطاني بيرنهام يتناول إطالة الحرب في أوكرانيا حتى 2029 وشبه جزيرة القرم وكالينينغراد. وأكد مسؤولون روس أنهم لا يشكون في صحته واستدعت موسكو سفيري البلدين، فيما نفت باريس ولندن صحته ووصفته باريس بأنه \"تزوير فاضح\".",
- "summary_en": "Media circulated a transcript attributed to French President Macron and British Prime Minister Burnham discussing prolonging the Ukraine war to 2029, Crimea and Kaliningrad. Russian officials said they do not doubt its authenticity and Moscow summoned both ambassadors, while Paris and London denied it and Paris called it a \"flagrant forgery\".",
+ "headline_ar": "موسكو تتمسك بصحة محادثة مسربة منسوبة لماكرون وبيرنهام ولندن وباريس تنفيان",
+ "headline_en": "Moscow insists leaked Macron-Burnham conversation is genuine as London and Paris deny it",
+ "summary_ar": "تداولت وسائل إعلام نصاً منسوباً لمحادثة بين الرئيس الفرنسي ماكرون ورئيس الوزراء البريطاني بيرنهام يتناول إطالة حرب أوكرانيا حتى 2029 والقرم وكالينينغراد. أكد الكرملين والخارجية الروسية عدم الشك في صحته واستدعت موسكو سفيري البلدين، بينما وصفته باريس ولندن بالمزيف والدعاية الروسية.",
+ "summary_en": "A text attributed to a call between French President Macron and British PM Burnham circulated, discussing prolonging the Ukraine war to 2029, Crimea and Kaliningrad. The Kremlin and Russian foreign ministry said they had no doubt it was genuine and Moscow summoned both ambassadors, while Paris and London called it fake and Russian propaganda.",
  "first_seen": "2026-12-03T07:57:41Z",
  "last_updated": "2026-12-03T20:32:35Z",
- "article_count": 6,
- "outlet_count": 5,
+ "article_count": 5,
+ "outlet_count": 4,
  "coverage": {
   "russia": 2,
-  "saudi-arabia": 2,
+  "saudi-arabia": 1,
   "uae": 1,
   "iran-allies": 1
  },
@@ -24,22 +24,22 @@
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 36,
+ "emotion_avg": 39,
  "emotion_by_camp": {
-  "russia": 55,
-  "saudi-arabia": 16,
+  "russia": 52,
+  "saudi-arabia": 15,
   "uae": 30,
   "iran-allies": 45
  },
  "tags": [
   "Russia",
-  "Ukraine war",
+  "Ukraine",
   "France",
   "UK"
  ],
  "tags_ar": [
   "روسيا",
-  "حرب أوكرانيا",
+  "أوكرانيا",
   "فرنسا",
   "بريطانيا"
  ],
@@ -48,34 +48,39 @@
    "outlet_id": "rt-arabic",
    "url": "https://rtarabic.com/russia/1860169-russian-foreign-ministry-london-is-looking-for-excuses-for-leaked-burnham-conversation/",
    "title": "الخارجية الروسية: لندن تبحث عن أعذار للمحادثة المسربة لبورنهام",
+   "title_en": "Russian Foreign Ministry: London is looking for excuses for Burnham's leaked conversation",
    "published_at": "2026-12-03T20:32:35Z",
    "via": "rss",
-   "emotion": 50,
+   "emotion": 45,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "لندن تبحث عن أعذار",
-     "why_ar": "يصف نفي لندن بأنه بحث عن أعذار.",
-     "why_en": "Casts London's denial as a search for excuses."
-    },
-    {
-     "text": "والتي ناقش فيها الطرفان إطالة أمد النزاع في أوكرانيا حتى عام 2029",
-     "why_ar": "يقدم مضمون النص المتنازع عليه كواقعة.",
-     "why_en": "Presents the disputed content as established fact."
+     "text": "محادثات فاضحة",
+     "text_en": "scandalous conversations",
+     "why_ar": "يصف المحادثة بالفضيحة كأمر مسلّم به",
+     "why_en": "Labels the call a scandal as if established"
     },
     {
      "text": "نازية حيوانية",
-     "why_ar": "وصف مهين منقول عن مدفيديف دون موازنة.",
-     "why_en": "A derogatory label quoted from Medvedev without balance."
+     "text_en": "bestial Nazism",
+     "why_ar": "اقتباس مهين بالغ الحدة",
+     "why_en": "Highly insulting quoted label"
+    },
+    {
+     "text": "تبحث عن أعذار",
+     "text_en": "looking for excuses",
+     "why_ar": "يصور النفي البريطاني كتهرب",
+     "why_en": "Casts the British denial as evasion"
     }
    ],
-   "framing_ar": "يتبنى رواية الخارجية الروسية ويعرض نفي لندن كتبرير لا يصمد.",
-   "framing_en": "Adopts the Russian Foreign Ministry's account and presents London's denial as an excuse that does not hold up."
+   "framing_ar": "يعرض الموقف الروسي ويصور النفي البريطاني كتبريرات واهية لمحادثة حقيقية.",
+   "framing_en": "Presents the Russian position and frames the British denial as flimsy excuses for a real call."
   },
   {
    "outlet_id": "rt-arabic",
    "url": "https://rtarabic.com/prg/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%B3%D8%B9%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A-%D9%84%D8%AD%D8%B1%D8%A8-%D9%86%D9%88%D9%88%D9%8A%D8%A9-1860152/%D8%A7%D8%B3%D8%A3%D9%84-%D8%A3%D9%83%D8%AB%D8%B1/",
    "title": "روسيا تحذر.. سعي فرنسي بريطاني لحرب نووية",
+   "title_en": "Russia warns.. a Franco-British drive toward nuclear war",
    "published_at": "2026-12-03T19:42:54Z",
    "via": "rss",
    "emotion": 60,
@@ -83,58 +88,58 @@
    "loaded_phrases": [
     {
      "text": "سعي فرنسي بريطاني لحرب نووية",
-     "why_ar": "عنوان يقدم اتهاما خطيرا بصيغة شبه تقريرية.",
-     "why_en": "Headline states a grave accusation almost as fact."
+     "text_en": "Franco-British drive toward nuclear war",
+     "why_ar": "العنوان يتبنى الاتهام الروسي",
+     "why_en": "Headline adopts the Russian accusation"
     },
     {
-     "text": "مخططات ماكرون وبيرنهام لحربٍ نووية",
-     "why_ar": "يصف مضمون النص بأنه مخططات حرب نووية.",
-     "why_en": "Describes the text's content as nuclear war plans."
+     "text": "يكشف بوضوح مخططات",
+     "text_en": "clearly exposes the plans",
+     "why_ar": "يقدم التسريب كدليل قاطع",
+     "why_en": "Treats the leak as conclusive proof"
     }
    ],
-   "framing_ar": "يركز على خطر الحرب النووية ويذكر نفي لندن وباريس بإيجاز.",
-   "framing_en": "Focuses on the danger of nuclear war and mentions the London and Paris denials briefly."
+   "framing_ar": "يقدم التسريب كتهديد للأمن الأوروبي ويذكر النفي بإيجاز.",
+   "framing_en": "Frames the leak as a threat to European security, mentioning the denials briefly."
   },
   {
    "outlet_id": "asharq-al-awsat",
    "url": "https://aawsat.com/node/5348785",
    "title": "موسكو تستدعي سفيرَي فرنسا وبريطانيا بسبب محضر محادثة مزعوم",
+   "title_en": "Moscow summons French and British ambassadors over alleged conversation transcript",
    "published_at": "2026-12-03T19:56:41Z",
    "via": "rss",
-   "emotion": 12,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يغطي استدعاء السفيرين ويصف المحضر بأنه مزعوم مع نقل نفي باريس ولندن.",
-   "framing_en": "Covers the summoning of the ambassadors, calls the transcript alleged and reports the Paris and London denials."
+   "framing_ar": "خبر دبلوماسي يصف المحضر بالمزعوم ويبرز النفي الفرنسي والبريطاني.",
+   "framing_en": "A diplomatic news item calling the transcript alleged and highlighting the French and British denials."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/world/1908865-%D8%A7%D9%84%D9%83%D8%B1%D9%85%D9%84%D9%8A%D9%86-%D9%8A%D8%AA%D9%87%D9%85-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D9%88%D9%84%D9%86%D8%AF%D9%86-%D8%A8%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D9%84%D8%AD%D8%B1%D8%A8-%D9%86%D9%88%D9%88%D9%8A%D8%A9",
    "title": "الكرملين يتهم باريس ولندن بالتخطيط لحرب نووية",
+   "title_en": "Kremlin accuses Paris and London of planning nuclear war",
    "published_at": "2026-12-03T17:26:43Z",
    "via": "rss",
    "emotion": 30,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يمنح مساحة واسعة لاتهامات زاخاروفا وبيسكوف ويختم بنفي باريس.",
-   "framing_en": "Gives extensive space to Zakharova's and Peskov's accusations and closes with the Paris denial."
-  },
-  {
-   "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxObXpSZ215cnZDYkhnT2RlQnl0NVdNTkppVmszQWEzaTh4aGFIRC1DTTBMOFpfcXotZmJSeXVXN2x5WjdrclphS1hQQ0JCcVBPaWtrX0RxVUdUdU9qQVFNX2QtaFNQNWRmZUt6bmZYNTkyMXlpUjdlVzVmNkxyYW15b2M5WmVpd3QyVFNXWjVqTm93NnZHUnFGa2dsd2VGd2pWd29zOVl6amE1Mk0tLVdDak01UDk4Vi12RXdHNnBJNWttMG11WVFLSDdKcmxJRW5talI2Z1UxbGpGZEdJdmtiM18tZk5jb0dOamhnNTYzcGRmODBudVVmM2VTMEd3WXBuZWNXUHdCbGpVUGhFZXlRQVY5QnZyM3hRMHFwZU1sTGFlTVlTMk0tejB1RW5GUlNwYmU5d0tuY0ZpWlBON3gtYW1ocHI5OFUxNmlqNC1jUVlJOThLV0Y2bV9KV2RLbkViUGtRQUh5RTBwMS15Q19rNmhPTnVhXzNqdDd1a3FWcUhibkFDTHlnNGdGZjNUR2NjVm1HcWY2WmFyNjI1REpTRGxBd0I3dlFheE5DaDltNThPLU5fbWh5YnRnal9kSDZlcmVRdTFrc2hJU0xLVGJMOUt1NVB6S2h6OFdTdTk0Ni1FcjN0NDlnaG52cmxKM29aSk55c9IB-gNBVV95cUxNYVQydzVsREZQR1g5S3FkOWdmQ0pEUC0wZlZpVW1Cd2gxb3BlU3ljTjVHa3JiUnZ2X1lSS0EwVjd5V0ZrT1hvZkVzTzZpbjdiWHhWLUhFOF9TandDNUpWNURHYlBaMWM4UUtEb2NXM2w3M0RuZjJJaUdqcjhqUXo0TlFNcGhBWE1uZC0zTDA4aDN5b2hUMVpKd0dPYXY5cTdMNVFscThCdlNNT0lnYnBrMVlZT0VPTGlCcVFVNTZBWjZtbmMwRzVXRHBhT1JRU2RYVVc0YlhWV2R2RzVzSjFEOFBSdkVzNFl1WjJ5V3JEWE9nanhQYnhrU3BzZVhlZzBLREV5S1lFZHRaUFRfN1RsVlZrTzc5MjZDZUpBTGp0Ry1fRXlvLUdRb0hWMG1LUnVmUFlWZS1fazFFUWFFU2cwSGdQYkZZeHdBTzBuNkJyeG5EYXFIX3FzZnkzV1l2X09JY2h6aHA0T1hGYkdzSlJoeXVxMUdLOUNqeGhJbEpLRDluTEZlcWJxTERodFNhWXFfLXBjaVNWUDNQWHdLTFJkWUNQV1JRMzNreVZVd2FCcjJzRklDS2w3dDl6clRrX282bEpnbnNOU1R2c25WZUNDelBCZFRaLVNUWk82R2xRSlcyLWJxTU53TXo5VzExa1hJSFM2NTdvcTNnQQ?oc=5",
-   "title": "فرنسا ترد على الوثيقة المسربة لماكرون وبيرنهام.. \"تزوير فاضح\"",
-   "published_at": "2026-12-03T17:02:00Z",
-   "via": "google_news",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يتصدر العنوان الرد الفرنسي الذي يصف الوثيقة بالتزوير.",
-   "framing_en": "The headline leads with the French response calling the document a forgery."
+   "loaded_phrases": [
+    {
+     "text": "شوفينية تجاوزت كل الحدود",
+     "text_en": "chauvinism that has crossed all limits",
+     "why_ar": "اقتباس حاد من زاخاروفا",
+     "why_en": "Sharp quote from Zakharova"
+    }
+   ],
+   "framing_ar": "ينقل الاتهامات الروسية بتفصيل مع وصف المحادثة بالمزعومة وذكر النفي الفرنسي.",
+   "framing_en": "Relays Russian accusations in detail while calling the call alleged and noting the French denial."
   },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxONk5FUmVOOWtKR2FveWFZakpyMW1CcnlKSktDdk9XbjRiT0hEMmlPdFM5LXpoSUVWTjg4OGRVRUY5c0JqaXBrcTVuVFVfbXAweU1rWkJxUnNXXzJxZ3lPWjBWUXFRMmZFYWhadmxDemNwRzRfQzRCLWNiT0I2RDJtcUxFekM4Q1NPdm00RVJzU01pQkNDWjhmMl8tUzF5cTE2eVJFUVdYNVk2dzJENDZveFRNZ0ZILWZ3SXh6Tl9vUXczOGtqYWlTZHozNkFsVndTQXJfSW1za2E0QTJ0VjNCV2JqTDdYai1rRTJ0Z3FJQ2s0VkhUR1dtYlk0VWx5YWozMGlWRXQyZmtsU3NYcTdVaXZXRk5mZFBQdFlmZDN0MGNGQVNudkdjaDlhUWloXzJjRDV5TWV0MENfaVY5c092MTZVWm51X0NEYkxwUHp0aFVBU1FVQWl0ZHo3aWZHX19XemxXaDFGR3ctbnJORTBhclhwNnF4R2lzQXR4U1cxRVllemk0cE4yVWdScU43RTJrQmtyRDNHV0sya1ROcUlFQkd3RS1tUHpXSlFuamJ6bDFLenBfOG5rcjFoWVVnd01rbG9wYWFrMVlpeGRMcC1qWjZRNFV4a054dzl6MUpyY1NrT2RlWWt6VFBEdmxrcXRadm0xVUtaSzBmUQ?oc=5",
    "title": "محادثة ماكرون وبيرنهام المسربة.. هل تدفع حسابات الحرب الأوروبية نحو مواجهة نووية مع روسيا؟",
+   "title_en": "The leaked Macron-Burnham conversation.. are European war calculations pushing toward a nuclear confrontation with Russia?",
    "published_at": "2026-12-03T07:57:41Z",
    "via": "google_news",
    "emotion": 45,
@@ -142,37 +147,43 @@
    "loaded_phrases": [
     {
      "text": "حسابات الحرب الأوروبية",
-     "why_ar": "ينسب نوايا حربية إلى أوروبا ضمنا.",
-     "why_en": "Implicitly attributes war-driven motives to Europe."
+     "text_en": "European war calculations",
+     "why_ar": "ينسب لأوروبا نوايا حربية",
+     "why_en": "Attributes war intentions to Europe"
     },
     {
-     "text": "مواجهة نووية مع روسيا",
-     "why_ar": "يطرح احتمال حرب نووية في العنوان.",
-     "why_en": "Raises the prospect of nuclear war in the headline."
+     "text": "مواجهة نووية",
+     "text_en": "nuclear confrontation",
+     "why_ar": "يضخم المخاطر عبر سؤال",
+     "why_en": "Amplifies stakes through a question"
     }
    ],
-   "framing_ar": "يعامل المحادثة على أنها مسربة حقيقية ويتساءل عن دفعها أوروبا نحو مواجهة نووية.",
-   "framing_en": "Treats the conversation as a real leak and asks whether it pushes Europe toward nuclear confrontation."
+   "framing_ar": "عنوان يعامل المحادثة كمسربة حقيقية ويطرح احتمال مواجهة نووية تدفعها أوروبا.",
+   "framing_en": "Headline treats the call as a genuine leak and raises a Europe-driven nuclear confrontation."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "انتشر نص محادثة منسوبة لماكرون وبيرنهام يتضمن إطالة الحرب في أوكرانيا حتى 2029 والحديث عن القرم وكالينينغراد.",
-   "text_en": "A transcript attributed to Macron and Burnham circulated, mentioning prolonging the Ukraine war to 2029 and Crimea and Kaliningrad."
+   "text_ar": "انتشر نص منسوب لمحادثة بين ماكرون وبيرنهام.",
+   "text_en": "A text attributed to a Macron-Burnham conversation circulated."
   },
   {
-   "text_ar": "قال مسؤولون روس، بينهم المتحدث باسم الكرملين بيسكوف، إنهم لا يشكون في صحة المحادثة.",
-   "text_en": "Russian officials, including Kremlin spokesman Peskov, said they do not doubt the conversation is genuine."
+   "text_ar": "يتضمن النص إطالة حرب أوكرانيا حتى 2029 على الأقل وذكر القرم وكالينينغراد.",
+   "text_en": "The text mentions prolonging the Ukraine war to at least 2029 and refers to Crimea and Kaliningrad."
   },
   {
-   "text_ar": "نفت باريس ولندن صحة النص، ووصفته الرئاسة الفرنسية بأنه تزوير ودعاية روسية.",
-   "text_en": "Paris and London denied the text, with the French presidency calling it a forgery and Russian propaganda."
+   "text_ar": "نفت باريس ولندن صحة النص ووصفته باريس بالدعاية الروسية.",
+   "text_en": "Paris and London denied the text's authenticity; Paris called it Russian propaganda."
+  },
+  {
+   "text_ar": "قال مسؤولون روس إنهم لا يشكون في صحة المحادثة.",
+   "text_en": "Russian officials said they do not doubt the conversation is genuine."
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "المحادثة حقيقية وناقش فيها الزعيمان فعلا إطالة أمد النزاع في أوكرانيا.",
-   "claim_en": "The conversation is genuine and the two leaders really discussed prolonging the Ukraine conflict.",
+   "claim_ar": "المحادثة المسربة حقيقية وجرت فعلاً.",
+   "claim_en": "The leaked conversation is real and actually took place.",
    "asserted_by": [
     "iran-allies",
     "russia"
@@ -186,30 +197,31 @@
     "rt-arabic"
    ],
    "disputed_by_outlets": [
-    "al-arabiya",
     "asharq-al-awsat",
     "sky-news-arabia"
    ]
   },
   {
-   "claim_ar": "حجة لندن بأن كل محادثات رئيس الوزراء تُنشر على موقع الحكومة دليل على أن النص مزيف.",
-   "claim_en": "London's argument that all the prime minister's calls are published on the government website shows the text is fake.",
+   "claim_ar": "المحادثة تكشف تخطيطاً فرنسياً بريطانياً لحرب نووية مع روسيا.",
+   "claim_en": "The conversation reveals Franco-British planning for nuclear war with Russia.",
    "asserted_by": [
-    "saudi-arabia"
-   ],
-   "disputed_by": [
+    "iran-allies",
     "russia"
    ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
    "asserted_by_outlets": [
-    "asharq-al-awsat"
+    "al-mayadeen",
+    "rt-arabic"
    ],
    "disputed_by_outlets": [
-    "rt-arabic"
+    "asharq-al-awsat"
    ]
   },
   {
-   "claim_ar": "مضمون المحادثة يكشف سعيا فرنسيا بريطانيا لحرب نووية مع روسيا.",
-   "claim_en": "The conversation reveals a French-British drive toward nuclear war with Russia.",
+   "claim_ar": "حجة لندن بأن كل المحادثات تُنشر على موقع الحكومة لا تصمد أمام النقد.",
+   "claim_en": "London's argument that all calls are published on the government site does not stand up to scrutiny.",
    "asserted_by": [
     "russia"
    ],
@@ -220,29 +232,32 @@
     "rt-arabic"
    ],
    "disputed_by_outlets": [
-    "al-arabiya",
     "asharq-al-awsat"
    ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "الوثيقة المتداولة",
-   "concept_en": "The circulated document",
+   "concept_ar": "وصف النص المتداول",
+   "concept_en": "Describing the circulated text",
    "terms": [
     {
      "term": "المحادثة المسربة",
+     "term_en": "the leaked conversation",
      "camps": [
+      "iran-allies",
       "russia",
       "uae"
      ],
      "outlets": [
+      "al-mayadeen",
       "rt-arabic",
       "sky-news-arabia"
      ]
     },
     {
      "term": "محضر محادثة مزعوم",
+     "term_en": "alleged conversation transcript",
      "camps": [
       "saudi-arabia"
      ],
@@ -251,16 +266,8 @@
      ]
     },
     {
-     "term": "الوثيقة المسربة",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "al-arabiya"
-     ]
-    },
-    {
      "term": "المحادثة المزعومة",
+     "term_en": "the alleged conversation",
      "camps": [
       "uae"
      ],
@@ -271,47 +278,12 @@
    ]
   },
   {
-   "concept_ar": "رد لندن وباريس",
-   "concept_en": "London and Paris's response",
-   "terms": [
-    {
-     "term": "أعذار",
-     "camps": [
-      "russia"
-     ],
-     "outlets": [
-      "rt-arabic"
-     ]
-    },
-    {
-     "term": "تبريرات",
-     "camps": [
-      "russia"
-     ],
-     "outlets": [
-      "rt-arabic"
-     ]
-    },
-    {
-     "term": "تزوير فاضح",
-     "camps": [
-      "saudi-arabia",
-      "uae"
-     ],
-     "outlets": [
-      "al-arabiya",
-      "asharq-al-awsat",
-      "sky-news-arabia"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "الحرب في أوكرانيا",
-   "concept_en": "The war in Ukraine",
+   "concept_ar": "وصف القتال في أوكرانيا",
+   "concept_en": "Naming the fighting in Ukraine",
    "terms": [
     {
      "term": "النزاع في أوكرانيا",
+     "term_en": "the conflict in Ukraine",
      "camps": [
       "russia"
      ],
@@ -321,6 +293,7 @@
     },
     {
      "term": "الحرب في أوكرانيا",
+     "term_en": "the war in Ukraine",
      "camps": [
       "saudi-arabia"
      ],
@@ -330,6 +303,7 @@
     },
     {
      "term": "الصراع",
+     "term_en": "the conflict",
      "camps": [
       "uae"
      ],
@@ -343,12 +317,12 @@
  "blame_map": [
   {
    "camp": "russia",
-   "villain_ar": "ماكرون وبيرنهام والحكومتان الفرنسية والبريطانية",
-   "villain_en": "Macron, Burnham and the French and British governments",
+   "villain_ar": "ماكرون وبيرنهام ولندن وباريس",
+   "villain_en": "Macron, Burnham, London and Paris",
    "victim_ar": "روسيا",
    "victim_en": "Russia",
-   "hero_ar": "وزارة الخارجية الروسية والكرملين",
-   "hero_en": "The Russian Foreign Ministry and the Kremlin"
+   "hero_ar": "الخارجية الروسية والكرملين",
+   "hero_en": "Russian foreign ministry and Kremlin"
   },
   {
    "camp": "saudi-arabia",
@@ -381,8 +355,8 @@
  "conflict_flags": [
   {
    "outlet_id": "rt-arabic",
-   "reason_en": "Backed by the Russian state, a party to this story (Russian officials accused Paris and London, and Moscow summoned both ambassadors).",
-   "reason_ar": "مدعومة من الدولة الروسية، وهي طرف في هذه القصة (مسؤولون روس اتهموا باريس ولندن واستدعت موسكو سفيري البلدين)."
+   "reason_en": "Backed by the Russian state, a party to this story (The Russian state is the target of the alleged plans, leads the accusations and summoned the ambassadors).",
+   "reason_ar": "مدعومة من الدولة الروسية، وهي طرف في هذه القصة (الدولة الروسية طرف مستهدف بمضمون المحادثة وتقود الاتهامات وتستدعي السفيرين)."
   }
  ]
 }

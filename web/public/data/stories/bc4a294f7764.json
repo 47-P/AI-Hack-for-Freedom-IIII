@@ -1,0 +1,350 @@
+{
+ "id": "bc4a294f7764",
+ "headline_ar": "شركات تكنولوجيا كبرى تدعو إلى تسريع الانتقال للتشفير ما بعد الكم وسط مخاوف من الذكاء الاصطناعي",
+ "headline_en": "Major tech firms urge faster shift to post-quantum encryption amid AI fears",
+ "summary_ar": "أصدرت ثماني شركات تكنولوجيا كبرى، بينها أنثروبيك وأوبن إيه آي وغوغل ومايكروسوفت، بيانا مشتركا يدعم توجيهات وكالة الأمن القومي الأمريكية بتسريع الانتقال إلى معايير التشفير ما بعد الكم. وجاء ذلك بعد إعلان أنثروبيك نتائج أبحاث رياضية في التشفير توصلت إليها بمساعدة نماذج ذكاء اصطناعي غير معلنة. وأكدت جهات رسمية أن الخطر ليس فوريا.",
+ "summary_en": "Eight major tech firms, including Anthropic, OpenAI, Google and Microsoft, issued a joint statement backing US National Security Agency guidance to speed the move to post-quantum encryption. It followed Anthropic's announcement of cryptography research results reached with unreleased AI models. Officials said the threat is not immediate.",
+ "first_seen": "2026-12-03T08:49:40Z",
+ "last_updated": "2026-12-03T21:26:00Z",
+ "article_count": 5,
+ "outlet_count": 5,
+ "coverage": {
+  "western": 2,
+  "russia": 1,
+  "uae": 1,
+  "qatar": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "egypt",
+  "iran-allies",
+  "turkey",
+  "israel",
+  "local-private-owner",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 31,
+ "emotion_by_camp": {
+  "western": 30,
+  "russia": 40,
+  "uae": 20,
+  "qatar": 35
+ },
+ "tags": [
+  "Technology",
+  "Cybersecurity",
+  "Artificial Intelligence",
+  "Encryption"
+ ],
+ "tags_ar": [
+  "تكنولوجيا",
+  "الأمن السيبراني",
+  "الذكاء الاصطناعي",
+  "التشفير"
+ ],
+ "articles": [
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/مخاطر-فك-التشفير-هل-اقترب-الذكاء-الاصطناعي-من-اختراق-حصون-الإنترنت؟/a-80136877?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "مخاطر فك التشفير.. هل اقترب الذكاء الاصطناعي من اختراق حصون الإنترنت؟",
+   "title_en": "Decryption risks.. Has AI come close to breaching the internet's fortresses?",
+   "published_at": "2026-12-03T21:26:00Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "اختراق حصون الإنترنت",
+     "text_en": "breaching the internet's fortresses",
+     "why_ar": "صورة عسكرية تضخم الخطر",
+     "why_en": "Military imagery that amplifies the danger"
+    },
+    {
+     "text": "إذابة الإنترنت",
+     "text_en": "melting the internet",
+     "why_ar": "تعبير درامي عن انهيار شامل",
+     "why_en": "Dramatic phrase for total collapse"
+    }
+   ],
+   "framing_ar": "يقدم الخبر كتهديد جدي يتطلب تحركا دون ذعر، مع إبراز شائعات كسر RSA.",
+   "framing_en": "Frames it as a serious threat requiring action without panic, highlighting rumours of RSA being broken."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cw0530ny5zneo?at_medium=RSS&at_campaign=rss",
+   "title": "مجموعة من أكبر شركات التكنولوجيا تدعو المؤسسات لتعزيز أمنها الرقمي لمواجهة تهديدات الذكاء الاصطناعي",
+   "title_en": "A group of the biggest tech firms urges organisations to boost digital security against AI threats",
+   "published_at": "2026-12-03T18:47:13Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على الدعوة الرسمية وطمأنة الحكومة البريطانية بأنه لا خطر وشيك.",
+   "framing_en": "Focuses on the official call and the UK government's reassurance that there is no imminent risk."
+  },
+  {
+   "outlet_id": "rt-arabic",
+   "url": "https://rtarabic.com/technology/1860074-/",
+   "title": "عمالقة التكنولوجيا يحذرون من تهديد خطير يواجه أمن الإنترنت",
+   "title_en": "Tech giants warn of a serious threat facing internet security",
+   "published_at": "2026-12-03T16:28:24Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تهديد خطير يواجه أمن الإنترنت",
+     "text_en": "serious threat facing internet security",
+     "why_ar": "يضخم طبيعة التهديد في العنوان",
+     "why_en": "Amplifies the threat in the headline"
+    },
+    {
+     "text": "غموض يحيط بطبيعة التهديد",
+     "text_en": "mystery surrounds the nature of the threat",
+     "why_ar": "يبرز السرية والغموض",
+     "why_en": "Emphasises secrecy and mystery"
+    }
+   ],
+   "framing_ar": "يبرز خطورة التحذير والغموض حول الاكتشاف، مستندا إلى تصريحات رئيس كلاودفلير.",
+   "framing_en": "Stresses the warning's gravity and secrecy around the discovery, leaning on Cloudflare CEO's posts."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/technology/1908799-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%B9%D8%A7%D8%AC%D9%84-%D8%B9%D9%85%D8%A7%D9%84%D9%82%D8%A9-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B4%D9%81%D9%8A%D8%B1-%D8%AE%D8%B7%D8%B1",
+   "title": "تحذير عاجل من عمالقة التكنولوجيا.. هل بات التشفير في خطر؟",
+   "title_en": "Urgent warning from tech giants.. Is encryption now in danger?",
+   "published_at": "2026-12-03T12:08:43Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تحذير عاجل",
+     "text_en": "urgent warning",
+     "why_ar": "عنوان يوحي بالإلحاح رغم هدوء المتن",
+     "why_en": "Headline implies urgency despite a calm body"
+    }
+   ],
+   "framing_ar": "يقدم الخبر بنبرة تقنية مطمئنة، مؤكدا أن أبحاث أنثروبيك لا تشكل تهديدا عمليا حاليا.",
+   "framing_en": "Technical, reassuring framing stressing that Anthropic's research poses no practical threat now."
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQbGtXOVNGdTk5ZlNRdGFaczFaRzBRazNxeUZKZDU5aTQ2ajNiNWNfclBucXRMaEVoVUhJSno0cHQ4QVU0Rm50ZUY5SWpFREJ5Qlc5R2RERW1Kekh6b25BY19VcDBTcU1QME1jQ0ZjQkJYM2NKY3NKcnUxRVcxSG1xYjNSRnZ1SE01akpwc0FTNER6UkxNRW5VMF9zd0hKMnFoZng0VWVDOHQxX3M4dXR2ak5IMWpteU1ieU1pSUJ4OEoxVTZlXzZKYkJ0LWNrdHF2T2NhTjdiVUYzOHpEMDNCeWNESGRXOTJJUWlPeXAxYV9obmdBUE1IckxpLUhVb29WNEtXX3YxWXlyandXN0VtZTByTzYzWlVyWFNuOGZGLTdDLUNhMXNCYU1oOWdwUU5TQ3pMSlZUZVpGS3QyM1FfNUlwSVF5Qk5GQ3hXZDVRMGh6X2ZaalJLWDVEWDlzdW15YXVjZU5WUjkxWDN5WEtJOHhWaW5FWUlScTA1SVpfa00wSEU4SktWZV9fN1U0a1REVkZOUU53b05IWkJPSlM4WklB0gGnA0FVX3lxTFA4d2ZzRU5saHhsc1luekhoT3RXNFdmUkgxNVRuVmpuTDdscVV6cmFSQ2phUVZTTnN3V2xWdWs5eVI3MWEwVHdZNkJwLWJtRGc0VEFqRzBHcmg2WHdsMGVtdzNlcno1SC02V0pDTEwtSjE0bVQ4LURLVzNpX3BHSkZHTG5nSmFrSzlMbjN4czVlOWcxSThsaktqVE1xTDExazhTRXVGOTBzeUJlSU5ZNlMzSWRSMU5BQUxtUlEyWXBCTXE1TU80M0k4R21uNUNSMnJUUG1iM1hzZzJJWVBidmE1WXJFWXplOHVZUVhuSmgtZmhibWJGbmZ2azRIQ185WHZ4ejJESWg3d05kTFNKamxvMF9zdmxuYk1iNFlZelNQTUF6RWFUTzBlZUxNX2pwQVZFNE5pV1d6ZTRpVFRZdDNYdDdLSHk0cVE2RF9NdWdCdzNjQkYwdHBlQmFVVmpnVEd6Y1g2dmc4bm45djlteFpmYW9iQ0NQM1BGVGx1aF9ZT0FuUmdYVWhSRGZKWUZXOWl3R1ZWbGRCWG4yamg1N1J1TXJMQXpNMA?oc=5",
+   "title": "شركات التكنولوجيا تدق ناقوس الخطر بشأن التشفير",
+   "title_en": "Tech firms sound the alarm over encryption",
+   "published_at": "2026-12-03T08:49:40Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تدق ناقوس الخطر",
+     "text_en": "sound the alarm",
+     "why_ar": "استعارة توحي بخطر داهم",
+     "why_en": "Metaphor suggesting looming danger"
+    }
+   ],
+   "framing_ar": "عنوان فقط يصور الشركات وهي تنبه إلى خطر على التشفير.",
+   "framing_en": "Headline only, casting the firms as raising an alarm about encryption."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "شركات تكنولوجيا كبرى أصدرت تحذيرا أو دعوة مشتركة بشأن أمن التشفير.",
+   "text_en": "Major tech companies issued a joint warning or call about encryption security."
+  },
+  {
+   "text_ar": "الدعوة تأتي بعد تحذير وكالة الأمن القومي الأمريكية من تأجيل تحديث أنظمة التشفير.",
+   "text_en": "The call followed a US National Security Agency warning against delaying encryption upgrades."
+  },
+  {
+   "text_ar": "المطلوب هو الانتقال إلى معايير التشفير ما بعد الكم.",
+   "text_en": "The recommended step is migrating to post-quantum encryption standards."
+  },
+  {
+   "text_ar": "التشفير يحمي البيانات مثل المعاملات المصرفية والرسائل.",
+   "text_en": "Encryption protects data such as banking transactions and messages."
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الذكاء الاصطناعي ربما يكون قادرا على فك أنظمة التشفير الحالية مثل RSA.",
+   "claim_en": "AI may be able to break current encryption systems such as RSA.",
+   "asserted_by": [
+    "russia",
+    "western"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "dw-arabic",
+    "rt-arabic"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "أبحاث أنثروبيك لا تشكل تهديدا عمليا للأنظمة المستخدمة حاليا.",
+   "claim_en": "Anthropic's research poses no practical threat to systems currently in use.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "western"
+   ],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "dw-arabic"
+   ]
+  },
+  {
+   "claim_ar": "طبيعة الاكتشاف الذي دفع التحذير لم يُكشف عنها.",
+   "claim_en": "The nature of the discovery behind the warning has not been disclosed.",
+   "asserted_by": [
+    "russia",
+    "western"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic",
+    "rt-arabic"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الشركات المصدرة للتحذير",
+   "concept_en": "The companies issuing the warning",
+   "terms": [
+    {
+     "term": "عمالقة التكنولوجيا",
+     "term_en": "tech giants",
+     "camps": [
+      "russia",
+      "uae"
+     ],
+     "outlets": [
+      "rt-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "أكبر شركات التكنولوجيا",
+     "term_en": "biggest tech companies",
+     "camps": [
+      "western"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "تحالف من شركات التكنولوجيا الأمريكية",
+     "term_en": "coalition of American tech companies",
+     "camps": [
+      "western"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الخطر على التشفير",
+   "concept_en": "Describing the risk to encryption",
+   "terms": [
+    {
+     "term": "اختراق حصون الإنترنت",
+     "term_en": "breaching the internet's fortresses",
+     "camps": [
+      "western"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    },
+    {
+     "term": "تهديد خطير يواجه أمن الإنترنت",
+     "term_en": "serious threat facing internet security",
+     "camps": [
+      "russia"
+     ],
+     "outlets": [
+      "rt-arabic"
+     ]
+    },
+    {
+     "term": "تدق ناقوس الخطر",
+     "term_en": "sound the alarm",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-araby-tv-al-araby-al-jadeed"
+     ]
+    },
+    {
+     "term": "تهديد مستقبلي",
+     "term_en": "future threat",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "western",
+   "villain_ar": "القراصنة والتقدم السريع للذكاء الاصطناعي",
+   "villain_en": "Hackers and rapid AI advances",
+   "victim_ar": "المستخدمون والمؤسسات وبياناتهم",
+   "victim_en": "Users, organisations and their data",
+   "hero_ar": "وكالات الأمن الإلكتروني والحكومات الغربية وشركات التكنولوجيا",
+   "hero_en": "Cybersecurity agencies, Western governments and tech firms"
+  },
+  {
+   "camp": "russia",
+   "villain_ar": "مهاجمون يسرقون البيانات لفكها لاحقا",
+   "villain_en": "Attackers stealing data to decrypt later",
+   "victim_ar": "أمن الإنترنت ومستخدموه",
+   "victim_en": "Internet security and its users",
+   "hero_ar": "none",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "خصوم يجمعون بيانات مشفرة لفكها مستقبلا",
+   "villain_en": "Adversaries harvesting encrypted data to decrypt later",
+   "victim_ar": "المؤسسات التي تحمي بيانات حساسة",
+   "victim_en": "Organisations holding sensitive data",
+   "hero_ar": "المعهد الأميركي للمعايير والجهات التي تقود الانتقال",
+   "hero_en": "US standards institute and bodies leading the migration"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "none",
+   "villain_en": "none",
+   "victim_ar": "التشفير",
+   "victim_en": "Encryption",
+   "hero_ar": "none",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": []
+}

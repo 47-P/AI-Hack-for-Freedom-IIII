@@ -1,0 +1,440 @@
+{
+ "id": "c287ec26a948",
+ "headline_ar": "الحوثيون يعلنون تنفيذ أربع عمليات في العمق السعودي",
+ "headline_en": "Houthis claim four attacks inside Saudi Arabia",
+ "summary_ar": "أعلن المتحدث العسكري باسم الحوثيين يحيى سريع تنفيذ أربع عمليات استهدفت مطار الملك خالد و\"هدفاً حساساً\" في الرياض ومنشآت نفطية وكهربائية ومعسكرات في جيزان وعسير. وأكد وقوع أضرار وخسائر بشرية. وتزامن ذلك مع تصعيد بين الحوثيين والقوات الحكومية اليمنية المدعومة من التحالف بقيادة السعودية.",
+ "summary_en": "Houthi military spokesman Yahya Saree announced four operations targeting King Khalid Airport, a \"sensitive target\" in Riyadh, oil and power facilities, and military camps in Jazan and Asir. He claimed damage and casualties. The claims came amid escalation between the Houthis and Yemeni government forces backed by the Saudi-led coalition.",
+ "first_seen": "2026-12-03T16:19:32Z",
+ "last_updated": "2026-12-03T19:05:00Z",
+ "article_count": 5,
+ "outlet_count": 5,
+ "coverage": {
+  "western": 1,
+  "qatar": 1,
+  "iran-allies": 2,
+  "russia": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "uae",
+  "egypt",
+  "turkey",
+  "israel",
+  "local-private-owner",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 36,
+ "emotion_by_camp": {
+  "western": 15,
+  "qatar": 30,
+  "iran-allies": 52,
+  "russia": 30
+ },
+ "tags": [
+  "Yemen",
+  "Saudi Arabia",
+  "Houthis",
+  "Cross-border attacks"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "السعودية",
+  "الحوثيون",
+  "هجمات عابرة للحدود"
+ ],
+ "articles": [
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/الحوثيون-يعلنون-استهداف-منشآت-سعودية-منها-هدف-حساس-بالرياض/live-80125650?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "الحوثيون يعلنون استهداف منشآت سعودية منها \"هدف حساس\" بالرياض",
+   "title_en": "Houthis announce targeting Saudi facilities, including a \"sensitive target\" in Riyadh",
+   "published_at": "2026-12-03T19:05:00Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تنقل بيان الحوثيين بصيغة خبرية منسوبة ضمن تغطية إقليمية أوسع.",
+   "framing_en": "Relays the Houthi statement as attributed news within broader regional coverage."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/liveblog/2026/12/4/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d8%b9%d9%84%d9%89-%d8%ac%d8%a8%d9%87%d8%a7%d8%aa-%d8%aa%d8%b9%d8%b2-%d9%88%d9%85%d8%a3%d8%b1%d8%a8?traffic_source=rss",
+   "title": "اليمن مباشر.. تصعيد على جبهات تعز ومأرب والحوثيون يؤكدون استهداف مناطق سعودية",
+   "title_en": "Yemen live.. Escalation on the Taiz and Marib fronts, and the Houthis confirm targeting Saudi areas",
+   "published_at": "2026-12-03T18:01:00Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "المليشيا الحوثية",
+     "text_en": "the Houthi militia",
+     "why_ar": "وصف ينزع الشرعية عن الحوثيين",
+     "why_en": "Delegitimising label for the Houthis"
+    },
+    {
+     "text": "تحالف دعم الشرعية",
+     "text_en": "Coalition to Support Legitimacy",
+     "why_ar": "تسمية تتبنى رواية التحالف",
+     "why_en": "Adopts the coalition's own name"
+    }
+   ],
+   "framing_ar": "تضع الهجمات ضمن حرب استنزاف وتبرز إنجازات القوات الحكومية والتحالف.",
+   "framing_en": "Places the attacks within a war of attrition, foregrounding government and coalition gains."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tNVZjUTlEd1VpM056c1BEYWJJMFBrUjNLaUFxZDYxZkZIMWVJcncyWWxlNjNCMGZ0ZkFSR25wNkVaMHlVamN2bw?oc=5",
+   "title": "القوات المسلحة تعلن تنفيذ 4 عمليات نوعيّة استهدفت مواقع حساسة في العمق السعودي خلفت أضرارًا وخسائر بشرية ومادية",
+   "title_en": "Armed Forces announce 4 qualitative operations targeting sensitive sites in the Saudi depth, causing damage and human and material losses",
+   "published_at": "2026-12-03T16:49:39Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "القوات المسلحة",
+     "text_en": "the Armed Forces",
+     "why_ar": "تقدم الحوثيين كجيش دولة رسمي",
+     "why_en": "Presents the Houthis as an official state army"
+    },
+    {
+     "text": "عمليات نوعيّة",
+     "text_en": "qualitative operations",
+     "why_ar": "صيغة تمجيدية للهجمات",
+     "why_en": "Glorifying description of the attacks"
+    },
+    {
+     "text": "العمق السعودي",
+     "text_en": "the Saudi depth",
+     "why_ar": "لغة عسكرية توحي بالاختراق",
+     "why_en": "Military language implying deep penetration"
+    }
+   ],
+   "framing_ar": "تقدم الهجمات كإنجازات عسكرية ناجحة لقوات يمنية رسمية.",
+   "framing_en": "Presents the attacks as successful military feats by official Yemeni forces."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxOR3ItY1drUWdYS3U4d3gxRUkyQWs1b05tSVc3dkFwa0c3S0hxRlV1cVd6RTJpV3JkTFQ5SEs2NnA2TmY2UmZZSmpuZlpDYzdyMXczWlR1ZTA3eWtTVThCNHdWU2hGODU3OXhxWDJsbGVsbE1XbXF4M3JwclpSaVpuTmlKRkhlQldnNUtwN3NMZW56Vlo1ek9RTVk2VGtzNmh5dXhheVc1VndEY19PLU9HRmRvNVB0SWx5elNLS1Q2QTg0NFpaeTdJeVJfN2Fral90TzJvTUpyelVsR1JRQUVxcUNWQm9mazVXRUJxX1gtR2NWVU9OWURYUXhMUjhIWHF6Q1JkM0FFQ3d0Yl9rdks2N2pCcHdSYjNNTFhrRDlLbklEMGVxd1dpU2tXbF9iejhsV19LUlRWS2pEUE1lRUh2NlZlTExNTTBvcnBGX05GOGNXbE9PcGFTRjdiRGdQSzNvbG9ac1RnYl9TZktfcnhnV2I1eFZtV3dmVFl0ZmdsMndSR3U5enFOMGpMTkFpWkw1VjA5bWFrbnd0M1lCTk91WEhicWprSGFrZl9OQ2p0akVnUGZBSzRnZVhBaFA2R1JxdTB2LWNFM0U4LWVEV0JyOTVHZldhTllmdlV6bkJ3Y0tqdTZxRXZhOG1RRkdIcGlV?oc=5",
+   "title": "استهدفت مواقع حيوية وعسكرية.. القوات اليمنية تنفذ 4 عمليات عسكرية بالعمق السعودي",
+   "title_en": "Targeted vital and military sites.. Yemeni forces carry out 4 military operations in the Saudi depth",
+   "published_at": "2026-12-03T16:40:15Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "القوات اليمنية",
+     "text_en": "the Yemeni forces",
+     "why_ar": "تساوي الحوثيين باليمن كدولة",
+     "why_en": "Equates the Houthis with Yemen as a state"
+    },
+    {
+     "text": "العمق السعودي",
+     "text_en": "the Saudi depth",
+     "why_ar": "لغة عسكرية توحي بالاختراق",
+     "why_en": "Military language implying deep penetration"
+    }
+   ],
+   "framing_ar": "تقدم العمليات كعمل عسكري يمني مشروع ضد أهداف حيوية.",
+   "framing_en": "Presents the operations as legitimate Yemeni military action against vital targets."
+  },
+  {
+   "outlet_id": "rt-arabic",
+   "url": "https://rtarabic.com/middle_east/1860102-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D8%B9%D9%84%D9%86%D9%88%D9%86-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-4-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%85%D9%82-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D8%AC%D9%8A%D8%B2%D8%A7%D9%86-%D9%88%D8%B9%D8%B3%D9%8A%D8%B1/",
+   "title": "الحوثيون يعلنون تنفيذ 4 عمليات عسكرية في العمق السعودي بينها مواقع في الرياض وجيزان وعسير",
+   "title_en": "Houthis announce 4 military operations in the Saudi depth, including sites in Riyadh, Jizan and Asir",
+   "published_at": "2026-12-03T16:19:32Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "العدوان السعودي على اليمن",
+     "text_en": "the Saudi aggression on Yemen",
+     "why_ar": "عبارة حوثية منقولة تحمل إدانة",
+     "why_en": "Quoted Houthi phrase carrying condemnation"
+    },
+    {
+     "text": "العمق السعودي",
+     "text_en": "the Saudi depth",
+     "why_ar": "تتبنى مصطلح البيان الحوثي",
+     "why_en": "Adopts the Houthi statement's term"
+    }
+   ],
+   "framing_ar": "تنقل البيان الحوثي بالتفصيل مع سياق مبادرة السلام وغياب الرد السعودي.",
+   "framing_en": "Relays the Houthi statement in detail, with context on the peace initiative and the lack of a Saudi reply."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "أعلن الحوثيون شن هجمات على أهداف داخل السعودية تشمل الرياض وجيزان وعسير.",
+   "text_en": "The Houthis announced attacks on targets inside Saudi Arabia, including Riyadh, Jazan and Asir."
+  },
+  {
+   "text_ar": "قال المتحدث العسكري باسم الحوثيين إن الهجمات ألحقت أضراراً بالمواقع المستهدفة.",
+   "text_en": "The Houthi military spokesman said the attacks caused damage at the targeted sites."
+  },
+  {
+   "text_ar": "تحدثت معظم التغطيات عن أربع عمليات، ولم تعترض أي منها على هذا العدد.",
+   "text_en": "Most coverage cites four operations; no outlet contests the number."
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "سقوط عدد كبير من القتلى والجرحى في صفوف الضباط والقوات السعودية",
+   "claim_en": "A large number of Saudi officers and troops were killed or wounded",
+   "asserted_by": [
+    "iran-allies",
+    "russia",
+    "western"
+   ],
+   "disputed_by": [
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "dw-arabic",
+    "rt-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الهجمات رد على \"العدوان السعودي\" والحصار المفروض على اليمن",
+   "claim_en": "The attacks are a response to \"Saudi aggression\" and the siege on Yemen",
+   "asserted_by": [
+    "iran-allies",
+    "russia"
+   ],
+   "disputed_by": [
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "al-mayadeen",
+    "rt-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic"
+   ]
+  },
+  {
+   "claim_ar": "التحالف اعترض مسيّرات حوثية ودمّر منصة إطلاق صواريخ",
+   "claim_en": "The coalition intercepted Houthi drones and destroyed a missile launch platform",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ]
+  },
+  {
+   "claim_ar": "مقتل عسكريين سوريين في هجوم حوثي على قاعدة سعودية، مقابل مقتلهم خلال تدريب عسكري",
+   "claim_en": "Syrian servicemen were killed in a Houthi attack on a Saudi base, versus killed during military training",
+   "asserted_by": [
+    "russia"
+   ],
+   "disputed_by": [
+    "western"
+   ],
+   "asserted_by_outlets": [
+    "rt-arabic"
+   ],
+   "disputed_by_outlets": [
+    "dw-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الطرف المنفذ للهجمات",
+   "concept_en": "The attacking party",
+   "terms": [
+    {
+     "term": "الحوثيون",
+     "term_en": "the Houthis",
+     "camps": [
+      "qatar",
+      "russia",
+      "western"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "dw-arabic",
+      "rt-arabic"
+     ]
+    },
+    {
+     "term": "القوات المسلحة",
+     "term_en": "the Armed Forces",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "القوات اليمنية",
+     "term_en": "the Yemeni forces",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "المليشيا الحوثية",
+     "term_en": "the Houthi militia",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الهجمات",
+   "concept_en": "The attacks",
+   "terms": [
+    {
+     "term": "عمليات نوعيّة",
+     "term_en": "qualitative operations",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "عمليات عسكرية",
+     "term_en": "military operations",
+     "camps": [
+      "iran-allies",
+      "russia",
+      "western"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "dw-arabic",
+      "rt-arabic"
+     ]
+    },
+    {
+     "term": "هجمات حوثية",
+     "term_en": "Houthi attacks",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الأراضي السعودية المستهدفة",
+   "concept_en": "Targeted Saudi territory",
+   "terms": [
+    {
+     "term": "العمق السعودي",
+     "term_en": "the Saudi depth",
+     "camps": [
+      "iran-allies",
+      "russia"
+     ],
+     "outlets": [
+      "al-masirah",
+      "al-mayadeen",
+      "rt-arabic"
+     ]
+    },
+    {
+     "term": "مناطق سعودية",
+     "term_en": "Saudi areas",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "منشآت سعودية",
+     "term_en": "Saudi facilities",
+     "camps": [
+      "western"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "western",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "جماعة الحوثي",
+   "villain_en": "The Houthi group",
+   "victim_ar": "المناطق السعودية المستهدفة",
+   "victim_en": "Targeted Saudi areas",
+   "hero_ar": "القوات الحكومية اليمنية والتحالف",
+   "hero_en": "Yemeni government forces and the coalition"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "السعودية",
+   "villain_en": "Saudi Arabia",
+   "victim_ar": "اليمن",
+   "victim_en": "Yemen",
+   "hero_ar": "القوات المسلحة اليمنية",
+   "hero_en": "The Yemeni armed forces"
+  },
+  {
+   "camp": "russia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis, owners of Al-Masirah, carried out the attacks).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون، مالكو قناة المسيرة، هم منفذو الهجمات)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis, owners of Al-Masirah, carried out the attacks).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون، مالكو قناة المسيرة، هم منفذو الهجمات)."
+  }
+ ]
+}

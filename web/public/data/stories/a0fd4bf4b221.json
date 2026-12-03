@@ -1,0 +1,539 @@
+{
+ "id": "a0fd4bf4b221",
+ "headline_ar": "احتجاجات أنصار حزب الله في بيروت لليوم الثالث رفضاً لإحالة قضية ضهر البيدر، وعون وسلام يردّان",
+ "headline_en": "Hezbollah supporters protest in Beirut for a third day over the Dahr al-Baidar referral; Aoun and Salam respond",
+ "summary_ar": "تظاهر أنصار حزب الله في بيروت لأيام متتالية رفضاً لقرار الحكومة إحالة قضية شاحنة متفجرات ضُبطت في ضهر البيدر إلى المجلس العدلي، وأعلن الجيش توقيف أشخاص. انتقد الرئيس عون التحركات، وقال رئيس الحكومة سلام إن قطع الطرق سيُواجَه، فيما وصفت كتلة الحزب قرارات السلطة بالخطيرة ودعت إلى اعتصامات بعد صلاة الجمعة.",
+ "summary_en": "Hezbollah supporters protested in Beirut for several days against the government's decision to refer the case of an explosives truck seized at Dahr al-Baidar to the Judicial Council, and the army announced arrests. President Aoun criticised the street action and PM Salam said road-blocking would be confronted, while Hezbollah's bloc called the authorities' decisions dangerous and called for sit-ins after Friday prayers.",
+ "first_seen": "2026-12-02T18:35:36Z",
+ "last_updated": "2026-12-03T21:22:26Z",
+ "article_count": 11,
+ "outlet_count": 8,
+ "coverage": {
+  "local-private-owner": 2,
+  "turkey": 1,
+  "russia": 1,
+  "iran-allies": 4,
+  "western": 1,
+  "uae": 2
+ },
+ "missing_camps": [
+  "qatar",
+  "saudi-arabia",
+  "egypt",
+  "israel",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar",
+   "saudi-arabia"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets and Saudi-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من السعودية."
+ },
+ "emotion_avg": 32,
+ "emotion_by_camp": {
+  "local-private-owner": 22,
+  "turkey": 10,
+  "russia": 20,
+  "iran-allies": 49,
+  "western": 10,
+  "uae": 35
+ },
+ "tags": [
+  "Lebanon",
+  "Hezbollah",
+  "Protests",
+  "Judiciary"
+ ],
+ "tags_ar": [
+  "لبنان",
+  "حزب الله",
+  "احتجاجات",
+  "القضاء"
+ ],
+ "articles": [
+  {
+   "outlet_id": "lbci",
+   "url": "https://www.lbcgroup.tv/news/news-reports/970933/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "title": "سلام: ستتم مواجهة قطع الطرقات ورمي المفرقعات... ولا أعتقد أن الوزارء المتعاطفين مع حزب الله سيستقلون",
+   "title_en": "Salam: road-blocking and throwing fireworks will be confronted... and I don't think the ministers sympathetic to Hezbollah will resign",
+   "published_at": "2026-12-03T21:22:26Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدّم موقف الحكومة الحازم تجاه الاحتجاجات عبر تصريحات سلام.",
+   "framing_en": "Presents the government's firm stance on the protests through Salam's remarks."
+  },
+  {
+   "outlet_id": "lbci",
+   "url": "https://www.lbcgroup.tv/news/latest-news/970927/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "title": "سلام للحدث: لا أخاف على نفسي فمشروعنا هو إعادة بناء الدولة وأنا أثق بالدولة وهي تحميني والأهم أن الدولة هي الناس وأنا على ثقة بأن أغلبية الناس مع مشروع بناء الدولة ومع هذه الحكومة وأعتبر أنني محصّن بثقتهم ولا أريد أكثر من ذلك",
+   "title_en": "Salam to Al-Hadath: I don't fear for myself; our project is rebuilding the state, I trust the state and it protects me, and I'm confident most people back this government",
+   "published_at": "2026-12-03T18:54:11Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "مشروع بناء الدولة",
+     "text_en": "the state-building project",
+     "why_ar": "يضع الحكومة في موقع بناء الدولة مقابل المحتجين ضمنياً.",
+     "why_en": "Casts the government as state-builders, implicitly against the protesters."
+    }
+   ],
+   "framing_ar": "يبرز ثقة رئيس الحكومة بالدعم الشعبي ومشروع الدولة.",
+   "framing_en": "Highlights the PM's confidence in popular support and the state project."
+  },
+  {
+   "outlet_id": "anadolu-agency-arabic",
+   "url": "https://www.aa.com.tr/ar/%D9%84%D8%A8%D9%86%D8%A7%D9%86/%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%84%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%84%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB/4147286",
+   "title": "بيروت.. احتجاجات لمناصري \"حزب الله\" لليوم الثالث",
+   "title_en": "Beirut... protests by Hezbollah supporters for the third day",
+   "published_at": "2026-12-03T21:08:54Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب يربط الاحتجاجات بالإحالة ويذكر التوقيفات.",
+   "framing_en": "Brief report linking protests to the referral and noting arrests."
+  },
+  {
+   "outlet_id": "rt-arabic",
+   "url": "https://rtarabic.com/middle_east/1860163-%D9%84%D8%A8%D9%86%D8%A7%D9%86%D8%A7%D8%AD%D8%AA%D9%83%D8%A7%D9%83%D8%A7%D8%AA-%D8%A8%D9%8A%D9%86-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%82%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D9%8A-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D8%A8%D8%A8%D9%8A%D8%B1%D9%88%D8%AA/",
+   "title": "لبنان.. احتكاكات بين مناصري حزب الله والأمن قرب السراي الحكومي ببيروت",
+   "title_en": "Lebanon... frictions between Hezbollah supporters and security near the Government Serail in Beirut",
+   "published_at": "2026-12-03T20:17:13Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "احتكاكات",
+     "text_en": "frictions",
+     "why_ar": "تخفيف لوصف المواجهات.",
+     "why_en": "Softens the description of the clashes."
+    }
+   ],
+   "framing_ar": "يسرد المواجهات وخلفية القضية بما فيها قول الحزب إن الشحنة لمقاومة إسرائيل.",
+   "framing_en": "Recounts the clashes and case background, including Hezbollah's claim the cargo was for resisting Israel."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yMXllYS1tamppbHlnZFBIUWxMQlh5RktYZF9SNFJ5c1Y3OWpGV3FWcTVZejRMenJJa1ltZnFtbF9UcnhkN2tZaA?oc=5",
+   "title": "الوفاء للمقاومة: القرارات الخطيرة للسلطة تجعلها فاقدة الأهلية والشعب أكّد حضوره لمنعها من الانزلاق نحو الأسوأ",
+   "title_en": "Loyalty to the Resistance: the authority's dangerous decisions make it unfit, and the people affirmed its presence to stop it sliding toward the worst",
+   "published_at": "2026-12-03T19:27:13Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "القرارات الخطيرة",
+     "text_en": "the dangerous decisions",
+     "why_ar": "وصف تحريضي لقرار حكومي.",
+     "why_en": "Alarmist label for a government decision."
+    },
+    {
+     "text": "فاقدة الأهلية",
+     "text_en": "unfit / lacking legitimacy",
+     "why_ar": "ينزع الشرعية عن الحكومة.",
+     "why_en": "Delegitimises the government."
+    },
+    {
+     "text": "الشعب أكّد حضوره",
+     "text_en": "the people affirmed its presence",
+     "why_ar": "يقدّم أنصار الحزب على أنهم الشعب كله.",
+     "why_en": "Presents party supporters as the whole people."
+    }
+   ],
+   "framing_ar": "يتبنى رواية حزب الله بأن السلطة هي المخطئة والشارع حامٍ للبلد.",
+   "framing_en": "Adopts Hezbollah's view that the authorities are at fault and the street protects the country."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxOYS1VOXdlSVJaRjcwWU9qTkEyaTFYZlN5WmNDSUFiajRLZXNubVZ2YTNoaVpfT04wZ2JOQnVrQVluOEF1cmRaRE5pZTNQcWJxZ1loaG1PelRIdzdHWGxVMHFhbFYzNVdWelowZTk3cEl2MUtXTTd4MTBrQXRyZlhnNGFQeUFESkM1YjJpNmx6cGg1V0F5YVlROEQtMHlnTlBxaGFYekFJVlRuTkpwN3JtZnU4V0U5RXJqQ3daZXZQVDI2Z3MyTUt6ZEY0a2xOcVBlZm5IRFU4eGdqTXFTVjJ6b1AzeTNXR1VWR0VCLTFFc1k3R2Q5QXhXS3RjZEx4ckZpeXFpYjZWWVkyZXFjZmd1Q2RFd1VaUHdoQVUxbEJCWWhzREtEZ1RENHNMTUVzV1NoRzFWclpKbjJNNkVfNkxHa21RTHpkVzZMR0E4aUdKQzE4UkExWTNmYUJfYUhEcjdzNUVHcEVuMVpaRDFYLUk3MV9Hb3llV3lqLWFvR2NPSWQ0bUdvNnR1S3dfYlpYMXdZcl80SXVJaEVBSVR5NDBDelFxRTVILUkwNld1azJPYnAtb0tzZzVuUENWSkc2MFhEa2Y2QXNHSFJBVUFrTEt4QWFLWjZCd0E4Ni1naUpNVHAxWG85WmlTRG9iT2hPWDNCWWRwenZYMXNSdWZKQjRORlNDR3Rna2lYWGhsUkJTN25zbmhsanZz?oc=5",
+   "title": "\"الوفاء للمقاومة\": القرارات الخطيرة للسلطة اللبنانية تجعلها فاقدة للأهلية",
+   "title_en": "\"Loyalty to the Resistance\": the Lebanese authority's dangerous decisions make it unfit",
+   "published_at": "2026-12-03T18:54:09Z",
+   "via": "google_news",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "القرارات الخطيرة",
+     "text_en": "the dangerous decisions",
+     "why_ar": "وصف تحريضي.",
+     "why_en": "Alarmist characterisation."
+    },
+    {
+     "text": "فاقدة للأهلية",
+     "text_en": "unfit",
+     "why_ar": "ينزع الشرعية عن السلطة.",
+     "why_en": "Delegitimises the authorities."
+    }
+   ],
+   "framing_ar": "ينقل موقف كتلة الحزب ضد السلطة دون مقابل.",
+   "framing_en": "Relays the Hezbollah bloc's attack on the authorities without counterpoint."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPQVJPY2RlUlNOOEF6UjZqdV9mdUpJNW1YN2VpVk9Ha2RNdVV6MUhvU21aeFlQenhjRFZPUFRtNG5Cb3FKRWVUTGp4YkpVajVOQmNzS0hfd2tuYnJ1Q2dsQ3NFTlhTTEMySVc4c3g1TGU3YlB0Y0xfSjJhLVpmZDU5Y1ItamZ1STV6SjFxV0M0UzI0LWkzWFNEcHBsRmRJLVV1MGFfMGR3M3EtUkw1Z2V6X1FxNi1YMWZkLXprWXNlSVA1MmN1bktpLWFRb29CZjVhOHNaYUUtR3RtT2R3N1NZNGJObEJ4UEd6bmdaWC1LRUZQZmotc21KSmdDMTl6WE12aGtyajliXzhGUlJCZzZQVnA4TmxRN1lHcGIzeXRNYUFIQVd3RzhrbXppaE1EX0ZKR0U5Q1lmS0tiQVlid3BnVGJzODR6eGFKUzRXcFB0ZlF3MUNvRjV6SVhYSDJ0Z0hORFhFSWxnaF9TNnNnWHphRDF1QS03RXgtWGdRVFEyaGdvN3picjZkek9QeHU4bXVOZmZPQk0xT09XblA3ZWZTd0xDc09uUTZtSHM3WGsxU1R6SzZtQ292Z2xjTVpjTWhqcU9EZ0VFcDFZN0E2YWhuMEpPbHV6WF9CRU15d0t6cVF0RS1MN1prTkhRX213cmVKeTRQM3JCWmJQdFliYnA4VFlidDFJaDYz?oc=5",
+   "title": "حزب الله يدعو للاعتصام في \"جمعة الغضب الشعبي\" أمام جميع المساجد رفضاً لقرارات الحكومة",
+   "title_en": "Hezbollah calls for sit-ins on a \"Friday of popular rage\" in front of all mosques rejecting the government's decisions",
+   "published_at": "2026-12-03T17:15:00Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "جمعة الغضب الشعبي",
+     "text_en": "Friday of popular rage",
+     "why_ar": "شعار تعبوي يقدّم الاحتجاج كغضب شعبي عام.",
+     "why_en": "Mobilising slogan casting the protest as general popular anger."
+    }
+   ],
+   "framing_ar": "يعرض دعوة الحزب للتعبئة بلغته.",
+   "framing_en": "Presents the party's mobilisation call in its own terms."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261203-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%88%D8%B9%D9%88%D9%86-%D9%8A%D9%86%D8%AA%D9%82%D8%AF-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA",
+   "title": "لبنان: احتجاجات لأنصار حزب الله في بيروت وعون ينتقد التحركات في الشارع",
+   "title_en": "Lebanon: Hezbollah supporters protest in Beirut and Aoun criticises street action",
+   "published_at": "2026-12-03T17:38:24Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تغطية متوازنة تعرض الاحتجاجات وانتقاد عون ودعوة الحزب.",
+   "framing_en": "Balanced report of the protests, Aoun's criticism and Hezbollah's call."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1908857-%D8%B9%D9%88%D9%86-%D9%8A%D9%86%D8%AA%D9%82%D8%AF-%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%A7%D9%84%D8%AD%D8%B2%D8%A8-%D9%8A%D8%AC%D8%AF%D8%AF-%D8%AF%D8%B9%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC",
+   "title": "عون ينتقد تحركات حزب الله.. والحزب يجدد دعوات الاحتجاج",
+   "title_en": "Aoun criticises Hezbollah's moves... and the party renews protest calls",
+   "published_at": "2026-12-03T16:20:27Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "حزب الله يصعد",
+     "text_en": "Hezbollah escalates",
+     "why_ar": "عنوان فرعي يصف الحزب بالتصعيد.",
+     "why_en": "Subheading casting the party as escalating."
+    },
+    {
+     "text": "خطة انقلابية متكاملة",
+     "text_en": "a complete coup plan",
+     "why_ar": "اقتباس من الحزب يصف القرار بالانقلاب.",
+     "why_en": "Quoted Hezbollah label calling the decision a coup."
+    }
+   ],
+   "framing_ar": "يقدّم موقف عون والدعم الأوروبي للدولة مقابل تصعيد الحزب.",
+   "framing_en": "Sets Aoun and EU support for the state against Hezbollah's escalation."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1908766-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D9%88%D9%82%D9%8A%D9%81%D8%A7%D8%AA-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+   "title": "احتجاجات \"حزب الله\".. توقيفات وإصابة عسكري في بيروت",
+   "title_en": "\"Hezbollah\" protests... arrests and a soldier injured in Beirut",
+   "published_at": "2026-12-03T10:18:52Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "أعمال شغب",
+     "text_en": "riots",
+     "why_ar": "يصف الاحتجاجات بالشغب.",
+     "why_en": "Labels the protests as riots."
+    },
+    {
+     "text": "الزجاجات الحارقة",
+     "text_en": "incendiary bottles",
+     "why_ar": "يبرز عنف المحتجين.",
+     "why_en": "Emphasises protester violence."
+    }
+   ],
+   "framing_ar": "يركّز على عنف المحتجين وإصابة عسكري وإجراءات الجيش.",
+   "framing_en": "Focuses on protester violence, an injured soldier and army measures."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxOOWxYSWVHa0dyR25tMWQ2QTBSOXpPWHRpWlFIRGFCS3dFVENIZml0WVRNRmNQQS0teWlicWtnbHI2ckx5QVhtWWlfV29CTTFlSE5uNFNmUV9Ndl8xTjItUmxmcEpzUXR2SUQ0aTBadFFvbFFXTjNIcE9GaFo1MXVrT3V3NzZSWTREN3BCenRXSnp0cTkxZ3A3cWJuWjczSE55WjQ4aGdrQnBYdnlqWnpEeU55VHVQc3RxWTZJckU1MnB4R1pzUWdHNmwxZVQ5ZjZBMlpKLXlrMUItUWJjdVpfVmZxT1ZaMFRUNXZ2UXVSdFJzWktFVUJNOWZiVE1SWG1TT2RhOGlzSFI1T0Vyd3A2VWJfY3BmNkJhWE15UDZhN2Z1LTFvVHlUdzBXZ19XdTJZVk9nRGpOMzZEX1ZlUkVDNkZDdi1BWDhHTzRqMnEzdDRTSEQwTHVJTFFFSEsyQXZKUXB3N0xzcUtGNzlTNm56TXl4TUU3TlVxZEdjUFVFV0dHMFNnTEhWbzdfcGRPRlU5RmkydjJ1eEJpWWZ1WHVTdEpEeDN3Q0V2M1dVS2JNeGVnOHNOWWItMXJwbkpQY3l5Qk8wUk0zckpTNG1BNTNYNUQ0cDdjY3lhclJ1LXVsNThJMzRyMk5nY3FudTRFV084X0gyMFQ1RkpDQQ?oc=5",
+   "title": "لبنان: احتجاجات وقطع طرقات في بيروت رفضاً لإحالة ملف ضهر البيدر إلى المجلس العدلي",
+   "title_en": "Lebanon: protests and road closures in Beirut rejecting the referral of the Dahr al-Baidar file to the Judicial Council",
+   "published_at": "2026-12-02T18:35:36Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدّم الاحتجاجات بوصفها رفضاً للقرار بلغة وصفية.",
+   "framing_en": "Presents the protests as rejection of the decision in descriptive language."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "أنصار حزب الله احتجوا في بيروت على قرار الحكومة إحالة قضية ضهر البيدر إلى المجلس العدلي.",
+   "text_en": "Hezbollah supporters protested in Beirut against the government's referral of the Dahr al-Baidar case to the Judicial Council."
+  },
+  {
+   "text_ar": "الاحتجاجات استمرت عدة أيام متتالية.",
+   "text_en": "The protests continued for several consecutive days."
+  },
+  {
+   "text_ar": "حزب الله دعا مناصريه إلى اعتصامات جديدة بعد صلاة الجمعة.",
+   "text_en": "Hezbollah called on supporters to hold new sit-ins after Friday prayers."
+  },
+  {
+   "text_ar": "حزب الله أقرّ بأن الشاحنة المضبوطة تعود إليه، ولم تعترض أي وسيلة على ذلك.",
+   "text_en": "Hezbollah acknowledged that the seized truck was its own, and no outlet contests this."
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "المحتجون رشقوا الجيش والقوى الأمنية بالحجارة والمفرقعات وقطعوا الطرق.",
+   "claim_en": "Protesters pelted the army and security forces with stones and fireworks and blocked roads.",
+   "asserted_by": [],
+   "disputed_by": [],
+   "asserted_by_outlets": [],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "قرارات الحكومة خطيرة وانقلابية وتجعل السلطة فاقدة للأهلية.",
+   "claim_en": "The government's decisions are dangerous, amount to a coup and make the authorities unfit.",
+   "asserted_by": [],
+   "disputed_by": [],
+   "asserted_by_outlets": [],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "عدد الموقوفين في بيروت سبعة أشخاص.",
+   "claim_en": "Seven people were arrested in Beirut.",
+   "asserted_by": [],
+   "disputed_by": [],
+   "asserted_by_outlets": [],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "قرار الإحالة",
+   "concept_en": "The referral decision",
+   "terms": [
+    {
+     "term": "إحالة",
+     "term_en": "referral",
+     "camps": [
+      "iran-allies",
+      "russia",
+      "turkey",
+      "uae",
+      "western"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "anadolu-agency-arabic",
+      "france-24-arabic",
+      "rt-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "القرارات الخطيرة",
+     "term_en": "the dangerous decisions",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "خطة انقلابية متكاملة",
+     "term_en": "a complete coup plan",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "تحركات المحتجين",
+   "concept_en": "The protesters' actions",
+   "terms": [
+    {
+     "term": "أعمال شغب",
+     "term_en": "riots",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "احتكاكات",
+     "term_en": "frictions",
+     "camps": [
+      "russia"
+     ],
+     "outlets": [
+      "rt-arabic"
+     ]
+    },
+    {
+     "term": "احتجاجات",
+     "term_en": "protests",
+     "camps": [
+      "iran-allies",
+      "turkey",
+      "western"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "anadolu-agency-arabic",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "الشعب أكّد حضوره",
+     "term_en": "the people affirmed its presence",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "جمعة الغضب الشعبي",
+     "term_en": "Friday of popular rage",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الجهة الحاكمة",
+   "concept_en": "The governing authority",
+   "terms": [
+    {
+     "term": "الحكومة",
+     "term_en": "the government",
+     "camps": [
+      "local-private-owner",
+      "russia",
+      "turkey",
+      "uae",
+      "western"
+     ],
+     "outlets": [
+      "anadolu-agency-arabic",
+      "france-24-arabic",
+      "lbci",
+      "rt-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "السلطة",
+     "term_en": "the authority/regime",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "local-private-owner",
+   "villain_ar": "قاطعو الطرق ورماة المفرقعات",
+   "villain_en": "Road-blockers and firework throwers",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "الدولة وحكومة سلام",
+   "hero_en": "The state and Salam's government"
+  },
+  {
+   "camp": "turkey",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "russia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "السلطة اللبنانية",
+   "villain_en": "The Lebanese authorities",
+   "victim_ar": "الشعب والمقاومة",
+   "victim_en": "The people and the resistance",
+   "hero_ar": "الشعب المحتج وكتلة الوفاء للمقاومة",
+   "hero_en": "The protesting people and the Loyalty to the Resistance bloc"
+  },
+  {
+   "camp": "western",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "محتجو حزب الله المشاغبون",
+   "villain_en": "Rioting Hezbollah protesters",
+   "victim_ar": "العسكريون والقوى الأمنية",
+   "victim_en": "Soldiers and security forces",
+   "hero_ar": "الجيش والرئيس عون والدولة",
+   "hero_en": "The army, President Aoun and the state"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, an ally of this camp, is the protesting party and owner of the truck).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف هذا المعسكر، هو الطرف المحتج وصاحب الشاحنة)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, an ally of this camp, is the protesting party and owner of the truck).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف هذا المعسكر، هو الطرف المحتج وصاحب الشاحنة)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, an ally of this camp, is the protesting party and owner of the truck).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف هذا المعسكر، هو الطرف المحتج وصاحب الشاحنة)."
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "id": "80971a9baeb7",
+ "headline_ar": "غارات جوية على صنعاء ومحافظات يمنية توقع قتلى وجرحى",
+ "headline_en": "Airstrikes on Sanaa and other Yemeni provinces kill and wound people",
+ "summary_ar": "أفادت التغطية بأن غارات جوية استهدفت صنعاء وضواحيها ومناطق يمنية أخرى، وأسفرت عن قتلى وجرحى وأضرار في المنازل. تنسب منافذ محور إيران الغارات إلى السعودية، بينما تنقل RT الحصيلة عن صحة الحوثيين دون تسمية الجهة المنفذة.",
+ "summary_en": "Coverage reports that airstrikes hit Sanaa, its outskirts and other Yemeni areas, killing and wounding people and damaging homes. Iran-aligned outlets attribute the strikes to Saudi Arabia, while RT relays the toll from the Houthi health ministry without naming the attacker.",
+ "first_seen": "2026-12-01T23:14:04Z",
+ "last_updated": "2026-12-03T21:37:33Z",
+ "article_count": 5,
+ "outlet_count": 4,
+ "coverage": {
+  "russia": 1,
+  "iran-allies": 4
+ },
+ "missing_camps": [
+  "qatar",
+  "saudi-arabia",
+  "uae",
+  "egypt",
+  "turkey",
+  "western",
+  "israel",
+  "local-private-owner",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "iran-allies",
+   "russia"
+  ],
+  "note_en": "Covered almost only by outlets aligned with Iran and its allies and Russian state outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الرسمية الروسية."
+ },
+ "emotion_avg": 44,
+ "emotion_by_camp": {
+  "russia": 15,
+  "iran-allies": 51
+ },
+ "tags": [
+  "Yemen",
+  "Sanaa",
+  "Airstrikes",
+  "Saudi Arabia"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "صنعاء",
+  "غارات جوية",
+  "السعودية"
+ ],
+ "articles": [
+  {
+   "outlet_id": "rt-arabic",
+   "url": "https://rtarabic.com/videoclub/1860096-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%AA%D8%A8%D8%AB-%D8%A2%D8%AB%D8%A7%D8%B1-%D9%87%D8%AC%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D8%A3%D8%AF%D9%89-%D8%A5%D9%84%D9%89-%D9%85%D8%B5%D8%B1%D8%B9-%D8%B4%D8%AE%D8%B5%D9%8A%D9%86/",
+   "title": "اليمن.. قناة \"المسيرة\" تبث آثار هجوم على صنعاء أدى إلى مصرع شخصين",
+   "title_en": "Yemen.. Al-Masirah channel airs aftermath of attack on Sanaa that killed two",
+   "published_at": "2026-12-03T21:37:33Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير إخباري ينقل الحصيلة عن صحة الحوثيين دون تسمية المهاجم ويربطه بهجمات حوثية على السعودية.",
+   "framing_en": "Wire-style report relaying the Houthi health toll without naming the attacker, linking it to Houthi strikes on Saudi Arabia."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjY2p2NUFYVl92bHNjeGlVZkJ1THIzaWNJamRPU29OTUl4YmZjWnI4M19mc0Y2eHNQU3kxN2syOVVodXNoRVcyUQ?oc=5",
+   "title": "عائلة الريمي تواجه فاجعة القصف السعودي.. شهداء وجرحى وأضرار واسعة على منطقة حزيز بصنعاء",
+   "title_en": "Al-Rimi family faces the tragedy of Saudi bombardment.. martyrs, wounded and wide damage in Hiziz area of Sanaa",
+   "published_at": "2026-12-03T10:03:31Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "فاجعة القصف السعودي",
+     "text_en": "the tragedy of Saudi bombardment",
+     "why_ar": "لغة مأساوية تحمّل السعودية المسؤولية مباشرة.",
+     "why_en": "Tragic language directly blaming Saudi Arabia."
+    },
+    {
+     "text": "شهداء",
+     "text_en": "martyrs",
+     "why_ar": "وصف ديني تمجيدي للقتلى.",
+     "why_en": "Religious, honorific term for the dead."
+    }
+   ],
+   "framing_ar": "تؤطر الحدث كمأساة إنسانية لعائلة بعينها سببها القصف السعودي.",
+   "framing_en": "Frames the event as a family's human tragedy caused by Saudi bombing."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Nei1tVkQ2VWpzeTd2azA0RzhsTURqYnBzR1dpcGdxbFNYbnVUck9GR1FwS3ZqV0xsS2N1T0UzSjFhMl9fbWx5Zg?oc=5",
+   "title": "العدو السعودي يستهدف العاصمة صنعاء والمحافظات بـ66 غارة وصاروخاً خلال الساعات الـ24 الماضية",
+   "title_en": "The Saudi enemy targets the capital Sanaa and the provinces with 66 strikes and missiles in the past 24 hours",
+   "published_at": "2026-12-01T23:14:04Z",
+   "via": "google_news",
+   "emotion": 70,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "العدو السعودي",
+     "text_en": "the Saudi enemy",
+     "why_ar": "يصف السعودية بالعدو صراحة.",
+     "why_en": "Explicitly labels Saudi Arabia as the enemy."
+    }
+   ],
+   "framing_ar": "تؤطر الغارات كعدوان سعودي واسع وممنهج على اليمن.",
+   "framing_en": "Frames the strikes as a broad, systematic Saudi aggression on Yemen."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1hQNWRJU2Zsb2lGSk4yNmtnOUw0M1pxNTJWRGh4MmtjMURTV1h5bEN1emxRN2pvMFB2N3FjU1BxaDY1UmhXZEN2bXVRd0hUb2s5VnJtRFp4NEwxdjY4T1hZVFllLXNwQzYxenlJMGNPLW5Ra0s4WlAwNk5iY2ZNZVdFckRJVmEtRDVHQ0pRUE1JYmdkUGcwSXA5OTJMMnBvUVVCSEViNkc?oc=5",
+   "title": "Saudi strikes kill at least three in Yemen, hit rescuers near Sanaa",
+   "title_en": "Saudi strikes kill at least three in Yemen, hit rescuers near Sanaa",
+   "published_at": "2026-12-03T09:40:20Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [],
+   "framing_ar": "تنسب الغارات للسعودية وتبرز استهداف المسعفين.",
+   "framing_en": "Attributes the strikes to Saudi Arabia and highlights rescuers being hit."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNT2ZqclVfcXlTM2Z6MXd4UjM2M2l3NlBIZEdTV2dpWTBRbzc3Rk5SY2cwZ3puT1VQNE8xT1g2Q3ZFY1ZSWm5WeGtXSUkxZnlHdnpqMEdkZzlVeGlPRmVOX3lQS2ZHWk5LX09nc0lBRlduYUhyVGxwcW00SXQ2MU1kaWJTX1dURDNjak9RcEhobHBJRjA4VEZQczV6VmVvSldpZGR3YlZNT2tfcndXeGFHdlE2N2VBTko0Z1BGcjJXR3lhWG1YRVI3Qm1ZYms1eGU1MTJUU29qMy1ZeFBFSUhpQ3l5STlUN09ueGIyVHQ1Qm9ObXQzOXZWRUJsTFVLbEp5QjRlUjFQM3lGQmNwbDh6YXVDOGxWVDRaeU5SOWRwa0t6eFpvallXOWtzb0hQOHdRRmdfUk1ZeDQtRkVVc0FKaW9TSGJERHVZbmRxbE1tcEloVXMxVE9UVDBBM0ZsSWFKSXVzWWVmSUY3Tk9GOWhzdzIwSzdzb2lnVHVaU1VZemtydUhFaHZqMGxqRndIY2J3Zm93?oc=5",
+   "title": "غارات جوية مكثفة تستهدف صنعاء وصعدة وتخلف ضحايا",
+   "title_en": "Intense airstrikes target Sanaa and Saada and leave victims",
+   "published_at": "2026-12-02T11:16:45Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "غارات جوية مكثفة",
+     "text_en": "intense airstrikes",
+     "why_ar": "يركز على شدة القصف.",
+     "why_en": "Emphasises the intensity of the bombing."
+    }
+   ],
+   "framing_ar": "تركز على كثافة الغارات وضحاياها دون تسمية المنفذ.",
+   "framing_en": "Focuses on the intensity of the strikes and their victims without naming the attacker."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "غارات جوية استهدفت صنعاء ومحيطها.",
+   "text_en": "Airstrikes targeted Sanaa and its surroundings."
+  },
+  {
+   "text_ar": "الغارات أوقعت قتلى وجرحى.",
+   "text_en": "The strikes caused deaths and injuries."
+  },
+  {
+   "text_ar": "طالت الأضرار منازل ومناطق سكنية.",
+   "text_en": "Homes and residential areas were damaged."
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "السعودية هي من نفذت الغارات.",
+   "claim_en": "Saudi Arabia carried out the strikes.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "russia"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "al-alam",
+    "rt-arabic"
+   ]
+  },
+  {
+   "claim_ar": "قُتل شخصان وأصيب ثلاثة في صنعاء.",
+   "claim_en": "Two were killed and three injured in Sanaa.",
+   "asserted_by": [
+    "russia"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "rt-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-mayadeen"
+   ]
+  },
+  {
+   "claim_ar": "الغارات أصابت مسعفين قرب صنعاء.",
+   "claim_en": "The strikes hit rescuers near Sanaa.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "شُنت 66 غارة وصاروخاً خلال 24 ساعة.",
+   "claim_en": "66 strikes and missiles were launched in 24 hours.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-masirah"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "تزامنت الغارات مع هجمات حوثية على السعودية قتلت ضباطاً سوريين.",
+   "claim_en": "The strikes coincided with Houthi attacks on Saudi Arabia that killed Syrian officers.",
+   "asserted_by": [
+    "russia"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "rt-arabic"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "القتلى",
+   "concept_en": "The dead",
+   "terms": [
+    {
+     "term": "مصرع / مقتل",
+     "term_en": "death / killing",
+     "camps": [
+      "russia"
+     ],
+     "outlets": [
+      "rt-arabic"
+     ]
+    },
+    {
+     "term": "شهداء",
+     "term_en": "martyrs",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "ضحايا",
+     "term_en": "victims",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "kill",
+     "term_en": "kill",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الجهة المنفذة للغارات",
+   "concept_en": "The party carrying out the strikes",
+   "terms": [
+    {
+     "term": "العدو السعودي",
+     "term_en": "the Saudi enemy",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "القصف السعودي",
+     "term_en": "the Saudi bombardment",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "Saudi strikes",
+     "term_en": "Saudi strikes",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "غارات جوية",
+     "term_en": "airstrikes (unattributed)",
+     "camps": [
+      "iran-allies",
+      "russia"
+     ],
+     "outlets": [
+      "al-alam",
+      "rt-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "russia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "سكان صنعاء والحديدة",
+   "victim_en": "Residents of Sanaa and Hodeidah",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "السعودية",
+   "villain_en": "Saudi Arabia",
+   "victim_ar": "المدنيون اليمنيون وعائلة الريمي والمسعفون",
+   "victim_en": "Yemeni civilians, the al-Rimi family and rescuers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthi movement controls targeted Sanaa and owns Al-Masirah).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (جماعة الحوثي تسيطر على صنعاء المستهدفة وتملك قناة المسيرة)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthi movement controls targeted Sanaa and owns Al-Masirah).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (جماعة الحوثي تسيطر على صنعاء المستهدفة وتملك قناة المسيرة)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthi movement controls targeted Sanaa and owns Al-Masirah).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (جماعة الحوثي تسيطر على صنعاء المستهدفة وتملك قناة المسيرة)."
+  }
+ ]
+}
