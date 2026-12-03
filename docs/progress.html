@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build progress</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm status board, factual
+   IDEA: a departures board for one build
+   PICTURE: one large progress bar with the percentage
+   COLOUR and TYPE: white / ink / deep teal; Inter Tight + Inter
+   LAYOUT: title, bar, then ruled list of stages */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mut:light-dark(#5b6470,#93a1a8);--rule:light-dark(#e3e6ea,#22303a);--teal:light-dark(#0b5d63,#4fb3ba);--trk:light-dark(#eef1f3,#17232a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px);max-width:980px;margin:0 auto}
+h1{font:500 clamp(28px,5vw,44px)/1.05 "Inter Tight",Inter,sans-serif;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--mut);margin:0 0 28px}
+.big{display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.pct{font:300 clamp(56px,12vw,112px)/1 "Inter Tight",Inter,sans-serif;color:var(--teal)}
+.bar{height:22px;border-radius:11px;background:var(--trk);overflow:hidden}
+.fill{height:100%;background:var(--teal);border-radius:11px;transition:width .8s ease}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+.meta{display:flex;flex-wrap:wrap;gap:6px 24px;color:var(--mut);font-size:14px;margin:12px 0 36px}
+ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--rule)}
+.dot{width:16px;height:16px;border-radius:50%;border:2px solid var(--rule);margin-top:4px}
+.done .dot{background:var(--teal);border-color:var(--teal)}
+.now .dot{border-color:var(--teal);box-shadow:inset 0 0 0 4px var(--bg),inset 0 0 0 8px var(--teal)}
+.name{font-weight:600}.note{color:var(--mut);font-size:14px}
+.w{color:var(--mut);font-size:14px;white-space:nowrap}
+.todo .name{color:var(--mut);font-weight:400}
+</style>
+</head>
+<body>
+<main class="band">
+  <h1>Middle East media comparison app: build progress</h1>
+  <p class="sub">20 outlets, from data to a deployable web app. Updated by Claude at each milestone.</p>
+  <div class="big"><span class="pct" id="pct"></span></div>
+  <div class="bar" role="progressbar" aria-label="Overall progress" id="bar"><div class="fill" id="fill"></div></div>
+  <div class="meta"><span id="upd"></span><span>Started 15:26 CST</span><span>Deadline 19:15 CST</span></div>
+  <ol id="list"></ol>
+</main>
+<script>
+{
+const P = {
+  updated: "15:45 CST",
+  steps: [
+    ["Read 20-outlet sheet and set the data format", "done", 5, "Contract shared with the UI session"],
+    ["UI design in Claude Design, then frontend build", "now", 20, "Running in a separate session"],
+    ["Article collector for the 20 outlets", "now", 15, "Finding feeds for each outlet"],
+    ["Story grouping and Claude analysis", "todo", 20, "Blindspots, emotion, word choice, blame map"],
+    ["Generate real story data", "todo", 10, ""],
+    ["Connect UI to data, Arabic and English", "todo", 15, ""],
+    ["Scheduled refresh and deploy setup", "todo", 8, "GitHub Actions + Vercel"],
+    ["End-to-end test and final push", "todo", 7, ""]
+  ]
+};
+const tot = P.steps.reduce((a, s) => a + s[2], 0);
+const got = P.steps.reduce((a, s) => a + (s[1] === "done" ? s[2] : s[1] === "now" ? s[2] * 0.4 : 0), 0);
+const pct = Math.round(got / tot * 100);
+const esc = t => String(t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("pct").textContent = pct + "%";
+document.getElementById("fill").style.width = pct + "%";
+const bar = document.getElementById("bar");
+bar.setAttribute("aria-valuenow", pct); bar.setAttribute("aria-valuemin", 0); bar.setAttribute("aria-valuemax", 100);
+document.getElementById("upd").textContent = "Last update " + P.updated;
+const lab = {done: "Done", now: "In progress", todo: "Next"};
+document.getElementById("list").innerHTML = P.steps.map(s =>
+  `<li class="${s[1]}"><span class="dot"></span><div><div class="name">${esc(s[0])}</div>${s[3] ? `<div class="note">${esc(s[3])}</div>` : ""}</div><span class="w">${lab[s[1]]}</span></li>`
+).join("");
+}
+</script>
+</body>
+</html>
