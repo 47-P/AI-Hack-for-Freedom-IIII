@@ -1,4 +1,6 @@
-# AI Hack for Freedom IIII: Middle East media comparison
+# Behind the News (خلف الخبر)
+
+Live site: https://47-p.github.io/AI-Hack-for-Freedom-IIII/
 
 A news app for Arabic-language readers. It groups the day's coverage of each story and shows how
 outlets backed by different states and groups reported it: who covered it and who ignored it
@@ -20,14 +22,14 @@ web/ (static React app)    <-  reads /data/outlets.json, /data/stories.json, /da
 ```
 
 There is no server or database. The site is static; a GitHub Action refreshes the data every
-6 hours and commits it, which redeploys the site.
+6 hours and commits it, and the Pages workflow then redeploys the site.
 
 ## Deploy
 
-1. **Vercel** (recommended): import this GitHub repository at vercel.com/new. Leave the root
-   directory as the repository root; `vercel.json` already sets the build
-   (`cd web && npm ci && npm run build`) and output (`web/dist`). Netlify works too
-   (`netlify.toml`).
+1. **GitHub Pages** (current): `.github/workflows/pages.yml` builds `web/` and publishes it on
+   every push to `main` and after every news refresh. Pages must be set to
+   Settings -> Pages -> Source: GitHub Actions. Vercel (`vercel.json`) and Netlify
+   (`netlify.toml`) also work if you move hosts.
 2. **Automatic news refresh**: in GitHub, open Settings -> Secrets and variables -> Actions and add
    a secret named `ANTHROPIC_API_KEY`. The `Refresh news data` workflow then runs every 6 hours
    (or run it by hand from the Actions tab). Optional: set a repository variable `NEWS_MODEL` to

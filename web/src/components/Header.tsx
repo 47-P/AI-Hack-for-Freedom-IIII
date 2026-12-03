@@ -18,7 +18,7 @@ export function Header({ route }: { route: Route }) {
     <header className="site-header">
       <div className="wrap header-inner">
         <a href={href.home} className="brand">
-          <span className="brand-name">{lang === 'ar' ? 'زوايا' : 'Zawaya'}</span>
+          <span className="brand-name">{lang === 'ar' ? 'خلف الخبر' : 'Behind the News'}</span>
           <span className="brand-tag">{t('tagline')}</span>
         </a>
         <button

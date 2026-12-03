@@ -5,7 +5,7 @@ import { CampDot } from '../components/ui'
 const TEXT = {
   ar: {
     title: 'كيف نعمل',
-    lead: 'زوايا لا تخبرك بما تصدّقه. تضع أمامك كيف روت كل جهة القصة نفسها، ومن يملك كل منفذ، لتقرأ خارج فقاعتك وتحكم بنفسك.',
+    lead: '«خلف الخبر» لا يخبرك بما تصدّقه. يضع أمامك كيف روت كل جهة القصة نفسها، ومن يملك كل منفذ، لتقرأ خارج فقاعتك وتحكم بنفسك.',
     labelsH: 'التصنيفات تصف الملكية، لا الحقيقة',
     labels: 'لكل منفذ تصنيفان: المعسكر (من يتبع خطّه: دولة، أو حزب، أو مالك خاص، أو مستقل) ونوع السيطرة (مملوكة للدولة، ممولة من الدولة، هيئة بث عامة، حزب أو فصيل، رجل أعمال، مستقلة، أو غير معلنة). لا نعطي أي منفذ «درجة ثقة». كل تصنيف مرفق بمصادره في صفحة المنفذ.',
     campsH: 'المعسكرات وألوانها',
@@ -20,12 +20,12 @@ const TEXT = {
     ],
     limitsH: 'حدود هذه الأداة',
     limits: 'التحليل الآلي قد يخطئ، فاقرأ المقالات الأصلية قبل الحكم. النبرة العاطفية تقيس اللغة لا الصدق. غياب منفذ عن قصة قد يعني أن موقعه لم يكن متاحاً لنا، لا أنه تجاهلها. نعرض العناوين والروابط فقط، والمقالات الكاملة على مواقعها الأصلية.',
-    fundH: 'من يموّل زوايا',
-    fund: 'بُنيت زوايا خلال هاكاثون «AI Hack for Freedom». [يكتب الفريق هنا من يموّل المشروع.] لا يجمع الموقع بيانات القرّاء ولا يتتبع ما تقرأ، ويُحفظ اختيار اللغة على جهازك فقط.',
+    fundH: 'من يموّل «خلف الخبر»',
+    fund: 'لا يموّل «خلف الخبر» أحد حتى الآن. بُني خلال هاكاثون «AI Hack for Freedom»، ولا يتلقى أموالاً من أي حكومة أو حزب أو شركة. إن تغيّر ذلك فسنذكر الممولين هنا. لا يجمع الموقع بيانات القرّاء ولا يتتبع ما تقرأ، ويُحفظ اختيار اللغة على جهازك فقط.',
   },
   en: {
     title: 'How we work',
-    lead: 'Zawaya does not tell you what to believe. It puts side by side how each side told the same story, and who owns each outlet, so you can read outside your bubble and judge for yourself.',
+    lead: 'Behind the News does not tell you what to believe. It puts side by side how each side told the same story, and who owns each outlet, so you can read outside your bubble and judge for yourself.',
     labelsH: 'Labels describe ownership, not truth',
     labels: 'Every outlet has two labels: its camp (whose line it follows: a state, a party, a private owner, or independent) and its control type (state-owned, state-funded, public broadcaster, party or faction, businessman-owned, independent, or undisclosed). We give no outlet a “trust score”. Every label links to its sources on the outlet’s page.',
     campsH: 'Camps and their colours',
@@ -40,8 +40,8 @@ const TEXT = {
     ],
     limitsH: 'Limits of this tool',
     limits: 'Automated analysis can be wrong, so read the original articles before you judge. The emotion score measures language, not truth. An outlet missing from a story may mean we could not reach its site, not that it ignored the story. We show headlines and links only; full articles stay on their own sites.',
-    fundH: 'Who funds Zawaya',
-    fund: 'Zawaya was built at the AI Hack for Freedom hackathon. [Team: state here who funds the project.] The site collects no reader data and does not track what you read; your language choice is stored only on your device.',
+    fundH: 'Who funds Behind the News',
+    fund: 'Behind the News has no funders yet. It was built at the AI Hack for Freedom hackathon and takes no money from any government, party or company. If that changes, the funders will be listed here. The site collects no reader data and does not track what you read; your language choice is stored only on your device.',
   },
 }
 
