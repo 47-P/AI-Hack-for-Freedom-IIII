@@ -240,6 +240,16 @@ SUMMARY_KEYS = ["id", "headline_ar", "headline_en", "summary_ar", "summary_en", 
                 "blindspot", "emotion_avg", "emotion_by_camp", "tags", "tags_ar", "image"]
 
 
+BRIEFINGS = config.WEB_DATA.parent / "videos" / "briefings.json"
+
+
+def pinned_story_ids() -> list[str]:
+    """Story ids that have a briefing video (web/public/videos/briefings.json)."""
+    if not BRIEFINGS.exists():
+        return []
+    return [b["story_id"] for b in json.loads(BRIEFINGS.read_text(encoding="utf-8")).get("briefings", [])]
+
+
 def write_outputs(stories, outlets, report):
     now = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     used_camps = {o["camp_id"] for o in outlets.values()}
@@ -261,6 +271,13 @@ def write_outputs(stories, outlets, report):
         } for o in outlets.values()],
     }
     (out_dir / "outlets.json").write_text(json.dumps(outlets_json, ensure_ascii=False, indent=1), encoding="utf-8")
+    # Stories with a briefing video are kept as they were when the video was made,
+    # even after newer coverage moves on, until the video is taken out of briefings.json.
+    fresh = {s["id"] for s in stories}
+    for sid in pinned_story_ids():
+        path = out_dir / "stories" / f"{sid}.json"
+        if sid not in fresh and path.exists():
+            stories.append(json.loads(path.read_text(encoding="utf-8")))
     stories.sort(key=lambda s: (s["outlet_count"], s["last_updated"]), reverse=True)
     index = {"generated_at": now, "window_hours": config.WINDOW_HOURS,
              "stories": [{k: s[k] for k in SUMMARY_KEYS} for s in stories]}
