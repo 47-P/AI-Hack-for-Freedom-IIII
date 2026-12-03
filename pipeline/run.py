@@ -151,6 +151,7 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
             emo_by_camp[camp_of(a["outlet_id"])].append(emotion)
         articles_out.append({
             "outlet_id": a["outlet_id"], "url": a["url"], "title": a["title"],
+            "title_en": x.title_en if x else "",
             "published_at": a["published_at"], "via": a["via"],
             "emotion": emotion if emotion is not None else 0,
             "emotion_label": x.emotion_label if x else "calm",
@@ -198,7 +199,7 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
         } for d in res.disputed_claims],
         "word_choices": [{
             "concept_ar": w.concept_ar, "concept_en": w.concept_en,
-            "terms": [{"term": t.term, "camps": camps_of(t.outlets), "outlets": clean_outlets(t.outlets)}
+            "terms": [{"term": t.term, "term_en": t.term_en, "camps": camps_of(t.outlets), "outlets": clean_outlets(t.outlets)}
                       for t in w.terms if clean_outlets(t.outlets)],
         } for w in res.word_choices],
         "blame_map": [b.model_dump() for b in res.blame_map if b.camp in coverage],

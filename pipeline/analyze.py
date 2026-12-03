@@ -29,12 +29,14 @@ class Clusters(BaseModel):
 
 class LoadedPhrase(BaseModel):
     text: str = Field(description="The exact phrase as it appears in the article (Arabic)")
+    text_en: str = Field(default="", description="The phrase translated into English")
     why_ar: str
     why_en: str
 
 
 class ArticleAnalysis(BaseModel):
     number: int = Field(description="The article's number from the input")
+    title_en: str = Field(default="", description="The article's headline translated into English, keeping its tone")
     emotion: int = Field(description="Emotional intensity 0-100: 0 flat wire copy, 50 charged, 100 inflammatory")
     emotion_label: Literal["calm", "charged", "inflammatory"]
     loaded_phrases: list[LoadedPhrase] = Field(description="Up to 3 emotionally loaded or slanted phrases; empty if none")
@@ -56,6 +58,7 @@ class DisputedClaim(BaseModel):
 
 class Term(BaseModel):
     term: str = Field(description="The word or phrase as used (Arabic)")
+    term_en: str = Field(default="", description="A literal English translation that keeps the loaded sense")
     outlets: list[str] = Field(description="Outlet ids that use it")
 
 
@@ -166,6 +169,7 @@ Your readers live in the Middle East and want to see past their own media bubble
 - The blame map gives, per camp, who its outlets cast as villain, victim and hero. Write "none" when an outlet assigns no such role.
 - Emotion scores rate the language, not the event: a calm report of a tragedy is calm.
 - "Involved parties" are camps whose own state or group is an actor in the events (e.g. a Saudi-owned outlet reporting a strike on Saudi Arabia).
+- Translate every article headline, loaded phrase and term into English faithfully, keeping its tone and loaded words (e.g. "martyr", not "killed").
 Write Arabic fields in Modern Standard Arabic and English fields in plain English. Keep each field short."""
 
 
@@ -181,14 +185,14 @@ def analyse_story(group: StoryGroup, arts: list[dict], outlets: dict) -> StoryAn
     prompt = (f"Story: {group.headline_en} / {group.headline_ar}\n"
               f"Camp ids you may use: {camp_ids}\n\n" + "\n\n".join(parts)
               + "\n\nAnalyse this coverage. Return one entry in `articles` for every article number.")
-    key = _key({"story": sorted(a["id"] for a in arts), "bodies": [bool(a.get("body")) for a in arts]})
-    return _cached(ANALYSIS_DIR, key, StoryAnalysis,
+    return _cached(ANALYSIS_DIR, analysis_key(arts), StoryAnalysis,
                    lambda: _ask(ANALYSIS_SYSTEM, prompt, StoryAnalysis, "high"))
 
 
 def analysis_key(arts: list[dict]) -> str:
     """Cache key analyse_story uses; exposed so cached results can be produced elsewhere."""
-    return _key({"story": sorted(a["id"] for a in arts), "bodies": [bool(a.get("body")) for a in arts]})
+    # v2: analyses also translate headlines, phrases and terms into English.
+    return _key({"v": 2, "story": sorted(a["id"] for a in arts), "bodies": [bool(a.get("body")) for a in arts]})
 
 
 def cluster_key(articles: list[dict]) -> str:
