@@ -1,30 +1,46 @@
-import { Header } from './components/Header'
+import { useEffect } from 'react'
+import { BottomNav, Header } from './components/Header'
 import { Status } from './components/ui'
 import { loadOutlets, useLoad } from './data'
 import { I18nProvider, useI18n } from './i18n'
 import { MetaProvider } from './meta'
-import { useRoute } from './router'
-import { Home } from './pages/Home'
+import { href, useRoute } from './router'
+import { prefs } from './store'
+import { Briefing } from './pages/Briefing'
+import { Explore, TopicPage } from './pages/Explore'
+import { Following, HistoryPage, SavedPage } from './pages/Following'
+import { Welcome } from './pages/Welcome'
 import { Story } from './pages/Story'
 import { OutletPage, Outlets } from './pages/Outlets'
-import { Blindspots } from './pages/Blindspots'
 import { About } from './pages/About'
 
 function Shell() {
   const route = useRoute()
   const { t } = useI18n()
   const outlets = useLoad(loadOutlets, 'outlets')
+
+  // First visit to the front page goes through the short welcome; deep links open directly.
+  useEffect(() => {
+    if (!prefs.get().onboarded && route.page === 'briefing' && route.tab === 'latest') location.replace(href.welcome)
+  }, [route])
+
+  const welcome = route.page === 'welcome'
   let page
   if (outlets.status !== 'ready') page = <Status kind={outlets.status} />
   else
     page = (
       <MetaProvider file={outlets.data}>
-        {route.page === 'home' && <Home />}
+        {route.page === 'briefing' && <Briefing tab={route.tab} />}
+        {route.page === 'explore' && <Explore />}
+        {route.page === 'topic' && <TopicPage key={route.tag} tag={route.tag} />}
+        {route.page === 'following' && <Following />}
+        {route.page === 'saved' && <SavedPage />}
+        {route.page === 'history' && <HistoryPage />}
         {route.page === 'story' && <Story key={route.id} id={route.id} />}
         {route.page === 'outlets' && <Outlets />}
         {route.page === 'outlet' && <OutletPage key={route.id} id={route.id} />}
-        {route.page === 'blindspots' && <Blindspots />}
         {route.page === 'about' && <About />}
+        {welcome && <Welcome />}
         {route.page === 'notfound' && <Status kind="notfound" />}
       </MetaProvider>
     )
@@ -33,10 +49,11 @@ function Shell() {
       <a href="#main" className="skip" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>
         {t('skip')}
       </a>
-      <Header route={route} />
-      <main id="main" tabIndex={-1} className="wrap main">
+      {!welcome && <Header route={route} />}
+      <main id="main" tabIndex={-1} className={`main${route.page === 'story' ? ' wide' : ''}${welcome ? ' bare' : ''}`}>
         {page}
       </main>
+      {!welcome && <BottomNav route={route} />}
     </>
   )
 }

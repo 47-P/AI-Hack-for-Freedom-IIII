@@ -1,19 +1,23 @@
+import { useEffect } from 'react'
 import { loadStory, useLoad } from '../data'
 import { timeAgo, useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
 import { href } from '../router'
 import { campColor, emotionColor } from '../camps'
+import { prefs } from '../store'
 import type { Article, StoryDetail } from '../types'
 import {
-  BlindspotBadge,
+  BlindIcon,
   CampChip,
   CampDot,
   CoverageBar,
   CoverageLegend,
   EmotionChip,
   Loaded,
+  SaveButton,
   Section,
   Status,
+  storyTags,
 } from '../components/ui'
 
 type Rec = Record<string, unknown>
@@ -39,24 +43,28 @@ function StoryView({ s }: { s: StoryDetail }) {
   }
   const grouped = [...groups.entries()].sort((a, b) => b[1].length - a[1].length)
   const emotions = Object.entries(s.emotion_by_camp).sort((a, b) => b[1] - a[1])
+  useEffect(() => prefs.visit(s.id), [s.id])
 
   return (
     <div className="stack gap24">
-      <a href={href.home} className="small back">
-        <span aria-hidden="true">{lang === 'ar' ? '→' : '←'}</span> {t('allStories')}
-      </a>
-
       <section className="stack gap12 narrow">
-        <div className="row wrap gap6 small muted">
-          {(lang === 'ar' && s.tags_ar?.length ? s.tags_ar : s.tags).map((tag) => (
-            <span key={tag} className="tag">{tag}</span>
+        <div className="row wrap gap6">
+          {storyTags(s, lang).map((tag) => (
+            <a key={tag.key} href={href.topic(tag.key)} className="tag">#{tag.label}</a>
           ))}
-          <span>
-            {tn('articles', s.article_count)} · {tn('outletsN', s.outlet_count)} · {t('updated')} {timeAgo(s.last_updated, lang)}
-          </span>
-          <BlindspotBadge story={s} />
         </div>
         <h1 className="h1">{pick(s as unknown as Rec, 'headline')}</h1>
+        <div className="row wrap gap8 center small muted">
+          <span>{tn('sourcesP', s.outlet_count)} · {tn('articles', s.article_count)} · {t('updated')} {timeAgo(s.last_updated, lang)}</span>
+          <span className="push" />
+          <SaveButton id={s.id} />
+        </div>
+        {s.blindspot && (
+          <p className="blind-banner">
+            <BlindIcon size={14} />
+            <span>{pick(s.blindspot as unknown as Rec, 'note')}</span>
+          </p>
+        )}
         <p className="lead">{pick(s as unknown as Rec, 'summary')}</p>
       </section>
 
@@ -129,7 +137,10 @@ function StoryView({ s }: { s: StoryDetail }) {
                               {pick(w as unknown as Rec, 'concept')}
                             </td>
                           )}
-                          <td className="term" lang="ar" dir="rtl">«{term.term}»</td>
+                          <td className="term">
+                            <span lang="ar" dir="rtl">«{term.term}»</span>
+                            {lang === 'en' && term.term_en && <span className="small muted term-en">{term.term_en}</span>}
+                          </td>
                           <td>
                             <div className="row wrap gap6">
                               {term.camps.map((cid) => <CampChip key={cid} id={cid} />)}
@@ -182,7 +193,7 @@ function StoryView({ s }: { s: StoryDetail }) {
               tone="warn"
               title={
                 <span className="row gap8 center">
-                  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A5A12" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M12 3l9 16H3z" />
                     <path d="M12 10v4" />
                     <path d="M12 17h.01" />
@@ -247,6 +258,7 @@ function ArticleRow({ a }: { a: Article }) {
   const meta = useMeta()
   const o = meta.outlet(a.outlet_id)
   const framing = pick(a as unknown as Rec, 'framing')
+  const showEn = lang === 'en' && !!a.title_en
   return (
     <article className="inner stack gap8">
       <div className="row wrap gap8 center small muted">
@@ -256,9 +268,10 @@ function ArticleRow({ a }: { a: Article }) {
         {a.via === 'google_news' && <span title={t('viaGoogleTitle')}>{t('viaGoogle')}</span>}
         <span className="push"><EmotionChip value={a.emotion} /></span>
       </div>
-      <a href={a.url} className="article-title" target="_blank" rel="noopener noreferrer" lang="ar" dir="rtl" title={t('readOriginal')}>
-        {a.title}
+      <a href={a.url} onClick={() => o && prefs.readCamp(o.camp)} className="article-title" target="_blank" rel="noopener noreferrer" title={t('readOriginal')} {...(showEn ? { lang: 'en', dir: 'ltr' } : { lang: 'ar', dir: 'rtl' })}>
+        {showEn ? a.title_en : a.title}
       </a>
+      {showEn && <p className="small muted" lang="ar" dir="rtl">{a.title}</p>}
       {(framing || a.loaded_phrases.length > 0) && (
         <p className="framing">
           {framing && (
@@ -270,7 +283,7 @@ function ArticleRow({ a }: { a: Article }) {
             <span className="phrases">
               <span className="muted">{t('loadedPhrases')}:</span>{' '}
               {a.loaded_phrases.map((p, i) => (
-                <Loaded key={i} text={p.text} why={pick(p as unknown as Rec, 'why')} />
+                <Loaded key={i} text={lang === 'en' && p.text_en ? p.text_en : p.text} original={lang === 'en' && p.text_en ? p.text : undefined} why={pick(p as unknown as Rec, 'why')} />
               ))}
             </span>
           )}

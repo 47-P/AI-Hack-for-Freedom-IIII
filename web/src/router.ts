@@ -1,43 +1,63 @@
 import { useEffect, useState } from 'react'
 
-// Hash routing works on any static host without rewrites:
-// #/  #/story/<id>  #/outlets  #/outlet/<id>  #/blindspots  #/about
+// Hash routing works on any static host without rewrites.
+export type Tab = 'latest' | 'blindspots' | 'foryou'
 export type Route =
-  | { page: 'home' }
+  | { page: 'briefing'; tab: Tab }
+  | { page: 'explore' }
+  | { page: 'topic'; tag: string }
+  | { page: 'following' }
+  | { page: 'saved' }
+  | { page: 'history' }
   | { page: 'story'; id: string }
   | { page: 'outlets' }
   | { page: 'outlet'; id: string }
-  | { page: 'blindspots' }
   | { page: 'about' }
+  | { page: 'welcome' }
   | { page: 'notfound' }
 
 export function parse(hash: string): Route {
   const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent)
   const [a, b] = parts
-  if (!a) return { page: 'home' }
+  if (!a) return { page: 'briefing', tab: 'latest' }
+  if (a === 'blindspots') return { page: 'briefing', tab: 'blindspots' }
+  if (a === 'for-you') return { page: 'briefing', tab: 'foryou' }
+  if (a === 'explore') return { page: 'explore' }
+  if (a === 'topic' && b) return { page: 'topic', tag: b }
+  if (a === 'following') return b === 'saved' ? { page: 'saved' } : b === 'history' ? { page: 'history' } : { page: 'following' }
   if (a === 'story' && b) return { page: 'story', id: b }
   if (a === 'outlets') return { page: 'outlets' }
   if (a === 'outlet' && b) return { page: 'outlet', id: b }
-  if (a === 'blindspots') return { page: 'blindspots' }
   if (a === 'about') return { page: 'about' }
+  if (a === 'welcome') return { page: 'welcome' }
   return { page: 'notfound' }
 }
 
 export const href = {
   home: '#/',
+  latest: '#/',
+  blindspots: '#/blindspots',
+  foryou: '#/for-you',
+  explore: '#/explore',
+  topic: (tag: string) => `#/topic/${encodeURIComponent(tag)}`,
+  following: '#/following',
+  saved: '#/following/saved',
+  history: '#/following/history',
   story: (id: string) => `#/story/${encodeURIComponent(id)}`,
   outlets: '#/outlets',
   outlet: (id: string) => `#/outlet/${encodeURIComponent(id)}`,
-  blindspots: '#/blindspots',
   about: '#/about',
+  welcome: '#/welcome',
 }
 
 export function useRoute(): Route {
   const [route, setRoute] = useState(() => parse(location.hash))
   useEffect(() => {
     const on = () => {
-      setRoute(parse(location.hash))
-      window.scrollTo(0, 0)
+      const next = parse(location.hash)
+      setRoute(next)
+      // Switching briefing tabs keeps the scroll position; anything else starts at the top.
+      if (next.page !== 'briefing') window.scrollTo(0, 0)
     }
     window.addEventListener('hashchange', on)
     return () => window.removeEventListener('hashchange', on)

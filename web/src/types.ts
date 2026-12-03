@@ -74,6 +74,8 @@ export type EmotionLabel = 'calm' | 'charged' | 'inflammatory'
 
 export interface LoadedPhrase {
   text: string
+  /** English translation of the phrase, when the pipeline provides it. */
+  text_en?: string
   why_ar: string
   why_en: string
 }
@@ -82,6 +84,8 @@ export interface Article {
   outlet_id: string
   url: string
   title: string
+  /** English translation of the headline, when the pipeline provides it. */
+  title_en?: string
   published_at: string
   emotion: number
   emotion_label: EmotionLabel
@@ -109,7 +113,7 @@ export interface DisputedClaim {
 export interface WordChoice {
   concept_ar: string
   concept_en: string
-  terms: { term: string; camps: string[]; outlets: string[] }[]
+  terms: { term: string; term_en?: string; camps: string[]; outlets: string[] }[]
 }
 
 export interface BlameRow {

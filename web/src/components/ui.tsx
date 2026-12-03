@@ -1,16 +1,25 @@
 import { useState, type ReactNode } from 'react'
 import { campColor, emotionBand, emotionColor } from '../camps'
-import { timeAgo, useI18n } from '../i18n'
+import { timeAgo, useI18n, type Lang } from '../i18n'
 import { useNames } from '../meta'
 import { href } from '../router'
+import { prefs, usePrefs } from '../store'
 import type { StorySummary } from '../types'
+
+type Rec = Record<string, unknown>
+
+/** The story's tags in the reader's language, paired with the English tag (the stable key). */
+export function storyTags(s: StorySummary, lang: Lang): { key: string; label: string }[] {
+  const ar = s.tags_ar || []
+  return s.tags.map((key, i) => ({ key, label: lang === 'ar' && ar[i] ? ar[i] : key }))
+}
 
 export function CampDot({ id, size = 10, faded = false }: { id: string; size?: number; faded?: boolean }) {
   return (
     <span
       className="dot"
       aria-hidden="true"
-      style={{ background: campColor(id), width: size, height: size, opacity: faded ? 0.5 : 1 }}
+      style={{ background: campColor(id), width: size, height: size, opacity: faded ? 0.45 : 1 }}
     />
   )
 }
@@ -33,15 +42,15 @@ export function coverageEntries(coverage: Record<string, number>): [string, numb
     .sort((a, b) => b[1] - a[1])
 }
 
-export function CoverageBar({ coverage, height = 10 }: { coverage: Record<string, number>; height?: number }) {
+export function CoverageBar({ coverage, height = 8 }: { coverage: Record<string, number>; height?: number }) {
   const { t } = useI18n()
   const names = useNames()
   const entries = coverageEntries(coverage)
   const label = `${t('coverageLabel')}: ${entries.map(([c, n]) => `${names.camp(c)} ${n}`).join('، ')}`
   return (
-    <div className="covbar" role="img" aria-label={label} style={{ height, borderRadius: height / 2 }}>
+    <div className="covbar" role="img" aria-label={label} style={{ height }}>
       {entries.map(([c, n]) => (
-        <span key={c} title={`${names.camp(c)}: ${n}`} style={{ flex: n, background: campColor(c) }} />
+        <span key={c} title={`${names.camp(c)}: ${n}`} style={{ flex: n, background: campColor(c), borderRadius: height / 2 }} />
       ))}
     </div>
   )
@@ -80,7 +89,7 @@ export function EmotionDots({ value }: { value: number }) {
           <span key={i} style={{ background: i <= lit ? color : undefined }} />
         ))}
       </span>
-      {t('emotion')}: {t(band)}
+      {t(band)}
     </span>
   )
 }
@@ -95,50 +104,75 @@ export function EmotionChip({ value }: { value: number }) {
   )
 }
 
-export function BlindspotBadge({ story }: { story: StorySummary }) {
-  const { t, pick } = useI18n()
-  if (!story.blindspot) return null
-  const note = pick(story.blindspot as unknown as Record<string, unknown>, 'note')
+/** Two overlapping circles, one hollow: the blindspot mark. */
+export function BlindIcon({ size = 16 }: { size?: number }) {
   return (
-    <span className="blind-badge">
-      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-        <path d="M3 3l18 18" />
-        <path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a12 12 0 0 1-3.2 4.2M6.6 6.6C4.4 8 2.8 10.2 2 12c1 2.5 5 7 10 7 1.6 0 3-.4 4.3-1" />
-      </svg>
-      {t('blindspot')}{note ? `: ${note}` : ''}
+    <svg aria-hidden="true" width={size * 1.6} height={size} viewBox="0 0 26 16" className="blind-icon">
+      <circle cx="8" cy="8" r="6.5" fill="currentColor" />
+      <circle cx="18" cy="8" r="6" fill="none" stroke="currentColor" strokeWidth="2" />
+    </svg>
+  )
+}
+
+/** Short label for a story's blindspot, built from its camps (the pipeline's longer note shows on the story page). */
+export function useBlindLabel() {
+  const { t } = useI18n()
+  const names = useNames()
+  return (s: StorySummary) => {
+    if (!s.blindspot) return ''
+    const camps = s.blindspot.camps.map(names.camp).join('، ')
+    return s.blindspot.kind === 'only' ? t('onlyCoveredBy', { c: camps }) : t('notCoveredBy', { c: camps })
+  }
+}
+
+export function BlindspotBadge({ story }: { story: StorySummary }) {
+  const label = useBlindLabel()
+  if (!story.blindspot) return null
+  return (
+    <span className="card-label">
+      <BlindIcon size={12} />
+      {label(story)}
     </span>
   )
 }
 
-export function StoryCard({ story }: { story: StorySummary }) {
-  const { t, tn, pick, lang } = useI18n()
-  const names = useNames()
-  const camps = Object.values(story.coverage).filter((n) => n > 0).length
+export function SaveButton({ id }: { id: string }) {
+  const { t } = useI18n()
+  const p = usePrefs()
+  const on = p.saved.includes(id)
+  return (
+    <button
+      type="button"
+      className={`icon-ghost${on ? ' on' : ''}`}
+      aria-pressed={on}
+      aria-label={on ? t('unsave') : t('save')}
+      title={on ? t('unsave') : t('save')}
+      onClick={() => prefs.toggleSaved(id)}
+    >
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill={on ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2" strokeLinejoin="round">
+        <path d="M6 3h12v18l-6-4-6 4z" />
+      </svg>
+    </button>
+  )
+}
+
+export function StoryCard({ story, label }: { story: StorySummary; label?: ReactNode }) {
+  const { tn, pick, lang } = useI18n()
   return (
     <article className="card story-card">
-      <div className="row wrap gap6">
-        {(lang === 'ar' && story.tags_ar?.length ? story.tags_ar : story.tags).slice(0, 3).map((tag) => (
-          <span key={tag} className="tag">{tag}</span>
-        ))}
-        <BlindspotBadge story={story} />
-      </div>
-      <h2 className="story-title">
-        <a href={href.story(story.id)}>{pick(story as unknown as Record<string, unknown>, 'headline')}</a>
-      </h2>
-      <div className="stack gap8">
-        <CoverageBar coverage={story.coverage} />
-        <div className="row between small muted wrap gap6">
-          <span>
-            {tn('articles', story.article_count)} · {tn('outletsN', story.outlet_count)} · {tn('campsN', camps)}
-          </span>
-          <span>
-            {t('missing')}: {story.missing_camps.length ? story.missing_camps.map(names.camp).join('، ') : t('none')}
-          </span>
-        </div>
-      </div>
-      <div className="row between small muted card-foot">
-        <EmotionDots value={story.emotion_avg} />
+      {label ?? <BlindspotBadge story={story} />}
+      <h3 className="story-title">
+        <a href={href.story(story.id)} className="stretched">{pick(story as unknown as Rec, 'headline')}</a>
+      </h3>
+      <CoverageBar coverage={story.coverage} />
+      <div className="card-meta">
         <span>{timeAgo(story.last_updated, lang)}</span>
+        <span aria-hidden="true">•</span>
+        <span>{tn('sourcesP', story.outlet_count)}</span>
+        <span aria-hidden="true">•</span>
+        <EmotionDots value={story.emotion_avg} />
+        <span className="push" />
+        <SaveButton id={story.id} />
       </div>
     </article>
   )
@@ -154,6 +188,15 @@ export function Section({ id, title, sub, tone, children }: { id: string; title:
   )
 }
 
+export function PageTitle({ children, sub }: { children: ReactNode; sub?: ReactNode }) {
+  return (
+    <header className="page-title">
+      <h1 className="display">{children}</h1>
+      {sub && <p className="lead muted">{sub}</p>}
+    </header>
+  )
+}
+
 export function Status({ kind }: { kind: 'loading' | 'error' | 'notfound' }) {
   const { t } = useI18n()
   return (
@@ -163,15 +206,37 @@ export function Status({ kind }: { kind: 'loading' | 'error' | 'notfound' }) {
   )
 }
 
+export function Empty({ children }: { children: ReactNode }) {
+  return <p className="empty">{children}</p>
+}
+
 /** A phrase that explains itself on hover and on tap (for touch screens). */
-export function Loaded({ text, why }: { text: string; why: string }) {
+export function Loaded({ text, why, original }: { text: string; why: string; original?: string }) {
   const [open, setOpen] = useState(false)
   return (
     <span className="loaded-wrap">
       <button type="button" className="loaded" title={why} aria-expanded={open} onClick={() => setOpen(!open)}>
         <bdi>{text}</bdi>
       </button>
-      {open && why && <span className="loaded-why">{why}</span>}
+      {open && (why || original) && (
+        <span className="loaded-why">
+          {original && <bdi lang="ar" dir="rtl" className="strong">«{original}» </bdi>}
+          {why}
+        </span>
+      )}
     </span>
+  )
+}
+
+/** Segmented control used for filters. */
+export function Segmented<T extends string>({ value, options, onChange, label }: { value: T; options: { id: T; label: ReactNode }[]; onChange: (v: T) => void; label: string }) {
+  return (
+    <div className="segmented" role="group" aria-label={label}>
+      {options.map((o) => (
+        <button key={o.id} type="button" aria-pressed={value === o.id} className={value === o.id ? 'on' : ''} onClick={() => onChange(o.id)}>
+          {o.label}
+        </button>
+      ))}
+    </div>
   )
 }

@@ -1,24 +1,24 @@
-// Camp colours are categorical only: no red/green, no flag colours, and each
+// Tuned for the dark theme. Camp colours are categorical only: no red/green, no flag colours, and each
 // differs in lightness as well as hue. Matched loosely by id so the pipeline
 // can use its own slugs ("saudi-arabia", "saudi", "Saudi Arabia" all work).
 
 const PALETTE: [RegExp, string][] = [
-  [/qatar/, '#8E4B7A'],
-  [/saudi/, '#B98A2E'],
-  [/uae|emirat/, '#5E7F94'],
-  [/egypt/, '#A35F38'],
-  [/iran/, '#4B56A3'],
-  [/turk/, '#2B8A8A'],
-  [/russia/, '#7B6A5C'],
-  [/china/, '#B5657A'],
-  [/west/, '#2F4B7C'],
-  [/israel/, '#4F9BD1'],
-  [/gov/, '#5C6F4E'],
-  [/party|faction/, '#9C5B8F'],
-  [/private|business/, '#8F8F36'],
-  [/indep/, '#6A6E73'],
+  [/qatar/, '#C07AAA'],
+  [/saudi/, '#D9AE4E'],
+  [/uae|emirat/, '#86AFC4'],
+  [/egypt/, '#D0835A'],
+  [/iran/, '#7C88DB'],
+  [/turk/, '#3FB5B0'],
+  [/russia/, '#AC9683'],
+  [/china/, '#DC8EA3'],
+  [/west/, '#5E8BD6'],
+  [/israel/, '#8CCBF0'],
+  [/gov/, '#93AD7C'],
+  [/party|faction/, '#BE84B2'],
+  [/private|business/, '#BDBD52'],
+  [/indep/, '#A3A9B0'],
 ]
-const EXTRA = ['#3E7C6B', '#A0784F', '#6B5FA8', '#7F8C3A', '#4E6E8E']
+const EXTRA = ['#5FB38F', '#C99A6B', '#9A8CDB', '#A3B35A', '#6E9AC2']
 
 export function campColor(id: string): string {
   const k = id.toLowerCase()
@@ -30,9 +30,9 @@ export function campColor(id: string): string {
 
 /** Emotion scale (0-100): its own neutral-to-amber ramp, never the camp colours. */
 export function emotionColor(v: number): string {
-  if (v >= 70) return '#B8622B'
-  if (v >= 40) return '#D9A441'
-  return '#AEB5BC'
+  if (v >= 70) return '#E8794A'
+  if (v >= 40) return '#E3B04B'
+  return '#7D858E'
 }
 
 export function emotionBand(v: number): 'calm' | 'charged' | 'inflammatory' {
