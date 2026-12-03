@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react'
+import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { campColor } from '../camps'
 import { loadStories, useLoad } from '../data'
 import { timeAgo, useI18n } from '../i18n'
@@ -9,7 +9,7 @@ import { byCoverage, byLatest, topicLabel, topicsOf } from '../topics'
 import type { StorySummary } from '../types'
 import { BlindIcon, CampDot, CoverageBar, Empty, Status, StoryCard, coverageEntries, storyTags, useBlindLabel } from '../components/ui'
 import { StoryArt, coverageGradient } from '../components/art'
-import { CampVolume, CoverageMatrix, EmotionScatter, StatsRibbon } from '../components/charts'
+import { CampVolume, CoverageMatrix, EmotionScatter } from '../components/charts'
 import { FollowButton } from './Explore'
 
 type Rec = Record<string, unknown>
@@ -69,7 +69,6 @@ function FrontPage({ stories, hours }: { stories: StorySummary[]; hours: number 
           <h2 className="hero-h">{t('heroTitle')}</h2>
           <p className="lead muted">{t('heroSub')}</p>
         </div>
-        <StatsRibbon stories={stories} />
       </section>
 
       <div className="top-row">
@@ -179,20 +178,53 @@ function Recap({ stories }: { stories: StorySummary[] }) {
   )
 }
 
+/** Text width in px for the bar's label font, so each segment shows as much as fits. */
+let measureCtx: CanvasRenderingContext2D | null = null
+function textWidth(text: string) {
+  measureCtx ??= document.createElement('canvas').getContext('2d')
+  if (!measureCtx) return text.length * 7
+  measureCtx.font = `700 12px ${getComputedStyle(document.body).fontFamily}`
+  return measureCtx.measureText(text).width
+}
+
 function LabeledBar({ coverage }: { coverage: Record<string, number> }) {
   const names = useNames()
+  const ref = useRef<HTMLDivElement>(null)
+  const [width, setWidth] = useState(0)
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const ro = new ResizeObserver(([e]) => setWidth(e.contentRect.width))
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [])
   const entries = coverageEntries(coverage)
   const total = entries.reduce((n, [, v]) => n + v, 0) || 1
+  const free = Math.max(0, width - 3 * (entries.length - 1))
+  const segs = entries.map(([c, n]) => {
+    const p = Math.round((n / total) * 100)
+    const room = (free * n) / total - 14
+    const full = `${names.camp(c)} ${p}%`
+    const text = !width ? '' : textWidth(full) <= room ? full : textWidth(names.camp(c)) <= room ? names.camp(c) : ''
+    return { c, n, p, text }
+  })
+  const hidden = width ? segs.filter((x) => !x.text) : []
   return (
-    <div className="lbar" aria-hidden="true">
-      {entries.map(([c, n]) => {
-        const p = Math.round((n / total) * 100)
-        return (
-          <span key={c} style={{ flex: n, background: campColor(c) }}>
-            {p >= 22 ? `${names.camp(c)} ${p}%` : p >= 9 ? `${p}%` : ''}
+    <div className="lbar-wrap" aria-hidden="true">
+      <div className="lbar" ref={ref}>
+        {segs.map((x) => (
+          <span key={x.c} style={{ flex: x.n, background: campColor(x.c) }} title={`${names.camp(x.c)} ${x.p}%`}>
+            {x.text}
           </span>
-        )
-      })}
+        ))}
+      </div>
+      {hidden.length > 0 && (
+        <div className="lbar-key">
+          {hidden.map((x) => (
+            <span key={x.c}><i style={{ background: campColor(x.c) }} />{names.camp(x.c)} {x.p}%</span>
+          ))}
+        </div>
+      )}
     </div>
   )
 }

@@ -55,7 +55,7 @@ function Shell() {
         <div className="content">
           {!welcome && <Header route={route} />}
           <main id="main" tabIndex={-1} className={`main${route.page === 'story' ? ' wide' : ''}${front ? ' front-main' : ''}${welcome ? ' bare' : ''}`}>
-            {page}
+            <div className="page-enter" key={JSON.stringify(route)}>{page}</div>
           </main>
         </div>
       </div>
