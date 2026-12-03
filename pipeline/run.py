@@ -37,17 +37,23 @@ def log(*a):
 
 def load_outlets() -> dict:
     master = json.loads(config.MASTER_JSON.read_text(encoding="utf-8"))["outlets"]
+    arabic = json.loads((config.ROOT / "data" / "outlets_ar.json").read_text(encoding="utf-8"))
     by_id = {o["id"]: o for o in master}
     out = {}
     for cfg in config.OUTLETS:
         m = by_id[cfg["id"]]
+        ar = arabic.get(cfg["id"], {})
         out[cfg["id"]] = {
+            "owner_ar": ar.get("owner_ar", ""), "based_in_ar": ar.get("based_in_ar", ""),
+            "status_ar": ar.get("status_ar", ""), "notes_ar": ar.get("notes_ar", ""),
+            "label_note_ar": ar.get("label_note_ar", ""),
             "id": m["id"], "name": m["name"], "name_ar": m["name_ar"],
             "website": cfg.get("website", m["website"]),
             "camp_id": CAMP_BY_NAME[m["camp"]], "control_id": CONTROL_BY_NAME[m["control"]],
             "affiliation": m["affiliation"], "owner": m["owner"], "based_in": m["based_in"],
             "status": m["status"], "notes": m["notes"], "sources": m["sources"],
-            "source_links": m["source_links"], "label_note": m.get("label_check", ""),
+            "source_links": m["source_links"],
+            "label_note": ar.get("label_note_en", m.get("label_check", "")),
         }
     return out
 
@@ -195,8 +201,11 @@ def write_outputs(stories, outlets, report):
         "outlets": [{
             "id": o["id"], "name_en": o["name"], "name_ar": o["name_ar"], "website": o["website"],
             "camp": o["camp_id"], "control": o["control_id"], "affiliation": o["affiliation"],
-            "owner": o["owner"], "based_in": o["based_in"], "status": o["status"], "notes": o["notes"],
-            "sources": o["sources"], "source_links": o["source_links"], "label_note": o["label_note"],
+            "owner": o["owner"], "owner_ar": o["owner_ar"], "based_in": o["based_in"],
+            "based_in_ar": o["based_in_ar"], "status": o["status"], "status_ar": o["status_ar"],
+            "notes": o["notes"], "notes_ar": o["notes_ar"],
+            "sources": o["sources"], "source_links": o["source_links"],
+            "label_note": o["label_note"], "label_note_ar": o["label_note_ar"],
             "articles_collected": report.get(o["id"], {}).get("articles", 0),
         } for o in outlets.values()],
     }
@@ -273,6 +282,10 @@ def main():
             stories.append(build_story(sel, res, outlets, all_camps))
     if pending:
         log(f"Offline: {pending} analysis requests written to {REQUESTS_DIR}")
+    if not stories:
+        # Never replace the live site's stories with an empty feed.
+        log("No stories were analysed; leaving the existing data files untouched.")
+        sys.exit(0 if pending else 1)
     write_outputs(stories, outlets, report)
     log(f"Wrote {len(stories)} stories to {config.WEB_DATA}")
 
