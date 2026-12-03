@@ -1,0 +1,2887 @@
+{
+  "labels": {
+    "camp": [
+      "Qatar",
+      "Saudi Arabia",
+      "UAE",
+      "Egypt",
+      "Iran & allies",
+      "Turkey",
+      "Russia",
+      "China",
+      "Western",
+      "Israel",
+      "Local government",
+      "Local party or faction",
+      "Local private owner",
+      "Independent"
+    ],
+    "control": [
+      "State-owned",
+      "State-funded",
+      "Public broadcaster",
+      "Party or armed faction",
+      "Businessman-owned",
+      "Independent",
+      "Undisclosed / disputed"
+    ],
+    "kind": [
+      "Newsroom",
+      "Official / social account",
+      "Non-news channel"
+    ],
+    "focus": [
+      "Pan-Arab",
+      "Iraq",
+      "Egypt",
+      "Lebanon",
+      "Syria",
+      "Palestine",
+      "Yemen",
+      "Libya",
+      "Jordan",
+      "Morocco",
+      "Algeria",
+      "Sudan",
+      "Israel (Arab citizens)"
+    ]
+  },
+  "outlets": [
+    {
+      "id": "al-jazeera-arabic",
+      "name": "Al Jazeera Arabic",
+      "name_ar": "الجزيرة",
+      "website": "https://aljazeera.net",
+      "camp": "Qatar",
+      "control": "State-funded",
+      "affiliation": "Qatari state / funded",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Al Jazeera Media Network, funded by the Qatari state",
+      "type": "News TV + digital",
+      "based_in": "Doha",
+      "status": "Active; banned in Israel",
+      "notes": "Saudi Arabia, the UAE and Egypt accuse it of a pro-Muslim Brotherhood line. The PA banned it in the West Bank from Jan to May 2025; Israel shut its operations in 2024 and extended its foreign-media ban law to the end of 2027.",
+      "iraq_status": "Operating; CMC warning (2026)",
+      "iraq_notes": "Iraq withdrew its Baghdad bureau licence in 2016, accusing it of sectarian incitement. In 2026 the CMC formally warned Al Jazeera English over its war coverage.",
+      "sources": [
+        "CPJ: PA ban",
+        "CPJ: ban lifted",
+        "Agenzia Nova",
+        "Dawn",
+        "964 Media"
+      ],
+      "source_links": [
+        "https://cpj.org/2025/01/cpj-urges-palestinian-authority-to-lift-ban-on-al-jazeeras-operations-in-west-bank/",
+        "https://dawn.com/news/1255010/iraq-shuts-al-jazeera-bureau-for-instigating-violence"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-araby-tv-al-araby-al-jadeed",
+      "name": "Al-Araby TV / Al-Araby Al-Jadeed",
+      "name_ar": "التلفزيون العربي / العربي الجديد",
+      "website": "https://alaraby.com",
+      "camp": "Qatar",
+      "control": "State-funded",
+      "affiliation": "Qatari state / funded",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Fadaat Media (Qatari)",
+      "type": "TV + news site",
+      "based_in": "London",
+      "status": "Active",
+      "notes": "Launched in 2015 as a counterweight to Al Jazeera, under Azmi Bishara. The same group owns Syria TV and Al-Modon.",
+      "iraq_status": "Active",
+      "iraq_notes": "Qatari-funded; launched as a counterweight to Al Jazeera, directed by Azmi Bishara.",
+      "sources": [
+        "Wikipedia",
+        "Fadaat Media"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/The_New_Arab"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-quds-al-arabi",
+      "name": "Al-Quds Al-Arabi",
+      "name_ar": "القدس العربي",
+      "website": "https://alquds.co.uk",
+      "camp": "Qatar",
+      "control": "Undisclosed / disputed",
+      "affiliation": "Qatari state / funded",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Al-Quds Al-Arabi Publishing; described by the Council on Foreign Relations as Qatari-owned (disputed)",
+      "type": "Daily newspaper + site",
+      "based_in": "London",
+      "status": "Active",
+      "notes": "Founded in 1989 by Palestinian exiles; presents itself as independent and pan-Arab.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "CFR"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Al-Quds_Al-Arabi"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "middle-east-eye",
+      "name": "Middle East Eye",
+      "name_ar": "ميدل إيست آي",
+      "website": "https://middleeasteye.net",
+      "camp": "Qatar",
+      "control": "Undisclosed / disputed",
+      "affiliation": "Qatari state / funded",
+      "focus": "Pan-Arab",
+      "focus_detail": "Pan-Arab (English & Arabic)",
+      "kind": "Newsroom",
+      "owner": "Owners undisclosed; widely alleged Qatari backing",
+      "type": "Digital news",
+      "based_in": "London",
+      "status": "Active",
+      "notes": "Saudi Arabia, the UAE, Egypt and Bahrain accuse it of Qatari funding and pro-Brotherhood bias; MEE denies receiving Qatari money.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Middle_East_Eye"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "syria-tv",
+      "name": "Syria TV",
+      "name_ar": "تلفزيون سوريا",
+      "website": "https://syria.tv",
+      "camp": "Qatar",
+      "control": "State-funded",
+      "affiliation": "Qatari state / funded",
+      "focus": "Syria",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Fadaat Media (Qatari)",
+      "type": "News TV",
+      "based_in": "Istanbul & Damascus",
+      "status": "Active",
+      "notes": "Pro-opposition channel launched in 2018. Its longtime director Hamza al-Mustafa became Syria's Information Minister in 2025.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Fadaat Media",
+        "Enab Baladi"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Syria_TV_%28Turkey%29"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "belqees-tv",
+      "name": "Belqees TV",
+      "name_ar": "قناة بلقيس",
+      "website": "https://belqees.net",
+      "camp": "Qatar",
+      "control": "Undisclosed / disputed",
+      "affiliation": "Qatari state / funded",
+      "focus": "Yemen",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Tawakkol Karman (Nobel Peace laureate)",
+      "type": "Satellite TV",
+      "based_in": "Istanbul",
+      "status": "Not confirmed",
+      "notes": "A 2024 study lists it among Islah-aligned outlets funded by Qatar; the channel says it has no political affiliation. Moved to Istanbul after the Houthis stormed its Sanaa office.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Journalism Research",
+        "CPJ"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Belqees_TV"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "libya-al-ahrar",
+      "name": "Libya Al-Ahrar",
+      "name_ar": "ليبيا الأحرار",
+      "website": "https://libyaalahrar.tv",
+      "camp": "Qatar",
+      "control": "State-funded",
+      "affiliation": "Qatari state / funded",
+      "focus": "Libya",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Founded by ex-minister Mahmoud Shammam; Libyan expat businessmen, with Qatari facilities",
+      "type": "Satellite TV",
+      "based_in": "Doha / Istanbul",
+      "status": "Not confirmed",
+      "notes": "Qatar supplied facilities and staff through Alrayyan TV. Haftar-aligned authorities in the east banned it.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Media Landscapes",
+        "RSF"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Libya_Al_Ahrar_TV"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-arabiya",
+      "name": "Al Arabiya",
+      "name_ar": "العربية",
+      "website": "https://alarabiya.net",
+      "camp": "Saudi Arabia",
+      "control": "State-owned",
+      "affiliation": "Saudi state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "MBC Group (Saudi state-owned)",
+      "type": "News TV",
+      "based_in": "Riyadh / Dubai",
+      "status": "Active; suspended in Sudan (2024)",
+      "notes": "Launched in 2003 as Saudi Arabia's answer to Al Jazeera. Sudan's army-run government suspended it in April 2024.",
+      "iraq_status": "Operating; CMC warning (2026)",
+      "iraq_notes": "Masked gunmen stormed its Baghdad office during the 2019 protests. The CMC warned it in 2026 over a report on PMF convoys heading to Iran.",
+      "sources": [
+        "Wikipedia",
+        "CPJ",
+        "Arab News",
+        "964 Media"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Al_Arabiya"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-hadath",
+      "name": "Al Hadath",
+      "name_ar": "الحدث",
+      "website": "https://alhadath.net",
+      "camp": "Saudi Arabia",
+      "control": "State-owned",
+      "affiliation": "Saudi state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "MBC Group (Saudi)",
+      "type": "News TV",
+      "based_in": "Dubai / Riyadh",
+      "status": "Active; suspended in Sudan (2024)",
+      "notes": "Al Arabiya's sister news channel; also suspended by Sudan in 2024.",
+      "iraq_status": "Operating",
+      "iraq_notes": "Al Arabiya's sister news channel; its Baghdad office was attacked alongside Al Arabiya's during the 2019 protests.",
+      "sources": [
+        "CPJ",
+        "Asharq Al-Awsat"
+      ],
+      "source_links": [
+        "https://cpj.org/2024/04/one-year-into-sudans-civil-war-its-media-faces-grave-threats/",
+        "https://english.aawsat.com/node/2083746"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "asharq-al-awsat",
+      "name": "Asharq Al-Awsat",
+      "name_ar": "الشرق الأوسط",
+      "website": "https://aawsat.com",
+      "camp": "Saudi Arabia",
+      "control": "State-owned",
+      "affiliation": "Saudi state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "SRMG (PIF-controlled)",
+      "type": "Daily newspaper",
+      "based_in": "London / Riyadh",
+      "status": "Active",
+      "notes": "Flagship Saudi pan-Arab daily since 1978.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "State Media Monitor"
+      ],
+      "source_links": [
+        "https://statemediamonitor.com/2026/06/saudi-research-and-media-group-srmg/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "asharq-news",
+      "name": "Asharq News",
+      "name_ar": "الشرق للأخبار",
+      "website": "https://asharq.com",
+      "camp": "Saudi Arabia",
+      "control": "State-owned",
+      "affiliation": "Saudi state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "SRMG, controlled through SNB funds whose ultimate owner is the Public Investment Fund (PIF)",
+      "type": "News TV + Asharq Business with Bloomberg",
+      "based_in": "Riyadh / Dubai",
+      "status": "Active",
+      "notes": "Launched in 2020. State Media Monitor classifies SRMG as state-managed. Not the Egyptian opposition channel El Sharq.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "State Media Monitor",
+        "SRMG"
+      ],
+      "source_links": [
+        "https://statemediamonitor.com/2026/06/saudi-research-and-media-group-srmg/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "independent-arabia",
+      "name": "Independent Arabia",
+      "name_ar": "إندبندنت عربية",
+      "website": "https://independentarabia.com",
+      "camp": "Saudi Arabia",
+      "control": "State-owned",
+      "affiliation": "Saudi state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "SRMG, in partnership with The Independent (UK)",
+      "type": "Digital news",
+      "based_in": "London / Riyadh",
+      "status": "Active",
+      "notes": "Launched by SRMG in 2019.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "SRMG",
+        "NewscastStudio"
+      ],
+      "source_links": [
+        "https://srmg.com/en/about"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "mbc-iraq",
+      "name": "MBC Iraq",
+      "name_ar": "إم بي سي العراق",
+      "website": "https://mbc.net",
+      "camp": "Saudi Arabia",
+      "control": "State-owned",
+      "affiliation": "Saudi state",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Non-news channel",
+      "owner": "MBC Group (Saudi)",
+      "type": "Entertainment TV",
+      "based_in": "Baghdad",
+      "status": "Licence revoked (Oct 2024)",
+      "notes": "The regulator revoked its licence a day after militia supporters ransacked its Baghdad office over an MBC report calling Nasrallah, Sinwar and Soleimani terrorists.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Rudaw"
+      ],
+      "source_links": [
+        "https://www.rudaw.net/english/middleeast/iraq/191020241"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-ghad-tv",
+      "name": "Al-Ghad TV",
+      "name_ar": "قناة الغد",
+      "website": "https://alghad.tv",
+      "camp": "UAE",
+      "control": "State-funded",
+      "affiliation": "Emirati state / UAE-backed",
+      "focus": "Pan-Arab",
+      "focus_detail": "Pan-Arab (Egypt-based)",
+      "kind": "Newsroom",
+      "owner": "Linked to Mohammed Dahlan, adviser to the UAE president; reported Emirati funding",
+      "type": "News TV",
+      "based_in": "Cairo",
+      "status": "Not confirmed",
+      "notes": "Launched in Cairo in 2015 under Dahlan's supervision, headed by Abdel Latif El-Menawy.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Middle East Monitor",
+        "Al-Estiklal"
+      ],
+      "source_links": [
+        "https://www.middleeastmonitor.com/20151117-dahlan-helps-launch-emirati-news-channel/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "sky-news-arabia",
+      "name": "Sky News Arabia",
+      "name_ar": "سكاي نيوز عربية",
+      "website": "https://skynewsarabia.com",
+      "camp": "UAE",
+      "control": "State-owned",
+      "affiliation": "Emirati state / UAE-backed",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Abu Dhabi ruling family (Sheikh Mansour bin Zayed); Sky is giving up its 50% stake (2026)",
+      "type": "News TV",
+      "based_in": "Abu Dhabi",
+      "status": "Active; suspended in Sudan (2024)",
+      "notes": "Its Sudan war coverage reportedly played a part in Sky's decision to exit. Sudan's army-run government suspended it in 2024.",
+      "iraq_status": "Active",
+      "iraq_notes": "The UAE's main Arabic news platform.",
+      "sources": [
+        "Wikipedia",
+        "Al-Monitor",
+        "CPJ"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Sky_News_Arabia"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-qahera-news",
+      "name": "Al-Qahera News",
+      "name_ar": "القاهرة الإخبارية",
+      "website": "https://alqaheranews.net",
+      "camp": "Egypt",
+      "control": "State-owned",
+      "affiliation": "Egyptian state",
+      "focus": "Pan-Arab",
+      "focus_detail": "Egypt / pan-Arab",
+      "kind": "Newsroom",
+      "owner": "United Media Services (Egyptian Media Group), owned through Eagle Capital, a vehicle linked to the General Intelligence Service",
+      "type": "News TV",
+      "based_in": "Cairo",
+      "status": "Active",
+      "notes": "Launched in 2022. Mada Masr reported that Saudi Arabia's SRMG backed the project.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "State Media Monitor",
+        "Middle East Eye"
+      ],
+      "source_links": [
+        "https://statemediamonitor.com/2026/06/egyptian-media-group-emg/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-ahram",
+      "name": "Al-Ahram",
+      "name_ar": "الأهرام",
+      "website": "https://ahram.org.eg",
+      "camp": "Egypt",
+      "control": "State-owned",
+      "affiliation": "Egyptian state",
+      "focus": "Egypt",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "National Press Authority (state)",
+      "type": "Daily newspaper",
+      "based_in": "Cairo",
+      "status": "Active",
+      "notes": "Egypt's flagship state daily.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "State Media Monitor"
+      ],
+      "source_links": [
+        "https://statemediamonitor.com/egypt/"
+      ],
+      "other_links": [
+        "https://gate.ahram.org.eg"
+      ]
+    },
+    {
+      "id": "extra-news",
+      "name": "Extra News",
+      "name_ar": "إكسترا نيوز",
+      "website": "https://extranews.tv",
+      "camp": "Egypt",
+      "control": "State-owned",
+      "affiliation": "Egyptian state",
+      "focus": "Egypt",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "United Media Services (intelligence-linked)",
+      "type": "News TV",
+      "based_in": "Cairo",
+      "status": "Active",
+      "notes": "Part of the intelligence-linked group that controls most of Egypt's nominally private TV (ON, CBC, DMC, Al-Hayah).",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "State Media Monitor"
+      ],
+      "source_links": [
+        "https://statemediamonitor.com/egypt/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "youm7",
+      "name": "Youm7",
+      "name_ar": "اليوم السابع",
+      "website": "https://youm7.com",
+      "camp": "Egypt",
+      "control": "State-owned",
+      "affiliation": "Egyptian state",
+      "focus": "Egypt",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "United Media Services (intelligence-linked)",
+      "type": "News site + newspaper",
+      "based_in": "Cairo",
+      "status": "Active",
+      "notes": "One of Egypt's most-read news sites.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "State Media Monitor",
+        "RSF"
+      ],
+      "source_links": [
+        "https://statemediamonitor.com/egypt/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-alam",
+      "name": "Al-Alam",
+      "name_ar": "قناة العالم",
+      "website": "https://alalam.ir",
+      "camp": "Iran & allies",
+      "control": "State-owned",
+      "affiliation": "Iranian state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "IRIB (Iran's state broadcaster)",
+      "type": "Arabic news TV",
+      "based_in": "Tehran",
+      "status": "Active",
+      "notes": "Iran's main Arabic news channel. The Washington Institute says IRIB World Service works closely with the IRGC-Quds Force.",
+      "iraq_status": "Active",
+      "iraq_notes": "Launched in 2003 aimed first at Iraq's Shia majority, beamed terrestrially into Iraq. The Washington Institute says IRIB World Service works closely with the IRGC-Quds Force.",
+      "sources": [
+        "Wikipedia",
+        "Washington Institute"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Al-Alam_News_Network"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-kawthar",
+      "name": "Al-Kawthar",
+      "name_ar": "قناة الكوثر",
+      "website": "https://alkawthartv.ir",
+      "camp": "Iran & allies",
+      "control": "State-owned",
+      "affiliation": "Iranian state",
+      "focus": "Pan-Arab",
+      "focus_detail": "Pan-Arab (Shia audiences)",
+      "kind": "Newsroom",
+      "owner": "IRIB World Service",
+      "type": "Arabic religious TV",
+      "based_in": "Tehran",
+      "status": "Active (reduced satellite reach)",
+      "notes": "Began as Sahar TV's Arabic service and became a separate channel in 2005; Eutelsat dropped it over unpaid debts.",
+      "iraq_status": "Active (reduced satellite reach)",
+      "iraq_notes": "Iran's Shia religious channel in Arabic; Eutelsat dropped it over unpaid debts.",
+      "sources": [
+        "Washington Institute"
+      ],
+      "source_links": [
+        "https://www.washingtoninstitute.org/media/5654"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-mayadeen",
+      "name": "Al-Mayadeen",
+      "name_ar": "الميادين",
+      "website": "https://almayadeen.net",
+      "camp": "Iran & allies",
+      "control": "Undisclosed / disputed",
+      "affiliation": "Iran-aligned (Axis)",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Ghassan bin Jiddo; funders undisclosed",
+      "type": "News TV",
+      "based_in": "Beirut",
+      "status": "Active; banned in Israel",
+      "notes": "Widely described as Iran-aligned and pro-Hezbollah; denies Iranian funding. Israel blocked its broadcasts and ordered its assets seized.",
+      "iraq_status": "Active",
+      "iraq_notes": "Widely described as Iran-aligned and pro-Hezbollah; denies Iranian funding.",
+      "sources": [
+        "Wikipedia",
+        "Agenzia Nova",
+        "FDD"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Al_Mayadeen"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "fars-news-agency-arabic",
+      "name": "Fars News Agency (Arabic)",
+      "name_ar": "وكالة فارس",
+      "website": "https://farsnews.ir",
+      "camp": "Iran & allies",
+      "control": "State-owned",
+      "affiliation": "Iranian IRGC-linked",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Closely affiliated with the Revolutionary Guards (IRGC)",
+      "type": "News agency",
+      "based_in": "Tehran",
+      "status": "Active",
+      "notes": "On the US Treasury sanctions list; publishes in Persian, English, Arabic and Turkish.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "State Media Monitor"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Fars_News_Agency"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "irna-arabic",
+      "name": "IRNA (Arabic)",
+      "name_ar": "وكالة إرنا",
+      "website": "https://ar.irna.ir",
+      "camp": "Iran & allies",
+      "control": "State-owned",
+      "affiliation": "Iranian state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Iran's Ministry of Culture and Islamic Guidance",
+      "type": "News agency",
+      "based_in": "Tehran",
+      "status": "Active",
+      "notes": "Iran's oldest and most official news agency; fully government-funded.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "L'Orient-Le Jour"
+      ],
+      "source_links": [
+        "https://today.lorientlejour.com/article/1466001/fars-tasnim-irib-irna-what-are-the-different-iranian-news-agencies.html"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "mehr-news-agency-arabic",
+      "name": "Mehr News Agency (Arabic)",
+      "name_ar": "وكالة مهر",
+      "website": "https://ar.mehrnews.com",
+      "camp": "Iran & allies",
+      "control": "State-owned",
+      "affiliation": "Iranian state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Islamic Propagation Organisation (Iranian state body)",
+      "type": "News agency",
+      "based_in": "Tehran",
+      "status": "Active",
+      "notes": "Publishes in Persian, Arabic, English, Turkish, Kurdish and Urdu.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Media Landscapes"
+      ],
+      "source_links": [
+        "https://medialandscapes.org/country/iran/organisations/news-agencies"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "pars-today-arabic",
+      "name": "Pars Today (Arabic)",
+      "name_ar": "بارس تودي",
+      "website": "https://parstoday.ir/ar",
+      "camp": "Iran & allies",
+      "control": "State-owned",
+      "affiliation": "Iranian state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "IRIB World Service",
+      "type": "Radio + digital",
+      "based_in": "Tehran",
+      "status": "Active",
+      "notes": "IRIB's multilingual external radio and web service.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Public record"
+      ],
+      "source_links": [],
+      "other_links": []
+    },
+    {
+      "id": "tasnim-news-agency-arabic",
+      "name": "Tasnim News Agency (Arabic)",
+      "name_ar": "وكالة تسنيم",
+      "website": "https://tasnimnews.ir/ar",
+      "camp": "Iran & allies",
+      "control": "State-owned",
+      "affiliation": "Iranian IRGC-linked",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "IRGC (its largest media outlet)",
+      "type": "News agency",
+      "based_in": "Tehran",
+      "status": "Active",
+      "notes": "Founded in 2012 to cover the Arab uprisings, which Iran calls the 'Islamic Awakening'. The US blocked its .com domain in Jan 2026.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "IranWire",
+        "Iran International"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Tasnim_News_Agency"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-ahd-tv",
+      "name": "Al-Ahd TV",
+      "name_ar": "قناة العهد",
+      "website": "https://alahad.iq",
+      "camp": "Iran & allies",
+      "control": "Party or armed faction",
+      "affiliation": "Iran-backed militia",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Asa'ib Ahl al-Haq (Qais al-Khazali)",
+      "type": "Satellite TV + news agency",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "AAH is a US-designated terrorist group and part of the ruling Shia Coordination Framework. Also runs Al-Ahd News Agency (since 2021).",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Washington Institute"
+      ],
+      "source_links": [
+        "https://www.washingtoninstitute.org/policy-analysis/profile-al-ahd-satellite-television"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-etejah-tv",
+      "name": "Al-Etejah TV",
+      "name_ar": "قناة الاتجاه",
+      "website": "https://aletejahtv.iq",
+      "camp": "Iran & allies",
+      "control": "Party or armed faction",
+      "affiliation": "Iran-backed militia",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Kata'ib Hezbollah",
+      "type": "Satellite TV",
+      "based_in": "Baghdad (studios in Tehran, Beirut, Damascus, Gaza)",
+      "status": "Active",
+      "notes": "Owned and run by Kata'ib Hezbollah, a US-designated terrorist group. The US seized several of its web domains, so it moved to an Iraqi .iq domain.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Washington Institute"
+      ],
+      "source_links": [
+        "https://www.washingtoninstitute.org/policy-analysis/profile-al-etejah-satellite-television"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-ghadeer-tv",
+      "name": "Al-Ghadeer TV",
+      "name_ar": "قناة الغدير",
+      "website": "https://alghadeertv.iq",
+      "camp": "Iran & allies",
+      "control": "Party or armed faction",
+      "affiliation": "Iran-backed militia",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Badr Organization (Hadi al-Amiri)",
+      "type": "Satellite TV",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Badr is both a political party and a PMF armed group; the Washington Institute says it operates under indirect and sometimes direct IRGC control.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Washington Institute",
+        "Badr profile"
+      ],
+      "source_links": [
+        "https://www.washingtoninstitute.org/policy-analysis/profile-iraqi-radio-and-television-union"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-nujaba-tv",
+      "name": "Al-Nujaba TV",
+      "name_ar": "قناة النجباء",
+      "website": "https://alnujaba.ir",
+      "camp": "Iran & allies",
+      "control": "Party or armed faction",
+      "affiliation": "Iran-backed militia",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Harakat Hezbollah al-Nujaba (Akram al-Kaabi)",
+      "type": "Satellite TV",
+      "based_in": "Baghdad",
+      "status": "Active (keeps changing domains)",
+      "notes": "In Sept 2025 the US State Dept designated Nujaba a Foreign Terrorist Organization, listing Al-Nujaba TV as an alias. The US seized its web domain in 2020.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Washington Institute",
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://www.washingtoninstitute.org/policy-analysis/profile-al-nujaba-satellite-television"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "inews",
+      "name": "iNEWS",
+      "name_ar": "آي نيوز",
+      "website": "",
+      "camp": "Iran & allies",
+      "control": "Party or armed faction",
+      "affiliation": "Iran-backed militia",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Kata'ib Sayyid al-Shuhada (Abu Alaa al-Walaei)",
+      "type": "TV / digital",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Run by KSS, an Iran-backed PMF faction that the US designated a terrorist organization in Sept 2025.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Washington Institute"
+      ],
+      "source_links": [
+        "https://www.washingtoninstitute.org/policy-analysis/profile-iraqi-radio-and-television-union"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "sabereen-news",
+      "name": "Sabereen News",
+      "name_ar": "صابرين نيوز",
+      "website": "",
+      "camp": "Iran & allies",
+      "control": "Party or armed faction",
+      "affiliation": "Iran-backed militia",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Official / social account",
+      "owner": "Cross-militia outlet (began close to Asa'ib Ahl al-Haq)",
+      "type": "Telegram / social media",
+      "based_in": "Online",
+      "status": "Active",
+      "notes": "The main 'resistance' propaganda channel (about 573k Telegram subscribers in Oct 2024). The Washington Institute sees strong signs of direct IRGC-Quds Force links.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Washington Institute"
+      ],
+      "source_links": [
+        "https://www.washingtoninstitute.org/policy-analysis/profile-sabereen-news"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-manar",
+      "name": "Al-Manar",
+      "name_ar": "المنار",
+      "website": "https://almanar.com.lb",
+      "camp": "Iran & allies",
+      "control": "Party or armed faction",
+      "affiliation": "Iran-aligned (Axis)",
+      "focus": "Lebanon",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Hezbollah",
+      "type": "Satellite TV",
+      "based_in": "Beirut",
+      "status": "Active",
+      "notes": "Hezbollah's official channel; under US sanctions.",
+      "iraq_status": "Active",
+      "iraq_notes": "Hezbollah's official channel; under US sanctions.",
+      "sources": [
+        "RSF",
+        "FDD",
+        "Carnegie"
+      ],
+      "source_links": [
+        "https://rsf.org/en/country/lebanon",
+        "https://carnegieendowment.org/sada/2008/08/media-in-the-new-iraq"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-masirah",
+      "name": "Al-Masirah",
+      "name_ar": "قناة المسيرة",
+      "website": "https://masirahtv.net",
+      "camp": "Iran & allies",
+      "control": "Party or armed faction",
+      "affiliation": "Iran-aligned (Axis)",
+      "focus": "Yemen",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Houthi movement (Ansarallah); board chaired by Houthi spokesman Mohammed Abdulsalam",
+      "type": "Satellite TV",
+      "based_in": "Beirut",
+      "status": "Active",
+      "notes": "Founded in 2012 next to Al-Manar in Beirut. The US designated the Houthis a Specially Designated Global Terrorist group in 2024.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "US Treasury"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Al-Masirah"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "anadolu-agency-arabic",
+      "name": "Anadolu Agency (Arabic)",
+      "name_ar": "وكالة الأناضول",
+      "website": "https://aa.com.tr/ar",
+      "camp": "Turkey",
+      "control": "State-owned",
+      "affiliation": "Turkish state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Turkish state news agency",
+      "type": "News agency",
+      "based_in": "Ankara",
+      "status": "Active",
+      "notes": "Turkey's state wire.",
+      "iraq_status": "Active",
+      "iraq_notes": "State wire; covers Iraq heavily, including the PKK, Kurdistan and Turkmen issues.",
+      "sources": [
+        "Public record"
+      ],
+      "source_links": [],
+      "other_links": []
+    },
+    {
+      "id": "daily-sabah-arabic",
+      "name": "Daily Sabah (Arabic)",
+      "name_ar": "ديلي صباح",
+      "website": "https://dailysabah.com/arabic",
+      "camp": "Turkey",
+      "control": "Businessman-owned",
+      "affiliation": "Turkish pro-government (private)",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Turkuvaz Media Group",
+      "type": "Newspaper + site (English & Arabic)",
+      "based_in": "Istanbul",
+      "status": "Active",
+      "notes": "Pro-government outlet that defends the AKP government's line.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Daily_Sabah"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "trt-arabi",
+      "name": "TRT Arabi",
+      "name_ar": "تي آر تي عربي",
+      "website": "https://trtarabi.com",
+      "camp": "Turkey",
+      "control": "State-owned",
+      "affiliation": "Turkish state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "TRT (Turkey's state broadcaster)",
+      "type": "TV + digital",
+      "based_in": "Istanbul",
+      "status": "Active",
+      "notes": "Turkey's official Arabic-language channel.",
+      "iraq_status": "Active",
+      "iraq_notes": "Turkey's official Arabic-language channel.",
+      "sources": [
+        "Public record"
+      ],
+      "source_links": [],
+      "other_links": []
+    },
+    {
+      "id": "t-rkmeneli-tv",
+      "name": "Türkmeneli TV",
+      "name_ar": "قناة توركمن ايلي",
+      "website": "https://turkmenelitv.com",
+      "camp": "Turkey",
+      "control": "Party or armed faction",
+      "affiliation": "Turkmen / Turkey-aligned",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Iraqi Turkmen Front",
+      "type": "Satellite TV (Turkish & Arabic)",
+      "based_in": "Kirkuk (studios in Baghdad & Ankara)",
+      "status": "Active",
+      "notes": "Voice of the Turkey-backed Turkmen Front; carried on Türksat.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/T%C3%BCrkmeneli_TV"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "rt-arabic",
+      "name": "RT Arabic",
+      "name_ar": "آر تي عربي (روسيا اليوم)",
+      "website": "https://arabic.rt.com",
+      "camp": "Russia",
+      "control": "State-owned",
+      "affiliation": "Russian state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "TV-Novosti (owned by the Russian state)",
+      "type": "News TV + digital",
+      "based_in": "Moscow",
+      "status": "Active",
+      "notes": "On air since 2007. The Atlantic Council found RT and Sputnik Arabic post more on X than BBC Arabic and Al Jazeera.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Atlantic Council"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/RT_Arabic"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "sputnik-arabic",
+      "name": "Sputnik Arabic",
+      "name_ar": "سبوتنيك عربي",
+      "website": "https://sputnikarabic.ae",
+      "camp": "Russia",
+      "control": "State-owned",
+      "affiliation": "Russian state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Russian state media",
+      "type": "Digital + radio",
+      "based_in": "Moscow (regional office in Cairo)",
+      "status": "Active",
+      "notes": "Launched in 2014.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Atlantic Council"
+      ],
+      "source_links": [
+        "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/complicated-history-with-the-west-helps-russian-narratives-about-ukraine-find-a-foothold-in-the-middle-east/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "cgtn-arabic",
+      "name": "CGTN Arabic",
+      "name_ar": "سي جي تي إن العربية",
+      "website": "https://arabic.cgtn.com",
+      "camp": "China",
+      "control": "State-owned",
+      "affiliation": "Chinese state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "China Global Television Network (part of CCTV)",
+      "type": "TV",
+      "based_in": "Beijing",
+      "status": "Active",
+      "notes": "Formerly CCTV-Arabic (2009–2016).",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/CGTN_Arabic"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "china-radio-international-arabic",
+      "name": "China Radio International (Arabic)",
+      "name_ar": "إذاعة الصين الدولية",
+      "website": "https://arabic.cri.cn",
+      "camp": "China",
+      "control": "State-owned",
+      "affiliation": "Chinese state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "China Media Group (state)",
+      "type": "Radio + digital",
+      "based_in": "Beijing",
+      "status": "Active",
+      "notes": "Part of Beijing's multi-billion-dollar state media push in Arabic.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "JST"
+      ],
+      "source_links": [
+        "https://jstribune.com/?p=10395"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "china-arab-tv",
+      "name": "China-Arab TV",
+      "name_ar": "قناة الصين العربية",
+      "website": "",
+      "camp": "China",
+      "control": "Businessman-owned",
+      "affiliation": "China-linked (private)",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Founded in 2014 by Chinese entrepreneurs Liu Haitao and Liu Haijiang",
+      "type": "Satellite TV",
+      "based_in": "Dubai",
+      "status": "Active",
+      "notes": "Partners with Chinese state media (CCTV, Xinhua); Lingua Sinica reports close ties to China's Foreign Ministry.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Lingua Sinica",
+        "People's Daily"
+      ],
+      "source_links": [
+        "https://lingua-sinica.org/?p=4474"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "people-s-daily-arabic",
+      "name": "People's Daily (Arabic)",
+      "name_ar": "صحيفة الشعب اليومية",
+      "website": "https://arabic.people.com.cn",
+      "camp": "China",
+      "control": "State-owned",
+      "affiliation": "Chinese state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Chinese Communist Party",
+      "type": "News site",
+      "based_in": "Beijing",
+      "status": "Active",
+      "notes": "Arabic edition of the Party's official newspaper.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "The National"
+      ],
+      "source_links": [
+        "https://www.thenationalnews.com/world/asia/china-launches-arabic-tv-channel-1.489830"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "xinhua-arabic",
+      "name": "Xinhua Arabic",
+      "name_ar": "شينخوا عربي",
+      "website": "https://arabic.news.cn",
+      "camp": "China",
+      "control": "State-owned",
+      "affiliation": "Chinese state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Xinhua News Agency (Chinese state)",
+      "type": "News agency",
+      "based_in": "Beijing (bureaus in most Arab capitals)",
+      "status": "Active",
+      "notes": "Co-runs an Arab-Chinese media forum with the Arab League.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "JST",
+        "Petra"
+      ],
+      "source_links": [
+        "https://jstribune.com/?p=10395"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "alhurra",
+      "name": "Alhurra",
+      "name_ar": "الحرة",
+      "website": "https://alhurra.com",
+      "camp": "Western",
+      "control": "State-funded",
+      "affiliation": "US government",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Middle East Broadcasting Networks, funded through the US Agency for Global Media",
+      "type": "TV + digital",
+      "based_in": "Virginia, USA",
+      "status": "TV ended Apr 2025; small digital team",
+      "notes": "Stopped broadcasting after the Trump administration cut its funding.",
+      "iraq_status": "TV ended Apr 2025; small digital team",
+      "iraq_notes": "Stopped broadcasting after the Trump administration cut its funding. Had earlier closed its Baghdad field operations and merged Alhurra Iraq into the main channel.",
+      "sources": [
+        "Dawn",
+        "Asharq Al-Awsat"
+      ],
+      "source_links": [
+        "https://www.dawn.com/news/1903972"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "bbc-news-arabic",
+      "name": "BBC News Arabic",
+      "name_ar": "بي بي سي عربي",
+      "website": "https://bbc.com/arabic",
+      "camp": "Western",
+      "control": "Public broadcaster",
+      "affiliation": "Western public broadcaster",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "BBC (UK public broadcaster)",
+      "type": "TV + digital",
+      "based_in": "London",
+      "status": "Active",
+      "notes": "Publicly funded; editorially independent of the UK government. BBC Arabic radio was shut down in 2023 in World Service cuts; TV and digital continue.",
+      "iraq_status": "Active",
+      "iraq_notes": "Publicly funded; editorially independent of the UK government.",
+      "sources": [
+        "Orient XXI",
+        "Public record"
+      ],
+      "source_links": [
+        "https://orientxxi.info/magazine/end-of-an-era-for-many-as-bbc-arabic-radio-closes-down,6220"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "dw-arabic",
+      "name": "DW Arabic",
+      "name_ar": "دويتشه فيله عربية",
+      "website": "https://dw.com/ar",
+      "camp": "Western",
+      "control": "Public broadcaster",
+      "affiliation": "Western public broadcaster",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Deutsche Welle, funded from Germany's federal budget",
+      "type": "TV + digital",
+      "based_in": "Berlin / Bonn",
+      "status": "Active",
+      "notes": "German law requires DW to be editorially independent of the government.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "IJNet"
+      ],
+      "source_links": [
+        "https://ijnet.org/fa/node/1778"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "euronews-arabic",
+      "name": "Euronews Arabic",
+      "name_ar": "يورونيوز عربي",
+      "website": "https://arabic.euronews.com",
+      "camp": "Western",
+      "control": "Businessman-owned",
+      "affiliation": "Western private",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Euronews SA, majority-owned by Portugal's Alpac Capital",
+      "type": "Digital (TV feed dropped)",
+      "based_in": "Brussels (formerly Lyon)",
+      "status": "Online only",
+      "notes": "Launched in 2008 under a European Commission contract. Alpac, which took control in 2022, has been described as having close ties to Hungary's Viktor Orbán; mass layoffs followed in 2023.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Social Europe",
+        "IFJ"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Euronews"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "france-24-arabic",
+      "name": "France 24 Arabic",
+      "name_ar": "فرانس 24 عربي",
+      "website": "https://france24.com/ar",
+      "camp": "Western",
+      "control": "Public broadcaster",
+      "affiliation": "Western public broadcaster",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "France Médias Monde (French state), which also runs Monte Carlo Doualiya radio",
+      "type": "TV + digital",
+      "based_in": "Paris",
+      "status": "Active",
+      "notes": "Arabic service since 2007.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "France Médias Monde"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/France_24"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "monte-carlo-doualiya-mcd",
+      "name": "Monte Carlo Doualiya (MCD)",
+      "name_ar": "مونت كارلو الدولية",
+      "website": "https://mc-doualiya.com",
+      "camp": "Western",
+      "control": "Public broadcaster",
+      "affiliation": "Western public broadcaster",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "France Médias Monde (French state)",
+      "type": "Radio + digital",
+      "based_in": "Paris (digital hub in Beirut)",
+      "status": "Active",
+      "notes": "France's Arabic-language public radio, on FM across the Levant, Mauritania and Djibouti; works closely with France 24 Arabic.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "France Médias Monde",
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://www.francemediasmonde.com/en/?p=203"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "radio-sawa",
+      "name": "Radio Sawa",
+      "name_ar": "راديو سوا",
+      "website": "https://radiosawa.com",
+      "camp": "Western",
+      "control": "State-funded",
+      "affiliation": "US government",
+      "focus": "Pan-Arab",
+      "focus_detail": "Iraq & Sudan (earlier pan-Arab)",
+      "kind": "Newsroom",
+      "owner": "Middle East Broadcasting Networks, funded through the US Agency for Global Media",
+      "type": "Radio + digital",
+      "based_in": "Virginia, USA",
+      "status": "Not confirmed",
+      "notes": "US Arabic music-and-news radio launched in 2002, later cut back to streams for Iraq and Sudan. MBN laid off most staff in April 2025 after its grant was cut.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "AIB",
+        "Dawn"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Middle_East_Broadcasting_Networks"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "i24news-arabic",
+      "name": "i24NEWS Arabic",
+      "name_ar": "آي 24 نيوز عربي",
+      "website": "https://i24news.tv/ar",
+      "camp": "Israel",
+      "control": "Businessman-owned",
+      "affiliation": "Israeli (private)",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Patrick Drahi (Franco-Israeli billionaire)",
+      "type": "News TV",
+      "based_in": "Tel Aviv (Jaffa)",
+      "status": "Active",
+      "notes": "Israel-based channel in Arabic, English and French; available in the UAE since normalisation.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Israel Hayom"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/I24NEWS_%28Israeli_TV_channel%29"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "idf-arabic-spokesperson",
+      "name": "IDF Arabic Spokesperson",
+      "name_ar": "المتحدث باسم الجيش الإسرائيلي للإعلام العربي",
+      "website": "https://x.com/AvichayAdraee",
+      "camp": "Israel",
+      "control": "State-owned",
+      "affiliation": "Israeli state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Official / social account",
+      "owner": "Israel Defense Forces Spokesperson's Unit (Arab media division)",
+      "type": "Social media + TV interviews",
+      "based_in": "Tel Aviv",
+      "status": "Active (Adraee retired 2026)",
+      "notes": "Col. Avichay Adraee ran it for 20 years and built millions of followers across the Arab world; he retired in 2026. His deputy, Maj. Ella Waweya, is also a well-known face.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Times of Israel",
+        "Ynet"
+      ],
+      "source_links": [
+        "https://www.timesofisrael.com/idfs-iconic-arabic-language-spokesperson-retiring-after-20-years/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "israel-speaks-arabic-foreign-ministry",
+      "name": "Israel Speaks Arabic (Foreign Ministry)",
+      "name_ar": "إسرائيل تتكلم بالعربية",
+      "website": "https://facebook.com/IsraelArabic",
+      "camp": "Israel",
+      "control": "State-owned",
+      "affiliation": "Israeli state",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Official / social account",
+      "owner": "Israeli Ministry of Foreign Affairs",
+      "type": "Social media",
+      "based_in": "Jerusalem",
+      "status": "Not confirmed",
+      "notes": "Foreign Ministry's Arabic Facebook page (about 1.4m followers in 2018), alongside Israeli embassy pages for Egypt and Jordan.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_links": [
+        "https://www.aljazeera.com/amp/news/2018/4/4/digital-occupation-whats-behind-israels-social-media-in-arabic"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "hala-tv",
+      "name": "Hala TV",
+      "name_ar": "قناة هلا",
+      "website": "https://hala-tv.com",
+      "camp": "Israel",
+      "control": "Businessman-owned",
+      "affiliation": "Israeli (private)",
+      "focus": "Israel (Arab citizens)",
+      "focus_detail": "Israel's Arab citizens",
+      "kind": "Newsroom",
+      "owner": "Panorama Group",
+      "type": "TV",
+      "based_in": "Jerusalem",
+      "status": "Active",
+      "notes": "Israel's first commercial Arabic-language channel, on air since 2012.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Ynet"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Hala_TV"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "makan-33",
+      "name": "Makan 33",
+      "name_ar": "مكان 33",
+      "website": "https://makan.org.il",
+      "camp": "Israel",
+      "control": "State-owned",
+      "affiliation": "Israeli state",
+      "focus": "Israel (Arab citizens)",
+      "focus_detail": "Israel's Arab citizens",
+      "kind": "Newsroom",
+      "owner": "Kan – Israeli Public Broadcasting Corporation",
+      "type": "TV + radio",
+      "based_in": "Jerusalem",
+      "status": "Active",
+      "notes": "Kan's Arabic channel since 2017, replacing the old IBA Channel 33; mainly serves Arab citizens of Israel.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Kan_33"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-iraqiya",
+      "name": "Al-Iraqiya",
+      "name_ar": "العراقية",
+      "website": "https://imn.iq",
+      "camp": "Local government",
+      "control": "State-owned",
+      "affiliation": "Iraqi state",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Iraqi Media Network (IMN), the state-funded public broadcaster",
+      "type": "TV network",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Official state channel (also Al-Iraqiya News, Sports and Al-Oula). The Washington Institute reported in Feb 2024 that IMN's board came under the control of figures tied to US-designated militias.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Washington Institute"
+      ],
+      "source_links": [
+        "https://www.washingtoninstitute.org/policy-analysis/profile-iraqi-media-network"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-sabah",
+      "name": "Al-Sabah",
+      "name_ar": "جريدة الصباح",
+      "website": "https://alsabaah.iq",
+      "camp": "Local government",
+      "control": "State-owned",
+      "affiliation": "Iraqi state",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "IMN",
+      "type": "Daily newspaper",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "State-owned daily newspaper.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Washington Institute"
+      ],
+      "source_links": [
+        "https://www.washingtoninstitute.org/policy-analysis/profile-iraqi-media-network"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "iraqi-news-agency-ina",
+      "name": "Iraqi News Agency (INA)",
+      "name_ar": "وكالة الأنباء العراقية (واع)",
+      "website": "https://ina.iq",
+      "camp": "Local government",
+      "control": "State-owned",
+      "affiliation": "Iraqi state",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "IMN / Iraqi government",
+      "type": "News agency",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Official government wire; publishes government and media-regulator (CMC) decisions.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "State Media Monitor"
+      ],
+      "source_links": [
+        "https://statemediamonitor.com/?p=356"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-ikhbariya-syria",
+      "name": "Al-Ikhbariya (Syria)",
+      "name_ar": "الإخبارية السورية",
+      "website": "",
+      "camp": "Local government",
+      "control": "State-owned",
+      "affiliation": "National government",
+      "focus": "Syria",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Syrian Ministry of Information (post-Assad government)",
+      "type": "News TV",
+      "based_in": "Damascus",
+      "status": "Active (relaunched May 2025)",
+      "notes": "First state channel back on air after Assad's fall; carried on Qatar's Es'hailSat satellite.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Arab News",
+        "Advanced Television"
+      ],
+      "source_links": [
+        "https://www.arabnews.com/node/2599731"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "palestine-tv",
+      "name": "Palestine TV",
+      "name_ar": "تلفزيون فلسطين",
+      "website": "https://pbc.ps",
+      "camp": "Local government",
+      "control": "State-owned",
+      "affiliation": "National government",
+      "focus": "Palestine",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Palestinian Broadcasting Corporation, under the PA President's office",
+      "type": "TV + radio",
+      "based_in": "Ramallah",
+      "status": "Active",
+      "notes": "Official broadcaster of the Fatah-dominated Palestinian Authority.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "State Media Monitor"
+      ],
+      "source_links": [
+        "https://statemediamonitor.com/?p=1110"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-mamlaka",
+      "name": "Al-Mamlaka",
+      "name_ar": "قناة المملكة",
+      "website": "https://almamlakatv.com",
+      "camp": "Local government",
+      "control": "State-owned",
+      "affiliation": "National government",
+      "focus": "Jordan",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Jordanian state (public-service channel paid for from the state budget)",
+      "type": "News TV",
+      "based_in": "Amman",
+      "status": "Active",
+      "notes": "Billed as independent, but State Media Monitor classifies it as state-controlled.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "State Media Monitor"
+      ],
+      "source_links": [
+        "https://statemediamonitor.com/2026/06/al-mamlaka/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "2m",
+      "name": "2M",
+      "name_ar": "دوزيم",
+      "website": "https://2m.ma",
+      "camp": "Local government",
+      "control": "State-owned",
+      "affiliation": "National government",
+      "focus": "Morocco",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "SNRT (state)",
+      "type": "TV",
+      "based_in": "Casablanca",
+      "status": "Active",
+      "notes": "Morocco's most-watched channel; once private, now part of the state broadcaster.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "State Media Monitor"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/2M_%28TV_channel%29"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-aoula-snrt",
+      "name": "Al Aoula (SNRT)",
+      "name_ar": "الأولى",
+      "website": "https://snrt.ma",
+      "camp": "Local government",
+      "control": "State-owned",
+      "affiliation": "National government",
+      "focus": "Morocco",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "SNRT (Moroccan state broadcaster)",
+      "type": "TV",
+      "based_in": "Rabat",
+      "status": "Active",
+      "notes": "SNRT is absorbing 2M and Medi1 TV into a single public media holding.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "State Media Monitor"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/SNRT"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "sudan-tv",
+      "name": "Sudan TV",
+      "name_ar": "تلفزيون السودان",
+      "website": "https://sudan-tv.net",
+      "camp": "Local government",
+      "control": "State-owned",
+      "affiliation": "National government",
+      "focus": "Sudan",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Sudan National Broadcasting Corp., under the army-aligned government",
+      "type": "TV",
+      "based_in": "Port Sudan / Omdurman",
+      "status": "Active (pro-army)",
+      "notes": "The RSF seized its Omdurman HQ in 2023 and the army retook it in 2024. The EU asylum agency says it airs pro-army war propaganda.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "State Media Monitor",
+        "Al Jazeera",
+        "EUAA"
+      ],
+      "source_links": [
+        "https://statemediamonitor.com/2025/06/sudan-tv/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "afaq-tv",
+      "name": "Afaq TV",
+      "name_ar": "قناة آفاق",
+      "website": "https://afaq.tv",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Shia party",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Islamic Dawa Party (Nouri al-Maliki)",
+      "type": "Satellite TV",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Owned and run by Dawa; Maliki's platform. Maliki leads a Coordination Framework bloc and is seen as friendly to Iran.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Washington Institute"
+      ],
+      "source_links": [
+        "https://www.washingtoninstitute.org/policy-analysis/profile-iraqi-radio-and-television-union"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-ayyam-tv",
+      "name": "Al-Ayyam TV",
+      "name_ar": "قناة الأيام",
+      "website": "",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Shia party",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Islamic Supreme Council of Iraq (ISCI)",
+      "type": "Satellite TV",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Listed as ISCI-affiliated. The media regulator (CMC) warned it in June 2026 over 'false and unfounded' content.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Middle East Monitor",
+        "Shafaq"
+      ],
+      "source_links": [
+        "https://www.middleeastmonitor.com/?p=585297"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-fallujah-tv",
+      "name": "Al-Fallujah TV",
+      "name_ar": "قناة الفلوجة",
+      "website": "",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Sunni politician / party",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Linked to Khamis al-Khanjar",
+      "type": "Satellite TV",
+      "based_in": "Not confirmed",
+      "status": "Active",
+      "notes": "Named alongside UTV as a Khanjar-linked channel in his sanctions record. The CMC suspended one of its shows and fined it 25m dinars in 2026.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Sanctions record",
+        "Shafaq"
+      ],
+      "source_links": [
+        "https://sanctionswatch.cifar.eu/khamis-al-khanjar"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-forat-tv",
+      "name": "Al-Forat TV",
+      "name_ar": "قناة الفرات",
+      "website": "https://alforatnews.iq",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Shia party",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Ammar al-Hakim (Hikma Movement)",
+      "type": "Satellite TV",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Hikma sits in the Coordination Framework but runs no armed faction. The channel has clashed publicly with Asa'ib Ahl al-Haq over its reporting.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Shafaq",
+        "Asharq Al-Awsat"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Al_Forat"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-rafidain-tv",
+      "name": "Al-Rafidain TV",
+      "name_ar": "قناة الرافدين",
+      "website": "https://alrafidain.tv",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Sunni politician / party",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Sunni Arab owners; widely associated with the Association of Muslim Scholars in Iraq",
+      "type": "Satellite TV",
+      "based_in": "Istanbul, Turkey",
+      "status": "Not confirmed",
+      "notes": "Anti-Western, anti-government Sunni channel broadcasting from Turkey.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Al-Rafidain_TV"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "baghdad-tv",
+      "name": "Baghdad TV",
+      "name_ar": "قناة بغداد",
+      "website": "https://tvbaghdad.tv",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Sunni politician / party",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Iraqi Islamic Party (Sunni, Muslim Brotherhood roots)",
+      "type": "Satellite TV",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Focuses on Sunni-majority areas, with an Islamic-themed schedule.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Media Landscapes"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Baghdad_Satellite_Channel"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "gk-tv-gali-kurdistan",
+      "name": "GK TV (Gali Kurdistan)",
+      "name_ar": "قناة كلي كوردستان",
+      "website": "",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Kurdish – PUK",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "PUK",
+      "type": "Satellite news TV",
+      "based_in": "Sulaymaniyah",
+      "status": "Active",
+      "notes": "Founded by the PUK; billed as the first Kurdish satellite news channel.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "ecoi.net"
+      ],
+      "source_links": [
+        "https://www.ecoi.net/en/document/2003518.html"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "knn",
+      "name": "KNN",
+      "name_ar": "قناة كي إن إن",
+      "website": "https://knnc.net",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Kurdish – opposition",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Gorran (Change) Movement",
+      "type": "TV",
+      "based_in": "Sulaymaniyah",
+      "status": "Not confirmed",
+      "notes": "Funded by Gorran; known for reporting on corruption and rights abuses.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "ecoi.net"
+      ],
+      "source_links": [
+        "https://www.ecoi.net/en/document/2003518.html"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "kurdistan-tv",
+      "name": "Kurdistan TV",
+      "name_ar": "كوردستان تي في",
+      "website": "https://kurdistantv.net",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Kurdish – KDP",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Kurdistan Democratic Party",
+      "type": "Satellite TV",
+      "based_in": "Erbil",
+      "status": "Active",
+      "notes": "The KDP's long-running official channel.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "AGSIW"
+      ],
+      "source_links": [
+        "https://agsiw.org/iraq-dangerous-landscape-for-independent-journalism"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "kurdistan24",
+      "name": "Kurdistan24",
+      "name_ar": "كوردستان 24",
+      "website": "https://kurdistan24.net",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Kurdish – KDP",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "KDP; linked to KRG Prime Minister Masrour Barzani",
+      "type": "TV + digital",
+      "based_in": "Erbil",
+      "status": "Active",
+      "notes": "Masrour Barzani has not acknowledged ownership, but its editorial line follows the KDP.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Atlantic Council"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Kurdistan24"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "kurdsat",
+      "name": "Kurdsat",
+      "name_ar": "كوردسات",
+      "website": "https://kurdsat.tv",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Kurdish – PUK",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Patriotic Union of Kurdistan (Talabani family)",
+      "type": "Satellite TV",
+      "based_in": "Sulaymaniyah",
+      "status": "Active",
+      "notes": "The PUK's flagship channel since 2000.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Kurdsat"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "nrt",
+      "name": "NRT",
+      "name_ar": "قناة إن آر تي",
+      "website": "https://nrttv.com",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Kurdish – opposition",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Shaswar Abdulwahid, leader of the New Generation Movement",
+      "type": "TV",
+      "based_in": "Sulaymaniyah",
+      "status": "Erbil & Duhok offices shut (Feb 2026)",
+      "notes": "Main opposition broadcaster. A court order closed its offices in KDP-run areas after it blurred Mullah Mustafa Barzani's image; New Generation blames the KDP.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Rudaw",
+        "964 Media"
+      ],
+      "source_links": [
+        "https://www.rudaw.net/english/kurdistan/040220262"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "rudaw",
+      "name": "Rudaw",
+      "name_ar": "روداو",
+      "website": "https://rudaw.net",
+      "camp": "Local party or faction",
+      "control": "Undisclosed / disputed",
+      "affiliation": "Kurdish – KDP",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Rudaw Company (describes itself as independent)",
+      "type": "TV + digital (Ku/Ar/En/Tr)",
+      "based_in": "Erbil",
+      "status": "Active",
+      "notes": "Widely seen as aligned with the KDP, especially Nechirvan Barzani's wing; Masrour Barzani built Kurdistan24 as a rival. Was banned in Syrian Kurdistan over partisan coverage.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Rudaw: about",
+        "MEI"
+      ],
+      "source_links": [
+        "https://www.rudaw.net/english/about"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "speda-tv",
+      "name": "Speda TV",
+      "name_ar": "قناة سبيده",
+      "website": "",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Kurdish – opposition",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Kurdistan Islamic Union",
+      "type": "TV",
+      "based_in": "Kurdistan Region",
+      "status": "Reported suspended by KRG (Aug 2024)",
+      "notes": "Official channel of the Islamist opposition party KIU.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Rudaw"
+      ],
+      "source_links": [
+        "https://www.rudaw.net/english/kurdistan/15082024"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "utv",
+      "name": "UTV",
+      "name_ar": "قناة يو تي في",
+      "website": "https://utv.iq",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Sunni politician / party",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Sarmad al-Khanjar, son of Sunni politician Khamis al-Khanjar",
+      "type": "Satellite TV",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Khamis al-Khanjar is under US Global Magnitsky sanctions (Dec 2019) for corruption and bribery. The CMC has repeatedly suspended UTV's talk show Al-Haq Yuqal (2025 and 2026).",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "CPJ",
+        "Sanctions record"
+      ],
+      "source_links": [
+        "https://cpj.org/2025/05/iraqi-authorities-suspend-political-talk-show-al-haq-yuqal-order-past-episodes-removed/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "zagros-tv",
+      "name": "Zagros TV",
+      "name_ar": "قناة زاگروس",
+      "website": "https://zagrosnews.net/ar",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Kurdish – KDP",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "KDP-aligned",
+      "type": "TV + news agency",
+      "based_in": "Erbil",
+      "status": "Active",
+      "notes": "The CMC fined it 40m dinars (Jan 2026) for broadcasting without a valid licence.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Shafaq",
+        "Media Landscapes"
+      ],
+      "source_links": [
+        "https://shafaq.com/en/society/Iraq-imposes-media-bans-fines-tv-channels-over-broadcast-violations"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "el-sharq-tv-egypt-opposition",
+      "name": "El Sharq TV (Egypt opposition)",
+      "name_ar": "قناة الشرق",
+      "website": "https://elsharq.tv",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Muslim Brotherhood-aligned",
+      "focus": "Egypt",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Chaired by exiled opposition figure Ayman Nour",
+      "type": "Satellite TV",
+      "based_in": "Istanbul",
+      "status": "Not confirmed (money troubles reported)",
+      "notes": "In 2021 Turkey ordered it, Mekameleen and Watan to tone down attacks on Sisi. Not the Saudi Asharq News.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "VOA",
+        "Israel National News"
+      ],
+      "source_links": [
+        "https://www.voanews.com/europe/turkey-asks-brotherhood-tv-channels-dim-criticism-egypt"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "mekameleen",
+      "name": "Mekameleen",
+      "name_ar": "قناة مكملين",
+      "website": "https://mekameleen.tv",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Muslim Brotherhood-aligned",
+      "focus": "Egypt",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Brotherhood-linked Egyptian opposition; Egyptian media allege Qatari funding",
+      "type": "Satellite TV + online",
+      "based_in": "London (left Istanbul in 2021)",
+      "status": "Active from London",
+      "notes": "Forced out of Istanbul in 2021 as Turkey and Egypt reconciled; relaunched without a headquarters.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Middle East Eye",
+        "JNS"
+      ],
+      "source_links": [
+        "https://www.middleeasteye.net/news/egypt-mekameleen-opposition-channel-relaunch-after-closing-offices-turkey"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "nbn",
+      "name": "NBN",
+      "name_ar": "إن بي إن",
+      "website": "https://nbn.com.lb",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Lebanese party / family",
+      "focus": "Lebanon",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Speaker Nabih Berri / Amal Movement",
+      "type": "TV",
+      "based_in": "Beirut",
+      "status": "Active",
+      "notes": "Seen as Amal's official mouthpiece (Amal is Hezbollah's Shia ally).",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Countercurrents"
+      ],
+      "source_links": [
+        "https://countercurrents.org/2026/07/lebanese-media-in-the-age-of-political-conspiracies/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "otv",
+      "name": "OTV",
+      "name_ar": "أو تي في",
+      "website": "https://otv.com.lb",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Lebanese party / family",
+      "focus": "Lebanon",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Free Patriotic Movement (Aoun / Bassil camp)",
+      "type": "TV",
+      "based_in": "Beirut",
+      "status": "Active",
+      "notes": "The FPM's channel.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Countercurrents"
+      ],
+      "source_links": [
+        "https://countercurrents.org/2026/07/lebanese-media-in-the-age-of-political-conspiracies/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-aqsa-tv",
+      "name": "Al-Aqsa TV",
+      "name_ar": "قناة الأقصى",
+      "website": "",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Palestinian faction",
+      "focus": "Palestine",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Hamas",
+      "type": "Satellite TV",
+      "based_in": "Gaza",
+      "status": "Dropped by Eutelsat (Mar 2025)",
+      "notes": "Hamas's channel. Eutelsat stopped carrying it in March 2025 after an Israeli complaint.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "The New Arab"
+      ],
+      "source_links": [
+        "https://www.newarab.com/news/palestinians-slam-us-european-decision-block-al-aqsa-tv"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "libya-al-hadath",
+      "name": "Libya Al-Hadath",
+      "name_ar": "ليبيا الحدث",
+      "website": "",
+      "camp": "Local party or faction",
+      "control": "Party or armed faction",
+      "affiliation": "Armed faction",
+      "focus": "Libya",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Aligned with Khalifa Haftar's forces",
+      "type": "Satellite TV",
+      "based_in": "Benghazi",
+      "status": "Not confirmed",
+      "notes": "Stanford researchers found a group linked to Russia's Yevgeny Prigozhin consulting on the channel.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Stanford Internet Observatory"
+      ],
+      "source_links": [
+        "https://cyber.fsi.stanford.edu/node/20644"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-baghdadia-tv",
+      "name": "Al-Baghdadia TV",
+      "name_ar": "قناة البغدادية",
+      "website": "https://albaghdadia.com",
+      "camp": "Local private owner",
+      "control": "Businessman-owned",
+      "affiliation": "Businessman / politician-owned",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Awn Hussain al-Khashlok",
+      "type": "Satellite TV",
+      "based_in": "Cairo, Egypt",
+      "status": "Baghdad office shut (Aug 2025)",
+      "notes": "Nationalist line. Authorities raided its Baghdad office in 2025 and director Ali al-Dhabhawi got 3 years in jail after criticising the intelligence service; the CMC says it has no licence. Also shut in 2012 and 2016.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "CPJ",
+        "Jurist"
+      ],
+      "source_links": [
+        "https://cpj.org/2025/08/iraqi-authorities-shutter-al-baghdadia-tv-jail-director-for-3-years/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-rasheed-tv",
+      "name": "Al-Rasheed TV",
+      "name_ar": "قناة الرشيد",
+      "website": "https://alrasheedmedia.com",
+      "camp": "Local private owner",
+      "control": "Businessman-owned",
+      "affiliation": "Businessman / politician-owned",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Saad Asim al-Janabi (head of the Iraqi Republican Rally party) and his son",
+      "type": "Satellite TV",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Its CEO Nizar Dhanoun was reportedly shot dead in Baghdad in Feb 2020. The CMC warned the channel in June 2026 under its hate-speech rules.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Rudaw",
+        "Shafaq"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Al_Rasheed_TV"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-sharqiya",
+      "name": "Al-Sharqiya",
+      "name_ar": "قناة الشرقية",
+      "website": "https://alsharqiya.com",
+      "camp": "Local private owner",
+      "control": "Businessman-owned",
+      "affiliation": "Businessman / politician-owned",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Saad al-Bazzaz (media tycoon; also owns the Azzaman newspaper)",
+      "type": "Satellite TV",
+      "based_in": "Dubai / Baghdad",
+      "status": "Active",
+      "notes": "Iraq's first private satellite channel. Bazzaz is a Sunni nationalist from Mosul and a critic of Shia-led governments; militias nicknamed it 'Al-Baathiya' over his Saddam-era past.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Al_Sharqiya"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "dijlah-tv",
+      "name": "Dijlah TV",
+      "name_ar": "قناة دجلة",
+      "website": "https://dijlah.tv",
+      "camp": "Local private owner",
+      "control": "Businessman-owned",
+      "affiliation": "Businessman / politician-owned",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Ali al-Zaidi, Iraq's Prime Minister since May 2026 (bought it from the Karbouli brothers)",
+      "type": "Satellite TV",
+      "based_in": "Amman, Jordan (+ Baghdad office)",
+      "status": "Active",
+      "notes": "Owned by the sitting PM. Al-Zaidi chaired Al-Janoob Islamic Bank, which Al-Monitor reports has been accused of money laundering. Under its former Sunni owner Jamal al-Karbouli (Al-Hal party), its Baghdad office was torched by Shia protesters in 2020.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Asharq Al-Awsat",
+        "Al-Monitor",
+        "Al Jazeera"
+      ],
+      "source_links": [
+        "https://english.aawsat.com/node/5267628"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "iraq-al-hadath",
+      "name": "Iraq Al-Hadath",
+      "name_ar": "قناة العراق الحدث",
+      "website": "",
+      "camp": "Local private owner",
+      "control": "Businessman-owned",
+      "affiliation": "Businessman / politician-owned",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Sheikh Bilal al-Maliki (businessman, Bani Malik tribal leader)",
+      "type": "Satellite TV",
+      "based_in": "Baghdad",
+      "status": "Active, under regulator penalties",
+      "notes": "Launched 2025; briefly shut in July 2025. In Sept 2026 the Communications Minister accused it of extortion, a presenter was arrested and the CMC suspended its show Sawt Al-Shaab for 90 days. Not the Saudi Al Hadath.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "CPJ",
+        "Shafaq"
+      ],
+      "source_links": [
+        "https://cpj.org/2025/07/iraqi-authorities-shut-down-iraq-alhadath-channel-without-clear-explanation/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-jadeed",
+      "name": "Al Jadeed",
+      "name_ar": "الجديد",
+      "website": "https://aljadeed.tv",
+      "camp": "Local private owner",
+      "control": "Businessman-owned",
+      "affiliation": "Lebanese party / family",
+      "focus": "Lebanon",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Tahsin Khayat family",
+      "type": "TV",
+      "based_in": "Beirut",
+      "status": "Active",
+      "notes": "Critics say its editorial line shifts with its funding sources.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "RSF",
+        "Countercurrents"
+      ],
+      "source_links": [
+        "https://rsf.org/en/country/lebanon"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "lbci",
+      "name": "LBCI",
+      "name_ar": "إل بي سي آي",
+      "website": "https://lbcgroup.tv",
+      "camp": "Local private owner",
+      "control": "Businessman-owned",
+      "affiliation": "Lebanese party / family",
+      "focus": "Lebanon",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Pierre Daher (Daher-Saad family), who broke with the Lebanese Forces",
+      "type": "TV",
+      "based_in": "Beirut",
+      "status": "Active",
+      "notes": "One of Lebanon's three most-watched channels.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "RSF",
+        "Countercurrents"
+      ],
+      "source_links": [
+        "https://rsf.org/en/country/lebanon"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "mtv-lebanon",
+      "name": "MTV Lebanon",
+      "name_ar": "إم تي في",
+      "website": "https://mtv.com.lb",
+      "camp": "Local private owner",
+      "control": "Businessman-owned",
+      "affiliation": "Lebanese party / family",
+      "focus": "Lebanon",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Murr family (Michel Murr)",
+      "type": "TV",
+      "based_in": "Beirut",
+      "status": "Active",
+      "notes": "Known for echoing the Lebanese Forces' line.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "RSF",
+        "Countercurrents"
+      ],
+      "source_links": [
+        "https://rsf.org/en/country/lebanon"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "roya-tv",
+      "name": "Roya TV",
+      "name_ar": "رؤيا",
+      "website": "https://royanews.tv",
+      "camp": "Local private owner",
+      "control": "Businessman-owned",
+      "affiliation": "Private / businessman-owned",
+      "focus": "Jordan",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Sayegh Group",
+      "type": "TV",
+      "based_in": "Amman",
+      "status": "Active",
+      "notes": "Popular private Jordanian channel (news and entertainment).",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Roya_TV"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "ennahar-tv",
+      "name": "Ennahar TV",
+      "name_ar": "قناة النهار",
+      "website": "https://ennaharonline.com",
+      "camp": "Local private owner",
+      "control": "Businessman-owned",
+      "affiliation": "Private / businessman-owned",
+      "focus": "Algeria",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Ennahar Group (founder Anis Rahmani)",
+      "type": "News TV",
+      "based_in": "Algiers",
+      "status": "Active",
+      "notes": "Algeria's biggest private news channel, long seen as close to the Bouteflika clan. Rahmani was jailed for 10 years for corruption in 2022.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "CPJ",
+        "The New Arab"
+      ],
+      "source_links": [
+        "https://cpj.org/2020/11/algerian-ennahar-tv-director-anis-rahmani-sentenced-to-5-years-in-prison/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "daraj-media",
+      "name": "Daraj Media",
+      "name_ar": "درج",
+      "website": "https://daraj.media",
+      "camp": "Independent",
+      "control": "Independent",
+      "affiliation": "Independent",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Independent digital outlet",
+      "type": "Digital news / investigations",
+      "based_in": "Beirut",
+      "status": "Active",
+      "notes": "Pan-Arab investigative platform highlighted by the Global Investigative Journalism Network.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "GIJN"
+      ],
+      "source_links": [
+        "https://gijn.org/stories/mena-focus-investigative-journalism-regional-overview/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "plus-964-media",
+      "name": "+964 Media",
+      "name_ar": "شبكة 964",
+      "website": "https://964media.com",
+      "camp": "Independent",
+      "control": "Independent",
+      "affiliation": "Private / independent",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Led by Hiwa Osman; funded by private-sector backers and European press-freedom donors",
+      "type": "Digital news",
+      "based_in": "Iraq-wide (Baghdad / Erbil)",
+      "status": "Active",
+      "notes": "Network of citizen reporters across the provinces; avoids opinion journalism.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "964 Media",
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://en.964media.com/48377/"
+      ],
+      "other_links": [
+        "https://en.964media.com"
+      ]
+    },
+    {
+      "id": "al-mada",
+      "name": "Al-Mada",
+      "name_ar": "جريدة المدى",
+      "website": "https://almadapaper.net",
+      "camp": "Independent",
+      "control": "Independent",
+      "affiliation": "Private / independent",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Al-Mada Foundation (Fakhri Karim)",
+      "type": "Daily newspaper",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Long regarded as one of Iraq's respected independent dailies; liberal and secular.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Media_in_Iraq"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-rabiaa-tv",
+      "name": "Al-Rabiaa TV",
+      "name_ar": "قناة الرابعة",
+      "website": "https://alrabiaa.tv",
+      "camp": "Independent",
+      "control": "Undisclosed / disputed",
+      "affiliation": "Private / independent",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Private (ownership not publicly clear)",
+      "type": "Satellite TV",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Kata'ib Hezbollah's front group Raba Allah threatened to burn it down (Apr 2025); Sadrist supporters stormed it in 2022.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "CPJ"
+      ],
+      "source_links": [
+        "https://cpj.org/2025/04/armed-group-threatens-iraqs-al-rabiaa-tv-after-report-on-iran-us-talks/"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-sumaria",
+      "name": "Al-Sumaria",
+      "name_ar": "قناة السومرية",
+      "website": "https://alsumaria.tv",
+      "camp": "Independent",
+      "control": "Businessman-owned",
+      "affiliation": "Private / independent",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Group of private businessmen (chairman & CEO Chafic Tabet)",
+      "type": "Satellite TV + Sumer FM",
+      "based_in": "Baghdad (offices in Lebanon, UAE, Jordan)",
+      "status": "Active",
+      "notes": "Generally seen as independent and liberal-leaning; full ownership is not published.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Wikipedia",
+        "Communicate"
+      ],
+      "source_links": [
+        "https://en.wikipedia.org/wiki/Al_Sumaria"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "shafaq-news",
+      "name": "Shafaq News",
+      "name_ar": "وكالة شفق نيوز",
+      "website": "https://shafaq.com",
+      "camp": "Independent",
+      "control": "Independent",
+      "affiliation": "Private / independent",
+      "focus": "Iraq",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Shafaq Foundation of the Feyli Kurds (chair Ali Hussein Feyli)",
+      "type": "News agency (Ar/Ku/En)",
+      "based_in": "Baghdad",
+      "status": "Active",
+      "notes": "Rated 'least biased' by Media Bias/Fact Check; has a content partnership with the BBC.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Shafaq: about",
+        "MBFC"
+      ],
+      "source_links": [
+        "https://shafaq.com/en/who-we-are"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "mada-masr",
+      "name": "Mada Masr",
+      "name_ar": "مدى مصر",
+      "website": "https://madamasr.com",
+      "camp": "Independent",
+      "control": "Independent",
+      "affiliation": "Independent",
+      "focus": "Egypt",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Independent newsroom (editor-in-chief Lina Attalah)",
+      "type": "Digital news",
+      "based_in": "Cairo",
+      "status": "Court-ordered closure (Oct 2026)",
+      "notes": "Blocked in Egypt since 2017. On 27 Oct 2026 a Cairo court ordered it closed and fined Attalah; rights groups call it one of Egypt's last independent newsrooms.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Al Jazeera",
+        "The New Arab"
+      ],
+      "source_links": [
+        "https://aljazeera.com/news/2026/10/27/egypt-orders-closure-of-leading-independent-news-site-mada-masr"
+      ],
+      "other_links": []
+    }
+  ]
+}
