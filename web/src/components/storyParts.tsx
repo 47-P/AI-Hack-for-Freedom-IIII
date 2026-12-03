@@ -1,0 +1,249 @@
+import { useState, type ReactNode } from 'react'
+import { campColor, emotionColor } from '../camps'
+import { useI18n } from '../i18n'
+import { useMeta, useNames } from '../meta'
+import { href } from '../router'
+import type { Article, DisputedClaim, StoryDetail } from '../types'
+import { CampDot, EmotionChip, Loaded, coverageEntries } from './ui'
+
+type Rec = Record<string, unknown>
+
+/* ---------- Who covered it: donut chart ---------- */
+
+function arc(cx: number, cy: number, r0: number, r1: number, a0: number, a1: number) {
+  const p = (r: number, a: number) => [cx + r * Math.sin(a), cy - r * Math.cos(a)].map((v) => v.toFixed(2)).join(' ')
+  const large = a1 - a0 > Math.PI ? 1 : 0
+  return `M ${p(r1, a0)} A ${r1} ${r1} 0 ${large} 1 ${p(r1, a1)} L ${p(r0, a1)} A ${r0} ${r0} 0 ${large} 0 ${p(r0, a0)} Z`
+}
+
+export function CoveragePie({ coverage, missing }: { coverage: Record<string, number>; missing: string[] }) {
+  const { t, tn, list } = useI18n()
+  const names = useNames()
+  const [hot, setHot] = useState<string | null>(null)
+  const entries = coverageEntries(coverage)
+  const total = entries.reduce((n, [, v]) => n + v, 0)
+  const pct = (n: number) => Math.round((n / Math.max(total, 1)) * 100)
+  const C = 100
+  const R1 = 92
+  const R0 = 58
+  let a = 0
+  const slices = entries.map(([c, n]) => {
+    const a0 = a
+    a += (n / total) * Math.PI * 2
+    return { c, n, a0, a1: a }
+  })
+  const focus = hot ? entries.find(([c]) => c === hot) : null
+
+  return (
+    <div className="pie-wrap">
+      <svg
+        viewBox="0 0 200 200"
+        className="pie"
+        role="img"
+        aria-label={`${t('coverageLabel')}: ${list(entries.map(([c, n]) => `${names.camp(c)} ${n} (${pct(n)}%)`))}`}
+        onMouseLeave={() => setHot(null)}
+      >
+        {slices.length === 1 ? (
+          <circle cx={C} cy={C} r={(R0 + R1) / 2} fill="none" stroke={campColor(slices[0].c)} strokeWidth={R1 - R0} />
+        ) : (
+          slices.map((s) => (
+            <path
+              key={s.c}
+              d={arc(C, C, R0, R1, s.a0, s.a1)}
+              fill={campColor(s.c)}
+              stroke="var(--surface)"
+              strokeWidth="2"
+              strokeLinejoin="round"
+              opacity={hot && hot !== s.c ? 0.3 : 1}
+              onMouseEnter={() => setHot(s.c)}
+            >
+              <title>{`${names.camp(s.c)}: ${tn('articles', s.n)} (${pct(s.n)}%)`}</title>
+            </path>
+          ))
+        )}
+        <text x={C} y={C - 4} textAnchor="middle" className="pie-big">
+          {focus ? `${pct(focus[1])}%` : total}
+        </text>
+        <text x={C} y={C + 18} textAnchor="middle" className="pie-small">
+          {focus ? names.camp(focus[0]) : tn('articles', total).replace(/^\d+\s*/, '')}
+        </text>
+      </svg>
+      <ul className="pie-legend">
+        {entries.map(([c, n]) => (
+          <li
+            key={c}
+            className={hot && hot !== c ? 'dim' : ''}
+            onMouseEnter={() => setHot(c)}
+            onMouseLeave={() => setHot(null)}
+          >
+            <CampDot id={c} size={12} />
+            <span className="grow">{names.camp(c)}</span>
+            <b>{n}</b>
+            <span className="muted pct">{pct(n)}%</span>
+          </li>
+        ))}
+        {missing.length > 0 && (
+          <li className="missing">
+            <span className="dot hollow" aria-hidden="true" />
+            <span className="grow">
+              {t('notCovered')}: {list(missing.map(names.camp))}
+            </span>
+          </li>
+        )}
+      </ul>
+    </div>
+  )
+}
+
+/* ---------- Agreed facts with key words in bold ---------- */
+
+const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
+export function Highlighted({ text, terms }: { text: string; terms: string[] }) {
+  const parts = [...new Set(terms.filter((x) => x && x.length > 1))].sort((a, b) => b.length - a.length).map(esc)
+  // Numbers (Latin or Arabic-Indic digits), plus the given terms as whole words.
+  const alts = ['[0-9٠-٩]+(?:[.,][0-9٠-٩]+)*%?', ...parts]
+  const re = new RegExp(`(?<![\\p{L}\\p{N}])(${alts.join('|')})(?![\\p{L}\\p{N}])`, 'gu')
+  const out: ReactNode[] = []
+  let last = 0
+  for (const m of text.matchAll(re)) {
+    const i = m.index ?? 0
+    if (i > last) out.push(text.slice(last, i))
+    out.push(<strong key={i}>{m[0]}</strong>)
+    last = i + m[0].length
+  }
+  out.push(text.slice(last))
+  return <>{out}</>
+}
+
+/* ---------- Where they differ: asserted vs disputed, camp (outlets) ---------- */
+
+function SideList({ camps, outlets, label }: { camps: string[]; outlets: string[]; label: string }) {
+  const { t, lang } = useI18n()
+  const names = useNames()
+  const meta = useMeta()
+  const byCamp = new Map<string, string[]>()
+  for (const c of camps) byCamp.set(c, [])
+  for (const o of outlets) {
+    const c = meta.outlet(o)?.camp || 'unknown'
+    byCamp.set(c, [...(byCamp.get(c) || []), o])
+  }
+  return (
+    <div className="side">
+      <p className="side-h">{label}</p>
+      {byCamp.size === 0 ? (
+        <p className="muted small">{t('none')}</p>
+      ) : (
+        <ul className="side-list">
+          {[...byCamp.entries()].map(([c, os]) => (
+            <li key={c}>
+              <CampDot id={c} />
+              <span>
+                <b>{names.camp(c)}</b>
+                {os.length > 0 && (
+                  <span className="muted">
+                    {' ('}
+                    {os.map((o, i) => (
+                      <span key={o}>
+                        {i > 0 && (lang === 'ar' ? '، ' : ', ')}
+                        <a href={href.outlet(o)}>{names.outlet(o)}</a>
+                      </span>
+                    ))}
+                    {')'}
+                  </span>
+                )}
+              </span>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  )
+}
+
+export function ClaimCard({ c, n }: { c: DisputedClaim; n: number }) {
+  const { t, pick } = useI18n()
+  return (
+    <article className="claim-card">
+      <p className="claim">
+        <span className="claim-n" aria-hidden="true">{n}</span>
+        {pick(c as unknown as Rec, 'claim')}
+      </p>
+      <div className="sides">
+        <SideList label={t('assertedBy')} camps={c.asserted_by} outlets={c.asserted_by_outlets || []} />
+        <SideList label={t('disputedBy')} camps={c.disputed_by} outlets={c.disputed_by_outlets || []} />
+      </div>
+    </article>
+  )
+}
+
+/* ---------- Emotional tone by camp, with the reasons ---------- */
+
+export function EmotionByCamp({ s }: { s: StoryDetail }) {
+  const { t, tn, lang, pick } = useI18n()
+  const names = useNames()
+  const meta = useMeta()
+  const [open, setOpen] = useState<string | null>(null)
+  const campOf = (a: Article) => meta.outlet(a.outlet_id)?.camp || 'unknown'
+  const rows = Object.entries(s.emotion_by_camp).sort((a, b) => b[1] - a[1])
+
+  return (
+    <div className="emo-list">
+      {rows.map(([cid, v]) => {
+        const arts = s.articles.filter((a) => campOf(a) === cid).sort((a, b) => b.emotion - a.emotion)
+        const words = [...new Set(arts.flatMap((a) => a.loaded_phrases.map((p) => (lang === 'en' && p.text_en ? p.text_en : p.text))))]
+        const isOpen = open === cid
+        return (
+          <div key={cid} className={`emo-item${isOpen ? ' open' : ''}`}>
+            <button type="button" className="emo-head" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : cid)}>
+              <span className="emo-name"><CampDot id={cid} />{names.camp(cid)}</span>
+              <span className="meter" aria-hidden="true">
+                <span style={{ width: `${Math.max(2, Math.min(100, v))}%`, background: emotionColor(v) }} />
+              </span>
+              <span className="num">{Math.round(v)}</span>
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="emo-chev">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
+            {words.length > 0 && (
+              <div className="emo-words" aria-label={t('emoKeywords')}>
+                {words.slice(0, isOpen ? undefined : 3).map((w) => (
+                  <span key={w} className="kw" lang={lang === 'en' ? undefined : 'ar'}>{w}</span>
+                ))}
+                {!isOpen && words.length > 3 && <span className="muted small">+{words.length - 3}</span>}
+              </div>
+            )}
+            {isOpen && (
+              <div className="emo-why">
+                <p className="small muted">{t('emoWhy', { a: tn('articles', arts.length) })}</p>
+                {arts.map((a, i) => (
+                  <div key={`${a.url}-${i}`} className="emo-art">
+                    <div className="row wrap gap8 center small">
+                      <a href={href.outlet(a.outlet_id)} className="strong">{names.outlet(a.outlet_id)}</a>
+                      <span className="push row gap6 center"><EmotionChip value={a.emotion} /><span className="num">{Math.round(a.emotion)}</span></span>
+                    </div>
+                    <p className="emo-title" {...(lang === 'en' && a.title_en ? { lang: 'en' } : { lang: 'ar', dir: 'rtl' })}>
+                      {lang === 'en' && a.title_en ? a.title_en : a.title}
+                    </p>
+                    {a.loaded_phrases.length === 0 ? (
+                      <p className="small muted">{t('emoNoPhrases')}</p>
+                    ) : (
+                      <ul className="why-list">
+                        {a.loaded_phrases.map((p, j) => (
+                          <li key={j}>
+                            <Loaded text={p.text} en={lang === 'en' ? p.text_en || undefined : undefined} why="" />
+                            <span className="small">{pick(p as unknown as Rec, 'why')}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        )
+      })}
+    </div>
+  )
+}

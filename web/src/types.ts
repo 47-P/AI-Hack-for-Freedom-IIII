@@ -99,6 +99,9 @@ export interface Article {
 export interface AgreedFact {
   text_ar: string
   text_en: string
+  /** Exact substrings of the text to show in bold (optional). */
+  highlights_ar?: string[]
+  highlights_en?: string[]
 }
 
 export interface DisputedClaim {

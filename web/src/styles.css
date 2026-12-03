@@ -310,3 +310,56 @@ th { font-weight: 600; color: var(--muted); background: var(--surface-2); white-
   * { scroll-behavior: auto !important; transition: none !important; }
 }
 .term-en { display: block; font-weight: 400; white-space: normal; }
+
+/* Who covered it: donut */
+.pie-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 32px; }
+.pie { width: 200px; height: 200px; flex: none; }
+.pie path { transition: opacity 0.15s; cursor: default; }
+.pie-big { fill: var(--ink); font-size: 34px; font-weight: 700; font-family: var(--font); }
+.pie-small { fill: var(--muted); font-size: 13px; font-family: var(--font); }
+.pie-legend { list-style: none; margin: 0; padding: 0; flex: 1 1 260px; display: flex; flex-direction: column; gap: 2px; font-size: 15px; }
+.pie-legend li { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 8px; transition: opacity 0.15s; }
+.pie-legend li:hover { background: var(--surface-2); }
+.pie-legend li.dim { opacity: 0.4; }
+.pie-legend .pct { width: 3.2em; text-align: end; font-variant-numeric: tabular-nums; }
+.pie-legend b { font-variant-numeric: tabular-nums; }
+.pie-legend .missing { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); border-radius: 0; margin-top: 6px; padding-top: 10px; }
+
+/* Agreed facts */
+.facts strong { color: var(--ink); font-weight: 700; }
+
+/* Where they differ */
+.claim-card { border: 1px solid var(--line); border-radius: 14px; background: var(--surface-2); overflow: hidden; }
+.claim-card .claim { display: flex; gap: 12px; align-items: flex-start; padding: 16px; font-weight: 600; color: var(--ink); }
+.claim-n { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--surface-3); display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: var(--ink-2); margin-top: 2px; }
+.sides { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.side { padding: 14px 16px; min-width: 0; }
+.side + .side { border-inline-start: 1px solid var(--line); }
+.side-h { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
+.side-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 1.6; }
+.side-list li { display: flex; gap: 8px; align-items: baseline; }
+.side-list .dot { position: relative; top: 1px; }
+.side-list a { color: var(--ink-2); }
+
+/* Emotional tone by camp */
+.emo-list { display: flex; flex-direction: column; gap: 8px; }
+.emo-item { border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); }
+.emo-item.open { border-color: #4A4E56; }
+.emo-head { width: 100%; display: grid; grid-template-columns: minmax(110px, 180px) 1fr 32px 20px; gap: 12px; align-items: center; padding: 12px 14px; border: 0; background: transparent; text-align: start; min-height: 48px; border-radius: 12px; }
+.emo-head:hover { background: var(--surface-3); }
+.emo-name { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
+.emo-chev { color: var(--muted); transition: transform 0.15s; }
+.emo-item.open .emo-chev { transform: rotate(180deg); }
+.emo-words { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 0 14px 12px; }
+.kw { font-size: 13px; padding: 2px 10px; border-radius: 999px; background: var(--mark); color: var(--ink); }
+.emo-why { border-top: 1px solid var(--line); padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+.emo-art { display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 10px; background: var(--surface); }
+.emo-title { font-weight: 600; line-height: 1.6; }
+.why-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.why-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: var(--ink-2); }
+
+@media (max-width: 760px) {
+  .pie { width: 170px; height: 170px; margin-inline: auto; }
+  .side { padding: 12px; }
+  .emo-head { grid-template-columns: minmax(90px, 1fr) 1fr 28px 18px; gap: 8px; }
+}

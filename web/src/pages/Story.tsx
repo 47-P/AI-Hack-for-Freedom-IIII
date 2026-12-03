@@ -3,15 +3,13 @@ import { loadStory, useLoad } from '../data'
 import { timeAgo, useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
 import { href } from '../router'
-import { campColor, emotionColor } from '../camps'
+import { campColor } from '../camps'
+import { ClaimCard, CoveragePie, EmotionByCamp, Highlighted } from '../components/storyParts'
 import { prefs } from '../store'
 import type { Article, StoryDetail } from '../types'
 import {
   BlindIcon,
   CampChip,
-  CampDot,
-  CoverageBar,
-  CoverageLegend,
   EmotionChip,
   Loaded,
   SaveButton,
@@ -69,8 +67,7 @@ function StoryView({ s }: { s: StoryDetail }) {
       </section>
 
       <Section id="cov" title={t('whoCovered')} sub={t('whoCoveredSub')}>
-        <CoverageBar coverage={s.coverage} height={14} />
-        <CoverageLegend coverage={s.coverage} missing={s.missing_camps} />
+        <CoveragePie coverage={s.coverage} missing={s.missing_camps} />
       </Section>
 
       <div className="split">
@@ -79,7 +76,12 @@ function StoryView({ s }: { s: StoryDetail }) {
             <Section id="agree" title={t('agreed')} sub={t('agreedSub')} tone="agree">
               <ul className="facts">
                 {s.agreed_facts.map((f, i) => (
-                  <li key={i}>{pick(f as unknown as Rec, 'text')}</li>
+                  <li key={i}>
+                    <Highlighted
+                      text={pick(f as unknown as Rec, 'text')}
+                      terms={(lang === 'ar' ? f.highlights_ar : f.highlights_en)?.length ? (lang === 'ar' ? f.highlights_ar! : f.highlights_en!) : storyTags(s, lang).map((x) => x.label)}
+                    />
+                  </li>
                 ))}
               </ul>
             </Section>
@@ -89,29 +91,7 @@ function StoryView({ s }: { s: StoryDetail }) {
             <Section id="differ" title={t('differ')} sub={t('differSub')}>
               <div className="stack gap14">
                 {s.disputed_claims.map((c, i) => (
-                  <div key={i} className="inner stack gap10">
-                    <p className="claim">{pick(c as unknown as Rec, 'claim')}</p>
-                    <div className="row wrap gap6 small center">
-                      {c.asserted_by.length > 0 && (
-                        <>
-                          <span className="muted">{t('assertedBy')}:</span>
-                          {c.asserted_by.map((cid) => <CampChip key={cid} id={cid} />)}
-                          {!!c.asserted_by_outlets?.length && (
-                            <span className="muted">({list(c.asserted_by_outlets.map(names.outlet))})</span>
-                          )}
-                        </>
-                      )}
-                      {c.disputed_by.length > 0 && (
-                        <>
-                          <span className="muted push">{t('disputedBy')}:</span>
-                          {c.disputed_by.map((cid) => <CampChip key={cid} id={cid} dashed />)}
-                          {!!c.disputed_by_outlets?.length && (
-                            <span className="muted">({list(c.disputed_by_outlets.map(names.outlet))})</span>
-                          )}
-                        </>
-                      )}
-                    </div>
-                  </div>
+                  <ClaimCard key={i} c={c} n={i + 1} />
                 ))}
               </div>
             </Section>
@@ -186,8 +166,8 @@ function StoryView({ s }: { s: StoryDetail }) {
           )}
         </div>
 
+        {s.conflict_flags.length > 0 && (
         <aside className="split-side stack gap24">
-          {s.conflict_flags.length > 0 && (
             <Section
               id="coi"
               tone="warn"
@@ -211,25 +191,15 @@ function StoryView({ s }: { s: StoryDetail }) {
                 ))}
               </div>
             </Section>
-          )}
-
-          {emotions.length > 0 && (
-            <Section id="emo" title={t('emotionByCamp')} sub={t('emotionSub')}>
-              <div className="stack gap12">
-                {emotions.map(([cid, v]) => (
-                  <div key={cid} className="emo-row">
-                    <span className="row gap6 center"><CampDot id={cid} />{names.camp(cid)}</span>
-                    <span className="meter" role="img" aria-label={`${names.camp(cid)}: ${Math.round(v)}/100`}>
-                      <span style={{ width: `${Math.max(2, Math.min(100, v))}%`, background: emotionColor(v) }} />
-                    </span>
-                    <span className="num">{Math.round(v)}</span>
-                  </div>
-                ))}
-              </div>
-            </Section>
-          )}
         </aside>
+        )}
       </div>
+
+      {emotions.length > 0 && (
+        <Section id="emo" title={t('emotionByCamp')} sub={t('emotionSub')}>
+          <EmotionByCamp s={s} />
+        </Section>
+      )}
 
       {grouped.length > 0 && (
         <Section id="arts" title={t('allArticles')} sub={t('allArticlesSub')}>
