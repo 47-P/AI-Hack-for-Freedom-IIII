@@ -52,63 +52,6 @@
    }
   },
   {
-   "id": "89a086857aac",
-   "headline_ar": "مقتل أربعة ضباط سوريين بينهم قائد البحرية في السعودية وتضارب الروايات بين حادث تدريب وضربة حوثية",
-   "headline_en": "Four Syrian officers, including the navy commander, killed in Saudi Arabia amid conflicting accounts of a training accident or a Houthi strike",
-   "summary_ar": "قُتل أربعة ضباط سوريين بينهم قائد القوات البحرية وأصيب آخرون في السعودية يوم الخميس. قالت دمشق والرياض إنهم قضوا في حادث خلال تدريب عسكري مشترك وأعلنتا لجنة تحقيق مشتركة، بينما نقلت رويترز وأسوشيتد برس عن مسؤولين، وقال مسؤولون حوثيون، إنهم قُتلوا بضربة حوثية على قاعدة سعودية.",
-   "summary_en": "Four Syrian officers, including the navy commander, were killed and others injured in Saudi Arabia on Thursday. Damascus and Riyadh said they died in an accident during joint training and announced a joint investigation, while Reuters and AP cited officials, and Houthi officials said, that a Houthi strike on a Saudi base killed them.",
-   "first_seen": "2026-12-03T11:43:13Z",
-   "last_updated": "2026-12-04T08:24:47Z",
-   "article_count": 14,
-   "outlet_count": 11,
-   "coverage": {
-    "united-states": 4,
-    "iran-allies": 4,
-    "european": 1,
-    "saudi-arabia": 1,
-    "israel": 3,
-    "uae": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "qatar"
-    ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
-   },
-   "emotion_avg": 16,
-   "emotion_by_camp": {
-    "united-states": 11,
-    "iran-allies": 21,
-    "european": 15,
-    "saudi-arabia": 30,
-    "israel": 13,
-    "uae": 10
-   },
-   "tags": [
-    "Syria",
-    "Saudi Arabia",
-    "Houthis",
-    "Yemen"
-   ],
-   "tags_ar": [
-    "سوريا",
-    "السعودية",
-    "الحوثيون",
-    "اليمن"
-   ],
-   "image": {
-    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2015-04-21T000000Z_703777088_GF10000067514_RTRMADP_3_YEMEN-SECURITY.jpg?fit=1200%2C817&ssl=1",
-    "outlet_id": "alhurra",
-    "article_url": "https://alhurra.com/59195"
-   }
-  },
-  {
    "id": "6ef8025248e3",
    "headline_ar": "تصعيد بين الحكومة اللبنانية وحزب الله بعد إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
    "headline_en": "Lebanese government and Hezbollah escalate after Dahr al-Baidar explosives case is referred to the Judicial Council",
@@ -937,5 +880,8 @@
     "article_url": "https://aawsat.com/node/5348844"
    }
   }
- ]
+ ],
+ "merged": {
+  "89a086857aac": "923720908687"
+ }
 }

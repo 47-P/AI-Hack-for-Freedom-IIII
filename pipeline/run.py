@@ -431,6 +431,26 @@ def pinned_story_ids() -> list[str]:
     return [b["story_id"] for b in json.loads(BRIEFINGS.read_text(encoding="utf-8")).get("briefings", [])]
 
 
+def same_story(story: dict, pinned: list[dict]) -> str | None:
+    """The id of the pinned story that `story` repeats, if any: they share at least three articles
+    and at least half of the smaller story's articles. Related follow-ups share fewer and stay apart."""
+    urls = {a["url"] for a in story.get("articles", []) if a.get("url")}
+    for p in pinned:
+        purls = {a["url"] for a in p.get("articles", []) if a.get("url")}
+        shared = len(urls & purls)
+        if shared >= 3 and shared * 2 >= min(len(urls), len(purls)):
+            return p["id"]
+    return None
+
+
+def old_merged(out_dir) -> dict:
+    """The duplicate ids folded into pinned stories by earlier runs (stories.json "merged")."""
+    try:
+        return dict(json.loads((out_dir / "stories.json").read_text(encoding="utf-8")).get("merged", {}))
+    except (OSError, ValueError):
+        return {}
+
+
 def write_outputs(stories, outlets, report, all_camps):
     now = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     used_camps = {o["camp_id"] for o in outlets.values()}
@@ -456,16 +476,30 @@ def write_outputs(stories, outlets, report, all_camps):
     # Stories with a briefing video are kept as they were when the video was made (and hand-checked),
     # until the video is taken out of briefings.json. This holds even when a run finds the same story
     # again with new articles: the saved file wins over the fresh analysis.
+    pinned = []
     for sid in pinned_story_ids():
         path = out_dir / "stories" / f"{sid}.json"
         if path.exists():
             stories = [s for s in stories if s["id"] != sid]
             s = json.loads(path.read_text(encoding="utf-8"))
             s = enrich(s, outlets, all_camps)  # adds only missing Shorts fields; hand-checked text is not touched
-            stories.append(s)
+            pinned.append(s)
+    # A fresh run can find a pinned story again under a new id (its set of articles changed). Such a
+    # duplicate is folded into the pinned story, so readers land on the page with the video. The old id
+    # is kept in "merged" so a saved link to it can be sent to the pinned story.
+    merged = old_merged(out_dir)
+    for s in list(stories):
+        into = same_story(s, pinned)
+        if into:
+            log(f"  '{s['headline_en']}' ({s['id']}) is the pinned story {into}; folded into it")
+            merged[s["id"]] = into
+            stories.remove(s)
+    pinned_ids = {p["id"] for p in pinned}
+    merged = {k: v for k, v in merged.items() if v in pinned_ids}
+    stories += pinned
     stories.sort(key=lambda s: (s["outlet_count"], s["last_updated"]), reverse=True)
     index = {"generated_at": now, "window_hours": config.WINDOW_HOURS,
-             "stories": [{k: s[k] for k in SUMMARY_KEYS} for s in stories]}
+             "stories": [{k: s[k] for k in SUMMARY_KEYS} for s in stories], "merged": merged}
     (out_dir / "stories.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     keep = {f"{s['id']}.json" for s in stories}
     for f in (out_dir / "stories").glob("*.json"):
