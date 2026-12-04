@@ -939,6 +939,9 @@ html[dir='rtl'] .cbar-seg { transform-origin: right center; }
 .topbar-inner .push { display: none; }
 .tb-tabs { display: flex; align-items: stretch; gap: 2px; max-width: 1320px; margin: 0 auto; padding: 0 12px; overflow-x: auto; scrollbar-width: none; }
 .tb-tabs::-webkit-scrollbar { display: none; }
+/* Centred when the row fits; when it overflows (phones) the auto margins collapse and it scrolls from the first tab. */
+.tb-tabs > :first-child { margin-inline-start: auto; }
+.tb-tabs > :last-child { margin-inline-end: auto; }
 .tb-tabs a { position: relative; flex: none; padding: 12px 14px 14px; color: var(--ink-2); font-size: 15px; font-weight: 600; white-space: nowrap; text-decoration: none; }
 .tb-tabs a:hover { color: var(--ink); }
 .tb-tabs a.on { color: var(--link); }
