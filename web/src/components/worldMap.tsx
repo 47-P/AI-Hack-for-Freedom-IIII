@@ -3,15 +3,16 @@ import { campColor } from '../camps'
 import { asset, loadStory } from '../data'
 import { useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
-import type { Article, StorySummary } from '../types'
+import type { Article, BlindspotCheck, StorySummary } from '../types'
 import { OutletLogo } from './outletLogo'
-import { coverageEntries } from './ui'
+import { coverageEntries, FoundIcon } from './ui'
 
 /**
  * Who covered a story, on a world map. Each outlet is placed in the country behind it: the state or owner that
  * funds it, or, when the funding is undisclosed or the outlet is independent, the country it is based in
  * (outlets.json: map_country, map_country_basis). Countries take their camp's colour; tap, hover or focus one
- * to see its outlets and how many articles each published on this story.
+ * to see its outlets and how many articles each published on this story. Outlets that only the follow-up search
+ * found (blindspot_check.found) are placed too, marked as found by that search rather than counted in the sample.
  * Colours only tell camps apart. The map is never mirrored in right-to-left mode, since it is geography.
  */
 
@@ -22,34 +23,37 @@ const loadGeo = () =>
     .then((r) => (r.ok ? (r.json() as Promise<Geo>) : null))
     .catch(() => null))
 
-type OutletRow = { id: string; camp: string; n: number }
+type OutletRow = { id: string; camp: string; n: number; found: number }
+type Found = NonNullable<BlindspotCheck['found']>
 type Place = { iso: string; outlets: OutletRow[]; total: number; camps: [string, number][]; basis: Set<string> }
 
-function usePlaces(articles: Article[] | null) {
+function usePlaces(articles: Article[] | null, found: Found) {
   const meta = useMeta()
   return useMemo(() => {
     if (!articles) return null
-    const byOutlet = new Map<string, number>()
-    for (const a of articles) byOutlet.set(a.outlet_id, (byOutlet.get(a.outlet_id) || 0) + 1)
+    const byOutlet = new Map<string, { n: number; found: number }>()
+    const row = (id: string) => byOutlet.get(id) || byOutlet.set(id, { n: 0, found: 0 }).get(id)!
+    for (const a of articles) row(a.outlet_id).n++
+    for (const f of found) row(f.outlet_id).found++
     const places = new Map<string, Place>()
-    for (const [id, n] of byOutlet) {
+    for (const [id, { n, found: fn }] of byOutlet) {
       const o = meta.outlet(id)
       const iso = o?.map_country
       if (!o || !iso) continue
       const p = places.get(iso) || { iso, outlets: [], total: 0, camps: [], basis: new Set<string>() }
-      p.outlets.push({ id, camp: o.camp, n })
-      p.total += n
+      p.outlets.push({ id, camp: o.camp, n, found: fn })
+      p.total += n + fn
       p.basis.add(o.map_country_basis || 'base')
       places.set(iso, p)
     }
     for (const p of places.values()) {
-      p.outlets.sort((a, b) => b.n - a.n)
+      p.outlets.sort((a, b) => b.n + b.found - a.n - a.found)
       const c = new Map<string, number>()
-      for (const o of p.outlets) c.set(o.camp, (c.get(o.camp) || 0) + o.n)
+      for (const o of p.outlets) c.set(o.camp, (c.get(o.camp) || 0) + o.n + o.found)
       p.camps = [...c.entries()].sort((a, b) => b[1] - a[1])
     }
     return places
-  }, [articles, meta])
+  }, [articles, found, meta])
 }
 
 /** Country names in the reader's language, from the browser. */
@@ -111,7 +115,7 @@ function useAnimatedBox(target: Box | null) {
 /** For cards that only have the story summary: loads the story's articles once the card is near the screen. */
 export function StoryWorldMap({ story, compact = false }: { story: StorySummary; compact?: boolean }) {
   const ref = useRef<HTMLDivElement>(null)
-  const [articles, setArticles] = useState<Article[] | null>(null)
+  const [d, setD] = useState<{ articles: Article[]; found: Found } | null>(null)
   useEffect(() => {
     const el = ref.current
     if (!el) return
@@ -119,21 +123,25 @@ export function StoryWorldMap({ story, compact = false }: { story: StorySummary;
     const io = new IntersectionObserver(([e]) => {
       if (!e.isIntersecting) return
       io.disconnect()
-      loadStory(story.id).then((d) => alive && setArticles(d?.articles || []))
+      loadStory(story.id).then((x) => alive && setD({ articles: x?.articles || [], found: x?.blindspot_check?.found || [] }))
     }, { rootMargin: '300px' })
     io.observe(el)
     return () => { alive = false; io.disconnect() }
   }, [story.id])
   return (
     <div ref={ref}>
-      <WorldMap id={story.id} articles={articles} coverage={story.coverage} compact={compact} />
+      <WorldMap id={story.id} articles={d?.articles || null} found={d?.found} coverage={story.coverage} compact={compact} />
     </div>
   )
 }
 
-export function WorldMap({ id, articles, coverage, compact = false }: {
+const NONE: Found = []
+
+export function WorldMap({ id, articles, found = NONE, coverage, compact = false }: {
   id: string
   articles: Article[] | null
+  /** Articles the follow-up search found from camps missing in the sample. */
+  found?: Found
   coverage: Record<string, number>
   compact?: boolean
 }) {
@@ -147,7 +155,7 @@ export function WorldMap({ id, articles, coverage, compact = false }: {
   const [world, setWorld] = useState(false)
   const [px, setPx] = useState(600)
   const stage = useRef<HTMLDivElement>(null)
-  const places = usePlaces(articles)
+  const places = usePlaces(articles, found)
 
   useEffect(() => {
     const el = stage.current
@@ -200,9 +208,11 @@ export function WorldMap({ id, articles, coverage, compact = false }: {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [marks, tScale, compact, max])
   const camps = coverageEntries(coverage)
+  // Camps the sample missed but the follow-up search found, with how many articles it found.
+  const extra = [...found.reduce((m, f) => (coverage[f.camp] ? m : m.set(f.camp, (m.get(f.camp) || 0) + 1)), new Map<string, number>())]
   const nameOf = (iso: string) => { const c = byIso.get(iso); return c ? country(c.a, c.n) : iso }
   const label = (p: Place) =>
-    `${nameOf(p.iso)}: ${tn('articles', p.total)}, ${list(p.outlets.map((o) => names.outlet(o.id)))}`
+    `${nameOf(p.iso)}: ${tn('articles', p.total)}, ${list(p.outlets.map((o) => names.outlet(o.id)))}${p.outlets.some((o) => o.found) ? ` (${t('foundLater')})` : ''}`
 
   if (failed) return null
   return (
@@ -304,7 +314,10 @@ export function WorldMap({ id, articles, coverage, compact = false }: {
                   <OutletLogo id={o.id} size={20} />
                   <span className="wmap-o-name">{names.outlet(o.id)}</span>
                   <span className="wmap-o-camp"><span className="dot" style={{ background: campColor(o.camp) }} aria-hidden="true" />{names.camp(o.camp)}</span>
-                  <span className="wmap-o-n num">{o.n}</span>
+                  <span className="wmap-o-n num">
+                    {o.n > 0 && o.n}
+                    {o.found > 0 && <span className="wmap-o-found" title={t('foundLater')}><FoundIcon />{o.found}<span className="sr-only"> {t('foundLater')}</span></span>}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -321,7 +334,16 @@ export function WorldMap({ id, articles, coverage, compact = false }: {
                   <span>{names.camp(c)}</span>
                 </li>
               ))}
+              {extra.map(([c, n]) => (
+                <li key={c} className="found" title={t('foundLater')}>
+                  <span className="cell" style={{ background: campColor(c) }} aria-hidden="true">{n}</span>
+                  <span>{names.camp(c)}</span>
+                  <FoundIcon />
+                  <span className="sr-only">{t('foundLater')}</span>
+                </li>
+              ))}
             </ul>
+            {extra.length > 0 && <p className="small muted wmap-hint"><FoundIcon /> {t('mapFound')}</p>}
             {marks.length > 0 && <p className="small muted wmap-hint">{t('mapHint')}</p>}
           </>
         )}

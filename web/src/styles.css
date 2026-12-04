@@ -1232,3 +1232,7 @@ html[dir='rtl'] .play-bonus span { transform-origin: right; }
 .play-meta .num { text-align: start; }
 .play-pod { padding: 18px; }
 .play-term { align-items: flex-start; }
+/* Found by the follow-up search: marked with the magnifier, never styled like a missing camp (dashed). */
+.found-pill .found-icon, .wmap-o-found .found-icon, .wmap-legend li.found .found-icon, .wmap-hint .found-icon { color: var(--muted); flex: none; }
+.wmap-o-found { display: inline-flex; align-items: center; gap: 3px; margin-inline-start: 6px; }
+.wmap-hint .found-icon { vertical-align: -1px; }

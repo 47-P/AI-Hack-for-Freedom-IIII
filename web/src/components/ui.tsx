@@ -107,6 +107,16 @@ export function EmotionChip({ value }: { value: number }) {
   )
 }
 
+/** Magnifier with a tick: something the follow-up search found, outside the regular sample. */
+export function FoundIcon({ size = 12 }: { size?: number }) {
+  return (
+    <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" className="found-icon">
+      <circle cx="11" cy="11" r="6.5" />
+      <path d="M20 20l-4.2-4.2M8.5 11l1.8 1.8 3.4-3.6" />
+    </svg>
+  )
+}
+
 /** Two overlapping circles, one hollow: the blindspot mark. */
 export function BlindIcon({ size = 16 }: { size?: number }) {
   return (

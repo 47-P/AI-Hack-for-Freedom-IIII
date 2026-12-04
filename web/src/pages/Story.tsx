@@ -95,7 +95,7 @@ function StoryView({ s }: { s: StoryDetail }) {
       {briefing ? <BriefingPlayer b={briefing} story={s} /> : <StoryArt story={s} className="story-banner" animate />}
 
       <Section id="cov" title={t('whoCovered')} sub={t('whoCoveredSub')}>
-        <WorldMap id={s.id} articles={s.articles} coverage={s.coverage} />
+        <WorldMap id={s.id} articles={s.articles} found={s.blindspot_check?.found} coverage={s.coverage} />
         <CoverageChart s={s} missing={s.missing_camps} />
       </Section>
 

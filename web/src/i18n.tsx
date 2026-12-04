@@ -219,6 +219,7 @@ const STR = {
   noBlindHere: { ar: 'لا نقطة عمياء: وجدنا تغطية من أطراف عدة.', en: 'No blind spot: we found coverage from several sides.' },
   checkedSearch: { ar: 'تحققنا ببحث إضافي', en: 'Checked by follow-up search' },
   foundLater: { ar: 'وجدها البحث الإضافي', en: 'The follow-up search found' },
+  mapFound: { ar: 'وجدها البحث الإضافي، خارج عيّنتنا المعتادة.', en: 'Found by the follow-up search, outside our regular sample.' },
   sameEvent: { ar: 'الحدث نفسه، بكلمات مختلفة', en: 'Same event, different words' },
   sameEventSub: { ar: 'عنوانان من معسكرين مختلفين. الكلمات المحمّلة مظلّلة.', en: 'Two headlines from two camps. Loaded words are highlighted.' },
   whatTheyShow: { ar: 'ماذا تُظهر الصور', en: 'What they show' },

@@ -9,7 +9,7 @@ import { PhotoCredit, coverageGradient } from './art'
 import { Highlighted } from './storyParts'
 import { CoverageChart } from './coverageChart'
 import { OutletLogo } from './outletLogo'
-import { CampChip, CampDot, coverageEntries, storyTags } from './ui'
+import { CampChip, CampDot, coverageEntries, FoundIcon, storyTags } from './ui'
 import { VisualStrips, WhatTheyShow, hasVisuals } from './shortsVisuals'
 
 type Rec = Record<string, unknown>
@@ -22,6 +22,32 @@ export const articleLink = (a: Article) => a.publisher_url || a.url
 export const articlePhoto = (a: Article) => a.image || a.photo || ''
 
 /** The blind spot after the follow-up search when there is one, else the original. */
+/**
+ * Every camp that covered the story: those in the sample, then those only the follow-up search found
+ * (with how many articles it found), so the count matches the story's own "N of 8".
+ */
+function campsOf(s: StoryDetail, found: { camp: string }[]) {
+  const sample = coverageEntries(s.coverage).map(([c]) => c)
+  const extra = new Map<string, number>()
+  for (const f of found) if (!sample.includes(f.camp)) extra.set(f.camp, (extra.get(f.camp) || 0) + 1)
+  return { all: [...sample, ...extra.keys()], sample, extra }
+}
+
+/** A camp chip for a camp only the follow-up search found: marked, with the count of articles it found. */
+function FoundChip({ id, n }: { id: string; n?: number }) {
+  const { t } = useI18n()
+  const names = useNames()
+  return (
+    <span className="pill found-pill" title={t('foundLater')}>
+      <CampDot id={id} />
+      {names.camp(id)}
+      <FoundIcon />
+      {n != null && <b>{n}</b>}
+      <span className="sr-only">{t('foundLater')}</span>
+    </span>
+  )
+}
+
 function blindOf(s: StoryDetail) {
   const c = s.blindspot_check
   if (c) return { b: c.blindspot, missing: c.missing_camps || [], checked: !!c.checked, found: c.found || [] }
@@ -213,8 +239,8 @@ function FoundList({ found, max }: { found: ReturnType<typeof blindOf>['found'];
 
 function BlindCard({ s }: { s: StoryDetail }) {
   const { t, pick } = useI18n()
-  const camps = coverageEntries(s.coverage).map(([c]) => c)
   const { b, missing, checked, found } = blindOf(s)
+  const { all: camps, sample, extra } = campsOf(s, found)
   return (
     <Card id={s.id} more="blind" kicker={t('blindspot')} className="fc-blind">
       {b ? (
@@ -229,7 +255,10 @@ function BlindCard({ s }: { s: StoryDetail }) {
           <p className="fc-big">{t('coveredAcross', { n: camps.length })}</p>
           <p className="fc-lead">{t('noBlindHere')}</p>
           {checked && <CheckedMark />}
-          <div className="row wrap gap6">{camps.map((c) => <CampChip key={c} id={c} />)}</div>
+          <div className="row wrap gap6">
+            {sample.map((c) => <CampChip key={c} id={c} />)}
+            {[...extra.keys()].map((c) => <FoundChip key={c} id={c} />)}
+          </div>
           <MissingLine camps={missing} className="small muted" />
         </>
       )}
@@ -511,12 +540,15 @@ function CovDetail({ s }: { s: StoryDetail }) {
 function BlindDetail({ s }: { s: StoryDetail }) {
   const { t, pick } = useI18n()
   const { b, missing, checked, found } = blindOf(s)
-  const camps = coverageEntries(s.coverage).map(([c]) => c)
+  const { all: camps, sample, extra } = campsOf(s, found)
   return (
     <div className="stack gap16">
       <p className="sd-lead">{b ? pick(b as unknown as Rec, 'note') : `${t('coveredAcross', { n: camps.length })}. ${t('noBlindHere')}`}</p>
       {checked && <CheckedMark />}
-      <div className="row wrap gap6">{camps.map((c) => <CampChip key={c} id={c} count={s.coverage[c]} />)}</div>
+      <div className="row wrap gap6">
+        {sample.map((c) => <CampChip key={c} id={c} count={s.coverage[c]} />)}
+        {[...extra].map(([c, n]) => <FoundChip key={c} id={c} n={n} />)}
+      </div>
       <MissingLine camps={missing} />
       <FoundList found={found} />
     </div>
