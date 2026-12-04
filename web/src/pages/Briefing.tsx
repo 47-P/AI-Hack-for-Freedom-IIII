@@ -169,23 +169,23 @@ function Cluster({ s }: { s: StorySummary }) {
   )
 }
 
-/** Every camp in the same order for every story, so the gaps line up from one story to the next. */
+/** The camps that covered the story, in the same order for every story, with their article counts. */
 function CoverageSnapshot({ s }: { s: StorySummary }) {
   const { t, tn } = useI18n()
   const names = useNames()
   const meta = useMeta()
-  const camps = [...new Set([...meta.file.camps.map((c) => c.id), ...Object.keys(s.coverage)])]
+  const camps = [...new Set([...meta.file.camps.map((c) => c.id), ...Object.keys(s.coverage)])].filter((c) => (s.coverage[c] || 0) > 0)
   return (
     <div className="gn-snap">
       <p className="gn-snap-h">{t('whoCovered')}</p>
       <ul className="gn-snap-list">
         {camps.map((c) => {
-          const n = s.coverage[c] || 0
+          const n = s.coverage[c]
           return (
-            <li key={c} className={n ? '' : 'none'}>
-              <span className={`cell${n ? '' : ' blank'}`} style={n ? { background: campColor(c) } : undefined} aria-hidden="true">{n || ''}</span>
+            <li key={c}>
+              <span className="cell" style={{ background: campColor(c) }} aria-hidden="true">{n}</span>
               <span className="gn-snap-camp">{names.camp(c)}</span>
-              <span className="gn-snap-n">{n ? tn('articles', n) : t('notInSampleShort')}</span>
+              <span className="gn-snap-n">{tn('articles', n)}</span>
             </li>
           )
         })}

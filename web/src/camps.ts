@@ -1,6 +1,8 @@
 // Tuned for the dark theme. Camp colours are categorical only: no red/green, no flag colours, and each
-// differs in lightness as well as hue. The seven tracked camps were checked as a set on the dark surface
-// (every pair at least ΔE 15 apart for normal vision; colour-blind pairs carry text labels too). Matched loosely by id so the pipeline
+// differs in lightness as well as hue. The eight tracked camps (the seven plus American) were checked as a
+// set on the dark surface #17181B: every pair at least ΔE 15 apart for normal vision (OKLab x100), and
+// colour-blind pairs carry text labels too. American (#10E0D8, aqua) is ΔE 16+ from all seven, worst
+// colour-blind pair 8.4 (deutan, against Independent grey). Matched loosely by id so the pipeline
 // can use its own slugs ("saudi-arabia", "saudi", "Saudi Arabia" all work).
 
 const PALETTE: [RegExp, string][] = [
@@ -14,6 +16,7 @@ const PALETTE: [RegExp, string][] = [
   [/china/, '#DC8EA3'],
   [/europ|west/, '#D66A2C'],
   [/israel/, '#2B6FCF'],
+  [/united-states|americ|usa?/, '#10E0D8'],
   [/gov/, '#93AD7C'],
   [/party|faction/, '#BE84B2'],
   [/private|business/, '#BDBD52'],

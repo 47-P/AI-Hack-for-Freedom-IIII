@@ -192,7 +192,6 @@ const STR = {
   shorts: { ar: 'مقاطع', en: 'Shorts' },
   shortsTitle: { ar: 'مقاطع قصيرة', en: 'Shorts' },
   notInSample: { ar: 'لم نجدها في عيّنتنا من', en: 'Not found in our sample from' },
-  notInSampleShort: { ar: 'لم نجد شيئاً في عيّنتنا', en: 'None found in our sample' },
   shortsBack: { ar: 'العودة إلى المقاطع', en: 'Back to Shorts' },
   everyHeadline: { ar: 'كل العناوين', en: 'Every headline' },
   articlesByCamp: { ar: 'المقالات حسب المعسكر', en: 'Articles by camp' },
