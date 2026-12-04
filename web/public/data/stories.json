@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T02:58:00Z",
+ "generated_at": "2026-12-04T13:36:45Z",
  "window_hours": 48,
  "stories": [
   {
@@ -52,174 +52,117 @@
    }
   },
   {
-   "id": "14a9a0e6dba8",
-   "headline_ar": "احتجاجات أنصار حزب الله في بيروت على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
-   "headline_en": "Hezbollah supporters protest in Beirut over referral of Dahr al-Baidar explosives case to Judicial Council",
-   "summary_ar": "تظاهر أنصار حزب الله لليال متتالية في بيروت رفضاً لقرار الحكومة إحالة قضية شاحنة متفجرات ضُبطت في ضهر البيدر إلى المجلس العدلي، وسط انتشار للجيش وتوقيفات. انتقد الرئيس جوزاف عون التحركات، فيما دعا الحزب إلى اعتصامات أمام المساجد بعد صلاة الجمعة.",
-   "summary_en": "Hezbollah supporters protested for successive nights in Beirut against the government's decision to refer the case of an explosives truck seized at Dahr al-Baidar to the Judicial Council, amid army deployments and arrests. President Joseph Aoun criticised the street moves, while Hezbollah called for sit-ins at mosques after Friday prayers.",
-   "first_seen": "2026-12-03T10:18:52Z",
-   "last_updated": "2026-12-04T00:41:33Z",
+   "id": "89a086857aac",
+   "headline_ar": "مقتل أربعة ضباط سوريين بينهم قائد البحرية في السعودية وتضارب الروايات بين حادث تدريب وضربة حوثية",
+   "headline_en": "Four Syrian officers, including the navy commander, killed in Saudi Arabia amid conflicting accounts of a training accident or a Houthi strike",
+   "summary_ar": "قُتل أربعة ضباط سوريين بينهم قائد القوات البحرية وأصيب آخرون في السعودية يوم الخميس. قالت دمشق والرياض إنهم قضوا في حادث خلال تدريب عسكري مشترك وأعلنتا لجنة تحقيق مشتركة، بينما نقلت رويترز وأسوشيتد برس عن مسؤولين، وقال مسؤولون حوثيون، إنهم قُتلوا بضربة حوثية على قاعدة سعودية.",
+   "summary_en": "Four Syrian officers, including the navy commander, were killed and others injured in Saudi Arabia on Thursday. Damascus and Riyadh said they died in an accident during joint training and announced a joint investigation, while Reuters and AP cited officials, and Houthi officials said, that a Houthi strike on a Saudi base killed them.",
+   "first_seen": "2026-12-03T11:43:13Z",
+   "last_updated": "2026-12-04T08:24:47Z",
    "article_count": 14,
    "outlet_count": 11,
    "coverage": {
-    "qatar": 2,
+    "united-states": 4,
+    "iran-allies": 4,
+    "european": 1,
     "saudi-arabia": 1,
-    "european": 2,
-    "iran-allies": 3,
-    "uae": 4,
-    "israel": 2
+    "israel": 3,
+    "uae": 1
    },
    "missing_camps": [
-    "united-states",
+    "qatar",
     "independent"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
-     "united-states"
+     "qatar"
     ],
-    "note_en": "Widely covered, but not by US-based outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الأمريكية."
+    "note_en": "Widely covered, but not by Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
    },
-   "emotion_avg": 40,
+   "emotion_avg": 16,
    "emotion_by_camp": {
-    "qatar": 28,
-    "saudi-arabia": 45,
-    "european": 12,
-    "iran-allies": 60,
-    "uae": 42,
-    "israel": 40
+    "united-states": 11,
+    "iran-allies": 21,
+    "european": 15,
+    "saudi-arabia": 30,
+    "israel": 13,
+    "uae": 10
+   },
+   "tags": [
+    "Syria",
+    "Saudi Arabia",
+    "Houthis",
+    "Yemen"
+   ],
+   "tags_ar": [
+    "سوريا",
+    "السعودية",
+    "الحوثيون",
+    "اليمن"
+   ],
+   "image": {
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2015-04-21T000000Z_703777088_GF10000067514_RTRMADP_3_YEMEN-SECURITY.jpg?fit=1200%2C817&ssl=1",
+    "outlet_id": "alhurra",
+    "article_url": "https://alhurra.com/59195"
+   }
+  },
+  {
+   "id": "6ef8025248e3",
+   "headline_ar": "تصعيد بين الحكومة اللبنانية وحزب الله بعد إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
+   "headline_en": "Lebanese government and Hezbollah escalate after Dahr al-Baidar explosives case is referred to the Judicial Council",
+   "summary_ar": "أحال مجلس الوزراء اللبناني قضية شحنة متفجرات ضُبطت في ضهر البيدر في أكتوبر إلى المجلس العدلي، بعدما أقر حزب الله بملكيتها وادعى القضاء العسكري على 13 شخصاً. ورفض الحزب القرار، ونزل مناصروه إلى الشارع، فيما أكد رئيس الحكومة نواف سلام جدية الدولة في تنفيذ قراراتها.",
+   "summary_en": "Lebanon's cabinet referred the case of an explosives shipment seized at Dahr al-Baidar in October to the Judicial Council, after Hezbollah admitted owning it and military prosecutors charged 13 people. Hezbollah rejected the decision and its supporters took to the streets, while Prime Minister Nawaf Salam stressed the state's resolve to enforce its decisions.",
+   "first_seen": "2026-12-02T13:48:00Z",
+   "last_updated": "2026-12-04T09:34:45Z",
+   "article_count": 9,
+   "outlet_count": 8,
+   "coverage": {
+    "uae": 4,
+    "qatar": 1,
+    "iran-allies": 2,
+    "saudi-arabia": 1,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "israel",
+     "european"
+    ],
+    "note_en": "Widely covered, but not by Israeli outlets and European public broadcasters.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية وهيئات البث العامة الأوروبية."
+   },
+   "emotion_avg": 39,
+   "emotion_by_camp": {
+    "uae": 41,
+    "qatar": 20,
+    "iran-allies": 55,
+    "saudi-arabia": 30,
+    "united-states": 30
    },
    "tags": [
     "Lebanon",
     "Hezbollah",
-    "Protests",
-    "Judiciary"
+    "Judiciary",
+    "Disarmament"
    ],
    "tags_ar": [
     "لبنان",
     "حزب الله",
-    "احتجاجات",
-    "القضاء"
+    "القضاء",
+    "حصر السلاح"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/03/1908764/1200/630/1-1908764.JPG",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/02/1908678/1200/630/1-1908678.jpeg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1908766-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D9%88%D9%82%D9%8A%D9%81%D8%A7%D8%AA-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
-   }
-  },
-  {
-   "id": "be7a10f569a8",
-   "headline_ar": "جنسن هوانغ أمام الكونغرس: تهريب الرقائق وعلاقته بأليس هوانغ",
-   "headline_en": "Jensen Huang before Congress: chip smuggling and his relationship with Alice Huang",
-   "summary_ar": "مثل الرئيس التنفيذي لإنفيديا جنسن هوانغ أمام الكونغرس في جلسات مغلقة وعلنية بشأن شبهات تهريب رقائق الذكاء الاصطناعي إلى الصين عبر شركة ميغاسبيد السنغافورية. وتركزت الأسئلة على علاقته بأليس هوانغ، المديرة السابقة في ميغاسبيد التي يشتبه مسؤولون أمريكيون بصلتها بالاستخبارات الصينية، وهو ما تنفيه بكين. كما تناولت التغطية دعم ترامب لهوانغ وعودته إلى منصبه بعد استقالته.",
-   "summary_en": "Nvidia CEO Jensen Huang appeared before Congress in closed and public sessions over suspected smuggling of AI chips to China via Singapore-based Megaspeed. Questions centred on his relationship with Alice Huang, a former Megaspeed executive whom US officials suspect of ties to Chinese intelligence, which Beijing denies. Coverage also addressed Trump's backing of Huang and his return to the CEO post after resigning.",
-   "first_seen": "2026-12-02T08:30:00Z",
-   "last_updated": "2026-12-04T02:47:39Z",
-   "article_count": 13,
-   "outlet_count": 9,
-   "coverage": {
-    "uae": 5,
-    "united-states": 3,
-    "european": 3,
-    "qatar": 1,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "iran-allies",
-     "israel"
-    ],
-    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
-   },
-   "emotion_avg": 37,
-   "emotion_by_camp": {
-    "uae": 38,
-    "united-states": 27,
-    "european": 40,
-    "qatar": 45,
-    "saudi-arabia": 45
-   },
-   "tags": [
-    "Nvidia",
-    "US Congress",
-    "China",
-    "AI Chips"
-   ],
-   "tags_ar": [
-    "إنفيديا",
-    "الكونغرس الأمريكي",
-    "الصين",
-    "رقائق الذكاء الاصطناعي"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/04/1908894/1200/630/1-1908894.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1908895-%D9%85%D8%AD%D8%A7%D9%85%D9%8A-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D8%A7%D9%84%D8%B9%D8%B4%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%B7%D9%84%D8%A8%D8%AA-%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9"
-   }
-  },
-  {
-   "id": "fcc6c88b1614",
-   "headline_ar": "قائد قوة الاستقرار الدولية يكشف خطة نشر 500 جندي في غزة خلال 60 يوماً",
-   "headline_en": "International stabilization force commander unveils plan to deploy 500 troops in Gaza within 60 days",
-   "summary_ar": "كشف الجنرال الأميركي جاسبر جيفرز، قائد قوة الاستقرار الدولية في غزة، عن خطة لنشر ما يصل إلى 500 جندي خلال 60 يوماً، مع تركيز أولي على منطقة رفح. وتتمحور مهام القوة حول الأمن ونزع سلاح حماس ضمن خطة ترمب لوقف إطلاق النار، بالتنسيق مع الجيش الإسرائيلي.",
-   "summary_en": "US General Jasper Jeffers, commander of the International Stabilization Force in Gaza, unveiled a plan to deploy up to 500 troops within 60 days, initially focused on the Rafah area. The force's tasks centre on security and disarming Hamas under Trump's ceasefire plan, in coordination with the Israeli army.",
-   "first_seen": "2026-12-03T10:31:00Z",
-   "last_updated": "2026-12-03T23:57:23Z",
-   "article_count": 8,
-   "outlet_count": 8,
-   "coverage": {
-    "saudi-arabia": 2,
-    "qatar": 1,
-    "uae": 2,
-    "israel": 2,
-    "iran-allies": 1
-   },
-   "missing_camps": [
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "european",
-     "united-states"
-    ],
-    "note_en": "Widely covered, but not by European public broadcasters and US-based outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها هيئات البث العامة الأوروبية ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 19,
-   "emotion_by_camp": {
-    "saudi-arabia": 15,
-    "qatar": 50,
-    "uae": 15,
-    "israel": 18,
-    "iran-allies": 10
-   },
-   "tags": [
-    "Gaza",
-    "Stabilization Force",
-    "Hamas Disarmament",
-    "United States"
-   ],
-   "tags_ar": [
-    "غزة",
-    "قوة الاستقرار",
-    "نزع سلاح حماس",
-    "الولايات المتحدة"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/03/1908790/1200/630/1-1908790.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1908791-%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%BA%D8%B2%D8%A9"
+    "article_url": "https://www.skynewsarabia.com/middle-east/1908934-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87"
    }
   },
   {
@@ -270,78 +213,183 @@
    }
   },
   {
-   "id": "b4a52716cd3a",
-   "headline_ar": "آيزنكوت يتقدم في تشكيل الحكومة بعد انفصال 6 نواب عن حزب بينيت",
-   "headline_en": "Eisenkot advances coalition bid as six Bennett party MKs negotiate independently",
-   "summary_ar": "أعلن ستة نواب من كتلة نفتالي بينيت مواصلة التفاوض بشكل مستقل مع غادي آيزنكوت، المكلف تشكيل الحكومة الإسرائيلية، بعدما رفض بينيت حكومة أقلية تدعمها القائمة العربية المشتركة. ويواصل آيزنكوت مفاوضاته مع حزب يهدوت هتوراه بشأن تجنيد الحريديم قبل انتهاء المهلة يوم الأحد.",
-   "summary_en": "Six MKs from Naftali Bennett's bloc announced they would keep negotiating independently with Gadi Eisenkot, who is tasked with forming Israel's government, after Bennett rejected a minority government backed by the Joint Arab List. Eisenkot is also negotiating with United Torah Judaism over Haredi conscription ahead of a Sunday deadline.",
-   "first_seen": "2026-12-03T07:38:20Z",
-   "last_updated": "2026-12-03T22:47:00Z",
-   "article_count": 9,
+   "id": "3bf414c830dc",
+   "headline_ar": "احتجاجات أنصار حزب الله في بيروت وتحذيرات رسمية ودينية",
+   "headline_en": "Hezbollah supporters protest in Beirut amid official and religious warnings",
+   "summary_ar": "نزل أنصار حزب الله إلى شوارع بيروت لعدة ليالٍ متتالية احتجاجاً على قرار الحكومة إحالة قضية شحنة متفجرات ضهر البيدر إلى المجلس العدلي، ودعا الحزب إلى \"جمعة غضب\" بعد صلاة الجمعة. عزز الجيش انتشاره، وتحدثت بعض التغطيات عن مواجهات مع القوى الأمنية، فيما دعا مفتي الجمهورية والرئيس عون إلى التهدئة ونبذ الفتنة.",
+   "summary_en": "Hezbollah supporters took to Beirut's streets for several consecutive nights to protest a government decision to refer the Dahr al-Baidar explosives case to the Judicial Council, and the party called a \"Day of Anger\" after Friday prayers. The army stepped up its deployment. Some coverage reported clashes with security forces, while the Grand Mufti and President Aoun called for calm and warned against strife.",
+   "first_seen": "2026-12-03T10:24:39Z",
+   "last_updated": "2026-12-04T13:23:48Z",
+   "article_count": 10,
    "outlet_count": 7,
    "coverage": {
-    "european": 1,
-    "qatar": 1,
     "united-states": 1,
-    "uae": 2,
-    "iran-allies": 1,
-    "israel": 3
+    "european": 1,
+    "saudi-arabia": 2,
+    "uae": 3,
+    "iran-allies": 2,
+    "israel": 1
    },
    "missing_camps": [
-    "saudi-arabia",
+    "qatar",
     "independent"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
-     "saudi-arabia"
+     "qatar"
     ],
-    "note_en": "Widely covered, but not by Saudi-backed outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية."
+    "note_en": "Widely covered, but not by Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
    },
-   "emotion_avg": 22,
+   "emotion_avg": 39,
    "emotion_by_camp": {
-    "european": 12,
-    "qatar": 35,
-    "united-states": 32,
-    "uae": 18,
-    "iran-allies": 30,
-    "israel": 17
+    "united-states": 40,
+    "european": 30,
+    "saudi-arabia": 35,
+    "uae": 45,
+    "iran-allies": 38,
+    "israel": 40
    },
    "tags": [
-    "Israel",
-    "Israeli politics",
-    "Government formation",
-    "Knesset"
+    "Lebanon",
+    "Hezbollah",
+    "Protests",
+    "Beirut"
    ],
    "tags_ar": [
-    "إسرائيل",
-    "السياسة الإسرائيلية",
-    "تشكيل الحكومة",
-    "الكنيست"
+    "لبنان",
+    "حزب الله",
+    "احتجاجات",
+    "بيروت"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v4/2022/03/28/1510714/1200/630/1-1510714.jpg",
+    "url": "https://www.skynewsarabia.com/images/v9/2024/06/05/1719351/1200/630/1-1719351.jpg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1908738-%D8%AE%D9%84%D8%A7%D9%81-%D8%AF%D8%A7%D8%AE%D9%84-%D8%AD%D8%B2%D8%A8-%D8%A8%D9%8A%D9%86%D9%8A%D8%AA-6-%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D9%88%D8%A7%D8%B5%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%88%D8%B6-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA"
+    "article_url": "https://www.skynewsarabia.com/middle-east/1908957-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%88%D8%A7%D9%82%D8%B9%D8%A9-%D8%B7%D8%B1%D9%8A%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
    }
   },
   {
-   "id": "bc4a294f7764",
-   "headline_ar": "شركات التكنولوجيا الكبرى والإدارة الأميركية تحذر من مخاطر فك التشفير",
-   "headline_en": "Big tech firms and US administration warn of encryption-breaking risks",
-   "summary_ar": "دعت ثماني شركات تكنولوجيا كبرى، بالتوازي مع تحذير من وكالة الأمن القومي الأميركية، المؤسسات إلى الإسراع في الانتقال إلى تشفير مقاوم للحوسبة الكمومية. جاء ذلك بعد أن أثارت تطورات في الذكاء الاصطناعي، أبرزها أبحاث «أنثروبيك»، مخاوف على أنظمة التشفير الحالية. وأكدت جهات رسمية أن الخطر ليس فورياً ولا واسع النطاق.",
-   "summary_en": "Eight major tech firms, alongside a US National Security Agency warning, urged organisations to speed up the move to quantum-resistant encryption. This followed AI advances, notably Anthropic research, that raised concerns about current encryption. Officials stressed the threat is neither immediate nor widespread.",
-   "first_seen": "2026-12-03T08:49:40Z",
-   "last_updated": "2026-12-03T23:50:42Z",
+   "id": "855cb92de816",
+   "headline_ar": "تحذيرات أميركية وتقنية من تهديد الذكاء الاصطناعي لأنظمة التشفير الحالية",
+   "headline_en": "US and tech-industry warnings that AI threatens current encryption systems",
+   "summary_ar": "حذرت وكالة الأمن القومي الأميركية من أن اكتشافات حديثة لشركات ذكاء اصطناعي قد تؤثر على أمن بعض أنظمة التشفير، ودعت إلى انتقال عاجل إلى التشفير ما بعد الكمي، وأيدتها شركات تقنية كبرى. وجاء ذلك بعد إعلان أنثروبيك قدرة نماذجها على حل مسائل رياضية معقدة، ووسط تراجع أسعار العملات المشفرة. وتتراوح التغطية بين الدعوة إلى عدم الذعر والتحذير من خطر وجودي على البيتكوين.",
+   "summary_en": "The US National Security Agency warned that recent discoveries by AI companies may affect the security of some encryption systems and urged a rapid move to post-quantum cryptography, backed by major tech firms. This followed Anthropic's announcement that its models solved complex mathematical problems, amid a fall in cryptocurrency prices. Coverage ranges from urging calm to warning of an existential threat to Bitcoin.",
+   "first_seen": "2026-12-03T19:44:51Z",
+   "last_updated": "2026-12-04T12:59:08Z",
+   "article_count": 8,
+   "outlet_count": 7,
+   "coverage": {
+    "european": 2,
+    "united-states": 2,
+    "uae": 2,
+    "saudi-arabia": 2
+   },
+   "missing_camps": [
+    "qatar",
+    "iran-allies",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 34,
+   "emotion_by_camp": {
+    "european": 25,
+    "united-states": 32,
+    "uae": 50,
+    "saudi-arabia": 28
+   },
+   "tags": [
+    "AI",
+    "Cybersecurity",
+    "Encryption",
+    "Cryptocurrency"
+   ],
+   "tags_ar": [
+    "الذكاء الاصطناعي",
+    "الأمن السيبراني",
+    "التشفير",
+    "العملات المشفرة"
+   ],
+   "image": {
+    "url": "https://static.dw.com/image/75698452_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/مخاطر-فك-التشفير-هل-اقترب-الذكاء-الاصطناعي-من-اختراق-حصون-الإنترنت؟/a-80136877?maca=ara-rss-ar-all-1125-xml-mrss"
+   }
+  },
+  {
+   "id": "b5ad7d30c4c7",
+   "headline_ar": "رئيس إنفيديا جنسن هوانغ أمام مجلس الشيوخ: علاقة أليس هوانغ وتهريب الرقائق إلى الصين",
+   "headline_en": "Nvidia CEO Jensen Huang before the Senate: the Alice Huang relationship and chip smuggling to China",
+   "summary_ar": "مثل الرئيس التنفيذي لإنفيديا جنسن هوانغ أمام اللجنة المصرفية في مجلس الشيوخ الأميركي في جلسة علنية استمرت أكثر من ثلاث ساعات. سأله أعضاء الحزبين عن علاقته بأليس هوانغ وعن شبهات تحويل رقائق إنفيديا إلى الصين. نفى هوانغ أن تكون شركته قد خالفت القيود عن علم، بينما تباينت التغطيات بين التركيز على الفضيحة الشخصية وعلى صادرات الذكاء الاصطناعي وعلى انتقادات قطاع التكنولوجيا للجلسة.",
+   "summary_en": "Nvidia CEO Jensen Huang appeared before the US Senate Banking Committee in a public hearing lasting over three hours. Senators from both parties questioned him about his relationship with Alice Huang and suspicions that Nvidia chips were diverted to China. Huang denied Nvidia knowingly broke restrictions, while coverage varied between the personal scandal, AI export policy and tech-sector criticism of the hearing.",
+   "first_seen": "2026-12-03T08:07:31Z",
+   "last_updated": "2026-12-04T11:39:05Z",
+   "article_count": 8,
+   "outlet_count": 7,
+   "coverage": {
+    "uae": 3,
+    "qatar": 1,
+    "united-states": 2,
+    "saudi-arabia": 1,
+    "iran-allies": 1
+   },
+   "missing_camps": [
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "israel",
+     "european"
+    ],
+    "note_en": "Widely covered, but not by Israeli outlets and European public broadcasters.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية وهيئات البث العامة الأوروبية."
+   },
+   "emotion_avg": 36,
+   "emotion_by_camp": {
+    "uae": 42,
+    "qatar": 40,
+    "united-states": 32,
+    "saudi-arabia": 40,
+    "iran-allies": 15
+   },
+   "tags": [
+    "Nvidia",
+    "US Congress",
+    "China",
+    "AI chips"
+   ],
+   "tags_ar": [
+    "إنفيديا",
+    "الكونغرس الأميركي",
+    "الصين",
+    "رقائق الذكاء الاصطناعي"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/04/1908900/1200/630/1-1908900.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1908901-%D8%AC%D9%86%D8%B3%D9%86-%D9%87%D9%88%D8%A7%D9%86%D8%BA-%D9%8A%D8%AF%D8%A7%D9%81%D8%B9-%D9%85%D8%B4%D8%AA%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B4%D9%8A%D9%82%D8%A9-%D8%A8%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7%D8%AA"
+   }
+  },
+  {
+   "id": "bd7015a72479",
+   "headline_ar": "روسيا تستدعي سفيري فرنسا وبريطانيا بسبب محضر مكالمة مسرب تنفي لندن وباريس صحته",
+   "headline_en": "Russia summons French and British envoys over leaked call transcript that London and Paris call fake",
+   "summary_ar": "استدعت الخارجية الروسية السفيرين الفرنسي والبريطاني بسبب نص متداول لمكالمة منسوبة إلى ماكرون وبيرنهام عن إطالة الحرب في أوكرانيا. وقال الكرملين إنه لا يشك في صحته ويكشف تخطيطا لحرب نووية، فيما وصفته لندن وباريس بالمزيف. وردت فرنسا باستدعاء القائم بالأعمال الروسي.",
+   "summary_en": "Russia's foreign ministry summoned the French and British ambassadors over a circulating transcript of a call attributed to Macron and Burnham about prolonging the Ukraine war. The Kremlin said it does not doubt its authenticity and that it reveals nuclear war planning, while London and Paris called it fake. France responded by summoning the Russian chargé d'affaires.",
+   "first_seen": "2026-12-03T17:02:00Z",
+   "last_updated": "2026-12-04T12:18:08Z",
    "article_count": 6,
    "outlet_count": 6,
    "coverage": {
-    "saudi-arabia": 1,
-    "european": 2,
-    "united-states": 1,
     "uae": 1,
-    "qatar": 1
+    "united-states": 1,
+    "european": 1,
+    "qatar": 1,
+    "saudi-arabia": 2
    },
    "missing_camps": [
     "iran-allies",
@@ -357,400 +405,335 @@
     "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
     "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
    },
-   "emotion_avg": 32,
+   "emotion_avg": 33,
    "emotion_by_camp": {
-    "saudi-arabia": 35,
-    "european": 30,
-    "united-states": 25,
-    "uae": 30,
-    "qatar": 40
+    "uae": 35,
+    "united-states": 55,
+    "european": 20,
+    "qatar": 25,
+    "saudi-arabia": 32
    },
    "tags": [
-    "Technology",
-    "Cybersecurity",
-    "Artificial Intelligence",
-    "United States"
+    "Russia",
+    "Europe",
+    "Ukraine War",
+    "Diplomacy"
    ],
    "tags_ar": [
-    "التكنولوجيا",
-    "الأمن السيبراني",
-    "الذكاء الاصطناعي",
-    "الولايات المتحدة"
+    "روسيا",
+    "أوروبا",
+    "حرب أوكرانيا",
+    "دبلوماسية"
    ],
    "image": {
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
-    "outlet_id": "bbc-news-arabic",
-    "article_url": "https://www.bbc.com/arabic/articles/cw0530ny5zneo?at_medium=RSS&at_campaign=rss"
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901481.jpeg.webp?VersionId=Y2d7qszpKZ0qjGJyc94LhC2llrdp62nX",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5348917"
    }
   },
   {
-   "id": "475d33d4b6d6",
-   "headline_ar": "لوبان تتعهد بإلغاء اعتراف فرنسا بدولة فلسطين إذا فازت بالرئاسة وتؤيد سيادة المغرب على الصحراء",
-   "headline_en": "Le Pen pledges to revoke France's recognition of Palestine if elected and backs Moroccan sovereignty over Western Sahara",
-   "summary_ar": "تعهدت مارين لوبان بالعودة عن اعتراف فرنسا بدولة فلسطين في حال فوزها بالانتخابات الرئاسية. وأفادت فرانس 24 بأنها أيدت أيضا سيادة المغرب على الصحراء الغربية وأبدت رغبة في تحسين العلاقات مع الجزائر ووقف المساعدات لأوكرانيا. ونقلت سكاي نيوز عربية تبريرها بأن الاعتراف عزز حماس.",
-   "summary_en": "Marine Le Pen pledged to reverse France's recognition of a Palestinian state if she wins the presidency. France 24 reported she also backed Moroccan sovereignty over Western Sahara, wants better ties with Algeria and an end to aid for Ukraine. Sky News Arabia quoted her saying the recognition strengthened Hamas.",
-   "first_seen": "2026-12-03T10:24:46Z",
-   "last_updated": "2026-12-03T23:09:54Z",
-   "article_count": 8,
+   "id": "b28306acc53d",
+   "headline_ar": "أمطار الشتاء تغرق خيام النازحين في غزة وسط قيود على إدخال المساعدات",
+   "headline_en": "Winter rains flood displaced people's tents in Gaza amid restrictions on aid entry",
+   "summary_ar": "أدت أمطار غزيرة ومنخفض جوي إلى إغراق خيام النازحين في غزة وتفاقم الأزمة الإنسانية. وأطلقت جهات محلية وأممية نداءات لإدخال المساعدات، مع الإشارة إلى عوائق تحول دون إدخال الخيام ومستلزمات الإيواء.",
+   "summary_en": "Heavy rain and a weather depression flooded displaced people's tents in Gaza and deepened the humanitarian crisis. Local bodies and the UN appealed for aid, pointing to obstacles blocking the entry of tents and shelter supplies.",
+   "first_seen": "2026-12-02T15:46:43Z",
+   "last_updated": "2026-12-04T11:57:48Z",
+   "article_count": 10,
    "outlet_count": 6,
    "coverage": {
-    "european": 2,
-    "israel": 1,
-    "united-states": 1,
-    "uae": 1,
-    "saudi-arabia": 1,
-    "iran-allies": 2
-   },
-   "missing_camps": [
-    "qatar",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "qatar"
-    ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
-   },
-   "emotion_avg": 12,
-   "emotion_by_camp": {
-    "european": 10,
-    "israel": 5,
-    "united-states": 5,
-    "uae": 25,
-    "saudi-arabia": 8,
-    "iran-allies": 15
-   },
-   "tags": [
-    "France",
-    "Palestine",
-    "Western Sahara",
-    "Elections"
-   ],
-   "tags_ar": [
-    "فرنسا",
-    "فلسطين",
-    "الصحراء الغربية",
-    "انتخابات"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/5b3d070c-ef44-11f1-855b-7347ce762d59/w:1024/p:16x9/AR-20261203-183925-184440-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261203-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%84%D9%88%D8%A8%D8%A7%D9%86-%D8%AA%D8%A4%D9%8A%D8%AF-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1-%D9%88%D8%AA%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%B9%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D9%81-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9"
-   }
-  },
-  {
-   "id": "b7561c114090",
-   "headline_ar": "بغداد وأربيل تتفقان على تسوية ثلاث قضايا خلافية من أصل أربع",
-   "headline_en": "Baghdad and Erbil agree to settle three of four disputed issues",
-   "summary_ar": "أعلن مجلس القضاء الأعلى ومكتب رئيس الوزراء العراقي، بعد اجتماع للحوار الوطني في بغداد برعاية فائق زيدان، الاتفاق على تسوية ثلاث من أصل أربع قضايا خلافية مع إقليم كردستان وتشكيل لجنة متابعة. لم تسمِّ البيانات الرسمية القضايا. تختلف التغطيات في تحديد مضمون التفاهمات والقضية العالقة، وفي تقدير فرص صمود الاتفاق.",
-   "summary_en": "After a national dialogue meeting in Baghdad sponsored by Faiq Zaidan, Iraq's Supreme Judicial Council and the prime minister's office announced agreement with the Kurdistan Region on three of four disputed issues and a follow-up committee. Official statements did not name the issues. Coverage differs on what was agreed, what remains open, and whether the deal will hold.",
-   "first_seen": "2026-12-02T08:51:28Z",
-   "last_updated": "2026-12-03T19:31:23Z",
-   "article_count": 7,
-   "outlet_count": 6,
-   "coverage": {
-    "iran-allies": 1,
-    "qatar": 2,
-    "uae": 1,
-    "united-states": 2,
-    "european": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "israel",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "saudi-arabia",
-     "israel"
-    ],
-    "note_en": "Widely covered, but not by Saudi-backed outlets and Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الإسرائيلية."
-   },
-   "emotion_avg": 21,
-   "emotion_by_camp": {
-    "iran-allies": 15,
-    "qatar": 18,
-    "uae": 30,
-    "united-states": 22,
-    "european": 20
-   },
-   "tags": [
-    "Iraq",
-    "Kurdistan",
-    "Oil",
-    "Federalism"
-   ],
-   "tags_ar": [
-    "العراق",
-    "كردستان",
-    "النفط",
-    "الفدرالية"
-   ],
-   "image": {
-    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/IRAQ-111.jpg?fit=1200%2C675&ssl=1",
-    "outlet_id": "alhurra",
-    "article_url": "https://alhurra.com/58996"
-   }
-  },
-  {
-   "id": "46c53cdd7b7d",
-   "headline_ar": "ترامب يهاجم لجنة نوبل للسلام بعد قرار حزب العمال النرويجي عدم التجديد لرئيسها",
-   "headline_en": "Trump attacks Nobel Peace Prize committee after Norway's Labour Party declines to renew its chair",
-   "summary_ar": "قرر حزب العمال الحاكم في النرويج عدم ترشيح رئيس لجنة نوبل للسلام يورغن فاتنه فريدنيس لولاية ثانية، ورشّح بدلاً منه أستاذ اللاهوت ستورلا ستولسيت. وردّ ترامب بأن القرار يثبت أن اللجنة مسيّسة، ونقل عن مصادر لم يسمّها أن ذلك سبب عدم فوزه بالجائزة.",
-   "summary_en": "Norway's ruling Labour Party decided not to nominate Nobel Peace Prize committee chair Jørgen Watne Frydnes for a second term, picking theologian Storla Stolsett instead. Trump responded that the move proves the committee is politicised, citing unnamed sources saying this is why he did not win the prize.",
-   "first_seen": "2026-12-03T12:29:00Z",
-   "last_updated": "2026-12-03T23:31:21Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "european": 1,
-    "uae": 2,
-    "united-states": 1,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 35,
-   "emotion_by_camp": {
-    "european": 30,
-    "uae": 42,
-    "united-states": 30,
-    "saudi-arabia": 30
-   },
-   "tags": [
-    "Nobel Prize",
-    "Norway",
-    "Trump",
-    "US Politics"
-   ],
-   "tags_ar": [
-    "جائزة نوبل",
-    "النرويج",
-    "ترامب",
-    "السياسة الأمريكية"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v2/2026/11/28/1907730/1200/630/1-1907730.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1908828-%D8%A5%D8%AD%D8%B1%D8%A7%D8%AC-%D9%83%D8%A8%D9%8A%D8%B1-%D9%84%D9%84%D9%86%D8%B1%D9%88%D9%8A%D8%AC-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%A7%D8%AC%D9%85-%D9%84%D8%AC%D9%86%D8%A9-%D9%86%D9%88%D8%A8%D9%84-%D9%84%D9%84%D8%B3%D9%84%D8%A7%D9%85"
-   }
-  },
-  {
-   "id": "87edb7ff22ab",
-   "headline_ar": "فرنسا تحقق مع بسام الحسن، المستشار السابق للأسد، بعد تسليمه من لبنان",
-   "headline_en": "France investigates former Assad adviser Bassam al-Hassan after Lebanon hands him over",
-   "summary_ar": "سلّم لبنان اللواء السوري السابق بسام الحسن إلى فرنسا بموجب مذكرة توقيف فرنسية صادرة عام 2023 وعمّمها الإنتربول. ووجّه القضاء الفرنسي إليه تهمة التواطؤ في جرائم ضد الإنسانية وجرائم حرب مرتبطة بالهجمات الكيميائية عام 2013، وأودعه الحبس الاحتياطي.",
-   "summary_en": "Lebanon handed former Syrian Major General Bassam al-Hassan to France under a 2023 French arrest warrant circulated by Interpol. French judges charged him with complicity in crimes against humanity and war crimes linked to the 2013 chemical attacks and placed him in pre-trial detention.",
-   "first_seen": "2026-12-02T09:08:16Z",
-   "last_updated": "2026-12-03T19:08:12Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "european": 2,
-    "uae": 1,
-    "saudi-arabia": 1,
-    "independent": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "united-states"
-   ],
-   "blindspot": null,
-   "emotion_avg": 18,
-   "emotion_by_camp": {
-    "european": 10,
-    "uae": 20,
-    "saudi-arabia": 8,
-    "independent": 40
-   },
-   "tags": [
-    "Syria",
-    "France",
-    "Lebanon",
-    "Justice"
-   ],
-   "tags_ar": [
-    "سوريا",
-    "فرنسا",
-    "لبنان",
-    "العدالة"
-   ],
-   "image": {
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/96e4/live/73379770-ed6c-11f1-ae3c-8f16736f1535.png",
-    "outlet_id": "bbc-news-arabic",
-    "article_url": "https://www.bbc.com/arabic/articles/cw8dvrdlr4d1o?at_medium=RSS&at_campaign=rss"
-   }
-  },
-  {
-   "id": "d345dd9bd65f",
-   "headline_ar": "عدد المليارديرات في العالم يتجاوز 3300 للمرة الأولى وثرواتهم تقترب من 20 تريليون دولار",
-   "headline_en": "World billionaires pass 3,300 for the first time as their wealth nears $20 trillion",
-   "summary_ar": "أفاد تقرير لبنك يو بي إس السويسري بأن عدد المليارديرات حول العالم ارتفع بنسبة 13% ليتجاوز 3300 للمرة الأولى، وأن ثرواتهم اقتربت من 20 تريليون دولار. وعزت التغطية الارتفاع إلى الاستثمارات في الذكاء الاصطناعي وازدهار الأسواق والطروحات العامة الأولية.",
-   "summary_en": "A UBS report says the number of billionaires worldwide rose 13% to just over 3,300 for the first time, with their combined wealth nearing $20 trillion. Coverage attributes the rise to AI investment, strong markets and initial public offerings.",
-   "first_seen": "2026-12-03T12:37:13Z",
-   "last_updated": "2026-12-03T22:52:47Z",
-   "article_count": 4,
-   "outlet_count": 4,
-   "coverage": {
-    "uae": 1,
-    "qatar": 1,
-    "european": 1,
-    "israel": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "iran-allies",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 19,
-   "emotion_by_camp": {
-    "uae": 15,
-    "qatar": 15,
-    "european": 25,
-    "israel": 20
-   },
-   "tags": [
-    "Economy",
-    "Wealth",
-    "Artificial Intelligence"
-   ],
-   "tags_ar": [
-    "اقتصاد",
-    "الثروة",
-    "الذكاء الاصطناعي"
-   ],
-   "image": {
-    "url": "https://static.dw.com/image/64583625_6.jpg",
-    "outlet_id": "dw-arabic",
-    "article_url": "https://www.dw.com/ar/قفزة-عالمية-في-عددهم-ألمانيا-موطن-أكبر-عدد-من-المليارديرات-في-أوروبا/a-80134290?maca=ara-rss-ar-all-1125-xml-mrss"
-   }
-  },
-  {
-   "id": "5f611e7f441b",
-   "headline_ar": "إثيوبيا تقر تعديلات دستورية تمهد لتولي آبي أحمد الرئاسة",
-   "headline_en": "Ethiopia approves constitutional amendments paving way for Abiy Ahmed presidency",
-   "summary_ar": "أقر البرلمان الإثيوبي تعديلات دستورية تستحدث منصب رئيس بصلاحيات تنفيذية واسعة يدمج منصبي رئيس الوزراء والرئيس. وتشير التغطية إلى أن رئيس الوزراء آبي أحمد مرشح لتولي المنصب، فيما تختلف المنافذ في تحديد موعد ذلك.",
-   "summary_en": "Ethiopia's parliament approved constitutional amendments creating a president with broad executive powers, merging the prime minister and president posts. Coverage says Prime Minister Abiy Ahmed is set to take the post, though outlets differ on timing.",
-   "first_seen": "2026-12-03T14:22:00Z",
-   "last_updated": "2026-12-03T19:15:16Z",
-   "article_count": 4,
-   "outlet_count": 4,
-   "coverage": {
-    "saudi-arabia": 2,
-    "iran-allies": 1,
+    "iran-allies": 6,
+    "qatar": 3,
     "uae": 1
    },
    "missing_camps": [
-    "qatar",
+    "saudi-arabia",
     "israel",
     "european",
     "united-states",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 12,
+   "emotion_avg": 46,
    "emotion_by_camp": {
-    "saudi-arabia": 16,
-    "iran-allies": 8,
-    "uae": 10
+    "iran-allies": 48,
+    "qatar": 47,
+    "uae": 30
    },
    "tags": [
-    "Ethiopia",
-    "Horn of Africa",
-    "Constitution",
-    "Politics"
+    "Gaza",
+    "Humanitarian Crisis",
+    "Weather",
+    "Aid"
    ],
    "tags_ar": [
-    "إثيوبيا",
-    "القرن الأفريقي",
-    "الدستور",
-    "سياسة"
+    "غزة",
+    "أزمة إنسانية",
+    "الطقس",
+    "المساعدات"
    ],
    "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901277.jpeg.webp?VersionId=kw3KqXxvg3Iz25B2J3WFtzc15vS2ltal",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5348780"
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796373788.jpg?resize=1920%2C1080&quality=80",
+    "outlet_id": "al-jazeera-arabic",
+    "article_url": "https://www.aljazeera.net/video/2026/12/4/%d8%a3%d9%85%d8%b7%d8%a7%d8%b1-%d8%ba%d8%b2%d8%a9-%d8%aa%d9%81%d8%a7%d9%82%d9%85-%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d9%86%d8%b2%d9%88%d8%ad-%d9%88%d8%aa%d8%ae%d8%aa%d8%a8%d8%b1?traffic_source=rss"
    }
   },
   {
-   "id": "74445ab4e710",
-   "headline_ar": "تفاهمات بين آيزنكوت والأحزاب الحريدية بشأن قانون التجنيد",
-   "headline_en": "Eisenkot reaches understandings with Haredi parties on draft law",
-   "summary_ar": "تتحدث التغطية عن تفاهمات بين غادي آيزنكوت، زعيم حزب ياشار، والأحزاب الحريدية بشأن قانون التجنيد، في إطار مساعي تشكيل حكومة برئاسته. وتشير بعض التقارير إلى تنازل حريدي عن شرط إقرار القانون بالقراءة الأولى قبل أداء اليمين، فيما تتحدث أخرى عن تأجيل توقيع الاتفاق الائتلافي ومساعي نتنياهو لعرقلته.",
-   "summary_en": "Coverage reports understandings between Gadi Eisenkot, leader of the Yashar party, and Haredi parties on the draft law, as part of efforts to form a government he would lead. Some reports describe a Haredi concession dropping the demand to pass the bill in first reading before the swearing-in, while others report a delay in signing the coalition deal and Netanyahu's efforts to block it.",
-   "first_seen": "2026-12-02T16:03:03Z",
-   "last_updated": "2026-12-03T16:12:58Z",
-   "article_count": 5,
-   "outlet_count": 4,
+   "id": "98e2901467bf",
+   "headline_ar": "ستة نواب من كتلة بينيت يواصلون التفاوض مع آيزنكوت بشكل مستقل",
+   "headline_en": "Six Bennett-bloc MKs continue coalition talks with Eisenkot independently",
+   "summary_ar": "أعلن ستة أعضاء كنيست من كتلة نفتالي بينيت مواصلة المفاوضات مع غادي آيزنكوت لتشكيل حكومة بمعزل عن زعيمهم، بعدما رفض بينيت دعم حكومة أقلية تستند إلى القائمة المشتركة. والتقى النواب آيزنكوت واتفقوا على مواصلة المفاوضات بين طواقم الحزبين، فيما رحب لابيد وغولان بالخطوة.",
+   "summary_en": "Six Knesset members from Naftali Bennett's bloc announced they would continue coalition talks with Gadi Eisenkot without their leader, after Bennett refused to back a minority government relying on the Joint List. The six met Eisenkot and agreed to continue talks between party teams, while Lapid and Golan welcomed the move.",
+   "first_seen": "2026-12-03T07:37:33Z",
+   "last_updated": "2026-12-04T09:21:36Z",
+   "article_count": 8,
+   "outlet_count": 6,
    "coverage": {
-    "israel": 3,
-    "uae": 2
+    "qatar": 1,
+    "united-states": 1,
+    "iran-allies": 2,
+    "israel": 4
    },
    "missing_camps": [
     "saudi-arabia",
-    "qatar",
-    "iran-allies",
+    "uae",
     "european",
-    "united-states",
     "independent"
    ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "uae",
-     "israel"
-    ],
-    "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
-   },
-   "emotion_avg": 22,
+   "blindspot": null,
+   "emotion_avg": 32,
    "emotion_by_camp": {
-    "israel": 17,
-    "uae": 30
+    "qatar": 40,
+    "united-states": 30,
+    "iran-allies": 42,
+    "israel": 25
    },
    "tags": [
     "Israel",
     "Israeli politics",
-    "Haredi conscription"
+    "Coalition talks"
    ],
    "tags_ar": [
     "إسرائيل",
     "السياسة الإسرائيلية",
-    "تجنيد الحريديم"
+    "مفاوضات الائتلاف"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/03/1908782/1200/630/1-1908782.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1908783-%D8%AA%D9%86%D8%A7%D8%B2%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%AF%D9%8A%D9%85-%D9%8A%D9%85%D9%87%D8%AF-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A8%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA"
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/AFP__20261125__D8L368Z__v1__MidRes__IsraelPoliticsParliament.jpg?fit=1200%2C801&ssl=1",
+    "outlet_id": "alhurra",
+    "article_url": "https://alhurra.com/59161"
    }
   },
   {
-   "id": "3991ac392882",
-   "headline_ar": "غارات التحالف على صنعاء ومحافظات يمنية: أهداف عسكرية أم ضحايا مدنيون؟",
-   "headline_en": "Coalition strikes on Sanaa and Yemeni provinces: military targets or civilian victims?",
-   "summary_ar": "شُنّت غارات جوية مكثفة على صنعاء ومحافظات يمنية أخرى. يصفها الإعلام السعودي بأنها ضربات للتحالف على مواقع حوثية عسكرية بالتزامن مع اعتراض صاروخ استهدف الرياض، بينما يركز الإعلام الموالي لإيران والحوثيين على سقوط قتلى وجرحى مدنيين وتدمير منازل.",
-   "summary_en": "Intensive airstrikes hit Sanaa and other Yemeni provinces. Saudi media describe coalition strikes on Houthi military sites alongside the interception of a missile aimed at Riyadh, while Iran-allied and Houthi media focus on civilian dead and wounded and destroyed homes.",
-   "first_seen": "2026-12-02T11:16:45Z",
-   "last_updated": "2026-12-04T00:05:45Z",
+   "id": "2213708fbec6",
+   "headline_ar": "خطة لنشر 500 جندي من قوة الاستقرار الدولية في غزة خلال 60 يوماً",
+   "headline_en": "Plan to deploy 500 international stabilization troops in Gaza within 60 days",
+   "summary_ar": "أعلن الجنرال الأميركي جاسبر جيفرز، قائد قوة الاستقرار الدولية، من كريات جات أن القوة ستنشر نحو 500 جندي في غزة خلال 60 يوماً، بدءاً بقاعدة في رفح، ضمن خطة ترامب. وجاء ذلك بعد موافقة إسرائيل على نشر تجريبي للقوة، وتختلف التغطيات في تحديد الدول المشاركة ونطاق المهمة.",
+   "summary_en": "US General Jasper Jeffers, commander of the International Stabilization Force, said from Kiryat Gat that the force will deploy about 500 troops in Gaza within 60 days, starting from a base in Rafah, under Trump's plan. This followed Israel's approval of a trial deployment. Coverage differs on contributing countries and the mission's scope.",
+   "first_seen": "2026-12-03T12:43:50Z",
+   "last_updated": "2026-12-03T23:57:23Z",
+   "article_count": 6,
+   "outlet_count": 6,
+   "coverage": {
+    "saudi-arabia": 1,
+    "uae": 1,
+    "israel": 2,
+    "united-states": 1,
+    "iran-allies": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar",
+     "european"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets and European public broadcasters.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر وهيئات البث العامة الأوروبية."
+   },
+   "emotion_avg": 21,
+   "emotion_by_camp": {
+    "saudi-arabia": 20,
+    "uae": 20,
+    "israel": 28,
+    "united-states": 10,
+    "iran-allies": 20
+   },
+   "tags": [
+    "Gaza",
+    "Stabilization Force",
+    "Trump Plan",
+    "Hamas Disarmament"
+   ],
+   "tags_ar": [
+    "غزة",
+    "قوة الاستقرار",
+    "خطة ترامب",
+    "نزع سلاح حماس"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901376.jpeg.webp?VersionId=0BK1kG3k.u6tY9G4ioNoQ_OYCBQn08jl",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5348843"
+   }
+  },
+  {
+   "id": "90bfe5fb07f0",
+   "headline_ar": "صلاة جمعة موحدة في بغداد بدعوة من الصدر دعماً لإجراءات حكومة الزيدي",
+   "headline_en": "Unified Friday prayer in Baghdad at Sadr's call in support of al-Zaidi government measures",
+   "summary_ar": "احتشد مصلّون في ساحة التحرير ببغداد، ومعهم تجمع في حي العامرية، تلبية لدعوة مقتدى الصدر إلى صلاة جمعة موحدة دعماً لحملة حكومة علي الزيدي ضد الفساد وتهريب النفط ولحصر السلاح بيد الدولة. وتلا الشيخ محمود الجياشي خطبة للصدر دعا فيها القضاء إلى مساندة الإصلاحات، فيما شكر الزيدي المشاركين والصدر.",
+   "summary_en": "Worshippers gathered in Baghdad's Tahrir Square, alongside a gathering in the Amiriya district, answering Muqtada al-Sadr's call for a unified Friday prayer. The prayer backed Prime Minister Ali al-Zaidi's campaign against corruption and oil smuggling and for a state monopoly on arms. Sheikh Mahmoud al-Jayashi read a sermon from Sadr urging the judiciary to back reforms, and Zaidi thanked the participants and Sadr.",
+   "first_seen": "2026-12-04T05:34:00Z",
+   "last_updated": "2026-12-04T13:23:39Z",
+   "article_count": 7,
+   "outlet_count": 5,
+   "coverage": {
+    "uae": 2,
+    "european": 2,
+    "saudi-arabia": 3
+   },
+   "missing_camps": [
+    "qatar",
+    "iran-allies",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 22,
+   "emotion_by_camp": {
+    "uae": 30,
+    "european": 18,
+    "saudi-arabia": 20
+   },
+   "tags": [
+    "Iraq",
+    "Muqtada al-Sadr",
+    "Corruption",
+    "Armed factions"
+   ],
+   "tags_ar": [
+    "العراق",
+    "مقتدى الصدر",
+    "الفساد",
+    "الفصائل المسلحة"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901539.jpeg.webp?VersionId=N9IJx7lHuMuMiopfVg4aXUX2EPWCjJyP",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5348944"
+   }
+  },
+  {
+   "id": "8e480363e0a2",
+   "headline_ar": "وفيق صفا يهدد من يتعرض لعناصر حزب الله وسلاحه خلال «جمعة الغضب»",
+   "headline_en": "Hezbollah's Wafiq Safa threatens anyone who targets its members and weapons during 'Friday of Rage'",
+   "summary_ar": "نظم مناصرو حزب الله اعتصامات واحتجاجات في لبنان يوم الجمعة رفضاً لقرار حكومي بإحالة قضية شحنة متفجرات ضُبطت في أكتوبر إلى القضاء. وقال المسؤول في الحزب وفيق صفا إن اليد التي ستمتد على شباب الحزب والمقاومة ستُقطع، وإن الحزب لا يمكن أن يُهزم. وقطع المحتجون طرقاً منها طريق المطار، وانتشرت قوات الأمن في بيروت.",
+   "summary_en": "Hezbollah supporters held sit-ins and protests across Lebanon on Friday against a government decision to refer a case over an explosives shipment seized in October to the judiciary. Hezbollah official Wafiq Safa said the hand reaching for the party's young men and the resistance would be cut off, and that the party cannot be defeated. Protesters blocked roads including the airport road, and security forces deployed in Beirut.",
+   "first_seen": "2026-12-04T11:33:51Z",
+   "last_updated": "2026-12-04T13:02:32Z",
+   "article_count": 4,
+   "outlet_count": 4,
+   "coverage": {
+    "european": 1,
+    "uae": 1,
+    "iran-allies": 1,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 41,
+   "emotion_by_camp": {
+    "european": 25,
+    "uae": 50,
+    "iran-allies": 45,
+    "saudi-arabia": 45
+   },
+   "tags": [
+    "Lebanon",
+    "Hezbollah",
+    "Disarmament",
+    "Protests"
+   ],
+   "tags_ar": [
+    "لبنان",
+    "حزب الله",
+    "نزع السلاح",
+    "احتجاجات"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901563.jpeg.webp?VersionId=pBoYbibH7pZFrTA2jLeBGLDJbrEKOrEl",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5348955"
+   }
+  },
+  {
+   "id": "017a70793074",
+   "headline_ar": "محاولة تخريب تمثال كبش أثري في ميدان التحرير بالقاهرة",
+   "headline_en": "Attempted vandalism of an ancient ram statue in Cairo's Tahrir Square",
+   "summary_ar": "حاول شخص تخريب أحد تماثيل الكباش الأثرية في ميدان التحرير بالقاهرة، وتعرض التمثال لحريق، قبل أن تضبطه الأجهزة الأمنية. شكّلت وزارة السياحة والآثار لجنة لمعاينة التماثيل، وبدأ مرممون أعمال الترميم.",
+   "summary_en": "A person tried to vandalise one of the ancient ram statues in Cairo's Tahrir Square, and the statue was damaged by fire, before security forces detained him. The tourism and antiquities ministry formed a committee to inspect the statues, and restorers began repair work.",
+   "first_seen": "2026-12-03T19:45:55Z",
+   "last_updated": "2026-12-04T03:13:33Z",
+   "article_count": 5,
+   "outlet_count": 4,
+   "coverage": {
+    "uae": 3,
+    "qatar": 1,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 23,
+   "emotion_by_camp": {
+    "uae": 20,
+    "qatar": 30,
+    "united-states": 25
+   },
+   "tags": [
+    "Egypt",
+    "Heritage",
+    "Cairo"
+   ],
+   "tags_ar": [
+    "مصر",
+    "التراث",
+    "القاهرة"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/03/1908891/1200/630/1-1908891.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/varieties/1908892-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A9-%D8%AA%D8%AE%D8%B1%D9%8A%D8%A8-%D8%AA%D8%B7%D8%A7%D9%84-%D8%A3%D8%AD%D8%AF-%D8%AA%D9%85%D8%A7%D8%AB%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B4-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+   }
+  },
+  {
+   "id": "c446d8dc1b20",
+   "headline_ar": "خلاف إيراني سوري حول ديون عهد الأسد لطهران",
+   "headline_en": "Iran and Syria clash over Assad-era debts to Tehran",
+   "summary_ar": "أعلن وزير المالية السوري محمد يسر برنية أن بلاده لن تسدد لإيران أو روسيا ديوناً تعود إلى عهد الأسد. ورد وزير الخارجية الإيراني عباس عراقجي بأن هذه الديون قائمة حتى سدادها بالكامل.",
+   "summary_en": "Syrian Finance Minister Mohammad Yisr Barnieh said Syria will not repay Iran or Russia for Assad-era debts. Iranian Foreign Minister Abbas Araghchi replied that the debts stand until fully repaid.",
+   "first_seen": "2026-12-03T17:43:28Z",
+   "last_updated": "2026-12-04T11:46:23Z",
    "article_count": 4,
    "outlet_count": 3,
    "coverage": {
-    "saudi-arabia": 1,
-    "iran-allies": 3
+    "saudi-arabia": 3,
+    "iran-allies": 1
    },
    "missing_camps": [
     "qatar",
@@ -769,10 +752,64 @@
     "note_en": "Covered almost only by Saudi-backed outlets and outlets aligned with Iran and its allies.",
     "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
    },
-   "emotion_avg": 48,
+   "emotion_avg": 38,
    "emotion_by_camp": {
-    "saudi-arabia": 25,
-    "iran-allies": 55
+    "saudi-arabia": 42,
+    "iran-allies": 25
+   },
+   "tags": [
+    "Syria",
+    "Iran",
+    "Debt",
+    "Economy"
+   ],
+   "tags_ar": [
+    "سوريا",
+    "إيران",
+    "الديون",
+    "الاقتصاد"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901512.jpeg.webp?VersionId=Oor77eZmxp8UBjCCQZjLKj3R0nVGvt0L",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5348961"
+   }
+  },
+  {
+   "id": "e25826f59f0e",
+   "headline_ar": "غارات التحالف على مواقع الحوثيين: بنية عسكرية مستهدفة أم تصعيد ضد المدنيين؟",
+   "headline_en": "Coalition strikes on Houthi positions: military targets or an escalation against civilians?",
+   "summary_ar": "شنّ التحالف بقيادة السعودية غارات جوية مكثفة على مناطق خاضعة للحوثيين، منها صنعاء ومحافظات أخرى. ويقدّم الإعلام السعودي الضربات على أنها تستهدف مواقع عسكرية ولوجستية بالتزامن مع اعتراض صاروخ حوثي باتجاه الرياض، بينما يصفها الإعلام الموالي لإيران والحوثيين بأنها عدوان سعودي يوقع شهداء وجرحى ويستهدف المدنيين.",
+   "summary_en": "The Saudi-led coalition carried out intensive airstrikes on Houthi-held areas, including Sanaa and other provinces. Saudi media present the strikes as hitting military and logistics sites while a Houthi missile aimed at Riyadh was intercepted. Iran-allied and Houthi media call them Saudi aggression that kills and wounds people and targets civilians.",
+   "first_seen": "2026-12-03T09:40:20Z",
+   "last_updated": "2026-12-04T08:52:23Z",
+   "article_count": 5,
+   "outlet_count": 3,
+   "coverage": {
+    "iran-allies": 4,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "uae",
+    "israel",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "saudi-arabia",
+     "iran-allies"
+    ],
+    "note_en": "Covered almost only by Saudi-backed outlets and outlets aligned with Iran and its allies.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
+   },
+   "emotion_avg": 49,
+   "emotion_by_camp": {
+    "iran-allies": 55,
+    "saudi-arabia": 25
    },
    "tags": [
     "Yemen",
@@ -790,6 +827,60 @@
     "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901378.jpeg.webp?VersionId=KXvtR77NhZf9hLgTvcl43uCPuoogeUpt",
     "outlet_id": "asharq-al-awsat",
     "article_url": "https://aawsat.com/node/5348855"
+   }
+  },
+  {
+   "id": "717acbdd3a0d",
+   "headline_ar": "الملك سلمان يعزي الرئيس الشرع في وفاة ضباط سوريين",
+   "headline_en": "King Salman sends condolences to President al-Sharaa over Syrian officers' deaths",
+   "summary_ar": "بعث الملك سلمان بن عبد العزيز برقية عزاء إلى الرئيس السوري أحمد الشرع في وفاة ضباط سوريين. وتفيد إحدى التغطيات بأن الضباط قُتلوا وأُصيبوا أثناء تدريب بحري مشترك مع القوات البحرية الملكية السعودية، وأن لجنة تحقيق مشتركة شُكّلت لمعرفة أسباب الحادث.",
+   "summary_en": "King Salman bin Abdulaziz sent a cable of condolence to Syrian President Ahmed al-Sharaa over the deaths of Syrian officers. One report says the officers were killed and injured during a joint naval exercise with the Royal Saudi Naval Forces, and that a joint investigation committee was formed to determine the cause.",
+   "first_seen": "2026-12-04T03:56:35Z",
+   "last_updated": "2026-12-04T05:49:00Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "saudi-arabia": 2,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "uae",
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "saudi-arabia",
+     "united-states"
+    ],
+    "note_en": "Covered almost only by Saudi-backed outlets and US-based outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الأمريكية."
+   },
+   "emotion_avg": 22,
+   "emotion_by_camp": {
+    "saudi-arabia": 20,
+    "united-states": 25
+   },
+   "tags": [
+    "Syria",
+    "Saudi Arabia",
+    "Military",
+    "Diplomacy"
+   ],
+   "tags_ar": [
+    "سوريا",
+    "السعودية",
+    "عسكري",
+    "دبلوماسية"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901389.jpeg.webp?VersionId=WSALrw1uPRzW8Cz4bP5aeuC.f_KFdFJN",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5348860"
    }
   },
   {
@@ -845,56 +936,6 @@
     "outlet_id": "asharq-al-awsat",
     "article_url": "https://aawsat.com/node/5348844"
    }
-  },
-  {
-   "id": "22cbde18192a",
-   "headline_ar": "إيران تطالب سوريا بسداد ديونها ودمشق ترفض",
-   "headline_en": "Iran demands Syria repay its debts as Damascus refuses",
-   "summary_ar": "قال وزير الخارجية الإيراني عباس عراقجي إن ديون سوريا لإيران مستحقة حتى سدادها، وذلك رداً على تصريحات لوزير المالية السوري. وتبرز العربية رفض دمشق الدفع، فيما تركز وسائل الإعلام المتحالفة مع إيران على أن الديون تشمل مستحقات نفط زُوّدت به سوريا لضمان الكهرباء.",
-   "summary_en": "Iranian Foreign Minister Abbas Araghchi said Syria's debts to Iran remain owed until repaid, responding to remarks by Syria's finance minister. Al Arabiya highlights Damascus's refusal to pay, while Iran-aligned outlets stress that the debts include dues for oil supplied to keep Syria's electricity running.",
-   "first_seen": "2026-12-03T17:06:40Z",
-   "last_updated": "2026-12-03T20:34:00Z",
-   "article_count": 4,
-   "outlet_count": 3,
-   "coverage": {
-    "saudi-arabia": 1,
-    "iran-allies": 3
-   },
-   "missing_camps": [
-    "qatar",
-    "uae",
-    "israel",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "saudi-arabia",
-     "iran-allies"
-    ],
-    "note_en": "Covered almost only by Saudi-backed outlets and outlets aligned with Iran and its allies.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
-   },
-   "emotion_avg": 24,
-   "emotion_by_camp": {
-    "saudi-arabia": 35,
-    "iran-allies": 20
-   },
-   "tags": [
-    "Iran",
-    "Syria",
-    "Debt",
-    "Diplomacy"
-   ],
-   "tags_ar": [
-    "إيران",
-    "سوريا",
-    "الديون",
-    "دبلوماسية"
-   ],
-   "image": null
   }
  ]
 }
