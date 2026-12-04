@@ -154,7 +154,7 @@ function Cluster({ s }: { s: StorySummary }) {
         <p className="gn-meta">
           {timeAgo(s.last_updated, lang)} · {tn('sourcesP', s.outlet_count)}
         </p>
-        {s.blindspot && (
+        {blindLabel(s) && (
           <p className="card-label gn-blind"><BlindIcon size={12} />{blindLabel(s)}</p>
         )}
       </div>
@@ -205,7 +205,7 @@ function StoryRow({ s, blind = false }: { s: StorySummary; blind?: boolean }) {
         <h3 className="gn-row-h">
           <a href={href.story(s.id)} className="stretched">{pick(s as unknown as Rec, 'headline')}</a>
         </h3>
-        {blind && s.blindspot ? (
+        {blind && blindLabel(s) ? (
           <p className="card-label gn-blind"><BlindIcon size={12} />{blindLabel(s)}</p>
         ) : (
           <p className="gn-meta">{timeAgo(s.last_updated, lang)} · {tn('sourcesP', s.outlet_count)}</p>

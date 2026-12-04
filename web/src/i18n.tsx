@@ -112,7 +112,6 @@ const STR = {
   forYouEmpty: { ar: 'اختر مواضيع تتابعها من «استكشف» لتظهر قصصها هنا.', en: 'Follow topics in Explore and their stories will show up here.' },
   outsideBubble: { ar: 'من خارج فقاعتك', en: 'Outside your bubble' },
   matchesTopic: { ar: 'تتابع: {t}', en: 'You follow: {t}' },
-  notCoveredBy: { ar: 'لم تغطّها: {c}', en: '{c} isn’t covering this' },
   onlyCoveredBy: { ar: 'غطّتها فقط تقريباً: {c}', en: 'Covered almost only by {c}' },
   search: { ar: 'ابحث في القصص والمواضيع', en: 'Search stories and topics' },
   searchLabel: { ar: 'بحث', en: 'Search' },

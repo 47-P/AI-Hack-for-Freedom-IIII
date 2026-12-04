@@ -116,24 +116,26 @@ export function BlindIcon({ size = 16 }: { size?: number }) {
   )
 }
 
-/** Short label for a story's blindspot, built from its camps (the pipeline's longer note shows on the story page). */
+/**
+ * Short label for a story's blindspot, built from its camps (the pipeline's longer note shows on the story page).
+ * Only "covered almost only by" gets a tag; we never tag a camp for not covering a story, so that returns ''.
+ */
 export function useBlindLabel() {
   const { t, list } = useI18n()
   const names = useNames()
   return (s: StorySummary) => {
-    if (!s.blindspot) return ''
-    const camps = list(s.blindspot.camps.map(names.camp))
-    return s.blindspot.kind === 'only' ? t('onlyCoveredBy', { c: camps }) : t('notCoveredBy', { c: camps })
+    if (s.blindspot?.kind !== 'only') return ''
+    return t('onlyCoveredBy', { c: list(s.blindspot.camps.map(names.camp)) })
   }
 }
 
 export function BlindspotBadge({ story }: { story: StorySummary }) {
-  const label = useBlindLabel()
-  if (!story.blindspot) return null
+  const label = useBlindLabel()(story)
+  if (!label) return null
   return (
     <span className="card-label">
       <BlindIcon size={12} />
-      {label(story)}
+      {label}
     </span>
   )
 }
