@@ -36,7 +36,8 @@ jobs:
         working-directory: web
         run: |
           npm ci
-          npm run build -- --base=/${{ github.event.repository.name }}/
+          # Served at the root of the custom domain behindthenews.org (Settings > Pages).
+          npm run build -- --base=/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web/dist
