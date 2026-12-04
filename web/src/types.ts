@@ -43,10 +43,14 @@ export interface Blindspot {
   camps: string[]
   note_ar: string
   note_en: string
-  /** True when the missing camps' outlets were searched again before calling it a blind spot. */
-  checked?: boolean
-  /** Coverage that follow-up search did find. */
+}
+
+/** Shorts only: the blind spot after a follow-up search of the missing camps' outlets. */
+export interface BlindspotCheck {
+  checked: boolean
   found?: { camp: string; outlet_id: string; title: string; url: string }[]
+  blindspot: Blindspot | null
+  missing_camps: string[]
 }
 
 export type Depicts =
@@ -132,6 +136,8 @@ export interface Briefing {
   poster?: string
   captions?: Partial<Record<Lang2, string>>
   duration_s?: number
+  /** Vertical (9:16) cut for Shorts, under videos/<story_id>/shorts/. */
+  shorts?: { videos: Partial<Record<Lang2, string>>; captions?: Partial<Record<Lang2, string>>; poster?: string; duration_s?: number }
 }
 
 export interface BriefingsFile {
@@ -164,6 +170,10 @@ export interface Article {
   framing_en: string
   /** How the collector found it; google_news links are Google News redirects. */
   via?: 'rss' | 'google_news'
+  /** Shorts only: the outlet's own link behind a Google News link. */
+  publisher_url?: string
+  /** Shorts only: a photo found for an article that had no image. */
+  photo?: string
 }
 
 export interface AgreedFact {
@@ -211,6 +221,7 @@ export interface StoryDetail extends StorySummary {
   editor_note_en?: string
   visuals?: Visuals | null
   quiz?: Quiz | null
+  blindspot_check?: BlindspotCheck | null
   articles: Article[]
   agreed_facts: AgreedFact[]
   disputed_claims: DisputedClaim[]

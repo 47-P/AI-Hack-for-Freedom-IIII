@@ -65,16 +65,11 @@ export function BottomNav({ route }: { route: Route }) {
       icon: <path d="M4 5h16v14H4zM8 9h8M8 13h8M8 17h5" />,
     },
     {
-      key: 'feed',
-      href: href.feed(),
-      label: t('feed'),
-      on: p === 'feed',
-      icon: (
-        <>
-          <rect x="6" y="3" width="12" height="18" rx="3" />
-          <path d="M10.5 9.5v5l4-2.5z" fill="currentColor" />
-        </>
-      ),
+      key: 'shorts',
+      href: href.shorts(),
+      label: t('shorts'),
+      on: p === 'shorts',
+      icon: <><rect x="6" y="3" width="12" height="18" rx="3" /><path d="M10.5 9.5v5l4-2.5z" fill="currentColor" /></>,
     },
     {
       key: 'explore',
@@ -124,7 +119,7 @@ export function Sidebar({ route }: { route: Route }) {
     { key: 'b', href: href.home, label: t('briefing'), on: tab === 'latest' || pg === 'story', icon: <path d="M4 5h16v14H4zM8 9h8M8 13h8M8 17h5" /> },
     { key: 'f', href: href.foryou, label: t('tabForYou'), on: tab === 'foryou', icon: <><circle cx="12" cy="12" r="8.5" /><path d="M15.5 8.5l-2 5-5 2 2-5z" /></> },
     { key: 'bl', href: href.blindspots, label: t('blindTitle'), on: tab === 'blindspots', icon: <><circle cx="8" cy="12" r="4.5" fill="currentColor" /><circle cx="16" cy="12" r="4.5" /></> },
-    { key: 'sw', href: href.feed(), label: t('feed'), on: pg === 'feed', icon: <><rect x="6" y="3" width="12" height="18" rx="3" /><path d="M10.5 9.5v5l4-2.5z" fill="currentColor" /></> },
+    { key: 'sh', href: href.shorts(), label: t('shorts'), on: pg === 'shorts', icon: <><rect x="6" y="3" width="12" height="18" rx="3" /><path d="M10.5 9.5v5l4-2.5z" fill="currentColor" /></> },
     { key: 'e', href: href.explore, label: t('explore'), on: pg === 'explore' || pg === 'topic', icon: <><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></> },
     { key: 'fo', href: href.following, label: t('following'), on: pg === 'following' || pg === 'saved' || pg === 'history', icon: <path d="M6 3h12v18l-6-4-6 4z" /> },
     { key: 'o', href: href.outlets, label: t('whoOwns'), on: pg === 'outlets' || pg === 'outlet', icon: <path d="M4 20V10M10 20V4M16 20v-7M21 20H3" /> },

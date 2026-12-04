@@ -4,19 +4,20 @@ import { useI18n } from '../i18n'
 import { href } from '../router'
 import { prefs, usePrefs } from '../store'
 import { byCoverage } from '../topics'
-import type { StorySummary } from '../types'
+import type { StoryDetail, StorySummary } from '../types'
 import { useBriefings } from '../components/briefing'
-import { storyCards } from '../components/feedParts'
+import { ShortsDetailBody, detailNav, detailTitle, pickShort, useStoryCards } from '../components/shortsParts'
 import { Status } from '../components/ui'
 
 type Rec = Record<string, unknown>
 
 /**
- * A full-screen, swipeable feed. Up and down moves between stories (scroll snapping, so it is plain
- * scrolling underneath and works with a mouse wheel, keyboard and screen readers); left and right moves
- * through one story's cards. In Arabic the card row runs right to left, like the page.
+ * Shorts: a full-screen, swipeable feed, separate from the rest of the app. Up and down moves between
+ * stories (scroll snapping, so it is plain scrolling underneath and works with a mouse wheel, keyboard and
+ * screen readers); left and right moves through one story's cards. In Arabic the card row runs right to
+ * left, like the page. A card's "See more" opens its detail view at #/shorts/<id>/<card>, over the feed.
  */
-export function Feed({ startId }: { startId?: string }) {
+export function Shorts({ startId, card }: { startId?: string; card?: string }) {
   const st = useLoad(loadStories, 'stories')
   // Wait for the briefing list too, so the order (stories with a video first) never shifts under the reader.
   const bl = useLoad(loadBriefings, 'briefings')
@@ -24,15 +25,23 @@ export function Feed({ startId }: { startId?: string }) {
   const order = useMemo(() => {
     if (st.status !== 'ready') return []
     const all = [...st.data.stories, ...(st.data.pinned || [])]
-    const withVideo = new Set(briefings.map((b) => b.story_id))
-    return [...all].sort((a, b) => Number(withVideo.has(b.id)) - Number(withVideo.has(a.id)) || byCoverage(a, b))
+    const rank = (id: string) => {
+      const b = briefings.find((x) => x.story_id === id)
+      return b ? (pickShort(b, 'ar') ? 2 : 1) : 0
+    }
+    return [...all].sort((a, b) => rank(b.id) - rank(a.id) || byCoverage(a, b))
   }, [st, briefings])
   if (st.status !== 'ready') return <Status kind={st.status} />
   if (bl.status === 'loading') return <Status kind="loading" />
-  return <FeedList stories={order} startId={startId} />
+  return (
+    <>
+      <ShortsList stories={order} startId={startId} />
+      {startId && card && detailTitle(card) && <ShortsDetail key={`${startId}/${card}`} id={startId} card={card} />}
+    </>
+  )
 }
 
-function FeedList({ stories, startId }: { stories: StorySummary[]; startId?: string }) {
+function ShortsList({ stories, startId }: { stories: StorySummary[]; startId?: string }) {
   const { t, lang, setLang } = useI18n()
   const box = useRef<HTMLDivElement>(null)
   const [active, setActive] = useState(() => Math.max(0, stories.findIndex((s) => s.id === startId)))
@@ -49,17 +58,17 @@ function FeedList({ stories, startId }: { stories: StorySummary[]; startId?: str
     return () => io.disconnect()
   }, [stories.length])
 
-  // Open at the linked story, then keep the address pointing at the one on screen so it can be shared.
-  // Also when a link to another story is followed while the feed is open (the feed stays mounted).
+  // Open at the linked story, also when a link to another story is followed while Shorts is open.
   useEffect(() => {
     const i = stories.findIndex((s) => s.id === startId)
     if (i < 0) return
     setActive(i)
     box.current?.querySelector<HTMLElement>(`.fs[data-i="${i}"]`)?.scrollIntoView({ block: 'start' })
   }, [startId, stories])
+  // Keep the address pointing at the story on screen so it can be shared (not while a detail view is open).
   useEffect(() => {
     const s = stories[active]
-    if (s) history.replaceState(null, '', href.feed(s.id))
+    if (s && !/^#\/shorts\/[^/]+\/./.test(location.hash)) history.replaceState(null, '', href.shorts(s.id))
   }, [active, stories])
 
   const go = (d: number) => box.current?.querySelector<HTMLElement>(`.fs[data-i="${active + d}"]`)?.scrollIntoView({ block: 'start', behavior: 'smooth' })
@@ -80,22 +89,20 @@ function FeedList({ stories, startId }: { stories: StorySummary[]; startId?: str
   }
 
   return (
-    <div className="feed-wrap">
-      <div className="feed-bar">
-        <a href={href.home} className="feed-home" aria-label={t('briefing')}>
-          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="flip-rtl"><path d="M15 6l-6 6 6 6" /></svg>
+    <div className="shorts-wrap">
+      <div className="shorts-bar">
+        <a href={href.home} className="shorts-home" aria-label={t('briefing')}>
+          <BackIcon />
         </a>
-        <span className="feed-title">{t('feedTitle')}</span>
-        <button type="button" className="feed-lang" onClick={() => setLang(lang === 'ar' ? 'en' : 'ar')} lang={lang === 'ar' ? 'en' : 'ar'}>
-          {lang === 'ar' ? 'EN' : 'ع'}
-        </button>
+        <span className="shorts-title">{t('shortsTitle')}</span>
+        <LangButton lang={lang} setLang={setLang} />
       </div>
-      <div className="swipe" ref={box} tabIndex={0} onKeyDown={onKey} aria-label={t('feedTitle')}>
+      <div className="swipe" ref={box} tabIndex={0} onKeyDown={onKey} aria-label={t('shortsTitle')}>
         {stories.map((s, i) => (
-          <FeedStory key={s.id} s={s} i={i} near={Math.abs(i - active) <= 1} on={i === active} next={stories[i + 1]} onNext={() => go(1)} />
+          <ShortStory key={s.id} s={s} i={i} near={Math.abs(i - active) <= 1} on={i === active} next={stories[i + 1]} onNext={() => go(1)} />
         ))}
       </div>
-      <div className="feed-steps" aria-hidden="true">
+      <div className="shorts-steps" aria-hidden="true">
         <button type="button" tabIndex={-1} onClick={() => go(-1)} disabled={active === 0}>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M6 15l6-6 6 6" /></svg>
         </button>
@@ -107,7 +114,19 @@ function FeedList({ stories, startId }: { stories: StorySummary[]; startId?: str
   )
 }
 
-function FeedStory({ s, i, near, on, next, onNext }: { s: StorySummary; i: number; near: boolean; on: boolean; next?: StorySummary; onNext: () => void }) {
+const BackIcon = () => (
+  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="flip-rtl"><path d="M15 6l-6 6 6 6" /></svg>
+)
+
+function LangButton({ lang, setLang }: { lang: string; setLang: (l: 'ar' | 'en') => void }) {
+  return (
+    <button type="button" className="shorts-lang" onClick={() => setLang(lang === 'ar' ? 'en' : 'ar')} lang={lang === 'ar' ? 'en' : 'ar'}>
+      {lang === 'ar' ? 'EN' : 'ع'}
+    </button>
+  )
+}
+
+function ShortStory({ s, i, near, on, next, onNext }: { s: StorySummary; i: number; near: boolean; on: boolean; next?: StorySummary; onNext: () => void }) {
   const { t, pick } = useI18n()
   // Load a story's details only when it is on screen or next to it; keep them once loaded.
   const [seen, setSeen] = useState(near)
@@ -116,7 +135,7 @@ function FeedStory({ s, i, near, on, next, onNext }: { s: StorySummary; i: numbe
   }, [near])
   return (
     <section className={`fs${on ? ' on' : ''}`} data-i={i} aria-label={pick(s as unknown as Rec, 'headline')}>
-      {seen ? <FeedStoryBody id={s.id} on={on} /> : <div className="fs-wait" />}
+      {seen ? <ShortStoryBody id={s.id} on={on} /> : <div className="fs-wait" />}
       {next && (
         <button type="button" className="fs-next" onClick={onNext}>
           <span className="fs-next-k">{t('nextStory')}</span>
@@ -128,20 +147,20 @@ function FeedStory({ s, i, near, on, next, onNext }: { s: StorySummary; i: numbe
   )
 }
 
-function FeedStoryBody({ id, on }: { id: string; on: boolean }) {
+function ShortStoryBody({ id, on }: { id: string; on: boolean }) {
   const st = useLoad(() => loadStory(id), `story:${id}`)
   const briefing = useBriefings().find((b) => b.story_id === id)
   if (st.status !== 'ready') return <div className="fs-wait" />
-  return <FeedCards s={st.data} briefing={briefing} on={on} />
+  return <ShortCards s={st.data} briefing={briefing} on={on} />
 }
 
-function FeedCards({ s, briefing, on }: { s: Parameters<typeof storyCards>[0]; briefing: Parameters<typeof storyCards>[1]; on: boolean }) {
+function ShortCards({ s, briefing, on }: { s: StoryDetail; briefing: Parameters<typeof useStoryCards>[1]; on: boolean }) {
   const { t } = useI18n()
   const p = usePrefs()
   const track = useRef<HTMLDivElement>(null)
   const [card, setCard] = useState(0)
   const [copied, setCopied] = useState(false)
-  const cards = storyCards(s, briefing)
+  const cards = useStoryCards(s, briefing)
 
   useEffect(() => {
     const root = track.current
@@ -160,7 +179,7 @@ function FeedCards({ s, briefing, on }: { s: Parameters<typeof storyCards>[0]; b
 
   const saved = p.saved.includes(s.id)
   const share = async () => {
-    const url = `${location.origin}${location.pathname}${href.story(s.id)}`
+    const url = `${location.origin}${location.pathname}${href.shorts(s.id)}`
     try {
       if (navigator.share) await navigator.share({ url, title: document.title })
       else {
@@ -204,5 +223,64 @@ function FeedCards({ s, briefing, on }: { s: Parameters<typeof storyCards>[0]; b
         </a>
       </div>
     </>
+  )
+}
+
+/** The expanded analysis behind one card, full screen over the feed. Back returns to the same card. */
+function ShortsDetail({ id, card }: { id: string; card: string }) {
+  const { t, pick, lang, setLang } = useI18n()
+  const st = useLoad(() => loadStory(id), `story:${id}`)
+  const box = useRef<HTMLDivElement>(null)
+  const title = detailTitle(card)!
+  // Opened with "See more" from the feed (Back can simply go back), or from a link (Back opens the feed).
+  const [fromFeed] = useState(() => {
+    const f = detailNav.fromFeed
+    detailNav.fromFeed = false
+    return f
+  })
+
+  // Pause the feed's video underneath; resume the one on screen when the reader comes back.
+  useEffect(() => {
+    document.querySelectorAll<HTMLVideoElement>('.swipe video').forEach((v) => v.pause())
+    box.current?.focus()
+    return () => {
+      const v = document.querySelector<HTMLVideoElement>('.swipe .fs.on .fc-slot.in video')
+      v?.play().catch(() => {})
+    }
+  }, [id, card])
+
+  const back = () => {
+    // Back to the feed entry this view was opened from, else (a shared link) to the story in the feed.
+    if (fromFeed) history.back()
+    else location.hash = href.shorts(id)
+  }
+  const onKey = (e: React.KeyboardEvent) => {
+    if (e.key === 'Escape') {
+      e.preventDefault()
+      back()
+    }
+  }
+
+  return (
+    <div className="shorts-detail" role="dialog" aria-modal="true" aria-labelledby="sd-title" ref={box} tabIndex={-1} onKeyDown={onKey}>
+      <div className="shorts-bar sd-bar">
+        <button type="button" className="shorts-home" onClick={back} aria-label={t('shortsBack')}>
+          <BackIcon />
+        </button>
+        <span className="shorts-title" id="sd-title">{t(title)}</span>
+        <LangButton lang={lang} setLang={setLang} />
+      </div>
+      <div className="sd-body">
+        {st.status === 'ready' ? (
+          <>
+            <p className="sd-story">{pick(st.data as unknown as Rec, 'headline')}</p>
+            <ShortsDetailBody s={st.data} card={card} />
+            <a className="fc-cta sd-cta" href={href.story(id)}>{t('openFull')}</a>
+          </>
+        ) : (
+          <Status kind={st.status === 'error' ? 'notfound' : 'loading'} />
+        )}
+      </div>
+    </div>
   )
 }

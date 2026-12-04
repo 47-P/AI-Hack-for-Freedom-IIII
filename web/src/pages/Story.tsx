@@ -6,8 +6,6 @@ import { href } from '../router'
 import { campColor } from '../camps'
 import { PhotoCredit, StoryArt } from '../components/art'
 import { BriefingPlayer, useBriefings } from '../components/briefing'
-import { CheckedMark } from '../components/feedParts'
-import { WhatTheyShow, hasVisuals } from '../components/visuals'
 import { ReportTimeline } from '../components/charts'
 import { ClaimCard, CoveragePie, EmotionByCamp, Highlighted } from '../components/storyParts'
 import { prefs } from '../store'
@@ -28,14 +26,14 @@ type Rec = Record<string, unknown>
 const NONE = /^(none|nobody|no one|n\/a|unclear|لا أحد|لا يوجد|لا شيء|غير محدد|—|-)(\s+(explicitly|stated|صراحةً|صراحة))?[.。]?$/i
 const isNone = (v: string) => !v || NONE.test(v)
 
-export function Story({ id, section }: { id: string; section?: string }) {
+export function Story({ id }: { id: string }) {
   const st = useLoad(() => loadStory(id), `story:${id}`)
   if (st.status === 'loading') return <Status kind="loading" />
   if (st.status === 'error') return <Status kind="notfound" />
-  return <StoryView s={st.data} section={section} />
+  return <StoryView s={st.data} />
 }
 
-function StoryView({ s, section }: { s: StoryDetail; section?: string }) {
+function StoryView({ s }: { s: StoryDetail }) {
   const { t, tn, pick, lang, list } = useI18n()
   const names = useNames()
   const meta = useMeta()
@@ -51,16 +49,6 @@ function StoryView({ s, section }: { s: StoryDetail; section?: string }) {
   const emotions = Object.entries(s.emotion_by_camp).sort((a, b) => b[1] - a[1])
   useEffect(() => prefs.visit(s.id), [s.id])
   const briefing = useBriefings().find((b) => b.story_id === s.id)
-
-  // Deep links from the feed (#/story/<id>?s=visuals) open at that section.
-  useEffect(() => {
-    if (!section) return
-    const id = requestAnimationFrame(() => {
-      const el = document.getElementById(section)
-      ;(el?.closest('section') || el)?.scrollIntoView({ block: 'start' })
-    })
-    return () => cancelAnimationFrame(id)
-  }, [s.id, section])
 
   // Blame map: leave out "none" answers, rows with nothing to say, and columns that are empty everywhere.
   const roles = ['villain', 'victim', 'hero'] as const
@@ -98,24 +86,10 @@ function StoryView({ s, section }: { s: StoryDetail; section?: string }) {
           </p>
         )}
         {s.blindspot && (
-          <div className="blind-banner" id="blind">
+          <p className="blind-banner">
             <BlindIcon size={14} />
-            <span className="stack gap6">
-              <span>{pick(s.blindspot as unknown as Rec, 'note')}</span>
-              {s.blindspot.checked && <CheckedMark />}
-              {(s.blindspot.found || []).length > 0 && (
-                <span className="small">
-                  {t('foundLater')}:{' '}
-                  {s.blindspot.found!.map((f, i) => (
-                    <span key={i}>
-                      {i > 0 && (lang === 'ar' ? '، ' : ', ')}
-                      <a href={f.url} target="_blank" rel="noopener noreferrer">{names.outlet(f.outlet_id)}</a>
-                    </span>
-                  ))}
-                </span>
-              )}
-            </span>
-          </div>
+            <span>{pick(s.blindspot as unknown as Rec, 'note')}</span>
+          </p>
         )}
         <p className="lead">{pick(s as unknown as Rec, 'summary')}</p>
       </section>
@@ -125,12 +99,6 @@ function StoryView({ s, section }: { s: StoryDetail; section?: string }) {
       <Section id="cov" title={t('whoCovered')} sub={t('whoCoveredSub')}>
         <CoveragePie coverage={s.coverage} missing={s.missing_camps} />
       </Section>
-
-      {hasVisuals(s) && (
-        <Section id="visuals" title={t('whatTheyShow')} sub={t('whatTheyShowSub')}>
-          <WhatTheyShow s={s} />
-        </Section>
-      )}
 
       <div className="split">
         <div className="split-main stack gap24">

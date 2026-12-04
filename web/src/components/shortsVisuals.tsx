@@ -33,8 +33,8 @@ const monthLabel = (m: string, lang: string) => {
 }
 
 /**
- * One photo. Graphic photos (dead or injured people, blood) are blurred. On the story page the reader may
- * choose to reveal one; in the feed they stay blurred, because the feed autoplays past readers who did not ask.
+ * One photo. Graphic photos (dead or injured people, blood) are blurred. In a Shorts detail view the reader may
+ * choose to reveal one; on the swipe cards they stay blurred, because the feed autoplays past readers who did not ask.
  */
 export function VisualThumb({ img, mode, detail = false }: { img: VisualImage; mode: 'page' | 'feed'; detail?: boolean }) {
   const { t, lang, pick } = useI18n()
@@ -94,14 +94,14 @@ const EyeIcon = () => (
   </svg>
 )
 
-/** Story page: the full section, grouped by camp. */
+/** Shorts detail view: the full section, grouped by camp. */
 export function WhatTheyShow({ s }: { s: StoryDetail }) {
   const { pick } = useI18n()
   const names = useNames()
   const groups = visualGroups(s)
   const summary = s.visuals ? pick(s.visuals as unknown as Rec, 'summary') : ''
   return (
-    <div className="stack gap18">
+    <div className="stack gap16">
       {summary && <p className="vis-summary">{summary}</p>}
       {groups.map((g) => (
         <div key={g.camp} className="vis-camp" style={{ borderInlineStartColor: campColor(g.camp) }}>

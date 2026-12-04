@@ -13,7 +13,7 @@ import { Welcome } from './pages/Welcome'
 import { Story } from './pages/Story'
 import { OutletPage, Outlets } from './pages/Outlets'
 import { About } from './pages/About'
-import { Feed } from './pages/Feed'
+import { Shorts } from './pages/Shorts'
 
 function Shell() {
   const route = useRoute()
@@ -27,7 +27,7 @@ function Shell() {
 
   const welcome = route.page === 'welcome'
   const front = route.page === 'briefing' && route.tab === 'latest'
-  const feed = route.page === 'feed'
+  const shorts = route.page === 'shorts'
   let page
   if (outlets.status !== 'ready') page = <Status kind={outlets.status} />
   else
@@ -39,8 +39,8 @@ function Shell() {
         {route.page === 'following' && <Following />}
         {route.page === 'saved' && <SavedPage />}
         {route.page === 'history' && <HistoryPage />}
-        {route.page === 'story' && <Story key={route.id} id={route.id} section={route.section} />}
-        {route.page === 'feed' && <Feed startId={route.id} />}
+        {route.page === 'story' && <Story key={route.id} id={route.id} />}
+        {route.page === 'shorts' && <Shorts startId={route.id} card={route.card} />}
         {route.page === 'outlets' && <Outlets />}
         {route.page === 'outlet' && <OutletPage key={route.id} id={route.id} />}
         {route.page === 'about' && <About />}
@@ -53,12 +53,13 @@ function Shell() {
       <a href="#main" className="skip" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>
         {t('skip')}
       </a>
-      <div className={welcome ? '' : `shell${feed ? ' feed-mode' : ''}`}>
+      <div className={welcome ? '' : `shell${shorts ? ' shorts-mode' : ''}`}>
         {!welcome && outlets.status === 'ready' && <Sidebar route={route} />}
         <div className="content">
           {!welcome && <Header route={route} />}
-          <main id="main" tabIndex={-1} className={`main${route.page === 'story' ? ' wide' : ''}${front ? ' front-main' : ''}${welcome ? ' bare' : ''}${feed ? ' feed-main' : ''}`}>
-            <div className="page-enter" key={feed ? 'feed' : JSON.stringify(route)}>{page}</div>
+          <main id="main" tabIndex={-1} className={`main${route.page === 'story' ? ' wide' : ''}${front ? ' front-main' : ''}${welcome ? ' bare' : ''}${shorts ? ' shorts-main' : ''}`}>
+            {/* Shorts stays mounted while the reader moves between its stories and detail views. */}
+            <div className="page-enter" key={shorts ? 'shorts' : JSON.stringify(route)}>{page}</div>
           </main>
         </div>
       </div>
