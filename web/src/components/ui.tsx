@@ -250,6 +250,47 @@ export function Section({
   )
 }
 
+/**
+ * A compact card for the story report: a short title, the explanation one tap away behind an info button, and
+ * the content. `span` sets its width in the report grid (out of 6 columns on wide screens; one column on phones).
+ */
+export function Widget({
+  id, title, icon, info, span = 3, tone, className = '', aside, children,
+}: { id: string; title: ReactNode; icon?: ReactNode; info?: string; span?: 2 | 3 | 4 | 6; tone?: 'agree' | 'warn'; className?: string; aside?: ReactNode; children: ReactNode }) {
+  const { t } = useI18n()
+  const [why, setWhy] = useState(false)
+  return (
+    <section id={`w-${id}`} className={`card wg wg-${span}${tone ? ` tone-${tone}` : ''} ${className}`} aria-labelledby={id}>
+      <header className="wg-head">
+        <h2 id={id} className="wg-title">{icon && <span className="wg-icon" aria-hidden="true">{icon}</span>}{title}</h2>
+        {aside}
+        {info && (
+          <button type="button" className={`wg-info${why ? ' on' : ''}`} aria-expanded={why} aria-controls={`${id}-why`} onClick={() => setWhy((w) => !w)} aria-label={t('aboutWidget')} title={t('aboutWidget')}>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="12" cy="12" r="9" /><path d="M12 11v6" /><path d="M12 7.5h.01" /></svg>
+          </button>
+        )}
+      </header>
+      {info && why && <p id={`${id}-why`} className="wg-why">{info}</p>}
+      <div className="wg-body">{children}</div>
+    </section>
+  )
+}
+
+/** Shows the first `limit` items of a list, with a button for the rest. */
+export function useMore<T>(items: T[], limit: number) {
+  const { t } = useI18n()
+  const [all, setAll] = useState(false)
+  const extra = items.length - limit
+  const shown = all || extra <= 0 ? items : items.slice(0, limit)
+  const button = extra > 0 ? (
+    <button type="button" className="wg-more" aria-expanded={all} onClick={() => setAll((a) => !a)}>
+      {all ? t('showLess') : t('showAllN', { n: items.length })}
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" style={{ rotate: all ? '180deg' : undefined }}><path d="M6 9l6 6 6-6" /></svg>
+    </button>
+  ) : null
+  return { shown, button, all: all || extra <= 0 }
+}
+
 export function PageTitle({ children, sub }: { children: ReactNode; sub?: ReactNode }) {
   return (
     <header className="page-title">

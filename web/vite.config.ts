@@ -1,6 +1,6 @@
 import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
 /**
@@ -105,6 +105,32 @@ function sharePages(): Plugin {
   }
 }
 
+/**
+ * Flags for the "who covered it" bubble chart: square SVGs from country-flag-icons, served at flags/<A2>.svg.
+ * Copied into the build, and served from node_modules while developing, so they are plain files the page loads
+ * one at a time, never part of the app's code.
+ */
+const FLAG_DIR = 'node_modules/country-flag-icons/1x1'
+function flags(): Plugin {
+  return {
+    name: 'flags',
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const m = /\/flags\/([A-Z]{2}(?:-[A-Z0-9]+)?)\.svg(?:\?|$)/.exec(req.url || '')
+        const file = m && join(FLAG_DIR, `${m[1]}.svg`)
+        if (!file || !existsSync(file)) return next()
+        res.setHeader('Content-Type', 'image/svg+xml')
+        res.setHeader('Cache-Control', 'max-age=86400')
+        res.end(readFileSync(file))
+      })
+    },
+    generateBundle() {
+      for (const f of readdirSync(FLAG_DIR).filter((x) => x.endsWith('.svg')))
+        this.emitFile({ type: 'asset', fileName: `flags/${f}`, source: readFileSync(join(FLAG_DIR, f)) })
+    },
+  }
+}
+
 export default defineConfig({
-  plugins: [react(), sharePages()],
+  plugins: [react(), sharePages(), flags()],
 })

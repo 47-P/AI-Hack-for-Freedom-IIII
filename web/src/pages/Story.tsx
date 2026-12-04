@@ -8,7 +8,7 @@ import { PhotoCredit, StoryArt } from '../components/art'
 import { BriefingPlayer, useBriefings } from '../components/briefing'
 import { ReportTimeline } from '../components/charts'
 import { ClaimCard, EmotionByCamp, Highlighted } from '../components/storyParts'
-import { CoverageChart } from '../components/coverageChart'
+import { CoverageChart, FirstReported, HowEachTells, howEachTellsRows } from '../components/coverageChart'
 import { WorldMap } from '../components/worldMap'
 import { OutletLogo } from '../components/outletLogo'
 import { prefs } from '../store'
@@ -22,6 +22,8 @@ import {
   ShareButton,
   Section,
   Status,
+  useMore,
+  Widget,
   storyTags,
 } from '../components/ui'
 
@@ -78,8 +80,24 @@ function StoryView({ s }: { s: StoryDetail }) {
     .filter((r) => roles.some((k) => r[k]))
   const blameCols = roles.filter((k) => blameRows.some((r) => r[k]))
 
+  const agreedMore = useMore(s.agreed_facts, 4)
+  const claimsMore = useMore(s.disputed_claims, 2)
+  const wordsMore = useMore(s.word_choices, 2)
+  const tellsCount = howEachTellsRows(s, (a) => campOf(a.outlet_id), pick).length
+  // Camps that covered it: the sample's, plus any the follow-up search found.
+  const campCount = new Set([...Object.keys(s.coverage).filter((c) => s.coverage[c] > 0), ...(s.blindspot_check?.found || []).map((f) => f.camp)]).size
+  const go = (w: string) => document.getElementById(`w-${w}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  const glance: { n: number; label: string; to?: string; tone?: string }[] = [
+    { n: s.outlet_count, label: t('glOutlets'), to: 'who' },
+    { n: s.article_count, label: t('glArticles'), to: 'arts' },
+    { n: campCount, label: t('glCamps'), to: 'cov' },
+    { n: s.agreed_facts.length, label: t('glAgreed'), to: s.agreed_facts.length ? 'agree' : undefined, tone: 'agree' },
+    { n: s.disputed_claims.length, label: t('glDisputed'), to: s.disputed_claims.length ? 'differ' : undefined, tone: 'differ' },
+    ...(s.conflict_flags.length ? [{ n: s.conflict_flags.length, label: t('glConflicts'), to: 'coi', tone: 'warn' }] : []),
+  ]
+
   return (
-    <div className="stack gap24">
+    <div className="stack gap20">
       <section className="stack gap12 narrow">
         <div className="row wrap gap6">
           {storyTags(s, lang).map((tag) => (
@@ -102,168 +120,178 @@ function StoryView({ s }: { s: StoryDetail }) {
         <p className="lead">{pick(s as unknown as Rec, 'summary')}</p>
       </section>
 
-      {briefing ? <BriefingPlayer b={briefing} story={s} /> : <StoryArt story={s} className="story-banner" animate />}
+      <ul className="glance" aria-label={t('glanceLabel')}>
+        {glance.map((g) => (
+          <li key={g.label} className={g.tone ? `gl-${g.tone}` : undefined}>
+            {g.to ? (
+              <button type="button" className="gl" onClick={() => go(g.to!)}>
+                <span className="gl-n">{g.n}</span>
+                <span className="gl-l">{g.label}</span>
+              </button>
+            ) : (
+              <span className="gl">
+                <span className="gl-n">{g.n}</span>
+                <span className="gl-l">{g.label}</span>
+              </span>
+            )}
+          </li>
+        ))}
+      </ul>
 
-      <Section id="cov" title={t('whoCovered')} sub={t('whoCoveredSub')}>
-        <WorldMap id={s.id} articles={s.articles} found={s.blindspot_check?.found} coverage={s.coverage} />
-        <CoverageChart s={s} missing={s.missing_camps} />
-      </Section>
-
-      <div className="split">
-        <div className="split-main stack gap24">
-          {s.agreed_facts.length > 0 && (
-            <Section id="agree" collapsible defaultOpen={true} title={t('agreed')} sub={t('agreedSub')} tone="agree">
-              <ul className="facts">
-                {s.agreed_facts.map((f, i) => (
-                  <li key={i}>
-                    <Highlighted
-                      text={pick(f as unknown as Rec, 'text')}
-                      terms={(lang === 'ar' ? f.highlights_ar : f.highlights_en)?.length ? (lang === 'ar' ? f.highlights_ar! : f.highlights_en!) : storyTags(s, lang).map((x) => x.label)}
-                    />
-                  </li>
-                ))}
-              </ul>
-            </Section>
-          )}
-
-          {s.disputed_claims.length > 0 && (
-            <Section id="differ" collapsible defaultOpen={true} title={t('differ')} sub={t('differSub')}>
-              <div className="stack gap14">
-                {s.disputed_claims.map((c, i) => (
-                  <ClaimCard key={i} c={c} n={i + 1} />
-                ))}
-              </div>
-            </Section>
-          )}
-
-          {s.word_choices.length > 0 && (
-            <Section id="words" collapsible defaultOpen={false} title={t('words')} sub={t('wordsSub')}>
-              <div className="table-box">
-                <table>
-                  <thead>
-                    <tr>
-                      <th scope="col">{t('concept')}</th>
-                      <th scope="col">{t('term')}</th>
-                      <th scope="col">{t('usedBy')}</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {s.word_choices.flatMap((w, wi) =>
-                      w.terms.map((term, ti) => (
-                        <tr key={`${wi}-${ti}`}>
-                          {ti === 0 && (
-                            <td rowSpan={w.terms.length} className="muted">
-                              {pick(w as unknown as Rec, 'concept')}
-                            </td>
-                          )}
-                          <td className="term">
-                            <span lang="ar" dir="rtl">«{term.term}»</span>
-                            {lang === 'en' && term.term_en && <span className="small muted term-en">{term.term_en}</span>}
-                          </td>
-                          <td>
-                            <div className="row wrap gap6">
-                              {term.camps.map((cid) => <CampChip key={cid} id={cid} />)}
-                              {term.outlets.length > 0 && (
-                                <span className="small muted">{list(term.outlets.map(names.outlet))}</span>
-                              )}
-                            </div>
-                          </td>
-                        </tr>
-                      )),
-                    )}
-                  </tbody>
-                </table>
-              </div>
-            </Section>
-          )}
-
-          {blameRows.length > 0 && (
-            <Section id="blame" collapsible defaultOpen={false} title={t('blame')} sub={t('blameSub')}>
-              <div className="table-box">
-                <table>
-                  <thead>
-                    <tr>
-                      <th scope="col">{t('camp')}</th>
-                      {blameCols.map((k) => <th key={k} scope="col">{t(k)}</th>)}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {blameRows.map((b, i) => (
-                      <tr key={i}>
-                        <td><CampChip id={b.camp} /></td>
-                        {blameCols.map((k) => <td key={k}>{b[k]}</td>)}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </Section>
-          )}
+      <div className="wgrid">
+        <div className={`wg-media wg-4${briefing ? '' : ' art'}`}>
+          {briefing ? <BriefingPlayer b={briefing} story={s} /> : <StoryArt story={s} className="story-banner" animate />}
         </div>
 
+        <Widget id="cov" span={2} title={t('covWidget')} icon={<WIcon d="M4 20V10M10 20V4M16 20v-7M22 20H2" />} info={t('whoCoveredSub')}>
+          <div className="stack gap12">
+            <FirstReported s={s} />
+            <CoverageChart s={s} missing={s.missing_camps} mode="compact" />
+          </div>
+        </Widget>
+
+        <Widget id="who" span={tellsCount ? 4 : 6} title={t('whoCovered')} icon={<WIcon d="M8 14a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17 20a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" />} info={t('mapLabel')}>
+          <WorldMap id={s.id} articles={s.articles} found={s.blindspot_check?.found} coverage={s.coverage} legend={false} />
+        </Widget>
+
+        {tellsCount > 0 && (
+          <Widget id="tells" span={2} title={t('howEachTells')} icon={<WIcon d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />}>
+            <HowEachTells s={s} />
+          </Widget>
+        )}
+
+        {s.agreed_facts.length > 0 && (
+          <Widget id="agree" span={s.disputed_claims.length ? 2 : 6} tone="agree" title={t('agreed')} icon={<WIcon d="M5 12.5l4.5 4.5L19 7.5" />} info={t('agreedSub')}>
+            <ul className="facts">
+              {agreedMore.shown.map((f, i) => (
+                <li key={i}>
+                  <Highlighted
+                    text={pick(f as unknown as Rec, 'text')}
+                    terms={(lang === 'ar' ? f.highlights_ar : f.highlights_en)?.length ? (lang === 'ar' ? f.highlights_ar! : f.highlights_en!) : storyTags(s, lang).map((x) => x.label)}
+                  />
+                </li>
+              ))}
+            </ul>
+            {agreedMore.button}
+          </Widget>
+        )}
+
+        {s.disputed_claims.length > 0 && (
+          <Widget id="differ" span={s.agreed_facts.length ? 4 : 6} title={t('differ')} icon={<WIcon d="M7 4v16M17 4v16M3 8l4-4 4 4M13 16l4 4 4-4" />} info={t('differSub')}>
+            <div className="stack gap10">
+              {claimsMore.shown.map((c, i) => (
+                <ClaimCard key={i} c={c} n={i + 1} />
+              ))}
+            </div>
+            {claimsMore.button}
+          </Widget>
+        )}
+
+        {s.word_choices.length > 0 && (
+          <Widget id="words" span={3} title={t('words')} icon={<WIcon d="M7 7h4v4H8a1 1 0 0 0-1 1v1M13 7h4v4h-3a1 1 0 0 0-1 1v1" />} info={t('wordsSub')}>
+            <ul className="wd-list">
+              {wordsMore.shown.map((w, wi) => (
+                <li key={wi}>
+                  <p className="wd-concept">{pick(w as unknown as Rec, 'concept')}</p>
+                  <ul className="wd-terms">
+                    {w.terms.map((term, ti) => (
+                      <li key={ti} title={wordsMore.all || !term.outlets.length ? undefined : list(term.outlets.map(names.outlet))}>
+                        <span className="wd-term">
+                          <span lang="ar" dir="rtl">«{term.term}»</span>
+                          {lang === 'en' && term.term_en && <span className="small muted term-en">{term.term_en}</span>}
+                        </span>
+                        <span className="wd-by">
+                          {term.camps.map((cid) => <CampChip key={cid} id={cid} />)}
+                          {term.outlets.length > 0 && (
+                            <span className={wordsMore.all ? 'small muted wd-outlets' : 'sr-only'}>{list(term.outlets.map(names.outlet))}</span>
+                          )}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              ))}
+            </ul>
+            {wordsMore.button}
+          </Widget>
+        )}
+
+        {blameRows.length > 0 && (
+          <Widget id="blame" span={3} title={t('blame')} icon={<WIcon d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01" />} info={t('blameSub')}>
+            <div className="table-box wg-table">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">{t('camp')}</th>
+                    {blameCols.map((k) => <th key={k} scope="col">{t(k)}</th>)}
+                  </tr>
+                </thead>
+                <tbody>
+                  {blameRows.map((b, i) => (
+                    <tr key={i}>
+                      <td><CampChip id={b.camp} /></td>
+                      {blameCols.map((k) => <td key={k}>{b[k]}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </Widget>
+        )}
+
+        {emotions.length > 0 && (
+          <Widget id="emo" span={3} title={t('emotionByCamp')} icon={<WIcon d="M3 12h3l3-7 4 14 3-7h5" />} info={t('emotionSub')}>
+            <EmotionByCamp s={s} />
+          </Widget>
+        )}
+
+        {s.articles.length > 1 && (
+          <Widget id="when" span={3} title={t('whenTitle')} icon={<WIcon d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2" />} info={t('whenSub')}>
+            <ReportTimeline articles={s.articles} />
+          </Widget>
+        )}
+
         {s.conflict_flags.length > 0 && (
-        <aside className="split-side stack gap24">
-            <Section
-              id="coi"
-              collapsible
-              defaultOpen={false}
-              tone="warn"
-              title={
-                <span className="row gap8 center">
-                  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M12 3l9 16H3z" />
-                    <path d="M12 10v4" />
-                    <path d="M12 17h.01" />
-                  </svg>
-                  {t('conflicts')}
-                </span>
-              }
-              sub={t('conflictsSub')}
-            >
-              <div className="stack gap12 small-text">
-                {s.conflict_flags.map((f, i) => (
-                  <div key={i}>
-                    <a href={href.outlet(f.outlet_id)}><b>{names.outlet(f.outlet_id)}</b></a>: {pick(f as unknown as Rec, 'reason')}
-                  </div>
-                ))}
-              </div>
-            </Section>
-        </aside>
+          <Widget id="coi" span={6} tone="warn" title={t('conflicts')} icon={<WIcon d="M12 3l9 16H3zM12 10v4M12 17h.01" />} info={t('conflictsSub')}>
+            <ul className="coi-list">
+              {s.conflict_flags.map((f, i) => (
+                <li key={i}>
+                  <a href={href.outlet(f.outlet_id)} className="strong row gap6 center"><OutletLogo id={f.outlet_id} size={18} />{names.outlet(f.outlet_id)}</a>
+                  <span>{pick(f as unknown as Rec, 'reason')}</span>
+                </li>
+              ))}
+            </ul>
+          </Widget>
         )}
       </div>
 
-      {s.articles.length > 1 && (
-        <Section id="when" collapsible defaultOpen={false} title={t('whenTitle')} sub={t('whenSub')}>
-          <ReportTimeline articles={s.articles} />
-        </Section>
-      )}
-
-      {emotions.length > 0 && (
-        <Section id="emo" collapsible defaultOpen={false} title={t('emotionByCamp')} sub={t('emotionSub')}>
-          <EmotionByCamp s={s} />
-        </Section>
-      )}
-
       {grouped.length > 0 && (
-        <Section id="arts" collapsible defaultOpen={false} title={t('allArticles')} sub={t('allArticlesSub')}>
-          <div className="stack gap22">
-            {grouped.map(([cid, list]) => (
-              <div key={cid} className="stack gap10">
-                <h3 className="h3 row gap8 center">
-                  <span className="dot" style={{ background: campColor(cid) }} aria-hidden="true" />
-                  {names.camp(cid)} <span className="muted small">({list.length})</span>
-                </h3>
-                {list.map((a, i) => (
-                  <ArticleRow key={`${a.url}-${i}`} a={a} />
-                ))}
-              </div>
-            ))}
-          </div>
-        </Section>
+        <div id="w-arts">
+          <Section id="arts" collapsible defaultOpen={false} title={t('allArticles')} sub={t('allArticlesSub')}>
+            <div className="stack gap22">
+              {grouped.map(([cid, list]) => (
+                <div key={cid} className="stack gap10">
+                  <h3 className="h3 row gap8 center">
+                    <span className="dot" style={{ background: campColor(cid) }} aria-hidden="true" />
+                    {names.camp(cid)} <span className="muted small">({list.length})</span>
+                  </h3>
+                  {list.map((a, i) => (
+                    <ArticleRow key={`${a.url}-${i}`} a={a} />
+                  ))}
+                </div>
+              ))}
+            </div>
+          </Section>
+        </div>
       )}
     </div>
   )
 }
+
+/** A small line icon for a widget's title. */
+const WIcon = ({ d }: { d: string }) => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>
+)
 
 function ArticleRow({ a }: { a: Article }) {
   const { t, pick, lang } = useI18n()
