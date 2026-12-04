@@ -1,0 +1,95 @@
+name: Post Shorts to Instagram
+
+# After every successful deploy of behindthenews.org, post any Short that is live on the site and not yet on
+# Instagram (scripts/post_instagram_reels.py). Weekly, refresh the Instagram token before its 60 days run out.
+#
+# Setup (Settings > Secrets and variables > Actions):
+#   secret   INSTAGRAM_ACCESS_TOKEN  long-lived token from the Meta app dashboard (Instagram > API setup with
+#                                    Instagram business login > Generate token)
+#   secret   SECRETS_ADMIN_TOKEN     optional: a fine-grained GitHub token for this repository with
+#                                    "Secrets: read and write", so the weekly refresh can store the new token
+#   variable INSTAGRAM_POST          "on" to publish; anything else is a dry run that only logs what it would post
+on:
+  workflow_run:
+    workflows: ["Deploy to GitHub Pages"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "Publish for real (otherwise a dry run)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "41 5 * * 1"   # Mondays: refresh the token
+
+permissions:
+  contents: read
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  post:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Failure counts survive between runs in the Actions cache, so a Short Instagram keeps rejecting is
+      # given up on after three tries instead of being retried after every deploy.
+      - uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/ig-state
+          key: ig-state-${{ github.run_id }}
+          restore-keys: ig-state-
+      - name: Post new Shorts
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          # A manual run decides for itself (box ticked = publish, unticked = dry run); after a deploy, the
+          # repository variable decides.
+          INSTAGRAM_POST: ${{ github.event_name == 'workflow_dispatch' && (inputs.post && 'on' || 'off') || vars.INSTAGRAM_POST }}
+          INSTAGRAM_STATE: ${{ runner.temp }}/ig-state/failures.json
+        run: |
+          if [ -z "$INSTAGRAM_ACCESS_TOKEN" ]; then echo "INSTAGRAM_ACCESS_TOKEN is not set yet; nothing to do."; exit 0; fi
+          python scripts/post_instagram_reels.py
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: ${{ runner.temp }}/ig-state
+          key: ig-state-${{ github.run_id }}
+
+  refresh-token:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh the Instagram token
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_TOKEN_OUT: ${{ runner.temp }}/ig_token
+          GH_TOKEN: ${{ secrets.SECRETS_ADMIN_TOKEN }}
+        run: |
+          if [ -z "$INSTAGRAM_ACCESS_TOKEN" ]; then echo "INSTAGRAM_ACCESS_TOKEN is not set yet; nothing to do."; exit 0; fi
+          python scripts/post_instagram_reels.py --refresh
+          NEW="$(cat "$INSTAGRAM_TOKEN_OUT")"
+          echo "::add-mask::$NEW"
+          if [ "$NEW" != "$INSTAGRAM_ACCESS_TOKEN" ]; then
+            if [ -z "$GH_TOKEN" ]; then
+              echo "::error::Instagram issued a new token but SECRETS_ADMIN_TOKEN is not set, so it cannot be saved. Generate a new token in the Meta dashboard and update INSTAGRAM_ACCESS_TOKEN."
+              exit 1
+            fi
+            printf '%s' "$NEW" | gh secret set INSTAGRAM_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY"
+            echo "Saved the refreshed token."
+          fi
+          rm -f "$INSTAGRAM_TOKEN_OUT"
