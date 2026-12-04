@@ -2,7 +2,7 @@
  "id": "cb504c163e25",
  "headline_ar": "أنصار حزب الله يحتجون على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
  "headline_en": "Hezbollah supporters protest referral of Dahr al-Baidar explosives case to the Judicial Council",
- "summary_ar": "في الأول من ديسمبر أحالت الحكومة اللبنانية قضية شاحنة المتفجرات التي ضُبطت في ضهر البيدر في أكتوبر، ويقول حزب الله إنها له، إلى المجلس العدلي، وهو محكمة خاصة بالجرائم الماسة بأمن الدولة لا تقبل أحكامها الطعن. واحتج مناصرو الحزب ثلاث أمسيات وقطعوا طرقاً، ويقول الجيش إنه أوقف سبعة أشخاص بتهمة رمي الحجارة والمفرقعات على العسكريين. وقُتل جندي صدمته سيارة على طريق المطار، وقال مسؤول أمني لأسوشييتد برس إن السائق لم يكن من المحتجين. وانتقد الرئيس عون ورئيس الحكومة سلام التحركات، فيما دعا حزب الله إلى اعتصامات أمام المساجد بعد صلاة الجمعة.",
+ "summary_ar": "في الأول من ديسمبر أحالت الحكومة اللبنانية قضية شاحنة المتفجرات التي ضُبطت في ضهر البيدر في أكتوبر، ويقول حزب الله إنها له، إلى المجلس العدلي، وهو محكمة خاصة بالجرائم الماسة بأمن الدولة لا تقبل أحكامها الاستئناف. واحتج مناصرو الحزب ثلاث أمسيات وقطعوا طرقاً، ويقول الجيش إنه أوقف سبعة أشخاص بتهمة رمي الحجارة والمفرقعات على العسكريين. وقُتل جندي صدمته سيارة على طريق المطار، وقال مسؤول أمني لأسوشييتد برس إن السائق لم يكن من المحتجين. وانتقد الرئيس عون ورئيس الحكومة سلام التحركات، فيما دعا حزب الله إلى اعتصامات أمام المساجد بعد صلاة الجمعة.",
  "summary_en": "On 1 December Lebanon's government referred the case of an explosives truck seized at Dahr al-Baidar in October, which Hezbollah says was its own, to the Judicial Council, a special state-security court whose rulings cannot be appealed. Hezbollah supporters protested on three evenings, blocking roads; the army says it arrested seven people for throwing stones and fireworks at soldiers. A soldier was killed when a car hit him on the airport road; a security official told AP the driver was not a protester. President Aoun and PM Salam criticised the street action; Hezbollah called for sit-ins at mosques after Friday prayers.",
  "first_seen": "2026-12-02T20:19:09Z",
  "last_updated": "2026-12-03T19:27:13Z",
@@ -198,8 +198,8 @@
     {
      "text": "أعمال شغب",
      "text_en": "riots",
-     "why_ar": "يصف الاحتجاجات بالشغب",
-     "why_en": "Labels protests as rioting"
+     "why_ar": "يصف أعمال شغب رافقت الاحتجاجات",
+     "why_en": "Describes riots accompanying the protests"
     },
     {
      "text": "الزجاجات الحارقة",
@@ -611,8 +611,8 @@
    "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف إيران، هو الطرف المحتج وصاحب الشاحنة)."
   }
  ],
- "editor_note_en": "Checked by hand against the articles on 4 December 2026; the AI analysis was corrected where it was wrong.",
- "editor_note_ar": "رُوجعت يدوياً مقابل نصوص المقالات في 4 ديسمبر 2026، وصُحّح التحليل الآلي حيث أخطأ.",
+ "editor_note_en": "Checked by hand against the articles on 4 December 2026; the AI analysis was corrected where it was wrong. American outlets (Alhurra, Al-Monitor) were found by a site search and read on 4 December 2026.",
+ "editor_note_ar": "رُوجعت يدوياً مقابل نصوص المقالات في 4 ديسمبر 2026، وصُحّح التحليل الآلي حيث أخطأ. ووُجدت تغطية الوسائل الأمريكية (الحرة والمونيتور) ببحث في مواقعها وقُرئت في 4 ديسمبر 2026.",
  "quiz": {
   "article_index": 10,
   "outlet_id": "al-ain-news",
@@ -660,6 +660,18 @@
     "outlet_id": "independent-arabia",
     "title": "\"حزب الله\" يستنفر الشارع على أبواب المجلس العدلي",
     "url": "https://www.independentarabia.com/node/664139/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D8%AA/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B3%D8%AA%D9%86%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%B9-%D8%B9%D9%84%D9%89-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B9%D8%AF%D9%84%D9%8A"
+   },
+   {
+    "camp": "united-states",
+    "outlet_id": "alhurra",
+    "title": "مقتل جندي لبناني وسط احتجاجات حزب الله على إحالة قضية ضهر البيدر للمجلس العدلي",
+    "url": "https://alhurra.com/58674"
+   },
+   {
+    "camp": "united-states",
+    "outlet_id": "al-monitor",
+    "title": "لبنان: مقتل جندي خلال أعمال شغب قام بها أنصار حزب الله وقطعوا الطرق في بيروت",
+    "url": "https://www.al-monitor.com/ar/originals/2026/12/lbnan-mqtl-jndy-khlal-amal-shghb-qam-bha-ansar-hzb-allh-wqtwa-altrq-fy-byrwt"
    }
   ],
   "blindspot": null,
