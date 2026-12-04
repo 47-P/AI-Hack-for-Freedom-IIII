@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { loadBriefings, loadStories, loadStory, useLoad } from '../data'
 import { useI18n } from '../i18n'
 import { href } from '../router'
+import { shareLink, shareOrCopy } from '../share'
 import { prefs, usePrefs } from '../store'
 import { byCoverage } from '../topics'
 import type { StoryDetail, StorySummary } from '../types'
@@ -155,7 +156,7 @@ function ShortStoryBody({ id, on }: { id: string; on: boolean }) {
 }
 
 function ShortCards({ s, briefing, on }: { s: StoryDetail; briefing: Parameters<typeof useStoryCards>[1]; on: boolean }) {
-  const { t } = useI18n()
+  const { t, lang } = useI18n()
   const p = usePrefs()
   const track = useRef<HTMLDivElement>(null)
   const [card, setCard] = useState(0)
@@ -179,16 +180,12 @@ function ShortCards({ s, briefing, on }: { s: StoryDetail; briefing: Parameters<
 
   const saved = p.saved.includes(s.id)
   const share = async () => {
-    const url = `${location.origin}${location.pathname}${href.shorts(s.id)}`
-    try {
-      if (navigator.share) await navigator.share({ url, title: document.title })
-      else {
-        await navigator.clipboard.writeText(url)
-        setCopied(true)
-        setTimeout(() => setCopied(false), 1800)
-      }
-    } catch {
-      /* the reader closed the share sheet */
+    // The share page shows this story's own preview, then opens it here in Shorts.
+    const headline = ((s as unknown as Record<string, string>)[`headline_${lang}`] || s.headline_ar || s.headline_en) as string
+    const r = await shareOrCopy({ url: shareLink.short(s.id, lang), title: headline, text: t('shareStoryText', { h: headline }) })
+    if (r === 'copied') {
+      setCopied(true)
+      setTimeout(() => setCopied(false), 1800)
     }
   }
   const goTo = (n: number) => track.current?.querySelector<HTMLElement>(`.fc-slot[data-c="${n}"]`)?.scrollIntoView({ inline: 'start', block: 'nearest', behavior: 'smooth' })

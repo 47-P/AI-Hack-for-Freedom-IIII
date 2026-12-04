@@ -14,6 +14,7 @@ export type Route =
   | { page: 'outlets' }
   | { page: 'outlet'; id: string }
   | { page: 'about' }
+  | { page: 'play' }
   | { page: 'welcome' }
   | { page: 'notfound' }
 
@@ -31,6 +32,7 @@ export function parse(hash: string): Route {
   if (a === 'outlets') return { page: 'outlets' }
   if (a === 'outlet' && b) return { page: 'outlet', id: b }
   if (a === 'about') return { page: 'about' }
+  if (a === 'play') return { page: 'play' }
   if (a === 'welcome') return { page: 'welcome' }
   return { page: 'notfound' }
 }
@@ -50,6 +52,7 @@ export const href = {
   outlets: '#/outlets',
   outlet: (id: string) => `#/outlet/${encodeURIComponent(id)}`,
   about: '#/about',
+  play: '#/play',
   welcome: '#/welcome',
 }
 

@@ -29,6 +29,9 @@ export interface Outlet {
   label_note_ar?: string
   /** Articles the collector found for this outlet in the current window. */
   articles_collected?: number
+  /** ISO 3166-1 alpha-3 country for the coverage map: the backer's country, or where it is based when funding is undisclosed or it is independent. */
+  map_country?: string
+  map_country_basis?: 'backer' | 'base'
 }
 
 export interface OutletsFile {

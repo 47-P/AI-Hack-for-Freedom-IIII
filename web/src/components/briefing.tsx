@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { asset, loadBriefings, useLoad } from '../data'
 import { useI18n } from '../i18n'
 import { href } from '../router'
@@ -38,16 +38,66 @@ const PlayIcon = ({ size = 22 }: { size?: number }) => (
   </svg>
 )
 
+const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
+
+/** Shows the captions track; browsers leave it hidden unless asked. */
+function showCaptions(el: HTMLVideoElement | null, on: boolean) {
+  const tr = el?.textTracks?.[0]
+  if (tr) tr.mode = on ? 'showing' : 'disabled'
+}
+
+/**
+ * The story's video. It starts by itself, muted with captions on (browsers block autoplay with sound),
+ * with a clear "Tap for sound" button. While it plays muted it pauses when scrolled away and resumes when back.
+ * If the browser refuses even muted autoplay, or the reader prefers reduced motion, it waits behind a play button.
+ */
 export function BriefingPlayer({ b, story }: { b: Briefing; story: StorySummary }) {
   const { t, lang, pick } = useI18n()
   const asOf = useAsOf()
-  const [started, setStarted] = useState(false)
+  const [started, setStarted] = useState(() => !reducedMotion())
+  const [muted, setMuted] = useState(true)
   const video = useRef<HTMLVideoElement>(null)
   const v = pickVideo(b, lang)
+  const src = v?.src
+
+  useEffect(() => {
+    const el = video.current
+    if (!el || !started || !src) return
+    // Muted autoplay, captions on. Some browsers (data saver, low power) still refuse: fall back to the play button.
+    if (el.muted) {
+      showCaptions(el, true)
+      el.play().catch((e: DOMException) => e?.name === 'NotAllowedError' && setStarted(false))
+    }
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (!el.muted) return // once the reader turned the sound on, they are in charge
+        if (e.isIntersecting) el.play().catch(() => {})
+        else el.pause()
+      },
+      { threshold: 0.35 },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [started, src])
+
   if (!v) return null
   const start = () => {
     setStarted(true)
-    requestAnimationFrame(() => video.current?.play().catch(() => {}))
+    setMuted(false)
+    requestAnimationFrame(() => {
+      const el = video.current
+      if (!el) return
+      el.muted = false
+      el.play().catch(() => {})
+    })
+  }
+  const sound = () => {
+    const el = video.current
+    if (!el) return
+    el.muted = !el.muted
+    setMuted(el.muted)
+    if (!el.muted && el.ended) el.currentTime = 0
+    if (el.paused) el.play().catch(() => {})
   }
   return (
     <section className="bp" aria-labelledby="bp-h">
@@ -66,17 +116,28 @@ export function BriefingPlayer({ b, story }: { b: Briefing; story: StorySummary 
           className="bp-video"
           controls={started}
           playsInline
-          preload="none"
+          muted
+          preload={started ? 'auto' : 'none'}
           poster={b.poster ? asset(b.poster) : undefined}
           lang={v.lang}
+          onVolumeChange={(e) => setMuted(e.currentTarget.muted)}
         >
           <source src={asset(v.src)} type="video/mp4" />
-          {v.captions && <track kind="captions" src={asset(v.captions)} srcLang={v.lang} label={v.lang === 'ar' ? 'العربية' : 'English'} />}
+          {v.captions && <track kind="captions" src={asset(v.captions)} srcLang={v.lang} label={v.lang === 'ar' ? 'العربية' : 'English'} default />}
         </video>
+        {started && muted && (
+          <button type="button" className="bp-sound" onClick={sound}>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 9h4l5-4v14l-5-4H4z" />
+              <path d="M17 9l4 6M21 9l-4 6" />
+            </svg>
+            {t('tapSound')}
+          </button>
+        )}
         {!started && (
           // Our own poster: the briefing's poster, else the story's cover (outlet photos are loaded with no referrer).
           <button type="button" className="bp-cover" onClick={start} aria-label={t('playBriefing', { h: pick(story as unknown as Rec, 'headline') })}>
-            {!b.poster && <StoryArt story={story} className="bp-art" watermark={false} />}
+            {!b.poster && <StoryArt story={{ ...story, image: null }} className="bp-art" watermark={false} />}
             <span className="vb-play big"><PlayIcon size={34} /></span>
             {b.duration_s ? <span className="vb-dur">{fmtDur(b.duration_s)}</span> : null}
           </button>

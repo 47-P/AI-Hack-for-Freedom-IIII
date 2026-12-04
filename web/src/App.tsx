@@ -14,6 +14,7 @@ import { Story } from './pages/Story'
 import { OutletPage, Outlets } from './pages/Outlets'
 import { About } from './pages/About'
 import { Shorts } from './pages/Shorts'
+import { Play } from './pages/Play'
 
 function Shell() {
   const route = useRoute()
@@ -44,6 +45,7 @@ function Shell() {
         {route.page === 'outlets' && <Outlets />}
         {route.page === 'outlet' && <OutletPage key={route.id} id={route.id} />}
         {route.page === 'about' && <About />}
+        {route.page === 'play' && <Play />}
         {welcome && <Welcome />}
         {route.page === 'notfound' && <Status kind="notfound" />}
       </MetaProvider>

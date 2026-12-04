@@ -1,12 +1,12 @@
 import { useState, type ReactNode } from 'react'
 import { loadStories, useLoad } from '../data'
-import { campColor } from '../camps'
 import { timeAgo, useI18n } from '../i18n'
-import { useMeta, useNames } from '../meta'
+import { useNames } from '../meta'
 import { href, type Tab } from '../router'
 import { usePrefs } from '../store'
 import { byCoverage, byLatest, topicLabel, topicsOf } from '../topics'
 import type { StorySummary } from '../types'
+import { StoryWorldMap } from '../components/worldMap'
 import { BlindIcon, CampDot, Empty, Status, StoryCard, storyTags, useBlindLabel } from '../components/ui'
 import { StoryArt } from '../components/art'
 import { BriefingBadge, useBriefings } from '../components/briefing'
@@ -95,6 +95,12 @@ function FrontPage({ stories, pinned }: { stories: StorySummary[]; pinned: Story
               </div>
             </Panel>
           )}
+          <Panel title={t('guessCamp')} to={href.play} id="play-h">
+            <div className="play-promo">
+              <p>{t('playPromo')}</p>
+              <a className="btn primary" href={href.play}>{t('playStart')}</a>
+            </div>
+          </Panel>
           <VideoPanel stories={[...stories, ...pinned]} />
           {stories.length > 0 && (
             <Panel title={t('trending')} to={href.explore} id="tr-h">
@@ -140,11 +146,13 @@ function Cluster({ s }: { s: StorySummary }) {
   return (
     <article className="gn-cluster">
       <div className="gn-lead">
-        <a href={href.story(s.id)} className="gn-lead-img" tabIndex={-1} aria-hidden="true">
+        {/* The picture opens the story too; its link sits under the photo credit rather than around it (no link in a link). */}
+        <div className="gn-lead-img">
           <StoryArt story={s} className="gn-art" watermark={false}>
+            <a href={href.story(s.id)} className="gn-lead-link" tabIndex={-1} aria-hidden="true" />
             <BriefingBadge id={s.id} />
           </StoryArt>
-        </a>
+        </div>
         <p className="gn-src">
           <span className="gn-tags">{storyTags(s, lang).slice(0, 2).map((x) => x.label).join(' · ')}</span>
         </p>
@@ -159,38 +167,16 @@ function Cluster({ s }: { s: StorySummary }) {
         )}
       </div>
 
-      <CoverageSnapshot s={s} />
+      <div className="gn-snap">
+        <p className="gn-snap-h">{t('whoCovered')}</p>
+        <StoryWorldMap story={s} compact />
+      </div>
 
       <a className="gn-more" href={href.story(s.id)}>
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 6h11M4 12h11M4 18h7M19 8v10" /></svg>
         <span>{t('seeEverySide')}</span>
       </a>
     </article>
-  )
-}
-
-/** The camps that covered the story, in the same order for every story, with their article counts. */
-function CoverageSnapshot({ s }: { s: StorySummary }) {
-  const { t, tn } = useI18n()
-  const names = useNames()
-  const meta = useMeta()
-  const camps = [...new Set([...meta.file.camps.map((c) => c.id), ...Object.keys(s.coverage)])].filter((c) => (s.coverage[c] || 0) > 0)
-  return (
-    <div className="gn-snap">
-      <p className="gn-snap-h">{t('whoCovered')}</p>
-      <ul className="gn-snap-list">
-        {camps.map((c) => {
-          const n = s.coverage[c]
-          return (
-            <li key={c}>
-              <span className="cell" style={{ background: campColor(c) }} aria-hidden="true">{n}</span>
-              <span className="gn-snap-camp">{names.camp(c)}</span>
-              <span className="gn-snap-n">{tn('articles', n)}</span>
-            </li>
-          )
-        })}
-      </ul>
-    </div>
   )
 }
 

@@ -3,6 +3,7 @@ import { campColor, emotionBand, emotionColor } from '../camps'
 import { timeAgo, useI18n, type Lang } from '../i18n'
 import { useNames } from '../meta'
 import { href } from '../router'
+import { shareLink, shareOrCopy } from '../share'
 import { prefs, usePrefs } from '../store'
 import type { StorySummary } from '../types'
 import { StoryArt } from './art'
@@ -156,6 +157,30 @@ export function SaveButton({ id }: { id: string }) {
       <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill={on ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2" strokeLinejoin="round">
         <path d="M6 3h12v18l-6-4-6 4z" />
       </svg>
+    </button>
+  )
+}
+
+/** Share a story: the phone's share sheet, or a copied link on a computer. The link shows the story's own preview. */
+export function ShareButton({ story }: { story: StorySummary }) {
+  const { t, lang, pick } = useI18n()
+  const [msg, setMsg] = useState('')
+  const go = async () => {
+    const headline = pick(story as unknown as Record<string, unknown>, 'headline')
+    const r = await shareOrCopy({
+      url: shareLink.story(story.id, lang),
+      title: headline,
+      text: t('shareStoryText', { h: headline }),
+    })
+    if (r === 'copied') {
+      setMsg(t('linkCopied'))
+      setTimeout(() => setMsg(''), 1800)
+    }
+  }
+  return (
+    <button type="button" className="icon-ghost share-btn" onClick={go} aria-label={t('shareStory')} title={t('shareStory')}>
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3v13M7 8l5-5 5 5M5 14v6h14v-6" /></svg>
+      {msg && <span className="share-msg" role="status">{msg}</span>}
     </button>
   )
 }

@@ -382,6 +382,7 @@ function QuizCard({ s }: { s: StoryDetail }) {
         </div>
       )}
       <p className="small muted num">{t('guessScore', { n: state.streak, a: all.filter((x) => x.ok).length, b: all.length })}</p>
+      <a className="small quiz-more" href={href.play}>{t('playFull')} ›</a>
     </Card>
   )
 }

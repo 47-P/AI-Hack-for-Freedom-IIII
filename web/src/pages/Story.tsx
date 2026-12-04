@@ -9,6 +9,7 @@ import { BriefingPlayer, useBriefings } from '../components/briefing'
 import { ReportTimeline } from '../components/charts'
 import { ClaimCard, EmotionByCamp, Highlighted } from '../components/storyParts'
 import { CoverageChart } from '../components/coverageChart'
+import { WorldMap } from '../components/worldMap'
 import { OutletLogo } from '../components/outletLogo'
 import { prefs } from '../store'
 import type { Article, StoryDetail } from '../types'
@@ -18,6 +19,7 @@ import {
   EmotionChip,
   Loaded,
   SaveButton,
+  ShareButton,
   Section,
   Status,
   storyTags,
@@ -78,6 +80,7 @@ function StoryView({ s }: { s: StoryDetail }) {
         <div className="row wrap gap8 center small muted">
           <span>{tn('sourcesP', s.outlet_count)} · {tn('articles', s.article_count)} · {t('updated')} {timeAgo(s.last_updated, lang)}</span>
           <span className="push" />
+          <ShareButton story={s} />
           <SaveButton id={s.id} />
         </div>
         {s.blindspot && (
@@ -92,13 +95,14 @@ function StoryView({ s }: { s: StoryDetail }) {
       {briefing ? <BriefingPlayer b={briefing} story={s} /> : <StoryArt story={s} className="story-banner" animate />}
 
       <Section id="cov" title={t('whoCovered')} sub={t('whoCoveredSub')}>
+        <WorldMap id={s.id} articles={s.articles} coverage={s.coverage} />
         <CoverageChart s={s} missing={s.missing_camps} />
       </Section>
 
       <div className="split">
         <div className="split-main stack gap24">
           {s.agreed_facts.length > 0 && (
-            <Section id="agree" title={t('agreed')} sub={t('agreedSub')} tone="agree">
+            <Section id="agree" collapsible defaultOpen={true} title={t('agreed')} sub={t('agreedSub')} tone="agree">
               <ul className="facts">
                 {s.agreed_facts.map((f, i) => (
                   <li key={i}>
