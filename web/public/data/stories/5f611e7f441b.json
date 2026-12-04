@@ -2,48 +2,42 @@
  "id": "5f611e7f441b",
  "headline_ar": "إثيوبيا تقر تعديلات دستورية تمهد لتولي آبي أحمد الرئاسة",
  "headline_en": "Ethiopia approves constitutional amendments paving way for Abiy Ahmed presidency",
- "summary_ar": "أقر البرلمان الإثيوبي تعديلات دستورية تستحدث منصب رئيس بصلاحيات تنفيذية واسعة يدمج منصبي رئيس الوزراء ورئيس الجمهورية. ويُتوقع أن يتولى رئيس الوزراء آبي أحمد المنصب الجديد، فيما يختلف التوقيت المعلن بين التغطيات.",
- "summary_en": "Ethiopia's parliament approved constitutional amendments creating a president with broad executive powers, merging the prime minister and presidential posts. Prime Minister Abiy Ahmed is expected to take the new post, though outlets differ on the timing.",
+ "summary_ar": "أقر البرلمان الإثيوبي تعديلات دستورية تستحدث منصب رئيس بصلاحيات تنفيذية واسعة يدمج منصبي رئيس الوزراء والرئيس. وتشير التغطية إلى أن رئيس الوزراء آبي أحمد مرشح لتولي المنصب، فيما تختلف المنافذ في تحديد موعد ذلك.",
+ "summary_en": "Ethiopia's parliament approved constitutional amendments creating a president with broad executive powers, merging the prime minister and president posts. Coverage says Prime Minister Abiy Ahmed is set to take the post, though outlets differ on timing.",
  "first_seen": "2026-12-03T14:22:00Z",
  "last_updated": "2026-12-03T19:15:16Z",
- "article_count": 3,
- "outlet_count": 3,
+ "article_count": 4,
+ "outlet_count": 4,
  "coverage": {
   "saudi-arabia": 2,
+  "iran-allies": 1,
   "uae": 1
  },
  "missing_camps": [
   "qatar",
-  "iran-allies",
   "israel",
   "european",
+  "united-states",
   "independent"
  ],
- "blindspot": {
-  "kind": "only",
-  "camps": [
-   "saudi-arabia",
-   "uae"
-  ],
-  "note_en": "Covered almost only by Saudi-backed outlets and Emirati-backed outlets.",
-  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من الإمارات."
- },
- "emotion_avg": 13,
+ "blindspot": null,
+ "emotion_avg": 12,
  "emotion_by_camp": {
-  "saudi-arabia": 14,
+  "saudi-arabia": 16,
+  "iran-allies": 8,
   "uae": 10
  },
  "tags": [
   "Ethiopia",
   "Horn of Africa",
-  "Politics",
-  "Constitution"
+  "Constitution",
+  "Politics"
  ],
  "tags_ar": [
   "إثيوبيا",
   "القرن الأفريقي",
-  "سياسة",
-  "الدستور"
+  "الدستور",
+  "سياسة"
  ],
  "image": {
   "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901277.jpeg.webp?VersionId=kw3KqXxvg3Iz25B2J3WFtzc15vS2ltal",
@@ -55,34 +49,48 @@
    "outlet_id": "asharq-al-awsat",
    "url": "https://aawsat.com/node/5348780",
    "title": "إقرار تعديلات دستورية في إثيوبيا تمهّد لتولّي آبي أحمد الرئاسة",
-   "title_en": "Constitutional amendments approved in Ethiopia paving the way for Abiy Ahmed to assume the presidency",
+   "title_en": "Constitutional amendments approved in Ethiopia paving the way for Abiy Ahmed to take the presidency",
    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901277.jpeg.webp?VersionId=kw3KqXxvg3Iz25B2J3WFtzc15vS2ltal",
    "published_at": "2026-12-03T19:15:16Z",
    "via": "rss",
-   "emotion": 18,
+   "emotion": 22,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "حملة قمع طالت المعارضة ووسائل الإعلام",
-     "text_en": "a crackdown that targeted the opposition and the media",
-     "why_ar": "يضع الانتخابات في سياق قمع سياسي",
-     "why_en": "Places the election in a context of political repression"
+     "text": "شابتها حملة قمع طالت المعارضة ووسائل الإعلام",
+     "text_en": "marred by a crackdown that hit the opposition and the media",
+     "why_ar": "يضع التعديلات في سياق قمع سياسي.",
+     "why_en": "Places the amendments in a context of political repression."
     },
     {
      "text": "تعزيز قبضته على السلطة",
      "text_en": "tighten his grip on power",
-     "why_ar": "صياغة المنتقدين توحي بالاستئثار بالسلطة",
-     "why_en": "Critics' wording suggesting power consolidation"
+     "why_ar": "تعبير سلبي منسوب للمنتقدين يوحي بالاستئثار بالسلطة.",
+     "why_en": "Negative phrasing, attributed to critics, implying power grab."
     },
     {
      "text": "القرار التاريخي",
      "text_en": "the historic decision",
-     "why_ar": "وصف احتفائي منقول عن الوكالة الرسمية",
-     "why_en": "Celebratory label quoted from the state news agency"
+     "why_ar": "وصف احتفائي منقول عن الإعلام الرسمي.",
+     "why_en": "Celebratory label quoted from state media."
     }
    ],
-   "framing_ar": "تقرير متوازن ينقل رواية الحكومة وانتقادات المعارضين في سياق القمع والاضطرابات وحرب تيغراي.",
-   "framing_en": "A balanced report giving the government's case and critics' concerns amid repression, unrest and the Tigray fighting."
+   "framing_ar": "يعرض التعديلات بتوازن بين حجج المؤيدين والمنتقدين، مع سياق القمع والاضطرابات في تيغراي وعدم وضوح موعد التنفيذ.",
+   "framing_en": "Presents the amendments with both supporters' and critics' views, adding context of repression, Tigray unrest and unclear timing."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNOG9tTU0yNXMyM043bFNYdmdZMGxaOEJaSk5aTHhLU1dfQW85ZlhRVzNLekFNSFptQW5YYXpVaXF4UXg5dGZ5X0RJUnlwdmUzd3huVjc4YlJjcm85QWppVXFCUV9MX0pVbzh1WDZFMzh4LW1YVDBjX2VPS2NwXzc3TDJ4S1BDbWNHTWRDYkdRLXhLUmluRFdlcjRrT2NFV1lHcjd0SlZYRm5kU3VIT3RzUEV6VWl1c1dBQXdjZkZ6ZVFnZUZLekdicGFOa01EM3hjNGVKQ1RrQU5JOWIzVXM4dDNpLU1jRzVBODN5VjJ2UTlTa1lSOUhiVExPeUZzd3F5V25YZGNEWkpjY0xGM0V5ZEVXNHVpQmEyNTkzRVdxOVM4TlVpRXBCMWFDUFQ3M0s5ZklmdWhUVVdoT0ZsSUkwcDhwMWRIR1JMRUVhOTJlQ3lfT3diS1NHaXQ3NFQxOUFDN05fUG1aVEREb0Qxa0M3U0QtVFlaeldBazlMMV8waHFIRnNlRlVJNlhjYi1lTllhQlNXdGI5emdOVzN1SnFyNnBQbTd0dVZRd2RlX29wSmwwYUI4LWE1UlNkN2VNTVpPWTRQU3FRcmNyUHoxcFMzclVEWG9vRXVPTndoX19WN0ZTRU9uekM2SW5PX3VEVHl4X0M1dWNHaw?oc=5",
+   "title": "رئيس الوزراء الإثيوبي آبي أحمد سيصبح رئيساً للبلاد بعد التعديلات الدستورية",
+   "title_en": "Ethiopian Prime Minister Abiy Ahmed will become the country's president after the constitutional amendments",
+   "image": "",
+   "published_at": "2026-12-03T18:13:28Z",
+   "via": "google_news",
+   "emotion": 8,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدم تولي آبي أحمد الرئاسة نتيجة مؤكدة للتعديلات.",
+   "framing_en": "Presents Abiy's presidency as a certain outcome of the amendments."
   },
   {
    "outlet_id": "al-ain-news",
@@ -95,28 +103,28 @@
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يقدم التعديل بوصفه انتقالا محسوما لآبي أحمد إلى الرئاسة بصلاحيات جديدة في 2027.",
-   "framing_en": "Presents the amendment as a settled transition of Abiy Ahmed to the presidency with new powers in 2027."
+   "framing_ar": "يركز على الصلاحيات الجديدة وموعد 2027 لتولي آبي الرئاسة.",
+   "framing_en": "Focuses on the new powers and a 2027 date for Abiy's presidency."
   },
   {
    "outlet_id": "al-arabiya",
    "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNOFU5YzdUX1hZSEpiNXlDUkNMelJESFFtcnpMVkJ4cm9kQ2xFY3VWODVZVUcxY1F6QUhRbEUzTV9FZ0J3SEgtUXZSTGdmMFZoWk1nci01QjduOUQyc0Fva2EyOVNQTmIyUTZYeHhhVTl3enZqWW91ZVBicmIwYVZ5ZDZ5LTdVa3A4bWt5R3dUUHpSX2hwWFdpSk94UjNDSkNnVElTNnBrblA3bkswR3F5NG45RTI4STZOd3RVYzJLcWhISXc3bkhmSnlXYzVqbHlEUVlOSXdNZzBNMkdhZmVNMTNDYkk1TTB3TXE5UDFlak8tamJ4dl9lNDZvRjZiVGhwMG9RdTc4aW5VYmo2RG9GeGZRV0RRNzZmYThiZnZQdjlLb2p3QmQtTk5TS3RsUlhvbWt6Y0otNTVzOW0xLXNFMVhhX0FTblFEbGZpRTdYR2ZRX1V0VDRvYXVQRDhXRjdyY1dxOVhuek5tSEctYWJrX05Danp3OTVKb0ZKQ3JKRHQyMEtYQVc2S1VDeEQ2TUYtUmV3RzhDYVhSZ01pam0tMEx2YktKdml2bjRDLTFnRktGeVNBcFljczZ4bzZzdWtwMmY2NXhPZ3NKaG_SAdADQVVfeXFMTUxKX3lGRWxIY3doMkR3SGJzbUdkSHBFZldVMVo5VENqczJOcndtY0pGWF9VaWpmMGZCbm51MmhJZUc2akdBckNWRmkzZElrSk84M1ZaWXlHenZYLWduOUtFeGN5cGplcDZPaC1DSGl0U3g4Szd2U3BXQ3Y2MWwwRVBoUnBCeW1PV1RRLWZuZUVhZ0lTWVN3YmdXRF9WalVkRlVZa2xHMTljcUJ6cU5mZUwyaEl5ZDJOSW83OHhqR0R4X1ZHSWEwRFVUVnExRjZXYVlxRV9SSEJRQllpVTNKTHRXTjA4OVlhUWlaX2ZVbmZGbERHMWJYTVAtMWo4S0lXaHVvRkdraG5oRmc4eVBUWjNkV1c4VjI3c1drLUpQVFh4U2Z6OXZDbU91S18xejVnSjh2QWlHdUV3d1YyWTV6dWdyVHV5M2pFRU9UXzV3YzVpMi1ibF9zWEhwM18xMTFfRF9yR08yc0otTlBKUVE5YnJSNXBCdkVLX1JSblFnOTJENV9MVnB3RHhLa2dQcmhYN0lRQ184N3ViTFhrZXUxZ0JfUVJoUVB4SlRYNU5iOGRjTldXWEJpTHZ4Y08xOTIzaElMamo1all2dlc5dTZ5N3U?oc=5",
    "title": "إثيوبيا تقر النظام الرئاسي.. وآبي أحمد إلى الرئاسة في 2027",
-   "title_en": "Ethiopia approves the presidential system.. and Abiy Ahmed heads to the presidency in 2027",
+   "title_en": "Ethiopia adopts the presidential system.. and Abiy Ahmed heads to the presidency in 2027",
    "image": "",
    "published_at": "2026-12-03T14:22:00Z",
    "via": "google_news",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يؤطر الحدث كتحول إلى النظام الرئاسي مع انتقال آبي أحمد إلى الرئاسة في 2027.",
-   "framing_en": "Frames the event as a shift to a presidential system with Abiy Ahmed moving to the presidency in 2027."
+   "framing_ar": "يصور الحدث تحولاً إلى النظام الرئاسي مع انتقال آبي إلى الرئاسة في 2027.",
+   "framing_en": "Frames the event as a shift to a presidential system with Abiy moving to the presidency in 2027."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "أقرت إثيوبيا تعديلات دستورية تغيّر نظام الحكم.",
-   "text_en": "Ethiopia approved constitutional amendments changing its system of government.",
+   "text_ar": "أقرت إثيوبيا تعديلات دستورية.",
+   "text_en": "Ethiopia approved constitutional amendments.",
    "highlights_ar": [
     "إثيوبيا",
     "تعديلات دستورية"
@@ -128,33 +136,21 @@
   },
   {
    "text_ar": "تمهد التعديلات لتولي آبي أحمد رئاسة البلاد.",
-   "text_en": "The amendments pave the way for Abiy Ahmed to take the presidency.",
+   "text_en": "The amendments pave the way for Abiy Ahmed to become head of state.",
    "highlights_ar": [
     "آبي أحمد",
     "رئاسة البلاد"
    ],
    "highlights_en": [
     "Abiy Ahmed",
-    "the presidency"
-   ]
-  },
-  {
-   "text_ar": "يتمتع المنصب الرئاسي الجديد بـصلاحيات واسعة أو جديدة.",
-   "text_en": "The new presidential post carries broad or new powers.",
-   "highlights_ar": [
-    "صلاحيات واسعة",
-    "جديدة"
-   ],
-   "highlights_en": [
-    "broad",
-    "new powers"
+    "head of state"
    ]
   }
  ],
  "disputed_claims": [
   {
    "claim_ar": "سيتولى آبي أحمد الرئاسة في عام 2027.",
-   "claim_en": "Abiy Ahmed will take the presidency in 2027.",
+   "claim_en": "Abiy Ahmed will assume the presidency in 2027.",
    "asserted_by": [
     "saudi-arabia",
     "uae"
@@ -169,6 +165,26 @@
    "disputed_by_outlets": [
     "asharq-al-awsat"
    ]
+  },
+  {
+   "claim_ar": "تولي آبي أحمد الرئاسة أمر محسوم وليس مجرد توقع.",
+   "claim_en": "Abiy Ahmed becoming president is settled, not merely expected.",
+   "asserted_by": [
+    "iran-allies",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "al-arabiya",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
   }
  ],
  "word_choices": [
@@ -177,18 +193,20 @@
    "concept_en": "Nature of the constitutional change",
    "terms": [
     {
-     "term": "تعديلات دستورية تمهّد لتولّي آبي أحمد الرئاسة",
-     "term_en": "constitutional amendments paving the way for Abiy Ahmed to assume the presidency",
+     "term": "تعديلات دستورية",
+     "term_en": "constitutional amendments",
      "camps": [
+      "iran-allies",
       "saudi-arabia"
      ],
      "outlets": [
+      "al-mayadeen",
       "asharq-al-awsat"
      ]
     },
     {
-     "term": "آبي أحمد رئيسا بصلاحيات جديدة",
-     "term_en": "Abiy Ahmed president with new powers",
+     "term": "تعديل دستوري",
+     "term_en": "a constitutional amendment",
      "camps": [
       "uae"
      ],
@@ -197,8 +215,8 @@
      ]
     },
     {
-     "term": "إثيوبيا تقر النظام الرئاسي",
-     "term_en": "Ethiopia approves the presidential system",
+     "term": "النظام الرئاسي",
+     "term_en": "the presidential system",
      "camps": [
       "saudi-arabia"
      ],
@@ -212,10 +230,19 @@
  "blame_map": [
   {
    "camp": "saudi-arabia",
-   "villain_ar": "لا أحد صراحة؛ ينقل انتقادات بأن آبي يعزز قبضته على السلطة",
-   "villain_en": "none explicitly; relays criticism that Abiy is tightening his grip on power",
-   "victim_ar": "المعارضة ووسائل الإعلام التي طالتها حملة القمع",
-   "victim_en": "Opposition and media hit by the crackdown",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "المعارضة ووسائل الإعلام (بحسب ما أُشير إلى القمع)",
+   "victim_en": "Opposition and media (via cited repression)",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -229,5 +256,46 @@
    "hero_en": "none"
   }
  ],
- "conflict_flags": []
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 2,
+  "outlet_id": "al-ain-news",
+  "camp": "uae",
+  "headline": "تعديل دستوري في إثيوبيا.. آبي أحمد رئيسا بصلاحيات جديدة في 2027",
+  "headline_en": "Constitutional amendment in Ethiopia.. Abiy Ahmed president with new powers in 2027",
+  "why_en": "The headline stresses that Abiy will become president \"with new powers\" and gives the 2027 date, putting the expansion of his authority at the front.",
+  "why_ar": "يركّز العنوان على أن آبي أحمد سيصبح رئيساً \"بصلاحيات جديدة\" ويحدد عام 2027، فيضع توسّع سلطاته في الصدارة."
+ },
+ "visuals": {
+  "summary_en": "Only one photo is available: Asharq Al-Awsat illustrated the story with a close-up of Abiy Ahmed speaking at a podium, putting the leader himself at the centre of the constitutional change.",
+  "summary_ar": "تتوفر صورة واحدة فقط: اختارت الشرق الأوسط لقطة قريبة لآبي أحمد يتحدث على منصة، فوضعت الزعيم نفسه في صدارة التعديل الدستوري.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed a formal portrait of Abiy Ahmed speaking at a microphone.",
+    "line_ar": "عرضت الشرق الأوسط صورة رسمية لآبي أحمد وهو يتحدث أمام الميكروفون."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901277.jpeg.webp?VersionId=kw3KqXxvg3Iz25B2J3WFtzc15vS2ltal",
+    "article_url": "https://aawsat.com/node/5348780",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Abiy Ahmed in a dark suit and red tie speaks at a podium before a red and blue backdrop.",
+    "description_ar": "آبي أحمد ببدلة داكنة وربطة عنق حمراء يتحدث على منصة أمام خلفية حمراء وزرقاء.",
+    "emphasis_en": "Puts the person expected to gain the new presidential powers at the centre, in a formal, statesmanlike setting.",
+    "emphasis_ar": "يضع الشخص المتوقع أن يتولى الصلاحيات الرئاسية الجديدة في الصدارة، في إطار رسمي يوحي بمكانة رجل الدولة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
 }

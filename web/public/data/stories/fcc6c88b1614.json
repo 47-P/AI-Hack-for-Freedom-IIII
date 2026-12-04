@@ -1,0 +1,560 @@
+{
+ "id": "fcc6c88b1614",
+ "headline_ar": "قائد قوة الاستقرار الدولية يكشف خطة نشر 500 جندي في غزة خلال 60 يوماً",
+ "headline_en": "International stabilization force commander unveils plan to deploy 500 troops in Gaza within 60 days",
+ "summary_ar": "كشف الجنرال الأميركي جاسبر جيفرز، قائد قوة الاستقرار الدولية في غزة، عن خطة لنشر ما يصل إلى 500 جندي خلال 60 يوماً، مع تركيز أولي على منطقة رفح. وتتمحور مهام القوة حول الأمن ونزع سلاح حماس ضمن خطة ترمب لوقف إطلاق النار، بالتنسيق مع الجيش الإسرائيلي.",
+ "summary_en": "US General Jasper Jeffers, commander of the International Stabilization Force in Gaza, unveiled a plan to deploy up to 500 troops within 60 days, initially focused on the Rafah area. The force's tasks centre on security and disarming Hamas under Trump's ceasefire plan, in coordination with the Israeli army.",
+ "first_seen": "2026-12-03T10:31:00Z",
+ "last_updated": "2026-12-03T23:57:23Z",
+ "article_count": 8,
+ "outlet_count": 8,
+ "coverage": {
+  "saudi-arabia": 2,
+  "qatar": 1,
+  "uae": 2,
+  "israel": 2,
+  "iran-allies": 1
+ },
+ "missing_camps": [
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "european",
+   "united-states"
+  ],
+  "note_en": "Widely covered, but not by European public broadcasters and US-based outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها هيئات البث العامة الأوروبية ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 19,
+ "emotion_by_camp": {
+  "saudi-arabia": 15,
+  "qatar": 50,
+  "uae": 15,
+  "israel": 18,
+  "iran-allies": 10
+ },
+ "tags": [
+  "Gaza",
+  "Stabilization Force",
+  "Hamas Disarmament",
+  "United States"
+ ],
+ "tags_ar": [
+  "غزة",
+  "قوة الاستقرار",
+  "نزع سلاح حماس",
+  "الولايات المتحدة"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/03/1908790/1200/630/1-1908790.JPG",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1908791-%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%BA%D8%B2%D8%A9"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5348843",
+   "title": "500 جندي لـ«استقرار غزة» خلال شهرين",
+   "title_en": "500 troops for 'Gaza stabilization' within two months",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901376.jpeg.webp?VersionId=0BK1kG3k.u6tY9G4ioNoQ_OYCBQn08jl",
+   "published_at": "2026-12-03T23:57:23Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقدم الخبر كخطوة تنفيذية لخطة ترمب بموافقة إسرائيلية مع التركيز على نزع سلاح حماس.",
+   "framing_en": "Presents the news as an implementation step of Trump's plan with Israeli approval, stressing Hamas disarmament."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/politics/2026/12/4/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d8%ae%d8%b7%d8%b7-%d9%84%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-500-%d8%ac%d9%86%d8%af%d9%8a-%d8%af%d9%88%d9%84%d9%8a-%d9%84%d8%ba%d8%b2%d8%a9?traffic_source=rss",
+   "title": "واشنطن تخطط لإرسال 500 جندي دولي إلى غزة والمهام غامضة",
+   "title_en": "Washington plans to send 500 international troops to Gaza, and the tasks are vague",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b120211-1796342289.jpg?resize=1920%2C1440",
+   "published_at": "2026-12-03T21:04:58Z",
+   "via": "rss",
+   "emotion": 50,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "جيش الاحتلال الإسرائيلي",
+     "text_en": "Israeli occupation army",
+     "why_ar": "وصف يحمل موقفاً سياسياً من إسرائيل.",
+     "why_en": "A label carrying a political stance on Israel."
+    },
+    {
+     "text": "استشهاد أكثر من 1400 فلسطيني",
+     "text_en": "martyrdom of more than 1,400 Palestinians",
+     "why_ar": "مصطلح ديني يضفي قداسة على الضحايا.",
+     "why_en": "Religious term sanctifying the dead."
+    },
+    {
+     "text": "كارثة إنسانية متفاقمة",
+     "text_en": "worsening humanitarian catastrophe",
+     "why_ar": "لغة تهويل تبرز المعاناة.",
+     "why_en": "Dramatic language foregrounding suffering."
+    }
+   ],
+   "framing_ar": "تؤطر الخطة كمبادرة أميركية غامضة تخدم السيطرة الإسرائيلية بينما يعاني الفلسطينيون.",
+   "framing_en": "Frames the plan as a vague US initiative serving Israeli control while Palestinians suffer."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xTkpVY09nVzI4aEphNlFuY1RmZ3NQNFRZZ2NPdkx0Zl8xV2JZbGY1aHozTkhlX2dVU3I1UTRPNnhmaWxSczJ0QkEwVDkzUjVPNFNDek1qQUtLZ18xRHJ6eWpNdzlVMEVVcXNpZg?oc=5",
+   "title": "القوة الدولية في غزة.. 500 فرد إلى رفح خلال 60 يوما",
+   "title_en": "The international force in Gaza.. 500 personnel to Rafah within 60 days",
+   "image": "",
+   "published_at": "2026-12-03T19:48:16Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان إخباري محايد يركز على العدد والموقع.",
+   "framing_en": "Neutral headline focusing on numbers and location."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zYVZRTTVCZjlSSW0zZ2FwM3Nsanl4V04tMzFFZUUyZDFuQXg2eHY5eTNTTnRnY0V5OGQtVTVWWnZQZjVCTlhoTWh5U1NOUE4zNVpVQllocFdwaGowTkliazh5ZVFXXzR2R3dWMFVpaHNnckU?oc=5",
+   "title": "500 جندي أجنبي سيدخلون غزة خلال 60 يومًا",
+   "title_en": "500 foreign soldiers will enter Gaza within 60 days",
+   "image": "",
+   "published_at": "2026-12-03T18:40:33Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان مقتضب يصف الجنود بالأجانب.",
+   "framing_en": "Brief headline describing the troops as foreign."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHcwajdieExra2t0OHcySDVjQ05MNjY3WjFiMnkyMkdVaE9RUXpZVVhCWjJrVUNuaXlxUkZFM2hxTzBHX2dGTDQ1VW5iSDYzbml0NVBHS0JKckVpVy1FbDhGeEd0WmVacURTQTZMbldtNm83ZS1rdTFtc0N5b1JVYWxrU3JORlV5Nnc?oc=5",
+   "title": "المغرب وألبانيا وكوسوفو إلى غزة.. 500 جندي في مهمة نزع سلاح حماس",
+   "title_en": "Morocco, Albania and Kosovo to Gaza.. 500 troops on a mission to disarm Hamas",
+   "image": "",
+   "published_at": "2026-12-03T16:22:28Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يبرز الدول المشاركة ويقدم المهمة أساساً كنزع لسلاح حماس.",
+   "framing_en": "Highlights participating countries and presents the mission mainly as disarming Hamas."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQV3RFUjkxQkRzc0l0RnI3bzdYY1VBZWhFN1BDMEZNMkdDa3BKNlVkdmluMnlldzNHZE9pSnJaS1dyd2xpWnk3TGp5b1I5YUhDeFIyWlVwb01iTXpBTldXdU1QeXBPVUxldkk0Z2ZGQVhGSDhVUzc2aDBTbXdwamc0a3VvelJ6OXZ1RllfNFlGREdOdVpPSk1rbkxfRXFna3VmcERvbWxWVVNTNXpLc3dPRDBYcU1sZ1d0WVJ2Y3FkMV8xODJhWjlqaEJQc0lUcEFwdGdYdnN5Qy1qWC00Mnk4bXk5dzdZenFiZjJSdXowVzVXRUFfVEVCQjU4X0ZYOUpHTjExSkdUc1dzaEdoT3l3azVmREc4RDlMTVhHekRNc182SkZzNHdhMkNCTlRPN2Vyc09pNU1ITzRESTlaSDRicnNlMXozZ3kwVlhVRlhoZkFIZFE1VzFCOWtqdUhVemxrRm9LLW9mVFZtNDRGcC1UNmYtcWltSC00UjBUM2J0LXFOdmk3OWpxRVVqOUhuMGtldUZxX2p6d0QyNHo0Q3Q0WTBaMEMyX3d6NWItYUYwNmF3YnRpM1g5cHZ4SkxpSWhfSEcyMmZ1TG5qdm15LTlEdGtoNzY?oc=5",
+   "title": "غزة: \"قوة الاستقرار الدولية\" تعتزم نشر 500 جندي في القطاع خلال 60 يوماً",
+   "title_en": "Gaza: 'International Stabilization Force' intends to deploy 500 troops in the Strip within 60 days",
+   "image": "",
+   "published_at": "2026-12-03T12:36:49Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان محايد يضع اسم القوة بين علامتي تنصيص.",
+   "framing_en": "Neutral headline placing the force's name in quotation marks."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1908791-%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%BA%D8%B2%D8%A9",
+   "title": "كشف تفاصيل خطة انتشار قوة الاستقرار في غزة",
+   "title_en": "Details of the stabilization force's deployment plan in Gaza revealed",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/03/1908790/1200/630/1-1908790.JPG",
+   "published_at": "2026-12-03T11:59:57Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "خالية من الإرهاب",
+     "text_en": "free of terrorism",
+     "why_ar": "اقتباس يربط غزة بالإرهاب.",
+     "why_en": "Quoted phrase linking Gaza to terrorism."
+    }
+   ],
+   "framing_ar": "تعرض الخطة بتفصيل كعملية منظمة وفق خطة السلام وقرار مجلس الأمن.",
+   "framing_en": "Details the plan as an orderly operation under the peace plan and UN Security Council resolution."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxQNnhFcm5XTlN1RmtyTDIzbkotY0w1VkJzRkRpQTFtQ1dYUjgtWklCYXl5cm1lNkZVTWRSdDJBNjhZVGN6enFsLVgyUVByZGFGMm9ybW0ydy1HZkZ0cUhtRV91OHVNN1gyMVNEbGtQVE9CY0hXZTBBQ2lmd1hGTHZyLW1ZS3VYVmJzTWgxMnRNTjU0LW9tazc5eGdadHFWS29DZWxxczVwemt5d0dodk9TX1hSQlNaQ3JkNnlvaS11VkdsdlljdHVkZzlNdklsTGZ5UXRMNFNVaEF2R21tLVcxcWFLb1I2a3R3M2lNYV9JU0NWekNjOElaZ2lHanNxNmNRbUpQLTVsbVk5dXFVVGg0QkRhUC1wSk9VNU5wODFPeWhmdnZ4VVp5VngzUlYxbVgyZjRYazk4MU1oUmNCUkVLNGdLTzdGdU5FamFKSC02NlE2X1RySU5FaEEwN25KaWRyVjZSM3Q5dHh4RzJ5YTBiOUx1TG9Rd2c4bHBnMF9XZ1VHbUxVdTRQODJZU1JzWXl5ZUktTW9rR2VUVHl4NWlaVlhoYmtjNk56d0czRk5pX0JnYzNhMlo2bDdtcS1qNDFldC1BUmhXS095ZkdiOGU2RUNIQXNFXzU5OENDNVFRU3d1TVpjUVQyYkxNODVSRGxYNXY5VTZTYWhOR2VNVDAxRGNGZWtrQdIBiwRBVV95cUxNbGdzOXFRM3NaalBrRVNsVDh6YkFIOWRZTjk2V0dTWTJxUTJnSzBXVl9nS3p1QmVjMS0teGVvR0pqbm02OHhLOVNYYk03RkJac2syXzBRcF9VSlE2Y0drcmlkXzJSckZ5SWxrYzlSQ2ptNTlUS21MY0lFcEtSd09IM2JuLThCMk9xQkRiYUx2U3l3UzFQZ0x2VlhyTTRmU1NsNXd0cFBwaFJBV1Z1OTF5YUQ1aDVUM0Y3U3NkUUJvWDgzOUg1Qmo4Z0EtSWk4d29SWExNWHB3UG9mTU14M1dxNjhsaXJNdUtWbkpGNDk0YlRIalZfRzJzUzFneXhTdkxXZEIwMXJDSElLYnR0S2hSdXdRM05SdmV5QWpLNk1MOTZIUmNHcFc5cWVLOUxRTFh5OU5XS1MyWWlCajgtdHJWak1idHFnSlI0M210ZGtvWm5xa2dxUjZOSUo0SmVIZ0NVTlpWb2xvZlNOODlPanYyenYzcXRZLVFfUWV5Y1FCS29TREtvLXQ1c0RuYlBYaXVFdXJXemt4WkJDQzBra0d5UGZxWjhBSmdoX2EyQ3ZvY01senc2QWV5TTdNQllLYXR1RXo1OUtka0h3anFqOXNQYmRmdHdMNG5PZWVHTUx6YmRiWEhRdXdlYTZISU5YNFBrZlpaZDBRVmw2R0xOZW9kMldhYy1tbnFqRjlr?oc=5",
+   "title": "قائد قوة الاستقرار الدولية بغزة: نزع السلاح مهمة معقدة للغاية",
+   "title_en": "International stabilization force commander in Gaza: Disarmament is an extremely complex task",
+   "image": "",
+   "published_at": "2026-12-03T10:31:00Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على صعوبة مهمة نزع السلاح على لسان القائد.",
+   "framing_en": "Focuses on the difficulty of disarmament, in the commander's words."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "الجنرال الأميركي جاسبر جيفرز يقود قوة الاستقرار الدولية في غزة.",
+   "text_en": "US General Jasper Jeffers commands the International Stabilization Force in Gaza.",
+   "highlights_ar": [
+    "الجنرال الأميركي جاسبر جيفرز"
+   ],
+   "highlights_en": [
+    "US General Jasper Jeffers"
+   ]
+  },
+  {
+   "text_ar": "الخطة تقضي بنشر 500 جندي خلال 60 يوماً.",
+   "text_en": "The plan calls for deploying 500 troops within 60 days.",
+   "highlights_ar": [
+    "500 جندي",
+    "60 يوماً"
+   ],
+   "highlights_en": [
+    "500 troops",
+    "60 days"
+   ]
+  },
+  {
+   "text_ar": "من مهام القوة المعلنة نزع سلاح حماس.",
+   "text_en": "The force's stated tasks include disarming Hamas.",
+   "highlights_ar": [
+    "نزع سلاح حماس"
+   ],
+   "highlights_en": [
+    "disarming Hamas"
+   ]
+  },
+  {
+   "text_ar": "يتركز الانتشار الأولي في رفح جنوب القطاع وفي مناطق تحت السيطرة الإسرائيلية.",
+   "text_en": "Initial deployment focuses on Rafah in southern Gaza, in areas under Israeli control.",
+   "highlights_ar": [
+    "رفح",
+    "السيطرة الإسرائيلية"
+   ],
+   "highlights_en": [
+    "Rafah",
+    "Israeli control"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "أول الجنود سيكونون على الأرجح من المغرب وأوغندا.",
+   "claim_en": "The first troops will likely come from Morocco and Uganda.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "israel",
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic",
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "المشاركون هم المغرب وكوسوفو وألبانيا.",
+   "claim_en": "The participants are Morocco, Kosovo and Albania.",
+   "asserted_by": [
+    "israel",
+    "qatar"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "مهام القوة غامضة ولم يقدم القائد تصوراً واضحاً للعمليات.",
+   "claim_en": "The force's tasks are vague and the commander gave no clear picture of operations.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "أُغلقت جميع الأنفاق في منطقة رفح.",
+   "claim_en": "All tunnels in the Rafah area have been closed.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الجيش الإسرائيلي",
+   "concept_en": "The Israeli army",
+   "terms": [
+    {
+     "term": "جيش الاحتلال الإسرائيلي",
+     "term_en": "Israeli occupation army",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "الجيش الإسرائيلي",
+     "term_en": "the Israeli army",
+     "camps": [
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "جنود القوة",
+   "concept_en": "The force's troops",
+   "terms": [
+    {
+     "term": "جندي دولي",
+     "term_en": "international soldier",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "جندي أجنبي",
+     "term_en": "foreign soldier",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
+    {
+     "term": "فرد",
+     "term_en": "personnel",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "حماس",
+   "concept_en": "Hamas",
+   "terms": [
+    {
+     "term": "حركة المقاومة الإسلامية (حماس)",
+     "term_en": "Islamic Resistance Movement (Hamas)",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "حماس",
+     "term_en": "Hamas",
+     "camps": [
+      "israel",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "i24news-arabic",
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "قوة الاستقرار الدولية",
+   "hero_en": "International Stabilization Force"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "إسرائيل وجيش الاحتلال",
+   "villain_en": "Israel and its occupation army",
+   "victim_ar": "الفلسطينيون النازحون في غزة",
+   "victim_en": "Displaced Palestinians in Gaza",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "قوة الاستقرار الدولية",
+   "hero_en": "International Stabilization Force"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "حماس",
+   "villain_en": "Hamas",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "i24news-arabic",
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's cabinet approved the force's entry and the Israeli army coordinates with it).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (وافق الكابنيت الإسرائيلي على دخول القوة ويتنسق الجيش الإسرائيلي معها)."
+  },
+  {
+   "outlet_id": "makan-33",
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's cabinet approved the force's entry and the Israeli army coordinates with it).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (وافق الكابنيت الإسرائيلي على دخول القوة ويتنسق الجيش الإسرائيلي معها)."
+  }
+ ],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-jazeera-arabic",
+  "camp": "qatar",
+  "headline": "واشنطن تخطط لإرسال 500 جندي دولي إلى غزة والمهام غامضة",
+  "headline_en": "Washington plans to send 500 international troops to Gaza, and the tasks are vague",
+  "why_en": "The headline attributes the plan to 'Washington' rather than the international force and adds that the troops' 'missions are vague', casting the deployment as a US initiative with unclear aims.",
+  "why_ar": "ينسب العنوان الخطة إلى «واشنطن» بدلاً من القوة الدولية، ويضيف أن «المهام غامضة»، فيقدّم الانتشار مبادرةً أمريكية غير واضحة الأهداف."
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat showed a ruined Gaza street with a man on crutches, putting destruction and civilian hardship first; Al Jazeera showed uniformed officers posing before the stabilization force emblem and national flags, putting the force itself in front; Sky News Arabia showed a wide view of a damaged city with tent camps, emphasising displacement and the setting of the deployment.",
+  "summary_ar": "عرضت الشرق الأوسط شارعاً مدمراً في غزة يسير فيه رجل على عكازين، فقدّمت الدمار ومعاناة المدنيين، بينما عرضت الجزيرة ضباطاً بالزي العسكري أمام شعار قوة الاستقرار والأعلام الوطنية، فقدّمت القوة نفسها، وعرضت سكاي نيوز عربية منظراً واسعاً لمدينة متضررة تملؤها الخيام، مبرزةً النزوح والمكان المرتقب للانتشار.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed rubble and a man on crutches, centring the destruction and civilian hardship in Gaza.",
+    "line_ar": "عرضت الشرق الأوسط الركام ورجلاً على عكازين، مركّزةً على الدمار ومعاناة المدنيين في غزة."
+   },
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera showed officers posing before the stabilization force emblem and flags, putting the multinational force in focus.",
+    "line_ar": "عرضت الجزيرة ضباطاً يقفون أمام شعار قوة الاستقرار والأعلام، مسلطةً الضوء على القوة متعددة الجنسيات."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed a wide view of a damaged city with tent camps, highlighting displacement and the deployment setting.",
+    "line_ar": "عرضت سكاي نيوز عربية منظراً واسعاً لمدينة متضررة بمخيمات خيام، مبرزةً النزوح ومكان الانتشار."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901376.jpeg.webp?VersionId=0BK1kG3k.u6tY9G4ioNoQ_OYCBQn08jl",
+    "article_url": "https://aawsat.com/node/5348843",
+    "depicts": [
+     "destruction",
+     "everyday_life"
+    ],
+    "description_en": "Two people, one on crutches, walk along a muddy street between collapsed buildings and makeshift shelters in Gaza.",
+    "description_ar": "شخصان، أحدهما على عكازين، يسيران في شارع موحل بين مبانٍ منهارة وملاجئ مؤقتة في غزة.",
+    "emphasis_en": "Puts the scale of destruction and civilian hardship at the centre.",
+    "emphasis_ar": "يضع حجم الدمار ومعاناة المدنيين في الصدارة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b120211-1796342289.jpg?resize=1920%2C1440",
+    "article_url": "https://www.aljazeera.net/politics/2026/12/4/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d8%ae%d8%b7%d8%b7-%d9%84%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-500-%d8%ac%d9%86%d8%af%d9%8a-%d8%af%d9%88%d9%84%d9%8a-%d9%84%d8%ba%d8%b2%d8%a9?traffic_source=rss",
+    "depicts": [
+     "security_forces",
+     "officials"
+    ],
+    "description_en": "Four uniformed officers pose in front of national flags, including the US and Egyptian, beneath the International Stabilization Force Gaza emblem.",
+    "description_ar": "أربعة ضباط بالزي العسكري يقفون أمام أعلام وطنية، منها الأمريكي والمصري، تحت شعار قوة الاستقرار الدولية في غزة.",
+    "emphasis_en": "Shows the force as an organised multinational military body.",
+    "emphasis_ar": "يقدّم القوة كهيئة عسكرية منظمة متعددة الجنسيات.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/03/1908790/1200/630/1-1908790.JPG",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1908791-%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%BA%D8%B2%D8%A9",
+    "depicts": [
+     "destruction",
+     "everyday_life"
+    ],
+    "description_en": "An elevated wide view of a damaged Gaza neighbourhood under grey skies, with streets and open ground filled with tents.",
+    "description_ar": "منظر علوي واسع لحي متضرر في غزة تحت سماء غائمة، تملأ الخيام شوارعه وأراضيه المفتوحة.",
+    "emphasis_en": "Highlights displacement and the urban setting where the force would deploy.",
+    "emphasis_ar": "يبرز النزوح والبيئة الحضرية التي ستنتشر فيها القوة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

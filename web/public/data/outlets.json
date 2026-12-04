@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:17:17Z",
+ "generated_at": "2026-12-04T02:58:00Z",
  "camps": [
   {
    "id": "saudi-arabia",
@@ -30,6 +30,11 @@
    "id": "european",
    "name_en": "European",
    "name_ar": "أوروبا"
+  },
+  {
+   "id": "united-states",
+   "name_en": "American",
+   "name_ar": "الولايات المتحدة"
   },
   {
    "id": "independent",
@@ -395,7 +400,7 @@
    ],
    "label_note": "",
    "label_note_ar": "",
-   "articles_collected": 13
+   "articles_collected": 49
   },
   {
    "id": "makan-33",
@@ -421,7 +426,7 @@
    ],
    "label_note": "Kan is a public broadcaster by law; this app lists it under its Israeli state backer.",
    "label_note_ar": "كان هيئة بث عامة بحكم القانون؛ يدرجها هذا التطبيق تحت الجهة الإسرائيلية الرسمية الداعمة لها.",
-   "articles_collected": 37
+   "articles_collected": 39
   },
   {
    "id": "i24news-arabic",
@@ -531,6 +536,116 @@
    "articles_collected": 19
   },
   {
+   "id": "alhurra",
+   "name_en": "Alhurra",
+   "name_ar": "الحرة",
+   "website": "https://alhurra.com",
+   "camp": "united-states",
+   "control": "state-funded",
+   "affiliation": "US government",
+   "owner": "Middle East Broadcasting Networks, funded through the US Agency for Global Media",
+   "owner_ar": "شبكة الشرق الأوسط للإرسال (MBN)، مؤسسة أمريكية غير ربحية تموّلها الحكومة الأمريكية عبر منحة من الوكالة الأمريكية للإعلام العالمي",
+   "based_in": "Virginia, USA",
+   "based_in_ar": "ولاية فرجينيا، الولايات المتحدة",
+   "status": "TV ended Apr 2025; digital only, publishing daily",
+   "status_ar": "توقف البث التلفزيوني في أبريل 2025؛ تعمل رقمياً فقط وتنشر يومياً",
+   "notes": "Set up by the US government in 2004; by law its newsroom is shielded from political control. The Trump administration cut its grant in March 2025, ending the TV channel and most jobs. Congress funded it again for fiscal 2026, and it now runs as a smaller digital newsroom.",
+   "notes_ar": "أنشأتها الحكومة الأمريكية عام 2004، ويحمي القانون غرفة أخبارها من التوجيه السياسي. قطعت إدارة ترامب منحتها في مارس 2025، فتوقفت القناة وفقد معظم العاملين وظائفهم. وعاد الكونغرس إلى تمويلها للسنة المالية 2026، وتعمل اليوم غرفة أخبار رقمية أصغر.",
+   "sources": [
+    "Dawn",
+    "Asharq Al-Awsat",
+    "Alhurra About",
+    "Democracy Forward",
+    "RadioWorld",
+    "Senate Appropriations Committee",
+    "Public Law 119-75"
+   ],
+   "source_links": [
+    "https://www.dawn.com/news/1903972",
+    "https://alhurra.com/about",
+    "https://alhurra.com/en/about_mbn",
+    "https://democracyforward.org/updates/mbn-suit/",
+    "https://democracyforward.org/updates/rfa-mbn-pi-granted/",
+    "https://www.radioworld.com/news-and-business/business-and-law/proposed-congress-spending-bill-includes-voa-funding",
+    "https://www.appropriations.senate.gov/news/majority/congress-approves-fy-2026-national-security-department-of-state-appropriations-bill",
+    "https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm"
+   ],
+   "label_note": "Listed with American outlets. Only Alhurra is funded by the US government; CNN Arabic and Al-Monitor are privately owned.",
+   "label_note_ar": "مُدرجة مع وسائل الإعلام الأمريكية. الحرة وحدها تموّلها الحكومة الأمريكية؛ أما CNN بالعربية والمونيتور فمملوكتان لجهات خاصة.",
+   "articles_collected": 20
+  },
+  {
+   "id": "cnn-arabic",
+   "name_en": "CNN Arabic",
+   "name_ar": "CNN بالعربية",
+   "website": "https://arabic.cnn.com",
+   "camp": "united-states",
+   "control": "businessman-owned",
+   "affiliation": "US private company",
+   "owner": "CNN, owned since Oct 2026 by Skydance (formed when Paramount Skydance bought Warner Bros. Discovery). The Ellison family and RedBird hold the voting shares; Saudi, Abu Dhabi and Qatari sovereign funds hold non-voting stakes.",
+   "owner_ar": "شبكة CNN، المملوكة منذ أكتوبر 2026 لشركة \"سكاي دانس\" التي تأسست باستحواذ \"باراماونت سكاي دانس\" على \"وارنر براذرز ديسكفري\". تملك عائلة إليسون وشركة \"ريد بيرد\" أسهم التصويت، وتملك صناديق سيادية سعودية وإماراتية (أبوظبي) وقطرية حصصاً بلا حق تصويت.",
+   "based_in": "Dubai Media City, UAE",
+   "based_in_ar": "مدينة دبي للإعلام، الإمارات",
+   "status": "Active",
+   "status_ar": "نشطة",
+   "notes": "The Arabic website of the US commercial broadcaster CNN; not funded by the US government. Run from Dubai. CNN Business Arabic is a separate site run under licence by Abu Dhabi's International Media Investments.",
+   "notes_ar": "الموقع العربي لشبكة CNN التجارية الأمريكية، ولا تموّله الحكومة الأمريكية. يُدار من دبي. أما موقع \"CNN الاقتصادية\" فمنفصل، وتديره بترخيص شركة \"إنترناشونال ميديا إنفستمنتس\" في أبوظبي.",
+   "sources": [
+    "CNN Arabic About",
+    "Al Jazeera",
+    "CNBC",
+    "TechCrunch",
+    "Poynter",
+    "TheWrap",
+    "Zawya"
+   ],
+   "source_links": [
+    "https://arabic.cnn.com/about",
+    "https://www.aljazeera.com/economy/2026/10/6/cnn-cbs-news-now-under-one-roof-as-paramount-warner-bros-merger-closes",
+    "https://www.cnbc.com/2026/10/06/paramount-wbd-deal-timeline.html",
+    "https://techcrunch.com/2026/10/06/paramount-closes-historic-warner-bros-merger-to-form-skydance/",
+    "https://www.poynter.org/commentary/2026/paramount-skydance-warner-bros-merger-layoffs-cnn-cbs-news/",
+    "https://www.thewrap.com/industry-news/deals-ma/fcc-paramount-warner-bros-merger-foreign-investment-approved/",
+    "https://www.zawya.com/en/world/middle-east/imi-partners-with-cnn-to-launch-cnn-business-arabic-qzw0dzmm"
+   ],
+   "label_note": "Listed with American outlets. Only Alhurra is funded by the US government; CNN Arabic and Al-Monitor are privately owned.",
+   "label_note_ar": "مُدرجة مع وسائل الإعلام الأمريكية. الحرة وحدها تموّلها الحكومة الأمريكية؛ أما CNN بالعربية والمونيتور فمملوكتان لجهات خاصة.",
+   "articles_collected": 20
+  },
+  {
+   "id": "al-monitor",
+   "name_en": "Al-Monitor",
+   "name_ar": "المونيتور",
+   "website": "https://www.al-monitor.com/ar",
+   "camp": "united-states",
+   "control": "businessman-owned",
+   "affiliation": "US private company",
+   "owner": "Founded in 2012 by Syrian-born American businessman Jamal Daniel; owned by his Crest Media, according to company releases from 2018 and 2023.",
+   "owner_ar": "أسّسه عام 2012 رجل الأعمال الأمريكي السوري المولد جمال دانيال، وتملكه شركته \"كريست ميديا\" بحسب بيانات صادرة عن الشركة عامَي 2018 و2023.",
+   "based_in": "Washington, DC, USA",
+   "based_in_ar": "واشنطن العاصمة، الولايات المتحدة",
+   "status": "Active; Arabic pages are translations of English articles",
+   "status_ar": "نشط؛ صفحاته العربية ترجمات لمقالات إنجليزية",
+   "notes": "Privately owned; not funded by the US government. Its Arabic edition translates articles first written in English, and much of its content is behind a paywall.",
+   "notes_ar": "مملوك لجهة خاصة ولا تموّله الحكومة الأمريكية. تترجم نسخته العربية مقالات كُتبت بالإنجليزية أولاً، ويقع جزء كبير من محتواه خلف اشتراك مدفوع.",
+   "sources": [
+    "Al-Monitor About",
+    "Business Wire",
+    "PR Newswire",
+    "Wikipedia"
+   ],
+   "source_links": [
+    "https://www.al-monitor.com/about",
+    "https://www.al-monitor.com/ar",
+    "https://www.businesswire.com/news/home/20230110005963/en/Stuart-Karle-Joins-Crest-Media-as-President/",
+    "https://prnewswire.co.uk/news-releases/crest-media-to-partner-with-north-base-media-in-managing-al-monitor-684437231.html",
+    "https://en.wikipedia.org/wiki/Al-Monitor"
+   ],
+   "label_note": "Listed with American outlets. Only Alhurra is funded by the US government; CNN Arabic and Al-Monitor are privately owned.",
+   "label_note_ar": "مُدرجة مع وسائل الإعلام الأمريكية. الحرة وحدها تموّلها الحكومة الأمريكية؛ أما CNN بالعربية والمونيتور فمملوكتان لجهات خاصة.",
+   "articles_collected": 17
+  },
+  {
    "id": "daraj-media",
    "name_en": "Daraj Media",
    "name_ar": "درج",
@@ -605,7 +720,7 @@
    "source_links": [],
    "label_note": "Funding sources are still to be confirmed.",
    "label_note_ar": "لا تزال مصادر تمويلها بانتظار التأكيد.",
-   "articles_collected": 12
+   "articles_collected": 13
   }
  ]
 }
