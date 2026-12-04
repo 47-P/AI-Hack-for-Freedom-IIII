@@ -13,7 +13,19 @@
     "ar": "videos/923720908687/ar.vtt",
     "en": "videos/923720908687/en.vtt"
    },
-   "duration_s": 95.5
+   "duration_s": 95.5,
+   "shorts": {
+    "videos": {
+     "ar": "videos/923720908687/shorts/ar.mp4",
+     "en": "videos/923720908687/shorts/en.mp4"
+    },
+    "captions": {
+     "ar": "videos/923720908687/shorts/ar.vtt",
+     "en": "videos/923720908687/shorts/en.vtt"
+    },
+    "poster": "videos/923720908687/shorts/poster.jpg",
+    "duration_s": 80.5
+   }
   },
   {
    "story_id": "cb504c163e25",
@@ -27,7 +39,19 @@
     "ar": "videos/cb504c163e25/ar.vtt",
     "en": "videos/cb504c163e25/en.vtt"
    },
-   "duration_s": 90.9
+   "duration_s": 90.9,
+   "shorts": {
+    "videos": {
+     "ar": "videos/cb504c163e25/shorts/ar.mp4",
+     "en": "videos/cb504c163e25/shorts/en.mp4"
+    },
+    "captions": {
+     "ar": "videos/cb504c163e25/shorts/ar.vtt",
+     "en": "videos/cb504c163e25/shorts/en.vtt"
+    },
+    "poster": "videos/cb504c163e25/shorts/poster.jpg",
+    "duration_s": 81.8
+   }
   }
  ]
 }
