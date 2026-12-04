@@ -80,13 +80,6 @@ function StoryView({ s }: { s: StoryDetail }) {
           <span className="push" />
           <SaveButton id={s.id} />
         </div>
-        {(s.editor_note_ar || s.editor_note_en) && (
-          <p className="editor-note">
-            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
-            <b>{t('editorChecked')}</b>
-            <span>{pick(s as unknown as Rec, 'editor_note')}</span>
-          </p>
-        )}
         {s.blindspot && (
           <p className="blind-banner">
             <BlindIcon size={14} />
@@ -120,7 +113,7 @@ function StoryView({ s }: { s: StoryDetail }) {
           )}
 
           {s.disputed_claims.length > 0 && (
-            <Section id="differ" title={t('differ')} sub={t('differSub')}>
+            <Section id="differ" collapsible defaultOpen={true} title={t('differ')} sub={t('differSub')}>
               <div className="stack gap14">
                 {s.disputed_claims.map((c, i) => (
                   <ClaimCard key={i} c={c} n={i + 1} />
@@ -130,7 +123,7 @@ function StoryView({ s }: { s: StoryDetail }) {
           )}
 
           {s.word_choices.length > 0 && (
-            <Section id="words" title={t('words')} sub={t('wordsSub')}>
+            <Section id="words" collapsible defaultOpen={false} title={t('words')} sub={t('wordsSub')}>
               <div className="table-box">
                 <table>
                   <thead>
@@ -171,7 +164,7 @@ function StoryView({ s }: { s: StoryDetail }) {
           )}
 
           {blameRows.length > 0 && (
-            <Section id="blame" title={t('blame')} sub={t('blameSub')}>
+            <Section id="blame" collapsible defaultOpen={false} title={t('blame')} sub={t('blameSub')}>
               <div className="table-box">
                 <table>
                   <thead>
@@ -198,6 +191,8 @@ function StoryView({ s }: { s: StoryDetail }) {
         <aside className="split-side stack gap24">
             <Section
               id="coi"
+              collapsible
+              defaultOpen={false}
               tone="warn"
               title={
                 <span className="row gap8 center">
@@ -224,19 +219,19 @@ function StoryView({ s }: { s: StoryDetail }) {
       </div>
 
       {s.articles.length > 1 && (
-        <Section id="when" title={t('whenTitle')} sub={t('whenSub')}>
+        <Section id="when" collapsible defaultOpen={false} title={t('whenTitle')} sub={t('whenSub')}>
           <ReportTimeline articles={s.articles} />
         </Section>
       )}
 
       {emotions.length > 0 && (
-        <Section id="emo" title={t('emotionByCamp')} sub={t('emotionSub')}>
+        <Section id="emo" collapsible defaultOpen={false} title={t('emotionByCamp')} sub={t('emotionSub')}>
           <EmotionByCamp s={s} />
         </Section>
       )}
 
       {grouped.length > 0 && (
-        <Section id="arts" title={t('allArticles')} sub={t('allArticlesSub')}>
+        <Section id="arts" collapsible defaultOpen={false} title={t('allArticles')} sub={t('allArticlesSub')}>
           <div className="stack gap22">
             {grouped.map(([cid, list]) => (
               <div key={cid} className="stack gap10">

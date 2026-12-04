@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import { campColor } from '../camps'
 import { useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
@@ -8,40 +7,32 @@ import { coverageEntries } from './ui'
 type Rec = Record<string, unknown>
 
 /**
- * Who covered a story, at a glance: one bar split by camp (widths are article counts), the camps we did
- * not find in our sample, and what reading only one side would leave out. In "full" mode it also shows
+ * Who covered a story, at a glance: one bar split by camp (widths are article counts) and the camps we did
+ * not find in our sample. In "full" mode it also shows
  * who reported first, how each side tells it, and what most sides agree on against what only one side says.
  * Colours only tell camps apart; every colour also carries its camp's name.
  */
 export function CoverageChart({ s, missing, mode = 'full' }: { s: StoryDetail; missing: string[]; mode?: 'full' | 'compact' }) {
-  const { t, tn, list, pick } = useI18n()
+  const { t, tn, pick } = useI18n()
   const names = useNames()
   const meta = useMeta()
   const campOf = (a: Article) => meta.outlet(a.outlet_id)?.camp || 'unknown'
   const entries = coverageEntries(s.coverage)
   const total = entries.reduce((n, [, v]) => n + v, 0)
-  const [sel, setSel] = useState<string | null>(null)
-  const chosen = sel && entries.some(([c]) => c === sel) ? sel : entries[0]?.[0]
   if (!total) return null
 
   const pct = (n: number) => Math.round((n / total) * 100)
-  const chosenN = s.coverage[chosen] || 0
-  const others = entries.filter(([c]) => c !== chosen).map(([c]) => names.camp(c))
 
   return (
     <div className={`cov-chart ${mode}`}>
       {mode === 'full' && firstReported()}
 
-      <div className="cbar" role="group" aria-label={t('covBarLabel')}>
+      <div className="cbar" role="img" aria-label={`${t('covBarLabel')}: ${entries.map(([c, n]) => `${names.camp(c)} ${n}`).join(', ')}`}>
         {entries.map(([c, n], i) => (
-          <button
+          <span
             key={c}
-            type="button"
-            className={`cbar-seg${c === chosen ? ' on' : ''}`}
+            className="cbar-seg"
             style={{ flexGrow: n, background: campColor(c), animationDelay: `${i * 70}ms` }}
-            onClick={() => setSel(c)}
-            aria-pressed={c === chosen}
-            aria-label={`${names.camp(c)}: ${tn('articles', n)} (${pct(n)}%)`}
             title={`${names.camp(c)}: ${tn('articles', n)} (${pct(n)}%)`}
           />
         ))}
@@ -50,11 +41,9 @@ export function CoverageChart({ s, missing, mode = 'full' }: { s: StoryDetail; m
       <ul className="cbar-legend">
         {entries.map(([c, n]) => (
           <li key={c}>
-            <button type="button" className={c === chosen ? 'on' : ''} onClick={() => setSel(c)} aria-pressed={c === chosen}>
-              <span className="cbar-key" style={{ background: campColor(c) }} aria-hidden="true" />
-              <span>{names.camp(c)}</span>
-              <span className="muted num">{n} · {pct(n)}%</span>
-            </button>
+            <span className="cbar-key" style={{ background: campColor(c) }} aria-hidden="true" />
+            <span>{names.camp(c)}</span>
+            <span className="muted num">{n} · {pct(n)}%</span>
           </li>
         ))}
       </ul>
@@ -70,16 +59,6 @@ export function CoverageChart({ s, missing, mode = 'full' }: { s: StoryDetail; m
         </div>
       ) : (
         <p className="small muted cbar-all">{t('noneSilent')}</p>
-      )}
-
-      {entries.length > 0 && (
-        <div className="echo" style={{ borderInlineStartColor: campColor(chosen) }} aria-live="polite">
-          <p>
-            <b>{t('echoIf', { c: names.camp(chosen) })}</b>, {t('echoSee', { n: chosenN, t: tn('articles', total) })}
-            {others.length ? <>, {t('echoMiss', { m: list(others) })}.</> : <> {t('echoAll')}</>}
-          </p>
-          {entries.length > 1 && <p className="small muted">{t('echoHint')}</p>}
-        </div>
       )}
 
       {mode === 'full' && howEachTells(entries.map(([c]) => c))}

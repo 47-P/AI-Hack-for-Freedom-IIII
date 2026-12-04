@@ -186,12 +186,29 @@ export function StoryCard({ story, label }: { story: StorySummary; label?: React
   )
 }
 
-export function Section({ id, title, sub, tone, children }: { id: string; title: ReactNode; sub?: string; tone?: 'agree' | 'warn'; children: ReactNode }) {
+/**
+ * A titled card. With `collapsible` the title becomes a button that opens and closes the body;
+ * the one-line description stays visible either way, so a closed section still says what is inside.
+ */
+export function Section({
+  id, title, sub, tone, collapsible = false, defaultOpen = true, children,
+}: { id: string; title: ReactNode; sub?: string; tone?: 'agree' | 'warn'; collapsible?: boolean; defaultOpen?: boolean; children: ReactNode }) {
+  const [open, setOpen] = useState(defaultOpen)
+  const shut = collapsible && !open
   return (
-    <section className={`card section${tone ? ` tone-${tone}` : ''}`} aria-labelledby={id}>
-      <h2 id={id} className="h2">{title}</h2>
+    <section className={`card section${tone ? ` tone-${tone}` : ''}${collapsible ? ' collapsible' : ''}${shut ? ' shut' : ''}`} aria-labelledby={id}>
+      {collapsible ? (
+        <h2 className="h2">
+          <button type="button" id={id} className="sec-toggle" aria-expanded={open} aria-controls={`${id}-body`} onClick={() => setOpen((o) => !o)}>
+            <span className="sec-title">{title}</span>
+            <svg className="sec-chev" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+          </button>
+        </h2>
+      ) : (
+        <h2 id={id} className="h2">{title}</h2>
+      )}
       {sub && <p className="sub">{sub}</p>}
-      {children}
+      {collapsible ? <div id={`${id}-body`} className="sec-body" hidden={!open}>{children}</div> : children}
     </section>
   )
 }
