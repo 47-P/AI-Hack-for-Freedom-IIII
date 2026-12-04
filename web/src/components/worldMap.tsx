@@ -1,5 +1,5 @@
 import codes from 'i18n-iso-countries/codes.json'
-import { hierarchy, pack as d3pack } from 'd3-hierarchy'
+import { packEnclose, packSiblings } from 'd3-hierarchy'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { campColor } from '../camps'
 import { asset, loadStory } from '../data'
@@ -78,33 +78,35 @@ function useCountryName() {
 }
 
 type Bubble = { iso: string; x: number; y: number; r: number }
-type Cluster = { camp: string; x: number; y: number; r: number }
-type Tree = { camp?: string; p?: Place; children?: Tree[] }
+type Outline = { x: number; y: number; r: number }
 
 /**
- * Packs the circles tightly, clustered by camp (each country goes with the camp most of its articles came from),
- * into a square of side D. A circle's area follows its article count; the smallest are floored at 1/25 of the
- * largest so a flag can still be seen.
+ * Packs every circle into one round cluster, biggest first so it sits in the middle and the rest spiral out
+ * around it, then scales the cluster to fit a square of side D. A circle's area follows its article count; the
+ * smallest are floored at 1/25 of the largest so a flag can still be seen. Camps are told apart by the rings.
  */
-function layout(places: Place[], D: number): { bubbles: Bubble[]; clusters: Cluster[] } {
-  if (!places.length || D < 40) return { bubbles: [], clusters: [] }
+function layout(places: Place[], D: number): { bubbles: Bubble[]; outline: Outline | null } {
+  if (!places.length || D < 40) return { bubbles: [], outline: null }
   const max = Math.max(...places.map((p) => p.total))
-  const byCamp = new Map<string, Place[]>()
-  for (const p of places) {
-    const c = p.camps[0]?.[0] || 'unknown'
-    byCamp.set(c, [...(byCamp.get(c) || []), p])
+  const order = [...places].sort((x, y) => y.total - x.total || (x.camps[0]?.[0] || '').localeCompare(y.camps[0]?.[0] || '') || x.iso.localeCompare(y.iso))
+  const base = order.map((p) => Math.sqrt(Math.max(p.total, max / 25)))
+  const pad = 6
+  const gap = 3
+  // Pack once to learn the scale, then again with the gap between circles in that scale.
+  let scale = 1
+  let circles: { x: number; y: number; r: number }[] = []
+  let enc = { x: 0, y: 0, r: 1 }
+  for (let pass = 0; pass < 2; pass++) {
+    circles = base.map((r) => ({ x: 0, y: 0, r: r + (pass ? gap / 2 / scale : 0) }))
+    packSiblings(circles)
+    enc = packEnclose(circles) || { x: 0, y: 0, r: 1 }
+    scale = (D / 2 - pad) / enc.r
   }
-  const root = hierarchy<Tree>({ children: [...byCamp].map(([camp, ps]) => ({ camp, children: ps.map((p) => ({ p })) })) })
-    .sum((d) => (d.p ? Math.max(d.p.total, max / 25) : 0))
-    .sort((x, y) => (y.value || 0) - (x.value || 0))
-  const packed = d3pack<Tree>().size([D, D]).padding((n) => (n.depth === 0 ? Math.max(4, D * 0.018) : 2.5))(root)
-  const bubbles: Bubble[] = []
-  const clusters: Cluster[] = []
-  for (const n of packed.descendants()) {
-    if (n.data.p) bubbles.push({ iso: n.data.p.iso, x: n.x, y: n.y, r: n.r })
-    else if (n.data.camp) clusters.push({ camp: n.data.camp, x: n.x, y: n.y, r: n.r })
+  const c = D / 2
+  return {
+    bubbles: order.map((p, i) => ({ iso: p.iso, x: c + (circles[i].x - enc.x) * scale, y: c + (circles[i].y - enc.y) * scale, r: base[i] * scale })),
+    outline: { x: c, y: c, r: D / 2 - pad / 2 },
   }
-  return { bubbles, clusters }
 }
 
 /** For cards that only have the story summary: loads the story's articles once the card is near the screen. */
@@ -178,7 +180,7 @@ export function WorldMap({ id, articles, found = NONE, coverage, compact = false
   // The key sits beside the chart when there is room, under it otherwise; the front page's small cards have none.
   const side = !compact && width >= 520
   const D = compact ? Math.min(width, 240) : side ? Math.min(420, width - 220) : Math.min(width, 380)
-  const { bubbles, clusters } = useMemo(() => layout(ranked, D), [ranked, D])
+  const { bubbles, outline } = useMemo(() => layout(ranked, D), [ranked, D])
 
   const active = hover || sel
   // Hovering shows a card with the country's outlets; clicking opens its reports under the chart.
@@ -209,19 +211,17 @@ export function WorldMap({ id, articles, found = NONE, coverage, compact = false
       <div className={`fb-stage${side ? ' side' : ''}`} dir="ltr" ref={stage}>
         <div className="fb-chart" role="group" aria-label={t('mapLabel')} style={{ width: D, height: D }} onPointerLeave={() => setHover(null)} onClick={(e) => e.target === e.currentTarget && setSel(null)}>
           {!places && <div className="fb-wait" aria-hidden="true" />}
-          {clusters.length > 1 && clusters.map((c) => (
-            <span key={c.camp} className="fb-cluster" aria-hidden="true" style={{ left: c.x - c.r, top: c.y - c.r, width: c.r * 2, height: c.r * 2, background: `${campColor(c.camp)}1c` }} />
-          ))}
+          {outline && <span className="fb-outline" aria-hidden="true" style={{ left: outline.x - outline.r, top: outline.y - outline.r, width: outline.r * 2, height: outline.r * 2 }} />}
           {bubbles.map((b, i) => {
             const p = places!.get(b.iso)!
             const on = active === b.iso
-            const big = !compact && b.r >= 40
+            const big = !compact && b.r >= 52
             return (
               <button
                 key={b.iso}
                 type="button"
                 className={`fb${on ? ' on' : ''}${active && !on ? ' dim' : ''}`}
-                style={{ left: b.x - b.r, top: b.y - b.r, width: b.r * 2, height: b.r * 2, background: ring(p.camps), animationDelay: `${i * 40}ms` }}
+                style={{ left: b.x - b.r, top: b.y - b.r, width: b.r * 2, height: b.r * 2, background: ring(p.camps), animationDelay: `${i * 40}ms, ${-(i * 1.7) % 6}s`, animationDuration: `0.42s, ${5.5 + (i % 4) * 0.9}s`, ['--fx' as string]: `${((i * 37) % 7) - 3}px`, ['--fy' as string]: `${((i * 53) % 7) - 3}px` }}
                 aria-pressed={sel === b.iso}
                 aria-label={label(p)}
                 title={`${nameOf(p)} · ${tn('articles', p.total)}`}
