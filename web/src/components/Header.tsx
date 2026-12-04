@@ -1,8 +1,6 @@
 import { useState } from 'react'
-import { loadStories, useLoad } from '../data'
 import { useI18n } from '../i18n'
 import { href, type Route } from '../router'
-import { topicsOf } from '../topics'
 
 function Mark() {
   return (
@@ -34,13 +32,11 @@ const SearchIcon = ({ size = 20 }: { size?: number }) => (
 
 /**
  * The top bar on every screen: brand, a search field, language and settings, and below them a row of
- * section tabs followed by the topics in the news. On phones the tabs scroll sideways.
+ * section tabs. On phones the tabs scroll sideways.
  */
 export function Header({ route }: { route: Route }) {
   const { t, lang, setLang } = useI18n()
   const [q, setQ] = useState('')
-  const st = useLoad(loadStories, 'stories')
-  const topics = st.status === 'ready' ? topicsOf(st.data.stories, lang).slice(0, 6) : []
   const pg = route.page
   const tab = route.page === 'briefing' ? route.tab : null
   const inner = pg === 'story' || pg === 'outlet' || pg === 'topic' || pg === 'saved' || pg === 'history'
@@ -103,15 +99,6 @@ export function Header({ route }: { route: Route }) {
             {x.label}
           </a>
         ))}
-        {topics.length > 0 && <span className="tb-sep" aria-hidden="true" />}
-        {topics.map((x) => {
-          const on = route.page === 'topic' && route.tag === x.key
-          return (
-            <a key={x.key} href={href.topic(x.key)} className={on ? 'on' : ''} aria-current={on ? 'page' : undefined}>
-              {x.label}
-            </a>
-          )
-        })}
       </nav>
     </header>
   )
