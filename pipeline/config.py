@@ -23,7 +23,7 @@ def google_news(domain: str) -> str:
     return f"https://news.google.com/rss/search?q={q}&hl=ar&gl=EG&ceid=EG:ar"
 
 
-# The 20 outlets in scope, from the "Newest List" sheet (ids match data/outlets.json).
+# The outlets in scope, from the "Newest List" sheet (ids match data/outlets.json).
 # Each has its camp and the feeds
 # to read; "google" feeds give headlines only, with Google News redirect links.
 OUTLETS = [  # grouped as in the "Newest List" sheet
@@ -54,6 +54,13 @@ OUTLETS = [  # grouped as in the "Newest List" sheet
     {"id": "bbc-news-arabic", "camp": "european", "feeds": ["https://feeds.bbci.co.uk/arabic/rss.xml"]},
     {"id": "france-24-arabic", "camp": "european", "feeds": ["https://www.france24.com/ar/rss"]},
     {"id": "dw-arabic", "camp": "european", "feeds": ["https://rss.dw.com/xml/rss-ar-all"]},
+    # American (only Alhurra is government-funded; CNN Arabic and Al-Monitor are privately owned)
+    # Alhurra's feed gives 10 items a page (about a day), and puts the subheading in the title.
+    {"id": "alhurra", "camp": "united-states", "split_title": True,
+     "feeds": ["https://alhurra.com/feed", "https://alhurra.com/feed?paged=2"]},
+    {"id": "cnn-arabic", "camp": "united-states", "feeds": ["https://arabic.cnn.com/api/v1/rss/rss.xml"]},
+    # Al-Monitor's /ar/rss serves its English items, so its Arabic pages come from Google News.
+    {"id": "al-monitor", "camp": "united-states", "feeds": [google_news("al-monitor.com/ar")]},
     # Independent
     {"id": "daraj-media", "camp": "independent", "feeds": ["https://daraj.media/feed/"]},
     {"id": "mada-masr", "camp": "independent", "feeds": ["https://www.madamasr.com/feed/"]},
@@ -70,6 +77,7 @@ CAMPS = [  # id, English name, Arabic name
     ("iran-allies", "Iran & allies", "إيران وحلفاؤها"),
     ("israel", "Israeli", "إسرائيل"),
     ("european", "European", "أوروبا"),
+    ("united-states", "American", "الولايات المتحدة"),
     ("independent", "Independent", "مستقل"),
 ]
 CONTROLS = [
@@ -83,7 +91,7 @@ CONTROLS = [
 ]
 # Camps that are state backers; a story that ignores one of these while most
 # others cover it is flagged as a blindspot.
-BACKER_CAMPS = ["saudi-arabia", "qatar", "uae", "iran-allies", "israel", "european"]
+BACKER_CAMPS = ["saudi-arabia", "qatar", "uae", "iran-allies", "israel", "european", "united-states"]
 
 # How notes refer to a camp's outlets ("Covered almost only by ...") and to the
 # backer itself ("... is backed by ..."), in English and grammatical Arabic.
@@ -94,10 +102,12 @@ CAMP_OUTLETS_PHRASE = {
     "iran-allies": ("outlets aligned with Iran and its allies", "وسائل الإعلام المحسوبة على إيران وحلفائها"),
     "israel": ("Israeli outlets", "وسائل الإعلام الإسرائيلية"),
     "european": ("European public broadcasters", "هيئات البث العامة الأوروبية"),
+    "united-states": ("US-based outlets", "وسائل الإعلام الأمريكية"),
     "independent": ("independent outlets", "وسائل الإعلام المستقلة"),
 }
 # "european" is left out on purpose: it groups several governments, so a story
 # involving France says nothing about a conflict of interest at the BBC or DW.
+# "united-states" is left out too: only Alhurra in it is government-funded.
 CAMP_BACKER_PHRASE = {
     "saudi-arabia": ("Saudi Arabia", "السعودية"),
     "qatar": ("Qatar", "قطر"),

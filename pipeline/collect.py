@@ -93,6 +93,8 @@ def entry_time(e) -> datetime | None:
 def fetch_feed(outlet_id: str, url: str) -> tuple[list[dict], str | None]:
     """Return (articles, error) for one feed."""
     is_google = "news.google.com" in url
+    # Some feeds put the subheading in the title after a line break or a double space.
+    split_title = next((o.get("split_title", False) for o in config.OUTLETS if o["id"] == outlet_id), False)
     r, err = None, None
     for attempt in range(3):
         try:
@@ -112,10 +114,18 @@ def fetch_feed(outlet_id: str, url: str) -> tuple[list[dict], str | None]:
         published = entry_time(e)
         if not published or published.timestamp() < cutoff:
             continue
-        title = clean_text(e.get("title", ""))
+        raw_title = e.get("title", "")
+        if split_title:
+            raw_title = re.split(r"\n|\s{2,}", raw_title.strip(), maxsplit=1)[0]
+        title = clean_text(raw_title)
         if is_google:
-            # Google News appends " - Outlet name" to every headline.
-            title = re.sub(r"\s+[-–|]\s+[^-–|]{2,60}$", "", title)
+            # Google News appends " - Outlet name" to every headline: strip the name it gives as the
+            # source (it may contain a hyphen, as "Al-Monitor" does), or else the last " - ..." part.
+            source = clean_text((e.get("source") or {}).get("title", ""))
+            if source and title.endswith(source):
+                title = re.sub(r"\s+[-–|]\s*$", "", title[: -len(source)])
+            else:
+                title = re.sub(r"\s+[-–|]\s+[^-–|]{2,60}$", "", title)
         link = e.get("link", "")
         if not title or not link:
             continue

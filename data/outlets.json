@@ -1293,16 +1293,28 @@
       "owner": "Middle East Broadcasting Networks, funded through the US Agency for Global Media",
       "type": "TV + digital",
       "based_in": "Virginia, USA",
-      "status": "TV ended Apr 2025; small digital team",
-      "notes": "Stopped broadcasting after the Trump administration cut its funding.",
+      "status": "TV ended Apr 2025; digital only, publishing daily",
+      "notes": "Set up by the US government in 2004; by law its newsroom is shielded from political control. The Trump administration cut its grant in March 2025, ending the TV channel and most jobs. Congress funded it again for fiscal 2026, and it now runs as a smaller digital newsroom.",
       "iraq_status": "TV ended Apr 2025; small digital team",
       "iraq_notes": "Stopped broadcasting after the Trump administration cut its funding. Had earlier closed its Baghdad field operations and merged Alhurra Iraq into the main channel.",
       "sources": [
         "Dawn",
-        "Asharq Al-Awsat"
+        "Asharq Al-Awsat",
+        "Alhurra About",
+        "Democracy Forward",
+        "RadioWorld",
+        "Senate Appropriations Committee",
+        "Public Law 119-75"
       ],
       "source_links": [
-        "https://www.dawn.com/news/1903972"
+        "https://www.dawn.com/news/1903972",
+        "https://alhurra.com/about",
+        "https://alhurra.com/en/about_mbn",
+        "https://democracyforward.org/updates/mbn-suit/",
+        "https://democracyforward.org/updates/rfa-mbn-pi-granted/",
+        "https://www.radioworld.com/news-and-business/business-and-law/proposed-congress-spending-bill-includes-voa-funding",
+        "https://www.appropriations.senate.gov/news/majority/congress-approves-fy-2026-national-security-department-of-state-appropriations-bill",
+        "https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm"
       ],
       "other_links": []
     },
@@ -2977,6 +2989,77 @@
         "Updated Categories for the Pie Chart (Newest List)"
       ],
       "source_links": [],
+      "other_links": []
+    },
+    {
+      "id": "cnn-arabic",
+      "name": "CNN Arabic",
+      "name_ar": "CNN بالعربية",
+      "website": "https://arabic.cnn.com",
+      "camp": "Western",
+      "control": "Businessman-owned",
+      "affiliation": "US private company",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "CNN, owned since Oct 2026 by Skydance (formed when Paramount Skydance bought Warner Bros. Discovery). The Ellison family and RedBird hold the voting shares; Saudi, Abu Dhabi and Qatari sovereign funds hold non-voting stakes.",
+      "type": "Digital",
+      "based_in": "Dubai Media City, UAE",
+      "status": "Active",
+      "notes": "The Arabic website of the US commercial broadcaster CNN; not funded by the US government. Run from Dubai. CNN Business Arabic is a separate site run under licence by Abu Dhabi's International Media Investments.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "CNN Arabic About",
+        "Al Jazeera",
+        "CNBC",
+        "TechCrunch",
+        "Poynter",
+        "TheWrap",
+        "Zawya"
+      ],
+      "source_links": [
+        "https://arabic.cnn.com/about",
+        "https://www.aljazeera.com/economy/2026/10/6/cnn-cbs-news-now-under-one-roof-as-paramount-warner-bros-merger-closes",
+        "https://www.cnbc.com/2026/10/06/paramount-wbd-deal-timeline.html",
+        "https://techcrunch.com/2026/10/06/paramount-closes-historic-warner-bros-merger-to-form-skydance/",
+        "https://www.poynter.org/commentary/2026/paramount-skydance-warner-bros-merger-layoffs-cnn-cbs-news/",
+        "https://www.thewrap.com/industry-news/deals-ma/fcc-paramount-warner-bros-merger-foreign-investment-approved/",
+        "https://www.zawya.com/en/world/middle-east/imi-partners-with-cnn-to-launch-cnn-business-arabic-qzw0dzmm"
+      ],
+      "other_links": []
+    },
+    {
+      "id": "al-monitor",
+      "name": "Al-Monitor",
+      "name_ar": "المونيتور",
+      "website": "https://www.al-monitor.com/ar",
+      "camp": "Western",
+      "control": "Businessman-owned",
+      "affiliation": "US private company",
+      "focus": "Pan-Arab",
+      "focus_detail": "",
+      "kind": "Newsroom",
+      "owner": "Founded in 2012 by Syrian-born American businessman Jamal Daniel; owned by his Crest Media, according to company releases from 2018 and 2023.",
+      "type": "Digital",
+      "based_in": "Washington, DC, USA",
+      "status": "Active; Arabic pages are translations of English articles",
+      "notes": "Privately owned; not funded by the US government. Its Arabic edition translates articles first written in English, and much of its content is behind a paywall.",
+      "iraq_status": "",
+      "iraq_notes": "",
+      "sources": [
+        "Al-Monitor About",
+        "Business Wire",
+        "PR Newswire",
+        "Wikipedia"
+      ],
+      "source_links": [
+        "https://www.al-monitor.com/about",
+        "https://www.al-monitor.com/ar",
+        "https://www.businesswire.com/news/home/20230110005963/en/Stuart-Karle-Joins-Crest-Media-as-President/",
+        "https://prnewswire.co.uk/news-releases/crest-media-to-partner-with-north-base-media-in-managing-al-monitor-684437231.html",
+        "https://en.wikipedia.org/wiki/Al-Monitor"
+      ],
       "other_links": []
     }
   ]

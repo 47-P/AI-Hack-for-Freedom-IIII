@@ -1,5 +1,5 @@
 {
-  "_about": "Arabic text for the 20 outlets in the app, plus label notes. run.py merges this into web/public/data/outlets.json.",
+  "_about": "Arabic text for the outlets in the app, plus label notes. run.py merges this into web/public/data/outlets.json.",
   "bbc-news-arabic": {
     "owner_ar": "هيئة الإذاعة البريطانية (BBC)، هيئة بث عامة في المملكة المتحدة",
     "based_in_ar": "لندن",
@@ -169,5 +169,29 @@
     "notes_ar": "لا تزال مصادر تمويلها بانتظار التأكيد.",
     "label_note_en": "Funding sources are still to be confirmed.",
     "label_note_ar": "لا تزال مصادر تمويلها بانتظار التأكيد."
+  },
+  "alhurra": {
+    "owner_ar": "شبكة الشرق الأوسط للإرسال (MBN)، مؤسسة أمريكية غير ربحية تموّلها الحكومة الأمريكية عبر منحة من الوكالة الأمريكية للإعلام العالمي",
+    "based_in_ar": "ولاية فرجينيا، الولايات المتحدة",
+    "status_ar": "توقف البث التلفزيوني في أبريل 2025؛ تعمل رقمياً فقط وتنشر يومياً",
+    "notes_ar": "أنشأتها الحكومة الأمريكية عام 2004، ويحمي القانون غرفة أخبارها من التوجيه السياسي. قطعت إدارة ترامب منحتها في مارس 2025، فتوقفت القناة وفقد معظم العاملين وظائفهم. وعاد الكونغرس إلى تمويلها للسنة المالية 2026، وتعمل اليوم غرفة أخبار رقمية أصغر.",
+    "label_note_en": "Listed with American outlets. Only Alhurra is funded by the US government; CNN Arabic and Al-Monitor are privately owned.",
+    "label_note_ar": "مُدرجة مع وسائل الإعلام الأمريكية. الحرة وحدها تموّلها الحكومة الأمريكية؛ أما CNN بالعربية والمونيتور فمملوكتان لجهات خاصة."
+  },
+  "cnn-arabic": {
+    "owner_ar": "شبكة CNN، المملوكة منذ أكتوبر 2026 لشركة \"سكاي دانس\" التي تأسست باستحواذ \"باراماونت سكاي دانس\" على \"وارنر براذرز ديسكفري\". تملك عائلة إليسون وشركة \"ريد بيرد\" أسهم التصويت، وتملك صناديق سيادية سعودية وإماراتية (أبوظبي) وقطرية حصصاً بلا حق تصويت.",
+    "based_in_ar": "مدينة دبي للإعلام، الإمارات",
+    "status_ar": "نشطة",
+    "notes_ar": "الموقع العربي لشبكة CNN التجارية الأمريكية، ولا تموّله الحكومة الأمريكية. يُدار من دبي. أما موقع \"CNN الاقتصادية\" فمنفصل، وتديره بترخيص شركة \"إنترناشونال ميديا إنفستمنتس\" في أبوظبي.",
+    "label_note_en": "Listed with American outlets. Only Alhurra is funded by the US government; CNN Arabic and Al-Monitor are privately owned.",
+    "label_note_ar": "مُدرجة مع وسائل الإعلام الأمريكية. الحرة وحدها تموّلها الحكومة الأمريكية؛ أما CNN بالعربية والمونيتور فمملوكتان لجهات خاصة."
+  },
+  "al-monitor": {
+    "owner_ar": "أسّسه عام 2012 رجل الأعمال الأمريكي السوري المولد جمال دانيال، وتملكه شركته \"كريست ميديا\" بحسب بيانات صادرة عن الشركة عامَي 2018 و2023.",
+    "based_in_ar": "واشنطن العاصمة، الولايات المتحدة",
+    "status_ar": "نشط؛ صفحاته العربية ترجمات لمقالات إنجليزية",
+    "notes_ar": "مملوك لجهة خاصة ولا تموّله الحكومة الأمريكية. تترجم نسخته العربية مقالات كُتبت بالإنجليزية أولاً، ويقع جزء كبير من محتواه خلف اشتراك مدفوع.",
+    "label_note_en": "Listed with American outlets. Only Alhurra is funded by the US government; CNN Arabic and Al-Monitor are privately owned.",
+    "label_note_ar": "مُدرجة مع وسائل الإعلام الأمريكية. الحرة وحدها تموّلها الحكومة الأمريكية؛ أما CNN بالعربية والمونيتور فمملوكتان لجهات خاصة."
   }
 }
