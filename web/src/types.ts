@@ -43,6 +43,49 @@ export interface Blindspot {
   camps: string[]
   note_ar: string
   note_en: string
+  /** True when the missing camps' outlets were searched again before calling it a blind spot. */
+  checked?: boolean
+  /** Coverage that follow-up search did find. */
+  found?: { camp: string; outlet_id: string; title: string; url: string }[]
+}
+
+export type Depicts =
+  | 'casualties' | 'children' | 'fighters_weapons' | 'security_forces' | 'officials' | 'crowds_protest'
+  | 'destruction' | 'military_hardware' | 'map_graphic' | 'everyday_life' | 'other'
+
+export interface VisualImage {
+  article_index?: number
+  outlet_id: string
+  camp: string
+  url: string
+  article_url?: string
+  depicts?: Depicts[]
+  description_en?: string
+  description_ar?: string
+  emphasis_en?: string
+  emphasis_ar?: string
+  intensity?: number
+  graphic?: boolean
+  children_harmed?: boolean
+  older_photo?: { month: string } | null
+  matches_story?: 'yes' | 'no' | 'unclear'
+}
+
+export interface Visuals {
+  summary_en?: string
+  summary_ar?: string
+  by_camp?: { camp: string; line_en?: string; line_ar?: string }[]
+  images?: VisualImage[]
+}
+
+export interface Quiz {
+  article_index?: number
+  outlet_id: string
+  camp: string
+  headline: string
+  headline_en?: string
+  why_en?: string
+  why_ar?: string
 }
 
 /** A photo from one of the story's articles, shown with a credit to its outlet. */
@@ -166,6 +209,8 @@ export interface StoryDetail extends StorySummary {
   /** Set when an editor checked the story's analysis against the articles by hand. */
   editor_note_ar?: string
   editor_note_en?: string
+  visuals?: Visuals | null
+  quiz?: Quiz | null
   articles: Article[]
   agreed_facts: AgreedFact[]
   disputed_claims: DisputedClaim[]

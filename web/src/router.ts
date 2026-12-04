@@ -9,7 +9,8 @@ export type Route =
   | { page: 'following' }
   | { page: 'saved' }
   | { page: 'history' }
-  | { page: 'story'; id: string }
+  | { page: 'story'; id: string; section?: string }
+  | { page: 'feed'; id?: string }
   | { page: 'outlets' }
   | { page: 'outlet'; id: string }
   | { page: 'about' }
@@ -17,7 +18,9 @@ export type Route =
   | { page: 'notfound' }
 
 export function parse(hash: string): Route {
-  const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent)
+  const [path, query = ''] = hash.replace(/^#\/?/, '').split('?')
+  const section = new URLSearchParams(query).get('s') || undefined
+  const parts = path.split('/').filter(Boolean).map(decodeURIComponent)
   const [a, b] = parts
   if (!a) return { page: 'briefing', tab: 'latest' }
   if (a === 'blindspots') return { page: 'briefing', tab: 'blindspots' }
@@ -25,7 +28,8 @@ export function parse(hash: string): Route {
   if (a === 'explore') return { page: 'explore' }
   if (a === 'topic' && b) return { page: 'topic', tag: b }
   if (a === 'following') return b === 'saved' ? { page: 'saved' } : b === 'history' ? { page: 'history' } : { page: 'following' }
-  if (a === 'story' && b) return { page: 'story', id: b }
+  if (a === 'story' && b) return { page: 'story', id: b, section }
+  if (a === 'feed') return { page: 'feed', id: b }
   if (a === 'outlets') return { page: 'outlets' }
   if (a === 'outlet' && b) return { page: 'outlet', id: b }
   if (a === 'about') return { page: 'about' }
@@ -43,7 +47,8 @@ export const href = {
   following: '#/following',
   saved: '#/following/saved',
   history: '#/following/history',
-  story: (id: string) => `#/story/${encodeURIComponent(id)}`,
+  story: (id: string, section?: string) => `#/story/${encodeURIComponent(id)}${section ? `?s=${encodeURIComponent(section)}` : ''}`,
+  feed: (id?: string) => (id ? `#/feed/${encodeURIComponent(id)}` : '#/feed'),
   outlets: '#/outlets',
   outlet: (id: string) => `#/outlet/${encodeURIComponent(id)}`,
   about: '#/about',

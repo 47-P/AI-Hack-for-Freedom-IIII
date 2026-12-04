@@ -19,7 +19,7 @@ export function useBriefingIds(): Set<string> {
 }
 
 /** The video in the reader's language, or the other one with a note saying so. */
-function pickVideo(b: Briefing, lang: Lang2) {
+export function pickVideo(b: Briefing, lang: Lang2) {
   const other: Lang2 = lang === 'ar' ? 'en' : 'ar'
   const use = b.videos[lang] ? lang : b.videos[other] ? other : null
   if (!use) return null
