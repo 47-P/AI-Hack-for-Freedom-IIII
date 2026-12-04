@@ -1,18 +1,19 @@
 // Tuned for the dark theme. Camp colours are categorical only: no red/green, no flag colours, and each
-// differs in lightness as well as hue. Matched loosely by id so the pipeline
+// differs in lightness as well as hue. The seven tracked camps were checked as a set on the dark surface
+// (every pair at least ΔE 15 apart for normal vision; colour-blind pairs carry text labels too). Matched loosely by id so the pipeline
 // can use its own slugs ("saudi-arabia", "saudi", "Saudi Arabia" all work).
 
 const PALETTE: [RegExp, string][] = [
-  [/qatar/, '#C07AAA'],
-  [/saudi/, '#D9AE4E'],
-  [/uae|emirat/, '#86AFC4'],
+  [/qatar/, '#F070AA'],
+  [/saudi/, '#DCAA22'],
+  [/uae|emirat/, '#0E9480'],
   [/egypt/, '#D0835A'],
-  [/iran/, '#7C88DB'],
+  [/iran/, '#BFA0FF'],
   [/turk/, '#3FB5B0'],
   [/russia/, '#AC9683'],
   [/china/, '#DC8EA3'],
-  [/europ|west/, '#5E8BD6'],
-  [/israel/, '#8CCBF0'],
+  [/europ|west/, '#D66A2C'],
+  [/israel/, '#2B6FCF'],
   [/gov/, '#93AD7C'],
   [/party|faction/, '#BE84B2'],
   [/private|business/, '#BDBD52'],

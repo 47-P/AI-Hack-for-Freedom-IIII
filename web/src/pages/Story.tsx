@@ -7,7 +7,8 @@ import { campColor } from '../camps'
 import { PhotoCredit, StoryArt } from '../components/art'
 import { BriefingPlayer, useBriefings } from '../components/briefing'
 import { ReportTimeline } from '../components/charts'
-import { ClaimCard, CoveragePie, EmotionByCamp, Highlighted } from '../components/storyParts'
+import { ClaimCard, EmotionByCamp, Highlighted } from '../components/storyParts'
+import { CoverageChart } from '../components/coverageChart'
 import { prefs } from '../store'
 import type { Article, StoryDetail } from '../types'
 import {
@@ -97,7 +98,7 @@ function StoryView({ s }: { s: StoryDetail }) {
       {briefing ? <BriefingPlayer b={briefing} story={s} /> : <StoryArt story={s} className="story-banner" animate />}
 
       <Section id="cov" title={t('whoCovered')} sub={t('whoCoveredSub')}>
-        <CoveragePie coverage={s.coverage} missing={s.missing_camps} />
+        <CoverageChart s={s} missing={s.missing_camps} />
       </Section>
 
       <div className="split">

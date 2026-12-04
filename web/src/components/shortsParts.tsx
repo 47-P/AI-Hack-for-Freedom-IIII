@@ -6,7 +6,8 @@ import { useMeta, useNames } from '../meta'
 import { href } from '../router'
 import type { Article, Briefing, Lang2, StoryDetail } from '../types'
 import { PhotoCredit, coverageGradient } from './art'
-import { CoveragePie, Highlighted } from './storyParts'
+import { Highlighted } from './storyParts'
+import { CoverageChart } from './coverageChart'
 import { CampChip, CampDot, coverageEntries, storyTags } from './ui'
 import { VisualStrips, WhatTheyShow, hasVisuals } from './shortsVisuals'
 
@@ -185,9 +186,7 @@ function CovCard({ s }: { s: StoryDetail }) {
   const { t } = useI18n()
   return (
     <Card id={s.id} more="cov" kicker={t('whoCovered')} className="fc-cov">
-      {/* The pie's own "missing" line uses the app's older wording, so Shorts writes its own. */}
-      <CoveragePie coverage={s.coverage} missing={[]} />
-      <MissingLine camps={blindOf(s).missing} className="small muted" />
+      <CoverageChart s={s} missing={blindOf(s).missing} mode="compact" />
     </Card>
   )
 }
@@ -494,8 +493,7 @@ function CovDetail({ s }: { s: StoryDetail }) {
   const campOf = useCampOf()
   return (
     <div className="stack gap24">
-      <CoveragePie coverage={s.coverage} missing={[]} />
-      <MissingLine camps={blindOf(s).missing} />
+      <CoverageChart s={s} missing={blindOf(s).missing} />
       <h3 className="h3">{t('articlesByCamp')}</h3>
       {byCamp(s, campOf).map((g) => (
         <div key={g.camp} className="sd-group" style={{ borderInlineStartColor: campColor(g.camp) }}>

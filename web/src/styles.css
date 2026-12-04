@@ -888,3 +888,43 @@ button.vt-veil:hover { background: rgba(0,0,0,0.35); }
   .shorts-detail { inset: 16px auto 16px 50%; translate: -50% 0; width: min(760px, calc(100vw - 32px)); border-radius: 26px; border: 1px solid var(--line); box-shadow: 0 0 0 100vmax rgba(0,0,0,0.62), 0 30px 80px rgba(0,0,0,0.6); }
   .shorts-detail .sd-bar { border-radius: 26px 26px 0 0; }
 }
+
+/* ===== Coverage chart: who covered it, who we did not find, and what one side alone leaves out ===== */
+.cov-chart { display: flex; flex-direction: column; gap: 14px; }
+.cov-first { margin: 0; color: var(--ink-2); font-size: 15px; line-height: 1.6; }
+.cbar { display: flex; gap: 2px; height: 26px; }
+.cbar-seg { min-width: 10px; flex-basis: 0; border: 0; padding: 0; border-radius: 3px; cursor: pointer; transition: filter 0.15s, box-shadow 0.15s; transform-origin: left center; }
+html[dir='rtl'] .cbar-seg { transform-origin: right center; }
+.cbar-seg:first-child { border-start-start-radius: 8px; border-end-start-radius: 8px; }
+.cbar-seg:last-child { border-start-end-radius: 8px; border-end-end-radius: 8px; }
+.cbar-seg:hover { filter: brightness(1.12); }
+.cbar-seg.on { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--ink); position: relative; z-index: 1; }
+.cbar-seg:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.cbar-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.cbar-legend button { display: inline-flex; align-items: center; gap: 7px; padding: 5px 10px; border-radius: 99px; border: 1px solid transparent; background: none; color: var(--ink); font: inherit; font-size: 14px; cursor: pointer; }
+.cbar-legend button:hover { background: var(--surface-2); }
+.cbar-legend button.on { border-color: var(--line); background: var(--surface-2); font-weight: 600; }
+.cbar-key { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+.cbar-silent { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 10px 12px; border-radius: 12px; border: 1px dashed var(--line); background: rgba(255,255,255,0.02); }
+.cbar-silent-k { font-size: 14px; font-weight: 700; color: var(--ink-2); }
+.cbar-ghost { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 99px; border: 1.5px dashed; font-size: 13.5px; color: var(--ink-2); }
+.cbar-all { margin: 0; }
+.echo { padding: 4px 0; padding-inline-start: 12px; border-inline-start: 3px solid; display: flex; flex-direction: column; gap: 4px; }
+.echo p { margin: 0; line-height: 1.6; }
+.cov-h { margin: 6px 0 0; font-size: 16px; font-weight: 700; }
+.frames { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.frames li { padding-inline-start: 10px; border-inline-start: 3px solid; line-height: 1.6; font-size: 15px; color: var(--ink-2); }
+.frames b { color: var(--ink); }
+.av1 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+.av1-box { margin: 0; padding: 11px 14px; border-radius: 12px; line-height: 1.6; font-size: 15px; }
+.av1-box.agree { background: rgba(111, 168, 214, 0.12); border: 1px solid rgba(111, 168, 214, 0.28); }
+.av1-box.one { background: rgba(224, 178, 90, 0.11); border: 1px solid rgba(224, 178, 90, 0.28); }
+.cov-chart.compact .cbar { height: 30px; }
+.fc .cov-chart .cbar-legend button { font-size: 14.5px; color: #fff; }
+.fc .cov-chart .echo p { font-size: 15px; }
+@keyframes cbar-grow { from { scale: 0 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  .cbar-seg { animation: cbar-grow 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+  .swipe .fc-slot:not(.in) .cbar-seg { animation: none; scale: 0 1; }
+  .swipe .fc-slot.in .cbar-seg { animation: cbar-grow 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+}
