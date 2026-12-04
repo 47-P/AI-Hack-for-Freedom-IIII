@@ -11,6 +11,7 @@ const LOGOS = new Set([
   'al-ain-news', 'al-alam', 'al-arabiya', 'al-araby-tv-al-araby-al-jadeed', 'al-jazeera-arabic', 'al-masirah',
   'al-mayadeen', 'asharq-al-awsat', 'bbc-news-arabic', 'daraj-media', 'dw-arabic', 'erem-news', 'france-24-arabic',
   'i24news-arabic', 'independent-arabia', 'mada-masr', 'qatar-news-agency', 'raseef22', 'sky-news-arabia',
+  'alhurra', 'cnn-arabic', 'al-monitor',
 ])
 
 /** The outlet's logo on a small white tile; decorative, so the outlet's name must sit beside it. */
