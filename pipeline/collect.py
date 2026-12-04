@@ -291,9 +291,22 @@ def search_news(query: str, domains: list[str], days: int = 3) -> list[dict] | N
     return out
 
 
+def no_fetch_host(url: str) -> bool:
+    """True for a site whose pages we must not load (an outlet marked no_fetch in config.OUTLETS,
+    because its robots.txt opts out of crawlers or AI agents). Its headlines still come from Google News."""
+    host = re.sub(r"^https?://(www\.)?", "", url).split("/")[0].lower()
+    for o in config.OUTLETS:
+        if o.get("no_fetch"):
+            for feed in o.get("feeds", []):
+                m = re.search(r"site%3A([^%&+ ]+)", feed)
+                if m and host == m.group(1).lower().removeprefix("www."):
+                    return True
+    return False
+
+
 def fetch_body(url: str) -> tuple[str, str]:
     """(main text, lead image) of an article page; '' for either that can't be found."""
-    if "news.google.com" in url:
+    if "news.google.com" in url or no_fetch_host(url):
         return "", ""
     try:
         import trafilatura

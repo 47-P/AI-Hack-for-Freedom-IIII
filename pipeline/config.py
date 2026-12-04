@@ -58,7 +58,9 @@ OUTLETS = [  # grouped as in the "Newest List" sheet
     # Alhurra's feed gives 10 items a page (about a day), and puts the subheading in the title.
     {"id": "alhurra", "camp": "united-states", "split_title": True,
      "feeds": ["https://alhurra.com/feed", "https://alhurra.com/feed?paged=2"]},
-    {"id": "cnn-arabic", "camp": "united-states", "feeds": ["https://arabic.cnn.com/api/v1/rss/rss.xml"]},
+    # CNN Arabic's robots.txt disallows /api/ (where its RSS lives) for every crawler and opts out of AI agents by name,
+    # so we take only headlines and links from Google News and never load arabic.cnn.com pages (no_fetch).
+    {"id": "cnn-arabic", "camp": "united-states", "no_fetch": True, "feeds": [google_news("arabic.cnn.com")]},
     # Al-Monitor's /ar/rss serves its English items, so its Arabic pages come from Google News.
     {"id": "al-monitor", "camp": "united-states", "feeds": [google_news("al-monitor.com/ar")]},
     # Independent
