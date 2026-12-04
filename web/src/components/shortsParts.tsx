@@ -129,7 +129,8 @@ function HeroVideo({ b, s }: { b: Briefing; s: StoryDetail }) {
   return (
     <article className="fc fc-video">
       {poster && <div className="fc-video-bg" style={{ backgroundImage: `url("${poster}")` }} aria-hidden="true" />}
-      <video ref={ref} className="fc-video-el" playsInline muted loop preload="metadata" poster={poster} lang={v.lang} onClick={toggle}>
+      {/* Keyed by its file: a <source> change alone doesn't reload a <video>, so switching language would keep the old film. */}
+      <video key={v.src} ref={ref} className="fc-video-el" playsInline muted loop preload="metadata" poster={poster} lang={v.lang} onClick={toggle}>
         <source src={asset(v.src)} type="video/mp4" />
         {v.captions && <track kind="captions" src={asset(v.captions)} srcLang={v.lang} label={v.lang === 'ar' ? 'العربية' : 'English'} />}
       </video>
