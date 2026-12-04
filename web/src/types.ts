@@ -140,9 +140,11 @@ export interface Briefing {
   videos: Partial<Record<Lang2, string>>
   poster?: string
   captions?: Partial<Record<Lang2, string>>
+  /** Length of the Arabic cut; duration_by_lang gives each language's own length when they differ. */
   duration_s?: number
+  duration_by_lang?: Partial<Record<Lang2, number>>
   /** Vertical (9:16) cut for Shorts, under videos/<story_id>/shorts/. */
-  shorts?: { videos: Partial<Record<Lang2, string>>; captions?: Partial<Record<Lang2, string>>; poster?: string; duration_s?: number }
+  shorts?: { videos: Partial<Record<Lang2, string>>; captions?: Partial<Record<Lang2, string>>; poster?: string; duration_s?: number; duration_by_lang?: Partial<Record<Lang2, number>> }
 }
 
 export interface BriefingsFile {

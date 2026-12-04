@@ -105,7 +105,7 @@ export function BriefingPlayer({ b, story }: { b: Briefing; story: StorySummary 
         <h2 id="bp-h" className="bp-title"><span className="bp-icon"><PlayIcon size={14} /></span>{t('watchBriefing')}</h2>
         <span className="small muted">
           {t('briefingAsOf', { d: asOf(b.as_of) })}
-          {b.duration_s ? <> · <span className="num">{fmtDur(b.duration_s)}</span></> : null}
+          {durOf(b, v.lang) ? <> · <span className="num">{fmtDur(durOf(b, v.lang)!)}</span></> : null}
           {v.fallback && <span className="bp-note">{t(v.lang === 'en' ? 'englishOnly' : 'arabicOnly')}</span>}
         </span>
       </div>
@@ -139,13 +139,16 @@ export function BriefingPlayer({ b, story }: { b: Briefing; story: StorySummary 
           <button type="button" className="bp-cover" onClick={start} aria-label={t('playBriefing', { h: pick(story as unknown as Rec, 'headline') })}>
             {!b.poster && <StoryArt story={{ ...story, image: null }} className="bp-art" watermark={false} />}
             <span className="vb-play big"><PlayIcon size={34} /></span>
-            {b.duration_s ? <span className="vb-dur">{fmtDur(b.duration_s)}</span> : null}
+            {durOf(b, v.lang) ? <span className="vb-dur">{fmtDur(durOf(b, v.lang)!)}</span> : null}
           </button>
         )}
       </div>
     </section>
   )
 }
+
+/** The length of the cut being played: its language's own length when given, else duration_s. */
+const durOf = (b: { duration_s?: number; duration_by_lang?: Partial<Record<Lang2, number>> }, lang: Lang2) => b.duration_by_lang?.[lang] ?? b.duration_s
 
 const fmtDur = (secs: number) => {
   const s = Math.round(secs)
@@ -170,7 +173,8 @@ export function BriefingRail({ stories }: { stories: StorySummary[] }) {
       <div className="vb-rail">
         {items.map(({ b, s, v }) => {
           const headline = pick(s as unknown as Rec, 'headline')
-          const dur = b.duration_s ? fmtDur(b.duration_s) : ''
+          const d = durOf(b, v.lang)
+          const dur = d ? fmtDur(d) : ''
           return (
             <article key={b.story_id} className="vb-card">
               <div className="vb-poster">

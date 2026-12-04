@@ -1335,8 +1335,12 @@ html[lang='ar'] .wd-concept { text-transform: none; letter-spacing: 0; font-size
 @media (prefers-reduced-motion: reduce) { .wg-why { animation: none; } .wg-chev { transition: none; } }
 
 /* ---------- Story top: the video next to "who covered it" ---------- */
-.story-top { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 14px; align-items: start; }
-.story-top-media { min-width: 0; }
+.story-top { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); grid-template-rows: auto 1fr; grid-template-areas: "media who" "tells who"; gap: 14px; align-items: start; }
+.story-top-media { min-width: 0; grid-area: media; }
+.story-top > .who-card { grid-area: who; align-self: stretch; }
+.story-top > .who-card .wmap { flex: 1; }
+.story-top > .who-card .fb-stage { flex: 1; justify-content: center; }
+.story-top > .story-top-tells { grid-area: tells; min-width: 0; align-self: stretch; }
 .story-top-media .bp, .story-top-media .story-banner { margin: 0; }
 .who-card { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0; scroll-margin-top: 120px; }
 .who-title { display: flex; align-items: center; gap: 10px; flex: none; }
@@ -1344,7 +1348,7 @@ html[lang='ar'] .wd-concept { text-transform: none; letter-spacing: 0; font-size
 .who-card .fb-stage { padding: 10px; }
 .who-card .wmap-hint { margin-top: 6px; }
 .who-card .cbar-silent { padding: 8px 10px; }
-@media (max-width: 899px) { .story-top { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 899px) { .story-top { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-template-areas: "media" "who" "tells"; } }
 
 /* Hover card over a flag: its outlets */
 .fb-tip { position: absolute; z-index: 6; width: 220px; transform: translate(-50%, -100%); padding: 10px 12px; border-radius: 12px; background: rgba(20, 22, 26, 0.97); border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 12px 32px rgba(0,0,0,0.5); pointer-events: none; animation: wmap-card 0.14s ease both; text-align: start; }

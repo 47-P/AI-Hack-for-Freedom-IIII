@@ -158,16 +158,14 @@ function StoryView({ s }: { s: StoryDetail }) {
             </div>
           )}
         </section>
-      </div>
-
-      <div className="wgrid">
-
         {tellsCount > 0 && (
-          <Widget id="tells" count={tellsCount} title={t('howEachTells')} icon={<WIcon d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />}>
+          <Widget id="tells" className="story-top-tells" defaultOpen count={tellsCount} title={t('howEachTells')} icon={<WIcon d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />}>
             <HowEachTells s={s} />
           </Widget>
         )}
+      </div>
 
+      <div className="wgrid">
         {s.agreed_facts.length > 0 && (
           <Widget id="agree" count={s.agreed_facts.length} tone="agree" title={t('agreed')} icon={<WIcon d="M5 12.5l4.5 4.5L19 7.5" />} info={t('agreedSub')}>
             <ul className="facts">
