@@ -2,7 +2,7 @@ import { loadStories, loadStory, useLoad } from '../data'
 import { useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
 import { href } from '../router'
-import { campColor } from '../camps'
+import { OutletLogo } from '../components/outletLogo'
 import { CampDot, Section, Status } from '../components/ui'
 import type { Outlet, StoryDetail } from '../types'
 
@@ -30,7 +30,7 @@ export function Outlets() {
           <div className="outlet-grid">
             {byCamp.get(c)!.map((o) => (
               <a key={o.id} href={href.outlet(o.id)} className="card outlet-tile">
-                <span className="strong">{names.outlet(o.id)}</span>
+                <span className="row gap10 center"><OutletLogo id={o.id} size={28} /><span className="strong">{names.outlet(o.id)}</span></span>
                 <span className="small muted">{names.control(o.control)}</span>
                 {o.articles_collected != null && <span className="small muted">{tn('articles', o.articles_collected)}</span>}
               </a>
@@ -57,8 +57,6 @@ export function OutletPage({ id }: { id: string }) {
     return details.filter((d): d is StoryDetail => !!d && d.articles.some((a) => a.outlet_id === o.id)).slice(0, 10)
   }, `outlet-stories:${id}`)
   if (!o) return <Status kind="notfound" />
-  const color = campColor(o.camp)
-  const initial = (lang === 'ar' ? o.name_ar : o.name_en).replace(/^(ال|Al[- ])/i, '').trim().charAt(0)
   const host = o.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')
   const recent = stories.status === 'ready' ? stories.data : []
   // In Arabic mode use the Arabic version of a research field when the data has one.
@@ -78,7 +76,7 @@ export function OutletPage({ id }: { id: string }) {
   return (
     <div className="stack gap24">
       <section className="row wrap gap20 center">
-        <div className="avatar" style={{ background: color }} aria-hidden="true">{initial}</div>
+        <OutletLogo id={o.id} size={64} className="ologo-lg" />
         <div className="stack gap6 grow">
           <h1 className="h1">{names.outlet(o.id)}</h1>
           {lang === 'ar' ? <span className="small muted" lang="en" dir="ltr">{o.name_en}</span> : <span className="small muted" lang="ar" dir="rtl">{o.name_ar}</span>}

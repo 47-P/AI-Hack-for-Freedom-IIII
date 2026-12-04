@@ -1,5 +1,4 @@
 import { useState, type ReactNode } from 'react'
-import { campColor } from '../camps'
 import { loadStories, loadStory, useLoad } from '../data'
 import { timeAgo, useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
@@ -11,6 +10,7 @@ import { BlindIcon, CampDot, CoverageBar, Empty, Status, StoryCard, coverageEntr
 import { StoryArt } from '../components/art'
 import { BriefingBadge, useBriefings } from '../components/briefing'
 import { CampVolume, CoverageMatrix, EmotionScatter } from '../components/charts'
+import { OutletLogo } from '../components/outletLogo'
 import { FollowButton } from './Explore'
 
 type Rec = Record<string, unknown>
@@ -152,16 +152,6 @@ function FrontPage({ stories, pinned, hours }: { stories: StorySummary[]; pinned
   )
 }
 
-/** A small square with the outlet's first letter, in its camp's colour: who is speaking, at a glance. */
-function OutletMark({ outlet, camp }: { outlet: string; camp: string }) {
-  const names = useNames()
-  return (
-    <span className="ol-mark" style={{ background: campColor(camp) }} aria-hidden="true">
-      {names.outlet(outlet).trim().charAt(0)}
-    </span>
-  )
-}
-
 /**
  * One story: its photo and headline on one side, and headlines from outlets in other camps on the other,
  * then a button into the full coverage. The headlines load with the story's details.
@@ -219,7 +209,7 @@ function Cluster({ s }: { s: StorySummary }) {
               return (
                 <li key={a.url} className="gn-other">
                   <p className="gn-src">
-                    <OutletMark outlet={a.outlet_id} camp={camp} />
+                    <OutletLogo id={a.outlet_id} />
                     <b>{names.outlet(a.outlet_id)}</b>
                     <span className="gn-camp">· {names.camp(camp)}</span>
                   </p>

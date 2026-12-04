@@ -4,6 +4,7 @@ import { useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
 import { href } from '../router'
 import type { Article, DisputedClaim, StoryDetail } from '../types'
+import { OutletLogo } from './outletLogo'
 import { CampDot, EmotionChip, Loaded, coverageEntries } from './ui'
 
 type Rec = Record<string, unknown>
@@ -353,7 +354,7 @@ export function EmotionByCamp({ s }: { s: StoryDetail }) {
                 {arts.map((a, i) => (
                   <div key={`${a.url}-${i}`} className="emo-art">
                     <div className="row wrap gap8 center small">
-                      <a href={href.outlet(a.outlet_id)} className="strong">{names.outlet(a.outlet_id)}</a>
+                      <a href={href.outlet(a.outlet_id)} className="strong row gap6 center"><OutletLogo id={a.outlet_id} size={18} />{names.outlet(a.outlet_id)}</a>
                       <span className="push row gap6 center"><EmotionChip value={a.emotion} /><span className="num">{Math.round(a.emotion)}</span></span>
                     </div>
                     <p className="emo-title" {...(lang === 'en' && a.title_en ? { lang: 'en' } : { lang: 'ar', dir: 'rtl' })}>

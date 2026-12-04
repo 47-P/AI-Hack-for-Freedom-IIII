@@ -9,6 +9,7 @@ import { BriefingPlayer, useBriefings } from '../components/briefing'
 import { ReportTimeline } from '../components/charts'
 import { ClaimCard, EmotionByCamp, Highlighted } from '../components/storyParts'
 import { CoverageChart } from '../components/coverageChart'
+import { OutletLogo } from '../components/outletLogo'
 import { prefs } from '../store'
 import type { Article, StoryDetail } from '../types'
 import {
@@ -266,7 +267,7 @@ function ArticleRow({ a }: { a: Article }) {
     <article className="inner stack gap8 article-row">
       {a.image && <ArticlePhoto src={a.image} url={a.url} outlet={a.outlet_id} />}
       <div className="row wrap gap8 center small muted">
-        <a href={href.outlet(a.outlet_id)} className="strong">{names.outlet(a.outlet_id)}</a>
+        <a href={href.outlet(a.outlet_id)} className="strong row gap6 center"><OutletLogo id={a.outlet_id} size={20} />{names.outlet(a.outlet_id)}</a>
         {o && <span className="pill">{names.control(o.control)}</span>}
         {a.published_at && <span>{timeAgo(a.published_at, lang)}</span>}
         {a.via === 'google_news' && <span title={t('viaGoogleTitle')}>{t('viaGoogle')}</span>}

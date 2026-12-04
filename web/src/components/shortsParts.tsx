@@ -8,6 +8,7 @@ import type { Article, Briefing, Lang2, StoryDetail } from '../types'
 import { PhotoCredit, coverageGradient } from './art'
 import { Highlighted } from './storyParts'
 import { CoverageChart } from './coverageChart'
+import { OutletLogo } from './outletLogo'
 import { CampChip, CampDot, coverageEntries, storyTags } from './ui'
 import { VisualStrips, WhatTheyShow, hasVisuals } from './shortsVisuals'
 
@@ -202,7 +203,7 @@ function FoundList({ found, max }: { found: ReturnType<typeof blindOf>['found'];
       <p className="small muted">{t('foundLater')}:</p>
       {found.slice(0, max).map((f, i) => (
         <a key={i} className="fc-found" href={f.url} target="_blank" rel="noopener noreferrer" lang="ar" dir="rtl">
-          <CampDot id={f.camp} /> <b lang={lang}>{names.outlet(f.outlet_id)}</b> {f.title}
+          <CampDot id={f.camp} /> <OutletLogo id={f.outlet_id} size={16} /> <b lang={lang}>{names.outlet(f.outlet_id)}</b> {f.title}
         </a>
       ))}
     </div>
@@ -474,7 +475,7 @@ function ArticleRow({ a }: { a: Article }) {
         <span className="sd-art-ph" aria-hidden="true" />
       )}
       <span className="stack gap4">
-        <span className="small muted">{names.outlet(a.outlet_id)}</span>
+        <span className="small muted row gap6 center"><OutletLogo id={a.outlet_id} size={16} />{names.outlet(a.outlet_id)}</span>
         <Headline a={a} className="sd-art-h" />
       </span>
     </a>
@@ -539,7 +540,7 @@ function WordsDetail({ s }: { s: StoryDetail }) {
           <p className="sd-group-h"><CampDot id={g.camp} /> {names.camp(g.camp)}</p>
           {g.arts.map((a) => (
             <a key={a.url} className="sd-line" href={articleLink(a)} target="_blank" rel="noopener noreferrer">
-              <span className="small muted">{names.outlet(a.outlet_id)}</span>
+              <span className="small muted row gap6 center"><OutletLogo id={a.outlet_id} size={16} />{names.outlet(a.outlet_id)}</span>
               <Headline a={a} className="duo-h" />
             </a>
           ))}
