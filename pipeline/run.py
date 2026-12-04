@@ -38,6 +38,8 @@ def load_outlets() -> dict:
     master = json.loads(config.MASTER_JSON.read_text(encoding="utf-8"))["outlets"]
     arabic = json.loads((config.ROOT / "data" / "outlets_ar.json").read_text(encoding="utf-8"))
     by_id = {o["id"]: o for o in master}
+    countries_file = config.ROOT / "data" / "outlet_countries.json"
+    countries = json.loads(countries_file.read_text(encoding="utf-8")) if countries_file.exists() else {}
     out = {}
     for cfg in config.OUTLETS:
         m = by_id[cfg["id"]]
@@ -53,6 +55,8 @@ def load_outlets() -> dict:
             "status": m["status"], "notes": m["notes"], "sources": m["sources"],
             "source_links": m["source_links"],
             "label_note": ar.get("label_note_en", m.get("label_check", "")),
+            "map_country": countries.get(cfg["id"], {}).get("country", ""),
+            "map_country_basis": countries.get(cfg["id"], {}).get("basis", ""),
         }
     return out
 
@@ -444,6 +448,7 @@ def write_outputs(stories, outlets, report, all_camps):
             "notes": o["notes"], "notes_ar": o["notes_ar"],
             "sources": o["sources"], "source_links": o["source_links"],
             "label_note": o["label_note"], "label_note_ar": o["label_note_ar"],
+            "map_country": o["map_country"], "map_country_basis": o["map_country_basis"],
             "articles_collected": report.get(o["id"], {}).get("articles", 0),
         } for o in outlets.values()],
     }
