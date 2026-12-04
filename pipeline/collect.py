@@ -3,7 +3,10 @@ import calendar
 import concurrent.futures as cf
 import hashlib
 import html
+import json
+import os
 import re
+import threading
 import time
 from datetime import datetime, timezone
 from urllib.parse import urljoin
@@ -175,6 +178,109 @@ def collect() -> tuple[list[dict], dict]:
     return articles, report
 
 
+GNEWS_CACHE = config.CACHE_DIR / "gnews.json"
+_gnews: dict | None = None
+_gnews_lock = threading.Lock()
+_google_lock = threading.Lock()   # Google rate-limits bursts: one request at a time, spaced out
+GARTURL_RE = re.compile(r'garturlres\\",\\"(https?://[^"\\]+)')
+
+
+_google_paused_until = 0.0
+
+
+class GoogleBusy(Exception):
+    """Google asked us to slow down (HTTP 429); its calls are skipped for a while."""
+
+
+def _google(method: str, url: str, **kw):
+    """One request to Google at a time, a second apart. After a 429 every Google call is
+    skipped for ten minutes instead of hammering it; what was missed is retried next run."""
+    global _google_paused_until
+    with _google_lock:
+        if time.time() < _google_paused_until:
+            raise GoogleBusy()
+        try:
+            r = httpx.request(method, url, timeout=20, follow_redirects=True, **kw)
+        finally:
+            time.sleep(1.0)
+        if r.status_code == 429:
+            _google_paused_until = time.time() + 600
+            raise GoogleBusy()
+        return r
+
+
+def _google_get(url: str):
+    return _google("GET", url, headers=HEADERS)
+
+
+def resolve_google(url: str) -> str:
+    """The publisher's own URL behind a Google News RSS link, or '' if Google will not say.
+    Results are cached in data/cache/gnews.json, so each link is resolved once."""
+    global _gnews
+    m = re.search(r"/articles/([^?/]+)", url)
+    if "news.google.com" not in url or not m:
+        return ""
+    gid = m.group(1)
+    with _gnews_lock:
+        if _gnews is None:
+            try:
+                _gnews = json.loads(GNEWS_CACHE.read_text(encoding="utf-8")) if GNEWS_CACHE.exists() else {}
+            except (OSError, ValueError):
+                _gnews = {}  # a damaged cache only costs a fresh lookup
+        if gid in _gnews:
+            return _gnews[gid]
+    real = ""
+    try:
+        page = _google_get(f"https://news.google.com/rss/articles/{gid}")
+        sg = re.search(r'data-n-a-sg="([^"]+)"', page.text)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', page.text)
+        if page.status_code == 200 and sg and ts:
+            inner = ["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None,
+                                     None, None, 0, 1], "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0],
+                     gid, int(ts.group(1)), sg.group(1)]
+            req = [[["Fbv4je", json.dumps(inner), None, "generic"]]]
+            r = _google("POST", "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+                        headers={**HEADERS, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"},
+                        data={"f.req": json.dumps(req)})
+            if r.status_code == 200 and (hit := GARTURL_RE.search(r.text)):
+                real = hit.group(1)
+    except Exception:
+        real = ""
+    # Failures are not cached: Google may only have been rate-limiting, so the next run tries again.
+    if real:
+        with _gnews_lock:
+            _gnews[gid] = real
+            GNEWS_CACHE.parent.mkdir(parents=True, exist_ok=True)
+            tmp = GNEWS_CACHE.with_suffix(".tmp")
+            tmp.write_text(json.dumps(_gnews), encoding="utf-8")
+            os.replace(tmp, GNEWS_CACHE)  # never leave a half-written file behind
+    return real
+
+
+def search_news(query: str, domains: list[str], days: int = 3) -> list[dict] | None:
+    """Google News search limited to some sites: [{title, url, publisher, published_at}].
+    None when the search could not be made (Google busy, network error), so callers never
+    mistake a failed search for one that found nothing."""
+    from urllib.parse import quote, urlparse
+    sites = " OR ".join(f"site:{d}" for d in domains)
+    q = quote(f"({sites}) {query} when:{days}d")
+    try:
+        r = _google_get(f"https://news.google.com/rss/search?q={q}&hl=ar&gl=EG&ceid=EG:ar")
+        if r.status_code != 200:
+            return None
+    except Exception:
+        return None
+    out = []
+    for e in feedparser.parse(r.content).entries:
+        title = re.sub(r"\s+[-–|]\s+[^-–|]{2,60}$", "", clean_text(e.get("title", "")))
+        src = (e.get("source") or {}).get("href", "")
+        published = entry_time(e)
+        out.append({"title": title, "url": e.get("link", ""),
+                    "publisher": urlparse(src).netloc.lower().removeprefix("www."),
+                    "published_at": published.isoformat().replace("+00:00", "Z") if published else ""})
+    return out
+
+
 def fetch_body(url: str) -> tuple[str, str]:
     """(main text, lead image) of an article page; '' for either that can't be found."""
     if "news.google.com" in url:
@@ -194,10 +300,21 @@ def fetch_body(url: str) -> tuple[str, str]:
 
 
 def fetch_bodies(articles: list[dict]) -> None:
-    """Fill article['body'] and article['image'] in place for direct-RSS articles."""
-    todo = [a for a in articles if a["via"] == "rss" and "body" not in a]
+    """Fill article['body'] and article['image'] in place.
+    Google News links are first resolved to the publisher's page (one at a time; Google
+    rate-limits) so those articles get their text too. Their publisher link and photo go in
+    new fields (publisher_url, photo) for the Shorts feature; url and image stay as they were."""
+    for a in articles:
+        if a["via"] == "google_news" and "body" not in a and not a.get("publisher_url"):
+            if real := resolve_google(a["url"]):
+                a["publisher_url"] = real
+    todo = [a for a in articles if "body" not in a and "news.google.com" not in (a.get("publisher_url") or a["url"])]
     with cf.ThreadPoolExecutor(max_workers=12) as ex:
-        for a, (body, image) in zip(todo, ex.map(lambda a: fetch_body(a["url"]), todo)):
+        for a, (body, image) in zip(todo, ex.map(lambda a: fetch_body(a.get("publisher_url") or a["url"]), todo)):
             a["body"] = body
-            # The page's og:image is full size; feed images are often small thumbnails.
-            a["image"] = image or a.get("image", "")
+            if a.get("publisher_url"):
+                if image and not a.get("image"):
+                    a["photo"] = image
+            else:
+                # The page's og:image is full size; feed images are often small thumbnails.
+                a["image"] = image or a.get("image", "")

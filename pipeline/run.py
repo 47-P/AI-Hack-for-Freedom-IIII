@@ -60,8 +60,9 @@ def load_outlets() -> dict:
 def install_offline_mode():
     """Instead of calling Claude, save each uncached request with the path its answer
     must be written to. Answer them (by hand or another Claude) and rerun."""
-    def ask(system, prompt, shape, effort):
-        raise Pending(system, prompt, shape)
+    def ask(system, prompt, shape, effort, images=None):
+        # Images are listed by label and URL; whoever answers looks at them there.
+        raise Pending(system, prompt, shape, [{"label": l, "url": u} for l, _, u in images or []])
 
     original_cached = analyze._cached
 
@@ -69,11 +70,14 @@ def install_offline_mode():
         try:
             return original_cached(dirpath, key, shape, make)
         except Pending as p:
-            system, prompt, _ = p.args
+            system, prompt, _, images = p.args
             REQUESTS_DIR.mkdir(parents=True, exist_ok=True)
-            (REQUESTS_DIR / f"{shape.__name__}-{key}.json").write_text(json.dumps({
-                "output_path": str(dirpath / f"{key}.json"), "system": system, "prompt": prompt,
-                "schema": shape.model_json_schema()}, ensure_ascii=False, indent=2), encoding="utf-8")
+            req = {"output_path": str(dirpath / f"{key}.json"), "system": system, "prompt": prompt,
+                   "schema": shape.model_json_schema()}
+            if images:
+                req["images"] = images
+            (REQUESTS_DIR / f"{shape.__name__}-{key}.json").write_text(
+                json.dumps(req, ensure_ascii=False, indent=2), encoding="utf-8")
             raise
 
     analyze._ask = ask
@@ -108,23 +112,36 @@ def _join(items, lang):
     return items[0] if len(items) == 1 else "، ".join(items[:-1]) + " و" + items[-1]
 
 
-def blindspot(coverage: dict, all_camps: list[str], camp_sizes: dict | None = None):
+def blindspot(coverage: dict, all_camps: list[str], camp_sizes: dict | None = None, checked: bool = False):
+    """A one-sided or ignored story, or None. checked: the other camps' outlets were searched
+    for the story (verify_blindspot) and nothing was found, so the note can say so. The
+    unchecked notes are the ones the main app has always shown."""
     covering = [c for c in all_camps if coverage.get(c)]
     total = sum(coverage.values())
     ph = config.CAMP_OUTLETS_PHRASE
     if total >= 3 and len(covering) <= 2:
+        names_en, names_ar = _join([ph[c][0] for c in covering], 'en'), _join([ph[c][1] for c in covering], 'ar')
+        if checked:
+            return {"kind": "only", "camps": covering,
+                    "note_en": f"Covered almost only by {names_en}. Our search of the other outlets we track found no report.",
+                    "note_ar": f"غطّتها بشكل شبه حصري {names_ar}. ولم يعثر بحثنا في بقية الوسائل التي نتابعها على أي تقرير عنها."}
         return {"kind": "only", "camps": covering,
-                "note_en": f"Covered almost only by {_join([ph[c][0] for c in covering], 'en')}.",
-                "note_ar": f"غطّتها بشكل شبه حصري {_join([ph[c][1] for c in covering], 'ar')}."}
+                "note_en": f"Covered almost only by {names_en}.",
+                "note_ar": f"غطّتها بشكل شبه حصري {names_ar}."}
     # A camp with a single outlet in the app often misses stories for feed reasons,
     # so only camps with two or more outlets count as having ignored a story.
     sizes = camp_sizes or {}
     missing = [c for c in config.BACKER_CAMPS
                if c in all_camps and not coverage.get(c) and sizes.get(c, 0) >= 2]
     if len(covering) >= 5 and 1 <= len(missing) <= 3:
+        names_en, names_ar = _join([ph[c][0] for c in missing], 'en'), _join([ph[c][1] for c in missing], 'ar')
+        if checked:
+            return {"kind": "ignored", "camps": missing,
+                    "note_en": f"Widely covered, but our search of {names_en} we track found no report.",
+                    "note_ar": f"حظيت بتغطية واسعة، لكن بحثنا في {names_ar} التي نتابعها لم يعثر على أي تقرير عنها."}
         return {"kind": "ignored", "camps": missing,
-                "note_en": f"Widely covered, but not by {_join([ph[c][0] for c in missing], 'en')}.",
-                "note_ar": f"حظيت بتغطية واسعة، لكن غابت عنها {_join([ph[c][1] for c in missing], 'ar')}."}
+                "note_en": f"Widely covered, but not by {names_en}.",
+                "note_ar": f"حظيت بتغطية واسعة، لكن غابت عنها {names_ar}."}
     return None
 
 
@@ -179,6 +196,8 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
             "outlet_id": a["outlet_id"], "url": a["url"], "title": a["title"],
             "title_en": x.title_en if x else "",
             "image": a.get("image", ""),
+            **({"publisher_url": a["publisher_url"]} if a.get("publisher_url") else {}),
+            **({"photo": a["photo"]} if a.get("photo") else {}),
             "published_at": a["published_at"], "via": a["via"],
             "emotion": emotion if emotion is not None else 0,
             "emotion_label": x.emotion_label if x else "calm",
@@ -234,6 +253,164 @@ def build_story(sel, res: analyze.StoryAnalysis, outlets, all_camps) -> dict:
         "conflict_flags": flags,
     }
 
+DATE_IN_URL = re.compile(r"/(20[0-3]\d)/(0[1-9]|1[0-2])/(?:(0[1-9]|[12]\d|3[01])/)?")
+
+
+def older_photo(image_url: str, story_first_seen: str) -> dict | None:
+    """A photo whose URL carries an upload date (/YYYY/MM/ or /YYYY/MM/DD/) at least two
+    months before the story: likely a file photo."""
+    m = DATE_IN_URL.search(image_url or "")
+    if not m:
+        return None
+    y, mo = int(m.group(1)), int(m.group(2))
+    sy, smo = int(story_first_seen[:4]), int(story_first_seen[5:7])
+    gap = (sy * 12 + smo) - (y * 12 + mo)
+    return {"month": f"{y:04d}-{mo:02d}"} if 2 <= gap <= 12 * 20 else None
+
+
+def search_domains(outlet: dict) -> list[str]:
+    """Every site an outlet publishes on: its website and the sites its Google News feeds search."""
+    out = [re.sub(r"^https?://(www\.)?", "", outlet["website"]).split("/")[0].lower()]
+    cfg = next((o for o in config.OUTLETS if o["id"] == outlet["id"]), {})
+    for feed in cfg.get("feeds", []):
+        if m := re.search(r"site%3A([^%&+ ]+)", feed):
+            out.append(m.group(1).lower().removeprefix("www."))
+    return [d for d in dict.fromkeys(out) if d]
+
+
+def fill_google_articles(story: dict) -> None:
+    """For Shorts: the publisher's own link behind Google News items (publisher_url), and a
+    photo (photo) for articles that have none. The main app's url and image are untouched."""
+    for a in story["articles"]:
+        if "news.google.com" in a["url"] and not a.get("publisher_url"):
+            if real := collect.resolve_google(a["url"]):
+                a["publisher_url"] = real
+        link = a.get("publisher_url") or a["url"]
+        if not a.get("image") and not a.get("photo") and "news.google.com" not in link and a.get("photo_tries", 0) < 3:
+            a["photo"] = collect.fetch_body(link)[1]
+            a["photo_tries"] = a.get("photo_tries", 0) + 1  # a page that blocks us is not asked forever
+
+
+def verify_blindspot(story: dict, extras, outlets: dict, all_camps: list[str]) -> None:
+    """For Shorts: search the outlets of each camp missing from the story for their own report
+    of it, and record what was found in story['blindspot_check']. Only a search that fully ran
+    counts as checked; otherwise nothing is recorded and the next run tries again. The main
+    app's blindspot and missing_camps are not changed."""
+    missing = [c for c in all_camps if not story["coverage"].get(c)]
+    queries = [q for q in extras.search_queries_ar[:2] if q.strip()]
+    if not missing or not queries:
+        return
+    found, ran_all = [], True
+    for camp in missing:  # one search per camp, so a busy camp cannot crowd out another
+        domains = {d: o for o in outlets.values() if o["camp_id"] == camp for d in search_domains(o)}
+        if not domains:
+            continue
+        candidates, seen, per_outlet = [], set(), Counter()
+        for q in queries:
+            got = collect.search_news(q, sorted(domains), days=4)
+            if got is None:
+                ran_all = False
+                continue
+            for c in got:
+                d = next((d for d in domains if c["publisher"] == d or c["publisher"].endswith("." + d)), None)
+                if not d or c["url"] in seen:
+                    continue
+                seen.add(c["url"])
+                if per_outlet[domains[d]["id"]] < 6:
+                    per_outlet[domains[d]["id"]] += 1
+                    candidates.append({**c, "outlet": domains[d]})
+        if not candidates:
+            continue
+        match = analyze.match_candidates(story, [{k: v for k, v in c.items() if k != "outlet"} for c in candidates[:30]])
+        shown = Counter()
+        for n in dict.fromkeys(match.same_story_numbers):
+            if 0 <= n < min(len(candidates), 30) and shown[candidates[n]["outlet"]["id"]] < 2:
+                c = candidates[n]
+                shown[c["outlet"]["id"]] += 1
+                found.append({"camp": camp, "outlet_id": c["outlet"]["id"], "title": c["title"],
+                              "url": collect.resolve_google(c["url"]) or c["url"]})
+    if not ran_all:
+        return
+    found_camps = Counter(f["camp"] for f in found)
+    sizes = Counter(o["camp_id"] for o in outlets.values())
+    story["blindspot_check"] = {
+        "checked": True, "found": found,
+        "blindspot": blindspot(Counter(story["coverage"]) + found_camps, all_camps, sizes, checked=True),
+        "missing_camps": [c for c in missing if c not in found_camps],
+    }
+
+
+def quiz_out(story: dict, extras, outlets: dict) -> dict | None:
+    n = extras.quiz_article_number
+    if not 0 <= n < len(story["articles"]):
+        return None
+    a = story["articles"][n]
+    return {"article_index": n, "outlet_id": a["outlet_id"], "camp": outlets[a["outlet_id"]]["camp_id"],
+            "headline": a["title"], "headline_en": a.get("title_en", ""),
+            "why_en": extras.quiz_why_en, "why_ar": extras.quiz_why_ar}
+
+
+def visuals_out(story: dict, outlets: dict) -> dict | None:
+    got = analyze.story_visuals(story, outlets)
+    if not got:
+        return None
+    res, kept = got
+    by_photo = {}
+    for i, a in enumerate(story["articles"]):
+        by_photo.setdefault(analyze.photo_of(a), i)
+    images = []
+    for r in res.images:
+        if not 0 <= r.number < len(kept) or kept[r.number] not in by_photo:
+            continue
+        i = by_photo[kept[r.number]]
+        a = story["articles"][i]
+        intensity = max(0, min(3, r.intensity))
+        images.append({
+            "article_index": i, "outlet_id": a["outlet_id"], "camp": outlets[a["outlet_id"]]["camp_id"],
+            "url": kept[r.number], "article_url": a.get("publisher_url") or a["url"],
+            "depicts": list(dict.fromkeys(r.depicts)),
+            "description_en": r.description_en, "description_ar": r.description_ar,
+            "emphasis_en": r.emphasis_en, "emphasis_ar": r.emphasis_ar,
+            "intensity": intensity,
+            # Fail closed: anything very intense, or a hurt child, is blurred even if not flagged graphic.
+            "graphic": bool(r.graphic or intensity >= 3 or (r.children_harmed and intensity >= 2)),
+            "children_harmed": r.children_harmed,
+            "older_photo": older_photo(kept[r.number], story["first_seen"]), "matches_story": r.matches_story,
+        })
+    if not images:
+        return None
+    shown = {im["camp"] for im in images}
+    return {"summary_en": res.summary_en, "summary_ar": res.summary_ar,
+            "by_camp": [c.model_dump() for c in res.by_camp if c.camp in shown], "images": images}
+
+
+def enrich(story: dict, outlets: dict, all_camps: list[str]) -> dict:
+    """Add what the Shorts feature needs, in new fields only: publisher links and photos for
+    Google News items, the blindspot check, the guess-the-camp quiz and the photo comparison.
+    Parts already present are kept. A part that cannot be made (offline, an error) is left
+    out, and the story is still shown."""
+    def step(name, fn):
+        try:
+            return fn()
+        except Pending:
+            return None
+        except Exception as e:
+            log(f"  {name} failed for '{story['headline_en']}': {type(e).__name__}: {e}")
+            return None
+
+    step("photo lookup", lambda: fill_google_articles(story))
+    if "quiz" not in story or not story.get("blindspot_check"):
+        extras = step("extras", lambda: analyze.story_extras(story, outlets))
+        if extras:
+            story["quiz"] = quiz_out(story, extras, outlets)
+            if not story.get("blindspot_check"):
+                step("blindspot check", lambda: verify_blindspot(story, extras, outlets, all_camps))
+    if "visuals" not in story:
+        v = step("visuals", lambda: visuals_out(story, outlets))
+        if v is not None:
+            story["visuals"] = v
+    return story
+
 
 SUMMARY_KEYS = ["id", "headline_ar", "headline_en", "summary_ar", "summary_en", "first_seen",
                 "last_updated", "article_count", "outlet_count", "coverage", "missing_camps",
@@ -250,7 +427,7 @@ def pinned_story_ids() -> list[str]:
     return [b["story_id"] for b in json.loads(BRIEFINGS.read_text(encoding="utf-8")).get("briefings", [])]
 
 
-def write_outputs(stories, outlets, report):
+def write_outputs(stories, outlets, report, all_camps):
     now = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     used_camps = {o["camp_id"] for o in outlets.values()}
     out_dir = config.WEB_DATA
@@ -277,7 +454,9 @@ def write_outputs(stories, outlets, report):
     for sid in pinned_story_ids():
         path = out_dir / "stories" / f"{sid}.json"
         if sid not in fresh and path.exists():
-            stories.append(json.loads(path.read_text(encoding="utf-8")))
+            s = json.loads(path.read_text(encoding="utf-8"))
+            s = enrich(s, outlets, all_camps)  # adds only missing Shorts fields; hand-checked text is not touched
+            stories.append(s)
     stories.sort(key=lambda s: (s["outlet_count"], s["last_updated"]), reverse=True)
     index = {"generated_at": now, "window_hours": config.WINDOW_HOURS,
              "stories": [{k: s[k] for k in SUMMARY_KEYS} for s in stories]}
@@ -348,13 +527,16 @@ def main():
                     log(f"  analysis failed for '{sel['group'].headline_en}': {err}")
                 continue
             stories.append(build_story(sel, res, outlets, all_camps))
+    log(f"Adding photo comparisons, quizzes and blindspot checks to {len(stories)} stories")
+    with cf.ThreadPoolExecutor(max_workers=4) as ex:
+        stories = list(ex.map(lambda s: enrich(s, outlets, all_camps), stories))
     if pending:
         log(f"Offline: {pending} analysis requests written to {REQUESTS_DIR}")
     if not stories:
         # Never replace the live site's stories with an empty feed.
         log("No stories were analysed; leaving the existing data files untouched.")
         sys.exit(0 if pending else 1)
-    write_outputs(stories, outlets, report)
+    write_outputs(stories, outlets, report, all_camps)
     log(f"Wrote {len(stories)} stories to {config.WEB_DATA}")
 
 
