@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { BottomNav, Header, Sidebar } from './components/Header'
+import { BottomNav, Header } from './components/Header'
 import { Status } from './components/ui'
 import { loadOutlets, useLoad } from './data'
 import { I18nProvider, useI18n } from './i18n'
@@ -54,7 +54,6 @@ function Shell() {
         {t('skip')}
       </a>
       <div className={welcome ? '' : `shell${shorts ? ' shorts-mode' : ''}`}>
-        {!welcome && outlets.status === 'ready' && <Sidebar route={route} />}
         <div className="content">
           {!welcome && <Header route={route} />}
           <main id="main" tabIndex={-1} className={`main${route.page === 'story' ? ' wide' : ''}${front ? ' front-main' : ''}${welcome ? ' bare' : ''}${shorts ? ' shorts-main' : ''}`}>

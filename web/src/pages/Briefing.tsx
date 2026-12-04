@@ -1,15 +1,15 @@
-import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
 import { campColor } from '../camps'
-import { loadStories, useLoad } from '../data'
+import { loadStories, loadStory, useLoad } from '../data'
 import { timeAgo, useI18n } from '../i18n'
-import { useNames } from '../meta'
+import { useMeta, useNames } from '../meta'
 import { href, type Tab } from '../router'
 import { usePrefs } from '../store'
 import { byCoverage, byLatest, topicLabel, topicsOf } from '../topics'
-import type { StorySummary } from '../types'
+import type { Article, StorySummary } from '../types'
 import { BlindIcon, CampDot, CoverageBar, Empty, Status, StoryCard, coverageEntries, storyTags, useBlindLabel } from '../components/ui'
-import { StoryArt, coverageGradient } from '../components/art'
-import { BriefingBadge, BriefingRail } from '../components/briefing'
+import { StoryArt } from '../components/art'
+import { BriefingBadge, useBriefings } from '../components/briefing'
 import { CampVolume, CoverageMatrix, EmotionScatter } from '../components/charts'
 import { FollowButton } from './Explore'
 
@@ -21,30 +21,17 @@ export function Briefing({ tab }: { tab: Tab }) {
   if (st.status !== 'ready') return <Status kind={st.status} />
   const { stories, generated_at, window_hours } = st.data
   const date = new Intl.DateTimeFormat(lang === 'ar' ? 'ar' : 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date())
-
-  const tabs: { id: Tab; label: string; href: string }[] = [
-    { id: 'latest', label: t('tabLatest'), href: href.latest },
-    { id: 'blindspots', label: t('blindTitle'), href: href.blindspots },
-    { id: 'foryou', label: t('tabForYou'), href: href.foryou },
-  ]
+  const title = tab === 'latest' ? t('yourBriefing') : tab === 'blindspots' ? t('blindTitle') : t('tabForYou')
 
   return (
-    <div className="stack gap24">
-      <header className="stack gap4">
-        <p className="eyebrow">{date}</p>
-        <h1 className="display">{t('briefing')}</h1>
+    <div className="stack gap20">
+      <header className="gn-head">
+        <h1 className="gn-title">{title}</h1>
+        <p className="gn-date">{date}</p>
         <p className="small muted">
           {t('updated')} {timeAgo(generated_at, lang)} · {tn('storiesP', stories.length)} · {tn('lastHours', window_hours)}
         </p>
       </header>
-
-      <nav className="tabs" aria-label={t('briefing')}>
-        {tabs.map((x) => (
-          <a key={x.id} href={x.href} className={tab === x.id ? 'on' : ''} aria-current={tab === x.id ? 'page' : undefined}>
-            {x.label}
-          </a>
-        ))}
-      </nav>
 
       {tab === 'latest' && <FrontPage stories={stories} pinned={st.data.pinned || []} hours={window_hours} />}
       {tab === 'blindspots' && <BlindFeed stories={stories} />}
@@ -53,253 +40,255 @@ export function Briefing({ tab }: { tab: Tab }) {
   )
 }
 
-/* ---------- Front page ---------- */
+/* ---------- Front page: story clusters in cards, with panels at the side ---------- */
+
+const Chevron = () => (
+  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="flip-rtl"><path d="M9 6l6 6-6 6" /></svg>
+)
+
+/** A card with a linked heading, like a newspaper section. */
+function Panel({ title, to, id, className = '', children }: { title: ReactNode; to?: string; id: string; className?: string; children: ReactNode }) {
+  return (
+    <section className={`gn-card ${className}`} aria-labelledby={id}>
+      <h2 className="gn-h" id={id}>
+        {to ? <a href={to}>{title}<Chevron /></a> : title}
+      </h2>
+      {children}
+    </section>
+  )
+}
 
 function FrontPage({ stories, pinned, hours }: { stories: StorySummary[]; pinned: StorySummary[]; hours: number }) {
   const { t, lang } = useI18n()
   const top = [...stories].sort(byCoverage)
-  const lead = top[0]
-  const rows = top.slice(1, 7)
-  const blinds = stories.filter((s) => s.blindspot).sort(byCoverage).slice(0, 3)
-  const topics = topicsOf(stories, lang).filter((x) => x.count >= 2).slice(0, 2)
-  if (!lead) return <Empty>{t('noStories')}</Empty>
+  const blinds = stories.filter((s) => s.blindspot).sort(byCoverage).slice(0, 4)
+  // Topic cards that do not repeat each other: each needs at least two stories no other card shows.
+  const used = new Set<string>()
+  const topics: { key: string; label: string; items: StorySummary[] }[] = []
+  for (const tp of topicsOf(stories, lang)) {
+    if (topics.length === 3) break
+    const items = stories.filter((s) => s.tags.includes(tp.key) && !used.has(s.id)).sort(byLatest).slice(0, 3)
+    if (items.length < 2) continue
+    items.forEach((s) => used.add(s.id))
+    topics.push({ key: tp.key, label: tp.label, items })
+  }
+  const [shown, setShown] = useState(4)
+  if (!top.length) return <Empty>{t('noStories')}</Empty>
   return (
-    <div className="stack gap40 front-page">
-      <section className="hero">
-        <div className="hero-text">
-          <h2 className="hero-h">{t('heroTitle')}</h2>
-          <p className="lead muted">{t('heroSub')}</p>
-        </div>
-      </section>
+    <div className="gn">
+      <p className="gn-tagline">{t('heroSub')}</p>
+      <div className="gn-grid">
+        <Panel title={t('topStories')} to={href.explore} id="top-h" className="gn-main">
+          {top.slice(0, shown).map((s) => <Cluster key={s.id} s={s} />)}
+          {shown < top.length && (
+            <button type="button" className="gn-more gn-more-btn" onClick={() => setShown((n) => n + 4)}>
+              {t('moreTopStories')}
+            </button>
+          )}
+        </Panel>
 
-      <div className="top-row">
-        <LeadStory s={lead} />
-        <Recap stories={top} />
+        <div className="gn-side">
+          {blinds.length > 0 && (
+            <Panel title={t('blindTitle')} to={href.blindspots} id="bl-h">
+              <p className="small muted gn-panel-sub">{t('blindShort')}</p>
+              <div className="gn-rows">
+                {blinds.map((s) => <StoryRow key={s.id} s={s} blind />)}
+              </div>
+            </Panel>
+          )}
+          <VideoPanel stories={[...stories, ...pinned]} />
+          {stories.length > 0 && (
+            <Panel title={t('trending')} to={href.explore} id="tr-h">
+              <div className="gn-chips">
+                {topicsOf(stories, lang).slice(0, 10).map((x) => (
+                  <a key={x.key} href={href.topic(x.key)} className="gn-chip">{x.label} <span className="muted num">{x.count}</span></a>
+                ))}
+              </div>
+            </Panel>
+          )}
+        </div>
       </div>
 
-      <BriefingRail stories={[...stories, ...pinned]} />
-
-      <section className="stack gap16" aria-labelledby="top-h">
-        <header>
-          <h2 id="top-h" className="display-2">{t('topStories')}</h2>
-          <p className="muted">{t('topStoriesSub')}</p>
-        </header>
-        <div className="card-grid">
-          {rows.map((s) => <StoryTile key={s.id} s={s} />)}
-        </div>
-      </section>
-
-      {blinds.length > 0 && (
-        <section className="stack gap16 blind-sec" aria-labelledby="fb-h">
-          <header className="row between center wrap gap12">
-            <div className="stack gap4">
-              <div className="blind-head">
-                <BlindIcon size={26} />
-                <h2 id="fb-h">{t('blindTitle')}</h2>
+      {topics.length > 0 && (
+        <div className="gn-topics">
+          {topics.map((tp) => (
+            <Panel key={tp.key} title={tp.label} to={href.topic(tp.key)} id={`tp-${tp.key}`}>
+              <div className="gn-rows">
+                {tp.items.map((s) => <StoryRow key={s.id} s={s} />)}
               </div>
-              <p className="muted">{t('blindShort')}</p>
-            </div>
-            <a href={href.blindspots} className="ghost-btn">{t('seeAll')}</a>
-          </header>
-          <div className="card-grid">
-            {blinds.map((s) => <BlindCard key={s.id} s={s} />)}
-          </div>
-        </section>
+              <FollowButton tag={tp.key} />
+            </Panel>
+          ))}
+        </div>
       )}
 
-      <section className="stack gap16" aria-labelledby="data-h">
-        <header>
-          <h2 id="data-h" className="display-2">{t('dataTitle')}</h2>
-          <p className="muted">{t('dataSub', { h: hours })}</p>
-        </header>
+      <Panel title={t('dataTitle')} id="data-h">
+        <p className="small muted gn-panel-sub">{t('dataSub', { h: hours })}</p>
         <div className="data-grid">
-          <div className="card section chart-card span-2">
+          <div className="section chart-card span-2">
             <h3 className="h2">{t('matrixTitle')}</h3>
             <p className="sub">{t('matrixSub')}</p>
             <CoverageMatrix stories={top} />
           </div>
-          <div className="card section chart-card">
+          <div className="section chart-card">
             <h3 className="h2">{t('scatterTitle')}</h3>
             <p className="sub">{t('scatterSub')}</p>
             <EmotionScatter stories={stories} />
           </div>
-          <div className="card section chart-card">
+          <div className="section chart-card">
             <h3 className="h2">{t('volumeTitle')}</h3>
             <p className="sub">{t('volumeSub', { n: stories.length })}</p>
             <CampVolume stories={stories} />
           </div>
         </div>
-      </section>
+      </Panel>
 
-      {topics.map((tp) => (
-        <section key={tp.key} className="stack gap16 topic-sec">
-          <header className="row between center wrap gap12">
-            <h2 className="display-2">{t('topicNews', { t: tp.label })}</h2>
-            <div className="row gap8">
-              <FollowButton tag={tp.key} />
-              <a href={href.topic(tp.key)} className="ghost-btn">{t('readMore')}</a>
-            </div>
-          </header>
-          <div className="tiles">
-            {stories.filter((s) => s.tags.includes(tp.key)).sort(byLatest).slice(0, 3).map((s) => <StoryTile key={s.id} s={s} />)}
-          </div>
-        </section>
-      ))}
-
-      <section className="stack gap16">
-        <h2 className="display-2">{t('allStories')}</h2>
-        <Feed stories={[...stories].sort(byLatest)} />
-      </section>
+      <Panel title={t('allStories')} id="all-h">
+        <div className="gn-rows two">
+          {[...stories].sort(byLatest).map((s) => <StoryRow key={s.id} s={s} />)}
+        </div>
+      </Panel>
     </div>
   )
 }
 
-function Recap({ stories }: { stories: StorySummary[] }) {
-  const { t, tn, pick } = useI18n()
-  const agg: Record<string, number> = {}
-  for (const s of stories) for (const [c, n] of Object.entries(s.coverage)) agg[c] = (agg[c] || 0) + n
-  const articles = stories.reduce((n, s) => n + s.article_count, 0)
+/** A small square with the outlet's first letter, in its camp's colour: who is speaking, at a glance. */
+function OutletMark({ outlet, camp }: { outlet: string; camp: string }) {
+  const names = useNames()
   return (
-    <section className="recap" aria-labelledby="recap-h">
-      <div className="art recap-art">
-        <div className="art-light drift" style={{ backgroundImage: coverageGradient('recap', agg) }} />
-        <div className="art-grain" />
-      </div>
-      <div className="recap-body">
-        <p className="small muted">{tn('storiesP', stories.length)} • {tn('articles', articles)} • {t('minRead', { n: Math.max(2, Math.round(stories.length * 0.6)) })}</p>
-        <h2 id="recap-h" className="recap-h">{t('digest')}</h2>
-        <ol className="digest-list">
-          {stories.slice(0, 6).map((s, i) => (
-            <li key={s.id}>
-              <span className="digest-n" aria-hidden="true">{i + 1}</span>
-              <a href={href.story(s.id)}>{pick(s as unknown as Rec, 'headline')}</a>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </section>
+    <span className="ol-mark" style={{ background: campColor(camp) }} aria-hidden="true">
+      {names.outlet(outlet).trim().charAt(0)}
+    </span>
   )
 }
 
-/** Text width in px for the bar's label font, so each segment shows as much as fits. */
-let measureCtx: CanvasRenderingContext2D | null = null
-function textWidth(text: string) {
-  measureCtx ??= document.createElement('canvas').getContext('2d')
-  if (!measureCtx) return text.length * 7
-  measureCtx.font = `700 12px ${getComputedStyle(document.body).fontFamily}`
-  return measureCtx.measureText(text).width
+/**
+ * One story: its photo and headline on one side, and headlines from outlets in other camps on the other,
+ * then a button into the full coverage. The headlines load with the story's details.
+ */
+function Cluster({ s }: { s: StorySummary }) {
+  const { t, tn, lang, pick } = useI18n()
+  const names = useNames()
+  const meta = useMeta()
+  const blindLabel = useBlindLabel()
+  const st = useLoad(() => loadStory(s.id), `story:${s.id}`)
+  const campOf = (a: Article) => meta.outlet(a.outlet_id)?.camp || 'unknown'
+  const leadCamp = s.image ? meta.outlet(s.image.outlet_id)?.camp || '' : ''
+
+  // One headline per camp, biggest camps first; the camp of the photo's outlet last.
+  let picks: Article[] = []
+  if (st.status === 'ready') {
+    const byCamp = new Map<string, Article>()
+    const sorted = [...st.data.articles].sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at))
+    for (const a of sorted) if (!byCamp.has(campOf(a))) byCamp.set(campOf(a), a)
+    picks = coverageEntries(s.coverage)
+      .map(([c]) => byCamp.get(c))
+      .filter((a): a is Article => !!a)
+      .sort((a, b) => Number(campOf(a) === leadCamp) - Number(campOf(b) === leadCamp))
+      .slice(0, 3)
+  }
+
+  return (
+    <article className="gn-cluster">
+      <div className="gn-lead">
+        <a href={href.story(s.id)} className="gn-lead-img" tabIndex={-1} aria-hidden="true">
+          <StoryArt story={s} className="gn-art" watermark={false}>
+            <BriefingBadge id={s.id} />
+          </StoryArt>
+        </a>
+        <p className="gn-src">
+          <span className="gn-tags">{storyTags(s, lang).slice(0, 2).map((x) => x.label).join(' · ')}</span>
+        </p>
+        <h3 className="gn-lead-h">
+          <a href={href.story(s.id)}>{pick(s as unknown as Rec, 'headline')}</a>
+        </h3>
+        <p className="gn-meta">
+          {timeAgo(s.last_updated, lang)} · {tn('sourcesP', s.outlet_count)}
+        </p>
+        {s.blindspot && (
+          <p className="card-label gn-blind"><BlindIcon size={12} />{blindLabel(s)}</p>
+        )}
+      </div>
+
+      <ul className="gn-others">
+        {st.status !== 'ready'
+          ? [0, 1, 2].map((i) => <li key={i} className="gn-other skel" aria-hidden="true"><span /><span /><span /></li>)
+          : picks.map((a) => {
+              const en = lang === 'en' && !!a.title_en
+              const camp = campOf(a)
+              return (
+                <li key={a.url} className="gn-other">
+                  <p className="gn-src">
+                    <OutletMark outlet={a.outlet_id} camp={camp} />
+                    <b>{names.outlet(a.outlet_id)}</b>
+                    <span className="gn-camp">· {names.camp(camp)}</span>
+                  </p>
+                  <a className="gn-other-h" href={a.publisher_url || a.url} target="_blank" rel="noopener noreferrer" lang={en ? 'en' : 'ar'} dir={en ? 'ltr' : 'rtl'}>
+                    {en ? a.title_en : a.title}
+                  </a>
+                  <p className="gn-meta">{timeAgo(a.published_at, lang)}</p>
+                </li>
+              )
+            })}
+      </ul>
+
+      <a className="gn-more" href={href.story(s.id)}>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 6h11M4 12h11M4 18h7M19 8v10" /></svg>
+        <span>{t('seeEverySide')}</span>
+        <span className="gn-more-bar"><CoverageBar coverage={s.coverage} height={6} /></span>
+      </a>
+    </article>
+  )
 }
 
-function LabeledBar({ coverage }: { coverage: Record<string, number> }) {
-  const names = useNames()
-  const ref = useRef<HTMLDivElement>(null)
-  const [width, setWidth] = useState(0)
-  useLayoutEffect(() => {
-    const el = ref.current
-    if (!el) return
-    const ro = new ResizeObserver(([e]) => setWidth(e.contentRect.width))
-    ro.observe(el)
-    return () => ro.disconnect()
-  }, [])
-  const entries = coverageEntries(coverage)
-  const total = entries.reduce((n, [, v]) => n + v, 0) || 1
-  const free = Math.max(0, width - 3 * (entries.length - 1))
-  const segs = entries.map(([c, n]) => {
-    const p = Math.round((n / total) * 100)
-    const room = (free * n) / total - 14
-    const full = `${names.camp(c)} ${p}%`
-    const text = !width ? '' : textWidth(full) <= room ? full : textWidth(names.camp(c)) <= room ? names.camp(c) : ''
-    return { c, n, p, text }
-  })
-  const hidden = width ? segs.filter((x) => !x.text) : []
+/** A compact row: tags, headline and sources on one side, a small picture on the other. */
+function StoryRow({ s, blind = false }: { s: StorySummary; blind?: boolean }) {
+  const { tn, lang, pick } = useI18n()
+  const blindLabel = useBlindLabel()
   return (
-    <div className="lbar-wrap" aria-hidden="true">
-      <div className="lbar" ref={ref}>
-        {segs.map((x) => (
-          <span key={x.c} style={{ flex: x.n, background: campColor(x.c) }} title={`${names.camp(x.c)} ${x.p}%`}>
-            {x.text}
-          </span>
+    <article className="gn-row">
+      <div className="gn-row-text">
+        <p className="gn-src"><span className="gn-tags">{storyTags(s, lang).slice(0, 2).map((x) => x.label).join(' · ')}</span></p>
+        <h3 className="gn-row-h">
+          <a href={href.story(s.id)} className="stretched">{pick(s as unknown as Rec, 'headline')}</a>
+        </h3>
+        {blind && s.blindspot ? (
+          <p className="card-label gn-blind"><BlindIcon size={12} />{blindLabel(s)}</p>
+        ) : (
+          <p className="gn-meta">{timeAgo(s.last_updated, lang)} · {tn('sourcesP', s.outlet_count)}</p>
+        )}
+      </div>
+      <StoryArt story={s} className="gn-thumb" watermark={false} />
+    </article>
+  )
+}
+
+function VideoPanel({ stories }: { stories: StorySummary[] }) {
+  const { t, pick } = useI18n()
+  const items = useBriefings()
+    .map((b) => ({ b, s: stories.find((x) => x.id === b.story_id) }))
+    .filter((x): x is { b: (typeof x)['b']; s: StorySummary } => !!x.s)
+  if (!items.length) return null
+  return (
+    <Panel title={t('videoBriefings')} to={href.shorts()} id="vb-h">
+      <div className="gn-rows">
+        {items.map(({ b, s }) => (
+          <article key={b.story_id} className="gn-row">
+            <div className="gn-row-text">
+              <h3 className="gn-row-h">
+                <a href={href.story(s.id)} className="stretched">{pick(s as unknown as Rec, 'headline')}</a>
+              </h3>
+              <p className="gn-meta">{t('watchBriefing')}</p>
+            </div>
+            <StoryArt story={s} className="gn-thumb" watermark={false}>
+              <span className="gn-play" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z" /></svg>
+              </span>
+            </StoryArt>
+          </article>
         ))}
       </div>
-      {hidden.length > 0 && (
-        <div className="lbar-key">
-          {hidden.map((x) => (
-            <span key={x.c}><i style={{ background: campColor(x.c) }} />{names.camp(x.c)} {x.p}%</span>
-          ))}
-        </div>
-      )}
-    </div>
-  )
-}
-
-function TopShare({ s }: { s: StorySummary }) {
-  const { t, tn } = useI18n()
-  const names = useNames()
-  const [c, n] = coverageEntries(s.coverage)[0] || ['', 0]
-  const p = Math.round((n / Math.max(1, s.article_count)) * 100)
-  return (
-    <div className="mini">
-      <span className="mini-bar"><CoverageBar coverage={s.coverage} height={6} /></span>
-      <span className="small">{t('topShare', { p, c: names.camp(c), s: tn('sourcesP', s.outlet_count) })}</span>
-    </div>
-  )
-}
-
-function LeadStory({ s }: { s: StorySummary }) {
-  const { pick, lang } = useI18n()
-  return (
-    <article className="lead-story">
-      <StoryArt story={s} className="lead-art" animate>
-        <BriefingBadge id={s.id} />
-        <div className="lead-overlay">
-          <p className="eyebrow light">{storyTags(s, lang).slice(0, 2).map((x) => x.label).join(' · ')}</p>
-          <h2 className="lead-h">
-            <a href={href.story(s.id)} className="stretched">{pick(s as unknown as Rec, 'headline')}</a>
-          </h2>
-          <LabeledBar coverage={s.coverage} />
-        </div>
-      </StoryArt>
-    </article>
-  )
-}
-
-function BlindCard({ s }: { s: StorySummary }) {
-  const { t, tn, pick } = useI18n()
-  const label = useBlindLabel()
-  return (
-    <article className="blind-card">
-      <StoryArt story={s} className="blind-art" watermark={false} />
-      <div className="stack gap8 blind-body">
-        <div className="row gap6 wrap">
-          <span className="badge on">{t('blindspot')}</span>
-          <span className="badge">{tn('sourcesP', s.outlet_count)}</span>
-          <BriefingBadge id={s.id} />
-        </div>
-        <h3 className="row-h">
-          <a href={href.story(s.id)} className="stretched">{pick(s as unknown as Rec, 'headline')}</a>
-        </h3>
-        <p className="card-label"><BlindIcon size={12} />{label(s)}</p>
-        <CoverageBar coverage={s.coverage} height={6} />
-      </div>
-    </article>
-  )
-}
-
-function StoryTile({ s }: { s: StorySummary }) {
-  const { pick, lang } = useI18n()
-  return (
-    <article className="tile">
-      <StoryArt story={s} className="tile-art">
-        <BriefingBadge id={s.id} />
-      </StoryArt>
-      <div className="stack gap8 tile-body">
-        <p className="eyebrow">{storyTags(s, lang).slice(0, 2).map((x) => x.label).join(' · ')}</p>
-        <h3 className="row-h">
-          <a href={href.story(s.id)} className="stretched">{pick(s as unknown as Rec, 'headline')}</a>
-        </h3>
-        <TopShare s={s} />
-      </div>
-    </article>
+    </Panel>
   )
 }
 

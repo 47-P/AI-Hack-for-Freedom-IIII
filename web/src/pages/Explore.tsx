@@ -1,10 +1,11 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { loadStories, useLoad } from '../data'
 import { useI18n } from '../i18n'
 import { href } from '../router'
 import { prefs, usePrefs } from '../store'
 import { byCoverage, byLatest, topicLabel, topicsOf, type Topic } from '../topics'
 import type { StorySummary } from '../types'
+import { SEARCH_KEY } from '../components/Header'
 import { BlindIcon, CoverageBar, Empty, PageTitle, Segmented, Status, StoryCard } from '../components/ui'
 
 type Rec = Record<string, unknown>
@@ -49,7 +50,24 @@ export function Explore() {
   const { t, tn, pick, lang } = useI18n()
   const p = usePrefs()
   const st = useLoad(loadStories, 'stories')
-  const [q, setQ] = useState('')
+  // A search typed in the top bar arrives here, on first open or while Explore is already showing.
+  const [q, setQ] = useState(() => {
+    try {
+      return sessionStorage.getItem(SEARCH_KEY) || ''
+    } catch {
+      return ''
+    }
+  })
+  useEffect(() => {
+    try {
+      sessionStorage.removeItem(SEARCH_KEY)
+    } catch {
+      /* nothing stored */
+    }
+    const on = (e: Event) => setQ((e as CustomEvent<string>).detail)
+    window.addEventListener('btn-search', on)
+    return () => window.removeEventListener('btn-search', on)
+  }, [])
   const [more, setMore] = useState(false)
   const [view, setView] = useState<'trending' | 'yours'>('trending')
   if (st.status !== 'ready') return <Status kind={st.status} />

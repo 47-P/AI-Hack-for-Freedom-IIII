@@ -1,8 +1,7 @@
-import type { ReactNode } from 'react'
+import { useState } from 'react'
 import { loadStories, useLoad } from '../data'
 import { useI18n } from '../i18n'
 import { href, type Route } from '../router'
-import { usePrefs } from '../store'
 import { topicsOf } from '../topics'
 
 function Mark() {
@@ -15,14 +14,49 @@ function Mark() {
   )
 }
 
+/** Search from the top bar: Explore picks the query up, whether or not it is already open. */
+export const SEARCH_KEY = 'btn-q'
+function runSearch(q: string) {
+  const v = q.trim()
+  if (!v) return
+  try {
+    sessionStorage.setItem(SEARCH_KEY, v)
+  } catch {
+    /* private mode: Explore still opens */
+  }
+  window.dispatchEvent(new CustomEvent('btn-search', { detail: v }))
+  if (!location.hash.startsWith(href.explore)) location.hash = href.explore
+}
+
+const SearchIcon = ({ size = 20 }: { size?: number }) => (
+  <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></svg>
+)
+
+/**
+ * The top bar on every screen: brand, a search field, language and settings, and below them a row of
+ * section tabs followed by the topics in the news. On phones the tabs scroll sideways.
+ */
 export function Header({ route }: { route: Route }) {
   const { t, lang, setLang } = useI18n()
-  const inner = route.page === 'story' || route.page === 'outlet' || route.page === 'topic' || route.page === 'saved' || route.page === 'history'
+  const [q, setQ] = useState('')
+  const st = useLoad(loadStories, 'stories')
+  const topics = st.status === 'ready' ? topicsOf(st.data.stories, lang).slice(0, 6) : []
+  const pg = route.page
+  const tab = route.page === 'briefing' ? route.tab : null
+  const inner = pg === 'story' || pg === 'outlet' || pg === 'topic' || pg === 'saved' || pg === 'history'
+  const tabs = [
+    { key: 'home', href: href.home, label: t('tabHome'), on: tab === 'latest' },
+    { key: 'foryou', href: href.foryou, label: t('tabForYou'), on: tab === 'foryou' },
+    { key: 'following', href: href.following, label: t('following'), on: pg === 'following' || pg === 'saved' || pg === 'history' },
+    { key: 'blind', href: href.blindspots, label: t('blindTitle'), on: tab === 'blindspots' },
+    { key: 'shorts', href: href.shorts(), label: t('shorts'), on: pg === 'shorts' },
+    { key: 'owners', href: href.outlets, label: t('whoOwns'), on: pg === 'outlets' || pg === 'outlet' },
+  ]
   return (
     <header className="topbar">
-      <div className="wrap topbar-inner">
+      <div className="topbar-inner">
         {inner ? (
-          <button type="button" className="icon-btn" aria-label={t('back')} title={t('back')} onClick={() => (history.length > 1 ? history.back() : (location.hash = href.home))}>
+          <button type="button" className="icon-btn tb-back" aria-label={t('back')} title={t('back')} onClick={() => (history.length > 1 ? history.back() : (location.hash = href.home))}>
             <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="flip-rtl">
               <path d="M15 5l-7 7 7 7" />
             </svg>
@@ -32,7 +66,21 @@ export function Header({ route }: { route: Route }) {
           <Mark />
           <span className="brand-name">{lang === 'ar' ? 'خلف الخبر' : 'Behind the News'}</span>
         </a>
+        <form
+          className="tb-search"
+          role="search"
+          onSubmit={(e) => {
+            e.preventDefault()
+            runSearch(q)
+          }}
+        >
+          <SearchIcon />
+          <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('search')} aria-label={t('searchLabel')} />
+        </form>
         <span className="push" />
+        <a href={href.explore} className="icon-btn tb-search-btn" aria-label={t('searchLabel')} title={t('searchLabel')}>
+          <SearchIcon size={22} />
+        </a>
         <button
           type="button"
           className="chip-btn"
@@ -42,13 +90,29 @@ export function Header({ route }: { route: Route }) {
         >
           {lang === 'ar' ? 'EN' : 'ع'}
         </button>
-        <a href={href.about} className={`icon-btn${route.page === 'about' ? ' on' : ''}`} aria-label={t('settings')} title={t('settings')}>
+        <a href={href.about} className={`icon-btn${pg === 'about' ? ' on' : ''}`} aria-label={t('navAbout')} title={t('navAbout')}>
           <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-            <circle cx="12" cy="12" r="3" />
-            <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" />
+            <circle cx="12" cy="12" r="9" />
+            <path d="M9.5 9.2a2.6 2.6 0 0 1 5 .8c0 1.8-2.5 2.2-2.5 3.8M12 17h.01" />
           </svg>
         </a>
       </div>
+      <nav className="tb-tabs" aria-label={t('menu')}>
+        {tabs.map((x) => (
+          <a key={x.key} href={x.href} className={x.on ? 'on' : ''} aria-current={x.on ? 'page' : undefined}>
+            {x.label}
+          </a>
+        ))}
+        {topics.length > 0 && <span className="tb-sep" aria-hidden="true" />}
+        {topics.map((x) => {
+          const on = route.page === 'topic' && route.tag === x.key
+          return (
+            <a key={x.key} href={href.topic(x.key)} className={on ? 'on' : ''} aria-current={on ? 'page' : undefined}>
+              {x.label}
+            </a>
+          )
+        })}
+      </nav>
     </header>
   )
 }
@@ -102,64 +166,5 @@ export function BottomNav({ route }: { route: Route }) {
         </a>
       ))}
     </nav>
-  )
-}
-
-/** Desktop navigation down the side, in place of the top bar and bottom tabs. */
-export function Sidebar({ route }: { route: Route }) {
-  const { t, lang, setLang } = useI18n()
-  const p = usePrefs()
-  const st = useLoad(loadStories, 'stories')
-  const topics = st.status === 'ready' ? topicsOf(st.data.stories, lang) : []
-  const followed = topics.filter((x) => p.topics.includes(x.key))
-  const trending = topics.filter((x) => !p.topics.includes(x.key)).slice(0, 6)
-  const pg = route.page
-  const tab = route.page === 'briefing' ? route.tab : null
-  const items: { key: string; href: string; label: string; on: boolean; icon: ReactNode }[] = [
-    { key: 'b', href: href.home, label: t('briefing'), on: tab === 'latest' || pg === 'story', icon: <path d="M4 5h16v14H4zM8 9h8M8 13h8M8 17h5" /> },
-    { key: 'f', href: href.foryou, label: t('tabForYou'), on: tab === 'foryou', icon: <><circle cx="12" cy="12" r="8.5" /><path d="M15.5 8.5l-2 5-5 2 2-5z" /></> },
-    { key: 'bl', href: href.blindspots, label: t('blindTitle'), on: tab === 'blindspots', icon: <><circle cx="8" cy="12" r="4.5" fill="currentColor" /><circle cx="16" cy="12" r="4.5" /></> },
-    { key: 'sh', href: href.shorts(), label: t('shorts'), on: pg === 'shorts', icon: <><rect x="6" y="3" width="12" height="18" rx="3" /><path d="M10.5 9.5v5l4-2.5z" fill="currentColor" /></> },
-    { key: 'e', href: href.explore, label: t('explore'), on: pg === 'explore' || pg === 'topic', icon: <><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></> },
-    { key: 'fo', href: href.following, label: t('following'), on: pg === 'following' || pg === 'saved' || pg === 'history', icon: <path d="M6 3h12v18l-6-4-6 4z" /> },
-    { key: 'o', href: href.outlets, label: t('whoOwns'), on: pg === 'outlets' || pg === 'outlet', icon: <path d="M4 20V10M10 20V4M16 20v-7M21 20H3" /> },
-    { key: 'a', href: href.about, label: t('navAbout'), on: pg === 'about', icon: <><circle cx="12" cy="12" r="8.5" /><path d="M12 11v5M12 8h.01" /></> },
-  ]
-  return (
-    <aside className="sidebar" aria-label={t('menu')}>
-      <a href={href.home} className="brand side-brand">
-        <Mark />
-        <span className="brand-name">{lang === 'ar' ? 'خلف الخبر' : 'Behind the News'}</span>
-      </a>
-      <a href={href.explore} className="side-search">
-        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></svg>
-        {t('searchLabel')}
-      </a>
-      <nav className="side-nav">
-        {items.map((it) => (
-          <a key={it.key} href={it.href} className={it.on ? 'on' : ''} aria-current={it.on ? 'page' : undefined}>
-            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">{it.icon}</svg>
-            {it.label}
-          </a>
-        ))}
-      </nav>
-      {followed.length > 0 && (
-        <div className="side-group">
-          <p className="side-h">{t('followedTopics')}</p>
-          {followed.slice(0, 6).map((x) => <a key={x.key} href={href.topic(x.key)} className="side-topic"><span>#</span>{x.label}</a>)}
-        </div>
-      )}
-      {trending.length > 0 && (
-        <div className="side-group">
-          <p className="side-h">{t('trending')}</p>
-          {trending.map((x) => <a key={x.key} href={href.topic(x.key)} className="side-topic"><span>#</span>{x.label}</a>)}
-        </div>
-      )}
-      <div className="side-foot">
-        <button type="button" className="chip-btn" lang={lang === 'ar' ? 'en' : 'ar'} aria-label={t('switchLangLabel')} onClick={() => setLang(lang === 'ar' ? 'en' : 'ar')}>
-          {t('switchLang')}
-        </button>
-      </div>
-    </aside>
   )
 }
