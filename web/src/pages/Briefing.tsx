@@ -25,6 +25,7 @@ export function Briefing({ tab }: { tab: Tab }) {
   return (
     <div className="stack gap20">
       <header className="gn-head">
+        {tab === 'latest' && <p className="gn-motto">{t('tagline')}</p>}
         <h1 className="gn-title">{title}</h1>
         <p className="gn-date">{date}</p>
         <p className="small muted">

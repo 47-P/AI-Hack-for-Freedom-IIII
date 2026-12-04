@@ -47,7 +47,7 @@ const TEXT = {
 }
 
 export function About() {
-  const { lang } = useI18n()
+  const { t, lang } = useI18n()
   const meta = useMeta()
   const names = useNames()
   const x = TEXT[lang]
@@ -58,6 +58,7 @@ export function About() {
   return (
     <div className="stack gap22 narrow">
       <img className="about-logo" src={asset('brand/logo-960.webp')} width={960} height={720} alt={lang === 'ar' ? 'شعار خلف الخبر' : 'Behind the News logo'} decoding="async" />
+      <p className="motto">{t('tagline')}</p>
       <h1 className="h1">{x.title}</h1>
       <p className="lead">{x.lead}</p>
       <section className="card section">

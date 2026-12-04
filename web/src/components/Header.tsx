@@ -57,7 +57,10 @@ export function Header({ route }: { route: Route }) {
         ) : null}
         <a href={href.home} className="brand">
           <Mark />
-          <span className="brand-name">{lang === 'ar' ? 'خلف الخبر' : 'Behind the News'}</span>
+          <span className="brand-text">
+            <span className="brand-name">{lang === 'ar' ? 'خلف الخبر' : 'Behind the News'}</span>
+            <span className="brand-motto">{t('tagline')}</span>
+          </span>
         </a>
         <form
           className="tb-search"

@@ -5,7 +5,8 @@ export type Lang = 'ar' | 'en'
 
 const STR = {
   skip: { ar: 'تخطَّ إلى المحتوى', en: 'Skip to content' },
-  tagline: { ar: 'قصة واحدة، كل الزوايا', en: 'One story, every angle' },
+  /** The site's motto, beside the name in the header and on the front page. */
+  tagline: { ar: 'افهم ما وراء الفوضى', en: 'Make Sense of the Chaos' },
   navStories: { ar: 'القصص', en: 'Stories' },
   navBlind: { ar: 'النقاط العمياء', en: 'Blindspots' },
   navOutlets: { ar: 'المنافذ', en: 'Outlets' },

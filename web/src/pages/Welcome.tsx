@@ -40,6 +40,7 @@ export function Welcome() {
       {step === 0 && (
         <section className="welcome-body">
           <img className="welcome-logo" src={asset('brand/badge-128.png')} width={96} height={96} alt={lang === 'ar' ? 'شعار خلف الخبر' : 'Behind the News logo'} decoding="async" />
+          <p className="motto">{t('tagline')}</p>
           <h1 className="welcome-h">
             {t('welcome1a')} <em>{t('welcome1b')}</em>
           </h1>
