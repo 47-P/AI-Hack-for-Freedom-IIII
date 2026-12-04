@@ -448,12 +448,13 @@ def write_outputs(stories, outlets, report, all_camps):
         } for o in outlets.values()],
     }
     (out_dir / "outlets.json").write_text(json.dumps(outlets_json, ensure_ascii=False, indent=1), encoding="utf-8")
-    # Stories with a briefing video are kept as they were when the video was made,
-    # even after newer coverage moves on, until the video is taken out of briefings.json.
-    fresh = {s["id"] for s in stories}
+    # Stories with a briefing video are kept as they were when the video was made (and hand-checked),
+    # until the video is taken out of briefings.json. This holds even when a run finds the same story
+    # again with new articles: the saved file wins over the fresh analysis.
     for sid in pinned_story_ids():
         path = out_dir / "stories" / f"{sid}.json"
-        if sid not in fresh and path.exists():
+        if path.exists():
+            stories = [s for s in stories if s["id"] != sid]
             s = json.loads(path.read_text(encoding="utf-8"))
             s = enrich(s, outlets, all_camps)  # adds only missing Shorts fields; hand-checked text is not touched
             stories.append(s)
