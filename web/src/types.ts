@@ -128,6 +128,8 @@ export interface StoriesFile {
   stories: StorySummary[]
   /** Stories kept only because a briefing video is built on them; older than the window. Filled in by the loader. */
   pinned?: StorySummary[]
+  /** Duplicate story ids folded into another story (old id -> the story that has the video). */
+  merged?: Record<string, string>
 }
 
 export type Lang2 = 'ar' | 'en'

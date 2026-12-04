@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { loadStory, useLoad } from '../data'
+import { loadStories, loadStory, mergedTarget, useLoad } from '../data'
 import { timeAgo, useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
 import { href } from '../router'
@@ -31,10 +31,20 @@ const NONE = /^(none|nobody|no one|n\/a|unclear|لا أحد|لا يوجد|لا �
 const isNone = (v: string) => !v || NONE.test(v)
 
 export function Story({ id }: { id: string }) {
-  const st = useLoad(() => loadStory(id), `story:${id}`)
-  if (st.status === 'loading') return <Status kind="loading" />
-  if (st.status === 'error') return <Status kind="notfound" />
-  return <StoryView s={st.data} />
+  // A story found again under a new id is folded into the first one; an old link is sent on to it.
+  const st = useLoad(async () => {
+    const to = mergedTarget(await loadStories(), id)
+    if (to) return { moved: to }
+    const s = await loadStory(id)
+    return s && { s }
+  }, `story:${id}`)
+  const moved = st.status === 'ready' ? st.data.moved : undefined
+  useEffect(() => {
+    if (moved) location.replace(href.story(moved))
+  }, [moved])
+  if (st.status === 'loading' || moved) return <Status kind="loading" />
+  if (st.status === 'error' || !st.data.s) return <Status kind="notfound" />
+  return <StoryView s={st.data.s} />
 }
 
 function StoryView({ s }: { s: StoryDetail }) {

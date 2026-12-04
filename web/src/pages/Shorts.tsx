@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { loadBriefings, loadStories, loadStory, useLoad } from '../data'
+import { loadBriefings, loadStories, loadStory, mergedTarget, useLoad } from '../data'
 import { useI18n } from '../i18n'
 import { href } from '../router'
 import { shareLink, shareOrCopy } from '../share'
@@ -32,8 +32,13 @@ export function Shorts({ startId, card }: { startId?: string; card?: string }) {
     }
     return [...all].sort((a, b) => rank(b.id) - rank(a.id) || byCoverage(a, b))
   }, [st, briefings])
+  // A link to a story folded into another one opens that story instead.
+  const moved = st.status === 'ready' && startId ? mergedTarget(st.data, startId) : null
+  useEffect(() => {
+    if (moved) location.replace(href.shorts(moved, card))
+  }, [moved, card])
   if (st.status !== 'ready') return <Status kind={st.status} />
-  if (bl.status === 'loading') return <Status kind="loading" />
+  if (bl.status === 'loading' || moved) return <Status kind="loading" />
   return (
     <>
       <ShortsList stories={order} startId={startId} />

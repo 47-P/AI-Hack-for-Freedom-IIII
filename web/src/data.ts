@@ -38,6 +38,14 @@ export const loadStories = () =>
     const old = (s: StoriesFile['stories'][number]) => !isNaN(cutoff) && Date.parse(s.last_updated) < cutoff
     return { ...f, stories: f.stories.filter((s) => !old(s)), pinned: f.stories.filter(old) }
   }))
+/** Where a story id now lives: a duplicate folded into another story points on to it (following chains). */
+export function mergedTarget(f: StoriesFile | null, id: string): string | null {
+  const m = f?.merged
+  if (!m) return null
+  let to = id
+  for (let i = 0; i < 5 && m[to] && m[to] !== to; i++) to = m[to]
+  return to === id ? null : to
+}
 export const loadBriefings = () => load<BriefingsFile>(`${import.meta.env.BASE_URL}videos/briefings.json`)
 export const loadStory = (id: string) => load<StoryDetail>(`stories/${encodeURIComponent(id)}.json`)
 
