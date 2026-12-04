@@ -163,6 +163,9 @@ export interface ConflictFlag {
 }
 
 export interface StoryDetail extends StorySummary {
+  /** Set when an editor checked the story's analysis against the articles by hand. */
+  editor_note_ar?: string
+  editor_note_en?: string
   articles: Article[]
   agreed_facts: AgreedFact[]
   disputed_claims: DisputedClaim[]

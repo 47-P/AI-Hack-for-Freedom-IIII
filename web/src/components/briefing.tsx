@@ -55,6 +55,7 @@ export function BriefingPlayer({ b, story }: { b: Briefing; story: StorySummary 
         <h2 id="bp-h" className="bp-title"><span className="bp-icon"><PlayIcon size={14} /></span>{t('watchBriefing')}</h2>
         <span className="small muted">
           {t('briefingAsOf', { d: asOf(b.as_of) })}
+          {b.duration_s ? <> · <span className="num">{fmtDur(b.duration_s)}</span></> : null}
           {v.fallback && <span className="bp-note">{t(v.lang === 'en' ? 'englishOnly' : 'arabicOnly')}</span>}
         </span>
       </div>
@@ -85,7 +86,10 @@ export function BriefingPlayer({ b, story }: { b: Briefing; story: StorySummary 
   )
 }
 
-const fmtDur = (s: number) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`
+const fmtDur = (secs: number) => {
+  const s = Math.round(secs)
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
+}
 
 /** Front page: one poster card per finished briefing, each opening its story page at the player. */
 export function BriefingRail({ stories }: { stories: StorySummary[] }) {

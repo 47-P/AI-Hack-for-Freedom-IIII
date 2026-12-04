@@ -78,6 +78,13 @@ function StoryView({ s }: { s: StoryDetail }) {
           <span className="push" />
           <SaveButton id={s.id} />
         </div>
+        {(s.editor_note_ar || s.editor_note_en) && (
+          <p className="editor-note">
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+            <b>{t('editorChecked')}</b>
+            <span>{pick(s as unknown as Rec, 'editor_note')}</span>
+          </p>
+        )}
         {s.blindspot && (
           <p className="blind-banner">
             <BlindIcon size={14} />

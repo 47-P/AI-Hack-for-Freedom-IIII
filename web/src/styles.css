@@ -710,3 +710,6 @@ a.ghost-btn { display: inline-flex; align-items: center; justify-content: center
 .vb-poster > img, .vb-poster > .vb-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
 .vb-body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 6px; }
 @media (prefers-reduced-motion: reduce) { .vb-card:hover { translate: none; } .bp-cover:hover .vb-play, .vb-card:hover .vb-play { scale: none; } }
+.editor-note { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 8px 12px; border-radius: 10px; background: rgba(120, 190, 150, 0.10); border: 1px solid rgba(120, 190, 150, 0.30); font-size: 14px; color: var(--ink-2); }
+.editor-note svg { color: #8FD1A8; flex: none; }
+.editor-note b { color: var(--ink); }
