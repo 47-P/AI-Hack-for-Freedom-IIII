@@ -1,4 +1,5 @@
 import codes from 'i18n-iso-countries/codes.json'
+import { hierarchy, pack as d3pack } from 'd3-hierarchy'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { campColor } from '../camps'
 import { asset, loadStory } from '../data'
@@ -75,72 +76,34 @@ function useCountryName() {
   }, [lang])
 }
 
-type Bubble = { iso: string; x: number; y: number; r: number; nw: number }
-const NAME_H = 16
-const NAME_GAP = 5
-
-let measureCtx: CanvasRenderingContext2D | null = null
-function textWidth(s: string) {
-  measureCtx ??= document.createElement('canvas').getContext('2d')
-  if (!measureCtx) return s.length * 7
-  measureCtx.font = '600 12px "IBM Plex Sans Arabic", system-ui, sans-serif'
-  return Math.ceil(measureCtx.measureText(s).width) + 4
-}
-
-/** The name label under a bubble, as a box. */
-const nameBox = (b: Bubble) => ({ x0: b.x - b.nw / 2, x1: b.x + b.nw / 2, y0: b.y + b.r + NAME_GAP, y1: b.y + b.r + NAME_GAP + NAME_H })
-function circleHitsBox(cx: number, cy: number, r: number, k: { x0: number; x1: number; y0: number; y1: number }, gap: number) {
-  const nx = Math.max(k.x0, Math.min(cx, k.x1)), ny = Math.max(k.y0, Math.min(cy, k.y1))
-  return Math.hypot(cx - nx, cy - ny) < r + gap
-}
-function clash(a: Bubble, b: Bubble, gap: number) {
-  if (Math.hypot(a.x - b.x, a.y - b.y) < a.r + b.r + gap) return true
-  const ka = a.nw ? nameBox(a) : null, kb = b.nw ? nameBox(b) : null
-  if (ka && circleHitsBox(b.x, b.y, b.r, ka, gap)) return true
-  if (kb && circleHitsBox(a.x, a.y, a.r, kb, gap)) return true
-  if (ka && kb && ka.x0 < kb.x1 + gap && kb.x0 < ka.x1 + gap && ka.y0 < kb.y1 + 2 && kb.y0 < ka.y1 + 2) return true
-  return false
-}
+type Bubble = { iso: string; x: number; y: number; r: number }
+type Cluster = { camp: string; x: number; y: number; r: number }
+type Tree = { camp?: string; p?: Place; children?: Tree[] }
 
 /**
- * Packs circles (biggest first, each with its name under it) as close to the middle as they go, searching
- * outwards on a spiral stretched to the box's shape. If the group does not fit the box, the circles shrink and
- * it packs again; names keep their size so they stay readable.
+ * Packs the circles tightly, clustered by camp (each country goes with the camp most of its articles came from),
+ * into a square of side D. A circle's area follows its article count; the smallest are floored at 1/25 of the
+ * largest so a flag can still be seen.
  */
-function pack(items: { iso: string; total: number; name: string }[], W: number, H: number, compact: boolean): Bubble[] {
-  if (!items.length || W < 10) return []
-  const max = Math.max(...items.map((i) => i.total))
-  const pad = 10
-  const stretch = Math.max(1, Math.min(2.6, W / H))
-  let rMax = Math.min(H * (items.length === 1 ? 0.3 : compact ? 0.25 : 0.34), W * (compact ? 0.17 : 0.2))
-  const rMin = compact ? 15 : 18
-  const gap = compact ? 5 : 8
-  let out: Bubble[] = []
-  for (let attempt = 0; attempt < 8; attempt++) {
-    const placed: Bubble[] = []
-    for (const it of items) {
-      const r = Math.max(rMin, rMax * Math.sqrt(it.total / max))
-      const b: Bubble = { iso: it.iso, x: 0, y: 0, r, nw: compact ? 0 : Math.min(textWidth(it.name), 150) }
-      if (placed.length)
-        for (let k = 0, a = 0, d = 0; k < 8000; k++, a += 0.2, d += 0.3) {
-          b.x = Math.cos(a) * d * stretch
-          b.y = Math.sin(a) * d
-          if (!placed.some((o) => clash(b, o, gap))) break
-        }
-      placed.push(b)
-    }
-    let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity
-    for (const b of placed) {
-      x0 = Math.min(x0, b.x - b.r, b.x - b.nw / 2); x1 = Math.max(x1, b.x + b.r, b.x + b.nw / 2)
-      y0 = Math.min(y0, b.y - b.r); y1 = Math.max(y1, b.y + b.r + (b.nw ? NAME_GAP + NAME_H : 4))
-    }
-    const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2
-    out = placed.map((b) => ({ ...b, x: b.x - cx + W / 2, y: b.y - cy + H / 2 }))
-    const fit = Math.min((W - pad * 2) / (x1 - x0), (H - pad * 2) / (y1 - y0))
-    if (fit >= 1 || rMax <= rMin) break
-    rMax = Math.max(rMin, rMax * Math.max(0.75, fit * 0.97))
+function layout(places: Place[], D: number): { bubbles: Bubble[]; clusters: Cluster[] } {
+  if (!places.length || D < 40) return { bubbles: [], clusters: [] }
+  const max = Math.max(...places.map((p) => p.total))
+  const byCamp = new Map<string, Place[]>()
+  for (const p of places) {
+    const c = p.camps[0]?.[0] || 'unknown'
+    byCamp.set(c, [...(byCamp.get(c) || []), p])
   }
-  return out
+  const root = hierarchy<Tree>({ children: [...byCamp].map(([camp, ps]) => ({ camp, children: ps.map((p) => ({ p })) })) })
+    .sum((d) => (d.p ? Math.max(d.p.total, max / 25) : 0))
+    .sort((x, y) => (y.value || 0) - (x.value || 0))
+  const packed = d3pack<Tree>().size([D, D]).padding((n) => (n.depth === 0 ? Math.max(4, D * 0.018) : 2.5))(root)
+  const bubbles: Bubble[] = []
+  const clusters: Cluster[] = []
+  for (const n of packed.descendants()) {
+    if (n.data.p) bubbles.push({ iso: n.data.p.iso, x: n.x, y: n.y, r: n.r })
+    else if (n.data.camp) clusters.push({ camp: n.data.camp, x: n.x, y: n.y, r: n.r })
+  }
+  return { bubbles, clusters }
 }
 
 /** For cards that only have the story summary: loads the story's articles once the card is near the screen. */
@@ -188,22 +151,22 @@ export function WorldMap({ id, articles, found = NONE, coverage, compact = false
   found?: Found
   coverage: Record<string, number>
   compact?: boolean
-  /** The camp key under the chart; the story page shows it in the coverage widget next to it instead. */
+  /** The front page's small charts: show the camp key under the chart (the full chart has its key beside it). */
   legend?: boolean
 }) {
-  const { t, tn, list } = useI18n()
+  const { t, tn, list, lang } = useI18n()
   const names = useNames()
   const country = useCountryName()
   const [sel, setSel] = useState<string | null>(null)
   const [hover, setHover] = useState<string | null>(null)
-  const [size, setSize] = useState<{ w: number; h: number }>({ w: 0, h: 0 })
+  const [width, setWidth] = useState(0)
   const stage = useRef<HTMLDivElement>(null)
   const places = usePlaces(articles, found)
 
   useLayoutEffect(() => {
     const el = stage.current
     if (!el) return
-    const ro = new ResizeObserver(([e]) => setSize({ w: Math.round(e.contentRect.width), h: Math.round(e.contentRect.height) }))
+    const ro = new ResizeObserver(([e]) => setWidth(Math.round(e.contentRect.width)))
     ro.observe(el)
     return () => ro.disconnect()
   }, [])
@@ -211,9 +174,10 @@ export function WorldMap({ id, articles, found = NONE, coverage, compact = false
 
   const ranked = useMemo(() => [...(places?.values() || [])].sort((a, b) => b.total - a.total || a.iso.localeCompare(b.iso)), [places])
   const nameOf = (p: Place) => country(p.a2, p.iso)
-  const bubbles = useMemo(() => pack(ranked.map((p) => ({ ...p, name: nameOf(p) })), size.w, size.h, compact),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [ranked, size.w, size.h, compact, country])
+  // The key sits beside the chart when there is room, under it otherwise; the front page's small cards have none.
+  const side = !compact && width >= 520
+  const D = compact ? Math.min(width, 240) : side ? Math.min(420, width - 220) : Math.min(width, 380)
+  const { bubbles, clusters } = useMemo(() => layout(ranked, D), [ranked, D])
 
   const active = hover || sel
   const activePlace = active ? places?.get(active) : null
@@ -226,31 +190,58 @@ export function WorldMap({ id, articles, found = NONE, coverage, compact = false
 
   return (
     <figure className={`wmap fbub${compact ? ' compact' : ''}`}>
-      <div className="fb-stage" dir="ltr" ref={stage} role="group" aria-label={t('mapLabel')} onPointerLeave={() => setHover(null)} onClick={(e) => e.target === e.currentTarget && setSel(null)}>
-        {!places && <div className="fb-wait" aria-hidden="true" />}
-        {bubbles.map((b, i) => {
-          const p = places!.get(b.iso)!
-          const on = active === b.iso
-          return (
-            <button
-              key={b.iso}
-              type="button"
-              className={`fb${on ? ' on' : ''}${active && !on ? ' dim' : ''}`}
-              style={{ left: b.x - b.r, top: b.y - b.r, width: b.r * 2, height: b.r * 2, background: ring(p.camps), animationDelay: `${i * 45}ms` }}
-              aria-pressed={sel === b.iso}
-              aria-label={label(p)}
-              title={nameOf(p)}
-              onPointerEnter={(e) => e.pointerType === 'mouse' && setHover(b.iso)}
-              onClick={() => toggle(b.iso)}
-              onKeyDown={(e) => e.key === 'Escape' && setSel(null)}
-            >
-              <span className="fb-flag"><Flag a2={p.a2} /></span>
-              <span className="fb-n" style={{ fontSize: Math.max(11, Math.min(15, b.r * 0.34)) }}>{p.total}</span>
-              {p.found > 0 && <span className="fb-found"><FoundIcon size={11} /></span>}
-              {b.nw > 0 && <span className="fb-name" style={{ width: b.nw }}>{nameOf(p)}</span>}
-            </button>
-          )
-        })}
+      <div className={`fb-stage${side ? ' side' : ''}`} dir="ltr" ref={stage}>
+        <div className="fb-chart" role="group" aria-label={t('mapLabel')} style={{ width: D, height: D }} onPointerLeave={() => setHover(null)} onClick={(e) => e.target === e.currentTarget && setSel(null)}>
+          {!places && <div className="fb-wait" aria-hidden="true" />}
+          {clusters.length > 1 && clusters.map((c) => (
+            <span key={c.camp} className="fb-cluster" aria-hidden="true" style={{ left: c.x - c.r, top: c.y - c.r, width: c.r * 2, height: c.r * 2, background: `${campColor(c.camp)}1c` }} />
+          ))}
+          {bubbles.map((b, i) => {
+            const p = places!.get(b.iso)!
+            const on = active === b.iso
+            const big = !compact && b.r >= 40
+            return (
+              <button
+                key={b.iso}
+                type="button"
+                className={`fb${on ? ' on' : ''}${active && !on ? ' dim' : ''}`}
+                style={{ left: b.x - b.r, top: b.y - b.r, width: b.r * 2, height: b.r * 2, background: ring(p.camps), animationDelay: `${i * 40}ms` }}
+                aria-pressed={sel === b.iso}
+                aria-label={label(p)}
+                title={`${nameOf(p)} · ${tn('articles', p.total)}`}
+                onPointerEnter={(e) => e.pointerType === 'mouse' && setHover(b.iso)}
+                onClick={() => toggle(b.iso)}
+                onKeyDown={(e) => e.key === 'Escape' && setSel(null)}
+              >
+                <span className="fb-flag"><Flag a2={p.a2} /></span>
+                {big ? (
+                  <span className="fb-lab" style={{ fontSize: Math.min(15, Math.max(11, b.r * 0.2)) }}>
+                    <span className="fb-lab-name">{nameOf(p)}</span>
+                    <span className="fb-lab-n">{p.total}</span>
+                  </span>
+                ) : b.r >= 12 ? (
+                  <span className="fb-n" style={{ fontSize: Math.max(10, Math.min(14, b.r * 0.36)) }}>{p.total}</span>
+                ) : null}
+                {p.found > 0 && <span className="fb-found"><FoundIcon size={11} /></span>}
+              </button>
+            )
+          })}
+        </div>
+        {!compact && (
+          <div className="fb-key" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+            <p className="fb-key-h">{t('campsKey')}</p>
+            <ul>
+              {[...camps, ...extra].map(([c, n]) => (
+                <li key={c}>
+                  <span className="fb-key-sw" style={{ background: campColor(c) }} aria-hidden="true" />
+                  <span className="fb-key-name">{names.camp(c)}</span>
+                  <span className="fb-key-n">{n}</span>
+                  {extra.some(([x]) => x === c) && <><FoundIcon /><span className="sr-only">{t('foundLater')}</span></>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
 
       <figcaption className="wmap-panel" aria-live="polite">
@@ -283,7 +274,7 @@ export function WorldMap({ id, articles, found = NONE, coverage, compact = false
           </div>
         ) : (
           <>
-            {legend && <ul className="wmap-legend">
+            {legend && compact && <ul className="wmap-legend">
               {camps.map(([c, n]) => (
                 <li key={c}>
                   <span className="cell" style={{ background: campColor(c) }} aria-hidden="true">{n}</span>

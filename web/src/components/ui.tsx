@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { campColor, emotionBand, emotionColor } from '../camps'
 import { timeAgo, useI18n, type Lang } from '../i18n'
 import { useNames } from '../meta'
@@ -250,28 +250,48 @@ export function Section({
   )
 }
 
+/** Opens a report widget from elsewhere on the page (the numbers strip), then scrolls to it. */
+export function openWidget(id: string) {
+  window.dispatchEvent(new CustomEvent('wg-open', { detail: id }))
+  requestAnimationFrame(() => document.getElementById(`w-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }))
+}
+
 /**
- * A compact card for the story report: a short title, the explanation one tap away behind an info button, and
- * the content. `span` sets its width in the report grid (out of 6 columns on wide screens; one column on phones).
+ * A card for the story report. Closed by default: a tile with its icon, title and a count; tapping it opens the
+ * content across the full width of the report. The explanation sits behind an info button once it is open.
  */
 export function Widget({
-  id, title, icon, info, span = 3, tone, className = '', aside, children,
-}: { id: string; title: ReactNode; icon?: ReactNode; info?: string; span?: 2 | 3 | 4 | 6; tone?: 'agree' | 'warn'; className?: string; aside?: ReactNode; children: ReactNode }) {
+  id, title, icon, info, count, tone, className = '', defaultOpen = false, children,
+}: { id: string; title: ReactNode; icon?: ReactNode; info?: string; count?: number; tone?: 'agree' | 'warn'; className?: string; defaultOpen?: boolean; children: ReactNode }) {
   const { t } = useI18n()
+  const [open, setOpen] = useState(defaultOpen)
   const [why, setWhy] = useState(false)
+  useEffect(() => {
+    const on = (e: Event) => (e as CustomEvent<string>).detail === id && setOpen(true)
+    window.addEventListener('wg-open', on)
+    return () => window.removeEventListener('wg-open', on)
+  }, [id])
   return (
-    <section id={`w-${id}`} className={`card wg wg-${span}${tone ? ` tone-${tone}` : ''} ${className}`} aria-labelledby={id}>
+    <section id={`w-${id}`} className={`card wg${open ? ' open' : ''}${tone ? ` tone-${tone}` : ''} ${className}`} aria-labelledby={id}>
       <header className="wg-head">
-        <h2 id={id} className="wg-title">{icon && <span className="wg-icon" aria-hidden="true">{icon}</span>}{title}</h2>
-        {aside}
-        {info && (
+        <h2 className="wg-title">
+          <button type="button" id={id} className="wg-toggle" aria-expanded={open} aria-controls={`${id}-body`} onClick={() => setOpen((o) => !o)}>
+            {icon && <span className="wg-icon" aria-hidden="true">{icon}</span>}
+            <span className="wg-name">{title}</span>
+            {count !== undefined && <span className="wg-count">{count}</span>}
+            <svg className="wg-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+          </button>
+        </h2>
+        {open && info && (
           <button type="button" className={`wg-info${why ? ' on' : ''}`} aria-expanded={why} aria-controls={`${id}-why`} onClick={() => setWhy((w) => !w)} aria-label={t('aboutWidget')} title={t('aboutWidget')}>
             <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="12" cy="12" r="9" /><path d="M12 11v6" /><path d="M12 7.5h.01" /></svg>
           </button>
         )}
       </header>
-      {info && why && <p id={`${id}-why`} className="wg-why">{info}</p>}
-      <div className="wg-body">{children}</div>
+      <div id={`${id}-body`} className="wg-body" hidden={!open}>
+        {info && why && <p id={`${id}-why`} className="wg-why">{info}</p>}
+        {open && children}
+      </div>
     </section>
   )
 }

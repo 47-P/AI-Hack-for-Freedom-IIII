@@ -3,7 +3,6 @@ import { loadStories, loadStory, mergedTarget, useLoad } from '../data'
 import { timeAgo, useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
 import { href } from '../router'
-import { campColor } from '../camps'
 import { PhotoCredit, StoryArt } from '../components/art'
 import { BriefingPlayer, useBriefings } from '../components/briefing'
 import { ReportTimeline } from '../components/charts'
@@ -20,8 +19,8 @@ import {
   Loaded,
   SaveButton,
   ShareButton,
-  Section,
   Status,
+  openWidget,
   useMore,
   Widget,
   storyTags,
@@ -55,13 +54,10 @@ function StoryView({ s }: { s: StoryDetail }) {
   const meta = useMeta()
   const campOf = (outletId: string) => meta.outlet(outletId)?.camp || 'unknown'
 
-  // Articles grouped by camp, biggest group first.
-  const groups = new Map<string, Article[]>()
-  for (const a of s.articles) {
-    const c = campOf(a.outlet_id)
-    groups.set(c, [...(groups.get(c) || []), a])
-  }
-  const grouped = [...groups.entries()].sort((a, b) => b[1].length - a[1].length)
+  // Articles grouped by source (outlet), biggest first.
+  const sources = new Map<string, Article[]>()
+  for (const a of s.articles) sources.set(a.outlet_id, [...(sources.get(a.outlet_id) || []), a])
+  const bySource = [...sources.entries()].sort((a, b) => b[1].length - a[1].length || names.outlet(a[0]).localeCompare(names.outlet(b[0])))
   const emotions = Object.entries(s.emotion_by_camp).sort((a, b) => b[1] - a[1])
   useEffect(() => prefs.visit(s.id), [s.id])
   const briefing = useBriefings().find((b) => b.story_id === s.id)
@@ -86,7 +82,8 @@ function StoryView({ s }: { s: StoryDetail }) {
   const tellsCount = howEachTellsRows(s, (a) => campOf(a.outlet_id), pick).length
   // Camps that covered it: the sample's, plus any the follow-up search found.
   const campCount = new Set([...Object.keys(s.coverage).filter((c) => s.coverage[c] > 0), ...(s.blindspot_check?.found || []).map((f) => f.camp)]).size
-  const go = (w: string) => document.getElementById(`w-${w}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  // Countries behind the outlets, as in the "who covered it" chart.
+  const countryCount = new Set([...s.articles.map((a) => a.outlet_id), ...(s.blindspot_check?.found || []).map((f) => f.outlet_id)].map((o) => meta.outlet(o)?.map_country).filter(Boolean)).size
   const glance: { n: number; label: string; to?: string; tone?: string }[] = [
     { n: s.outlet_count, label: t('glOutlets'), to: 'who' },
     { n: s.article_count, label: t('glArticles'), to: 'arts' },
@@ -124,7 +121,7 @@ function StoryView({ s }: { s: StoryDetail }) {
         {glance.map((g) => (
           <li key={g.label} className={g.tone ? `gl-${g.tone}` : undefined}>
             {g.to ? (
-              <button type="button" className="gl" onClick={() => go(g.to!)}>
+              <button type="button" className="gl" onClick={() => openWidget(g.to!)}>
                 <span className="gl-n">{g.n}</span>
                 <span className="gl-l">{g.label}</span>
               </button>
@@ -138,30 +135,28 @@ function StoryView({ s }: { s: StoryDetail }) {
         ))}
       </ul>
 
-      <div className="wgrid">
-        <div className={`wg-media wg-4${briefing ? '' : ' art'}`}>
-          {briefing ? <BriefingPlayer b={briefing} story={s} /> : <StoryArt story={s} className="story-banner" animate />}
-        </div>
+      {briefing ? <BriefingPlayer b={briefing} story={s} /> : <StoryArt story={s} className="story-banner" animate />}
 
-        <Widget id="cov" span={2} title={t('covWidget')} icon={<WIcon d="M4 20V10M10 20V4M16 20v-7M22 20H2" />} info={t('whoCoveredSub')}>
+      <div className="wgrid">
+        <Widget id="cov" count={campCount} title={t('covWidget')} icon={<WIcon d="M4 20V10M10 20V4M16 20v-7M22 20H2" />} info={t('whoCoveredSub')}>
           <div className="stack gap12">
             <FirstReported s={s} />
             <CoverageChart s={s} missing={s.missing_camps} mode="compact" />
           </div>
         </Widget>
 
-        <Widget id="who" span={tellsCount ? 4 : 6} title={t('whoCovered')} icon={<WIcon d="M8 14a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17 20a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" />} info={t('mapLabel')}>
+        <Widget id="who" count={countryCount} title={t('whoCovered')} icon={<WIcon d="M8 14a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17 20a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" />} info={t('mapLabel')}>
           <WorldMap id={s.id} articles={s.articles} found={s.blindspot_check?.found} coverage={s.coverage} legend={false} />
         </Widget>
 
         {tellsCount > 0 && (
-          <Widget id="tells" span={2} title={t('howEachTells')} icon={<WIcon d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />}>
+          <Widget id="tells" count={tellsCount} title={t('howEachTells')} icon={<WIcon d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />}>
             <HowEachTells s={s} />
           </Widget>
         )}
 
         {s.agreed_facts.length > 0 && (
-          <Widget id="agree" span={s.disputed_claims.length ? 2 : 6} tone="agree" title={t('agreed')} icon={<WIcon d="M5 12.5l4.5 4.5L19 7.5" />} info={t('agreedSub')}>
+          <Widget id="agree" count={s.agreed_facts.length} tone="agree" title={t('agreed')} icon={<WIcon d="M5 12.5l4.5 4.5L19 7.5" />} info={t('agreedSub')}>
             <ul className="facts">
               {agreedMore.shown.map((f, i) => (
                 <li key={i}>
@@ -177,7 +172,7 @@ function StoryView({ s }: { s: StoryDetail }) {
         )}
 
         {s.disputed_claims.length > 0 && (
-          <Widget id="differ" span={s.agreed_facts.length ? 4 : 6} title={t('differ')} icon={<WIcon d="M7 4v16M17 4v16M3 8l4-4 4 4M13 16l4 4 4-4" />} info={t('differSub')}>
+          <Widget id="differ" count={s.disputed_claims.length} title={t('differ')} icon={<WIcon d="M7 4v16M17 4v16M3 8l4-4 4 4M13 16l4 4 4-4" />} info={t('differSub')}>
             <div className="stack gap10">
               {claimsMore.shown.map((c, i) => (
                 <ClaimCard key={i} c={c} n={i + 1} />
@@ -188,7 +183,7 @@ function StoryView({ s }: { s: StoryDetail }) {
         )}
 
         {s.word_choices.length > 0 && (
-          <Widget id="words" span={3} title={t('words')} icon={<WIcon d="M7 7h4v4H8a1 1 0 0 0-1 1v1M13 7h4v4h-3a1 1 0 0 0-1 1v1" />} info={t('wordsSub')}>
+          <Widget id="words" count={s.word_choices.length} title={t('words')} icon={<WIcon d="M7 7h4v4H8a1 1 0 0 0-1 1v1M13 7h4v4h-3a1 1 0 0 0-1 1v1" />} info={t('wordsSub')}>
             <ul className="wd-list">
               {wordsMore.shown.map((w, wi) => (
                 <li key={wi}>
@@ -217,7 +212,7 @@ function StoryView({ s }: { s: StoryDetail }) {
         )}
 
         {blameRows.length > 0 && (
-          <Widget id="blame" span={3} title={t('blame')} icon={<WIcon d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01" />} info={t('blameSub')}>
+          <Widget id="blame" count={blameRows.length} title={t('blame')} icon={<WIcon d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01" />} info={t('blameSub')}>
             <div className="table-box wg-table">
               <table>
                 <thead>
@@ -240,19 +235,19 @@ function StoryView({ s }: { s: StoryDetail }) {
         )}
 
         {emotions.length > 0 && (
-          <Widget id="emo" span={3} title={t('emotionByCamp')} icon={<WIcon d="M3 12h3l3-7 4 14 3-7h5" />} info={t('emotionSub')}>
+          <Widget id="emo" count={emotions.length} title={t('emotionByCamp')} icon={<WIcon d="M3 12h3l3-7 4 14 3-7h5" />} info={t('emotionSub')}>
             <EmotionByCamp s={s} />
           </Widget>
         )}
 
         {s.articles.length > 1 && (
-          <Widget id="when" span={3} title={t('whenTitle')} icon={<WIcon d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2" />} info={t('whenSub')}>
+          <Widget id="when" count={s.articles.length} title={t('whenTitle')} icon={<WIcon d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2" />} info={t('whenSub')}>
             <ReportTimeline articles={s.articles} />
           </Widget>
         )}
 
         {s.conflict_flags.length > 0 && (
-          <Widget id="coi" span={6} tone="warn" title={t('conflicts')} icon={<WIcon d="M12 3l9 16H3zM12 10v4M12 17h.01" />} info={t('conflictsSub')}>
+          <Widget id="coi" count={s.conflict_flags.length} tone="warn" title={t('conflicts')} icon={<WIcon d="M12 3l9 16H3zM12 10v4M12 17h.01" />} info={t('conflictsSub')}>
             <ul className="coi-list">
               {s.conflict_flags.map((f, i) => (
                 <li key={i}>
@@ -263,27 +258,27 @@ function StoryView({ s }: { s: StoryDetail }) {
             </ul>
           </Widget>
         )}
-      </div>
-
-      {grouped.length > 0 && (
-        <div id="w-arts">
-          <Section id="arts" collapsible defaultOpen={false} title={t('allArticles')} sub={t('allArticlesSub')}>
+        {bySource.length > 0 && (
+          <Widget id="arts" count={s.articles.length} title={t('allArticles')} icon={<WIcon d="M4 6h16M4 12h16M4 18h10" />} info={t('allArticlesSub')}>
             <div className="stack gap22">
-              {grouped.map(([cid, list]) => (
-                <div key={cid} className="stack gap10">
-                  <h3 className="h3 row gap8 center">
-                    <span className="dot" style={{ background: campColor(cid) }} aria-hidden="true" />
-                    {names.camp(cid)} <span className="muted small">({list.length})</span>
+              {bySource.map(([oid, list]) => (
+                <div key={oid} className="stack gap10">
+                  <h3 className="h3 row wrap gap8 center">
+                    <OutletLogo id={oid} size={22} />
+                    <a href={href.outlet(oid)}>{names.outlet(oid)}</a>
+                    <CampChip id={campOf(oid)} />
+                    <span className="muted small">({list.length})</span>
                   </h3>
                   {list.map((a, i) => (
-                    <ArticleRow key={`${a.url}-${i}`} a={a} />
+                    <ArticleRow key={`${a.url}-${i}`} a={a} grouped />
                   ))}
                 </div>
               ))}
             </div>
-          </Section>
-        </div>
-      )}
+          </Widget>
+        )}
+      </div>
+
     </div>
   )
 }
@@ -293,7 +288,8 @@ const WIcon = ({ d }: { d: string }) => (
   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>
 )
 
-function ArticleRow({ a }: { a: Article }) {
+/** One article. Under its source's heading (`grouped`), the outlet's name is not repeated. */
+function ArticleRow({ a, grouped = false }: { a: Article; grouped?: boolean }) {
   const { t, pick, lang } = useI18n()
   const names = useNames()
   const meta = useMeta()
@@ -304,7 +300,7 @@ function ArticleRow({ a }: { a: Article }) {
     <article className="inner stack gap8 article-row">
       {a.image && <ArticlePhoto src={a.image} url={a.url} outlet={a.outlet_id} />}
       <div className="row wrap gap8 center small muted">
-        <a href={href.outlet(a.outlet_id)} className="strong row gap6 center"><OutletLogo id={a.outlet_id} size={20} />{names.outlet(a.outlet_id)}</a>
+        {!grouped && <a href={href.outlet(a.outlet_id)} className="strong row gap6 center"><OutletLogo id={a.outlet_id} size={20} />{names.outlet(a.outlet_id)}</a>}
         {o && <span className="pill">{names.control(o.control)}</span>}
         {a.published_at && <span>{timeAgo(a.published_at, lang)}</span>}
         {a.via === 'google_news' && <span title={t('viaGoogleTitle')}>{t('viaGoogle')}</span>}
