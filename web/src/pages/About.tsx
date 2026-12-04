@@ -1,3 +1,4 @@
+import { asset } from '../data'
 import { useI18n } from '../i18n'
 import { useMeta, useNames } from '../meta'
 import { CampDot } from '../components/ui'
@@ -56,6 +57,7 @@ export function About() {
   const controls = meta.file.controls.filter((c) => usedControls.has(c.id))
   return (
     <div className="stack gap22 narrow">
+      <img className="about-logo" src={asset('brand/logo-960.webp')} width={960} height={720} alt={lang === 'ar' ? 'شعار خلف الخبر' : 'Behind the News logo'} decoding="async" />
       <h1 className="h1">{x.title}</h1>
       <p className="lead">{x.lead}</p>
       <section className="card section">

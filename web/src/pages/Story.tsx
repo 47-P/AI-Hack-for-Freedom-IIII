@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react'
 import { loadStories, loadStory, mergedTarget, useLoad } from '../data'
 import { timeAgo, useI18n } from '../i18n'
+import { campColor } from '../camps'
 import { useMeta, useNames } from '../meta'
 import { href } from '../router'
 import { PhotoCredit, StoryArt } from '../components/art'
 import { BriefingPlayer, useBriefings } from '../components/briefing'
 import { ReportTimeline } from '../components/charts'
 import { ClaimCard, EmotionByCamp, Highlighted } from '../components/storyParts'
-import { CoverageChart, FirstReported, HowEachTells, howEachTellsRows } from '../components/coverageChart'
+import { HowEachTells, howEachTellsRows } from '../components/coverageChart'
 import { WorldMap } from '../components/worldMap'
 import { OutletLogo } from '../components/outletLogo'
 import { prefs } from '../store'
@@ -87,7 +88,7 @@ function StoryView({ s }: { s: StoryDetail }) {
   const glance: { n: number; label: string; to?: string; tone?: string }[] = [
     { n: s.outlet_count, label: t('glOutlets'), to: 'who' },
     { n: s.article_count, label: t('glArticles'), to: 'arts' },
-    { n: campCount, label: t('glCamps'), to: 'cov' },
+    { n: campCount, label: t('glCamps'), to: 'who' },
     { n: s.agreed_facts.length, label: t('glAgreed'), to: s.agreed_facts.length ? 'agree' : undefined, tone: 'agree' },
     { n: s.disputed_claims.length, label: t('glDisputed'), to: s.disputed_claims.length ? 'differ' : undefined, tone: 'differ' },
     ...(s.conflict_flags.length ? [{ n: s.conflict_flags.length, label: t('glConflicts'), to: 'coi', tone: 'warn' }] : []),
@@ -135,19 +136,31 @@ function StoryView({ s }: { s: StoryDetail }) {
         ))}
       </ul>
 
-      {briefing ? <BriefingPlayer b={briefing} story={s} /> : <StoryArt story={s} className="story-banner" animate />}
+      <div className="story-top">
+        <div className="story-top-media">
+          {briefing ? <BriefingPlayer b={briefing} story={s} /> : <StoryArt story={s} className="story-banner" animate />}
+        </div>
+        <section id="w-who" className="card who-card" aria-labelledby="who-h">
+          <h2 id="who-h" className="wg-title who-title">
+            <span className="wg-icon" aria-hidden="true"><WIcon d="M8 14a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17 20a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" /></span>
+            <span className="wg-name">{t('whoCovered')}</span>
+            <span className="wg-count" title={t('glCountries')}>{countryCount}</span>
+          </h2>
+          <WorldMap id={s.id} articles={s.articles} found={s.blindspot_check?.found} coverage={s.coverage} legend={false} />
+          {s.missing_camps.length > 0 && (
+            <div className="cbar-silent">
+              <span className="cbar-silent-k">{t('silentOn')}</span>
+              {s.missing_camps.map((c) => (
+                <span key={c} className="cbar-ghost" style={{ borderColor: campColor(c) }}>
+                  {names.camp(c)} <span className="num">0</span>
+                </span>
+              ))}
+            </div>
+          )}
+        </section>
+      </div>
 
       <div className="wgrid">
-        <Widget id="cov" count={campCount} title={t('covWidget')} icon={<WIcon d="M4 20V10M10 20V4M16 20v-7M22 20H2" />} info={t('whoCoveredSub')}>
-          <div className="stack gap12">
-            <FirstReported s={s} />
-            <CoverageChart s={s} missing={s.missing_camps} mode="compact" />
-          </div>
-        </Widget>
-
-        <Widget id="who" count={countryCount} title={t('whoCovered')} icon={<WIcon d="M8 14a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17 20a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" />} info={t('mapLabel')}>
-          <WorldMap id={s.id} articles={s.articles} found={s.blindspot_check?.found} coverage={s.coverage} legend={false} />
-        </Widget>
 
         {tellsCount > 0 && (
           <Widget id="tells" count={tellsCount} title={t('howEachTells')} icon={<WIcon d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />}>

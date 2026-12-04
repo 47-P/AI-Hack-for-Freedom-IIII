@@ -1,17 +1,14 @@
+import { asset } from '../data'
 import { useState } from 'react'
 import { useI18n } from '../i18n'
 import { href, type Route } from '../router'
 
+/** Our logo's round badge (the full logo is on the About page). */
 function Mark() {
   return (
-    <svg aria-hidden="true" width="26" height="26" viewBox="0 0 32 32">
-      <rect width="32" height="32" rx="8" fill="var(--surface-2)" />
-      <path d="M13 9l-6 7 6 7" fill="none" stroke="var(--accent)" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M19 9l6 7-6 7" fill="none" stroke="var(--ink)" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
+    <img className="brand-mark" src={asset('brand/badge-64.png')} srcSet={`${asset('brand/badge-64.png')} 1x, ${asset('brand/badge-128.png')} 2x`} width={32} height={32} alt="" decoding="async" />
   )
 }
-
 /** Search from the top bar: Explore picks the query up, whether or not it is already open. */
 export const SEARCH_KEY = 'btn-q'
 function runSearch(q: string) {

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { loadStories, useLoad } from '../data'
+import { asset, loadStories, useLoad } from '../data'
 import { useI18n } from '../i18n'
 import { href } from '../router'
 import { prefs } from '../store'
@@ -39,6 +39,7 @@ export function Welcome() {
 
       {step === 0 && (
         <section className="welcome-body">
+          <img className="welcome-logo" src={asset('brand/badge-128.png')} width={96} height={96} alt={lang === 'ar' ? 'شعار خلف الخبر' : 'Behind the News logo'} decoding="async" />
           <h1 className="welcome-h">
             {t('welcome1a')} <em>{t('welcome1b')}</em>
           </h1>

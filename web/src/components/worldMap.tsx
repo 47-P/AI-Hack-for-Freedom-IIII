@@ -3,7 +3,8 @@ import { hierarchy, pack as d3pack } from 'd3-hierarchy'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { campColor } from '../camps'
 import { asset, loadStory } from '../data'
-import { useI18n } from '../i18n'
+import { timeAgo, useI18n } from '../i18n'
+import { href } from '../router'
 import { useMeta, useNames } from '../meta'
 import type { Article, BlindspotCheck, StorySummary } from '../types'
 import { OutletLogo } from './outletLogo'
@@ -180,7 +181,22 @@ export function WorldMap({ id, articles, found = NONE, coverage, compact = false
   const { bubbles, clusters } = useMemo(() => layout(ranked, D), [ranked, D])
 
   const active = hover || sel
-  const activePlace = active ? places?.get(active) : null
+  // Hovering shows a card with the country's outlets; clicking opens its reports under the chart.
+  const hoverPlace = hover && hover !== sel ? places?.get(hover) : null
+  const hoverBubble = hover ? bubbles.find((b) => b.iso === hover) : null
+  const activePlace = sel ? places?.get(sel) : compact && hover ? places?.get(hover) : null
+  // The selected country's reports: the sample's articles and any the follow-up search found, by outlet.
+  const reports = useMemo(() => {
+    if (!activePlace || !articles) return []
+    return activePlace.outlets.map((o) => ({
+      o,
+      items: [
+        ...articles.filter((a) => a.outlet_id === o.id).sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at))
+          .map((a) => ({ url: a.url, title: lang === 'en' && a.title_en ? a.title_en : a.title, en: lang === 'en' && !!a.title_en, when: a.published_at, found: false })),
+        ...found.filter((f) => f.outlet_id === o.id).map((f) => ({ url: f.url, title: f.title, en: false, when: '', found: true })),
+      ],
+    }))
+  }, [activePlace, articles, found, lang])
   const camps = coverageEntries(coverage)
   // Camps the sample missed but the follow-up search found, with how many articles it found.
   const extra = [...found.reduce((m, f) => (coverage[f.camp] ? m : m.set(f.camp, (m.get(f.camp) || 0) + 1)), new Map<string, number>())]
@@ -210,6 +226,8 @@ export function WorldMap({ id, articles, found = NONE, coverage, compact = false
                 aria-label={label(p)}
                 title={`${nameOf(p)} · ${tn('articles', p.total)}`}
                 onPointerEnter={(e) => e.pointerType === 'mouse' && setHover(b.iso)}
+                onFocus={() => setHover(b.iso)}
+                onBlur={() => setHover(null)}
                 onClick={() => toggle(b.iso)}
                 onKeyDown={(e) => e.key === 'Escape' && setSel(null)}
               >
@@ -226,6 +244,31 @@ export function WorldMap({ id, articles, found = NONE, coverage, compact = false
               </button>
             )
           })}
+          {hoverPlace && hoverBubble && (
+            <div
+              className={`fb-tip${hoverBubble.y - hoverBubble.r < 150 ? ' below' : ''}`}
+              dir={lang === 'ar' ? 'rtl' : 'ltr'}
+              aria-hidden="true"
+              style={{ left: Math.min(Math.max(hoverBubble.x, 110), Math.max(110, D - 110)), top: hoverBubble.y - hoverBubble.r < 150 ? hoverBubble.y + hoverBubble.r + 8 : hoverBubble.y - hoverBubble.r - 8 }}
+            >
+              <p className="fb-tip-h">
+                <span className="fb-mini"><Flag a2={hoverPlace.a2} /></span>
+                <b>{nameOf(hoverPlace)}</b>
+                <span className="muted">{tn('articles', hoverPlace.total)}</span>
+              </p>
+              <ul>
+                {hoverPlace.outlets.map((o) => (
+                  <li key={o.id}>
+                    <OutletLogo id={o.id} size={18} />
+                    <span className="fb-tip-name">{names.outlet(o.id)}</span>
+                    <span className="dot" style={{ background: campColor(o.camp) }} />
+                    <span className="fb-tip-n">{o.n + o.found}</span>
+                  </li>
+                ))}
+              </ul>
+              {!compact && <p className="fb-tip-more">{t('mapClickReports')}</p>}
+            </div>
+          )}
         </div>
         {!compact && (
           <div className="fb-key" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
@@ -255,6 +298,30 @@ export function WorldMap({ id, articles, found = NONE, coverage, compact = false
                 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg>
               </button>
             </p>
+            {!compact ? (
+              <div className="fb-reports">
+                {reports.map(({ o, items }) => (
+                  <div key={o.id} className="fb-rep">
+                    <p className="fb-rep-h">
+                      <OutletLogo id={o.id} size={20} />
+                      <a href={href.outlet(o.id)} className="wmap-o-name">{names.outlet(o.id)}</a>
+                      <span className="wmap-o-camp"><span className="dot" style={{ background: campColor(o.camp) }} aria-hidden="true" />{names.camp(o.camp)}</span>
+                    </p>
+                    <ul>
+                      {items.map((r, i) => (
+                        <li key={`${r.url}-${i}`}>
+                          <a href={r.url} target="_blank" rel="noopener noreferrer" {...(r.en ? { lang: 'en', dir: 'ltr' } : { lang: 'ar', dir: 'rtl' })}>{r.title}</a>
+                          <span className="small muted">
+                            {r.when && timeAgo(r.when, lang)}
+                            {r.found && <span className="wmap-o-found"><FoundIcon /> {t('foundLater')}</span>}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            ) : (
             <ul className="wmap-outlets">
               {activePlace.outlets.map((o) => (
                 <li key={o.id}>
@@ -268,6 +335,7 @@ export function WorldMap({ id, articles, found = NONE, coverage, compact = false
                 </li>
               ))}
             </ul>
+            )}
             {!compact && (
               <p className="small muted">{t(activePlace.basis.has('base') && !activePlace.basis.has('backer') ? 'mapBasisBase' : activePlace.basis.has('base') ? 'mapBasisMixed' : 'mapBasisBacker')}</p>
             )}
