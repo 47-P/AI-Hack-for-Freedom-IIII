@@ -6,14 +6,15 @@
  "summary_en": "Syria's defence ministry said four officers, including the navy commander, Maj. Gen. Mohammed al-Saud, were killed and others wounded in an \"accidental error\" at a Saudi naval camp during joint training. Saudi Arabia named no cause and formed a joint investigation committee. Houthi officials told AFP a Yemeni missile strike killed them, and anonymous Syrian officials told Reuters and AP the same; Syria's presidency said the claim was untrue.",
  "first_seen": "2026-12-03T11:18:00Z",
  "last_updated": "2026-12-03T23:11:54Z",
- "article_count": 10,
- "outlet_count": 9,
+ "article_count": 13,
+ "outlet_count": 12,
  "coverage": {
   "european": 2,
   "iran-allies": 2,
   "israel": 2,
   "uae": 2,
-  "saudi-arabia": 2
+  "saudi-arabia": 2,
+  "united-states": 3
  },
  "missing_camps": [
   "independent"
@@ -25,7 +26,8 @@
   "iran-allies": 18,
   "israel": 12,
   "uae": 10,
-  "saudi-arabia": 5
+  "saudi-arabia": 5,
+  "united-states": 10
  },
  "tags": [
   "Syria",
@@ -260,6 +262,71 @@
    "loaded_phrases": [],
    "framing_ar": "يعتمد على البيانين السعودي والسوري ويبرز لجنة التحقيق دون ذكر تبني الحوثيين.",
    "framing_en": "Relies on Saudi and Syrian statements, highlighting the investigation and omitting the Houthi claim."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://arabic.cnn.com/middle-east/article/2026/12/03/egyptian-solidarity-killing-of-syrian-officers-ksa",
+   "title": "بيان مصري بعد مقتل ضباط سوريين في السعودية.. وتقرير يكشف معلومات عن القتلى",
+   "title_en": "Egyptian statement after Syrian officers killed in Saudi Arabia.. and a report reveals details about the dead",
+   "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/03/images/351760.jpg",
+   "published_at": "2026-12-03T16:31:35Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "جماعة الحوثي المدعومة من إيران",
+     "text_en": "the Iran-backed Houthi group",
+     "why_ar": "يربط الحوثيين بإيران في سياق الحرب السعودية.",
+     "why_en": "Links the Houthis to Iran in the context of Saudi Arabia's war."
+    }
+   ],
+   "framing_ar": "يبدأ بتعزية مصر والرواية الرسمية عن حادث خلال التدريب، ولا ينقل رواية الضربة الحوثية.",
+   "framing_en": "Leads with Egypt's condolences and the official training-accident account; does not report the Houthi strike claim."
+  },
+  {
+   "outlet_id": "alhurra",
+   "url": "https://alhurra.com/59195",
+   "title": "تقارير متضاربة بشأن كيفية مقتل عسكريين سوريين في السعودية",
+   "title_en": "Conflicting reports on how Syrian soldiers were killed in Saudi Arabia",
+   "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2015-04-21T000000Z_703777088_GF10000067514_RTRMADP_3_YEMEN-SECURITY.jpg?fit=1200%2C817&ssl=1",
+   "published_at": "2026-12-03T17:33:46Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الذين تصنفهم الولايات المتحدة منظمة إرهابية",
+     "text_en": "whom the United States designates a terrorist organization",
+     "why_ar": "يضيف وصفاً سلبياً للحوثيين من منظور أمريكي.",
+     "why_en": "Adds a negative US-designation label to the Houthis."
+    },
+    {
+     "text": "جماعة الحوثي المتحالفة مع إيران",
+     "text_en": "the Iran-allied Houthi group",
+     "why_ar": "يربط الحوثيين بإيران.",
+     "why_en": "Ties the Houthis to Iran."
+    }
+   ],
+   "framing_ar": "يعنون بتضارب الروايات وينسب كلاً منها إلى أصحابها: الرواية الرسمية عن التدريب، ثم تقارير الوكالات عن هجوم حوثي.",
+   "framing_en": "Headlines the conflicting accounts and attributes each: the official training account, then agency reports of a Houthi attack."
+  },
+  {
+   "outlet_id": "al-monitor",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFFOcFR1S0ZneWpwSWhFMDFjWFBqN3ZoY3A2SFJlSUJwZWYyNWJILTZobVJHNnhUZkVWU0VZeEVfY0VOWE1YNkFMLTJSakNUY3ZfdDdHLVZmS042VVpGRHgyWjFuenVUMDdobUVOWGpSNEp6WDUtV3pOb2VXcDY5MDZ3cUU2cG10eWxOVTMzMHZwTWRCSnViYVJVMHR0Qm5WLURNT24yR2s?oc=5",
+   "title": "مقتل قائد البحرية السورية وآخرين في السعودية: ما يجب معرفته",
+   "title_en": "Syrian navy commander and others killed in Saudi Arabia: what to know",
+   "image": "",
+   "published_at": "2026-12-03T18:23:39Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير تفسيري يقدّم الرواية الرسمية عن الحادث أولاً، ثم تقارير أسوشييتد برس ورويترز عن هجوم حوثي.",
+   "framing_en": "Explainer giving the official accident account first, then AP and Reuters reports of a Houthi attack.",
+   "publisher_url": "https://www.al-monitor.com/ar/originals/2026/12/mqtl-qayd-albhryt-alswryt-wakhryn-fy-alswdyt-ma-yjb-mrfth",
+   "photo": "",
+   "photo_tries": 1
   }
  ],
  "agreed_facts": [
@@ -314,8 +381,8 @@
  ],
  "disputed_claims": [
   {
-   "claim_en": "A Houthi missile strike killed the officers (Houthi officials to AFP; anonymous Syrian officials to Reuters and AP). Syria's presidency called this untrue, speaking to Al Arabiya. BBC Arabic and France 24 reported the claim with attribution.",
-   "claim_ar": "قتلت ضربة صاروخية حوثية الضباط (بحسب مسؤولين حوثيين لفرانس برس، ومسؤولين سوريين لم يُكشف عن أسمائهم لرويترز وأسوشييتد برس). ونفت الرئاسة السورية ذلك في حديث للعربية. ونقلت بي بي سي عربي وفرانس 24 الرواية منسوبة إلى أصحابها.",
+   "claim_en": "A Houthi missile strike killed the officers (Houthi officials to AFP; anonymous Syrian officials to Reuters and AP). Syria's presidency called this untrue, speaking to Al Arabiya. BBC Arabic, France 24, Alhurra and Al-Monitor reported the claim with attribution; CNN Arabic did not report it.",
+   "claim_ar": "قتلت ضربة صاروخية حوثية الضباط (بحسب مسؤولين حوثيين لفرانس برس، ومسؤولين سوريين لم يُكشف عن أسمائهم لرويترز وأسوشييتد برس). ونفت الرئاسة السورية ذلك في حديث للعربية. ونقلت بي بي سي عربي وفرانس 24 والحرة والمونيتور الرواية منسوبة إلى أصحابها، ولم تنقلها سي إن إن بالعربية.",
    "asserted_by": [
     "iran-allies",
     "israel"
@@ -338,7 +405,8 @@
    "asserted_by": [
     "iran-allies",
     "saudi-arabia",
-    "uae"
+    "uae",
+    "united-states"
    ],
    "disputed_by": [
     "iran-allies",
@@ -348,6 +416,7 @@
     "al-ain-news",
     "al-arabiya",
     "al-mayadeen",
+    "cnn-arabic",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": [
@@ -382,12 +451,15 @@
      "camps": [
       "european",
       "saudi-arabia",
-      "uae"
+      "uae",
+      "united-states"
      ],
      "outlets": [
       "al-ain-news",
       "al-arabiya",
+      "alhurra",
       "bbc-news-arabic",
+      "cnn-arabic",
       "sky-news-arabia"
      ]
     },
@@ -444,12 +516,16 @@
      "camps": [
       "iran-allies",
       "israel",
-      "uae"
+      "uae",
+      "united-states"
      ],
      "outlets": [
       "al-ain-news",
       "al-masirah",
       "al-mayadeen",
+      "al-monitor",
+      "alhurra",
+      "cnn-arabic",
       "i24news-arabic",
       "makan-33",
       "sky-news-arabia"
@@ -562,6 +638,15 @@
    "victim_en": "Syrian officers",
    "hero_ar": "لا أحد",
    "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "الضباط السوريون",
+   "victim_en": "Syrian officers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
   }
  ],
  "conflict_flags": [
@@ -581,8 +666,8 @@
    "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (قال مسؤولون حوثيون، حلفاء إيران، إن صاروخهم قتل الضباط)."
   }
  ],
- "editor_note_en": "Checked by hand against the articles on 4 December 2026; the AI analysis was corrected where it was wrong.",
- "editor_note_ar": "رُوجعت يدوياً مقابل نصوص المقالات في 4 ديسمبر 2026، وصُحّح التحليل الآلي حيث أخطأ.",
+ "editor_note_en": "Checked by hand against the articles on 4 December 2026; the AI analysis was corrected where it was wrong. The three American outlets were added after a second hand check the same day.",
+ "editor_note_ar": "رُوجعت يدوياً مقابل نصوص المقالات في 4 ديسمبر 2026، وصُحّح التحليل الآلي حيث أخطأ. وأُضيفت الوسائل الأمريكية الثلاث بعد مراجعة يدوية ثانية في اليوم نفسه.",
  "quiz": {
   "article_index": 7,
   "outlet_id": "al-arabiya",
