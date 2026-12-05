@@ -1,82 +1,189 @@
 {
  "id": "90bfe5fb07f0",
- "headline_ar": "صلاة جمعة موحدة في بغداد بدعوة من الصدر دعماً لإجراءات حكومة الزيدي",
- "headline_en": "Unified Friday prayer in Baghdad at Sadr's call in support of al-Zaidi government measures",
- "summary_ar": "احتشد مصلّون في ساحة التحرير ببغداد، ومعهم تجمع في حي العامرية، تلبية لدعوة مقتدى الصدر إلى صلاة جمعة موحدة دعماً لحملة حكومة علي الزيدي ضد الفساد وتهريب النفط ولحصر السلاح بيد الدولة. وتلا الشيخ محمود الجياشي خطبة للصدر دعا فيها القضاء إلى مساندة الإصلاحات، فيما شكر الزيدي المشاركين والصدر.",
- "summary_en": "Worshippers gathered in Baghdad's Tahrir Square, alongside a gathering in the Amiriya district, answering Muqtada al-Sadr's call for a unified Friday prayer. The prayer backed Prime Minister Ali al-Zaidi's campaign against corruption and oil smuggling and for a state monopoly on arms. Sheikh Mahmoud al-Jayashi read a sermon from Sadr urging the judiciary to back reforms, and Zaidi thanked the participants and Sadr.",
+ "headline_ar": "حشود من أنصار الصدر في بغداد دعماً لإجراءات الزيدي ضد الفساد",
+ "headline_en": "Sadr supporters rally in Baghdad backing PM Zaidi's anti-corruption drive",
+ "summary_ar": "احتشد أنصار مقتدى الصدر يوم الجمعة في ساحة التحرير ببغداد لأداء صلاة موحدة بدعوة منه، دعماً لإجراءات رئيس الوزراء علي الزيدي في مكافحة الفساد وحصر السلاح بيد الدولة. وشهدت منطقة العامرية غرب بغداد تجمعاً مماثلاً، فيما وجّه الزيدي لاحقاً بإعادة النازحين إلى مناطقهم.",
+ "summary_en": "Supporters of Muqtada al-Sadr gathered on Friday in Baghdad's Tahrir Square for a unified prayer at his call, backing PM Ali al-Zaidi's moves against corruption and to put weapons under state control. A similar gathering took place in Amiriya, west Baghdad, and Zaidi later ordered the return of displaced people to their homes.",
  "first_seen": "2026-12-04T05:34:00Z",
- "last_updated": "2026-12-04T13:23:39Z",
- "article_count": 7,
- "outlet_count": 5,
+ "last_updated": "2026-12-05T00:07:56Z",
+ "article_count": 10,
+ "outlet_count": 7,
  "coverage": {
-  "uae": 2,
-  "european": 2,
-  "saudi-arabia": 3
+  "saudi-arabia": 3,
+  "united-states": 2,
+  "european": 1,
+  "iran-allies": 2,
+  "uae": 2
  },
  "missing_camps": [
   "qatar",
-  "iran-allies",
   "israel",
-  "united-states",
   "independent"
  ],
- "blindspot": null,
- "emotion_avg": 22,
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar",
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 24,
  "emotion_by_camp": {
-  "uae": 30,
-  "european": 18,
-  "saudi-arabia": 20
+  "saudi-arabia": 27,
+  "united-states": 25,
+  "european": 10,
+  "iran-allies": 20,
+  "uae": 28
  },
  "tags": [
   "Iraq",
-  "Muqtada al-Sadr",
   "Corruption",
-  "Armed factions"
+  "Muqtada al-Sadr",
+  "Baghdad"
  ],
  "tags_ar": [
   "العراق",
-  "مقتدى الصدر",
   "الفساد",
-  "الفصائل المسلحة"
+  "مقتدى الصدر",
+  "بغداد"
  ],
  "image": {
-  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901539.jpeg.webp?VersionId=N9IJx7lHuMuMiopfVg4aXUX2EPWCjJyP",
+  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1902455.jpeg.webp?VersionId=hqVEy5iCBb._1OHOxzVIxpWyRmLJxJCB",
   "outlet_id": "asharq-al-awsat",
-  "article_url": "https://aawsat.com/node/5348944"
+  "article_url": "https://aawsat.com/node/5349213"
  },
  "articles": [
   {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1909052-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%A7%D9%84%D9%81%D9%88%D8%B6%D9%89-%D8%AA%D9%83%D9%88%D9%86-%D8%A3%D9%82%D9%88%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9",
-   "title": "الزيدي: الفوضى لن تكون أقوى من الدولة",
-   "title_en": "Zaidi: Chaos will not be stronger than the state",
-   "image": "https://www.skynewsarabia.com/images/v2/2026/09/30/1895351/1200/630/1-1895351.jpg",
-   "published_at": "2026-12-04T13:23:39Z",
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5349213",
+   "title": "الصدر يمنح الزيدي «تأييد الشارع»",
+   "title_en": "Sadr grants Zaidi 'the street's endorsement'",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1902455.jpeg.webp?VersionId=hqVEy5iCBb._1OHOxzVIxpWyRmLJxJCB",
+   "published_at": "2026-12-05T00:07:56Z",
    "via": "rss",
-   "emotion": 30,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "السلاح المنفلت",
      "text_en": "unruly weapons",
-     "why_ar": "وصف سلبي للسلاح خارج الدولة",
-     "why_en": "Negative label for arms outside state control"
+     "why_ar": "وصف سلبي للسلاح خارج الدولة يتبنى خطاب الحكومة",
+     "why_en": "Negative label for non-state arms echoing the government line"
     },
     {
-     "text": "الفساد ليس سرقة مال فقط، بل سرقة حلم",
-     "text_en": "corruption is not just stealing money, but stealing a dream",
-     "why_ar": "اقتباس عاطفي يُنقل دون موازنة",
-     "why_en": "Emotive quote relayed without balance"
+     "text": "تأييد الشارع",
+     "text_en": "the street's endorsement",
+     "why_ar": "يقدّم الحشد كتفويض شعبي شامل",
+     "why_en": "Presents the rally as broad popular backing"
     }
    ],
-   "framing_ar": "يقدّم المقال خطاب الزيدي بوصفه تعبيراً عن دولة تتصدى للفوضى بدعم شعبي.",
-   "framing_en": "Presents Zaidi's speech as a state confronting chaos with popular backing."
+   "framing_ar": "يقدّم الحدث كتفويض شعبي من الصدر للزيدي في مواجهة الفساد والسلاح.",
+   "framing_en": "Frames the rally as Sadr handing Zaidi popular backing against corruption and arms."
+  },
+  {
+   "outlet_id": "alhurra",
+   "url": "https://alhurra.com/59470",
+   "title": "“تفويض شعبي” للزيدي",
+   "title_en": "A 'popular mandate' for Zaidi",
+   "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-04T100546Z_964374512_RC2X0PAJ6HY4_RTRMADP_3_IRAQ-SADR-PRAYERS.jpg?fit=1200%2C800&ssl=1",
+   "published_at": "2026-12-04T22:30:54Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تفويض شعبي",
+     "text_en": "popular mandate",
+     "why_ar": "يضفي شرعية شعبية على الحكومة",
+     "why_en": "Confers popular legitimacy on the government"
+    },
+    {
+     "text": "فصائل مسلحة مدعومة من إيران",
+     "text_en": "Iran-backed armed factions",
+     "why_ar": "يربط خصوم الصدر بإيران",
+     "why_en": "Links Sadr's rivals to Iran"
+    }
+   ],
+   "framing_ar": "يقرأ الحشد كدعم مشروط للزيدي شخصياً في سياق خلاف الصدر مع الإطار التنسيقي.",
+   "framing_en": "Reads the rally as conditional personal backing for Zaidi amid Sadr's rift with the Coordination Framework."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261204-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D9%81-%D9%85%D9%86-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D8%AF%D8%B1-%D9%8A%D8%AD%D8%AA%D8%B4%D8%AF%D9%88%D9%86-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AF%D8%B9%D9%85%D8%A7-%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D9%8A-%D8%AD%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%88%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF",
+   "title": "العراق: عشرات الآلاف من أنصار الصدر يحتشدون في بغداد دعما لمساعي \"حصر السلاح ومكافحة الفساد\"",
+   "title_en": "Iraq: tens of thousands of Sadr supporters rally in Baghdad backing efforts to 'confine weapons and fight corruption'",
+   "image": "https://s.france24.com/media/display/0de0fcda-f01a-11f1-a682-6f4f4903fd92/w:1024/p:16x9/2026-12-04T124304Z-1950719427-RC2W0PA7HNQQ-RTRMADP-3-IRAQ-POLITICS.jpg",
+   "published_at": "2026-12-04T19:57:10Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تغطية إخبارية مقتضبة تنسب أهداف الحشد إلى أصحابها.",
+   "framing_en": "Brief wire-style report attributing the rally's aims to its organisers."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNd2hhb0plMWE1WmI2Uk1vYUtPLVZFVXMxeFlUYUNadjlaZ3dVSVNMaXBHRVhOanQ5SDcxX2g0X3JEMFM2SzdqLVNJNEw3Q0hWckNsbG5LY1dUV3hyejlhZTR2U2tkd2t4dF83TWM2ZUN6M2NxdDYxRklYWnNQOGlfbkV4SXM4T3VnRXh0cFFTSmVnLTVyVGZoZnljNUpMZ0xVUXh0V3A5eWJ3UDMwS3kyMFZNWHpCelFHM0szSTBYbTZ5UHN6MVBiamtvV1NXRENIQThGdzhwRktuWXhWOElmQ1lrZi1QZGF0ZzYtVl9RbXREaUF4Wlkybm9mRE13OGVPZjVOeXVfcGlBT2ZRTE9takRVb1pWeTlZWFB6SmtUZFlKb1NZVExpWXk4bUFXT2Y0U3FHWFVOTWpUM09QZkUxMzN3eGgzQlZaVFBKb3JxSE9BYVVjbENVWnhHcFZCZ0MyWXhwWjhwTFM0WXVzTWRvRHZjckdKR3hoa3hQT3NoM3hha1FEd0dkVDFDUmgxVTAzdEpPeUdhSC12aHZQQ2E5aVNiQVpKQlV2Um0zbkVTc0xlQ0YxWXhOQlRvSlFtYlJtR2x2cWlJZGstX09FX0hOYUZTckctOVpnMFoxU3JRNkRsTDlya3hTd1JOU3FjQ2w5dGFlUWg2MHJ3T0R3QjhkN2NGcHlyWFRkbm9HandOLWtXbnA3cC02eXVMSHJqbnA5ZFQtVUNR?oc=5",
+   "title": "حشود في بغداد دعماً لإجراءات الزيدي.. و«جمعة الغضب» في لبنان",
+   "title_en": "Crowds in Baghdad back Zaidi's measures... and a 'Friday of Rage' in Lebanon",
+   "image": "",
+   "published_at": "2026-12-04T19:22:53Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "جمعة الغضب",
+     "text_en": "Friday of Rage",
+     "why_ar": "تسمية تعبوية لاحتجاجات لبنان",
+     "why_en": "Mobilising label for the Lebanon protests"
+    }
+   ],
+   "framing_ar": "يضع حشد بغداد جنباً إلى جنب مع احتجاجات لبنان.",
+   "framing_en": "Pairs the Baghdad rally with protests in Lebanon."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWEQ0djE5UUZKRzg1dTcyRnRtaGhCaDVjRHAya2labDkwYnJxMUFtaEdMTXdrQnA0YUxOSFdIVkNucEd0cThseHlVd2lOUXRSSDBnTWJqakloSEs0dmRpMnQ0dVhDTlJpY3hsRUtiQ1JTY29QUDBYUU5vTkppdWJuQnVBdDllTktSY3NTLVY5TFprS00yLWZmUFhJSHdYcXY2NnNacGZmcTk2bDlPVTEzdkxqSlpzbWhfNWVqZ3p0N0VtVUFBY2tSN1dFQ0cwbC1Qc2VWU3NUdUJGNDh0eEw5OTFHY2RrSGVwU2VVbkd0b3pVVE1KTF96aVhWenpVVk1JYzlIRXpfclN1ek1tTGN5U1lGLWQ2cF81VVJfNWdvaFRDQUZKU2loSVdfdFVSVlc5eVFqOG0tQ0t2NW5vbUN6bWZjWGhZWERUNV9iNFFnQ2RmQQ?oc=5",
+   "title": "حشود داعمة لإجراءات مكافحة الفساد",
+   "title_en": "Crowds supporting anti-corruption measures",
+   "image": "",
+   "published_at": "2026-12-04T14:35:32Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان محايد يركّز على مكافحة الفساد.",
+   "framing_en": "Neutral headline focused on anti-corruption."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaTZ1T2JZU0FVcFVtZUJBdThwSk1ZUTJxOGpVaVVacmo3Nlk3QkV5elVtZUY0d0UyQmV0anM3dlpzelNyWE9FTktvVzZWcFdKaW5KUWhrZXJaM0Niel83R1JGeDNZYURJdWJ2R00wNVVHQ1RFRjUtSjJIVi16WEpCXzF2aUFucnEwbXJnSndqM0Z2MVBfNE13cmVBSmM0cHl0NkMtbGZCX1pvSXlKekE?oc=5",
+   "title": "\"العراق ذو سيادة وريادة\".. الصدر يعلّق بعد الاستجابة لدعوته لـ\"صلاة جمعة موحدة\" ضد الفساد",
+   "title_en": "'Iraq is sovereign and leading'.. Sadr comments after response to his call for a 'unified Friday prayer' against corruption",
+   "image": "",
+   "published_at": "2026-12-04T12:27:56Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "العراق ذو سيادة وريادة",
+     "text_en": "Iraq is sovereign and leading",
+     "why_ar": "شعار وطني منقول عن الصدر",
+     "why_en": "Nationalist slogan quoted from Sadr"
+    }
+   ],
+   "framing_ar": "يبرز تعليق الصدر وخطابه السيادي.",
+   "framing_en": "Highlights Sadr's comment and sovereignty message."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1909006-%D8%A7%D9%84%D8%B5%D8%AF%D8%B1-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D8%AF%D8%B9%D9%85-%D8%AC%D9%87%D9%88%D8%AF-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF",
    "title": "الصدر يدعو القضاء العراقي إلى دعم جهود مكافحة الفساد",
-   "title_en": "Sadr calls on Iraqi judiciary to support anti-corruption efforts",
+   "title_en": "Sadr calls on Iraq's judiciary to back anti-corruption efforts",
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909004/1200/630/1-1909004.jpg",
    "published_at": "2026-12-04T10:38:38Z",
    "via": "rss",
@@ -86,81 +193,61 @@
     {
      "text": "الأموال المنهوبة",
      "text_en": "the looted funds",
-     "why_ar": "يفترض النهب بصيغة قاطعة",
-     "why_en": "States looting as settled fact"
+     "why_ar": "يفترض النهب كأمر ثابت",
+     "why_en": "Presents looting as established"
     },
     {
-     "text": "مشهد غير مألوف",
-     "text_en": "an unfamiliar scene",
-     "why_ar": "يمنح الحملة طابعاً استثنائياً إيجابياً",
-     "why_en": "Casts the campaign as positively unprecedented"
+     "text": "حشود غفيرة",
+     "text_en": "vast crowds",
+     "why_ar": "يضخّم حجم المشاركة",
+     "why_en": "Emphasises turnout size"
     }
    ],
-   "framing_ar": "يركز على خطبة الصدر ويصوّر الحشود دعماً شاملاً لحملة الإصلاح والملاحقات القضائية.",
-   "framing_en": "Focuses on Sadr's sermon and portrays the crowds as broad support for reform and prosecutions."
+   "framing_ar": "يقدّم الحدث كجزء من حملة حكومية وقضائية جادة ضد الفاسدين.",
+   "framing_en": "Frames the event as part of a serious government and judicial campaign against the corrupt."
   },
   {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261204-%D9%85%D9%82%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%B5%D8%AF%D8%B1-%D9%8A%D8%AD%D8%B4%D8%AF-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AF%D8%B9%D9%85%D8%A7-%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-   "title": "مقتدى الصدر يحشد أنصاره في بغداد دعما لإجراءات الإصلاح في العراق",
-   "title_en": "Muqtada al-Sadr mobilises his supporters in Baghdad in support of reform measures in Iraq",
-   "image": "https://s.france24.com/media/display/dc67dd90-efd8-11f1-8a88-39135063a4e7/w:1024/p:16x9/AR-20261204-110830-111205-CS.jpg",
-   "published_at": "2026-12-04T12:40:05Z",
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1908986-%D8%B5%D9%84%D8%A7%D8%A9-%D8%AC%D9%85%D8%B9%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%D8%A7%D8%AA",
+   "title": "صلاة جمعة موحدة في بغداد.. والزيدي يتابع الترتيبات",
+   "title_en": "Unified Friday prayer in Baghdad.. and Zaidi follows the arrangements",
+   "image": "https://www.skynewsarabia.com/images/v2/2026/11/30/1908095/1200/630/1-1908095.jpg",
+   "published_at": "2026-12-04T09:59:30Z",
    "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يقدّم الحشد حراكاً شعبياً ذا بعد سياسي يدعم مسار الدولة ضد الفساد.",
-   "framing_en": "Frames the rally as a popular movement with a political dimension backing the state against corruption."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5348944",
-   "title": "حشود غفيرة في بغداد لأداء صلاة موحدة دعماً لخطوات الحكومة في محاربة الفساد",
-   "title_en": "Massive crowds in Baghdad for unified prayer in support of government's steps to fight corruption",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901539.jpeg.webp?VersionId=N9IJx7lHuMuMiopfVg4aXUX2EPWCjJyP",
-   "published_at": "2026-12-04T11:08:52Z",
-   "via": "rss",
-   "emotion": 30,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "صلاة الجمعة المليونية الموحدة",
-     "text_en": "the million-strong unified Friday prayer",
-     "why_ar": "تضخيم حجم المشاركة نقلاً عن الزيدي",
-     "why_en": "Amplifies turnout, quoting Zaidi"
-    },
-    {
-     "text": "اليد التي ستمتد على شباب (حزب الله) والمقاومة سنقطعها",
-     "text_en": "the hand that reaches for Hezbollah's youth and the resistance, we will cut off",
-     "why_ar": "تهديد من سياق لبناني مُدرج إلى جانب الخبر العراقي",
-     "why_en": "Threat from a Lebanese story placed alongside the Iraqi report"
+     "text": "الجمعة المليونية",
+     "text_en": "the million-strong Friday",
+     "why_ar": "وصف رسمي يضخّم الحشد",
+     "why_en": "Official label inflating the turnout"
     }
    ],
-   "framing_ar": "يربط الصلاة بحملة الحكومة ضد الفساد وكتائب حزب الله، ويضعها بجوار مواجهة حزب الله في لبنان.",
-   "framing_en": "Ties the prayer to the government's campaign against corruption and Kataib Hezbollah, placing it beside Hezbollah's standoff in Lebanon."
+   "framing_ar": "يعتمد رواية مكتب رئيس الوزراء ويبرز رعاية الحكومة للحدث.",
+   "framing_en": "Relies on the PM office's account, stressing government oversight of the event."
   },
   {
    "outlet_id": "al-arabiya",
    "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQNVNwb1F6V2pwa0dlMmxJX2tJSDVYazVkRFNZZHRRSzM4NUUyWG4yX2FRby0ydEtOY0VrQkZNVC14aEd4LTFneVB2UUhPbmVZLW11MGRsQTEwb08tQ3FPVlFrM3ZFUlJOYjZRNy1WN3RGTzdmQXk2RjJRaU1nWjhZNHVMTk9sMl9DamQzc0N0b1Z2UHVjSHN4QS1nMTVUdkdGalZDZXlmTkNQNGxHT2VfdEVlTDM3TktJb0UydG14QkFqTUN2cF9udV96UEpCSWxIMWE0WEgtLXp5ZjhfdTlkR0MxMUdqSnJqSWY2NWJodHdWcWZHQ2RlcDlGelRkZ3NfRVljbEdDeWlxdEUwM2ptMTJaWm15XzU4ZEZCckktdjdnenNKcTVFQURDTGJLaGpsdFlydnljSkQ4WkNzQ2ZmWWdYbi1lZE5tcFV1WXJ1c1ZUdVJiMHh0d2xzU1VrWHpDLTQzODZja3ZuRDRDT1ZZcmZTeFpLc3dhY050REM0TlVXUTE4YU9mQU41eVRjXzZDUUFsSm9PcjJrbG5IcjBWWjF4clQ1cVA3RHpnUWJhZ0gwLXB2RGVuNGpybmdJUkhSMGFIMU93YnF5Zi1QWmY0a1UzWTBnQ3VGVEdheTN6Q180UHJMNTV3Zm9FUzc0SjBnRmMwUlJvOGR6RVXSAYAEQVVfeXFMTlR5d0tLRl9uVGxFdFhJczJCS2RMUWpHUlU3TVFSaWtxVVNkSS1BUTByR21IRG5uSVNkNWhFVVg5ckVjRVR2MnhfU2xwdDd4T2tCS05hNEVtc2F5OTBRclNlV3lWSTJKSHlqY252cGxTZF9TTFdfU05FemNQdFNpaGxkRmYyeEtzUlk2U3QzYWttOFM0aEtfc1p3WUZETWpWTnpaSzFjWlAwQXRnTGlkZlYwX2RxdFk5QTF1UWV1MzI5dnUzNkozSkQ3WHNEcENvRVdxcWhNQ3dSaWhDaG9zSXNIaENDS241bC1XLXNZMmFCalNneUlhNmhxWld2SEg3NDRfUEJpTVlfeGp1SnZjd3FCNUJEM3hMbVBwc1Q0MTdqU1RUMlhhYmhIWDhRUkxsUE5kVUtkMFRfa3ZzZHpRWVJQRzM0ZE8xNW1DNXhNSi1IYXBCZnM1WTdwbjZTemtmX1o4QUFZRmNWLXVTVXNNWmdEVGt4aDB1azFmMFo0dVBFRkktem8wRldrN2pMb002VWJpNFp6TUNqeUJrNDVUU3VISDJnTTZwQThtQ081emY1eGdTTW80R1RDMFQ4X1I2am9BMFZwX09IbnhnVXItZURwVjNTbWlIcmRBUDJST0I3cDNVQ1k0ZzEzd0lfR1lFYW9iS1otU2VqQnBQcGVDQ3g?oc=5",
-   "title": "الزيدي يثمن متظاهري التحرير.. والصدر يدعم المضي بحصر السلاح",
-   "title_en": "Zaidi praises Tahrir protesters.. and Sadr backs pressing ahead with confining weapons to the state",
+   "title": "الزيدي يثمن متظاهري التحرير.. \"الفساد سرق أحلامنا\"",
+   "title_en": "Zaidi praises the Tahrir demonstrators: 'Corruption stole our dreams'",
    "image": "",
    "publisher_url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/04/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D8%AB%D9%85%D9%86-%D9%85%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%8A-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%B5%D8%AF%D8%B1-%D9%8A%D8%A4%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D8%B6%D9%8A-%D8%A8%D8%AD%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD",
    "published_at": "2026-12-04T10:19:00Z",
    "via": "google_news",
-   "emotion": 15,
-   "emotion_label": "calm",
+   "emotion": 40,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "متظاهري التحرير",
-     "text_en": "Tahrir protesters",
-     "why_ar": "يصف المصلين بالمتظاهرين ما يبرز الطابع السياسي",
-     "why_en": "Calls worshippers protesters, stressing the political nature"
+     "text": "الفساد سرق أحلامنا",
+     "text_en": "corruption stole our dreams",
+     "why_ar": "عبارة عاطفية منقولة عن الزيدي",
+     "why_en": "Emotive quote from Zaidi"
     }
    ],
-   "framing_ar": "يبرز التقاء الزيدي والصدر حول حصر السلاح.",
-   "framing_en": "Highlights Zaidi and Sadr converging on disarmament.",
+   "framing_ar": "يبرز خطاب الزيدي العاطفي وإشادته بالمتظاهرين.",
+   "framing_en": "Spotlights Zaidi's emotive message and praise for the protesters.",
    "photo": "",
    "photo_tries": 1
   },
@@ -168,7 +255,7 @@
    "outlet_id": "al-arabiya",
    "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNblZ4VW1yUS15d1BGY24wbk9xNlN1M1JIcERlZEVHX0Vranl0YW1aNGxESlR1M3gtT2hFYnh6eXNQNUduYmtpS1VRT1AxUVd0dnNDLS1yRkVHUnlkUjJUWndEN0xUZzZpa0ZVMXc0dDdXQXUtcF9RMXZsZHhjVERxR1dDZ1AxWWFEcG1KTHdTU0Z4aExVNnhVUzE5NEZXd3VTbnZFZGlVWTZHc29KeE1rZnVXZEFla2ZVTFZQd2NVTENXTk1WMWlWcEpYN2l6SlNqOTEyQUs0d3BySERkbkw1OUlkRzNVcnBKRnNYMlRIUzJQU0FHTy1ZOE56eVUzTHdLQ1NYZmtuUmFpOVFtWTBJamtOZzUwUW1YRmtiaTU2SGRHek5VY3ZKS1A2S2dsT213clZhbFdkYmZsQ2FtdUZ1RVFlT3M0NGhQeHg2OEhRUUR1N2d1cm5ERHREa3V6OE1oZVpadFVIa0lvVjRsNmNnNF90bjBYbllnMldGem9lSm9BWlRNSTNidnl4NkZ4WF8wZVN2UHREOVBFYnBlT3hfYks4Y0xBVkhCQW1OYWE4R2phZHhVUGlfMXBkUUY4R1I1OUlvazJpcHc2Z29BdlpHSDBqb2F3V1N6QVRN0gHgA0FVX3lxTE9UUXU3VWY5dWZDZnNhUDF0dTQ1NTg1OEJOSGxTaXM5SWlMVzV4Sm5xUzdwV3V3bHJ4UlAxc1JwZ2dkS3NkeEtLS3FNUUpvanpJdTJzTDkyUkR3aUp0S3ZzdXd1ZGY0bFR3VUZ4WThEQmRlOUZjeU9fZldZQ0JPOEMyOFE0SHRicXRmUUZGWkE5c0E1TGpxaUp1RGNPZTZucnd3bi1ORFlKQS03ZVg2ZzBkVjNWVlVkRXJwVl9VeURZYnFpZnBWLS1OMG9RX2ozQTZFQlZyOW1mczFUMm5jdHRJSlB6Y3NKekliY3JXUVI0aXhUSnZjckhGMWZPeGp5ajdJZVZ1LWdsTmNIY3pGOW9NSVBxWHZoMDNmX2hmWEFWRjNVQlhTY2k3akxaT055amZlUm5kVnNQbmN1QmpzTk9YdEVnVzhFRXAtbmhyUWJ0Z2phdkRLZXRraGFBVTg3MHdnR1ZwRFFyUTFHVnROUHVtZEg0YW9oVjh5Rm9XdHB6YnZzMnlhMVpPUVdOUHFhMWNvWDFGWFB1eDVvUUdyemlRYkI3UDdQVjQ3aWF2eE9BRWt4c0lpd19fdXEyM0IyTXVqYk5iZHN1SGRHOGhpQk1uejhnaUNHQWwxQmNMQzRybQ?oc=5",
    "title": "حشود تتوافد إلى بغداد لإقامة صلاة موحدة.. دعما للزيدي",
-   "title_en": "Crowds flock to Baghdad for unified prayer.. in support of Zaidi",
+   "title_en": "Crowds stream into Baghdad for a unified prayer.. in support of Zaidi",
    "image": "",
    "publisher_url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/04/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%AF%D8%B9%D9%85%D8%A7-%D9%84%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%88%D8%AD%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD",
    "published_at": "2026-12-04T05:34:00Z",
@@ -176,166 +263,138 @@
    "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يصوّر الصلاة دعماً شعبياً مباشراً للزيدي.",
-   "framing_en": "Frames the prayer as direct popular support for Zaidi.",
+   "framing_ar": "يقدّم الحشد كدعم مباشر للزيدي.",
+   "framing_en": "Presents the gathering as direct support for Zaidi.",
    "photo": "",
    "photo_tries": 1
-  },
-  {
-   "outlet_id": "dw-arabic",
-   "url": "https://www.dw.com/ar/أنصار-الصدر-يحتشدون-في-بغداد-دعماً-لجهود-الزيدي-لتعزيز-سيطرة-الدولة/live-80125650?maca=ara-rss-ar-all-1125-xml-mrss",
-   "title": "أنصار الصدر يحتشدون في بغداد دعماً لجهود الزيدي لتعزيز سيطرة الدولة",
-   "title_en": "Sadr supporters rally in Baghdad in support of Zaidi's efforts to strengthen state control",
-   "image": "https://static.dw.com/image/67240913_6.jpg",
-   "published_at": "2026-12-04T06:35:00Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "رئيس وزراء العراق الإصلاحي",
-     "text_en": "Iraq's reformist prime minister",
-     "why_ar": "يمنح الزيدي صفة إيجابية",
-     "why_en": "Gives Zaidi a positive label"
-    },
-    {
-     "text": "نفط مسروق من الدولة",
-     "text_en": "oil stolen from the state",
-     "why_ar": "يصف النفط المهرب بالمسروق",
-     "why_en": "Describes smuggled oil as stolen"
-    }
-   ],
-   "framing_ar": "يقدّم الحشد استعراضاً لقوة الصدر وتحالفاً سياسياً مع الزيدي ضد الفصائل المتحالفة مع إيران، مع الإشارة إلى محدودية التقدم.",
-   "framing_en": "Presents the rally as a show of Sadr's strength and a political alliance with Zaidi against Iran-allied factions, noting limited progress."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "احتشدت جموع كبيرة في ساحة التحرير ببغداد يوم الجمعة تلبية لدعوة مقتدى الصدر إلى صلاة موحدة.",
-   "text_en": "Large crowds gathered in Baghdad's Tahrir Square on Friday at Muqtada al-Sadr's call for a unified prayer.",
+   "text_ar": "احتشد أنصار مقتدى الصدر في بغداد يوم الجمعة.",
+   "text_en": "Muqtada al-Sadr's supporters rallied in Baghdad on Friday.",
    "highlights_ar": [
-    "جموع كبيرة",
-    "ساحة التحرير",
-    "مقتدى الصدر"
+    "أنصار مقتدى الصدر",
+    "بغداد",
+    "الجمعة"
    ],
    "highlights_en": [
-    "Large crowds",
-    "Tahrir Square",
-    "Muqtada al-Sadr's"
+    "Muqtada al-Sadr's supporters",
+    "Baghdad",
+    "Friday"
    ]
   },
   {
-   "text_ar": "جاءت الصلاة دعماً لإجراءات حكومة علي الزيدي في مكافحة الفساد وتهريب النفط.",
-   "text_en": "The prayer was held in support of Ali al-Zaidi's government and its drive against corruption and oil smuggling.",
+   "text_ar": "جاء التجمع دعماً لإجراءات رئيس الوزراء علي الزيدي ضد الفساد.",
+   "text_en": "The gathering was in support of the measures of PM Ali al-Zaidi against corruption.",
    "highlights_ar": [
-    "حكومة علي الزيدي",
-    "مكافحة الفساد",
-    "تهريب النفط"
+    "دعماً لإجراءات",
+    "علي الزيدي",
+    "الفساد"
    ],
    "highlights_en": [
-    "Ali al-Zaidi's government",
-    "corruption",
-    "oil smuggling"
+    "support of the measures",
+    "Ali al-Zaidi",
+    "corruption"
    ]
   },
   {
-   "text_ar": "شهد حي العامرية غربي بغداد تجمعاً مماثلاً للمصلين.",
-   "text_en": "The Amiriya district in western Baghdad saw a similar gathering of worshippers.",
+   "text_ar": "أقيمت صلاة موحدة في ساحة التحرير استجابة لدعوة الصدر.",
+   "text_en": "A unified prayer was held in Tahrir Square in response to Sadr's call.",
    "highlights_ar": [
-    "حي العامرية"
+    "صلاة موحدة",
+    "ساحة التحرير"
    ],
    "highlights_en": [
-    "Amiriya district"
-   ]
-  },
-  {
-   "text_ar": "نشرت السلطات قوات أمنية لتأمين المصلين وأغلقت طرقاً مؤقتاً.",
-   "text_en": "Authorities deployed security forces to protect the worshippers and temporarily closed roads.",
-   "highlights_ar": [
-    "قوات أمنية",
-    "طرقاً"
-   ],
-   "highlights_en": [
-    "security forces",
-    "roads"
-   ]
-  },
-  {
-   "text_ar": "تضمنت أهداف الحملة حصر السلاح بيد الدولة وإنفاذ القانون.",
-   "text_en": "The campaign's goals included a state monopoly on weapons and enforcing the law.",
-   "highlights_ar": [
-    "حصر السلاح بيد الدولة"
-   ],
-   "highlights_en": [
-    "state monopoly on weapons"
+    "unified prayer",
+    "Tahrir Square"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "المشاركة كانت حشوداً غفيرة أو مليونية",
-   "claim_en": "Turnout was massive or million-strong",
+   "claim_ar": "حجم الحشود بلغ الآلاف",
+   "claim_en": "The crowds numbered in the thousands",
    "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "european",
+    "uae",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "alhurra",
+    "france-24-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "الحشود بلغت عشرات الآلاف",
+   "claim_en": "The crowds numbered tens of thousands",
+   "asserted_by": [
+    "european",
+    "united-states"
+   ],
+   "disputed_by": [
     "saudi-arabia",
     "uae"
    ],
+   "asserted_by_outlets": [
+    "alhurra",
+    "france-24-arabic"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "الصلاة كانت «جمعة مليونية» بحسب مكتب رئيس الوزراء",
+   "claim_en": "The prayer was a 'million-strong Friday', per the PM's office",
+   "asserted_by": [
+    "uae"
+   ],
    "disputed_by": [
-    "european"
+    "european",
+    "saudi-arabia",
+    "united-states"
    ],
    "asserted_by_outlets": [
-    "asharq-al-awsat",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": [
-    "dw-arabic",
+    "alhurra",
+    "asharq-al-awsat",
     "france-24-arabic"
    ]
   },
   {
-   "claim_ar": "تجمع العامرية كان تجمعاً منفصلاً نظمه ديوان الوقف السني",
-   "claim_en": "The Amiriya gathering was a separate event organised by the Sunni Endowment",
+   "claim_ar": "دعم الصدر للزيدي مشروط باستمرار الإصلاح وقد يُسحب",
+   "claim_en": "Sadr's support for Zaidi is conditional on continued reform and could be withdrawn",
    "asserted_by": [
-    "european"
+    "united-states"
    ],
-   "disputed_by": [
-    "uae"
-   ],
+   "disputed_by": [],
    "asserted_by_outlets": [
-    "dw-arabic"
+    "alhurra"
    ],
-   "disputed_by_outlets": [
-    "sky-news-arabia"
-   ]
+   "disputed_by_outlets": []
   },
   {
-   "claim_ar": "دعم الصدر للزيدي يخدم أيضاً سعيه لإضعاف خصومه داخل البيت الشيعي",
-   "claim_en": "Sadr's support for Zaidi also serves his aim of weakening rivals within the Shiite political camp",
+   "claim_ar": "ممثل الصدر الذي ألقى الكلمة هو الشيخ حميد الجياشي",
+   "claim_en": "Sadr's representative who read the speech was Sheikh Hamid al-Jiyashi",
    "asserted_by": [
-    "european"
-   ],
-   "disputed_by": [
-    "saudi-arabia",
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "dw-arabic"
-   ],
-   "disputed_by_outlets": [
-    "asharq-al-awsat",
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "الزيدي لم يحرز سوى تقدم محدود في نزع سلاح الفصائل",
-   "claim_en": "Zaidi has made only limited progress in disarming the factions",
-   "asserted_by": [
-    "european"
+    "united-states"
    ],
    "disputed_by": [
     "uae"
    ],
    "asserted_by_outlets": [
-    "dw-arabic"
+    "alhurra"
    ],
    "disputed_by_outlets": [
     "sky-news-arabia"
@@ -344,68 +403,138 @@
  ],
  "word_choices": [
   {
-   "concept_ar": "المشاركون في الصلاة",
-   "concept_en": "The participants",
+   "concept_ar": "طبيعة الدعم الشعبي",
+   "concept_en": "Nature of the popular backing",
    "terms": [
     {
-     "term": "المصلين",
-     "term_en": "worshippers",
+     "term": "تفويض شعبي",
+     "term_en": "popular mandate",
      "camps": [
-      "european",
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    },
+    {
+     "term": "تأييد الشارع",
+     "term_en": "the street's endorsement",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "حشود داعمة",
+     "term_en": "supporting crowds",
+     "camps": [
+      "iran-allies",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف التجمع",
+   "concept_en": "Naming the gathering",
+   "terms": [
+    {
+     "term": "صلاة موحدة",
+     "term_en": "unified prayer",
+     "camps": [
+      "saudi-arabia",
+      "united-states"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "alhurra",
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "الجمعة المليونية",
+     "term_en": "the million-strong Friday",
+     "camps": [
       "uae"
      ],
      "outlets": [
-      "dw-arabic",
       "sky-news-arabia"
      ]
     },
     {
-     "term": "أنصار الصدر",
-     "term_en": "Sadr's supporters",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "dw-arabic",
-      "france-24-arabic"
-     ]
-    },
-    {
      "term": "متظاهري التحرير",
-     "term_en": "Tahrir protesters",
+     "term_en": "the Tahrir protesters",
      "camps": [
       "saudi-arabia"
      ],
      "outlets": [
       "al-arabiya"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "concept_ar": "ملف السلاح",
+   "concept_en": "The weapons issue",
+   "terms": [
     {
-     "term": "حشود غفيرة",
-     "term_en": "massive crowds",
+     "term": "السلاح المنفلت",
+     "term_en": "unruly weapons",
      "camps": [
-      "saudi-arabia",
-      "uae"
+      "saudi-arabia"
      ],
      "outlets": [
-      "asharq-al-awsat",
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "حصر السلاح بيد الدولة",
+     "term_en": "confining weapons to the state",
+     "camps": [
+      "european",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra",
+      "france-24-arabic",
       "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "ميليشيا",
+     "term_en": "militia",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
      ]
     }
    ]
   },
   {
-   "concept_ar": "وصف مقتدى الصدر",
-   "concept_en": "How Muqtada al-Sadr is described",
+   "concept_ar": "وصف الصدر",
+   "concept_en": "Describing Sadr",
    "terms": [
     {
-     "term": "زعيم التيار الوطني",
-     "term_en": "leader of the National Current",
+     "term": "الزعيم الشيعي",
+     "term_en": "the Shiite leader",
      "camps": [
-      "uae"
+      "european",
+      "saudi-arabia",
+      "united-states"
      ],
      "outlets": [
-      "sky-news-arabia"
+      "alhurra",
+      "asharq-al-awsat",
+      "france-24-arabic"
      ]
     },
     {
@@ -417,167 +546,125 @@
      "outlets": [
       "sky-news-arabia"
      ]
-    },
-    {
-     "term": "زعيم التيار الصدري",
-     "term_en": "leader of the Sadrist movement",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "france-24-arabic"
-     ]
-    },
-    {
-     "term": "الزعيم الشيعي",
-     "term_en": "the Shiite leader",
-     "camps": [
-      "european",
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat",
-      "dw-arabic"
-     ]
-    },
-    {
-     "term": "رجل دين نافذ",
-     "term_en": "an influential cleric",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "dw-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "السلاح خارج الدولة",
-   "concept_en": "Weapons outside state control",
-   "terms": [
-    {
-     "term": "السلاح المنفلت",
-     "term_en": "loose/unruly weapons",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "حصر السلاح بيد الدولة",
-     "term_en": "confining weapons to the state's hands",
-     "camps": [
-      "european",
-      "saudi-arabia",
-      "uae"
-     ],
-     "outlets": [
-      "al-arabiya",
-      "asharq-al-awsat",
-      "dw-arabic",
-      "sky-news-arabia"
-     ]
     }
    ]
   }
  ],
  "blame_map": [
   {
-   "camp": "uae",
-   "villain_ar": "الفاسدون والسلاح المنفلت",
-   "villain_en": "The corrupt and unruly weapons",
-   "victim_ar": "الشعب العراقي وسكان إقليم كردستان",
-   "victim_en": "Iraqi people and Kurdistan residents",
+   "camp": "saudi-arabia",
+   "villain_ar": "الفساد والسلاح المنفلت",
+   "villain_en": "Corruption and unruly weapons",
+   "victim_ar": "العراقيون والنازحون",
+   "victim_en": "Iraqis and the displaced",
    "hero_ar": "الزيدي والصدر",
    "hero_en": "Zaidi and Sadr"
   },
   {
-   "camp": "european",
-   "villain_ar": "الفساد وتهريب النفط، وكتائب حزب الله وسلطات كردستان المتهمة بالتهريب",
-   "villain_en": "Corruption and oil smuggling; Kataib Hezbollah and Kurdish authorities accused of smuggling",
-   "victim_ar": "الدولة العراقية ومواردها",
-   "victim_en": "The Iraqi state and its resources",
-   "hero_ar": "حكومة الزيدي بدعم من أنصار الصدر",
-   "hero_en": "Zaidi's government backed by Sadr's supporters"
+   "camp": "united-states",
+   "villain_ar": "الفساد والميليشيات",
+   "villain_en": "Corruption and militias",
+   "victim_ar": "النازحون",
+   "victim_en": "The displaced",
+   "hero_ar": "الزيدي بدعم مشروط من الصدر",
+   "hero_en": "Zaidi, with Sadr's conditional backing"
   },
   {
-   "camp": "saudi-arabia",
-   "villain_ar": "الفساد وكتائب حزب الله المرتبطة بتهريب النفط",
-   "villain_en": "Corruption and Kataib Hezbollah linked to oil smuggling",
-   "victim_ar": "ثروات العراق",
-   "victim_en": "Iraq's wealth",
-   "hero_ar": "حكومة الزيدي والحشود الداعمة لها",
-   "hero_en": "Zaidi's government and the crowds backing it"
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الفساد",
+   "villain_en": "Corruption",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "الفاسدون",
+   "villain_en": "The corrupt",
+   "victim_ar": "العراق والمال العام",
+   "victim_en": "Iraq and public funds",
+   "hero_ar": "الصدر والزيدي والقضاء",
+   "hero_en": "Sadr, Zaidi and the judiciary"
   }
  ],
  "conflict_flags": [],
  "quiz": {
   "article_index": 3,
-  "outlet_id": "asharq-al-awsat",
-  "camp": "saudi-arabia",
-  "headline": "حشود غفيرة في بغداد لأداء صلاة موحدة دعماً لخطوات الحكومة في محاربة الفساد",
-  "headline_en": "Massive crowds in Baghdad for unified prayer in support of government's steps to fight corruption",
-  "why_en": "The headline uses \"huge crowds\" (حشود غفيرة) and presents the prayer as support for the government's steps against corruption, foregrounding the scale of the turnout and the government's agenda.",
-  "why_ar": "يستخدم العنوان عبارة \"حشود غفيرة\" ويقدّم الصلاة على أنها دعم لخطوات الحكومة في محاربة الفساد، فيُبرز حجم المشاركة وأجندة الحكومة."
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "حشود في بغداد دعماً لإجراءات الزيدي.. و«جمعة الغضب» في لبنان",
+  "headline_en": "Crowds in Baghdad back Zaidi's measures... and a 'Friday of Rage' in Lebanon",
+  "why_en": "The headline pairs the Baghdad rally with Lebanon's \"Day of Rage\" Friday, linking Iraqi and Lebanese street mobilization in a single regional frame.",
+  "why_ar": "يربط العنوان حشود بغداد بـ«جمعة الغضب» في لبنان، فيضع التحرك الشعبي في العراق ولبنان ضمن إطار إقليمي واحد."
  },
  "visuals": {
-  "summary_en": "Sky News Arabia illustrated the story with formal portraits of the two leaders, al-Zaidi and Sadr, while France 24, DW and Asharq Al-Awsat showed the crowds at the gathering. Asharq Al-Awsat's photo foregrounds Iraqi flags and seated elders, and DW's centres a large portrait of Sadr held by supporters.",
-  "summary_ar": "اختارت سكاي نيوز عربية صوراً رسمية للزعيمين الزيدي والصدر، بينما عرضت فرانس 24 ودويتشه فيله والشرق الأوسط الحشود في التجمع. وتبرز صورة الشرق الأوسط الأعلام العراقية ووجهاء جالسين، فيما تضع صورة دويتشه فيله صورة كبيرة للصدر يرفعها أنصاره في الوسط.",
+  "summary_en": "Asharq Al-Awsat and Alhurra both chose wide aerial shots of the huge crowd at Tahrir Square, putting the scale of the rally in front of the reader. France 24 Arabic showed close-up women supporters holding a portrait of a religious figure. Sky News Arabia used portraits of the two leaders, Sadr speaking and Zaidi at a podium.",
+  "summary_ar": "اختارت الشرق الأوسط والحرة لقطتين جويتين واسعتين للحشد الضخم في ساحة التحرير، فأبرزتا حجم التجمع. وعرضت فرانس 24 لقطة قريبة لنساء من المؤيدين يحملن صورة شخصية دينية. أما سكاي نيوز عربية فاستخدمت صورتين للقائدين: الصدر يخطب والزيدي أمام منصة.",
   "by_camp": [
    {
-    "camp": "uae",
-    "line_en": "Sky News Arabia showed the leaders rather than the crowd: al-Zaidi at a podium before Iraqi flags, and Sadr giving a speech.",
-    "line_ar": "عرضت سكاي نيوز عربية القادة لا الحشد: الزيدي أمام الأعلام العراقية، والصدر وهو يلقي خطاباً."
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed an aerial view of a vast crowd filling Tahrir Square.",
+    "line_ar": "عرضت الشرق الأوسط لقطة جوية لحشد هائل يملأ ساحة التحرير."
+   },
+   {
+    "camp": "united-states",
+    "line_en": "Alhurra showed a wide aerial shot of the packed square around the Freedom Monument.",
+    "line_ar": "عرضت الحرة لقطة جوية واسعة للساحة المكتظة حول نصب الحرية."
    },
    {
     "camp": "european",
-    "line_en": "France 24 and DW showed Sadr's supporters gathering, with DW's photo centred on a large portrait of Sadr.",
-    "line_ar": "عرضت فرانس 24 ودويتشه فيله تجمع أنصار الصدر، وتتوسط صورة دويتشه فيله صورة كبيرة للصدر."
+    "line_en": "France 24 Arabic showed seated women supporters, with flags and a portrait of a cleric.",
+    "line_ar": "عرضت فرانس 24 نساء مؤيدات جالسات يحملن أعلاماً وصورة رجل دين."
    },
    {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed a large, orderly crowd seated for prayer and waving Iraqi flags.",
-    "line_ar": "عرضت الشرق الأوسط حشداً كبيراً منظماً جالساً للصلاة ويرفع الأعلام العراقية."
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed the leaders themselves: Sadr speaking and Zaidi in an official setting.",
+    "line_ar": "عرضت سكاي نيوز عربية القائدين نفسيهما: الصدر يخطب والزيدي في إطار رسمي."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v2/2026/09/30/1895351/1200/630/1-1895351.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909052-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%A7%D9%84%D9%81%D9%88%D8%B6%D9%89-%D8%AA%D9%83%D9%88%D9%86-%D8%A3%D9%82%D9%88%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9",
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1902455.jpeg.webp?VersionId=hqVEy5iCBb._1OHOxzVIxpWyRmLJxJCB",
+    "article_url": "https://aawsat.com/node/5349213",
     "depicts": [
-     "officials"
+     "crowds_protest"
     ],
-    "description_en": "Prime Minister al-Zaidi stands at microphones in front of Iraqi flags.",
-    "description_ar": "رئيس الوزراء الزيدي يقف أمام الميكروفونات وخلفه أعلام عراقية.",
-    "emphasis_en": "Presents the story through the head of government and state authority.",
-    "emphasis_ar": "تقدم الخبر من خلال رئيس الحكومة وسلطة الدولة.",
+    "description_en": "Aerial view of a huge crowd, many in white, around the Freedom Monument in Baghdad's Tahrir Square.",
+    "description_ar": "لقطة جوية لحشد ضخم يرتدي كثيرون منه الأبيض حول نصب الحرية في ساحة التحرير ببغداد.",
+    "emphasis_en": "Puts the size of the turnout at the centre.",
+    "emphasis_ar": "تضع حجم المشاركة في الصدارة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
-    "older_photo": {
-     "month": "2026-09"
-    },
+    "older_photo": null,
     "matches_story": "yes"
    },
    {
     "article_index": 1,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909004/1200/630/1-1909004.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909006-%D8%A7%D9%84%D8%B5%D8%AF%D8%B1-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D8%AF%D8%B9%D9%85-%D8%AC%D9%87%D9%88%D8%AF-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF",
+    "outlet_id": "alhurra",
+    "camp": "united-states",
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-04T100546Z_964374512_RC2X0PAJ6HY4_RTRMADP_3_IRAQ-SADR-PRAYERS.jpg?fit=1200%2C800&ssl=1",
+    "article_url": "https://alhurra.com/59470",
     "depicts": [
-     "officials"
+     "crowds_protest"
     ],
-    "description_en": "Muqtada al-Sadr speaks at a podium, raising his finger, with Iraqi flags behind him.",
-    "description_ar": "مقتدى الصدر يتحدث من على منصة رافعاً إصبعه وخلفه أعلام عراقية.",
-    "emphasis_en": "Puts Sadr himself at the centre as the one issuing the call.",
-    "emphasis_ar": "تضع الصدر نفسه في المركز بوصفه صاحب الدعوة.",
+    "description_en": "Wide aerial shot of a dense crowd with Iraqi flags filling Tahrir Square.",
+    "description_ar": "لقطة جوية واسعة لحشد كثيف يرفع أعلاماً عراقية ويملأ ساحة التحرير.",
+    "emphasis_en": "Shows the rally as a mass popular show of support.",
+    "emphasis_ar": "تظهر التجمع كاستعراض شعبي واسع للتأييد.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -588,34 +675,16 @@
     "article_index": 2,
     "outlet_id": "france-24-arabic",
     "camp": "european",
-    "url": "https://s.france24.com/media/display/dc67dd90-efd8-11f1-8a88-39135063a4e7/w:1024/p:16x9/AR-20261204-110830-111205-CS.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261204-%D9%85%D9%82%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%B5%D8%AF%D8%B1-%D9%8A%D8%AD%D8%B4%D8%AF-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AF%D8%B9%D9%85%D8%A7-%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+    "url": "https://s.france24.com/media/display/0de0fcda-f01a-11f1-a682-6f4f4903fd92/w:1024/p:16x9/2026-12-04T124304Z-1950719427-RC2W0PA7HNQQ-RTRMADP-3-IRAQ-POLITICS.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261204-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D9%81-%D9%85%D9%86-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D8%AF%D8%B1-%D9%8A%D8%AD%D8%AA%D8%B4%D8%AF%D9%88%D9%86-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AF%D8%B9%D9%85%D8%A7-%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D9%8A-%D8%AD%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%88%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF",
     "depicts": [
-     "crowds_protest"
+     "crowds_protest",
+     "children"
     ],
-    "description_en": "A TV frame shows marchers with Iraqi and green flags beside a correspondent in Baghdad.",
-    "description_ar": "لقطة تلفزيونية لمسيرة بأعلام عراقية وخضراء إلى جانب مراسل في بغداد.",
-    "emphasis_en": "Shows the mobilisation of supporters as live news coverage.",
-    "emphasis_ar": "تعرض حشد الأنصار في إطار تغطية إخبارية مباشرة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 3,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901539.jpeg.webp?VersionId=N9IJx7lHuMuMiopfVg4aXUX2EPWCjJyP",
-    "article_url": "https://aawsat.com/node/5348944",
-    "depicts": [
-     "crowds_protest"
-    ],
-    "description_en": "A large crowd, with elders seated in front, waves Iraqi flags on a Baghdad street.",
-    "description_ar": "حشد كبير في شارع ببغداد يرفع الأعلام العراقية، ويجلس وجهاء في المقدمة.",
-    "emphasis_en": "Puts the size of the turnout and its national symbols at the centre.",
-    "emphasis_ar": "تبرز حجم المشاركة ورموزها الوطنية.",
+    "description_en": "Women in black, some masked, sit at the prayer with Iraqi flags, a young girl and a portrait of a bearded man reading.",
+    "description_ar": "نساء بالسواد بعضهن بكمامات يجلسن في الصلاة مع أعلام عراقية وطفلة وصورة رجل ملتحٍ يقرأ.",
+    "emphasis_en": "Puts individual supporters and their devotion at the centre.",
+    "emphasis_ar": "تضع المؤيدين الأفراد وولاءهم في الصدارة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -624,22 +693,41 @@
    },
    {
     "article_index": 6,
-    "outlet_id": "dw-arabic",
-    "camp": "european",
-    "url": "https://static.dw.com/image/67240913_6.jpg",
-    "article_url": "https://www.dw.com/ar/أنصار-الصدر-يحتشدون-في-بغداد-دعماً-لجهود-الزيدي-لتعزيز-سيطرة-الدولة/live-80125650?maca=ara-rss-ar-all-1125-xml-mrss",
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909004/1200/630/1-1909004.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1909006-%D8%A7%D9%84%D8%B5%D8%AF%D8%B1-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D8%AF%D8%B9%D9%85-%D8%AC%D9%87%D9%88%D8%AF-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF",
     "depicts": [
-     "crowds_protest"
+     "officials"
     ],
-    "description_en": "Supporters raise a large portrait of Sadr and handwritten signs.",
-    "description_ar": "أنصار يرفعون صورة كبيرة للصدر ولافتات مكتوبة بخط اليد.",
-    "emphasis_en": "Frames the gathering around personal loyalty to Sadr.",
-    "emphasis_ar": "تؤطر التجمع حول الولاء الشخصي للصدر.",
+    "description_en": "Muqtada al-Sadr speaks at a podium, finger raised, with Iraqi flags behind him.",
+    "description_ar": "مقتدى الصدر يخطب أمام منصة رافعاً إصبعه وخلفه أعلام عراقية.",
+    "emphasis_en": "Centres Sadr as the voice driving the anti-corruption call.",
+    "emphasis_ar": "تجعل الصدر محور الدعوة لمكافحة الفساد.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "unclear"
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 7,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v2/2026/11/30/1908095/1200/630/1-1908095.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1908986-%D8%B5%D9%84%D8%A7%D8%A9-%D8%AC%D9%85%D8%B9%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%D8%A7%D8%AA",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A man in a suit and red tie stands at microphones before Iraqi flags, apparently PM Zaidi.",
+    "description_ar": "رجل ببدلة وربطة عنق حمراء أمام ميكروفونات وأعلام عراقية، يبدو أنه رئيس الوزراء الزيدي.",
+    "emphasis_en": "Presents the story through the prime minister as official authority.",
+    "emphasis_ar": "تقدم القصة عبر رئيس الوزراء بوصفه سلطة رسمية.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
    }
   ]
  }

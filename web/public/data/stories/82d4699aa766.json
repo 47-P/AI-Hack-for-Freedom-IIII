@@ -1,0 +1,691 @@
+{
+ "id": "82d4699aa766",
+ "headline_ar": "روسيا تستدعي سفيري فرنسا وبريطانيا بسبب نص مكالمة مزعومة بين ماكرون وبيرنهام، ولندن وباريس تنفيان",
+ "headline_en": "Russia summons French and British envoys over alleged Macron-Burnham call transcript; London and Paris deny it",
+ "summary_ar": "نُشر على الإنترنت نص مزعوم لمكالمة بين ماكرون وبيرنهام يتحدث عن إطالة حرب أوكرانيا حتى 2029 وعن القرم وكالينينغراد. استدعت روسيا سفيري البلدين، وردّت فرنسا باستدعاء القائم بالأعمال الروسي، فيما نفت باريس ولندن صحة المكالمة ووصفتاها بالمزيفة.",
+ "summary_en": "An alleged transcript of a Macron-Burnham call, discussing prolonging the Ukraine war to 2029 and Crimea and Kaliningrad, appeared online. Russia summoned both countries' ambassadors and France summoned Russia's chargé d'affaires, while Paris and London denied the call and called it fake.",
+ "first_seen": "2026-12-04T12:11:24Z",
+ "last_updated": "2026-12-04T19:49:13Z",
+ "article_count": 8,
+ "outlet_count": 6,
+ "coverage": {
+  "saudi-arabia": 1,
+  "uae": 2,
+  "european": 3,
+  "united-states": 2
+ },
+ "missing_camps": [
+  "qatar",
+  "iran-allies",
+  "israel",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 36,
+ "emotion_by_camp": {
+  "saudi-arabia": 25,
+  "uae": 40,
+  "european": 28,
+  "united-states": 48
+ },
+ "tags": [
+  "Russia",
+  "Ukraine War",
+  "France-UK",
+  "Disinformation"
+ ],
+ "tags_ar": [
+  "روسيا",
+  "حرب أوكرانيا",
+  "فرنسا وبريطانيا",
+  "التضليل"
+ ],
+ "image": {
+  "url": "https://static.dw.com/image/78855324_6.jpg",
+  "outlet_id": "dw-arabic",
+  "article_url": "https://www.dw.com/ar/تزوير-فج-بريطانيا-وفرنسا-تسخران-من-مكالمة-روسية-مزعومة/a-80142648?maca=ara-rss-ar-all-1125-xml-mrss"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5349126",
+   "title": "بريطانيا وفرنسا تنفيان صحة مكالمة مسربة لزعيميهما... وروسيا تحذر من «خطر جسيم»",
+   "title_en": "Britain and France deny authenticity of leaked call between their leaders... and Russia warns of 'grave danger'",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1902308.jpeg.webp?VersionId=7vmiIshHxrJtTTRtcVjv9GAHYOtO.a8R",
+   "published_at": "2026-12-04T19:49:13Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تزوير فج",
+     "text_en": "crude forgery",
+     "why_ar": "وصف قاطع منقول عن لندن وباريس",
+     "why_en": "Categorical label quoted from London and Paris"
+    },
+    {
+     "text": "خطر جسيم",
+     "text_en": "grave danger",
+     "why_ar": "تحذير روسي مقتبس في العنوان",
+     "why_en": "Russian warning quoted in headline"
+    }
+   ],
+   "framing_ar": "تقرير متوازن يعرض النفي ورد موسكو مع تفاصيل المصدر المجهول وسياق المفاوضات.",
+   "framing_en": "Balanced report giving denials, Moscow's response, the anonymous source and talks context."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1909111-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%B5%D8%B9%D8%AF-%D8%B6%D8%AF-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%AA%D9%84%D9%81%D9%8A%D9%82-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%88%D8%A8%D8%B1%D9%86%D9%87%D8%A7%D9%85",
+   "title": "فرنسا تصعد ضد روسيا بسبب \"تلفيق محادثة\" بين ماكرون وبرنهام",
+   "title_en": "France escalates against Russia over 'fabricated conversation' between Macron and Burnham",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909109/1200/630/1-1909109.jpg",
+   "published_at": "2026-12-04T19:29:46Z",
+   "via": "rss",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "فرنسا تصعد ضد روسيا",
+     "text_en": "France escalates against Russia",
+     "why_ar": "يصوّر الرد الفرنسي تصعيداً",
+     "why_en": "Casts France's response as escalation"
+    },
+    {
+     "text": "وكشف كوتس",
+     "text_en": "Kots revealed",
+     "why_ar": "فعل يوحي بصحة المعلومة",
+     "why_en": "Verb implies the content is true"
+    }
+   ],
+   "framing_ar": "يقدّم الأزمة كتصعيد فرنسي مع عرض واسع لمضمون النص المزعوم.",
+   "framing_en": "Presents the row as French escalation while detailing the alleged text at length."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1909025-%D8%BA%D8%B6%D8%A8-%D8%B1%D9%88%D8%B3%D9%8A-%D9%88%D8%A3%D8%B2%D9%85%D8%A9-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%88%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%A7%D9%84%D9%85%D8%B2%D8%B9%D9%88%D9%85%D8%A9",
+   "title": "غضب روسي وأزمة مع فرنسا وبريطانيا بسبب \"المحادثة المزعومة\"",
+   "title_en": "Russian anger and a crisis with France and Britain over the 'alleged conversation'",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909023/1200/630/1-1909023.png",
+   "published_at": "2026-12-04T12:18:08Z",
+   "via": "rss",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "بشرا من الدرجة الثانية",
+     "text_en": "second-class humans",
+     "why_ar": "اقتباس مطوّل لبيسكوف يثير الغضب",
+     "why_en": "Extended inflammatory Peskov quote"
+    },
+    {
+     "text": "يخططان فعليا لحرب نووية",
+     "text_en": "are actually planning nuclear war",
+     "why_ar": "اتهام روسي مثير للخوف",
+     "why_en": "Alarming Russian accusation"
+    }
+   ],
+   "framing_ar": "يركز على الرواية والغضب الروسيين مع ذكر موجز للنفي.",
+   "framing_en": "Centres the Russian account and anger, with brief mention of denials."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261204-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8-%D8%A5%D9%84%D9%89-%D8%A3%D8%B2%D9%85%D8%A9-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9",
+   "title": "روسيا والدور الأوروبي في أوكرانيا: كيف تحول \"التسريب\" إلى أزمة دبلوماسية؟",
+   "title_en": "Russia and Europe's role in Ukraine: how did the 'leak' turn into a diplomatic crisis?",
+   "image": "https://s.france24.com/media/display/cbfe7dee-efe5-11f1-86cf-6f4f4903fd92/w:1024/p:16x9/AR-20261204-133742-134250-CS.jpg",
+   "published_at": "2026-12-04T17:38:10Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "محاصرة الدور الأوروبي",
+     "text_en": "besieging the European role",
+     "why_ar": "يوحي بنية روسية لتهميش أوروبا",
+     "why_en": "Suggests Russian intent to sideline Europe"
+    }
+   ],
+   "framing_ar": "يطرح الأزمة كوسيلة روسية محتملة لتقييد دور أوروبا.",
+   "framing_en": "Frames the row as a possible Russian tool to limit Europe's role."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261204-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%81-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A-%D8%AD%D9%88%D9%84-%D9%86%D8%B5-%D9%85%D8%B2%D8%B9%D9%88%D9%85-%D9%84%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%A8%D9%8A%D9%86-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%88%D8%A8%D9%88%D8%B1%D9%86%D9%85",
+   "title": "روسيا: خلاف دبلوماسي حول نص مزعوم لمحادثة بين ماكرون وبورنم",
+   "title_en": "Russia: diplomatic row over alleged transcript of Macron-Burnham conversation",
+   "image": "https://s.france24.com/media/display/c4972994-effd-11f1-abd5-39135063a4e7/w:1024/p:16x9/miniature-russie0412.jpg",
+   "published_at": "2026-12-04T16:18:19Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب يعرض النص المزعوم ونفي باريس ولندن.",
+   "framing_en": "Brief report of the alleged text and the Paris-London denial."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPajZrRlBPdXlQb3dXeFFvNndPRzgybVpVMTJPWWZpNUk1TXFmMmpXNmRlY29CS3JnZlkyQTJKYWdQdWI4NDJjUWxfVi1MeGxRMGtTaWZvbGthQUZtbzRiUXRGTVlMQWZuNlhsOVo2emVwdTlZa3hoNE9tSWNnVUZLZHZxWUg3eG1DekdPTHo3Unh2bGNFNmwyWDJjRWpFWVNKUjR1Nmd5TmswSFgy?oc=5",
+   "title": "تحليل.. لماذا تضخم روسيا من مكالمة زائفة بين زعيمي بريطانيا وفرنسا؟ | CNN Arabic | CNN",
+   "title_en": "Analysis.. Why is Russia inflating a fake call between the leaders of Britain and France?",
+   "image": "",
+   "published_at": "2026-12-04T17:16:38Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تضخم",
+     "text_en": "inflates",
+     "why_ar": "ينسب إلى روسيا المبالغة عمداً",
+     "why_en": "Attributes deliberate exaggeration to Russia"
+    },
+    {
+     "text": "مكالمة زائفة",
+     "text_en": "fake call",
+     "why_ar": "يحسم الزيف في العنوان",
+     "why_en": "Declares the call fake outright"
+    }
+   ],
+   "framing_ar": "يعتبر المكالمة زائفة ويبحث في دوافع روسيا لاستغلالها.",
+   "framing_en": "Treats the call as fake and probes Russia's motives for exploiting it."
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/تزوير-فج-بريطانيا-وفرنسا-تسخران-من-مكالمة-روسية-مزعومة/a-80142648?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "\"تزوير فج\".. بريطانيا وفرنسا تسخران من \"مكالمة\" روسية مزعومة",
+   "title_en": "'Crude forgery'.. Britain and France mock alleged Russian 'call'",
+   "image": "https://static.dw.com/image/78855324_6.jpg",
+   "published_at": "2026-12-04T13:58:00Z",
+   "via": "rss",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تسخران",
+     "text_en": "mock",
+     "why_ar": "يصوّر الرد الأوروبي سخرية",
+     "why_en": "Casts European response as ridicule"
+    },
+    {
+     "text": "دليل الدعاية الروسية",
+     "text_en": "Russian propaganda playbook",
+     "why_ar": "يربط النص بالدعاية الروسية",
+     "why_en": "Ties the text to Russian propaganda"
+    },
+    {
+     "text": "حربها العدوانية",
+     "text_en": "its war of aggression",
+     "why_ar": "وصف مقتبس يدين روسيا",
+     "why_en": "Quoted label condemning Russia"
+    }
+   ],
+   "framing_ar": "يقدّم المكالمة كحملة تضليل روسية ضمن نمط أوسع.",
+   "framing_en": "Presents the call as Russian disinformation within a wider pattern."
+  },
+  {
+   "outlet_id": "alhurra",
+   "url": "https://alhurra.com/59374",
+   "title": "“حرب نووية”.. أزمة روسية أوروبية تدخل منعطفا خطيرا",
+   "title_en": "'Nuclear war'.. Russian-European crisis takes a dangerous turn",
+   "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-02T145355Z_1044429733_RC2QZOABDIGP_RTRMADP_3_NATO-DIPLOMACY.jpg?fit=1200%2C800&ssl=1",
+   "published_at": "2026-12-04T12:11:24Z",
+   "via": "rss",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "منعطفا خطيرا",
+     "text_en": "a dangerous turn",
+     "why_ar": "لغة تهويلية",
+     "why_en": "Alarmist language"
+    },
+    {
+     "text": "الترهيب الروسي لن يثنينا",
+     "text_en": "Russian intimidation will not deter us",
+     "why_ar": "عنوان فرعي يتبنى وصف الترهيب",
+     "why_en": "Subheading adopts the intimidation label"
+    },
+    {
+     "text": "هراء مكشوف ومثير للسخرية",
+     "text_en": "transparent, laughable nonsense",
+     "why_ar": "اقتباس بريطاني ساخر",
+     "why_en": "Mocking British quote"
+    }
+   ],
+   "framing_ar": "يضع الأزمة في سياق تصاعد المواجهة الروسية الأوروبية وخطر توسع الحرب.",
+   "framing_en": "Places the row within escalating Russia-Europe confrontation and risk of wider war."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "نُشر نص مزعوم لمكالمة بين ماكرون وبيرنهام حول الحرب في أوكرانيا.",
+   "text_en": "An alleged call transcript between Macron and Burnham about the Ukraine war circulated.",
+   "highlights_ar": [
+    "نص مزعوم لمكالمة",
+    "ماكرون وبيرنهام"
+   ],
+   "highlights_en": [
+    "alleged call transcript",
+    "Macron and Burnham"
+   ]
+  },
+  {
+   "text_ar": "نفت باريس ولندن صحة المكالمة ووصفتاها بأنها مزيفة.",
+   "text_en": "Paris and London denied the call, calling it fake.",
+   "highlights_ar": [
+    "نفت باريس ولندن",
+    "مزيفة"
+   ],
+   "highlights_en": [
+    "Paris and London denied",
+    "fake"
+   ]
+  },
+  {
+   "text_ar": "استدعت روسيا سفيري فرنسا وبريطانيا احتجاجاً.",
+   "text_en": "Russia summoned the French and British ambassadors in protest.",
+   "highlights_ar": [
+    "استدعت روسيا",
+    "فرنسا وبريطانيا"
+   ],
+   "highlights_en": [
+    "Russia summoned",
+    "French and British"
+   ]
+  },
+  {
+   "text_ar": "يتضمن النص المزعوم إطالة الحرب حتى 2029 وخسارة روسيا القرم وكالينينغراد.",
+   "text_en": "The alleged text includes prolonging the war to 2029 and Russia losing Crimea and Kaliningrad.",
+   "highlights_ar": [
+    "حتى 2029",
+    "القرم وكالينينغراد"
+   ],
+   "highlights_en": [
+    "to 2029",
+    "Crimea and Kaliningrad"
+   ]
+  },
+  {
+   "text_ar": "ردّت فرنسا باستدعاء القائم بالأعمال الروسي.",
+   "text_en": "France responded by summoning Russia's chargé d'affaires.",
+   "highlights_ar": [
+    "القائم بالأعمال الروسي"
+   ],
+   "highlights_en": [
+    "Russia's chargé d'affaires"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الكرملين: المكالمة حقيقية وتكشف تخطيط باريس ولندن لحرب نووية ضد روسيا",
+   "claim_en": "Kremlin: the call is genuine and shows Paris and London planning nuclear war against Russia",
+   "asserted_by": [
+    "european",
+    "uae",
+    "united-states"
+   ],
+   "disputed_by": [
+    "european",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "alhurra",
+    "dw-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "cnn-arabic",
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "بدأ التسريب بمنشور مجهول باليابانية على منصة ميديوم",
+   "claim_en": "The leak began with an anonymous Japanese-language post on Medium",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "رغم الشك في النص فإنه ليس بعيداً عن الموقف الأوروبي الرافض لاتفاق حالياً",
+   "claim_en": "Though doubtful, the text is not far from Europe's stance that now is not the time for a deal",
+   "asserted_by": [
+    "united-states"
+   ],
+   "disputed_by": [
+    "european",
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "alhurra"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat",
+    "dw-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف المكالمة",
+   "concept_en": "Describing the call",
+   "terms": [
+    {
+     "term": "مكالمة مسربة",
+     "term_en": "leaked call",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "تلفيق محادثة",
+     "term_en": "fabrication of a conversation",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "مكالمة زائفة",
+     "term_en": "fake call",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "مكالمة روسية مزعومة",
+     "term_en": "alleged Russian 'call'",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    },
+    {
+     "term": "النص المسرب، والمشكوك بصحته",
+     "term_en": "the leaked, doubtful text",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف السلوك الروسي",
+   "concept_en": "Describing Russia's conduct",
+   "terms": [
+    {
+     "term": "المناورة التصعيدية الروسية",
+     "term_en": "Russian escalatory manoeuvre",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "دليل الدعاية الروسية",
+     "term_en": "Russian propaganda playbook",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    },
+    {
+     "term": "الترهيب الروسي",
+     "term_en": "Russian intimidation",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    },
+    {
+     "term": "تضخم",
+     "term_en": "inflates",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد صراحة؛ روسيا وفق بيان لندن وباريس",
+   "villain_en": "None explicitly; Russia per London and Paris",
+   "victim_ar": "أوكرانيا والدور الأوروبي في المفاوضات",
+   "victim_en": "Ukraine and Europe's role in talks",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "متباين: روسيا وفق باريس، ولندن وباريس وفق موسكو",
+   "villain_en": "Mixed: Russia per Paris; London and Paris per Moscow",
+   "victim_ar": "روسيا وفق تصريحات بيسكوف",
+   "victim_en": "Russia, per Peskov's statements",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "الكرملين ودعايته",
+   "villain_en": "The Kremlin and its propaganda",
+   "victim_ar": "أوكرانيا وأوروبا",
+   "victim_en": "Ukraine and Europe",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "روسيا",
+   "villain_en": "Russia",
+   "victim_ar": "أوكرانيا وحلفاؤها الأوروبيون",
+   "victim_en": "Ukraine and its European allies",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 5,
+  "outlet_id": "cnn-arabic",
+  "camp": "united-states",
+  "headline": "تحليل.. لماذا تضخم روسيا من مكالمة زائفة بين زعيمي بريطانيا وفرنسا؟ | CNN Arabic | CNN",
+  "headline_en": "Analysis.. Why is Russia inflating a fake call between the leaders of Britain and France?",
+  "why_en": "The headline presents the call as \"fake\" as a settled fact and frames Russia as the party \"inflating\" it, adopting the London-Paris account rather than calling it alleged.",
+  "why_ar": "يقدّم العنوان المكالمة على أنها «زائفة» كحقيقة محسومة، ويصوّر روسيا بوصفها الطرف الذي «يضخّم» القضية، متبنّياً رواية لندن وباريس بدلاً من وصفها بالمزعومة."
+ },
+ "visuals": {
+  "summary_en": "All photos show officials, flags or TV graphics, with no violence or casualties. Asharq Al-Awsat and DW put the two leaders named in the call at the centre, and Sky News Arabia shows the French response and the three countries' flags. France 24 frames the story through Kremlin and studio commentary, while Alhurra uses a NATO meeting photo that widens the story to the Western alliance.",
+  "summary_ar": "تُظهر كل الصور مسؤولين أو أعلاماً أو رسوماً تلفزيونية، دون عنف أو ضحايا. تضع الشرق الأوسط ودويتشه فيله الزعيمين المذكورين في المكالمة في الصدارة، وتعرض سكاي نيوز عربية الرد الفرنسي وأعلام الدول الثلاث. وتؤطر فرانس 24 القصة عبر الكرملين والتحليل في الاستوديو، بينما تستخدم الحرة صورة لاجتماع للناتو توسّع القصة إلى التحالف الغربي.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat shows side-by-side portraits of the two leaders named in the alleged call.",
+    "line_ar": "عرضت الشرق الأوسط صورتين متجاورتين للزعيمين المذكورين في المكالمة المزعومة."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia shows a French official speaking and an AI-generated image of the Russian, British and French flags.",
+    "line_ar": "عرضت سكاي نيوز عربية مسؤولاً فرنسياً يتحدث وصورة مولدة بالذكاء الاصطناعي لأعلام روسيا وبريطانيا وفرنسا."
+   },
+   {
+    "camp": "european",
+    "line_en": "France 24 uses TV stills with the Kremlin spokesman and text captions, while DW shows the British and French leaders together at Downing Street.",
+    "line_ar": "استخدمت فرانس 24 لقطات تلفزيونية للمتحدث باسم الكرملين ونصوصاً مكتوبة، بينما عرضت دويتشه فيله الزعيمين البريطاني والفرنسي معاً في داونينغ ستريت."
+   },
+   {
+    "camp": "united-states",
+    "line_en": "Alhurra shows a NATO ministerial meeting rather than the leaders or the call itself.",
+    "line_ar": "عرضت الحرة اجتماعاً وزارياً لحلف الناتو بدلاً من الزعيمين أو المكالمة نفسها."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1902308.jpeg.webp?VersionId=7vmiIshHxrJtTTRtcVjv9GAHYOtO.a8R",
+    "article_url": "https://aawsat.com/node/5349126",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Side-by-side close-up portraits of the British leader and French President Emmanuel Macron, both looking serious.",
+    "description_ar": "صورتان مقربتان متجاورتان للزعيم البريطاني والرئيس الفرنسي إيمانويل ماكرون بملامح جادة.",
+    "emphasis_en": "Puts the two men named in the alleged call at the centre.",
+    "emphasis_ar": "تضع الرجلين المذكورين في المكالمة المزعومة في الصدارة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909109/1200/630/1-1909109.jpg",
+    "article_url": "https://www.skynewsarabia.com/world/1909111-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%B5%D8%B9%D8%AF-%D8%B6%D8%AF-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%AA%D9%84%D9%81%D9%8A%D9%82-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%88%D8%A8%D8%B1%D9%86%D9%87%D8%A7%D9%85",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A French official, apparently Foreign Minister Jean-Noël Barrot, speaks at a podium in front of EU and French flags.",
+    "description_ar": "مسؤول فرنسي، يبدو أنه وزير الخارجية جان نويل بارو، يتحدث على منصة أمام علمي الاتحاد الأوروبي وفرنسا.",
+    "emphasis_en": "Highlights France's official response to the alleged call.",
+    "emphasis_ar": "تبرز الرد الرسمي الفرنسي على المكالمة المزعومة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909023/1200/630/1-1909023.png",
+    "article_url": "https://www.skynewsarabia.com/world/1909025-%D8%BA%D8%B6%D8%A8-%D8%B1%D9%88%D8%B3%D9%8A-%D9%88%D8%A3%D8%B2%D9%85%D8%A9-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%88%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%A7%D9%84%D9%85%D8%B2%D8%B9%D9%88%D9%85%D8%A9",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "An AI-generated image, labelled as such, of the Russian, British and French flags flying side by side.",
+    "description_ar": "صورة مولدة بالذكاء الاصطناعي، موسومة بذلك، لأعلام روسيا وبريطانيا وفرنسا ترفرف جنباً إلى جنب.",
+    "emphasis_en": "Presents the story as a dispute between three states.",
+    "emphasis_ar": "تقدم القصة كخلاف بين ثلاث دول.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/cbfe7dee-efe5-11f1-86cf-6f4f4903fd92/w:1024/p:16x9/AR-20261204-133742-134250-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261204-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8-%D8%A5%D9%84%D9%89-%D8%A3%D8%B2%D9%85%D8%A9-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A TV still of a studio analyst beside footage of Kremlin spokesman Dmitry Peskov, with captions about peace talks on Ukraine.",
+    "description_ar": "لقطة تلفزيونية لمحلل في الاستوديو بجانب صور للمتحدث باسم الكرملين ديمتري بيسكوف، مع عناوين عن محادثات السلام بشأن أوكرانيا.",
+    "emphasis_en": "Frames the story through the Russian official position and expert analysis.",
+    "emphasis_ar": "تؤطر القصة عبر الموقف الرسمي الروسي والتحليل.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/c4972994-effd-11f1-abd5-39135063a4e7/w:1024/p:16x9/miniature-russie0412.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261204-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%81-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A-%D8%AD%D9%88%D9%84-%D9%86%D8%B5-%D9%85%D8%B2%D8%B9%D9%88%D9%85-%D9%84%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%A8%D9%8A%D9%86-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%88%D8%A8%D9%88%D8%B1%D9%86%D9%85",
+    "depicts": [
+     "officials",
+     "other"
+    ],
+    "description_en": "A video frame with large text about the diplomatic dispute over the alleged transcript, over partial shots of men in suits and press cameras.",
+    "description_ar": "إطار فيديو بنص كبير عن الخلاف الدبلوماسي حول النص المزعوم، فوق لقطات جزئية لرجال ببدلات وكاميرات صحفية.",
+    "emphasis_en": "Puts the headline text in front of the reader more than any person.",
+    "emphasis_ar": "يضع نص العنوان أمام القارئ أكثر من أي شخص.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "dw-arabic",
+    "camp": "european",
+    "url": "https://static.dw.com/image/78855324_6.jpg",
+    "article_url": "https://www.dw.com/ar/تزوير-فج-بريطانيا-وفرنسا-تسخران-من-مكالمة-روسية-مزعومة/a-80142648?maca=ara-rss-ar-all-1125-xml-mrss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "The British and French leaders and their wives pose smiling outside 10 Downing Street.",
+    "description_ar": "الزعيمان البريطاني والفرنسي وزوجتاهما يقفون مبتسمين أمام 10 داونينغ ستريت.",
+    "emphasis_en": "Shows the two leaders as close partners, in line with their joint denial.",
+    "emphasis_ar": "تظهر الزعيمين شريكين متقاربين، بما يتسق مع نفيهما المشترك.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 7,
+    "outlet_id": "alhurra",
+    "camp": "united-states",
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-02T145355Z_1044429733_RC2QZOABDIGP_RTRMADP_3_NATO-DIPLOMACY.jpg?fit=1200%2C800&ssl=1",
+    "article_url": "https://alhurra.com/59374",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A NATO ministerial meeting with officials, including Mark Rutte and Marco Rubio, seated before member-state flags.",
+    "description_ar": "اجتماع وزاري لحلف الناتو يجلس فيه مسؤولون، منهم مارك روته وماركو روبيو، أمام أعلام الدول الأعضاء.",
+    "emphasis_en": "Widens the story to the Western alliance rather than the alleged call itself.",
+    "emphasis_ar": "توسّع القصة إلى التحالف الغربي بدلاً من المكالمة المزعومة نفسها.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "no"
+   }
+  ]
+ }
+}
