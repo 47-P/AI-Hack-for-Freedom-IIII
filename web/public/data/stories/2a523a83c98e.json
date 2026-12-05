@@ -1,0 +1,607 @@
+{
+ "id": "2a523a83c98e",
+ "headline_ar": "التحالف يعلن «رداً عسكرياً حازماً» على الحوثيين ويطلب إخلاء محطة الصباحة النفطية في صنعاء",
+ "headline_en": "Coalition announces 'firm military response' to Houthis, orders evacuation of Sabaha oil station in Sanaa",
+ "summary_ar": "أعلن التحالف بقيادة السعودية، السبت، بدء عملية رد عسكري ضد الحوثيين، وطلب من المدنيين إخلاء موقع شركة النفط اليمنية (محطة الصباحة المركزية) في صنعاء. وجاء ذلك بعد هجمات حوثية على السعودية، بينما أفادت مصادر حوثية بإصابة مدنيين في غارات على صنعاء وتعز، وهدد الحوثيون باستهداف منشآت في الرياض.",
+ "summary_en": "On Saturday the Saudi-led coalition announced a military response operation against the Houthis and told civilians to evacuate the Yemen Oil Company site (Sabaha central station) in Sanaa. This followed Houthi attacks on Saudi Arabia. Houthi sources reported civilian injuries from strikes on Sanaa and Taiz, and the Houthis threatened to hit targets in Riyadh.",
+ "first_seen": "2026-12-05T01:06:59Z",
+ "last_updated": "2026-12-05T15:39:11Z",
+ "article_count": 5,
+ "outlet_count": 5,
+ "coverage": {
+  "saudi-arabia": 1,
+  "united-states": 1,
+  "european": 1,
+  "uae": 1,
+  "iran-allies": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "israel",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar",
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 29,
+ "emotion_by_camp": {
+  "saudi-arabia": 40,
+  "united-states": 10,
+  "european": 20,
+  "uae": 15,
+  "iran-allies": 60
+ },
+ "tags": [
+  "Yemen",
+  "Saudi Arabia",
+  "Houthis",
+  "Energy"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "السعودية",
+  "الحوثيون",
+  "الطاقة"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909214/1200/630/1-1909214.jpeg",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1909213-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D8%A1-%D9%85%D9%88%D9%82%D8%B9-%D9%86%D9%81%D8%B7%D9%8A-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5349399",
+   "title": "التحالف يعلن رداً حازماً إزاء اعتداءات الحوثيين على السعودية",
+   "title_en": "Coalition announces a firm response to Houthi aggressions against Saudi Arabia",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1902915_0.jpeg.webp?VersionId=rwEZegsnG22Xn_i3HhGIpzfOwC4pidot",
+   "published_at": "2026-12-05T15:39:11Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "اعتداءات الحوثيين",
+     "text_en": "Houthi aggressions",
+     "why_ar": "يصف الهجمات بالاعتداء ويحمّل الحوثيين المسؤولية.",
+     "why_en": "Labels the attacks as aggression, assigning blame to the Houthis."
+    },
+    {
+     "text": "لن تمر دون حساب",
+     "text_en": "will not go unpunished",
+     "why_ar": "لغة وعيد تتبنى خطاب المتحدث العسكري.",
+     "why_en": "Threatening language echoing the military spokesman."
+    },
+    {
+     "text": "تحالف دعم الشرعية",
+     "text_en": "Coalition to Support Legitimacy",
+     "why_ar": "تسمية تمنح التحالف شرعية سياسية.",
+     "why_en": "A name that confers political legitimacy on the coalition."
+    }
+   ],
+   "framing_ar": "يقدّم العملية رداً مشروعاً على هجمات حوثية ويبرز نجاحاتها العسكرية.",
+   "framing_en": "Frames the operation as a legitimate response to Houthi attacks and highlights its military successes."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXdEMkR2WDVFaUI2NS04bjN5OFJTbmhJMjNNbVZDRlNRWm5GVkdYdWs0ank5V1BEZzJaZENFcnRXTC1lUm1zdWJEQXJ0N05NV0cxTG1JNXBLdFRsZkdzbk9zUS1DUF9xWkRJQlM1TndMaGJ0SEw0TTFlZ3BGWWtReEYxX0UweVNjSFRpWWt6dzNlNlNyMUJKOHBLMGg5bi1ULV9tLUxJX3NmQk1MaUNDcQ?oc=5",
+   "title": "الحوثيون يردون على دعوة \"التحالف\" بإخلاء موقع شركة النفط اليمنية بصنعاء",
+   "title_en": "The Houthis respond to the \"coalition\" call to evacuate the Yemen Oil Company site in Sanaa",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/05/al-houthi-responds-to-cjfcspox-evacuate-yemen-oil-company",
+   "published_at": "2026-12-05T15:29:31Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "\"التحالف\"",
+     "text_en": "the \"coalition\"",
+     "why_ar": "وضع الكلمة بين علامتي تنصيص قد يوحي بالتحفظ على التسمية.",
+     "why_en": "Scare quotes may signal distance from the label."
+    }
+   ],
+   "framing_ar": "يركّز على رد الحوثيين على دعوة الإخلاء.",
+   "framing_en": "Focuses on the Houthi reaction to the evacuation call.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6zxv7en29r8o?at_medium=RSS&at_campaign=rss",
+   "title": "الحوثيون يهددون باستهداف برج الفيصلية ومقر شركة أرامكو، إذا ضرب التحالف شركة النفط اليمنية في صنعاء",
+   "title_en": "Houthis threaten to target Faisaliah Tower and Aramco HQ if the coalition strikes the Yemen Oil Company in Sanaa",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0231/live/59594e40-f09e-11f1-b498-15026952acad.jpg",
+   "published_at": "2026-12-05T15:25:19Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "عاصمة العدو السعودي",
+     "text_en": "the capital of the Saudi enemy",
+     "why_ar": "اقتباس عدائي من المتحدث الحوثي.",
+     "why_en": "Hostile quote from the Houthi spokesman."
+    },
+    {
+     "text": "الأعمال الإرهابية لميليشيا الحوثي",
+     "text_en": "the terrorist acts of the Houthi militia",
+     "why_ar": "اقتباس من التحالف يصف الحوثيين بالإرهاب.",
+     "why_en": "Coalition quote branding the Houthis as terrorists."
+    }
+   ],
+   "framing_ar": "يعرض التصعيد المتبادل وروايتي الطرفين بما فيها الإصابات في الجانبين.",
+   "framing_en": "Presents a tit-for-tat escalation with both sides' accounts, including casualties on each side."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1909213-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D8%A1-%D9%85%D9%88%D9%82%D8%B9-%D9%86%D9%81%D8%B7%D9%8A-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1",
+   "title": "السعودية تدعو المدنيين لإخلاء موقع نفطي في صنعاء",
+   "title_en": "Saudi Arabia calls on civilians to evacuate an oil site in Sanaa",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909214/1200/630/1-1909214.jpeg",
+   "published_at": "2026-12-05T14:36:49Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "رد عسكري حازم",
+     "text_en": "firm military response",
+     "why_ar": "ينقل وصف المتحدث السعودي للعملية دون مساءلة.",
+     "why_en": "Relays the Saudi spokesman's description without challenge."
+    }
+   ],
+   "framing_ar": "ينقل البيان السعودي باعتباره إجراءً لحماية المدنيين ورداً على الحوثيين.",
+   "framing_en": "Relays the Saudi statement as a civilian-protection step and a response to the Houthis."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOaGVueG0yUU56UG9DQmhHZ094U2hQME5VTFdTMC1OY3JlUE10bHQ0ekplYksyMkxGSDZPSXNldjZqZ19TelZYX2g0NVpURE9lTkFIVkhUMEJKUlpHRmZBaHJMMkR2eWxHU1FaSHdPUWlJbFIwenRaVjZSa1ZUX21WaUJQS2IwQW9EblFFYWZYX0R5NG1GZEF6Q2N0eGlwMkZ6SFdOTkNRaEJhekJkam9ycmYtRUhWMF9TdU5kWU50SnVjSURHTm55Nk5RWjZKU1VtbmREZEI3RkNGMGVkbFhrNXB1MlphRXR1Ry1VODFyTk8wQ21Bd3FaVVJFLXhRR0czakZhUkZxQW5QMUFrZVNpS0J4aEVRbk96UXdFNmhRbkdsLVRHMlFLbW5BRlRmYml5VnI0VG9vQVp2TkJmSzBteTBwa3VMcU5IWlg4b2xkUFNZUWNTMWxCclVla1dUUDA0S0QxYUpTVUpqNVMzSUdqdzRvOGotNmlSd08tRWpfUDM0RkZBYWZfZ2NfQW1LeWVHLXY0WmF5UHJPdXNjSTVNaWVTRmJMYzJJeWR4WWJGUHdzV0lxbHV1M2E4ejl4MENWYzZUWXUxOEZ1RjNsbU5MSGxtYkhlQ202VFh3anF5Q05DWTJwaHZ4X1pB?oc=5",
+   "title": "اليمن: عدوان سعودي يستهدف صنعاء.. وإصابة 5 مدنيين بينهم طفلان في تعز",
+   "title_en": "Yemen: Saudi aggression targets Sanaa.. and 5 civilians, including two children, injured in Taiz",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%B9%D8%AF%D9%88%D8%A7%D9%86-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-5-%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84%D8%A7%D9%86-%D9%81",
+   "published_at": "2026-12-05T01:06:59Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "عدوان سعودي",
+     "text_en": "Saudi aggression",
+     "why_ar": "يصف الضربات بالعدوان ويحمّل السعودية المسؤولية.",
+     "why_en": "Labels the strikes as aggression, blaming Saudi Arabia."
+    },
+    {
+     "text": "بينهم طفلان",
+     "text_en": "including two children",
+     "why_ar": "إبراز الأطفال يعزز الأثر العاطفي.",
+     "why_en": "Highlighting children heightens emotional impact."
+    }
+   ],
+   "framing_ar": "يصوّر العملية عدواناً سعودياً يوقع ضحايا مدنيين يمنيين.",
+   "framing_en": "Frames the operation as Saudi aggression causing Yemeni civilian casualties.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "أعلن التحالف بقيادة السعودية بدء عملية رد عسكري ضد الحوثيين يوم السبت.",
+   "text_en": "The Saudi-led coalition announced a military response operation against the Houthis on Saturday.",
+   "highlights_ar": [
+    "التحالف بقيادة السعودية",
+    "عملية رد عسكري",
+    "السبت"
+   ],
+   "highlights_en": [
+    "Saudi-led coalition",
+    "military response operation",
+    "Saturday"
+   ]
+  },
+  {
+   "text_ar": "طلب التحالف من المدنيين إخلاء موقع شركة النفط اليمنية المعروف بـمحطة الصباحة في صنعاء.",
+   "text_en": "The coalition told civilians to evacuate the Yemen Oil Company site, known as Sabaha station, in Sanaa.",
+   "highlights_ar": [
+    "إخلاء موقع شركة النفط اليمنية",
+    "محطة الصباحة",
+    "صنعاء"
+   ],
+   "highlights_en": [
+    "evacuate the Yemen Oil Company site",
+    "Sabaha station",
+    "Sanaa"
+   ]
+  },
+  {
+   "text_ar": "شُنّت ضربات جوية على مناطق يمنية بينها صنعاء وتعز.",
+   "text_en": "Airstrikes hit areas of Yemen including Sanaa and Taiz.",
+   "highlights_ar": [
+    "ضربات جوية",
+    "صنعاء",
+    "تعز"
+   ],
+   "highlights_en": [
+    "Airstrikes",
+    "Sanaa",
+    "Taiz"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "العملية رد على استهداف الحوثيين للمدنيين والأعيان المدنية في السعودية.",
+   "claim_en": "The operation is a response to Houthi attacks on civilians and civilian facilities in Saudi Arabia.",
+   "asserted_by": [
+    "european",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat",
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-mayadeen"
+   ]
+  },
+  {
+   "claim_ar": "الضربات استهدفت مواقع ومنشآت عسكرية ولوجستية حوثية.",
+   "claim_en": "The strikes targeted Houthi military and logistical sites.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "european",
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "al-mayadeen",
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الغارات أصابت مدنيين يمنيين، بينهم أطفال، وألحقت أضراراً بمنازل.",
+   "claim_en": "The strikes injured Yemeni civilians, including children, and damaged homes.",
+   "asserted_by": [
+    "european",
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-mayadeen",
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "هدد الحوثيون باستهداف برج الفيصلية ومقر أرامكو في الرياض إذا ضُربت منشأة صنعاء.",
+   "claim_en": "The Houthis threatened to hit Faisaliah Tower and Aramco HQ in Riyadh if the Sanaa facility is struck.",
+   "asserted_by": [
+    "european",
+    "united-states"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "bbc-news-arabic",
+    "cnn-arabic"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الحوثيون",
+   "concept_en": "The Houthis",
+   "terms": [
+    {
+     "term": "الجماعة الحوثية",
+     "term_en": "the Houthi group",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "جماعة أنصار الله الحوثية",
+     "term_en": "the Houthi Ansar Allah group",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "ميليشيا الحوثي",
+     "term_en": "the Houthi militia",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "الحوثيين",
+     "term_en": "the Houthis",
+     "camps": [
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic",
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "العملية العسكرية السعودية",
+   "concept_en": "The Saudi military operation",
+   "terms": [
+    {
+     "term": "رد عسكري حازم",
+     "term_en": "firm military response",
+     "camps": [
+      "european",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "bbc-news-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "عدوان سعودي",
+     "term_en": "Saudi aggression",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الجهة المنفذة",
+   "concept_en": "The acting party",
+   "terms": [
+    {
+     "term": "تحالف دعم الشرعية",
+     "term_en": "Coalition to Support Legitimacy",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "التحالف بقيادة السعودية",
+     "term_en": "the Saudi-led coalition",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "\"التحالف\"",
+     "term_en": "the \"coalition\" (in quotes)",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "وزارة الدفاع السعودية",
+     "term_en": "Saudi Ministry of Defense",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "الجماعة الحوثية",
+   "villain_en": "The Houthi group",
+   "victim_ar": "المدنيون والأعيان المدنية في السعودية",
+   "victim_en": "Civilians and civilian facilities in Saudi Arabia",
+   "hero_ar": "التحالف وقواته",
+   "hero_en": "The coalition and its forces"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "المدنيون في السعودية واليمن",
+   "victim_en": "Civilians in both Saudi Arabia and Yemen",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "الحوثيون",
+   "villain_en": "The Houthis",
+   "victim_ar": "المدنيون في المملكة",
+   "victim_en": "Civilians in the Kingdom",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "السعودية",
+   "villain_en": "Saudi Arabia",
+   "victim_ar": "المدنيون اليمنيون بينهم أطفال",
+   "victim_en": "Yemeni civilians, including children",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis, part of the Iran-aligned camp, are both target and attacker).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون، ضمن المحور المتحالف مع إيران، طرف مستهدف ومهاجِم)."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "reason_en": "Backed by Saudi Arabia, a party to this story (Saudi Arabia leads the striking coalition and is the target of Houthi attacks).",
+   "reason_ar": "مدعومة من السعودية، وهي طرف في هذه القصة (السعودية تقود التحالف المنفذ للضربات وتتعرض لهجمات حوثية)."
+  }
+ ],
+ "quiz": {
+  "article_index": 4,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "اليمن: عدوان سعودي يستهدف صنعاء.. وإصابة 5 مدنيين بينهم طفلان في تعز",
+  "headline_en": "Yemen: Saudi aggression targets Sanaa.. and 5 civilians, including two children, injured in Taiz",
+  "why_en": "The headline uses the term \"Saudi aggression\" (عدوان سعودي) and names the country simply as \"Yemen\", treating the Sanaa authorities as the state, while foregrounding civilian casualties including children.",
+  "why_ar": "يستخدم العنوان عبارة «عدوان سعودي» ويشير إلى الجهة بـ«اليمن» معاملاً سلطات صنعاء بوصفها الدولة، مع إبراز إصابة المدنيين ومنهم أطفال."
+ },
+ "blindspot_check": {
+  "checked": true,
+  "found": [
+   {
+    "camp": "qatar",
+    "outlet_id": "al-jazeera-arabic",
+    "title": "التحالف يبدأ عملية \"حازمة\" ضد الحوثيين والجماعة تهدد باستهداف برج الفيصلية في الرياض",
+    "url": "https://www.aljazeera.net/news/2026/12/5/%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D9%81%D9%8A-6-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D9%8A%D9%85%D9%86%D9%8A%D8%A9"
+   }
+  ],
+  "blindspot": {
+   "kind": "ignored",
+   "camps": [
+    "israel"
+   ],
+   "note_en": "Widely covered, but our search of Israeli outlets we track found no report.",
+   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام الإسرائيلية التي نتابعها لم يعثر على أي تقرير عنها."
+  },
+  "missing_camps": [
+   "israel",
+   "independent"
+  ]
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat showed smoke rising over a damaged industrial site, Sky News Arabia used the coalition's own satellite map marking the Sabaha oil station, and BBC News Arabic used a calm photo of Saudi Arabia's Farasan port. None of the three photos shows people harmed.",
+  "summary_ar": "عرضت الشرق الأوسط دخاناً يتصاعد فوق موقع صناعي متضرر، واستخدمت سكاي نيوز عربية خريطة القوات المشتركة الفضائية التي تحدد محطة الصباحة النفطية، بينما استخدمت بي بي سي عربي صورة هادئة لميناء فرسان السعودي. ولا تُظهر أي من الصور الثلاث أشخاصاً متضررين.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed thick smoke and debris at an industrial site with storage tanks, putting damage and attack at the forefront.",
+    "line_ar": "عرضت الشرق الأوسط دخاناً كثيفاً وحطاماً في موقع صناعي به خزانات، مبرزةً الأضرار والهجوم."
+   },
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic used an ordinary street-level photo of Farasan port in Saudi Arabia, with no visible damage.",
+    "line_ar": "استخدمت بي بي سي عربي صورة عادية لميناء فرسان في السعودية دون أضرار ظاهرة."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia used the coalition's official satellite map highlighting the Sabaha oil station as the target to evacuate.",
+    "line_ar": "استخدمت سكاي نيوز عربية خريطة التحالف الرسمية الفضائية التي تبرز محطة الصباحة النفطية كموقع يجب إخلاؤه."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1902915_0.jpeg.webp?VersionId=rwEZegsnG22Xn_i3HhGIpzfOwC4pidot",
+    "article_url": "https://aawsat.com/node/5349399",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "Black smoke rises beside a large storage tank at an industrial yard strewn with debris.",
+    "description_ar": "دخان أسود يتصاعد بجوار خزان كبير في ساحة صناعية تتناثر فيها المخلفات.",
+    "emphasis_en": "Puts fire and material damage at an energy-type facility in front of the reader.",
+    "emphasis_ar": "يضع الحريق والأضرار المادية في منشأة طاقة أمام القارئ.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0231/live/59594e40-f09e-11f1-b498-15026952acad.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c6zxv7en29r8o?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "The front of Farasan Port's terminal building in Saudi Arabia, with a few people walking and parked cars.",
+    "description_ar": "واجهة مبنى ميناء فرسان في السعودية مع بعض المارة وسيارات متوقفة.",
+    "emphasis_en": "Shows a Saudi civilian facility in a calm state; it appears to be a file photo not tied to the threatened targets named in the headline.",
+    "emphasis_ar": "يُظهر منشأة مدنية سعودية في حالة هدوء، ويبدو أنها صورة أرشيفية لا ترتبط بالأهداف المهدَّدة في العنوان.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909214/1200/630/1-1909214.jpeg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1909213-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D8%A1-%D9%85%D9%88%D9%82%D8%B9-%D9%86%D9%81%D8%B7%D9%8A-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1",
+    "depicts": [
+     "map_graphic"
+    ],
+    "description_en": "A Joint Forces satellite image marking the Yemen Oil Company's Sabaha station in Sanaa in red, with coordinates.",
+    "description_ar": "صورة فضائية للقوات المشتركة تحدد باللون الأحمر محطة الصباحة التابعة لشركة النفط اليمنية في صنعاء مع الإحداثيات.",
+    "emphasis_en": "Presents the story through the coalition's own targeting graphic, framing the site as a defined military objective.",
+    "emphasis_ar": "يقدّم الخبر عبر خريطة الاستهداف الصادرة عن التحالف، مُظهراً الموقع هدفاً عسكرياً محدداً.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

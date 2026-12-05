@@ -1,0 +1,410 @@
+{
+ "id": "969167a7daa0",
+ "headline_ar": "منخفضات جوية تغرق 12 مخيماً للنازحين في غزة",
+ "headline_en": "Storms flood 12 displacement camps in Gaza",
+ "summary_ar": "أعلن المكتب الإعلامي الحكومي في غزة غرق 12 مخيماً للنازحين تضم أكثر من 4 آلاف شخص جراء منخفض جوي، مع توقع منخفضات جديدة. ركزت سكاي نيوز عربية على الطقس والكارثة الإنسانية، بينما ربطت وسائل إعلام حلفاء إيران المأساة بإسرائيل والحصار والقصف ووفاة رضّع وتفشي الأمراض.",
+ "summary_en": "Gaza's Government Media Office announced that 12 displacement camps housing over 4,000 people flooded during a low-pressure system, with more storms forecast. Sky News Arabia focused on the weather and humanitarian disaster, while Iran-allied outlets tied the suffering to Israel, the blockade, bombardment, infant deaths and disease outbreaks.",
+ "first_seen": "2026-12-04T08:27:06Z",
+ "last_updated": "2026-12-05T11:35:23Z",
+ "article_count": 5,
+ "outlet_count": 3,
+ "coverage": {
+  "iran-allies": 4,
+  "uae": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "israel",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "uae",
+   "iran-allies"
+  ],
+  "note_en": "Covered almost only by Emirati-backed outlets and outlets aligned with Iran and its allies.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام المحسوبة على إيران وحلفائها."
+ },
+ "emotion_avg": 48,
+ "emotion_by_camp": {
+  "iran-allies": 54,
+  "uae": 25
+ },
+ "tags": [
+  "Gaza",
+  "Humanitarian crisis",
+  "Weather",
+  "Displacement"
+ ],
+ "tags_ar": [
+  "غزة",
+  "أزمة إنسانية",
+  "الطقس",
+  "النزوح"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v1/2026/11/08/1903377/1200/630/1-1903377.jpeg",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1909171-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7%D9%86-%D8%AC%D9%88%D9%8A%D8%A7%D9%86-%D8%A2%D8%AE%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D8%BA%D8%B1%D9%82-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D8%A8%D8%BA%D8%B2%D8%A9"
+ },
+ "articles": [
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yMkZ2ejc2amtYdy01VElBLUhIcEUycERVYW1fOEtuZjRrSS13MFFwQU9XZzRPUU1scElXcUQyY1d5VE5tajBrXw?oc=5",
+   "title": "قصف صهيوني مكثف على غزة وغرق 12 مخيماً تؤوي أكثر من 4 آلاف نازح",
+   "title_en": "Intensive Zionist bombardment on Gaza and 12 camps sheltering more than 4,000 displaced drowned",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/315700",
+   "published_at": "2026-12-05T11:35:23Z",
+   "via": "google_news",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "قصف صهيوني مكثف",
+     "text_en": "intensive Zionist bombardment",
+     "why_ar": "وصف أيديولوجي لإسرائيل يربط الطقس بالقصف",
+     "why_en": "Ideological label for Israel, linking the storm to bombardment"
+    }
+   ],
+   "framing_ar": "يقرن غرق المخيمات بالقصف الإسرائيلي.",
+   "framing_en": "Pairs the camp flooding with Israeli bombardment.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtT09BQ2FzMDB2bVFULVR6aThzcWk1TDZTZmhZemVkM3I3cnU4Q0ZNRWlLVVFoY0VOXzlrYnRwNm1YQlFHSC00Yg?oc=5",
+   "title": "المنخفضات الجوية تضاعف مأساة غزة.. آلاف خيام النازحين تتدمر والعدوان الصهيوني يواصل خروقاته",
+   "title_en": "Low-pressure systems double Gaza's tragedy.. thousands of displaced tents destroyed as the Zionist aggression continues its violations",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/315654",
+   "published_at": "2026-12-04T08:27:06Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "العدوان الصهيوني",
+     "text_en": "the Zionist aggression",
+     "why_ar": "تسمية عدائية لإسرائيل",
+     "why_en": "Hostile label for Israel"
+    },
+    {
+     "text": "تضاعف مأساة غزة",
+     "text_en": "double Gaza's tragedy",
+     "why_ar": "لغة عاطفية مكثفة",
+     "why_en": "Intensified emotive language"
+    }
+   ],
+   "framing_ar": "يقدم الطقس كمضاعف لمأساة سببها العدوان الإسرائيلي.",
+   "framing_en": "Presents the weather as compounding a tragedy caused by Israeli aggression.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1909171-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7%D9%86-%D8%AC%D9%88%D9%8A%D8%A7%D9%86-%D8%A2%D8%AE%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D8%BA%D8%B1%D9%82-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D8%A8%D8%BA%D8%B2%D8%A9",
+   "title": "منخفضان جويان آخران.. الأمطار تغرق مخيمات النازحين بغزة",
+   "title_en": "Two more low-pressure systems.. rain floods displacement camps in Gaza",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/11/08/1903377/1200/630/1-1903377.jpeg",
+   "published_at": "2026-12-05T08:31:24Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "القطاع المنكوب",
+     "text_en": "the stricken Strip",
+     "why_ar": "وصف يبرز حجم الكارثة",
+     "why_en": "Emphasises the scale of disaster"
+    }
+   ],
+   "framing_ar": "يؤطر الحدث كأزمة طقس وكارثة إنسانية دون تحديد مسؤول.",
+   "framing_en": "Frames the event as a weather crisis and humanitarian disaster without assigning blame."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxQNVNqWUlmU0lIRnZKakktQVhQY0g4ZDBTNFpJRW5BVXdPMmlCNDF6U3RrRmdLdzJ3bTRFeVJ5emFzbFI5NHNIVVlQdG56SjdJOHp4MjREeWJkbnIyYnluWm5sVXROVmlQbVZ1U0tMYTlCSk1qcVpTZ0V2NWk5VnM2a0FtUXpfVWNGQ1lFSnZhWFdUOUppTmhGc0JtNlp3VmVZNVNReklRdG1NeGIySWxsdW8zNDdvZGpXcEhqTVJkNmFnbEV4ZjJOd3hZMDFrX3hjVVhrNnJza3FFSlVyTG9LWUpQaGtPMmF3N09wRHEyczl5cVFSVFN2ZFRyV1RDRWVRaklZRGhySUZKTEl6eXIxdjVmeFU3anFLeERCdkpmZE51LS1FZEktWHNEeVZhbXRLajY4TVNhb1lBTFdrS0pvQU9KSmluYmpkSHRLSk5lYWJHQUpBM29qS3pJRUJsQ05OLVNabkVnUC1fWFlXUHAyMkNrQTNUQTZGT0ExMnpZVWVNT3hyMzFfdjJWQUEwQ2M1dDNkTg?oc=5",
+   "title": "غزة.. البرد يفتك بالرضّع داخل خيام غارقة بالأمطار",
+   "title_en": "Gaza.. cold ravages infants inside rain-flooded tents",
+   "image": "",
+   "publisher_url": "http://www.alalam.ir/news/7710493/%D8%BA%D8%B2%D8%A9--%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D9%8A%D9%81%D8%AA%D9%83-%D8%A8%D8%A7%D9%84%D8%B1%D8%B6%D9%91%D8%B9-%D8%AF%D8%A7%D8%AE%D9%84-%D8%AE%D9%8A%D8%A7%D9%85-%D8%BA%D8%A7%D8%B1%D9%82%D8%A9-%D8%A8%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/04/179636216011611900.jpg",
+   "published_at": "2026-12-05T06:27:58Z",
+   "via": "google_news",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "البرد يفتك بالرضّع",
+     "text_en": "cold ravages infants",
+     "why_ar": "فعل قوي يثير التعاطف",
+     "why_en": "Strong verb evoking sympathy"
+    },
+    {
+     "text": "خيام مهترئة",
+     "text_en": "tattered tents",
+     "why_ar": "وصف يبرز البؤس",
+     "why_en": "Emphasises misery"
+    }
+   ],
+   "framing_ar": "يركز على شهادات أمهات ووفاة رضيع لإبراز المعاناة الإنسانية.",
+   "framing_en": "Centres mothers' testimonies and an infant's death to highlight human suffering."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPdnY0RkVPZ0VwYUdMNWwwNkx3NWJHbENrYWhjUlVCSHJPRTU0bHB1QmZfLUthT1ZjSzBqRk1SU1hkNVNUS2xKTEQxVHF1d2NFam1FWWJ0cElQT0JQX1g5RkVWem02cG5VM0VmZGd3LVRwN3JnYjJDU2h4d1NSWkRabnJiZzlYc3I3d3BSWU1XQ0ZpTkZBTmxlMVJuWW5ZdHJOQnNIOWxZVWRSQTRPaVhEbVNVWlRnLWxJb21NT3dKQ3Z5WVZHbUF1bkFsN0pOcUUxS3RlT0tpcGtLMHg2LTdGQm1SSjN6TlJNS3BDTkVIaWhsUktmQzY5cy1UVUJyQVBiSXhDeV9SZ0JHRWMwbGQyX1JsZTNzOHBQM0Y3c3NwdUlrejBYb01MQllRdEd3TkRuakdrdURqSFcxb3Y2bHFVc0w4WURrakthWTZsWGVCRWZ4NzNjaTE5SS0tbWVBVnNHX21CcjRkMHNtazBTcUFwNFlqUFo1azV2M3dGSVlZN2NxYWlkQkgybHQ3Si1hd2pSNkpOTmlwWS11UDRXNDBrVWpNSnVqVmk3Rl9IeFl1TkdVTEhSSl9yd2dSUFJNWEg5MlRZcEZyZkhhRTY2Y2M1ZUo3VTU1emlr?oc=5",
+   "title": "غرق 12 مخيماً للنازحين في غزة وتفشي التهاب السحايا والأوبئة",
+   "title_en": "12 displacement camps drown in Gaza as meningitis and epidemics spread",
+   "image": "",
+   "publisher_url": "http://www.alalam.ir/news/7711398/%D8%BA%D8%B1%D9%82-12-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D9%8B-%D9%84%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%AA%D9%81%D8%B4%D9%8A-%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%A3%D9%88%D8%A8%D8%A6%D8%A9",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/05/179644799048137900.jpg",
+   "published_at": "2026-12-05T05:44:03Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الاحتلال الإسرائيلي المسؤولية الكاملة",
+     "text_en": "the Israeli occupation full responsibility",
+     "why_ar": "تحميل إسرائيل المسؤولية عن آثار الطقس",
+     "why_en": "Assigns Israel blame for the storm's effects"
+    },
+    {
+     "text": "استشهاد 4 مواطنين",
+     "text_en": "martyrdom of 4 citizens",
+     "why_ar": "مصطلح ديني يضفي قداسة على الضحايا",
+     "why_en": "Religious term sanctifying the dead"
+    }
+   ],
+   "framing_ar": "يربط الغرق بالحصار الإسرائيلي والأوبئة وانتهاكات الضفة.",
+   "framing_en": "Links the flooding to the Israeli blockade, epidemics and West Bank violations."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "غرق 12 مخيماً للنازحين في غزة جراء منخفض جوي.",
+   "text_en": "12 displacement camps in Gaza flooded due to a low-pressure weather system.",
+   "highlights_ar": [
+    "12 مخيماً",
+    "منخفض جوي"
+   ],
+   "highlights_en": [
+    "12 displacement camps",
+    "low-pressure weather system"
+   ]
+  },
+  {
+   "text_ar": "تضم المخيمات الغارقة أكثر من 4 آلاف نازح.",
+   "text_en": "The flooded camps house more than 4,000 displaced people.",
+   "highlights_ar": [
+    "أكثر من 4 آلاف نازح"
+   ],
+   "highlights_en": [
+    "more than 4,000 displaced people"
+   ]
+  },
+  {
+   "text_ar": "أعلن المكتب الإعلامي الحكومي في غزة الأرقام، مشيراً إلى أن غالبية المتضررين من الأطفال والنساء وكبار السن.",
+   "text_en": "Gaza's Government Media Office announced the figures, saying most affected are children, women and the elderly.",
+   "highlights_ar": [
+    "المكتب الإعلامي الحكومي في غزة",
+    "الأطفال والنساء وكبار السن"
+   ],
+   "highlights_en": [
+    "Gaza's Government Media Office",
+    "children, women and the elderly"
+   ]
+  },
+  {
+   "text_ar": "يعيش النازحون وسط انعدام مقومات الحماية والإيواء الآمن.",
+   "text_en": "The displaced live amid a lack of protection and safe shelter.",
+   "highlights_ar": [
+    "انعدام مقومات الحماية والإيواء الآمن"
+   ],
+   "highlights_en": [
+    "lack of protection and safe shelter"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الاحتلال الإسرائيلي يتحمل المسؤولية الكاملة عن تفاقم الكارثة بسبب الحصار وإغلاق المعابر ومنع مستلزمات الإيواء.",
+   "claim_en": "The Israeli occupation bears full responsibility for the worsening disaster through the blockade, closed crossings and blocking of shelter supplies.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-masirah"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "تزامن غرق المخيمات مع قصف إسرائيلي مكثف وخروقات مستمرة على غزة.",
+   "claim_en": "The camp flooding coincided with intensive Israeli bombardment and ongoing violations in Gaza.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "تتفشى الأوبئة والتهاب السحايا بين النازحين ويموت رضّع بسبب البرد.",
+   "claim_en": "Epidemics and meningitis are spreading among the displaced and infants are dying of cold.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-alam"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "إسرائيل",
+   "concept_en": "Israel",
+   "terms": [
+    {
+     "term": "صهيوني",
+     "term_en": "Zionist",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "الاحتلال الإسرائيلي",
+     "term_en": "the Israeli occupation",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "العدوان الصهيوني",
+     "term_en": "the Zionist aggression",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وضع غزة",
+   "concept_en": "Gaza's situation",
+   "terms": [
+    {
+     "term": "القطاع المنكوب",
+     "term_en": "the stricken Strip",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "مأساة غزة",
+     "term_en": "Gaza's tragedy",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الاحتلال الإسرائيلي وحصاره",
+   "villain_en": "The Israeli occupation and its blockade",
+   "victim_ar": "النازحون في غزة وخاصة الرضّع",
+   "victim_en": "Gaza's displaced, especially infants",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد (الطقس)",
+   "villain_en": "none (the weather)",
+   "victim_ar": "النازحون في غزة",
+   "victim_en": "Gaza's displaced",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 0,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "قصف صهيوني مكثف على غزة وغرق 12 مخيماً تؤوي أكثر من 4 آلاف نازح",
+  "headline_en": "Intensive Zionist bombardment on Gaza and 12 camps sheltering more than 4,000 displaced drowned",
+  "why_en": "The headline uses the adjective \"صهيوني\" (Zionist) and pairs the flooding with \"intensive bombardment,\" linking the weather story to Israeli military action.",
+  "why_ar": "يستخدم العنوان وصف \"صهيوني\" ويقرن غرق المخيمات بـ\"قصف مكثف\"، رابطاً خبر الطقس بالعمليات العسكرية الإسرائيلية."
+ },
+ "visuals": {
+  "summary_en": "Only Sky News Arabia's photo is available: it shows residents sweeping floodwater from a market street, presenting the storm as a weather hardship that people are coping with, not as scenes of injury or shelter collapse.",
+  "summary_ar": "الصورة المتاحة الوحيدة هي صورة سكاي نيوز عربية، وتُظهر سكاناً يكنسون مياه الفيضان من شارع سوق، فتقدّم العاصفة بوصفها معاناة مناخية يتعامل معها الناس، لا مشاهد إصابات أو انهيار خيام.",
+  "by_camp": [
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed men and boys pushing muddy floodwater off a market street lined with open fruit and grocery stalls.",
+    "line_ar": "عرضت سكاي نيوز عربية رجالاً وفتياناً يدفعون مياه الفيضان الموحلة عن شارع سوق تصطف فيه بسطات الفاكهة والبقالة المفتوحة."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 2,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/11/08/1903377/1200/630/1-1903377.jpeg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1909171-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7%D9%86-%D8%AC%D9%88%D9%8A%D8%A7%D9%86-%D8%A2%D8%AE%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D8%BA%D8%B1%D9%82-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D8%A8%D8%BA%D8%B2%D8%A9",
+    "depicts": [
+     "everyday_life",
+     "destruction"
+    ],
+    "description_en": "Men and boys use brooms and squeegees to push muddy floodwater around a drain in a flooded market street, with fruit and grocery stalls open behind them.",
+    "description_ar": "رجال وفتيان يستخدمون المكانس والمماسح لدفع مياه الفيضان الموحلة حول فتحة تصريف في شارع سوق غارق، وخلفهم بسطات فاكهة وبقالة مفتوحة.",
+    "emphasis_en": "Puts the daily struggle against flooding at the centre, in a working market street rather than a displacement camp.",
+    "emphasis_ar": "يضع المعاناة اليومية مع الفيضان في الواجهة، في شارع سوق يعمل لا في مخيم للنازحين.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}
