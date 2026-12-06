@@ -1,0 +1,480 @@
+{
+ "id": "1c2a270ff5e2",
+ "headline_ar": "الحرس الثوري يعلن انفجارات وحرائق في خمس ناقلات نفط بمضيق هرمز",
+ "headline_en": "IRGC reports explosions and fires on five oil tankers in the Strait of Hormuz",
+ "summary_ar": "أعلنت القوات البحرية للحرس الثوري الإيراني أن خمس ناقلات نفط تعرضت لانفجارات وحرائق في المياه الشرقية لمضيق هرمز أثناء سلوكها مساراً لم تحدده طهران. ووصف الحرس الناقلات بأنها «مخالفة» نقلت النفط بصورة غير قانونية. وتربط بعض التغطيات الحادثة بتوتر أوسع يشمل الحصار البحري الأميركي وحوادث سفن قبالة الإمارات.",
+ "summary_en": "The IRGC navy said five oil tankers suffered explosions and fires in the eastern waters of the Strait of Hormuz while using a route not designated by Tehran. It described the tankers as \"violating\" vessels engaged in illegal oil transport. Some coverage places the incident within wider tension involving the US naval blockade and ship incidents off the UAE.",
+ "first_seen": "2026-12-05T19:21:11Z",
+ "last_updated": "2026-12-06T20:30:35Z",
+ "article_count": 4,
+ "outlet_count": 4,
+ "coverage": {
+  "saudi-arabia": 1,
+  "european": 1,
+  "iran-allies": 1,
+  "united-states": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "uae",
+  "israel",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 26,
+ "emotion_by_camp": {
+  "saudi-arabia": 40,
+  "european": 15,
+  "iran-allies": 45,
+  "united-states": 5
+ },
+ "tags": [
+  "Iran",
+  "Strait of Hormuz",
+  "Shipping",
+  "Oil"
+ ],
+ "tags_ar": [
+  "إيران",
+  "مضيق هرمز",
+  "الملاحة",
+  "النفط"
+ ],
+ "image": {
+  "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/30cc/live/ac079ca0-f125-11f1-99b6-a35a62fa4264.jpg",
+  "outlet_id": "bbc-news-arabic",
+  "article_url": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5349846",
+   "title": "هجمات وتهديدات تصعّد التوتر في «هرمز»",
+   "title_en": "Attacks and threats escalate tension in \"Hormuz\"",
+   "image": "https://aawsat.com/s3/files/styles/1200x600/public/2026-12/1904398.jpeg.webp",
+   "published_at": "2026-12-06T20:30:35Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تصعّد التوتر",
+     "text_en": "escalate tension",
+     "why_ar": "يؤطر الحدث كتصعيد خطير منذ العنوان",
+     "why_en": "Frames the event as dangerous escalation from the headline"
+    },
+    {
+     "text": "أسطول القوات المسلحة الأميركية الإرهابية",
+     "text_en": "the fleet of the terrorist US armed forces",
+     "why_ar": "اقتباس عدائي من قائد إيراني يبرز لهجة التهديد",
+     "why_en": "Hostile quote from an Iranian commander highlighting threatening tone"
+    },
+    {
+     "text": "ناقلة نفط مخالفة",
+     "text_en": "violating oil tanker",
+     "why_ar": "تسمية إيرانية تحمّل السفينة المسؤولية",
+     "why_en": "Iranian label placing blame on the ship"
+    }
+   ],
+   "framing_ar": "يضع الحادثة ضمن تصعيد إيراني أوسع وتهديدات للقوات الأميركية.",
+   "framing_en": "Places the incident within broader Iranian escalation and threats against US forces."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss",
+   "title": "الحرس الثوري يعلن وقوع انفجارات في خمس ناقلات نفط، وطهران مستعدة لـ \"حوار مشروط\"",
+   "title_en": "IRGC announces explosions on five oil tankers, and Tehran ready for \"conditional dialogue\"",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/30cc/live/ac079ca0-f125-11f1-99b6-a35a62fa4264.jpg",
+   "published_at": "2026-12-06T12:29:35Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ناقلات مخالفة",
+     "text_en": "violating tankers",
+     "why_ar": "وصف منقول عن بيان الحرس الثوري",
+     "why_en": "Label quoted from the IRGC statement"
+    }
+   ],
+   "framing_ar": "ينقل رواية الحرس الثوري منسوبة إليه ويضعها بجانب حوادث مقذوفات مجهولة قبالة الإمارات.",
+   "framing_en": "Relays the IRGC account with attribution alongside unidentified projectile incidents off the UAE."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPdnNlUE1zRUc4ZVRLVmIzQXNfWk1QUW85eUh2QXFZcGQ3UjFVOGgtNmVYOEVtUHNuczlILXFRaEhacnphYjBVZUttMGxQc2c0cGVLZFNQaHJZVFVYWlYyQzlaVjB0VmE2SXdjTXlhSG5YMnpFekRKNWZDV3FPdEhIZEJrc2d3UDZPUzBzOVo1cFZBZV85WWd2WDc1VTFCQm5pZGRaQ1dIcVNYVkNMQU5MenZHek0wV1hqSUUtdUtXd3lkYks3ZHdXWjJDb0F2NzBjMXQtOTAzNEFmUHNad0RpUk4yWS1MMmJJWHJFWV9zNjJVd0dITHBDMWdIQXlwYTVPNHNzRmZFU014OVlPdzZTRlNiU2NXdl9UWFhFNEdMb1BiQlBBQ29XbHozSld4OVhKYkV1YTl4a3ZHWFRMbkdqQTh6NEN2emttdG9za1Rjcm00djh5ZGhRODhpNlNKZnNmUVB2dk90Rkx5VHZ6c2Y1bEFFc3RYNmMzUW5pRHVCaF9oZ1JORTY4eU5VNGJ0OXpmU3U4MXhnRlJ3LTI4RG8tUXg3Wkt0RFF3QVRjd29MdXp4YktYWno1b3BKZms0NjdXUUtFTGZtLXdHa3M3cDFFVEUzbm40RWswOWsxZHdHQVV6SXVFUGdaTHJRTzBUWlQ2eElfdVRSemNfaEdjcU9vQk9yUmxzWG5i?oc=5",
+   "title": "حرس الثورة الإسلامية: انفجار واحتراق خمس ناقلات نفط شرق مضيق هرمز",
+   "title_en": "Islamic Revolutionary Guard: Explosion and burning of five oil tankers east of the Strait of Hormuz",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7712058/%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%88%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%82-%D8%AE%D9%85%D8%B3-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D9%86%D9%81%D8%B7-%D8%B4%D8%B1%D9%82-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/05/179649808309302500.jpg",
+   "published_at": "2026-12-05T19:28:36Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "مسار جنوبي وصفه البيان بأنه مزيف وغير مرخص",
+     "text_en": "a southern route the statement described as fake and unlicensed",
+     "why_ar": "ينزع الشرعية عن مسار الناقلات",
+     "why_en": "Delegitimises the tankers' route"
+    },
+    {
+     "text": "الاستفادة من ظلام الليل",
+     "text_en": "taking advantage of the darkness of night",
+     "why_ar": "يصوّر الناقلات كمتسللة ومخادعة",
+     "why_en": "Portrays the tankers as sneaky and deceptive"
+    },
+    {
+     "text": "تحذير شديد اللهجة",
+     "text_en": "strongly worded warning",
+     "why_ar": "يبرز موقف الحرس الحازم والتهديدي",
+     "why_en": "Emphasises the IRGC's firm, threatening stance"
+    }
+   ],
+   "framing_ar": "يصوّر الانفجارات نتيجة لمخالفات الناقلات ويقدّم الحرس حامياً لقواعد الملاحة.",
+   "framing_en": "Presents the explosions as the result of tanker violations and the IRGC as enforcer of navigation rules."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjB5RF9nRE52WDZlTFZESHZpeS15Nk5MSUUzbTh2eW5laHdqbzJrSUFCS1o2Y3dhYVFkWGN6X3VPYmc2elVSTHJYVktjcThsb2VFZTNhbGtpZ3RQMWZLNm9iWC1RazNBeVZLc1JOeV9JTVp1N0pBOXNMUEVndTVCdm5QeXE4UXExYXhodGluU3dFQjYwUURCUXRib2gwaEFUU3BhdnZONkYySl9uaEZtQkhINFZMR3hSeVFNMm9FcnJuVllIWEZiVA?oc=5",
+   "title": "الحرس الثوري الإيراني: انفجارات وحرائق في 5 ناقلات نفط بمضيق هرمز",
+   "title_en": "Iran's Revolutionary Guard: Explosions and fires on 5 oil tankers in the Strait of Hormuz",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/05/iranian-revolutionary-guard-explosions-and-fires-on-5-oil-tankers-in-hormuz",
+   "published_at": "2026-12-05T19:21:11Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان مقتضب ينسب الخبر إلى الحرس الثوري دون تعليق.",
+   "framing_en": "A brief headline attributing the news to the IRGC without comment.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "أعلن الحرس الثوري الإيراني تعرض خمس ناقلات نفط لانفجارات وحرائق.",
+   "text_en": "The IRGC announced that five oil tankers suffered explosions and fires.",
+   "highlights_ar": [
+    "الحرس الثوري الإيراني",
+    "خمس ناقلات نفط"
+   ],
+   "highlights_en": [
+    "IRGC",
+    "five oil tankers"
+   ]
+  },
+  {
+   "text_ar": "وقعت الحوادث في مضيق هرمز، وتحديداً في نطاقه الشرقي بحسب البيان.",
+   "text_en": "The incidents occurred in the Strait of Hormuz, in its eastern waters according to the statement.",
+   "highlights_ar": [
+    "مضيق هرمز",
+    "الشرقي"
+   ],
+   "highlights_en": [
+    "Strait of Hormuz",
+    "eastern"
+   ]
+  },
+  {
+   "text_ar": "قال الحرس إن الناقلات سلكت مساراً لم تحدده طهران لنقل النفط الخام.",
+   "text_en": "The IRGC said the tankers used a route not designated by Tehran to move crude oil.",
+   "highlights_ar": [
+    "مساراً لم تحدده طهران",
+    "النفط الخام"
+   ],
+   "highlights_en": [
+    "route not designated by Tehran",
+    "crude oil"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الناقلات «مخالفة» وتتحمل مسؤولية ما حدث لها بسبب نقل النفط غير القانوني وإطفاء أنظمة التتبع.",
+   "claim_en": "The tankers were \"violators\" responsible for their fate due to illegal oil transport and switching off tracking.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-alam"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "الحوادث جزء من هجمات واستهداف للسفن يصعّد التوتر في المضيق.",
+   "claim_en": "The incidents are part of attacks targeting ships that escalate tension in the strait.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "al-alam"
+   ]
+  },
+  {
+   "claim_ar": "ناقلات قبالة سواحل الإمارات أصيبت بمقذوفات مجهولة المصدر.",
+   "claim_en": "Tankers off the UAE coast were hit by projectiles of unknown origin.",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف الناقلات",
+   "concept_en": "Describing the tankers",
+   "terms": [
+    {
+     "term": "ناقلات مخالفة",
+     "term_en": "violating tankers",
+     "camps": [
+      "european",
+      "iran-allies",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-alam",
+      "asharq-al-awsat",
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "ناقلات نفط",
+     "term_en": "oil tankers",
+     "camps": [
+      "european",
+      "united-states"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "تسمية الحرس الثوري",
+   "concept_en": "Naming the IRGC",
+   "terms": [
+    {
+     "term": "حرس الثورة الإسلامية",
+     "term_en": "Guardians of the Islamic Revolution",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "الحرس الثوري",
+     "term_en": "Revolutionary Guard",
+     "camps": [
+      "european",
+      "saudi-arabia",
+      "united-states"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "bbc-news-arabic",
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الحادثة",
+   "concept_en": "Describing the incident",
+   "terms": [
+    {
+     "term": "هجمات واستهداف السفن",
+     "term_en": "attacks and targeting of ships",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "انفجار واحتراق",
+     "term_en": "explosion and burning",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "انفجارات وحرائق",
+     "term_en": "explosions and fires",
+     "camps": [
+      "european",
+      "united-states"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "المسار الذي سلكته الناقلات",
+   "concept_en": "The route the tankers used",
+   "terms": [
+    {
+     "term": "مسار مزيف وغير مرخص",
+     "term_en": "fake and unlicensed route",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "مسار لم تحدده طهران",
+     "term_en": "route not designated by Tehran",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "إيران والحرس الثوري وتهديداته",
+   "villain_en": "Iran and the IRGC's threats",
+   "victim_ar": "السفن وحرية الملاحة",
+   "victim_en": "Ships and freedom of navigation",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد (مقذوفات مجهولة)",
+   "villain_en": "none (unidentified projectiles)",
+   "victim_ar": "الناقلات وأطقمها",
+   "victim_en": "Tankers and their crews",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الناقلات المخالفة ومالكوها",
+   "villain_en": "Violating tankers and their owners",
+   "victim_ar": "أمن الملاحة في المضيق",
+   "victim_en": "Navigation security in the strait",
+   "hero_ar": "بحرية حرس الثورة الإسلامية",
+   "hero_en": "IRGC navy"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran's IRGC announced the explosions and enforces restrictions in the strait).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحرس الثوري الإيراني هو الجهة المعلنة عن الانفجارات ويفرض قيوداً على المضيق)."
+  }
+ ],
+ "quiz": {
+  "article_index": 2,
+  "outlet_id": "al-alam",
+  "camp": "iran-allies",
+  "headline": "حرس الثورة الإسلامية: انفجار واحتراق خمس ناقلات نفط شرق مضيق هرمز",
+  "headline_en": "Islamic Revolutionary Guard: Explosion and burning of five oil tankers east of the Strait of Hormuz",
+  "why_en": "The headline uses the full formal name \"حرس الثورة الإسلامية\" (Islamic Revolution Guard), the term favored by Iranian official media, rather than the shorter \"الحرس الثوري\" used by other outlets.",
+  "why_ar": "يستخدم العنوان التسمية الرسمية الكاملة «حرس الثورة الإسلامية» المعتمدة في الإعلام الإيراني الرسمي، بدلاً من «الحرس الثوري» المختصرة التي تستخدمها وسائل أخرى."
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat showed a US-style amphibious assault ship deck lined with tiltrotor aircraft, putting naval military presence in front of the reader, while BBC News Arabic showed a tanker emitting dark smoke at sea, putting the reported tanker incident itself at the centre.",
+  "summary_ar": "عرضت «الشرق الأوسط» سطح سفينة هجومية برمائية تصطف عليه طائرات ذات مراوح قابلة للإمالة، فأبرزت الحضور العسكري البحري، بينما عرضت «بي بي سي عربي» ناقلة يتصاعد منها دخان كثيف في البحر، فوضعت حادثة الناقلات نفسها في الواجهة.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat chose a warship deck full of military aircraft, emphasising naval force and the wider military standoff rather than the tankers.",
+    "line_ar": "اختارت «الشرق الأوسط» سطح سفينة حربية مليئاً بالطائرات العسكرية، مبرزةً القوة البحرية والمواجهة العسكرية الأوسع بدلاً من الناقلات."
+   },
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic chose a distant tanker trailing dark smoke beside a small boat, emphasising the reported fire at sea.",
+    "line_ar": "اختارت «بي بي سي عربي» ناقلة بعيدة يتصاعد منها دخان أسود بجوار قارب صغير، مبرزةً الحريق المُبلَّغ عنه في البحر."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://aawsat.com/s3/files/styles/1200x600/public/2026-12/1904398.jpeg.webp",
+    "article_url": "https://aawsat.com/node/5349846",
+    "depicts": [
+     "military_hardware"
+    ],
+    "description_en": "The flight deck of an amphibious assault ship at sea, lined with parked tiltrotor aircraft and a few crew members.",
+    "description_ar": "سطح طيران سفينة هجومية برمائية في البحر تصطف عليه طائرات ذات مراوح قابلة للإمالة وعدد قليل من أفراد الطاقم.",
+    "emphasis_en": "Puts foreign naval military power in the region in front of the reader, not the tankers or the fires.",
+    "emphasis_ar": "يضع القوة العسكرية البحرية الأجنبية في المنطقة أمام القارئ، لا الناقلات أو الحرائق.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/30cc/live/ac079ca0-f125-11f1-99b6-a35a62fa4264.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "A large tanker on the horizon gives off a thick plume of dark smoke, with a small wooden boat in the foreground.",
+    "description_ar": "ناقلة كبيرة في الأفق يتصاعد منها عمود كثيف من الدخان الأسود، مع قارب خشبي صغير في المقدمة.",
+    "emphasis_en": "Puts a burning ship at sea at the centre, showing the incident as a fire without visible people or attackers.",
+    "emphasis_ar": "يضع سفينة مشتعلة في البحر في المركز، ويعرض الحادثة حريقاً دون ظهور أشخاص أو مهاجمين.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}

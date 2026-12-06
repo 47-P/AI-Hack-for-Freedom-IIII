@@ -1,0 +1,921 @@
+{
+ "id": "08c1016c2d4a",
+ "headline_ar": "هجوم حوثي بطائرة مسيرة على برج الفيصلية في الرياض",
+ "headline_en": "Houthi drone attack hits Al Faisaliah tower in Riyadh",
+ "summary_ar": "أصابت طائرة مسيرة أطلقها الحوثيون، الأحد، برجاً مكتبياً في الرياض حددته معظم التغطيات بأنه برج الفيصلية، دون تسجيل إصابات بحسب السلطات السعودية. وتبنى الحوثيون الهجوم وقالوا إنه رد على ضربة سعودية استهدفت منشأة نفطية في صنعاء، بعد تحذير أطلقوه السبت. وتختلف التغطيات حول حجم الأضرار وحول أي طرف بدأ التصعيد.",
+ "summary_en": "On Sunday a Houthi-launched drone hit an office tower in Riyadh, identified by most outlets as Al Faisaliah, with no injuries according to Saudi authorities. The Houthis claimed the attack as retaliation for a Saudi-led strike on an oil facility in Sanaa, after a warning issued on Saturday. Outlets differ on the extent of damage and on who escalated first.",
+ "first_seen": "2026-12-05T13:51:24Z",
+ "last_updated": "2026-12-06T20:32:26Z",
+ "article_count": 13,
+ "outlet_count": 10,
+ "coverage": {
+  "european": 3,
+  "united-states": 3,
+  "saudi-arabia": 1,
+  "iran-allies": 4,
+  "uae": 1,
+  "israel": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+ },
+ "emotion_avg": 32,
+ "emotion_by_camp": {
+  "european": 20,
+  "united-states": 18,
+  "saudi-arabia": 65,
+  "iran-allies": 52,
+  "uae": 10,
+  "israel": 10
+ },
+ "tags": [
+  "Yemen",
+  "Saudi Arabia",
+  "Houthis",
+  "Drone attacks"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "السعودية",
+  "الحوثيون",
+  "هجمات المسيرات"
+ ],
+ "image": {
+  "url": "https://static.dw.com/image/80151212_6.jpg",
+  "outlet_id": "dw-arabic",
+  "article_url": "https://www.dw.com/ar/أصالة-توقف-الغناء-وتغادر-المسرح-مؤقتًا-بسبب-هجوم-حوثي-على-الرياض/a-80151054?maca=ara-rss-ar-all-1125-xml-mrss"
+ },
+ "articles": [
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6grelynejelo?at_medium=RSS&at_campaign=rss",
+   "title": "الحوثيون يتبنون قصف برج الفيصلية في الرياض",
+   "title_en": "Houthis claim shelling of Al Faisaliah tower in Riyadh",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/fb78/live/fc001240-f18a-11f1-a094-5fdc692f3e33.jpg",
+   "published_at": "2026-12-06T20:32:26Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "عاصمة العدو السعودي",
+     "text_en": "the capital of the Saudi enemy",
+     "why_ar": "عبارة عدائية منقولة عن المتحدث الحوثي",
+     "why_en": "Hostile phrase quoted from the Houthi spokesman"
+    }
+   ],
+   "framing_ar": "تعرض الرواية الحوثية والسعودية معاً وتضع الهجوم في سياق تبادل الضربات.",
+   "framing_en": "Presents Houthi and Saudi accounts side by side within a tit-for-tat escalation."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmpNWDU1MlpEZGtETEJfZGR4RVdlc0hiWnc2WFg2U3BRQmFZODNxcDI4WF8wem0yY3ZpWDdQUmFNTjk5cm5VTmRxWE5GZWdXVVBlQkgyVllxOGhTOHdnMjRjZ1JBWUtuek4zaF9aMlRLejRWYlN1VDJFNlQ3SnJ5cVVBX0x4aWx3b0s3aXowUER2Sk5Dc2JLTF81MXBLa2xub1ZYM05NLXFUajdRN1JzUFljUVJ3U0hXTllfUUluZUxCczA?oc=5",
+   "title": "فيديو مزعوم لـ\"الهجوم الحوثي على برج في الرياض\".. ما حقيقته؟ | CNN Arabic | CNN",
+   "title_en": "Alleged video of the \"Houthi attack on a tower in Riyadh\".. what is the truth?",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/06/old-video-is-circulating-with-claims-houthi-attack-on-a-tower-in-riyadh",
+   "published_at": "2026-12-06T19:32:03Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تركز على التحقق من صحة فيديو متداول عن الهجوم.",
+   "framing_en": "Focuses on verifying a circulating video of the attack.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3RUeTNvU1FaTXI2eG1TR08xcnV0WXkzYVowbF9ZNlBZclVNZExxZ1RkVEM3Zk5EME01SV9wRTVSOG1vaUs1eFQ1dGlaNXhKTnFZY3FRd1pkb0FWZUptOWVKN3Zqdy1HOU1DM1NoYkViSE5QMWgtZGF0bEZ3WGQtMjNMQmJlUzNqLWhYVnp0Mzl0M3NJMG5KYUlJSU9mYWhScmptdDJ5S0xIVGZLR3BmeklkWHJVSWdMVE92VGVB?oc=5",
+   "title": "\"التحالف\": هجوم بمقذوف يستهدف برجًا في الرياض",
+   "title_en": "\"The Coalition\": projectile attack targets a tower in Riyadh",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/06/the-coalition-an-attack-targets-a-tower-in-the-saudi-capital-riyadh",
+   "published_at": "2026-12-06T16:27:05Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تنقل بيان التحالف دون تعليق.",
+   "framing_en": "Relays the coalition statement without comment.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5349821",
+   "title": "أضرار محدودة ببرج مكتبي بالرياض إثر اعتداء حوثي",
+   "title_en": "Limited damage to an office tower in Riyadh after Houthi aggression",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1904291.jpeg.webp?VersionId=ic0T.guL8U8XHkaunhH.k5veT.MfKexD",
+   "published_at": "2026-12-06T19:00:50Z",
+   "via": "rss",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الميليشيا الحوثية الإرهابية",
+     "text_en": "the terrorist Houthi militia",
+     "why_ar": "وصف يجرّم الجماعة ويصفها بالإرهاب",
+     "why_en": "Labels the group as terrorist"
+    },
+    {
+     "text": "الاعتداء الحوثي الغادر",
+     "text_en": "the treacherous Houthi aggression",
+     "why_ar": "صفة أخلاقية مشحونة",
+     "why_en": "Morally charged adjective"
+    },
+    {
+     "text": "مساساً سافراً بسيادة السعودية",
+     "text_en": "a flagrant violation of Saudi sovereignty",
+     "why_ar": "لغة إدانة قوية",
+     "why_en": "Strong condemnatory language"
+    }
+   ],
+   "framing_ar": "تقلل من الأضرار وتبرز الإدانة الخليجية والتضامن مع المملكة.",
+   "framing_en": "Downplays the damage and highlights Gulf condemnation and solidarity with the Kingdom."
+  },
+  {
+   "outlet_id": "alhurra",
+   "url": "https://alhurra.com/59687",
+   "title": "هجوم حوثي على “الفيصلية”.. أحد أبرز معالم السعودية",
+   "title_en": "Houthi attack on \"Al Faisaliah\".. one of Saudi Arabia's most prominent landmarks",
+   "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/image-2.webp?fit=1200%2C670&ssl=1",
+   "published_at": "2026-12-06T18:20:58Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "جماعة الحوثي المدعومة من إيران",
+     "text_en": "the Iran-backed Houthi group",
+     "why_ar": "يربط الجماعة بإيران",
+     "why_en": "Ties the group to Iran"
+    },
+    {
+     "text": "المليشيا الحوثية",
+     "text_en": "the Houthi militia",
+     "why_ar": "تسمية تنزع الشرعية",
+     "why_en": "Delegitimizing label"
+    }
+   ],
+   "framing_ar": "تضع الهجوم ضمن امتداد إقليمي للحرب بين واشنطن وطهران وتعدد الضحايا المدنيين السعوديين.",
+   "framing_en": "Places the attack in the regional Washington-Tehran confrontation and lists Saudi civilian casualties."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxQbFREZDZ2ekw5Y0FJYXlaUGRDNFZFM0lWazk3M0ttR1hfek5yaTd4NVlPV0Z6UDYtNVEwTDRsWVBXVERqU3ozclBfWjlXMEE0eHptMGFyLWpFZGhYTV8xbXNObGxCSWNSSll2NkpRbGVqNzJNeE1xeTNsNWh3eTQ0ZDJ1UDBjQTI5SWk2ZmhrU2h2cVJJSXFnTTRqcmZMNVJXUHNQZnQ1bzhDc04zRUhjVTZqQUFjbkY2MVVqR0NjbnRHVEUtSkthcXZ5ZFZ0YVJzTlZDSEJ0Y2E2b0VQaUZtTVBmNjVCNHFBYnRGdG9qOHNFTHZXTTRZa0tRZmNBSjVvSVByWnB1Q1Q3blpoZ3UweVhXeElkWFVWcHdGSDQyOVRaSlVyVUpvUnRMMG13MGIzclh2WDF0ME01X0J5UGhHNmRoOThabENJWDI2NUZmMGVZWnJCTjg4SkhUay1ZbXdqM2pvWVgzWUJmRzUwVHhHdlczX2Z4MFA4QjVEVU5SR3hyV1BwQkNGazlPZ0ZUM1NyalRVejJCSWpxYlhvekRoeThneHNyQlZ6VnVDeS1oN01QUkJzSzdRLTI5MnVSaEZxZlFuSTI1SE5VYVhCcjlaNWdUeXEzVW5IbFpjZl9UUC1GcEVWcWtCMnBScC1JODUtOFhycy1rcG9LWVRsOHJ0RmMxZGxVSzQ?oc=5",
+   "title": "اليمن: القوات المسلحة: نفذنا عملية استهداف دقيقة لبرج الفيصلية في الرياض وكانت الإصابة مباشرة وتسببت في أضرار كبيرة في البرج",
+   "title_en": "Yemen: Armed Forces: we carried out a precise targeting operation on Al Faisaliah tower in Riyadh, the hit was direct and caused heavy damage",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/latestnews/2026/12/6/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D9%86%D9%81%D8%B0%D9%86%D8%A7-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D9%84%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84%D9%8A%D8%A9",
+   "published_at": "2026-12-06T16:26:55Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "عملية استهداف دقيقة",
+     "text_en": "precise targeting operation",
+     "why_ar": "لغة عسكرية تمجد الضربة",
+     "why_en": "Military language glorifying the strike"
+    },
+    {
+     "text": "القوات المسلحة",
+     "text_en": "the Armed Forces",
+     "why_ar": "تمنح الحوثيين صفة الجيش الوطني",
+     "why_en": "Grants the Houthis the status of a national army"
+    }
+   ],
+   "framing_ar": "تقدم الهجوم كعملية عسكرية ناجحة ألحقت أضراراً كبيرة.",
+   "framing_en": "Presents the attack as a successful military operation causing heavy damage.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxON0ZvVlZjS0dhdzFxQW9jVXowOWtzZ1F0dXAwVUpGTDRpSWJNZWlTWE5VX3BKWjk5cW5BZ0VORVRFOHRVTEFGeUpaQ2F6SlpQdS1LVFQyWE95T2VTZEhhX2xvMUl0MzByb1BqTWhab1BXVWdOd3NnNnY2azZxVXNTb0FhMjVsY3hKZHhKZG5iVTI3elA5S1F3aVJqOWlDVkNKVjhZaEEyaGw1aEhGYmhadlBsU182T3MxUzl6YUdoNkYwdWNDZWlOYTJSa3Rya3NHN3JLU2REc1ZXZzZBUTNUa1pFbmFkTFd5c0tBNlJOZi0tNVQ3eXFXNWx1NllLem9FRGRLVEk0QjAwY0FfUGRFY1pBMURjUzRYTXk2Mk1fY0M5SUx2VVhPWHpELWRTM3hPeWlvbDJ3SEFUYXlOM3VFM2hiVUN1X1FmeDVOaGdkVmVCb3lUemVPdmZVSzgzZUhYVUZyemZickx3SXBtc1pjZExoRVZhc1NuOTZSZXZtZWJOeUViOURUZ0FqSmJhUWZuUTduN0dLSjFBbXROUGV5Z0JnQWNqelFEeEZDeklrbFNEZmZPZnRzOGZmVEN3NDBwNF9CY29ZX3FkdnZwVm44SVRjVExpbkIzQzkwd2Z3N1Z4OUc5VjlR?oc=5",
+   "title": "تنفيذاً لما توعدت به.. القوات المسلحة اليمنية تعلن استهداف برج الفيصلية في الرياض",
+   "title_en": "Carrying out what it vowed.. Yemeni Armed Forces announce targeting of Al Faisaliah tower in Riyadh",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A8%D8%B9%D8%AF-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%8A%D9%85%D9%86%D9%8A-%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "published_at": "2026-12-06T16:01:59Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تنفيذاً لما توعدت به",
+     "text_en": "carrying out what it vowed",
+     "why_ar": "يصور الهجوم كوفاء بالوعيد",
+     "why_en": "Frames the attack as making good on a threat"
+    }
+   ],
+   "framing_ar": "تصور الهجوم كتنفيذ لتهديد مسبق ورد مشروع.",
+   "framing_en": "Frames the attack as a fulfilled warning and legitimate retaliation.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1909334-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B1%D8%B6-%D8%A8%D8%B1%D8%AC-%D9%85%D9%83%D8%AA%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9",
+   "title": "السعودية.. تعرض برج مكتبي في الرياض لهجوم بطائرة مسيرة",
+   "title_en": "Saudi Arabia.. office tower in Riyadh hit by drone attack",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/06/1909340/1200/630/1-1909340.jpg",
+   "published_at": "2026-12-06T15:38:20Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير مقتضب يعتمد على الدفاع المدني ويبرز محدودية الأضرار.",
+   "framing_en": "Brief report relying on Civil Defense, stressing limited damage."
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/صراع-اليمن-يمتد-إلى-قلب-الرياض-والحوثيون-يتبنون-هجوم-الفيصلية/live-80125650?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "صراع اليمن يمتد إلى قلب الرياض.. والحوثيون يتبنون هجوم الفيصلية",
+   "title_en": "Yemen conflict extends into the heart of Riyadh.. and the Houthis claim Faisaliah attack",
+   "image": "https://static.dw.com/image/61282453_6.jpg",
+   "published_at": "2026-12-05T22:54:00Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "المتمردون الحوثيون",
+     "text_en": "the Houthi rebels",
+     "why_ar": "تسمية تصف الجماعة بالتمرد",
+     "why_en": "Labels the group as insurgents"
+    }
+   ],
+   "framing_ar": "تقدم الهجوم كامتداد لصراع اليمن إلى العاصمة السعودية ضمن نشرة إخبارية عامة.",
+   "framing_en": "Presents the attack as the Yemen war spilling into the Saudi capital, within a general news roundup."
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/أصالة-توقف-الغناء-وتغادر-المسرح-مؤقتًا-بسبب-هجوم-حوثي-على-الرياض/a-80151054?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "أصالة توقف الغناء وتغادر المسرح مؤقتًا بسبب هجوم حوثي على الرياض",
+   "title_en": "Assala stops singing and temporarily leaves the stage over Houthi attack on Riyadh",
+   "image": "https://static.dw.com/image/80151212_6.jpg",
+   "published_at": "2026-12-05T19:41:00Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تركز على أثر التهديد الجوي على الحياة اليومية في الرياض عبر حفل فني.",
+   "framing_en": "Focuses on the air threat's impact on daily life in Riyadh via a concert."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Wd2tzbEstTTdWUWp4MkNuV2J0M1ppSlRJaGg0MC1xRDlfQlJMQXFiNGtoTWRQQ2lveE5RRXRmUjVzWTZLZ3ZHTQ?oc=5",
+   "title": "القوات المسلحة تستهدف المركز المالي بالرياض ومواقع حساسة للعدو السعودي في جزيرة فرسان",
+   "title_en": "Armed Forces target the financial center in Riyadh and sensitive sites of the Saudi enemy on Farasan Island",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/315719",
+   "published_at": "2026-12-05T21:23:14Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "العدو السعودي",
+     "text_en": "the Saudi enemy",
+     "why_ar": "تصف السعودية صراحة بالعدو",
+     "why_en": "Explicitly calls Saudi Arabia the enemy"
+    },
+    {
+     "text": "مواقع حساسة",
+     "text_en": "sensitive sites",
+     "why_ar": "تضخيم لأهمية الأهداف",
+     "why_en": "Amplifies the importance of the targets"
+    }
+   ],
+   "framing_ar": "تقدم الضربات كعمليات عسكرية ضد عدو تطال أهدافاً حساسة.",
+   "framing_en": "Presents the strikes as military operations hitting sensitive enemy targets.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPaEN0V2I2Z2oybElvdXNUYWp4ZlhPa0VSQUZZM1hWVHVMbWZJSE5BWHBWWXdteTFFZXRlS3B1UU96Rk9YTzBGZGNPYTZyM3BNR0IxS0M0Zl8xVHBxbmNheFo3NWQwcV9zZjQxUk1rdmxmeVVSaENIVEdmUDQyN0hxQ3h1NjF2dXNvRjZETGktSDM2LXFtbzRqa01lZ3pReF9HMkdjMGNyNDZaVnM3M2xxUTNDTzRtY2x4NUhYSzBlSnlxTkZlLTlMMzRBM2pYeVJKT1JVRTU1QUdjXzIyalNLaDdtcllhanlHdHVqTHo5WFhxNEZFblV6UG8yQzVXd0FQT0pxRjQ5OS1IUldheFMtMFE0WWlJSW1OTHpRTzNqbzZBQTFpSnEtWDNGbFZrVHBPZGFXWUlxdmNReXhmNHVtVzZGM3FzRWhBaDk5NTFlWU81ZWFBUmhKMlV6MnJHcXR5d2p4RzJFZGl4VERvOF9uTzhnZS0wUVBQdDJucWFFRlRFcDJMWjJZWDJZOVIwd1NYa2RuN3BGYjhrTWxvZmpjbFFzckk1N25mZ1R1U1BnRHFub3pxTmFjWGNLd2RyUDNCNEJaTUR2SHBOZnhHVXoyU2E0T01tZkJUSXRkSllqbko5eHM0UFJiMk9WUTg5NW95c2t5c29HMkllTDVBQVE4TnlwZ1JWM3lnMU5ubnE2QUY?oc=5",
+   "title": "الميدان اليمني يشتعل.. مواجهات عنيفة بالجوف وضربات تطال العمق السعودي",
+   "title_en": "The Yemeni battlefield ablaze.. fierce clashes in Al-Jawf and strikes reach Saudi depth",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7703323/%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A-%D9%8A%D8%B4%D8%AA%D8%B9%D9%84--%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D8%B9%D9%86%D9%8A%D9%81%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D9%88%D9%81-%D9%88%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B7%D8%A7%D9%84-%D8%A7%D9%84%D8%B9%D9%85%D9%82-%D8%A7%D9%84%D8%B3%D8%B9",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/05/179649325051149400.jpg",
+   "published_at": "2026-12-05T17:57:13Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الميدان اليمني يشتعل",
+     "text_en": "the Yemeni battlefield is ablaze",
+     "why_ar": "صورة حماسية مثيرة",
+     "why_en": "Dramatic, rousing imagery"
+    },
+    {
+     "text": "أشرس المواجهات",
+     "text_en": "the fiercest confrontations",
+     "why_ar": "مبالغة تمجد القتال",
+     "why_en": "Hyperbole glorifying the fighting"
+    },
+    {
+     "text": "التحشيدات التابعة للقوات السعودية",
+     "text_en": "the mobilized forces of the Saudi forces",
+     "why_ar": "تصور الخصم كقوات سعودية",
+     "why_en": "Casts the opponent as Saudi forces"
+    }
+   ],
+   "framing_ar": "تقدم الضربات في العمق السعودي ضمن انتصارات ميدانية يمنية.",
+   "framing_en": "Presents strikes deep in Saudi Arabia as part of Yemeni battlefield victories."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU0NqMkxueFkyTkQyS3AyMjZHcDRjSTRVV2hwZFR5a2kzYjZiMzc5eU9hQkNOcWRiRk5YV2NUUjhkbUJDS3l2STJKdXJ5Ynk3UVV0Tnh6VHJSOHhWTVhnNk5mRFd4MlMwd2lHMzJ2enBxUk55U2VGa296di1WaGsxQ3VpVWdQcUpULUE?oc=5",
+   "title": "السعودية: تدمير صاروخ باليستي أطلقه الحوثيون في اليمن باتجاه منطقة الرياض",
+   "title_en": "Saudi Arabia: ballistic missile fired by the Houthis in Yemen toward the Riyadh region destroyed",
+   "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-611a5b61",
+   "published_at": "2026-12-05T13:51:24Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تنقل الرواية السعودية عن اعتراض صاروخ دون ذكر إصابة البرج.",
+   "framing_en": "Relays the Saudi account of an interception without mentioning the tower hit.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "تعرض برج مكتبي في الرياض لهجوم يوم الأحد.",
+   "text_en": "An office tower in Riyadh was attacked on Sunday.",
+   "highlights_ar": [
+    "برج مكتبي في الرياض",
+    "الأحد"
+   ],
+   "highlights_en": [
+    "office tower in Riyadh",
+    "Sunday"
+   ]
+  },
+  {
+   "text_ar": "نُسب الهجوم إلى الحوثيين الذين تبنوه أو لم ينفوه.",
+   "text_en": "The attack was attributed to the Houthis, who claimed it or did not deny it.",
+   "highlights_ar": [
+    "الحوثيين",
+    "تبنوه"
+   ],
+   "highlights_en": [
+    "Houthis",
+    "claimed"
+   ]
+  },
+  {
+   "text_ar": "حذّر الحوثيون السبت من أنهم سيستهدفون برج الفيصلية.",
+   "text_en": "On Saturday the Houthis warned they would target Al Faisaliah tower.",
+   "highlights_ar": [
+    "السبت",
+    "برج الفيصلية"
+   ],
+   "highlights_en": [
+    "Saturday",
+    "Al Faisaliah tower"
+   ]
+  },
+  {
+   "text_ar": "قال المتحدث باسم التحالف إن الهجوم وقع دون إصابات بحسب التقديرات الأولية.",
+   "text_en": "The coalition spokesman said there were no injuries according to initial estimates.",
+   "highlights_ar": [
+    "دون إصابات",
+    "التقديرات الأولية"
+   ],
+   "highlights_en": [
+    "no injuries",
+    "initial estimates"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "تسبب الهجوم في أضرار كبيرة وبالغة في البرج.",
+   "claim_en": "The attack caused heavy, severe damage to the tower.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "saudi-arabia",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "الهجوم جاء رداً على قصف سعودي لمنشأة نفطية في صنعاء.",
+   "claim_en": "The attack was retaliation for a Saudi strike on an oil facility in Sanaa.",
+   "asserted_by": [
+    "european",
+    "iran-allies",
+    "united-states"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-mayadeen",
+    "alhurra",
+    "bbc-news-arabic",
+    "dw-arabic"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "العملية العسكرية للتحالف جاءت رداً على استهداف الحوثيين للمدنيين في المملكة.",
+   "claim_en": "The coalition's military operation was a response to Houthi targeting of civilians in the Kingdom.",
+   "asserted_by": [
+    "european",
+    "saudi-arabia",
+    "united-states"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "alhurra",
+    "asharq-al-awsat",
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ]
+  },
+  {
+   "claim_ar": "استُهدف المركز المالي في الرياض ومواقع حساسة في جزيرة فرسان.",
+   "claim_en": "The financial center in Riyadh and sensitive sites on Farasan Island were targeted.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "european",
+    "saudi-arabia",
+    "uae",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah"
+   ],
+   "disputed_by_outlets": [
+    "alhurra",
+    "asharq-al-awsat",
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "الدفاع الجوي اعترض 7 مسيرات حوثية الأحد.",
+   "claim_en": "Air defenses intercepted 7 Houthi drones on Sunday.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "alhurra"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الحوثيون",
+   "concept_en": "The Houthis",
+   "terms": [
+    {
+     "term": "الميليشيا الحوثية الإرهابية",
+     "term_en": "the terrorist Houthi militia",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "جماعة الحوثي المدعومة من إيران",
+     "term_en": "the Iran-backed Houthi group",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    },
+    {
+     "term": "المتمردون الحوثيون",
+     "term_en": "the Houthi rebels",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    },
+    {
+     "term": "جماعة أنصار الله الحوثية",
+     "term_en": "the Houthi Ansarallah group",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "القوات المسلحة اليمنية",
+     "term_en": "the Yemeni Armed Forces",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الهجوم على البرج",
+   "concept_en": "The strike on the tower",
+   "terms": [
+    {
+     "term": "اعتداء حوثي",
+     "term_en": "Houthi aggression",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "اعتداء بمقذوف",
+     "term_en": "aggression by a projectile",
+     "camps": [
+      "european",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra",
+      "bbc-news-arabic",
+      "dw-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "هجوم",
+     "term_en": "attack",
+     "camps": [
+      "european",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra",
+      "cnn-arabic",
+      "dw-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "عملية استهداف دقيقة",
+     "term_en": "precise targeting operation",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "السعودية والتحالف",
+   "concept_en": "Saudi Arabia and the coalition",
+   "terms": [
+    {
+     "term": "تحالف دعم الشرعية في اليمن",
+     "term_en": "Coalition to Support Legitimacy in Yemen",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "التحالف بقيادة السعودية",
+     "term_en": "the Saudi-led coalition",
+     "camps": [
+      "european",
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra",
+      "bbc-news-arabic",
+      "dw-arabic"
+     ]
+    },
+    {
+     "term": "العدو السعودي",
+     "term_en": "the Saudi enemy",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "التحشيدات التابعة للقوات السعودية",
+     "term_en": "the mobilized forces of the Saudi forces",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "جماعة الحوثي المدعومة من إيران",
+   "villain_en": "The Iran-backed Houthi group",
+   "victim_ar": "الرياض ومدنيو السعودية",
+   "victim_en": "Riyadh and Saudi civilians",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "الميليشيا الحوثية الإرهابية",
+   "villain_en": "The terrorist Houthi militia",
+   "victim_ar": "السعودية ومنشآتها المدنية",
+   "victim_en": "Saudi Arabia and its civilian facilities",
+   "hero_ar": "الدفاع المدني والدفاع الجوي والتحالف",
+   "hero_en": "Civil Defense, air defense and the coalition"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "الحوثيون",
+   "villain_en": "The Houthis",
+   "victim_ar": "برج مكتبي في الرياض",
+   "victim_en": "An office tower in Riyadh",
+   "hero_ar": "الدفاع المدني السعودي",
+   "hero_en": "Saudi Civil Defense"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "العدو السعودي",
+   "villain_en": "The Saudi enemy",
+   "victim_ar": "اليمن",
+   "victim_en": "Yemen",
+   "hero_ar": "القوات المسلحة اليمنية",
+   "hero_en": "The Yemeni Armed Forces"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "الحوثيون",
+   "villain_en": "The Houthis",
+   "victim_ar": "منطقة الرياض",
+   "victim_en": "The Riyadh region",
+   "hero_ar": "الدفاعات السعودية",
+   "hero_en": "Saudi defenses"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis carried out the attack; Al-Masirah is Houthi-owned).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون منفذو الهجوم، والمسيرة مملوكة لهم)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis carried out the attack; Al-Masirah is Houthi-owned).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون منفذو الهجوم، والمسيرة مملوكة لهم)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis carried out the attack; Al-Masirah is Houthi-owned).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون منفذو الهجوم، والمسيرة مملوكة لهم)."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "reason_en": "Backed by Saudi Arabia, a party to this story (The targeted state and leader of the coalition against the Houthis).",
+   "reason_ar": "مدعومة من السعودية، وهي طرف في هذه القصة (الدولة المستهدفة وقائدة التحالف ضد الحوثيين)."
+  }
+ ],
+ "quiz": {
+  "article_index": 10,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "القوات المسلحة تستهدف المركز المالي بالرياض ومواقع حساسة للعدو السعودي في جزيرة فرسان",
+  "headline_en": "Armed Forces target the financial center in Riyadh and sensitive sites of the Saudi enemy on Farasan Island",
+  "why_en": "The headline calls the Houthis simply \"the Armed Forces\" and refers to Saudi Arabia as \"the Saudi enemy,\" which is the attacking side's own terminology.",
+  "why_ar": "يسمّي العنوان الحوثيين \"القوات المسلحة\" ويصف السعودية بـ\"العدو السعودي\"، وهي مصطلحات الطرف المنفّذ للهجوم نفسه."
+ },
+ "blindspot_check": {
+  "checked": true,
+  "found": [],
+  "blindspot": {
+   "kind": "ignored",
+   "camps": [
+    "qatar"
+   ],
+   "note_en": "Widely covered, but our search of Qatari-backed outlets we track found no report.",
+   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام المدعومة من قطر التي نتابعها لم يعثر على أي تقرير عنها."
+  },
+  "missing_camps": [
+   "qatar",
+   "independent"
+  ]
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat and Sky News Arabia used the same close night shot showing damage near the tower's top, and Alhurra showed the tower lit and intact at night. The European outlets diverged: BBC used a daytime skyline view, while DW showed a large explosion over a city and, for a related story, a singer on stage.",
+  "summary_ar": "استخدمت الشرق الأوسط وسكاي نيوز عربية اللقطة الليلية القريبة نفسها التي تُظهر ضرراً قرب قمة البرج، وأظهرت الحرة البرج مضاءً وسليماً ليلاً. وتباينت المنافذ الأوروبية: فقد استخدمت بي بي سي منظراً نهارياً لأفق المدينة، بينما عرضت دويتشه فيله انفجاراً كبيراً فوق مدينة، ثم مطربة على المسرح في قصة ذات صلة.",
+  "by_camp": [
+   {
+    "camp": "european",
+    "line_en": "BBC showed the intact tower in a daytime skyline, while DW showed a large night explosion over a city and a singer performing.",
+    "line_ar": "عرضت بي بي سي البرج سليماً ضمن أفق نهاري، بينما عرضت دويتشه فيله انفجاراً ليلياً كبيراً فوق مدينة ومطربة تؤدي على المسرح."
+   },
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed a close night view of the tower with localised damage near the top, matching its 'limited damage' headline.",
+    "line_ar": "عرضت الشرق الأوسط لقطة ليلية قريبة للبرج تُظهر ضرراً محدوداً قرب قمته، بما يتسق مع عنوانها عن «أضرار محدودة»."
+   },
+   {
+    "camp": "united-states",
+    "line_en": "Alhurra showed the tower lit up at night from a distance, with no visible damage.",
+    "line_ar": "عرضت الحرة البرج مضاءً ليلاً من بعيد، دون ضرر ظاهر."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia used a Saudi civil defence night photo showing damage near the tower's top.",
+    "line_ar": "استخدمت سكاي نيوز عربية صورة ليلية للدفاع المدني السعودي تُظهر ضرراً قرب قمة البرج."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/fb78/live/fc001240-f18a-11f1-a094-5fdc692f3e33.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c6grelynejelo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "A daytime view of the Riyadh skyline with Al Faisaliah tower intact at the centre.",
+    "description_ar": "منظر نهاري لأفق الرياض يتوسطه برج الفيصلية سليماً.",
+    "emphasis_en": "Identifies the landmark rather than the attack; it appears to be a file image with no damage shown.",
+    "emphasis_ar": "تُعرّف بالمعلم لا بالهجوم، ويبدو أنها صورة أرشيفية لا يظهر فيها أي ضرر.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1904291.jpeg.webp?VersionId=ic0T.guL8U8XHkaunhH.k5veT.MfKexD",
+    "article_url": "https://aawsat.com/node/5349821",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "A low-angle night shot of the tower's upper section, with a dark damaged area near the top.",
+    "description_ar": "لقطة ليلية من الأسفل للجزء العلوي من البرج، تظهر فيها منطقة متضررة داكنة قرب القمة.",
+    "emphasis_en": "Puts the physical damage in front of the reader while keeping it localised to one area.",
+    "emphasis_ar": "تضع الضرر المادي أمام القارئ مع إظهاره محصوراً في منطقة واحدة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "alhurra",
+    "camp": "united-states",
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/image-2.webp?fit=1200%2C670&ssl=1",
+    "article_url": "https://alhurra.com/59687",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "Al Faisaliah tower lit up at night, seen from a distance over rooftops.",
+    "description_ar": "برج الفيصلية مضاءً ليلاً، يُرى من بعيد فوق أسطح المباني.",
+    "emphasis_en": "Shows the tower as a city landmark, with no visible damage at this distance.",
+    "emphasis_ar": "تُظهر البرج معلماً من معالم المدينة، ولا يظهر ضرر من هذه المسافة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 7,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/06/1909340/1200/630/1-1909340.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1909334-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B1%D8%B6-%D8%A8%D8%B1%D8%AC-%D9%85%D9%83%D8%AA%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "A night close-up of the tower's top showing a damaged section, credited to Saudi civil defence.",
+    "description_ar": "لقطة ليلية قريبة لقمة البرج تُظهر جزءاً متضرراً، منسوبة إلى الدفاع المدني السعودي.",
+    "emphasis_en": "Shows the damage through an official Saudi source image.",
+    "emphasis_ar": "تُظهر الضرر عبر صورة من مصدر سعودي رسمي.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 8,
+    "outlet_id": "dw-arabic",
+    "camp": "european",
+    "url": "https://static.dw.com/image/61282453_6.jpg",
+    "article_url": "https://www.dw.com/ar/صراع-اليمن-يمتد-إلى-قلب-الرياض-والحوثيون-يتبنون-هجوم-الفيصلية/live-80125650?maca=ara-rss-ar-all-1125-xml-mrss",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "A large fireball lights up the night over a city as a passenger plane flies overhead.",
+    "description_ar": "كرة نار كبيرة تضيء سماء مدينة ليلاً بينما تحلّق طائرة ركاب في الأعلى.",
+    "emphasis_en": "Conveys a dramatic sense of war reaching a Saudi city, though the tower itself is not shown.",
+    "emphasis_ar": "تنقل إحساساً درامياً بوصول الحرب إلى مدينة سعودية، مع أن البرج نفسه لا يظهر.",
+    "intensity": 2,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 9,
+    "outlet_id": "dw-arabic",
+    "camp": "european",
+    "url": "https://static.dw.com/image/80151212_6.jpg",
+    "article_url": "https://www.dw.com/ar/أصالة-توقف-الغناء-وتغادر-المسرح-مؤقتًا-بسبب-هجوم-حوثي-على-الرياض/a-80151054?maca=ara-rss-ar-all-1125-xml-mrss",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "The singer Assala performs on stage in front of an orchestra.",
+    "description_ar": "المطربة أصالة تغني على المسرح أمام فرقة موسيقية.",
+    "emphasis_en": "Shifts attention to the attack's disruption of cultural life in Riyadh, with no sign of the attack itself.",
+    "emphasis_ar": "تنقل الانتباه إلى تعطيل الهجوم للحياة الثقافية في الرياض، دون أي أثر للهجوم نفسه.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}

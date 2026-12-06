@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:49:28Z",
+ "generated_at": "2026-12-06T20:46:48Z",
  "window_hours": 48,
  "stories": [
   {
@@ -52,37 +52,205 @@
    }
   },
   {
-   "id": "1fe82c29d5fe",
-   "headline_ar": "سقوط مقاتلة أميركية إف-16 قرب مضيق هرمز وإنقاذ الطيار وسط تحقيق في فرضية النيران الصديقة",
-   "headline_en": "US F-16 crashes near Strait of Hormuz, pilot rescued, friendly fire investigated",
-   "summary_ar": "سقطت مقاتلة أميركية من طراز إف-16 قرب مضيق هرمز يوم الجمعة، وأُنقذ طيارها بعد قفزه قرب سواحل عُمان. يحقق الجيش الأميركي في السبب، ونقلت وسائل إعلام أميركية أن فرضية النيران الصديقة قيد الدراسة. وقال مقر خاتم الأنبياء الإيراني إن مقاتلة أميركية أخرى أسقطتها، فيما نسبت وكالة مهر الإسقاط إلى الجيش الإيراني.",
-   "summary_en": "A US F-16 fighter went down near the Strait of Hormuz on Friday, and its pilot was rescued after ejecting near Oman's coast. The US military is investigating the cause, and US media reported that friendly fire is being examined. Iran's Khatam al-Anbiya HQ said another US F-16 shot it down, while the semi-official Mehr agency credited the Iranian army.",
-   "first_seen": "2026-12-05T07:19:55Z",
-   "last_updated": "2026-12-06T06:22:40Z",
-   "article_count": 14,
+   "id": "08c1016c2d4a",
+   "headline_ar": "هجوم حوثي بطائرة مسيرة على برج الفيصلية في الرياض",
+   "headline_en": "Houthi drone attack hits Al Faisaliah tower in Riyadh",
+   "summary_ar": "أصابت طائرة مسيرة أطلقها الحوثيون، الأحد، برجاً مكتبياً في الرياض حددته معظم التغطيات بأنه برج الفيصلية، دون تسجيل إصابات بحسب السلطات السعودية. وتبنى الحوثيون الهجوم وقالوا إنه رد على ضربة سعودية استهدفت منشأة نفطية في صنعاء، بعد تحذير أطلقوه السبت. وتختلف التغطيات حول حجم الأضرار وحول أي طرف بدأ التصعيد.",
+   "summary_en": "On Sunday a Houthi-launched drone hit an office tower in Riyadh, identified by most outlets as Al Faisaliah, with no injuries according to Saudi authorities. The Houthis claimed the attack as retaliation for a Saudi-led strike on an oil facility in Sanaa, after a warning issued on Saturday. Outlets differ on the extent of damage and on who escalated first.",
+   "first_seen": "2026-12-05T13:51:24Z",
+   "last_updated": "2026-12-06T20:32:26Z",
+   "article_count": 13,
    "outlet_count": 10,
    "coverage": {
-    "uae": 3,
-    "qatar": 1,
+    "european": 3,
+    "united-states": 3,
     "saudi-arabia": 1,
-    "united-states": 2,
     "iran-allies": 4,
-    "european": 1,
-    "israel": 2
+    "uae": 1,
+    "israel": 1
    },
    "missing_camps": [
+    "qatar",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+   },
+   "emotion_avg": 32,
+   "emotion_by_camp": {
+    "european": 20,
+    "united-states": 18,
+    "saudi-arabia": 65,
+    "iran-allies": 52,
+    "uae": 10,
+    "israel": 10
+   },
+   "tags": [
+    "Yemen",
+    "Saudi Arabia",
+    "Houthis",
+    "Drone attacks"
+   ],
+   "tags_ar": [
+    "اليمن",
+    "السعودية",
+    "الحوثيون",
+    "هجمات المسيرات"
+   ],
+   "image": {
+    "url": "https://static.dw.com/image/80151212_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/أصالة-توقف-الغناء-وتغادر-المسرح-مؤقتًا-بسبب-هجوم-حوثي-على-الرياض/a-80151054?maca=ara-rss-ar-all-1125-xml-mrss"
+   }
+  },
+  {
+   "id": "1d2d1a4c9230",
+   "headline_ar": "آيزنكوت يعلن تشكيل حكومة طوارئ إسرائيلية قبيل انتهاء المهلة",
+   "headline_en": "Eisenkot announces an Israeli emergency government just before his deadline expires",
+   "summary_ar": "أعلن رئيس حزب «يشار» غادي آيزنكوت، قبل ساعات من انتهاء مهلة الـ28 يوماً التي منحه إياها الرئيس هرتسوغ، نجاحه في تشكيل حكومة طوارئ أقلية تستند إلى كتلة التغيير، فيما لم يحسم حزب «يهدوت هتوراة» موقفه بسبب خلافات حول قانون التجنيد. وهاجم نتنياهو والليكود الحكومة المرتقبة لاعتمادها على دعم الأحزاب العربية، وتعهدا بالعمل على إسقاطها. ولا تزال الحكومة بحاجة إلى ثقة الكنيست.",
+   "summary_en": "Hours before his 28-day mandate from President Herzog expired, Yashar leader Gadi Eisenkot announced he had formed a minority emergency government based on the change bloc, while United Torah Judaism remained undecided over the conscription law. Netanyahu and Likud attacked the planned government for relying on Arab party support and vowed to bring it down. The government still needs a Knesset confidence vote.",
+   "first_seen": "2026-12-05T18:32:22Z",
+   "last_updated": "2026-12-06T20:14:47Z",
+   "article_count": 14,
+   "outlet_count": 9,
+   "coverage": {
+    "israel": 2,
+    "uae": 4,
+    "european": 3,
+    "saudi-arabia": 2,
+    "united-states": 2,
+    "iran-allies": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+   },
+   "emotion_avg": 26,
+   "emotion_by_camp": {
+    "israel": 30,
+    "uae": 32,
+    "european": 12,
+    "saudi-arabia": 30,
+    "united-states": 35,
+    "iran-allies": 15
+   },
+   "tags": [
+    "Israel",
+    "Israeli politics",
+    "Coalition government",
+    "Netanyahu"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "السياسة الإسرائيلية",
+    "تشكيل الحكومة",
+    "نتنياهو"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/11/27/1907602/1200/630/1-1907602.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1909349-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%86-%D9%86%D8%AC%D8%A7%D8%AD%D9%87-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9"
+   }
+  },
+  {
+   "id": "b0d1243fa621",
+   "headline_ar": "احتجاجات أنصار حزب الله على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي تدخل يومها السادس",
+   "headline_en": "Hezbollah supporters' protests over referral of Dahr al-Baidar explosives case to Judicial Council enter sixth day",
+   "summary_ar": "يواصل أنصار حزب الله قطع الطرق في بيروت ومناطق أخرى احتجاجاً على إحالة الحكومة قضية شحنة متفجرات تابعة للحزب إلى المجلس العدلي، وسط مواجهات مع القوى الأمنية. ودعا الرئيس جوزاف عون إلى التهدئة، فيما تعهد الأمين العام للحزب نعيم قاسم بمواصلة التحركات مؤكداً عدم نيته الصدام مع الجيش.",
+   "summary_en": "Hezbollah supporters keep blocking roads in Beirut and elsewhere to protest the government's referral of a case over a Hezbollah explosives shipment to the Judicial Council, amid clashes with security forces. President Joseph Aoun urged calm, while Hezbollah leader Naim Qassem vowed to continue, saying the party does not seek a clash with the army.",
+   "first_seen": "2026-12-06T00:16:03Z",
+   "last_updated": "2026-12-06T20:07:03Z",
+   "article_count": 13,
+   "outlet_count": 9,
+   "coverage": {
+    "european": 2,
+    "uae": 5,
+    "saudi-arabia": 2,
+    "united-states": 1,
+    "iran-allies": 3
+   },
+   "missing_camps": [
+    "qatar",
+    "israel",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar",
+     "israel"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 41,
+   "emotion_by_camp": {
+    "european": 30,
+    "uae": 43,
+    "saudi-arabia": 60,
+    "united-states": 35,
+    "iran-allies": 33
+   },
+   "tags": [
+    "Lebanon",
+    "Hezbollah",
+    "Protests",
+    "Judiciary"
+   ],
+   "tags_ar": [
+    "لبنان",
+    "حزب الله",
+    "احتجاجات",
+    "القضاء"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v2/2026/12/06/1909299/1200/630/1-1909299.png",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1909300-%D8%A8%D8%B7%D8%B1%D9%8A%D8%B1%D9%83-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D9%86%D8%A9-%D8%A3%D8%AD%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%82%D8%B6%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87"
+   }
+  },
+  {
+   "id": "ea9bfb868deb",
+   "headline_ar": "سقوط مقاتلة أميركية إف-16 قرب مضيق هرمز وترجيح نيران صديقة",
+   "headline_en": "US F-16 goes down near the Strait of Hormuz, friendly fire suspected",
+   "summary_ar": "سقطت مقاتلة أميركية من طراز إف-16 قرب مضيق هرمز يوم الجمعة، وأعلنت القيادة المركزية الأميركية إنقاذ طيارها قرب سواحل عُمان، مؤكدة أن الأسباب قيد التحقيق. وتتباين التغطية بين ترجيح النيران الصديقة الأميركية، وتقييم منسوب للبنتاغون بإسقاطها بصاروخ إيراني، ورواية إيرانية رسمية تنسب الحادث إلى مقاتلة أميركية أخرى.",
+   "summary_en": "A US F-16 went down near the Strait of Hormuz on Friday; US Central Command said the pilot was rescued near Oman's coast and the cause is under investigation. Coverage diverges between suspected US friendly fire, a reported Pentagon assessment of an Iranian missile, and an official Iranian account blaming another US jet.",
+   "first_seen": "2026-12-05T06:18:40Z",
+   "last_updated": "2026-12-06T18:32:49Z",
+   "article_count": 12,
+   "outlet_count": 9,
+   "coverage": {
+    "united-states": 3,
+    "israel": 3,
+    "iran-allies": 4,
+    "uae": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "european",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 25,
+   "emotion_avg": 29,
    "emotion_by_camp": {
-    "uae": 27,
-    "qatar": 15,
-    "saudi-arabia": 10,
-    "united-states": 10,
-    "iran-allies": 45,
-    "european": 10,
-    "israel": 20
+    "united-states": 25,
+    "israel": 15,
+    "iran-allies": 44,
+    "uae": 25
    },
    "tags": [
     "Iran",
@@ -97,49 +265,97 @@
     "شؤون عسكرية"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/06/1909253/1200/630/1-1909253.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909254-%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84-%D8%A5%D9%81-16-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B1%D8%AC%D8%AD-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82%D8%A9"
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-06-07T051942Z_1069391327_RC2COLAJP360_RTRMADP_3_IRAN-CRISIS-USA-CEASEFIRE.jpg?fit=1000%2C714&ssl=1",
+    "outlet_id": "alhurra",
+    "article_url": "https://alhurra.com/59515"
    }
   },
   {
-   "id": "197f9f28f893",
-   "headline_ar": "الجيش الأميركي يعدم نضال حسن رمياً بالرصاص في فورت هود",
-   "headline_en": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-   "summary_ar": "نفذ الجيش الأميركي يوم السبت حكم الإعدام رمياً بالرصاص بحق الرائد السابق نضال حسن في قاعدة فورت هود بتكساس، حيث قتل 13 شخصاً عام 2009. جاء التنفيذ بعد رفض المحكمة العليا طعونه الأخيرة، وهو أول إعدام عسكري منذ 1961. وسبقه جدل حول اقتراح وزير الدفاع بث الإعدام مباشرة.",
-   "summary_en": "On Saturday the US Army executed former Major Nidal Hasan by firing squad at Fort Hood, Texas, where he killed 13 people in 2009. It followed the Supreme Court's rejection of his final appeals and is the first military execution since 1961. It came after controversy over the defence secretary's proposal to broadcast it live.",
-   "first_seen": "2026-12-05T19:27:56Z",
-   "last_updated": "2026-12-06T06:17:28Z",
-   "article_count": 11,
-   "outlet_count": 9,
+   "id": "7b98f39c04f7",
+   "headline_ar": "مقتل قائد كتائب القسام نافذ صبيح بغارة إسرائيلية على شقة سكنية في غزة",
+   "headline_en": "Qassam Brigades commander Nafez Sobeih killed in Israeli strike on Gaza City apartment",
+   "summary_ar": "أعلنت إسرائيل الأحد مقتل نافذ صبيح، قائد الجناح العسكري لحركة حماس، في غارة جوية على شقة سكنية في مدينة غزة، وأكدت حماس مقتله مع عدد من قادة القسام. وتختلف التغطيات في عدد الضحايا المدنيين وفي وصف العملية بين إجراء أمني دقيق وجريمة.",
+   "summary_en": "Israel announced on Sunday that it killed Nafez Sobeih, head of Hamas's military wing, in an airstrike on a residential apartment in Gaza City, and Hamas confirmed his death along with several Qassam commanders. Coverage differs on the civilian toll and on whether the strike was a precise security operation or a crime.",
+   "first_seen": "2026-12-06T06:13:10Z",
+   "last_updated": "2026-12-06T20:02:08Z",
+   "article_count": 12,
+   "outlet_count": 8,
    "coverage": {
-    "united-states": 2,
-    "uae": 3,
+    "israel": 4,
+    "iran-allies": 2,
     "european": 3,
-    "qatar": 1,
-    "israel": 1,
-    "saudi-arabia": 1
+    "uae": 3
    },
    "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 26,
+   "emotion_by_camp": {
+    "israel": 22,
+    "iran-allies": 68,
+    "european": 13,
+    "uae": 17
+   },
+   "tags": [
+    "Gaza",
+    "Hamas",
+    "Israel",
+    "Targeted killings"
+   ],
+   "tags_ar": [
+    "غزة",
+    "حماس",
+    "إسرائيل",
+    "الاغتيالات"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/06/1909281/1200/630/1-1909281.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1909279-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%82%D8%B3%D8%A7%D9%85-%D8%A8%D8%BA%D8%A7%D8%B1%D8%A9-%D8%BA%D8%B2%D8%A9"
+   }
+  },
+  {
+   "id": "532a3011c001",
+   "headline_ar": "الجيش الأميركي يعدم نضال حسن منفذ هجوم فورت هود رمياً بالرصاص",
+   "headline_en": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
+   "summary_ar": "نفّذ الجيش الأميركي يوم السبت حكم الإعدام رمياً بالرصاص بحق نضال حسن في قاعدة فورت هود بتكساس، بعد إدانته بقتل 13 شخصاً في هجوم عام 2009. ركزت معظم التغطيات على تفاصيل التنفيذ وشهادات الحاضرين ورفض الطعون، بينما ركزت الجزيرة على الانتقادات لوصف وزير الحرب هيغسيث لحسن بـ\"إسلامي ميّت\".",
+   "summary_en": "On Saturday the US military executed Nidal Hasan by firing squad at Fort Hood, Texas, after his conviction for killing 13 people in a 2009 attack. Most coverage focused on how the execution was carried out, witness accounts and rejected appeals. Al Jazeera focused instead on criticism of War Secretary Hegseth calling Hasan a \"dead Islamist\".",
+   "first_seen": "2026-12-05T19:30:30Z",
+   "last_updated": "2026-12-06T17:10:48Z",
+   "article_count": 10,
+   "outlet_count": 8,
+   "coverage": {
+    "qatar": 1,
+    "israel": 3,
+    "united-states": 2,
+    "european": 2,
+    "uae": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
     "iran-allies",
     "independent"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
+     "saudi-arabia",
      "iran-allies"
     ],
-    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها."
+    "note_en": "Widely covered, but not by Saudi-backed outlets and outlets aligned with Iran and its allies.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
    },
-   "emotion_avg": 19,
+   "emotion_avg": 20,
    "emotion_by_camp": {
-    "united-states": 8,
-    "uae": 22,
-    "european": 13,
-    "qatar": 40,
-    "israel": 25,
-    "saudi-arabia": 25
+    "qatar": 55,
+    "israel": 13,
+    "united-states": 10,
+    "european": 10,
+    "uae": 30
    },
    "tags": [
     "United States",
@@ -154,117 +370,9 @@
     "القضاء العسكري"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v3/2026/10/09/1897298/1200/630/1-1897298.JPG",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909125/1200/630/1-1909125.jpg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1909242-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D8%B9%D8%AF%D9%85-%D9%86%D8%B6%D8%A7%D9%84-%D8%AD%D8%B3%D9%86-%D8%B1%D9%85%D9%8A%D8%A7-%D8%A8%D8%A7%D9%84%D8%B1%D8%B5%D8%A7%D8%B5"
-   }
-  },
-  {
-   "id": "f8658edc8279",
-   "headline_ar": "آيزنكوت يسابق الوقت لتشكيل حكومة إسرائيلية قبل انتهاء مهلة التكليف",
-   "headline_en": "Eisenkot races to form an Israeli government before his mandate expires",
-   "summary_ar": "يقترب انتهاء مهلة الـ28 يوما التي منحها الرئيس هرتسوغ لغادي آيزنكوت لتشكيل الحكومة، بينما ينتظر رد حاخامات «يهدوت هتوراه» على صيغة قانون تجنيد الحريديم. وانضم ستة نواب انشقوا عن بينيت إلى آيزنكوت، الذي يلوّح ببديل هو «حكومة طوارئ وطنية» بدعم الأحزاب العربية إن تعثر الاتفاق.",
-   "summary_en": "The 28-day mandate President Herzog gave Gadi Eisenkot to form a government is ending, as he awaits the United Torah Judaism rabbis' answer on a Haredi draft-law formula. Six MKs who broke with Bennett joined Eisenkot, who says he will otherwise present a 'national emergency government' backed by Arab parties.",
-   "first_seen": "2026-12-04T15:02:11Z",
-   "last_updated": "2026-12-06T05:44:11Z",
-   "article_count": 12,
-   "outlet_count": 9,
-   "coverage": {
-    "uae": 4,
-    "israel": 4,
-    "saudi-arabia": 1,
-    "qatar": 1,
-    "united-states": 2
-   },
-   "missing_camps": [
-    "iran-allies",
-    "european",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "iran-allies",
-     "european"
-    ],
-    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and European public broadcasters.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها وهيئات البث العامة الأوروبية."
-   },
-   "emotion_avg": 22,
-   "emotion_by_camp": {
-    "uae": 24,
-    "israel": 20,
-    "saudi-arabia": 20,
-    "qatar": 20,
-    "united-states": 25
-   },
-   "tags": [
-    "Israel",
-    "Israeli politics",
-    "Coalition talks",
-    "Haredi draft"
-   ],
-   "tags_ar": [
-    "إسرائيل",
-    "السياسة الإسرائيلية",
-    "مفاوضات الائتلاف",
-    "تجنيد الحريديم"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909233/1200/630/1-1909233.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909234-%D8%A7%D9%84%D8%AA%D8%AC%D9%86%D9%8A%D8%AF-%D9%8A%D8%B9%D9%82%D8%AF-%D9%85%D8%B3%D8%A7%D8%B9%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9"
-   }
-  },
-  {
-   "id": "dc6d2dc60b67",
-   "headline_ar": "ترامب يعين السفير لدى الأمم المتحدة مايك والتز متحدثاً باسم البيت الأبيض",
-   "headline_en": "Trump names UN ambassador Mike Waltz as White House spokesperson",
-   "summary_ar": "أعلن الرئيس الأمريكي دونالد ترامب تعيين مايك والتز، سفير الولايات المتحدة لدى الأمم المتحدة، متحدثاً صحفياً باسم البيت الأبيض اعتباراً من مطلع يناير 2027. وركزت عدة تغطيات على خروج والتز السابق من منصب مستشار الأمن القومي إثر قضية محادثة سيغنال، وعلى الاضطراب الذي شهده المنصب بعد رحيل كارولاين ليفيت وكيتي زكريا.",
-   "summary_en": "US President Donald Trump announced that Mike Waltz, the US ambassador to the UN, will become White House press secretary from early January 2027. Several outlets highlighted Waltz's earlier exit as national security adviser over the Signal chat affair, and the turnover in the post after Karoline Leavitt and Katie Zakaria left.",
-   "first_seen": "2026-12-05T04:33:00Z",
-   "last_updated": "2026-12-06T04:04:33Z",
-   "article_count": 9,
-   "outlet_count": 8,
-   "coverage": {
-    "united-states": 2,
-    "european": 2,
-    "israel": 1,
-    "qatar": 1,
-    "iran-allies": 1,
-    "uae": 1,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 18,
-   "emotion_by_camp": {
-    "united-states": 18,
-    "european": 15,
-    "israel": 25,
-    "qatar": 5,
-    "iran-allies": 5,
-    "uae": 40,
-    "saudi-arabia": 20
-   },
-   "tags": [
-    "US Politics",
-    "White House",
-    "Trump",
-    "Signal affair"
-   ],
-   "tags_ar": [
-    "السياسة الأمريكية",
-    "البيت الأبيض",
-    "ترامب",
-    "قضية سيغنال"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/11aa9d08-f0c9-11f1-abf4-3d6b480227b1/w:1024/p:16x9/AR-20261205-172302-172444-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261205-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%85%D8%A7%D9%8A%D9%83-%D9%88%D8%A7%D9%84%D8%AA%D8%B2-%D9%85%D8%AA%D8%AD%D8%AF%D8%AB%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D8%A8%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6"
+    "article_url": "https://www.skynewsarabia.com/world/1909250-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%86%D8%B6%D8%A7%D9%84-%D8%AD%D8%B3%D9%86-13-%D8%B1%D8%B5%D8%A7%D8%B5%D8%A9-%D9%88-%D9%84%D8%A7-%D8%AF%D9%85%D8%A7%D8%A1"
    }
   },
   {
@@ -315,205 +423,139 @@
    }
   },
   {
-   "id": "cdc78408a3ac",
-   "headline_ar": "أنصار حزب الله يواجهون القوى الأمنية اللبنانية احتجاجاً على إحالة قضية متفجرات ضهر البيدر",
-   "headline_en": "Hezbollah supporters clash with Lebanese security forces over referral of the Dahr al-Baidar explosives case",
-   "summary_ar": "يحتج أنصار حزب الله منذ الثلاثاء في بيروت والبقاع والجنوب على قرار مجلس الوزراء إحالة قضية شحنة متفجرات ضُبطت في ضهر البيدر إلى المجلس العدلي. وتخللت الاحتجاجات قطع طرق ومواجهات مع الجيش وقوى الأمن أسفرت عن إصابات. وتعهد الأمين العام للحزب نعيم قاسم بمواصلة الاحتجاجات بلا سقف زمني.",
-   "summary_en": "Since Tuesday, Hezbollah supporters have protested in Beirut, the Bekaa and the south against the cabinet's decision to refer an explosives shipment case seized at Dahr al-Baidar to the Judicial Council. The protests included road closures and clashes with the army and security forces that left people injured. Hezbollah leader Naim Qassem pledged to continue the protests with no time limit.",
-   "first_seen": "2026-12-04T15:51:06Z",
-   "last_updated": "2026-12-06T06:04:30Z",
-   "article_count": 11,
-   "outlet_count": 7,
-   "coverage": {
-    "uae": 5,
-    "iran-allies": 2,
-    "european": 3,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 35,
-   "emotion_by_camp": {
-    "uae": 49,
-    "iran-allies": 22,
-    "european": 20,
-    "united-states": 40
-   },
-   "tags": [
-    "Lebanon",
-    "Hezbollah",
-    "Protests",
-    "Disarmament"
-   ],
-   "tags_ar": [
-    "لبنان",
-    "حزب الله",
-    "احتجاجات",
-    "نزع السلاح"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909216/1200/630/1-1909216.png",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909218-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D8%B9-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%82%D8%B7%D8%B9%D9%88%D9%86-%D8%A7%D9%84%D8%B7%D8%B1%D9%82"
-   }
-  },
-  {
-   "id": "43181e7cb7b5",
-   "headline_ar": "نعيم قاسم يعلن تحركاً احتجاجياً لحزب الله ضد قرارات الحكومة اللبنانية",
-   "headline_en": "Naim Qassem announces Hezbollah protest campaign against Lebanese government decisions",
-   "summary_ar": "أعلن الأمين العام لحزب الله نعيم قاسم إطلاق تحرك سياسي واحتجاجي ضد ما وصفه بمساعي الحكومة اللبنانية لإضعاف الحزب، معتبراً أنه دفاع عن وجود الحزب. وقال إن الحزب لا ينوي التصادم مع الجيش اللبناني، واتهم الحكومة بتنفيذ أوامر أمريكية وإسرائيلية. وتباينت التغطيات بين التركيز على الطابع المدني للتحرك وتصويره كمواجهة أو نهاية لمرحلة الصبر.",
-   "summary_en": "Hezbollah Secretary-General Naim Qassem announced a political and protest campaign against what he called Lebanese government efforts to weaken the group, framing it as a defence of its existence. He said Hezbollah has no intention of clashing with the Lebanese army and accused the government of carrying out US and Israeli orders. Coverage diverged between stressing the civil nature of the move and casting it as a confrontation or the end of strategic patience.",
-   "first_seen": "2026-12-04T20:00:03Z",
-   "last_updated": "2026-12-06T00:10:37Z",
-   "article_count": 8,
-   "outlet_count": 7,
-   "coverage": {
-    "saudi-arabia": 1,
-    "european": 2,
-    "israel": 2,
-    "united-states": 1,
-    "iran-allies": 2
-   },
-   "missing_camps": [
-    "qatar",
-    "uae",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "qatar",
-     "uae"
-    ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets and Emirati-backed outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من الإمارات."
-   },
-   "emotion_avg": 30,
-   "emotion_by_camp": {
-    "saudi-arabia": 45,
-    "european": 20,
-    "israel": 15,
-    "united-states": 25,
-    "iran-allies": 50
-   },
-   "tags": [
-    "Lebanon",
-    "Hezbollah",
-    "Lebanese Politics"
-   ],
-   "tags_ar": [
-    "لبنان",
-    "حزب الله",
-    "السياسة اللبنانية"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/1588ac18-f0af-11f1-9925-39135063a4e7/w:1024/p:16x9/AR-20261205-140132-140358-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261205-%D9%86%D8%B9%D9%8A%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D9%84%D9%8A%D8%B3-%D9%84%D8%AF%D9%89-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D8%B5%D8%A7%D8%AF%D9%85-%D9%85%D8%B9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A"
-   }
-  },
-  {
-   "id": "5b06632fed6c",
-   "headline_ar": "غارة إسرائيلية على شقة في غزة تستهدف قائد كتائب القسام نافذ صبيح",
-   "headline_en": "Israeli strike on Gaza apartment targets Qassam Brigades commander Nafez Sabih",
-   "summary_ar": "أعلن نتنياهو وكاتس أن الجيش الإسرائيلي والشاباك استهدفا فجر الأحد نافذ صبيح، الموصوف بقائد الجناح العسكري لحماس، في شقة سكنية بحي الدرج في مدينة غزة. وأسفرت الغارة عن مقتل 4 أشخاص وإصابة آخرين. وتختلف التغطيات حول تأكيد مقتله وحول وضع الغارة في سياق وقف إطلاق النار.",
-   "summary_en": "Netanyahu and Katz announced that the Israeli army and Shin Bet targeted Nafez Sabih, described as head of Hamas's military wing, early Sunday in a residential apartment in Gaza City's Daraj district. The strike killed 4 people and wounded others. Coverage differs on confirmation of his death and on whether to frame the strike within the ceasefire.",
-   "first_seen": "2026-12-06T00:49:50Z",
-   "last_updated": "2026-12-06T07:30:41Z",
+   "id": "2f698a591186",
+   "headline_ar": "مدير سي آي إيه: ترامب يمارس «الصبر الاستراتيجي» مع إيران وعائداتها النفطية ستتوقف بنهاية ديسمبر",
+   "headline_en": "CIA director: Trump practising 'strategic patience' on Iran, whose oil revenues will end by late December",
+   "summary_ar": "قال مدير وكالة الاستخبارات المركزية الأميركية جون راتكليف في منتدى ريغان للدفاع الوطني بكاليفورنيا إن ترامب يتبع «الصبر الاستراتيجي» تجاه إيران عبر الحصار البحري والضغط الاقتصادي. وتوقع نفاد النفط الإيراني القابل للتصدير بنهاية الشهر، وقال إن الحرس الثوري يدير البلاد فعلياً وإن واشنطن تعرف مواقع اليورانيوم المخصب.",
+   "summary_en": "CIA Director John Ratcliffe told the Reagan National Defense Forum in California that Trump is pursuing 'strategic patience' toward Iran through a naval blockade and economic pressure. He predicted Iran's exportable oil would run out by month's end, said the IRGC effectively runs the country and that Washington knows where Iran's enriched uranium is.",
+   "first_seen": "2026-12-06T02:58:12Z",
+   "last_updated": "2026-12-06T20:15:59Z",
    "article_count": 6,
    "outlet_count": 6,
    "coverage": {
-    "israel": 2,
-    "uae": 2,
+    "uae": 3,
     "saudi-arabia": 1,
-    "qatar": 1
+    "united-states": 2
    },
    "missing_camps": [
+    "qatar",
     "iran-allies",
+    "israel",
     "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 34,
+   "emotion_by_camp": {
+    "uae": 42,
+    "saudi-arabia": 20,
+    "united-states": 30
+   },
+   "tags": [
+    "Iran",
+    "United States",
+    "Oil",
+    "Sanctions"
+   ],
+   "tags_ar": [
+    "إيران",
+    "الولايات المتحدة",
+    "النفط",
+    "العقوبات"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/06/1909265/1200/630/1-1909265.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1909266-%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84-%D8%B3%D9%8A-%D8%A5%D9%8A%D9%87-%D9%8A%D9%85%D9%83%D9%86%D9%86%D8%A7-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A"
+   }
+  },
+  {
+   "id": "6d3e65b54cc9",
+   "headline_ar": "الأمطار تغرق خيام النازحين في غزة",
+   "headline_en": "Rains flood displacement tents in Gaza",
+   "summary_ar": "أغرقت أمطار المنخفضات الجوية خيام النازحين في قطاع غزة، وأفاد المكتب الإعلامي الحكومي بغرق 12 مخيماً تؤوي أكثر من 4 آلاف نازح، ونحو 103 آلاف خيمة منذ بدء الموسم. وتحدث الدفاع المدني عن ضعف إمكانات الإنقاذ، فيما ربطت بعض الوسائل الأزمة بالقصف الإسرائيلي وبتعطيل المساعدات.",
+   "summary_en": "Rains from successive low-pressure systems flooded displacement tents across Gaza. The Government Media Office said 12 camps housing over 4,000 people flooded, and about 103,000 tents since the season began. Civil defence cited very limited rescue capacity, while some outlets tied the crisis to Israeli shelling and blocked aid.",
+   "first_seen": "2026-12-05T13:22:30Z",
+   "last_updated": "2026-12-06T15:14:06Z",
+   "article_count": 9,
+   "outlet_count": 6,
+   "coverage": {
+    "qatar": 2,
+    "iran-allies": 5,
+    "european": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "uae",
+    "israel",
     "united-states",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 28,
+   "emotion_avg": 39,
    "emotion_by_camp": {
-    "israel": 20,
-    "uae": 25,
-    "saudi-arabia": 20,
-    "qatar": 60
+    "qatar": 28,
+    "iran-allies": 51,
+    "european": 20
    },
    "tags": [
     "Gaza",
-    "Hamas",
-    "Israel",
-    "Targeted killings"
+    "Humanitarian",
+    "Weather",
+    "Displacement"
    ],
    "tags_ar": [
     "غزة",
-    "حماس",
-    "إسرائيل",
-    "الاغتيالات"
+    "إنساني",
+    "طقس",
+    "نزوح"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/06/1909281/1200/630/1-1909281.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909279-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%82%D8%B3%D8%A7%D9%85-%D8%A8%D8%BA%D8%A7%D8%B1%D8%A9-%D8%BA%D8%B2%D8%A9"
+    "url": "https://s.france24.com/media/display/ca0b4aaa-f155-11f1-a420-dbc46eed09f8/w:1024/p:16x9/AR-20261206-101020-101209-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261206-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%B6%D8%B1%D8%B1-%D9%88%D8%BA%D8%B1%D9%82-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-100-%D8%A3%D9%84%D9%81-%D8%AE%D9%8A%D9%85%D8%A9-%D9%84%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1"
    }
   },
   {
-   "id": "4a5a8524b82d",
-   "headline_ar": "هجوم مسلح واحتجاز رهائن في منجم ريكو ديك بإقليم بلوشستان الباكستاني",
-   "headline_en": "Armed attack and hostage-taking at Reko Diq mine in Pakistan's Balochistan",
-   "summary_ar": "هاجم مسلحون انفصاليون مخيماً تابعاً لمشروع ريكو ديك للنحاس والذهب في بلوشستان واحتجزوا رهائن بينهم أجانب، فشنّت قوات الأمن الباكستانية عملية لتحريرهم. وتراوحت حصيلة القتلى المنشورة بين خمسة على الأقل في التقارير الأولى و16 بينهم ثلاثة أجانب والمهاجمون السبعة بعد انتهاء العملية.",
-   "summary_en": "Separatist gunmen attacked a camp of the Reko Diq copper and gold project in Balochistan and took hostages, including foreigners, prompting a Pakistani security operation. Reported death tolls ranged from at least five in early reports to 16, including three foreigners and seven attackers, once the operation ended.",
-   "first_seen": "2026-12-05T00:58:05Z",
-   "last_updated": "2026-12-06T04:08:48Z",
-   "article_count": 8,
-   "outlet_count": 6,
+   "id": "0a59fcafff20",
+   "headline_ar": "هجوم مسلح على منجم ريكو ديق في بلوشستان يقتل رهائن وباكستان تتهم الهند",
+   "headline_en": "Armed attack on Reko Diq mine in Balochistan kills hostages; Pakistan blames India",
+   "summary_ar": "هاجم مسلحون مشروع ريكو ديق للنحاس والذهب في منطقة تشاغاي ببلوشستان واحتجزوا رهائن بينهم أجانب، فقُتل ثلاثة أجانب وعمال باكستانيون وجندي، وقتل الجيش المهاجمين السبعة. أعلنت جبهة تحرير بلوشستان مسؤوليتها، واتهم وزير الداخلية الباكستاني الاستخبارات الهندية بالوقوف وراء الهجوم، فيما نفت الهند ذلك.",
+   "summary_en": "Gunmen attacked the Reko Diq copper and gold project in Chagai, Balochistan, taking hostages including foreigners; three foreigners, Pakistani workers and a soldier were killed, and the army killed all seven attackers. The Balochistan Liberation Front claimed responsibility; Pakistan's interior minister blamed Indian intelligence, which India denied.",
+   "first_seen": "2026-12-05T20:38:05Z",
+   "last_updated": "2026-12-06T19:52:02Z",
+   "article_count": 7,
+   "outlet_count": 5,
    "coverage": {
-    "qatar": 1,
-    "uae": 3,
-    "european": 2,
+    "uae": 4,
     "saudi-arabia": 1,
+    "qatar": 1,
     "united-states": 1
    },
    "missing_camps": [
     "iran-allies",
     "israel",
+    "european",
     "independent"
    ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "iran-allies",
-     "israel"
-    ],
-    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
-   },
-   "emotion_avg": 20,
+   "blindspot": null,
+   "emotion_avg": 25,
    "emotion_by_camp": {
-    "qatar": 25,
-    "uae": 25,
-    "european": 12,
-    "saudi-arabia": 15,
-    "united-states": 20
+    "uae": 29,
+    "saudi-arabia": 30,
+    "qatar": 15,
+    "united-states": 15
    },
    "tags": [
     "Pakistan",
     "Balochistan",
-    "Security",
+    "India",
     "Mining"
    ],
    "tags_ar": [
     "باكستان",
     "بلوشستان",
-    "الأمن",
+    "الهند",
     "التعدين"
    ],
    "image": {
@@ -523,221 +565,273 @@
    }
   },
   {
-   "id": "be0896184931",
-   "headline_ar": "التحالف بقيادة السعودية يطلق «رداً عسكرياً حازماً» ضد الحوثيين ويطلب إخلاء محطة الصباحة في صنعاء",
-   "headline_en": "Saudi-led coalition launches 'decisive military response' against Houthis and orders evacuation of Sanaa's Sabaha station",
-   "summary_ar": "أعلن التحالف بقيادة السعودية، عبر المتحدث تركي المالكي، بدء عملية «رد عسكري حازم» ضد الحوثيين رداً على استهداف المدنيين والأعيان المدنية في المملكة. وطلب من المدنيين إخلاء موقع شركة النفط اليمنية ومحطة الصباحة المركزية في صنعاء وفق خريطة توضيحية. وأفادت بعض التغطيات بقصف المحطة لاحقاً وبتهديد الحوثيين بضرب معالم في الرياض.",
-   "summary_en": "The Saudi-led coalition, through spokesman Turki al-Maliki, announced a 'decisive military response' operation against the Houthis in response to attacks on civilians and civilian sites in the kingdom. It told civilians to evacuate the Yemen Petroleum Company site and Sabaha central station in Sanaa, per an illustrative map. Some coverage reported the station was later struck and that the Houthis threatened Riyadh landmarks.",
-   "first_seen": "2026-12-05T14:36:49Z",
-   "last_updated": "2026-12-06T00:13:42Z",
-   "article_count": 8,
-   "outlet_count": 6,
+   "id": "1c2a270ff5e2",
+   "headline_ar": "الحرس الثوري يعلن انفجارات وحرائق في خمس ناقلات نفط بمضيق هرمز",
+   "headline_en": "IRGC reports explosions and fires on five oil tankers in the Strait of Hormuz",
+   "summary_ar": "أعلنت القوات البحرية للحرس الثوري الإيراني أن خمس ناقلات نفط تعرضت لانفجارات وحرائق في المياه الشرقية لمضيق هرمز أثناء سلوكها مساراً لم تحدده طهران. ووصف الحرس الناقلات بأنها «مخالفة» نقلت النفط بصورة غير قانونية. وتربط بعض التغطيات الحادثة بتوتر أوسع يشمل الحصار البحري الأميركي وحوادث سفن قبالة الإمارات.",
+   "summary_en": "The IRGC navy said five oil tankers suffered explosions and fires in the eastern waters of the Strait of Hormuz while using a route not designated by Tehran. It described the tankers as \"violating\" vessels engaged in illegal oil transport. Some coverage places the incident within wider tension involving the US naval blockade and ship incidents off the UAE.",
+   "first_seen": "2026-12-05T19:21:11Z",
+   "last_updated": "2026-12-06T20:30:35Z",
+   "article_count": 4,
+   "outlet_count": 4,
    "coverage": {
-    "saudi-arabia": 2,
-    "united-states": 3,
-    "uae": 3
+    "saudi-arabia": 1,
+    "european": 1,
+    "iran-allies": 1,
+    "united-states": 1
    },
    "missing_camps": [
     "qatar",
-    "iran-allies",
+    "uae",
     "israel",
-    "european",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 24,
+   "emotion_avg": 26,
    "emotion_by_camp": {
-    "saudi-arabia": 38,
-    "united-states": 17,
-    "uae": 23
+    "saudi-arabia": 40,
+    "european": 15,
+    "iran-allies": 45,
+    "united-states": 5
    },
    "tags": [
-    "Yemen",
-    "Saudi Arabia",
-    "Houthis",
-    "Sanaa"
+    "Iran",
+    "Strait of Hormuz",
+    "Shipping",
+    "Oil"
    ],
    "tags_ar": [
-    "اليمن",
-    "السعودية",
-    "الحوثيون",
-    "صنعاء"
+    "إيران",
+    "مضيق هرمز",
+    "الملاحة",
+    "النفط"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909214/1200/630/1-1909214.jpeg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909213-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D8%A1-%D9%85%D9%88%D9%82%D8%B9-%D9%86%D9%81%D8%B7%D9%8A-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1"
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/30cc/live/ac079ca0-f125-11f1-99b6-a35a62fa4264.jpg",
+    "outlet_id": "bbc-news-arabic",
+    "article_url": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss"
    }
   },
   {
-   "id": "9f2fda50a931",
-   "headline_ar": "الزيدي يزور العوجة مسقط رأس صدام حسين ويطلق برنامج إعادة النازحين",
-   "headline_en": "Zaidi visits Al-Awja, Saddam Hussein's birthplace, and launches programme to return the displaced",
-   "summary_ar": "زار رئيس الوزراء العراقي علي الزيدي ناحية العوجة في صلاح الدين، مسقط رأس صدام حسين، وأطلق إجراءات إعادة سكانها النازحين بعد نحو 12 عاماً. ورافقه رئيس البرلمان هيبت الحلبوسي، وأعلن بحسب التغطية تخصيص أموال وخدمات لتسهيل العودة.",
-   "summary_en": "Iraqi PM Ali al-Zaidi visited Al-Awja in Salahuddin, Saddam Hussein's birthplace, and launched the return of its displaced residents after about 12 years. He was joined by parliament speaker Haibat al-Halbousi and, per the coverage, announced funds and services to ease the return.",
-   "first_seen": "2026-12-05T07:25:00Z",
-   "last_updated": "2026-12-06T00:06:19Z",
-   "article_count": 7,
-   "outlet_count": 6,
+   "id": "31922b20c1fb",
+   "headline_ar": "الرئيس اللبناني عون يدعو إلى وقف التصعيد بعد مواجهات مع أنصار حزب الله",
+   "headline_en": "Lebanese President Aoun calls for de-escalation after clashes with Hezbollah supporters",
+   "summary_ar": "دعا الرئيس اللبناني جوزاف عون يوم الأحد إلى وقف أي ممارسات تصعّد التوتر، بعد مواجهات بين قوى الأمن ومحتجين من أنصار حزب الله في بيروت أسفرت عن إصابة عسكريين. وتأتي الاحتجاجات رفضاً لقرار الحكومة إحالة قضية 13 متهماً بتهريب متفجرات لصالح الحزب إلى المجلس العدلي.",
+   "summary_en": "Lebanese President Joseph Aoun on Sunday called for an end to any practices that escalate tension, after clashes between security forces and Hezbollah supporters in Beirut injured security personnel. The protests oppose the government's referral of a case against 13 people accused of smuggling explosives for Hezbollah to the Judicial Council.",
+   "first_seen": "2026-12-06T07:55:25Z",
+   "last_updated": "2026-12-06T17:46:58Z",
+   "article_count": 5,
+   "outlet_count": 4,
    "coverage": {
-    "saudi-arabia": 3,
-    "uae": 1,
-    "iran-allies": 1,
-    "qatar": 1,
-    "european": 1
+    "european": 3,
+    "uae": 2
    },
    "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
     "israel",
     "united-states",
     "independent"
    ],
    "blindspot": {
-    "kind": "ignored",
+    "kind": "only",
     "camps": [
-     "israel",
-     "united-states"
+     "uae",
+     "european"
     ],
-    "note_en": "Widely covered, but not by Israeli outlets and US-based outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية ووسائل الإعلام الأمريكية."
+    "note_en": "Covered almost only by Emirati-backed outlets and European public broadcasters.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات وهيئات البث العامة الأوروبية."
    },
-   "emotion_avg": 20,
+   "emotion_avg": 27,
    "emotion_by_camp": {
-    "saudi-arabia": 20,
-    "uae": 20,
-    "iran-allies": 10,
-    "qatar": 25,
-    "european": 25
+    "european": 22,
+    "uae": 35
    },
    "tags": [
-    "Iraq",
-    "Displacement",
-    "Salahuddin",
-    "Iraqi politics"
+    "Lebanon",
+    "Hezbollah",
+    "Protests",
+    "Judiciary"
    ],
    "tags_ar": [
-    "العراق",
-    "النزوح",
-    "صلاح الدين",
-    "السياسة العراقية"
+    "لبنان",
+    "حزب الله",
+    "احتجاجات",
+    "القضاء"
    ],
    "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1903470.jpeg.webp?VersionId=pbbpVr7jeszEkkB2JJZ341yr2TSM3Ad_",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5349542"
+    "url": "https://s.france24.com/media/display/07e90148-f177-11f1-8b11-7347ce762d59/w:1024/p:16x9/AR-20261206-140437-140610-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261206-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%B5%D9%81%D9%8A%D8%AD-%D8%B3%D8%A7%D8%AE%D9%86-%D9%85%D8%B9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87"
    }
   },
   {
-   "id": "03e95bb3e3c9",
-   "headline_ar": "رئيسة «إم آي 6» تحذر في منتدى الدوحة من مخاطر الذكاء الاصطناعي وتصعيد روسيا",
-   "headline_en": "MI6 chief warns at Doha Forum of AI risks and Russian escalation",
-   "summary_ar": "حذرت رئيسة جهاز المخابرات البريطانية بليز مترويلي في منتدى الدوحة من مخاطر الذكاء الاصطناعي التي قد تكون كارثية، ودعت إلى التعاون مع الصين. وقالت إن روسيا تكبدت خسائر كبيرة في أوكرانيا وتصعد عملياتها في أوروبا، ودعت إلى تسوية دبلوماسية بين الولايات المتحدة وإيران.",
-   "summary_en": "MI6 chief Blaise Metreweli warned at the Doha Forum of potentially catastrophic AI risks and called for cooperation with China. She said Russia has suffered heavy losses in Ukraine and is escalating operations in Europe, and urged a diplomatic settlement between the US and Iran.",
-   "first_seen": "2026-12-05T11:13:55Z",
-   "last_updated": "2026-12-05T21:27:01Z",
-   "article_count": 6,
-   "outlet_count": 6,
+   "id": "a06206d858aa",
+   "headline_ar": "ترامب يختار مايك والتز متحدثاً باسم البيت الأبيض",
+   "headline_en": "Trump picks Mike Waltz as White House spokesperson",
+   "summary_ar": "أعلن الرئيس الأميركي دونالد ترامب اختيار مايك والتز، سفير الولايات المتحدة لدى الأمم المتحدة، متحدثاً باسم البيت الأبيض اعتباراً من مطلع يناير 2027. وركزت التغطيات على زوايا مختلفة: أصول زوجته الأردنية، وأول تعليق له، وفضيحة سيغنال السابقة، ونص الإعلان الرسمي.",
+   "summary_en": "US President Donald Trump announced that Mike Waltz, the US ambassador to the UN, will become White House spokesperson from early January 2027. Coverage took different angles: his wife's Jordanian roots, his first comment, the earlier Signal scandal, and the official announcement itself.",
+   "first_seen": "2026-12-05T08:05:02Z",
+   "last_updated": "2026-12-06T09:41:53Z",
+   "article_count": 4,
+   "outlet_count": 4,
    "coverage": {
-    "saudi-arabia": 2,
+    "uae": 1,
     "united-states": 1,
-    "uae": 2,
-    "european": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 31,
-   "emotion_by_camp": {
-    "saudi-arabia": 32,
-    "united-states": 30,
-    "uae": 35,
-    "european": 20
-   },
-   "tags": [
-    "Artificial Intelligence",
-    "Russia",
-    "UK",
-    "Iran"
-   ],
-   "tags_ar": [
-    "الذكاء الاصطناعي",
-    "روسيا",
-    "بريطانيا",
-    "إيران"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909189/1200/630/1-1909189.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1909191-%D8%B1%D8%A6%D9%8A%D8%B3%D8%A9-%D8%A5%D9%85-6-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%AE%D8%B7%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A"
-   }
-  },
-  {
-   "id": "8665b53691eb",
-   "headline_ar": "الشرع يشترط انسحاب إسرائيل وحفظ السيادة لأي اتفاق أمني",
-   "headline_en": "Syria's Sharaa conditions security deal on Israeli withdrawal and sovereignty",
-   "summary_ar": "تحدث الرئيس السوري أحمد الشرع في منتدى الدوحة، فانتقد سياسات حكومة نتنياهو وأمل أن تصحح الحكومة الإسرائيلية المقبلة أخطاءها. وربطت بعض التغطيات أي اتفاق أمني بانسحاب إسرائيل من المناطق التي تقدمت إليها منذ ديسمبر 2024. وجاءت تصريحاته غداة إعلان الجيش الإسرائيلي مقتل ستة مسلحين في جنوب سوريا.",
-   "summary_en": "Syrian President Ahmed al-Sharaa spoke at the Doha Forum, criticising the Netanyahu government's policies and hoping the next Israeli government would correct its mistakes. Some coverage tied any security deal to Israel withdrawing from areas it entered since December 2024. His remarks came a day after the Israeli army said it killed six gunmen in southern Syria.",
-   "first_seen": "2026-12-05T12:00:00Z",
-   "last_updated": "2026-12-06T05:28:15Z",
-   "article_count": 6,
-   "outlet_count": 5,
-   "coverage": {
-    "united-states": 2,
     "israel": 1,
-    "uae": 2,
-    "saudi-arabia": 1
+    "qatar": 1
    },
    "missing_camps": [
-    "qatar",
+    "saudi-arabia",
     "iran-allies",
     "european",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 19,
+   "emotion_avg": 16,
    "emotion_by_camp": {
-    "united-states": 15,
-    "israel": 25,
-    "uae": 20,
-    "saudi-arabia": 20
+    "uae": 15,
+    "united-states": 5,
+    "israel": 40,
+    "qatar": 5
    },
    "tags": [
-    "Syria",
-    "Israel",
-    "Doha Forum",
-    "Security deal"
+    "United States",
+    "White House",
+    "Trump Administration"
    ],
    "tags_ar": [
-    "سوريا",
-    "إسرائيل",
-    "منتدى الدوحة",
-    "اتفاق أمني"
+    "الولايات المتحدة",
+    "البيت الأبيض",
+    "إدارة ترامب"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909219/1200/630/1-1909219.jpeg",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/06/1909293/1200/630/1-1909293.jpeg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909220-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9-%D9%8A%D8%B4%D8%AA%D8%B1%D8%B7-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D9%84%D8%AA%D9%88%D8%B5%D9%84-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A3%D9%85%D9%86%D9%8A"
+    "article_url": "https://www.skynewsarabia.com/varieties/1909294-%D8%A3%D8%B1%D8%AF%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%84-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B2%D9%88%D8%AC%D8%A9-%D9%85%D8%AA%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF"
    }
   },
   {
-   "id": "1937028fc373",
-   "headline_ar": "أوبن إيه آي وأنثروبيك ترصدان نقاط ضعف في أنظمة التشفير",
-   "headline_en": "OpenAI and Anthropic identify weaknesses in encryption systems",
-   "summary_ar": "أعلنت شركتا أوبن إيه آي وأنثروبيك في بيان مشترك يوم السبت أنهما رصدتا بشكل مستقل نقاط ضعف في بروتوكولات التشفير الحالية، مع استبعاد وجود تهديد وشيك للمستخدمين. وقالت الشركتان إنهما أبلغتا الحكومة الأميركية وتتعاونان معها، فيما أفادت نيويورك تايمز بأن وكالة الأمن القومي طلبت تعليق أبحاثهما في التشفير.",
-   "summary_en": "In a joint statement on Saturday, OpenAI and Anthropic said they had independently found weaknesses in current encryption protocols, while ruling out an imminent threat to users. The companies said they informed the US government and are working with it; the New York Times reported the NSA asked them to suspend their encryption research.",
-   "first_seen": "2026-12-05T19:17:00Z",
-   "last_updated": "2026-12-06T07:00:18Z",
+   "id": "ddcc5c2803c1",
+   "headline_ar": "إسرائيل تعتقل ستة بينهم جندي للاشتباه بالتجسس لصالح إيران",
+   "headline_en": "Israel arrests six, including a soldier, on suspicion of spying for Iran",
+   "summary_ar": "أعلن الشاباك والشرطة الإسرائيلية اعتقال ستة شبان في العشرينيات من وسط إسرائيل، بينهم جندي، للاشتباه بتنفيذ مهام لصالح الاستخبارات الإيرانية مقابل عملات رقمية. وتقول التغطية إنهم تواصلوا عبر تلغرام وصوّروا مواقع في إيلات وأشدود ونتانيا، وإن أفراداً من عائلاتهم كانوا على علم واستُجوب بعضهم.",
+   "summary_en": "Israel's Shin Bet and police announced the arrest of six men in their twenties from central Israel, including a soldier, suspected of carrying out tasks for Iranian intelligence in exchange for cryptocurrency. Coverage says they communicated via Telegram and photographed sites in Eilat, Ashdod and Netanya, and that some family members knew and were questioned.",
+   "first_seen": "2026-12-06T07:40:56Z",
+   "last_updated": "2026-12-06T19:52:38Z",
    "article_count": 4,
    "outlet_count": 3,
    "coverage": {
-    "saudi-arabia": 3,
+    "israel": 3,
+    "uae": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "israel"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 25,
+   "emotion_by_camp": {
+    "israel": 30,
+    "uae": 10
+   },
+   "tags": [
+    "Israel",
+    "Iran",
+    "Espionage",
+    "Security"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "إيران",
+    "تجسس",
+    "أمن"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/02/12/1852610/1200/630/1-1852610.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1909290-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AA%D9%82%D9%84-6-%D9%84%D9%84%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D8%AA%D8%AC%D8%B3%D8%B3%D9%87%D9%85-%D9%84%D8%B5%D8%A7%D9%84%D8%AD-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86"
+   }
+  },
+  {
+   "id": "f03d13129553",
+   "headline_ar": "غارات جوية على صنعاء وروايات متباينة حول المنفّذ وطبيعة الأهداف",
+   "headline_en": "Airstrikes on Sanaa, with conflicting accounts of who struck and what was hit",
+   "summary_ar": "تعرّضت العاصمة اليمنية صنعاء لسلسلة من الغارات الجوية. وتنسب وسائل إعلام موالية للحوثيين الغارات إلى السعودية وتقول إنها طالت منشآت مدنية في عدة محافظات وأوقعت قتلى وجرحى، بينما تنسبها \"إرم نيوز\" إلى مسيّرات حكومية تقول إنها استهدفت مخابئ الحوثيين بدقة.",
+   "summary_en": "Yemen's capital Sanaa came under a series of airstrikes. Houthi-aligned outlets attribute them to Saudi Arabia and say they hit civilian sites across several provinces, causing deaths and injuries, while Erem News attributes them to government drones it says precisely struck Houthi hideouts.",
+   "first_seen": "2026-12-05T17:29:23Z",
+   "last_updated": "2026-12-06T18:31:28Z",
+   "article_count": 4,
+   "outlet_count": 3,
+   "coverage": {
+    "iran-allies": 3,
+    "uae": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "israel",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "iran-allies"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and outlets aligned with Iran and its allies.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام المحسوبة على إيران وحلفائها."
+   },
+   "emotion_avg": 42,
+   "emotion_by_camp": {
+    "iran-allies": 42,
+    "uae": 45
+   },
+   "tags": [
+    "Yemen",
+    "Houthis",
+    "Airstrikes",
+    "Sanaa"
+   ],
+   "tags_ar": [
+    "اليمن",
+    "الحوثيون",
+    "غارات جوية",
+    "صنعاء"
+   ],
+   "image": null
+  },
+  {
+   "id": "24f92a9bbefe",
+   "headline_ar": "أوبن إيه آي وأنثروبيك تكشفان ثغرات في بروتوكولات التشفير وتنسقان مع واشنطن",
+   "headline_en": "OpenAI and Anthropic reveal encryption flaws and coordinate with Washington",
+   "summary_ar": "أعلنت شركتا أوبن إيه آي وأنثروبيك في بيان مشترك يوم السبت أن باحثيهما اكتشفوا نقاط ضعف في أنظمة تشفير تحمي الإنترنت. وأكدتا أنهما تعملان مع الحكومة الأميركية وتدعمان تسريع الانتقال إلى تشفير ما بعد الحوسبة الكمومية. وركزت التغطية الإماراتية على التنسيق مع إدارة ترامب وإجراءات الحماية، فيما اكتفت التغطية القطرية بعنوان.",
+   "summary_en": "In a joint statement on Saturday, OpenAI and Anthropic said their researchers found weaknesses in some encryption systems that protect the internet. They said they are working with the US government and back a faster move to post-quantum cryptography. Emirati coverage stressed coordination with the Trump administration and safeguards; Qatari coverage ran a headline only.",
+   "first_seen": "2026-12-05T21:15:43Z",
+   "last_updated": "2026-12-06T10:33:45Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 2,
     "qatar": 1
    },
    "missing_camps": [
-    "uae",
+    "saudi-arabia",
     "iran-allies",
     "israel",
     "european",
@@ -747,16 +841,16 @@
    "blindspot": {
     "kind": "only",
     "camps": [
-     "saudi-arabia",
-     "qatar"
+     "qatar",
+     "uae"
     ],
-    "note_en": "Covered almost only by Saudi-backed outlets and Qatari-backed outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
+    "note_en": "Covered almost only by Qatari-backed outlets and Emirati-backed outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من الإمارات."
    },
-   "emotion_avg": 22,
+   "emotion_avg": 17,
    "emotion_by_camp": {
-    "saudi-arabia": 17,
-    "qatar": 40
+    "uae": 20,
+    "qatar": 10
    },
    "tags": [
     "Artificial Intelligence",
@@ -771,168 +865,60 @@
     "الولايات المتحدة"
    ],
    "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1903412.jpeg.webp?VersionId=ghH9.KLtryBqw5LKzoY2y_UNmnxFd6BR",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5349511"
+    "url": "https://www.skynewsarabia.com/images/v2/2026/05/11/1868713/1200/630/1-1868713.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/technology/1909298-%D9%83%D8%B4%D9%81-%D8%AB%D8%BA%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B4%D9%81%D9%8A%D8%B1-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%AA%D9%86%D8%B3%D9%82-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8"
    }
   },
   {
-   "id": "78e637ebdc8f",
-   "headline_ar": "الحكم على جون بولتون بالسجن ستة أشهر في قضية معلومات سرية",
-   "headline_en": "John Bolton sentenced to six months in prison in classified information case",
-   "summary_ar": "صدر حكم بسجن جون بولتون، مستشار الأمن القومي السابق للرئيس ترامب، ستة أشهر في قضية تتعلق بالمعلومات السرية. وبحسب المونيتور، أقر بالذنب في تهمة واحدة من 18 تهمة، وفُرضت عليه غرامة تتجاوز مليوني دولار. وعلّق ترامب على الحكم قائلاً إن بولتون يستحق العقوبة.",
-   "summary_en": "John Bolton, President Trump's former national security adviser, was sentenced to six months in prison in a case over classified information. According to Al-Monitor, he pleaded guilty to one of 18 counts and was fined over $2 million. Trump responded to the ruling, saying Bolton deserved the punishment.",
-   "first_seen": "2026-12-04T19:52:14Z",
-   "last_updated": "2026-12-05T08:44:22Z",
-   "article_count": 4,
+   "id": "524680d5c6d1",
+   "headline_ar": "نعيم قاسم يعلن انطلاق تحركات حزب الله في مواجهة الحكومة اللبنانية",
+   "headline_en": "Naim Qassem announces Hezbollah mobilization against Lebanese government pressure",
+   "summary_ar": "أعلن الأمين العام لحزب الله نعيم قاسم انطلاق تحركات أنصار الحزب، بما فيها الاحتجاجات، وقدّمها دفاعاً عن وجود الحزب وحقوقه في مواجهة قرارات الحكومة اللبنانية. ووفق تغطية مكان 33، اتهم قاسم الحكومة بالخضوع لضغوط أميركية، وانتقد إحالة قضية شاحنة المتفجرات إلى المجلس الأعلى للقضاء، مع تأكيده الالتزام بوقف إطلاق النار والاستعداد للحوار.",
+   "summary_en": "Hezbollah Secretary-General Naim Qassem announced the launch of mobilization by party supporters, including protests, framing it as defending the party's existence and rights against Lebanese government decisions. According to Makan 33, he accused the government of yielding to US pressure and criticized the referral of the explosives-truck case to the Higher Judicial Council, while affirming commitment to the ceasefire and openness to dialogue.",
+   "first_seen": "2026-12-05T14:11:06Z",
+   "last_updated": "2026-12-05T22:59:32Z",
+   "article_count": 3,
    "outlet_count": 3,
    "coverage": {
-    "united-states": 3,
-    "israel": 1
+    "iran-allies": 1,
+    "israel": 2
    },
    "missing_camps": [
     "saudi-arabia",
     "qatar",
     "uae",
-    "iran-allies",
     "european",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "israel",
-     "united-states"
-    ],
-    "note_en": "Covered almost only by Israeli outlets and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام الإسرائيلية ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 24,
-   "emotion_by_camp": {
-    "united-states": 25,
-    "israel": 20
-   },
-   "tags": [
-    "United States",
-    "Trump",
-    "Courts",
-    "Classified documents"
-   ],
-   "tags_ar": [
-    "الولايات المتحدة",
-    "ترامب",
-    "القضاء",
-    "وثائق سرية"
-   ],
-   "image": null
-  },
-  {
-   "id": "c988bca0a39c",
-   "headline_ar": "حشود الصدريين في بغداد تدعم إجراءات رئيس الوزراء الزيدي",
-   "headline_en": "Sadrist crowds in Baghdad back PM Zaidi's measures",
-   "summary_ar": "احتشد أنصار التيار الصدري في بغداد يوم الجمعة في صلاة موحدة، وتجمع مصلون أيضاً في منطقة العامرية. وتربط الحرة التجمعين بدعم إجراءات رئيس الوزراء علي الزيدي في مكافحة الفساد وحصر السلاح بيد الدولة، فيما تركز عناوين الميادين على وحدة العراقيين ومكافحة الفساد.",
-   "summary_en": "Sadrist supporters massed in Baghdad on Friday for a unified prayer, and worshippers also gathered in the Amiriya district. Alhurra links both gatherings to support for PM Ali al-Zaidi's anti-corruption and state-arms-monopoly measures, while Al-Mayadeen's headlines stress Iraqi unity and fighting corruption.",
-   "first_seen": "2026-12-04T22:30:54Z",
-   "last_updated": "2026-12-05T21:20:18Z",
-   "article_count": 3,
-   "outlet_count": 2,
-   "coverage": {
-    "iran-allies": 2,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "uae",
-    "israel",
-    "european",
+    "united-states",
     "independent"
    ],
    "blindspot": {
     "kind": "only",
     "camps": [
      "iran-allies",
-     "united-states"
+     "israel"
     ],
-    "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
+    "note_en": "Covered almost only by outlets aligned with Iran and its allies and Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
    },
-   "emotion_avg": 23,
+   "emotion_avg": 33,
    "emotion_by_camp": {
-    "iran-allies": 22,
-    "united-states": 25
-   },
-   "tags": [
-    "Iraq",
-    "Sadrist Movement",
-    "Iraqi Politics",
-    "Anti-corruption"
-   ],
-   "tags_ar": [
-    "العراق",
-    "التيار الصدري",
-    "السياسة العراقية",
-    "مكافحة الفساد"
-   ],
-   "image": {
-    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-04T100546Z_964374512_RC2X0PAJ6HY4_RTRMADP_3_IRAQ-SADR-PRAYERS.jpg?fit=1200%2C800&ssl=1",
-    "outlet_id": "alhurra",
-    "article_url": "https://alhurra.com/59470"
-   }
-  },
-  {
-   "id": "8b05619b3630",
-   "headline_ar": "بري يرفض تغطية تحركات حزب الله في الشارع",
-   "headline_en": "Berri declines to back Hezbollah street mobilization",
-   "summary_ar": "رفض رئيس مجلس النواب نبيه بري تغطية تحركات حزب الله في الشارع أو مقاطعة الحكومة، إثر إحالة ملف متفجرات \"ضهر البيدر\" إلى المجلس العدلي. وبقي وزراء حركة أمل في جلسة الحكومة رغم انسحاب وزراء حزب الله. وتفيد إرم نيوز بأن بري رفض لقاء وفد إيراني جاء لدعم الحزب.",
-   "summary_en": "Parliament Speaker Nabih Berri refused to cover Hezbollah's street mobilization or boycott the government after the 'Dahr al-Baidar' explosives file was referred to the Judicial Council. Amal ministers stayed in the cabinet session though Hezbollah's ministers walked out. Erem News reports Berri also declined to meet an Iranian delegation sent to back Hezbollah.",
-   "first_seen": "2026-12-04T19:31:02Z",
-   "last_updated": "2026-12-05T20:02:07Z",
-   "article_count": 3,
-   "outlet_count": 2,
-   "coverage": {
-    "uae": 2,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "iran-allies",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "uae",
-     "united-states"
-    ],
-    "note_en": "Covered almost only by Emirati-backed outlets and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 42,
-   "emotion_by_camp": {
-    "uae": 52,
-    "united-states": 20
+    "iran-allies": 45,
+    "israel": 28
    },
    "tags": [
     "Lebanon",
     "Hezbollah",
-    "Iran",
-    "Amal Movement"
+    "Protests",
+    "Lebanese politics"
    ],
    "tags_ar": [
     "لبنان",
     "حزب الله",
-    "إيران",
-    "حركة أمل"
+    "احتجاجات",
+    "السياسة اللبنانية"
    ],
-   "image": {
-    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-04T134959Z_141071522_RC211PANFIND_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg?fit=1200%2C800&ssl=1",
-    "outlet_id": "alhurra",
-    "article_url": "https://alhurra.com/59446"
-   }
+   "image": null
   }
  ],
  "merged": {
