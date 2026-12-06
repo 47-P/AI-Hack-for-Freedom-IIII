@@ -1,50 +1,87 @@
 {
  "id": "4a5a8524b82d",
  "headline_ar": "هجوم مسلح واحتجاز رهائن في منجم ريكو ديك بإقليم بلوشستان الباكستاني",
- "headline_en": "Armed attack and hostage-taking at Pakistan's Reko Diq mine in Balochistan",
- "summary_ar": "هاجم مسلحون انفصاليون مخيماً تابعاً لمشروع ريكو ديك للذهب والنحاس في بلوشستان واحتجزوا رهائن بينهم أجانب، وتديره شركة باريك الكندية. أفادت التقارير الأولى بمقتل خمسة أشخاص على الأقل، فيما أعلنت الحكومة لاحقاً، بحسب سكاي نيوز عربية، مقتل ثمانية رهائن وجندي والمهاجمين السبعة وانتهاء العملية.",
- "summary_en": "Separatist gunmen attacked a camp at the Reko Diq gold and copper project in Balochistan, operated by Canada's Barrick, and took hostages including foreigners. Early reports said at least five were killed; Sky News Arabia later reported the government saying eight hostages, a soldier and all seven attackers died and the operation ended.",
+ "headline_en": "Armed attack and hostage-taking at Reko Diq mine in Pakistan's Balochistan",
+ "summary_ar": "هاجم مسلحون انفصاليون مخيماً تابعاً لمشروع ريكو ديك للنحاس والذهب في بلوشستان واحتجزوا رهائن بينهم أجانب، فشنّت قوات الأمن الباكستانية عملية لتحريرهم. وتراوحت حصيلة القتلى المنشورة بين خمسة على الأقل في التقارير الأولى و16 بينهم ثلاثة أجانب والمهاجمون السبعة بعد انتهاء العملية.",
+ "summary_en": "Separatist gunmen attacked a camp of the Reko Diq copper and gold project in Balochistan and took hostages, including foreigners, prompting a Pakistani security operation. Reported death tolls ranged from at least five in early reports to 16, including three foreigners and seven attackers, once the operation ended.",
  "first_seen": "2026-12-05T00:58:05Z",
- "last_updated": "2026-12-05T20:38:05Z",
+ "last_updated": "2026-12-06T04:08:48Z",
  "article_count": 8,
- "outlet_count": 5,
+ "outlet_count": 6,
  "coverage": {
-  "uae": 4,
-  "european": 3,
+  "qatar": 1,
+  "uae": 3,
+  "european": 2,
+  "saudi-arabia": 1,
   "united-states": 1
  },
  "missing_camps": [
-  "saudi-arabia",
-  "qatar",
   "iran-allies",
   "israel",
   "independent"
  ],
- "blindspot": null,
- "emotion_avg": 19,
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "iran-allies",
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 20,
  "emotion_by_camp": {
-  "uae": 20,
-  "european": 15,
-  "united-states": 25
+  "qatar": 25,
+  "uae": 25,
+  "european": 12,
+  "saudi-arabia": 15,
+  "united-states": 20
  },
  "tags": [
   "Pakistan",
   "Balochistan",
-  "Hostages",
+  "Security",
   "Mining"
  ],
  "tags_ar": [
   "باكستان",
   "بلوشستان",
-  "رهائن",
+  "الأمن",
   "التعدين"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2025/05/11/1795401/1200/630/1-1795401.jpg",
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909236/1200/630/1-1909236.JPG",
   "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/world/1909158-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%82%D8%AA%D9%84-5-%D9%88%D8%A5%D9%86%D9%82%D8%A7%D8%B0-950-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%B1%D9%87%D8%A7%D8%A6%D9%86"
+  "article_url": "https://www.skynewsarabia.com/world/1909237-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D9%85%D9%87%D8%A7%D8%AC%D9%85%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%AC%D9%85-%D9%88%D9%83%D8%B4%D9%81-%D8%AC%D9%86%D8%B3%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7"
  },
  "articles": [
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2026/12/6/%d8%a8%d8%a7%d9%83%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%d8%a1-%d8%b9%d9%85%d9%84%d9%8a%d8%a9-%d8%aa%d8%ad%d8%b1%d9%8a%d8%b1-%d8%b1%d9%87%d8%a7%d8%a6%d9%86?traffic_source=rss",
+   "title": "16 قتيلا.. باكستان تعلن انتهاء عملية تحرير رهائن في بلوشستان",
+   "title_en": "16 dead.. Pakistan announces end of hostage rescue operation in Balochistan",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b14f53f-1796535615.jpg?resize=1920%2C1440",
+   "published_at": "2026-12-06T04:08:48Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "منظمة إرهابية دولية مدعومة من أسياد وكلاء أجانب",
+     "text_en": "international terrorist organisation backed by foreign proxy masters",
+     "why_ar": "اقتباس اتهامي من رئيس الوزراء",
+     "why_en": "Accusatory quote from the prime minister"
+    },
+    {
+     "text": "الدعاية المعتادة والباطلة",
+     "text_en": "the usual false propaganda",
+     "why_ar": "اقتباس من الرد الهندي يحمل ازدراء",
+     "why_en": "Dismissive quote from India's rebuttal"
+    }
+   ],
+   "framing_ar": "يقدم الحدث كهجوم انفصالي يحرج باكستان ويهدد استثماراتها، مع عرض الاتهام الباكستاني للهند والنفي الهندي.",
+   "framing_en": "Frames it as a separatist attack embarrassing Pakistan and its investment drive, airing both Pakistan's India charge and India's denial."
+  },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/world/1909237-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D9%85%D9%87%D8%A7%D8%AC%D9%85%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%AC%D9%85-%D9%88%D9%83%D8%B4%D9%81-%D8%AC%D9%86%D8%B3%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7",
@@ -53,46 +90,102 @@
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909236/1200/630/1-1909236.JPG",
    "published_at": "2026-12-05T20:38:05Z",
    "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير وقائعي عن الحصيلة والجنسيات وانتهاء العملية الأمنية.",
+   "framing_en": "Factual report on the toll, nationalities and end of the security operation."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261205-%D9%85%D8%A7-%D8%A7%D9%84%D8%B0%D9%8A-%D9%86%D8%B9%D8%B1%D9%81%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%AC%D9%85-%D9%81%D9%8A-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86",
+   "title": "ما الذي نعرفه عن الهجوم المسلح على منجم في باكستان؟",
+   "title_en": "What do we know about the armed attack on a mine in Pakistan?",
+   "image": "https://s.france24.com/media/display/e8b6d46c-f0c7-11f1-98cf-39135063a4e7/w:1024/p:16x9/AR-20261205-171444-171632-CS.jpg",
+   "published_at": "2026-12-05T16:24:19Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تحديث أولي عن عملية تحرير جارية وحصيلة رسمية مبكرة.",
+   "framing_en": "Early update on an ongoing rescue with an initial official toll."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261205-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%B1%D9%87%D8%A7%D8%A6%D9%86-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D8%AF%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%AC%D9%85",
+   "title": "عملية أمنية في باكستان لتحرير رهائن بعد هجوم دام على منجم",
+   "title_en": "Security operation in Pakistan to free hostages after deadly mine attack",
+   "image": "https://s.france24.com/media/display/95cb84e2-f0ad-11f1-8512-6f4f4903fd92/w:1024/p:16x9/NW311450-O-01-20261205-01.jpg",
+   "published_at": "2026-12-05T13:29:46Z",
+   "via": "rss",
    "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يعرض حصيلة رسمية نهائية تؤكد نجاح العملية وتأمين الموقع.",
-   "framing_en": "Presents a final official toll stressing the operation's success and securing of the site."
+   "framing_ar": "يركز على العملية الأمنية بعد هجوم انفصالي دام.",
+   "framing_en": "Focuses on the security operation after a deadly separatist attack."
   },
   {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/world/1909158-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%82%D8%AA%D9%84-5-%D9%88%D8%A5%D9%86%D9%82%D8%A7%D8%B0-950-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%B1%D9%87%D8%A7%D8%A6%D9%86",
-   "title": "باكستان: مقتل 5 وإنقاذ 950 آخرين في عملية تحرير رهائن",
-   "title_en": "Pakistan: 5 killed and 950 others rescued in hostage liberation operation",
-   "image": "https://www.skynewsarabia.com/images/v1/2025/05/11/1795401/1200/630/1-1795401.jpg",
-   "published_at": "2026-12-05T06:14:39Z",
-   "via": "rss",
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPY1ZpLXF2UFZ6bnBNTVpWczR6NVNSZlp4SmNoRlJxdEk0U3lhOGVfV1BhZVRibnlvSk1CWjlwR2Ztd1RVanY2LXIwNVFfdnM1QkRlLTRjc0twNHEwTEFKRVFjWnJKOHpwRWxCODRNYWljNV9DbmRZSXpUUk9fUThvcWM5dTd3c21DWmljTUpXYXQxTmY4ekZ6TkpfdERFSF9kN01TQlJ4bGpORzVZX3VYNjVFVFNOLXBGeTNlVW1VQ0VZZS1nQWRmZVhPUUpfc19oMHAzZTc2Q1JoSXFDbTkwdVkydnVrbUNRTGcyOTdORlU2Qkw0X3VVdVVrWWk3eWxreFhwcDY0ckxlNVVNeHlqYTFhQnk3ajJWRWg5dmdpeFU2ekl2QnZITWFIckJGRlNDODQwbzl0WlBFelM0cUJ0WEdDQ2ZqXzdWTWlTZmJrZzU4UU40YXNUcTNEWXdJT2ZodzJKNWY0dlFuUHVSUldpRmx1UzRkODNFckHSAfoCQVVfeXFMT2NWaS1xdlBWem5wTU1aVnM0ejVTUmZaeEpjaEZScXRJNFN5YThlX1dQYWVUYm55b0pNQlo5cEdmbXdUVWp2Ni1yMDVRX3ZzNUJEZS00Y3NLcDRxMExBSkVRY1pySjh6cEVsQjg0TWFpYzVfQ25kWUl6VFJPX1E4b3FjOXU3d3NtQ1ppY01KV2F0MU5mOHpGek5KX3RERUhfZDdNU0JSeGxqTkc1WV91WDY1RVRTTi1wRnkzZVVtVUNFWWUtZ0FkZmVYT1FKX3NfaDBwM2U3NkNSaElxQ205MHVZMnZ1a21DUUxnMjk3TkZVNkJMNF91VXVVa1lpN3lsa3hYcHA2NHJMZTVVTXh5amExYUJ5N2oyVkVoOXZnaXhVNnpJdkJ2SE1hSHJCRkZTQzg0MG85dFpQRXpTNHFCdFhHQ0Nmal83Vk1pU2Zia2c1OFFONGFzVHEzRFl3SU9maHcySjVmNHZRblB1UlJXaUZsdVM0ZDgzRXJB?oc=5",
+   "title": "بعد حادث المنجم وخطف رهائن.. ما هو جيش تحرير بلوشستان؟",
+   "title_en": "After the mine incident and hostage-taking.. what is the Balochistan Liberation Army?",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/amp/arab-and-world/2026/12/05/%D8%A8%D8%B9%D8%AF-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D9%85%D9%86%D8%AC%D9%85-%D9%85%D8%A7-%D9%87%D9%88-%D8%AC%D9%8A%D8%B4-%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%A8%D9%84%D9%88%D8%B4%D8%B3%D8%AA%D8%A7%D9%86-",
+   "published_at": "2026-12-05T09:32:00Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يحوّل الاهتمام إلى التعريف بالجماعة المنفذة.",
+   "framing_en": "Shifts focus to profiling the group behind the attack.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2duN092OE56bU5hRk92SlJhUi1ER3BHdkcxMUhBa044TzYtMS1vZUZac19yb1RaSXNya1pDS3hEZ2FUTHFoTHlDOTRSN0UzSzhYdUFBOEozUHBmNDVTdUIyRHJzM213UktBNzc1SVBjTHJtNXEyRWQzN1pVckc1YmVGQUVjMUQ1a0pfaFNTclBUZVhZdDB3SEs3SnVGX252ZmwwWGl0VnBmZFVQak5pQXQ2RElBSTR6?oc=5",
+   "title": "احتجاز رهائن أجانب.. مسلحون يقتحمون منجماً للنحاس تديره شركة أجنبية في باكستان",
+   "title_en": "Foreign hostages held.. gunmen storm a foreign-run copper mine in Pakistan",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/05/militants-storm-barrick-copper-mine-in-pakistan-take-foreign-hostages",
+   "published_at": "2026-12-05T08:26:02Z",
+   "via": "google_news",
    "emotion": 20,
    "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "عملية تحرير رهائن",
-     "text_en": "hostage liberation operation",
-     "why_ar": "يصف العملية الأمنية بإيجابية بوصفها تحريراً.",
-     "why_en": "Frames the security operation positively as liberation."
-    }
-   ],
-   "framing_ar": "يركز على الرواية الرسمية وأولوية الحكومة في تحرير الرهائن.",
-   "framing_en": "Centres the official account and the government's priority of freeing hostages."
+   "loaded_phrases": [],
+   "framing_ar": "يبرز البعد الأجنبي للرهائن والشركة المشغلة.",
+   "framing_en": "Highlights the foreign hostages and foreign operator.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KdUN2Nkc1Q1lMYkFtSGhDdk1Ga1NnQ1EzTEZ2dmlPcVR0X1E5WEx6UFVjUzlLSFJkSlB5cktuY3d2aFROemFJSGxfRnNIMVotUFdEVVVVTFNST09zZC1HNFpMZk5EMElzSjBjTHFR?oc=5",
    "title": "مقتل 5 وإصابة 10 مدنيين في عملية تحرير رهائن بباكستان",
-   "title_en": "5 killed and 10 civilians injured in hostage liberation operation in Pakistan",
+   "title_en": "5 killed and 10 civilians wounded in hostage rescue operation in Pakistan",
    "image": "",
-   "published_at": "2026-12-05T19:08:37Z",
+   "publisher_url": "https://al-ain.com/video/dead-wounded-hostages-freed-pakistan",
+   "photo": "https://cdn.al-ain.com/images/2026/12/05/113-122214-dead-wounded-hostages-freed-pakistan_700x400.jpg",
+   "published_at": "2026-12-05T08:22:15Z",
    "via": "google_news",
-   "emotion": 15,
+   "emotion": 35,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يقدم الحدث كعملية تحرير رهائن مع حصيلة الضحايا.",
-   "framing_en": "Presents the event as a hostage liberation operation with its casualty toll."
+   "loaded_phrases": [
+    {
+     "text": "بدت كارثية",
+     "text_en": "appeared catastrophic",
+     "why_ar": "وصف تقييمي لنتائج العملية",
+     "why_en": "Evaluative description of the operation's results"
+    },
+    {
+     "text": "إقليم بلوشستان المضطرب",
+     "text_en": "the troubled Balochistan province",
+     "why_ar": "وسم الإقليم بعدم الاستقرار",
+     "why_en": "Labels the province as unstable"
+    }
+   ],
+   "framing_ar": "يلمّح إلى أن الضحايا سقطوا في عملية التحرير نفسها، ويربط الهجوم بمخاطر الاستثمار.",
+   "framing_en": "Suggests casualties came from the rescue itself and ties the attack to investment risk."
   },
   {
    "outlet_id": "al-ain-news",
@@ -108,173 +201,76 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "إقليم بلوشستان المضطرب",
-     "text_en": "the restive Balochistan province",
-     "why_ar": "يرسخ صورة الإقليم كمنطقة فوضى.",
-     "why_en": "Reinforces an image of the province as chaotic."
+     "text": "كشف كلفة التحدي الأمني",
+     "text_en": "exposed the cost of the security challenge",
+     "why_ar": "يقدّم الهجوم كدليل على إخفاق أمني",
+     "why_en": "Presents the attack as proof of a security failing"
     },
     {
-     "text": "كلفة التحدي الأمني",
-     "text_en": "the cost of the security challenge",
-     "why_ar": "يؤطر الهجوم من زاوية اقتصادية واستثمارية.",
-     "why_en": "Frames the attack through an economic and investment lens."
+     "text": "إقليم بلوشستان المضطرب",
+     "text_en": "the troubled Balochistan province",
+     "why_ar": "وسم الإقليم بعدم الاستقرار",
+     "why_en": "Labels the province as unstable"
     }
    ],
-   "framing_ar": "يؤطر الهجوم كتهديد للاستثمار الأجنبي ومشروع استراتيجي.",
-   "framing_en": "Frames the attack as a threat to foreign investment and a strategic project."
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261205-%D9%85%D8%A7-%D8%A7%D9%84%D8%B0%D9%8A-%D9%86%D8%B9%D8%B1%D9%81%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%AC%D9%85-%D9%81%D9%8A-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86",
-   "title": "ما الذي نعرفه عن الهجوم المسلح على منجم في باكستان؟",
-   "title_en": "What do we know about the armed attack on a mine in Pakistan?",
-   "image": "https://s.france24.com/media/display/e8b6d46c-f0c7-11f1-98cf-39135063a4e7/w:1024/p:16x9/AR-20261205-171444-171632-CS.jpg",
-   "published_at": "2026-12-05T16:24:19Z",
-   "via": "rss",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تقرير إخباري موجز ينسب الحصيلة لمسؤول محلي.",
-   "framing_en": "Brief news report attributing the toll to a provincial official."
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261205-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%B1%D9%87%D8%A7%D8%A6%D9%86-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D8%AF%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%AC%D9%85",
-   "title": "عملية أمنية في باكستان لتحرير رهائن بعد هجوم دام على منجم",
-   "title_en": "Security operation in Pakistan to free hostages after deadly mine attack",
-   "image": "https://s.france24.com/media/display/95cb84e2-f0ad-11f1-8512-6f4f4903fd92/w:1024/p:16x9/NW311450-O-01-20261205-01.jpg",
-   "published_at": "2026-12-05T13:29:46Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "هجوم دام",
-     "text_en": "bloody attack",
-     "why_ar": "وصف يبرز العنف.",
-     "why_en": "A descriptor emphasising violence."
-    }
-   ],
-   "framing_ar": "يقدم الحدث كعملية أمنية جارية بعد هجوم انفصالي.",
-   "framing_en": "Presents an ongoing security operation after a separatist attack."
-  },
-  {
-   "outlet_id": "bbc-news-arabic",
-   "url": "https://www.bbc.com/arabic/articles/cr3wglxwvz6zo?at_medium=RSS&at_campaign=rss",
-   "title": "مقتل خمسة أشخاص واحتجاز رهائن أجانب في هجوم مسلّح على منجم باكستاني",
-   "title_en": "Five killed and foreign hostages held in armed attack on Pakistani mine",
-   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-   "published_at": "2026-12-05T09:03:45Z",
-   "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "الهجوم الإرهابي",
-     "text_en": "the terrorist attack",
-     "why_ar": "وصف منقول عن مسؤول باكستاني يصنّف الهجوم إرهاباً.",
-     "why_en": "Quoted from a Pakistani official, labelling the attack terrorism."
-    }
-   ],
-   "framing_ar": "يعرض روايات متعددة ويوضح الخلط بين جيش وجبهة تحرير بلوشستان وسياق التمرد.",
-   "framing_en": "Gives multiple sources, clarifies the BLA/BLF confusion and the insurgency's context."
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2duN092OE56bU5hRk92SlJhUi1ER3BHdkcxMUhBa044TzYtMS1vZUZac19yb1RaSXNya1pDS3hEZ2FUTHFoTHlDOTRSN0UzSzhYdUFBOEozUHBmNDVTdUIyRHJzM213UktBNzc1SVBjTHJtNXEyRWQzN1pVckc1YmVGQUVjMUQ1a0pfaFNTclBUZVhZdDB3SEs3SnVGX252ZmwwWGl0VnBmZFVQak5pQXQ2RElBSTR6?oc=5",
-   "title": "احتجاز رهائن أجانب.. مسلحون يقتحمون منجماً للنحاس تديره شركة أجنبية في باكستان",
-   "title_en": "Foreign hostages held.. gunmen storm a copper mine run by a foreign company in Pakistan",
-   "image": "",
-   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/05/militants-storm-barrick-copper-mine-in-pakistan-take-foreign-hostages",
-   "published_at": "2026-12-05T08:26:02Z",
-   "via": "google_news",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "يقتحمون",
-     "text_en": "storm",
-     "why_ar": "فعل يوحي بالعنف والاقتحام المفاجئ.",
-     "why_en": "A verb conveying a violent, sudden assault."
-    }
-   ],
-   "framing_ar": "يبرز البعد الأجنبي للرهائن والشركة المشغلة.",
-   "framing_en": "Highlights the foreign dimension of the hostages and the operating company.",
-   "photo": "",
-   "photo_tries": 1
+   "framing_ar": "يؤطر الهجوم كتهديد للمنجم الاستراتيجي والاستثمار الأجنبي.",
+   "framing_en": "Frames the attack as a threat to a strategic mine and foreign investment."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "هاجم مسلحون موقعاً تابعاً لمشروع ريكو ديك للتعدين في إقليم بلوشستان جنوب غربي باكستان.",
-   "text_en": "Gunmen attacked a site of the Reko Diq mining project in Balochistan province, southwest Pakistan.",
+   "text_ar": "هاجم مسلحون موقعاً تابعاً لمشروع ريكو ديك للتعدين في بلوشستان.",
+   "text_en": "Gunmen attacked a site of the Reko Diq mining project in Balochistan.",
    "highlights_ar": [
     "مسلحون",
     "ريكو ديك",
-    "إقليم بلوشستان"
+    "بلوشستان"
    ],
    "highlights_en": [
     "Gunmen",
     "Reko Diq",
-    "Balochistan province"
+    "Balochistan"
    ]
   },
   {
    "text_ar": "احتجز المهاجمون رهائن بينهم أجانب.",
-   "text_en": "The attackers took hostages including foreigners.",
+   "text_en": "The attackers took hostages, including foreigners.",
    "highlights_ar": [
     "رهائن بينهم أجانب"
    ],
    "highlights_en": [
-    "hostages including foreigners"
-   ]
-  },
-  {
-   "text_ar": "تدير المشروع شركة باريك الكندية التي تملك 50% منه.",
-   "text_en": "The project is operated by Canada's Barrick, which owns 50% of it.",
-   "highlights_ar": [
-    "باريك الكندية",
-    "50%"
-   ],
-   "highlights_en": [
-    "Canada's Barrick",
-    "50%"
+    "hostages, including foreigners"
    ]
   },
   {
    "text_ar": "نفذت قوات الأمن الباكستانية عملية لتحرير الرهائن.",
    "text_en": "Pakistani security forces launched an operation to free the hostages.",
    "highlights_ar": [
-    "قوات الأمن الباكستانية"
+    "قوات الأمن الباكستانية",
+    "لتحرير الرهائن"
    ],
    "highlights_en": [
-    "Pakistani security forces"
+    "Pakistani security forces",
+    "free the hostages"
+   ]
+  },
+  {
+   "text_ar": "وُصف المهاجمون بأنهم انفصاليون من جماعة بلوشية مسلحة.",
+   "text_en": "The attackers were described as separatists from an armed Baloch group.",
+   "highlights_ar": [
+    "انفصاليون"
+   ],
+   "highlights_en": [
+    "separatists"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "جبهة تحرير بلوشستان هي التي أعلنت مسؤوليتها عن الهجوم",
-   "claim_en": "The Balochistan Liberation Front claimed responsibility for the attack",
+   "claim_ar": "حصيلة القتلى 16 بينهم 3 أجانب و7 مهاجمين وجندي.",
+   "claim_en": "The death toll was 16, including 3 foreigners, 7 attackers and a soldier.",
    "asserted_by": [
-    "european",
-    "uae"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "bbc-news-arabic",
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-ain-news"
-   ]
-  },
-  {
-   "claim_ar": "جيش تحرير بلوشستان مسؤول عن الهجوم، وفق حكومة الإقليم",
-   "claim_en": "The Balochistan Liberation Army was responsible, per the provincial government",
-   "asserted_by": [
+    "qatar",
     "uae"
    ],
    "disputed_by": [
@@ -282,113 +278,182 @@
     "uae"
    ],
    "asserted_by_outlets": [
-    "al-ain-news"
-   ],
-   "disputed_by_outlets": [
-    "bbc-news-arabic",
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "قُتل ثمانية رهائن بينهم ثلاثة أجانب وجندي، وانتهت العملية بمقتل المهاجمين السبعة",
-   "claim_en": "Eight hostages including three foreigners and a soldier were killed, and the operation ended with all seven attackers dead",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "european",
-    "uae"
-   ],
-   "asserted_by_outlets": [
+    "al-jazeera-arabic",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": [
     "al-ain-news",
-    "bbc-news-arabic",
     "france-24-arabic"
    ]
   },
   {
-   "claim_ar": "عدد الرهائن نحو 24 شخصاً",
-   "claim_en": "About 24 people were taken hostage",
+   "claim_ar": "الجماعة المنفذة هي \"جبهة تحرير بلوشستان\".",
+   "claim_en": "The group responsible was the \"Balochistan Liberation Front\".",
    "asserted_by": [
+    "qatar",
     "uae"
    ],
    "disputed_by": [
-    "european"
+    "saudi-arabia",
+    "uae"
    ],
    "asserted_by_outlets": [
+    "al-jazeera-arabic",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": [
-    "bbc-news-arabic"
+    "al-ain-news",
+    "al-arabiya"
    ]
+  },
+  {
+   "claim_ar": "الخاطفون قتلوا الرهائن الأجانب الثلاثة بعد فصلهم عن البقية.",
+   "claim_en": "The captors killed the three foreign hostages after separating them from the others.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news"
+   ]
+  },
+  {
+   "claim_ar": "وكلاء مدعومون من الهند يقفون خلف الهجوم، وفق الحكومة الباكستانية، وهو ما تنفيه الهند.",
+   "claim_en": "Indian-backed proxies were behind the attack, per Pakistan's government, which India denies.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "عدد من أُجلوا من الموقع: أكثر من ألف أو 1251 شخصاً.",
+   "claim_en": "Number evacuated from the site: over 1,000 or 1,251 people.",
+   "asserted_by": [
+    "qatar",
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "وصف المهاجمين أو الهجوم",
-   "concept_en": "Describing the attackers or the attack",
+   "concept_ar": "الجماعة المنفذة",
+   "concept_en": "The group responsible",
    "terms": [
     {
-     "term": "مسلحون انفصاليون",
-     "term_en": "separatist gunmen",
+     "term": "جبهة تحرير بلوشستان",
+     "term_en": "Balochistan Liberation Front",
      "camps": [
-      "european",
+      "qatar",
       "uae"
      ],
      "outlets": [
-      "france-24-arabic",
+      "al-jazeera-arabic",
       "sky-news-arabia"
      ]
     },
     {
-     "term": "مسلحون",
-     "term_en": "gunmen",
+     "term": "جيش تحرير بلوشستان",
+     "term_en": "Balochistan Liberation Army",
      "camps": [
-      "uae",
-      "united-states"
+      "saudi-arabia",
+      "uae"
      ],
      "outlets": [
       "al-ain-news",
-      "cnn-arabic"
+      "al-arabiya"
      ]
     },
     {
-     "term": "الهجوم الإرهابي",
-     "term_en": "the terrorist attack",
+     "term": "منظمة إرهابية دولية مدعومة من أسياد وكلاء أجانب",
+     "term_en": "international terrorist organisation backed by foreign proxy masters",
      "camps": [
-      "european"
+      "qatar"
      ],
      "outlets": [
-      "bbc-news-arabic"
+      "al-jazeera-arabic"
      ]
     }
    ]
   },
   {
-   "concept_ar": "العملية الأمنية",
-   "concept_en": "The security operation",
+   "concept_ar": "المهاجمون",
+   "concept_en": "The attackers",
    "terms": [
     {
-     "term": "عملية تحرير رهائن",
-     "term_en": "hostage liberation operation",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "عملية أمنية",
-     "term_en": "security operation",
+     "term": "انفصاليون",
+     "term_en": "separatists",
      "camps": [
       "european"
      ],
      "outlets": [
       "france-24-arabic"
+     ]
+    },
+    {
+     "term": "مسلحون انفصاليون",
+     "term_en": "separatist gunmen",
+     "camps": [
+      "qatar",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "مسلحون يقتحمون",
+     "term_en": "gunmen storm",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الإقليم",
+   "concept_en": "The province",
+   "terms": [
+    {
+     "term": "إقليم بلوشستان المضطرب",
+     "term_en": "the troubled Balochistan province",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "إقليم بلوشستان",
+     "term_en": "Balochistan province",
+     "camps": [
+      "european",
+      "qatar",
+      "uae"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "france-24-arabic",
+      "sky-news-arabia"
      ]
     }
    ]
@@ -396,20 +461,38 @@
  ],
  "blame_map": [
   {
+   "camp": "qatar",
+   "villain_ar": "جبهة تحرير بلوشستان، مع نقل اتهام باكستان لوكلاء الهند",
+   "villain_en": "Balochistan Liberation Front, plus Pakistan's charge against Indian proxies",
+   "victim_ar": "الرهائن والعمال وجهود الاستثمار",
+   "victim_en": "Hostages, workers and investment efforts",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
    "camp": "uae",
-   "villain_ar": "الجماعات الانفصالية المسلحة في بلوشستان",
-   "villain_en": "Armed Baloch separatist groups",
-   "victim_ar": "الرهائن والمدنيون والاستثمارات الأجنبية",
-   "victim_en": "Hostages, civilians and foreign investment",
-   "hero_ar": "قوات الأمن الباكستانية",
-   "hero_en": "Pakistani security forces"
+   "villain_ar": "المسلحون الانفصاليون",
+   "villain_en": "Separatist gunmen",
+   "victim_ar": "الرهائن والاستثمارات الأجنبية",
+   "victim_en": "Hostages and foreign investment",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
   },
   {
    "camp": "european",
-   "villain_ar": "الانفصاليون المسلحون",
-   "villain_en": "Armed separatists",
-   "victim_ar": "العمال والرهائن",
-   "victim_en": "Workers and hostages",
+   "villain_ar": "الانفصاليون",
+   "villain_en": "The separatists",
+   "victim_ar": "الرهائن",
+   "victim_en": "The hostages",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "جيش تحرير بلوشستان ضمنياً",
+   "villain_en": "Balochistan Liberation Army, implicitly",
+   "victim_ar": "الرهائن",
+   "victim_en": "The hostages",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -425,44 +508,77 @@
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 4,
+  "article_index": 2,
   "outlet_id": "france-24-arabic",
   "camp": "european",
   "headline": "ما الذي نعرفه عن الهجوم المسلح على منجم في باكستان؟",
   "headline_en": "What do we know about the armed attack on a mine in Pakistan?",
-  "why_en": "The explainer format \"What do we know about...\" is a signature headline style of European public broadcasters' Arabic services.",
-  "why_ar": "صيغة \"ما الذي نعرفه عن...\" التفسيرية أسلوب عناوين معروف لدى الخدمات العربية لهيئات البث العامة الأوروبية."
+  "why_en": "The explainer format \"What do we know about...\" is a stock headline style typical of European public broadcasters' Arabic services.",
+  "why_ar": "صيغة \"ما الذي نعرفه عن...\" التفسيرية هي قالب عناوين شائع لدى الخدمات العربية لهيئات البث الأوروبية العامة."
+ },
+ "blindspot_check": {
+  "checked": true,
+  "found": [
+   {
+    "camp": "iran-allies",
+    "outlet_id": "al-mayadeen",
+    "title": "باكستان: مقتل 8 بينهم 3 أجانب في هجوم على منجم ذهب ببلوشستان",
+    "url": "https://www.almayadeen.net/news/politics/%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%82%D8%AA%D9%84-8-%D8%A8%D9%8A%D9%86%D9%87%D9%85-3-%D8%A3%D8%AC%D8%A7%D9%86%D8%A8-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%AC%D9%85-%D8%B0%D9%87%D8%A8-%D8%A8%D8%A8%D9%84%D9%88%D8%B4%D8%B3%D8%AA%D8%A7%D9%86"
+   },
+   {
+    "camp": "iran-allies",
+    "outlet_id": "al-mayadeen",
+    "title": "باكستان: هجوم مسلح على مشروع \"ريكو ديق\" للتعدين واحتجاز رهائن بينهم أجانب",
+    "url": "https://www.almayadeen.net/news/politics/%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D9%85%D8%B3%D9%84%D8%AD-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%B1%D9%8A%D9%83%D9%88-%D8%AF%D9%8A%D9%82-%D9%84%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%86-%D9%88%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%B2-%D8%B1%D9%87%D8%A7%D8%A6%D9%86-%D8%A8"
+   }
+  ],
+  "blindspot": {
+   "kind": "ignored",
+   "camps": [
+    "israel"
+   ],
+   "note_en": "Widely covered, but our search of Israeli outlets we track found no report.",
+   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام الإسرائيلية التي نتابعها لم يعثر على أي تقرير عنها."
+  },
+  "missing_camps": [
+   "israel",
+   "independent"
+  ]
  },
  "visuals": {
-  "summary_en": "The UAE-backed outlets showed the hostages themselves (Sky News Arabia, in a frame bearing militant emblems), a Pakistani army gathering around a tank, and a generic mining scene; the European outlets used workers on a site, a correspondent interview over file mine footage, and a drilling rig in the desert, keeping the focus on the mine and the reporting rather than the people held.",
-  "summary_ar": "عرضت المنافذ المدعومة إماراتياً الرهائن أنفسهم (سكاي نيوز عربية، في لقطة تحمل شعارات المسلحين)، وتجمعاً للجيش الباكستاني حول دبابة، ومشهداً عاماً للتعدين؛ أما المنافذ الأوروبية فاستخدمت عمالاً في موقع، ومقابلة مع مراسل فوق لقطات أرشيفية لمنجم، وحفارة في الصحراء، فبقي التركيز على المنجم والتغطية لا على المحتجزين.",
+  "summary_en": "Al Jazeera showed people waiting outside a Quetta trauma hospital, and Sky News Arabia showed the hostages themselves in a video still. France 24 used mine-site and studio images, while Al-Ain used armed paramilitary troops and a generic mining photo.",
+  "summary_ar": "عرضت الجزيرة أشخاصاً ينتظرون أمام مركز للإصابات في كويتا، وعرضت سكاي نيوز عربية الرهائن أنفسهم في لقطة من فيديو. أما فرانس 24 فاستخدمت صوراً لموقع العمل ولقطة من البث، واستخدمت العين الإخبارية صورة لقوات شبه عسكرية مسلحة وصورة عامة لمنجم.",
   "by_camp": [
    {
+    "camp": "qatar",
+    "line_en": "Al Jazeera showed the aftermath at a Quetta hospital, with people waiting outside at night.",
+    "line_ar": "عرضت الجزيرة تبعات الحادث في مستشفى بكويتا، حيث ينتظر أشخاص في الخارج ليلاً."
+   },
+   {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed foreign hostages in a militant video and Pakistani troops around a tank, while Al-Ain used a generic mining scene.",
-    "line_ar": "عرضت سكاي نيوز عربية رهائن أجانب في مقطع للمسلحين وجنوداً باكستانيين حول دبابة، بينما استخدمت العين الإخبارية مشهداً عاماً للتعدين."
+    "line_en": "Sky News Arabia showed the captive workers, including foreigners, and Al-Ain showed armed paramilitary troops and a generic mining scene.",
+    "line_ar": "عرضت سكاي نيوز عربية العمال المحتجزين ومنهم أجانب، وعرضت العين الإخبارية قوات شبه عسكرية مسلحة ومشهداً عاماً لمنجم."
    },
    {
     "camp": "european",
-    "line_en": "France 24 and BBC used workers, file mine footage with a correspondent, and a drilling rig, centring the mining site rather than the violence.",
-    "line_ar": "استخدمت فرانس 24 وبي بي سي صور عمال ولقطات أرشيفية لمنجم مع مراسل وحفارة، مركزتين على موقع التعدين لا على العنف."
+    "line_en": "France 24 showed construction workers at a site and a broadcast frame with file footage of an open-pit mine.",
+    "line_ar": "عرضت فرانس 24 عمال بناء في موقع العمل ولقطة من البث تتضمن صوراً أرشيفية لمنجم مكشوف."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909236/1200/630/1-1909236.JPG",
-    "article_url": "https://www.skynewsarabia.com/world/1909237-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D9%85%D9%87%D8%A7%D8%AC%D9%85%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%AC%D9%85-%D9%88%D9%83%D8%B4%D9%81-%D8%AC%D9%86%D8%B3%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7",
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b14f53f-1796535615.jpg?resize=1920%2C1440",
+    "article_url": "https://www.aljazeera.net/news/2026/12/6/%d8%a8%d8%a7%d9%83%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%d8%a1-%d8%b9%d9%85%d9%84%d9%8a%d8%a9-%d8%aa%d8%ad%d8%b1%d9%8a%d8%b1-%d8%b1%d9%87%d8%a7%d8%a6%d9%86?traffic_source=rss",
     "depicts": [
-     "other",
-     "fighters_weapons"
+     "other"
     ],
-    "description_en": "Still from a video, bearing militant group logos, showing seated men, including foreigners in orange work uniforms, apparently held captive.",
-    "description_ar": "لقطة من مقطع مصور يحمل شعارات جماعة مسلحة، تُظهر رجالاً جالسين بينهم أجانب بزي عمل برتقالي، يبدو أنهم محتجزون.",
-    "emphasis_en": "Puts the foreign hostages and their captivity at the centre, using the captors' own footage.",
-    "emphasis_ar": "يضع الرهائن الأجانب واحتجازهم في الصدارة، عبر لقطات الخاطفين أنفسهم.",
+    "description_en": "People stand at night outside the lit Trauma Centre in Quetta.",
+    "description_ar": "أشخاص يقفون ليلاً أمام مركز الإصابات المضاء في كويتا.",
+    "emphasis_en": "Puts the human aftermath and the waiting at the hospital at the centre.",
+    "emphasis_ar": "يضع التبعات الإنسانية والانتظار أمام المستشفى في الواجهة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -473,46 +589,23 @@
     "article_index": 1,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2025/05/11/1795401/1200/630/1-1795401.jpg",
-    "article_url": "https://www.skynewsarabia.com/world/1909158-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%82%D8%AA%D9%84-5-%D9%88%D8%A5%D9%86%D9%82%D8%A7%D8%B0-950-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%B1%D9%87%D8%A7%D8%A6%D9%86",
-    "depicts": [
-     "security_forces",
-     "military_hardware",
-     "officials"
-    ],
-    "description_en": "Pakistani army officers standing on a tank addressing assembled soldiers.",
-    "description_ar": "ضباط من الجيش الباكستاني يقفون على دبابة ويخاطبون جنوداً مجتمعين.",
-    "emphasis_en": "Shows the Pakistani military as an organised force; appears to be a file photo rather than the rescue operation itself.",
-    "emphasis_ar": "يُظهر الجيش الباكستاني قوةً منظمة، ويبدو صورة أرشيفية لا من عملية التحرير نفسها.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": {
-     "month": "2025-05"
-    },
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 3,
-    "outlet_id": "al-ain-news",
-    "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/05/216-045804-rico-deek-project-pakistan_700x400.jpg",
-    "article_url": "https://al-ain.com/article/rico-deek-project-pakistan",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909236/1200/630/1-1909236.JPG",
+    "article_url": "https://www.skynewsarabia.com/world/1909237-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D9%85%D9%87%D8%A7%D8%AC%D9%85%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%AC%D9%85-%D9%88%D9%83%D8%B4%D9%81-%D8%AC%D9%86%D8%B3%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7",
     "depicts": [
      "other"
     ],
-    "description_en": "Excavators and trucks working at an open mining site.",
-    "description_ar": "حفارات وشاحنات تعمل في موقع تعدين مفتوح.",
-    "emphasis_en": "A generic mining picture that highlights the economic asset, not the attack.",
-    "emphasis_ar": "صورة تعدين عامة تبرز الأصل الاقتصادي لا الهجوم.",
-    "intensity": 0,
+    "description_en": "A video still shows seated hostages, including men in orange work clothes, with militant group logos in the corners.",
+    "description_ar": "لقطة من فيديو تظهر رهائن جالسين، بينهم رجال بملابس عمل برتقالية، مع شعارات جماعة مسلحة في الزوايا.",
+    "emphasis_en": "Puts the captives, especially the foreign workers, in front of the reader through the captors' own footage.",
+    "emphasis_ar": "يضع المحتجزين، ولا سيما العمال الأجانب، أمام القارئ عبر لقطات الخاطفين أنفسهم.",
+    "intensity": 2,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "no"
+    "matches_story": "yes"
    },
    {
-    "article_index": 4,
+    "article_index": 2,
     "outlet_id": "france-24-arabic",
     "camp": "european",
     "url": "https://s.france24.com/media/display/e8b6d46c-f0c7-11f1-98cf-39135063a4e7/w:1024/p:16x9/AR-20261205-171444-171632-CS.jpg",
@@ -520,10 +613,10 @@
     "depicts": [
      "everyday_life"
     ],
-    "description_en": "Workers in hard hats and orange gear assembling steel frames at a construction site.",
-    "description_ar": "عمال بخوذ وملابس برتقالية يركّبون هياكل فولاذية في موقع بناء.",
-    "emphasis_en": "Shows routine work at a site, pointing to the workforce, with no sign of the attack.",
-    "emphasis_ar": "يُظهر عملاً روتينياً في موقع، مشيراً إلى العمال دون أي أثر للهجوم.",
+    "description_en": "Workers in hard hats and high-visibility jackets assemble steel frames at a construction site.",
+    "description_ar": "عمال يرتدون خوذات وسترات عاكسة يجمّعون هياكل فولاذية في موقع بناء.",
+    "emphasis_en": "Shows the project as a workplace rather than the attack itself.",
+    "emphasis_ar": "يُظهر المشروع بوصفه موقع عمل بدلاً من الهجوم نفسه.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -531,7 +624,7 @@
     "matches_story": "unclear"
    },
    {
-    "article_index": 5,
+    "article_index": 3,
     "outlet_id": "france-24-arabic",
     "camp": "european",
     "url": "https://s.france24.com/media/display/95cb84e2-f0ad-11f1-8512-6f4f4903fd92/w:1024/p:16x9/NW311450-O-01-20261205-01.jpg",
@@ -539,10 +632,10 @@
     "depicts": [
      "other"
     ],
-    "description_en": "TV split screen: file footage of a large open-pit mine beside a France 24 correspondent in Islamabad, with casualty and rescue figures on screen.",
-    "description_ar": "شاشة منقسمة: لقطات أرشيفية لمنجم مكشوف كبير بجانب مراسل فرانس 24 في إسلام آباد، مع أرقام الضحايا والمنقذين.",
-    "emphasis_en": "Foregrounds the reported facts and figures through a correspondent rather than images of the event.",
-    "emphasis_ar": "يبرز الوقائع والأرقام عبر المراسل بدلاً من صور الحدث.",
+    "description_en": "A France 24 broadcast frame shows file footage of an open-pit mine beside a correspondent in Islamabad, with casualty figures in the ticker.",
+    "description_ar": "لقطة من بث فرانس 24 تعرض صوراً أرشيفية لمنجم مكشوف إلى جانب مراسل في إسلام آباد، مع أرقام الضحايا في الشريط الإخباري.",
+    "emphasis_en": "Frames the story through the mine site and the reported toll and rescue figures.",
+    "emphasis_ar": "يؤطر الخبر من خلال موقع المنجم وأرقام الضحايا والإنقاذ المعلنة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -551,22 +644,41 @@
    },
    {
     "article_index": 6,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-    "article_url": "https://www.bbc.com/arabic/articles/cr3wglxwvz6zo?at_medium=RSS&at_campaign=rss",
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/05/113-122214-dead-wounded-hostages-freed-pakistan_700x400.jpg",
+    "article_url": "https://al-ain.com/video/dead-wounded-hostages-freed-pakistan",
+    "depicts": [
+     "security_forces"
+    ],
+    "description_en": "Armed paramilitary troops in camouflage patrol a city street with an armoured vehicle; it appears to be a generic file photo.",
+    "description_ar": "عناصر شبه عسكرية مسلحة بزي مموه تسير في شارع مدينة مع مركبة مدرعة، ويبدو أنها صورة أرشيفية عامة.",
+    "emphasis_en": "Puts Pakistani security forces and state force at the centre.",
+    "emphasis_ar": "يضع قوات الأمن الباكستانية وقوة الدولة في الواجهة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "no"
+   },
+   {
+    "article_index": 7,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/05/216-045804-rico-deek-project-pakistan_700x400.jpg",
+    "article_url": "https://al-ain.com/article/rico-deek-project-pakistan",
     "depicts": [
      "other"
     ],
-    "description_en": "A drilling rig and tanker truck at an exploration site in a desert landscape.",
-    "description_ar": "حفارة وشاحنة صهريج في موقع تنقيب وسط مشهد صحراوي.",
-    "emphasis_en": "Shows the mining project in calm surroundings, putting the site and its scale in front of the reader.",
-    "emphasis_ar": "يُظهر مشروع التعدين في محيط هادئ، مبرزاً الموقع وحجمه.",
+    "description_en": "Excavators and trucks work at a generic mining site.",
+    "description_ar": "حفارات وشاحنات تعمل في موقع تعدين عام.",
+    "emphasis_en": "Puts the economic stakes of mining at the centre; this is a stock image, not the event.",
+    "emphasis_ar": "يضع الأبعاد الاقتصادية للتعدين في الواجهة، وهي صورة عامة لا تخص الحدث.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "unclear"
+    "matches_story": "no"
    }
   ]
  }
