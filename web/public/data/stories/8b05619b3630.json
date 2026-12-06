@@ -1,0 +1,393 @@
+{
+ "id": "8b05619b3630",
+ "headline_ar": "بري يرفض تغطية تحركات حزب الله في الشارع ويتمسك بالبقاء في الحكومة",
+ "headline_en": "Berri refuses to cover Hezbollah's street mobilization and keeps his ministers in government",
+ "summary_ar": "رفض رئيس مجلس النواب نبيه بري تغطية تحركات حزب الله في الشارع أو مقاطعة حكومة نواف سلام، بعد انسحاب وزراء الحزب من جلسة إحالة ملف شاحنة المتفجرات. وتربط إرم نيوز الموقف بفشل وفد إيراني في لقاء بري، فيما تنقل الحرة عن مصدر مقرب منه تحذيره من كارثة على الطائفة الشيعية.",
+ "summary_en": "Parliament Speaker Nabih Berri refused to cover Hezbollah's street moves or boycott Nawaf Salam's government, after Hezbollah ministers walked out of a session referring an explosives-truck case. Erem News ties this to an Iranian delegation failing to meet Berri, while Alhurra quotes a source close to him warning of a catastrophe for the Shia community.",
+ "first_seen": "2026-12-04T19:31:02Z",
+ "last_updated": "2026-12-05T20:02:07Z",
+ "article_count": 3,
+ "outlet_count": 2,
+ "coverage": {
+  "uae": 2,
+  "united-states": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "iran-allies",
+  "israel",
+  "european",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "uae",
+   "united-states"
+  ],
+  "note_en": "Covered almost only by Emirati-backed outlets and US-based outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 40,
+ "emotion_by_camp": {
+  "uae": 50,
+  "united-states": 20
+ },
+ "tags": [
+  "Lebanon",
+  "Hezbollah",
+  "Iran",
+  "Lebanese politics"
+ ],
+ "tags_ar": [
+  "لبنان",
+  "حزب الله",
+  "إيران",
+  "السياسة اللبنانية"
+ ],
+ "image": {
+  "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-04T134959Z_141071522_RC211PANFIND_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg?fit=1200%2C800&ssl=1",
+  "outlet_id": "alhurra",
+  "article_url": "https://alhurra.com/59446"
+ },
+ "articles": [
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VVWFJRWplU3A2ZTZycTlFUEhFM2ZDcGlNWTZIdHJkMkUxYVh6T2JRQldMRFZqNFpPVU8xQlE5QjFIRGM4UnNJM0hfWWpIUFpmNXN1SGpLNE90czBD?oc=5",
+   "title": "حصر تواصله إيرانيا مع قاليباف.. كيف أربك بري خطة وفد الحرس الثوري إلى بيروت؟",
+   "title_en": "Limiting his Iranian contact to Qalibaf.. how did Berri disrupt the IRGC delegation's plan for Beirut?",
+   "image": "",
+   "published_at": "2026-12-05T20:02:07Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "أربك بري خطة وفد الحرس الثوري",
+     "text_en": "Berri disrupted the IRGC delegation's plan",
+     "why_ar": "يصور الوفد كجهة أمنية ذات خطة مُحبطة",
+     "why_en": "Casts the delegation as an IRGC operation that was foiled"
+    }
+   ],
+   "framing_ar": "يقدم العنوان بري كمن أفشل خطة إيرانية.",
+   "framing_en": "Frames Berri as thwarting an Iranian plan."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCNzQ2SGhXczE4V2Z0b1ExYldYVXpfOHJPN3d3S0lwbHJZQnVRajZoYlU5TnVQLXdfLVNZM2NZaUNKWXR2c2Jsd1VwUEh3QUR3Y1JwRUhFd2xzT01I?oc=5",
+   "title": "\"مهمة إنقاذ\" إيرانية فاشلة في بيروت.. بري يرفض توفير غطاء لتصعيد حزب الله",
+   "title_en": "A failed Iranian \"rescue mission\" in Beirut.. Berri refuses to provide cover for Hezbollah's escalation",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/arab-world/4s527ih",
+   "photo": "https://cdn.eremnews.com/media/935247cc-4e65-48ba-b603-66a6d2209797_v3",
+   "published_at": "2026-12-05T14:56:58Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "مهمة إنقاذ إيرانية فاشلة",
+     "text_en": "a failed Iranian rescue mission",
+     "why_ar": "يوحي بأن حزب الله في مأزق وأن إيران فشلت",
+     "why_en": "Implies Hezbollah is in trouble and Iran failed"
+    },
+    {
+     "text": "زلزال سياسي حقيقي",
+     "text_en": "a real political earthquake",
+     "why_ar": "تهويل لحجم الحدث",
+     "why_en": "Dramatizes the event's magnitude"
+    },
+    {
+     "text": "إخفاق ذريع",
+     "text_en": "a resounding failure",
+     "why_ar": "لغة تشفٍ بالطرف الإيراني",
+     "why_en": "Gloating language about the Iranian side"
+    }
+   ],
+   "framing_ar": "يصور المقال موقف بري ضربة للنفوذ الإيراني وانهياراً للثنائي الشيعي.",
+   "framing_en": "Frames Berri's stance as a blow to Iranian influence and the end of the Shia duo."
+  },
+  {
+   "outlet_id": "alhurra",
+   "url": "https://alhurra.com/59446",
+   "title": "مصدر لبناني لـ”الحرة”: بري يرفض تغطية تحركات حزب الله في الشارع",
+   "title_en": "Lebanese source to Alhurra: Berri refuses to cover Hezbollah's street moves",
+   "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-04T134959Z_141071522_RC211PANFIND_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg?fit=1200%2C800&ssl=1",
+   "published_at": "2026-12-04T19:31:02Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الجماعة المسلحة المدعومة من إيران",
+     "text_en": "the Iran-backed armed group",
+     "why_ar": "يعرّف الحزب بسلاحه وارتباطه بإيران",
+     "why_en": "Defines Hezbollah by its arms and Iranian ties"
+    },
+    {
+     "text": "الحزب المدرج على قوائم الإرهاب الأميركية",
+     "text_en": "the party on US terrorism lists",
+     "why_ar": "يضيف وسم الإرهاب",
+     "why_en": "Adds a terrorism label"
+    }
+   ],
+   "framing_ar": "ينقل المقال موقف بري عبر مصدر مقرب ويضعه في سياق المواجهة حول سلاح حزب الله.",
+   "framing_en": "Relays Berri's stance via a close source, set within the standoff over Hezbollah's weapons."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "نبيه بري يرفض تغطية تحركات حزب الله في الشارع.",
+   "text_en": "Nabih Berri refuses to cover Hezbollah's street mobilization.",
+   "highlights_ar": [
+    "نبيه بري",
+    "تحركات حزب الله في الشارع"
+   ],
+   "highlights_en": [
+    "Nabih Berri",
+    "Hezbollah's street mobilization"
+   ]
+  },
+  {
+   "text_ar": "بري متمسك بعدم انسحاب وزراء حركة أمل من الحكومة.",
+   "text_en": "Berri insists Amal's ministers will not withdraw from the government.",
+   "highlights_ar": [
+    "انسحاب وزراء حركة أمل",
+    "الحكومة"
+   ],
+   "highlights_en": [
+    "Amal's ministers",
+    "withdraw from the government"
+   ]
+  },
+  {
+   "text_ar": "وزراء حزب الله انسحبوا من جلسة الثلاثاء اعتراضاً على إحالة ملف المتفجرات.",
+   "text_en": "Hezbollah ministers walked out of Tuesday's cabinet session over referral of the explosives case.",
+   "highlights_ar": [
+    "وزراء حزب الله",
+    "جلسة الثلاثاء",
+    "ملف المتفجرات"
+   ],
+   "highlights_en": [
+    "Hezbollah ministers",
+    "Tuesday's cabinet session",
+    "explosives case"
+   ]
+  },
+  {
+   "text_ar": "يواصل أنصار حزب الله تحركات احتجاجية ضد قرارات الحكومة.",
+   "text_en": "Hezbollah supporters are protesting against government decisions.",
+   "highlights_ar": [
+    "أنصار حزب الله",
+    "قرارات الحكومة"
+   ],
+   "highlights_en": [
+    "Hezbollah supporters",
+    "government decisions"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "وفد إيراني غادر بيروت خالي الوفاض بعد رفض بري لقاءه",
+   "claim_en": "An Iranian delegation left Beirut empty-handed after Berri refused to meet it",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "موقف بري زلزال سياسي يضرب النفوذ الإيراني في لبنان",
+   "claim_en": "Berri's stance is a political earthquake hitting Iranian influence in Lebanon",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "بري يرى أن المسار الحالي يقود إلى كارثة على الطائفة الشيعية في ظل دمار القرى الجنوبية",
+   "claim_en": "Berri believes the current path leads to catastrophe for the Shia community amid destruction of southern villages",
+   "asserted_by": [
+    "united-states"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "alhurra"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "حزب الله يعاني انقسامات داخلية حول إدارة الأزمة",
+   "claim_en": "Hezbollah suffers internal divisions over handling the crisis",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف حزب الله",
+   "concept_en": "Describing Hezbollah",
+   "terms": [
+    {
+     "term": "الجماعة المسلحة المدعومة من إيران",
+     "term_en": "the Iran-backed armed group",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    },
+    {
+     "term": "الحزب المدرج على قوائم الإرهاب الأميركية",
+     "term_en": "the party on US terrorism lists",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    },
+    {
+     "term": "حليفها اللبناني",
+     "term_en": "its (Iran's) Lebanese ally",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "تحركات حزب الله في الشارع",
+   "concept_en": "Hezbollah's street actions",
+   "terms": [
+    {
+     "term": "التحركات التصعيدية",
+     "term_en": "escalatory moves",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "احتجاجات أنصار حزب الله",
+     "term_en": "protests by Hezbollah supporters",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "uae",
+   "villain_ar": "إيران والحرس الثوري وحزب الله",
+   "villain_en": "Iran, the IRGC and Hezbollah",
+   "victim_ar": "مؤسسات الدولة اللبنانية",
+   "victim_en": "Lebanese state institutions",
+   "hero_ar": "نبيه بري",
+   "hero_en": "Nabih Berri"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "حزب الله والحسابات الإيرانية",
+   "villain_en": "Hezbollah and Iranian calculations",
+   "victim_ar": "الطائفة الشيعية والحكومة اللبنانية",
+   "victim_en": "The Shia community and the Lebanese government",
+   "hero_ar": "نبيه بري",
+   "hero_en": "Nabih Berri"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "erem-news",
+  "camp": "uae",
+  "headline": "\"مهمة إنقاذ\" إيرانية فاشلة في بيروت.. بري يرفض توفير غطاء لتصعيد حزب الله",
+  "headline_en": "A failed Iranian \"rescue mission\" in Beirut.. Berri refuses to provide cover for Hezbollah's escalation",
+  "why_en": "The headline calls the Iranian visit a failed \"rescue mission\" and describes Hezbollah's actions as \"escalation,\" presenting the story through the lens of Iranian setbacks.",
+  "why_ar": "يصف العنوان الزيارة الإيرانية بأنها \"مهمة إنقاذ\" فاشلة ويسمي تحركات حزب الله \"تصعيدا\"، فيقدم الخبر من زاوية إخفاق إيران."
+ },
+ "visuals": {
+  "summary_en": "Both outlets used what appears to be the same news-agency photo: riot police facing protesters through tear gas on a Beirut street. Neither shows Berri or the government; both put street confrontation at the centre of a political story.",
+  "summary_ar": "استخدم الموقعان على ما يبدو الصورة نفسها من وكالة أنباء: عناصر مكافحة الشغب في مواجهة محتجين وسط الغاز المسيل للدموع في أحد شوارع بيروت. لم تُظهر أيٌّ منهما بري أو الحكومة، بل وضعت كلتاهما المواجهة في الشارع في صدارة قصة سياسية.",
+  "by_camp": [
+   {
+    "camp": "uae",
+    "line_en": "Erem News showed riot police and protesters clashing in tear gas, foregrounding street unrest.",
+    "line_ar": "عرض موقع إرم نيوز اشتباك عناصر مكافحة الشغب مع محتجين وسط الغاز المسيل للدموع، مبرزاً الاضطراب في الشارع."
+   },
+   {
+    "camp": "united-states",
+    "line_en": "Alhurra used the same riot-police clash image, centring the street confrontation tied to Hezbollah's mobilization.",
+    "line_ar": "استخدمت قناة الحرة صورة الاشتباك نفسها مع عناصر مكافحة الشغب، واضعةً المواجهة في الشارع المرتبطة بتحركات حزب الله في الصدارة."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 1,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/935247cc-4e65-48ba-b603-66a6d2209797_v3",
+    "article_url": "https://www.eremnews.com/news/arab-world/4s527ih",
+    "depicts": [
+     "security_forces",
+     "crowds_protest"
+    ],
+    "description_en": "Helmeted riot police face masked protesters behind a wooden barricade on a debris-strewn street filled with tear gas.",
+    "description_ar": "عناصر مكافحة شغب بخوذ يواجهون محتجين ملثمين خلف حاجز خشبي في شارع مليء بالحطام والغاز المسيل للدموع.",
+    "emphasis_en": "Puts street disorder and confrontation with security forces in front of the reader.",
+    "emphasis_ar": "تضع الفوضى في الشارع والمواجهة مع قوى الأمن أمام القارئ.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "alhurra",
+    "camp": "united-states",
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-04T134959Z_141071522_RC211PANFIND_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg?fit=1200%2C800&ssl=1",
+    "article_url": "https://alhurra.com/59446",
+    "depicts": [
+     "security_forces",
+     "crowds_protest"
+    ],
+    "description_en": "The same scene: riot police advance toward protesters at a barricade amid tear gas on a wet Beirut street.",
+    "description_ar": "المشهد نفسه: عناصر مكافحة الشغب يتقدمون نحو محتجين عند حاجز وسط الغاز المسيل للدموع في شارع مبلل في بيروت.",
+    "emphasis_en": "Frames the political dispute through clashes between security forces and street protesters.",
+    "emphasis_ar": "تقدم الخلاف السياسي من خلال الاشتباكات بين قوى الأمن والمحتجين في الشارع.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

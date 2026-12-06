@@ -1,0 +1,536 @@
+{
+ "id": "9f2fda50a931",
+ "headline_ar": "الزيدي يزور العوجة مسقط رأس صدام حسين ويطلق عودة النازحين",
+ "headline_en": "Iraqi PM al-Zaidi visits al-Awja, Saddam Hussein's birthplace, and launches return of the displaced",
+ "summary_ar": "زار رئيس الحكومة العراقية علي فالح الزيدي ناحية العوجة في محافظة صلاح الدين، مسقط رأس صدام حسين، وأعلن برنامجاً لإعادة سكانها النازحين منذ نحو 12 عاماً. وأعلن تمويلاً لإعادة تأهيل البنى التحتية وتخصيص 150 درجة وظيفية في وزارة الداخلية لأبناء الناحية. وتختلف التغطيات في أعداد العائلات وقيمة التمويل وفي تفسير أسباب تأخر العودة.",
+ "summary_en": "Iraqi PM Ali Faleh al-Zaidi visited al-Awja in Salahuddin province, Saddam Hussein's birthplace, and announced a programme to return residents displaced for about 12 years. He announced funding for infrastructure and 150 Interior Ministry jobs for locals. Coverage differs on family numbers, funding amounts and why return was delayed.",
+ "first_seen": "2026-12-05T07:25:00Z",
+ "last_updated": "2026-12-06T00:06:19Z",
+ "article_count": 7,
+ "outlet_count": 6,
+ "coverage": {
+  "saudi-arabia": 3,
+  "uae": 1,
+  "iran-allies": 1,
+  "qatar": 1,
+  "european": 1
+ },
+ "missing_camps": [
+  "israel",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "israel",
+   "united-states"
+  ],
+  "note_en": "Widely covered, but not by Israeli outlets and US-based outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 20,
+ "emotion_by_camp": {
+  "saudi-arabia": 20,
+  "uae": 15,
+  "iran-allies": 15,
+  "qatar": 25,
+  "european": 25
+ },
+ "tags": [
+  "Iraq",
+  "Displacement",
+  "Salahuddin",
+  "Armed factions"
+ ],
+ "tags_ar": [
+  "العراق",
+  "النزوح",
+  "صلاح الدين",
+  "الفصائل المسلحة"
+ ],
+ "image": {
+  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1903470.jpeg.webp?VersionId=pbbpVr7jeszEkkB2JJZ341yr2TSM3Ad_",
+  "outlet_id": "asharq-al-awsat",
+  "article_url": "https://aawsat.com/node/5349542"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5349542",
+   "title": "الزيدي من قرية صدام: ظُلمتم مرتين",
+   "title_en": "Al-Zaidi from Saddam's village: You were wronged twice",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1903470.jpeg.webp?VersionId=pbbpVr7jeszEkkB2JJZ341yr2TSM3Ad_",
+   "published_at": "2026-12-06T00:06:19Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "قرية صدام",
+     "text_en": "Saddam's village",
+     "why_ar": "تربط المكان بشخص صدام بدلاً من اسمه",
+     "why_en": "Ties the place to Saddam personally instead of its name"
+    },
+    {
+     "text": "ظُلمتم مرتين",
+     "text_en": "You were wronged twice",
+     "why_ar": "اقتباس عاطفي يبرز مظلومية النازحين",
+     "why_en": "Emotive quote stressing the grievance of the displaced"
+    }
+   ],
+   "framing_ar": "تقدم الزيارة كخطوة مفاجئة للمصالحة واعتراف بظلم الدولة للنازحين.",
+   "framing_en": "Frames the visit as a surprise reconciliation step admitting state wrongs against the displaced."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sal9UM3pXR1RtY0MzUjItVVlhUjc0NnlvZjllWkR0ejlkVlJacElYTk5saU4xTXJCcWlad252SGg3SEZvX1RJNXZXaDVRUQ?oc=5",
+   "title": "أول زيارة منذ 2003.. ماذا فعل الزيدي في مسقط رأس صدام حسين؟",
+   "title_en": "First visit since 2003.. What did al-Zaidi do in Saddam Hussein's birthplace?",
+   "image": "",
+   "published_at": "2026-12-05T20:50:21Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تبرز الطابع التاريخي للزيارة كأول زيارة منذ 2003.",
+   "framing_en": "Highlights the visit's historic nature as the first since 2003."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxNN0lTVExUU3FJaUNFU1JrNE5xV1gxa0VsLVJOV1V3RDJHV3RTT2kyX3d2bWIzclRySXR6alFIeDFJdy1OYlZKS1F3dENrMnRERWNEY1kyTkxRdWFMVmh5YTVOd0lQMWsxT2NOb1RXR3Z6REY3UmJVN1RHZERjWGFhMVFGdkdYOTVEaFZMNmlVcVBlNzRsakdURE95MjItdjRxR0RJaXBnWHAwWEpqZExOMzJQTVdNNWNyQUFNTFo5cTFWd2h2c1VHWDhvaW45YkV1TlAyc0xLdWJVNTNjRzRDU0FQeDhyaEttZ09ON0dOXzR2RGs3d0xDTHl6aUZZZlZwZG5TQmxpRnNtRXRVX0EwWHg4TkFKSWF4bTVLTTBPQ0Y3UGdWczlXTjZKYXV6Tmt4OVBWdkZSNHdiSFIydlVfOG9kVjlXS0Rqc1hxeW5wVXlVd3l2U2RBOFdBUVhzZE5FeEwwVl95ZWlGVEpIeEF2NGw5Wlh0Mk9aUVY1RzdMNVRYMnRiMnNaSWxoQ0RrYWtYMFVtOGlZSHc5bjVWUWdVUWhuYVYzUEowMnhfMy1nU2l4TmlmQWR6YmtWMmY0cUJZeUY5cDhURl9qNkZiMzd3eGNB?oc=5",
+   "title": "بعد أكثر من عقد على النزوح.. نحو 500 عائلة تستعد للعودة إلى العوجة",
+   "title_en": "After more than a decade of displacement.. about 500 families prepare to return to al-Awja",
+   "image": "",
+   "published_at": "2026-12-05T17:17:09Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تركز على العائلات العائدة دون ذكر صدام أو الزيدي.",
+   "framing_en": "Focuses on returning families without mentioning Saddam or al-Zaidi."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/politics/2026/12/5/%d8%b9%d9%88%d8%af%d8%a9-%d9%86%d8%a7%d8%b2%d8%ad%d9%8a-%d8%a7%d9%84%d8%b9%d9%88%d8%ac%d8%a9-%d9%87%d9%84-%d8%ad%d8%b3%d9%85%d9%87%d8%a7-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d8%b1?traffic_source=rss",
+   "title": "عودة نازحي العوجة.. هل حسمها القرار السياسي أو تغيُّر موازين القوى؟",
+   "title_en": "Return of al-Awja's displaced.. settled by political decision or a shift in the balance of power?",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796498350.jpg?resize=1920%2C1080&quality=80",
+   "published_at": "2026-12-05T16:39:08Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "في أقرب نقطة سمح لنا فيها بالتصوير",
+     "text_en": "At the closest point we were allowed to film",
+     "why_ar": "يوحي بقيود مستمرة على الوصول",
+     "why_en": "Implies ongoing access restrictions"
+    },
+    {
+     "text": "فصيلا مسلحا يسيطر على المنطقة",
+     "text_en": "An armed faction controls the area",
+     "why_ar": "يشكك في سيطرة الدولة على المنطقة",
+     "why_en": "Casts doubt on state control of the area"
+    },
+    {
+     "text": "شخصية القرار السياسي الجريء",
+     "text_en": "The character of the bold political decision",
+     "why_ar": "وصف مادح لقرار رئيس الوزراء",
+     "why_en": "Praising description of the PM's decision"
+    }
+   ],
+   "framing_ar": "تطرح العودة كسؤال عن موازين القوى والسلاح وضمانات البقاء.",
+   "framing_en": "Frames the return as a question of armed power balance and guarantees for residents."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQVXAydmFjRGdSQzFUVUN1MGotZHg1TmFkdWd3Z0FRTWZqSE5Da21JZ3ZCcDF3TUJFcGNKdnMteHhJd1JKUGJhVU9zamFYYVhHWFg4MkhnU0RVNENjU01IQ1FQSTAyeW1vY3ZKaVkwQ0ZWS2hTY1BKbkJ4UnN3QkpaSU1hd210UkQ4ajR5T3d6OUFQM3BhNXZtb3ZjU0lNaWNYQU01c2xDN3BuYkVkUDBiZDl5V09IdmVFV3B2VHV3X0l0eDA0RjhkOEVhUncycjdxYW9FQU1CaGhXM0VFelVzM3J0eFlfX0VMTG5OcDA5aUt2UVB0OWM5THB0czlLN242N0Njc2JlV3FyWWNpMlNUMVk3Sm13UVR3THl2eUlGZURqMlpRMWxxYzRyc2R5cGlqYk8za3BNSGFTYk4yM3FlSUs1bGtZV2FDMl9SNzVYQjA3cUFRbHd1QTI2RFBIQl9FeFk3anBBZ24zamx5SjlTUHgyNER5bkl5cmhXQ2R2UzhIdy10cXVPbkQ1UlRuNERuODVZMEFXODROLWxH0gGiA0FVX3lxTE9GaWRRbUNySlVmMFROSWdGaEFlaW55UEpUcm82M0xQNW5jUzlnWWpfZEtrcktBMFU4SlBubWp0aVZJTkk2Q0JaSXhsY0NteUdabmh6TTRINjlDZEtlVlFteG1DT3dJSTZVV1FUTXhjdGFYZ0hZRlVwclNGWngzVUhIV1Fua1NjR2JtMTVySVpoc1ZZcHpjQ2RBWTgzcFRPQXVrbE5lRmVIakZnZ2xyUFhzUFprRVdYMG14dHZzQ045ZzFuemdua3p5aWh1YzR5QzJhU2JHdXNIQldoUFRCckJvUmpLT1FIeVpfU3U5VnpHckFHQllKQk1hZUwteHU5cTkxQmpldWJRNjF1eTRJT28xeDliTnVTOWJBS3FzMGU5X0lNanA5MG5SX1RhVHpPUTZYb3ZRYjBhV25pT2tvc09kR0ZTdXJ4aFBZRFhpcFV0Yi1PTEdJbHRSaDNuMTloWS1lLWVXNmZQNDVWZFdNVXQ0eThSOUF2WldfM1daVGZoOVZZay1ZdFJjdE5Wb2szSk5JdmFsaFU5d2xRNHBibkpfX3c?oc=5",
+   "title": "الزيدي من العوجة: إعادة النازحين ضرورة وواجب",
+   "title_en": "Al-Zaidi from al-Awja: Returning the displaced is a necessity and a duty",
+   "image": "",
+   "published_at": "2026-12-05T12:38:00Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ضرورة وواجب",
+     "text_en": "a necessity and a duty",
+     "why_ar": "اقتباس يضفي طابعاً أخلاقياً على القرار",
+     "why_en": "Quote giving the decision a moral cast"
+    }
+   ],
+   "framing_ar": "تقدم العودة بصوت الزيدي كواجب وطني.",
+   "framing_en": "Presents the return in al-Zaidi's voice as a national duty."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQaXNDUG5UTEw5b1h1dGJUa21zNlJpY0VJeEdvVzNOd3pmUWNEZXBIU3Z5YVBOdlRLVDNpNFFuSWZZNHdoQnptcDQ2Ny0zTlhrNVdNdkNFRng0QXJlaDl2aklMRi1HUUNrY1ppZ1RjR19jTE8zNXJTX1dNOS1hRU9MekJGMmw4OF9LTmtvRjEyV0ZvNERUUk45Qkp1blVaSkhzMWtvQjJkYVFiNnVtUHQ1MWlMUzFUMV9oazc0ZVFOUUcydHNFU1d2anU1cV9QcWtacHpaendzVjRneXJrOFdZM1h1dW43ZEtJaVNXN0hfMXJfSFFsbW1kakV3THNOQ1RURDdHWnpBME5CbXEyM25mSkF0U3haQVh4RWR4ZnZRU09KNmdvVmdaVVg1MjlDWEMxN2NwMFpaMmJrNUt5a1VKWko3X2gwQUo4a1RGZnVLaTdrS3RFcmYzRmc1MktCbzVOakFEd09CRVdibGdQNndLYkJiOUdIRUswMElvU0pReUU1Z2RYczdkMzJweGdfRUFTZm5FWHNJOXEtMjBlUU1fNkswYzlfcFBt0gGuA0FVX3lxTE1BaHhhQW42c01lNTlNRkUxOVBJRGE1OEFhMmJQV0ltUndCZXlJMldTbFlhZVV2ZF92d2tEalVZaWdvSjFNZHJ2VFFzOVpBLWJib2Q5S1F5QWxEMXNWblJLV1lVVXR1Zjc4REVSa1JkeE5JTEVHNWR5UzRkM0pBeVBUcjFhYmxrS1ZKNEZ0VE1neVR3ZF9iQkN2dGZOS0FmZjNmZktuZEF4aUNYYUpDSHAxMWJtUklsYXR5X1FvVFU2UXJxUGZ2dDR0UGZJOUNDYklPQ0o5eXMxZ3pfVWlOcm1JM1hublRpYW1qUGVNMUtTVzdzX0VCLU9ZdldVZDlOc19zYms4V0FncTRWb0lHd1hPVHE4RWFtRUVNVDBLa1BsUXBsV2ltdzl0dUlJcGE2M0xteUNEOEFGVmhiQUk2c19Zc2g3ejJMbnpmUDZNVWRnVG9oS1E0MTBkZHo0SERVRVFWdUpJTVlGRWc3MmpDVF94alFWT1U0eDU3a2RnejQzWV9kRlcxQVRodGh6a1I4SWw1cU1GRFVsLVlRTmdKOFFNQnBRRkZuNEVwODBQeFE?oc=5",
+   "title": "مسقط رأس صدام حسين.. أهل \"العوجة\" يزورونها بعد 12 سنة",
+   "title_en": "Saddam Hussein's birthplace.. al-Awja's people visit it after 12 years",
+   "image": "",
+   "published_at": "2026-12-05T07:25:00Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تركز على عودة الأهالي بعد غياب طويل.",
+   "framing_en": "Focuses on residents returning after a long absence."
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/رسالة-إلى-السنة-الزيدي-يزور-العوجة-مسقط-رأس-صدام-حسين/a-80148625?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "رسالة إلى السنة: الزيدي يزور العوجة مسقط رأس صدام حسين",
+   "title_en": "A message to the Sunnis: al-Zaidi visits al-Awja, Saddam Hussein's birthplace",
+   "image": "https://static.dw.com/image/80148901_6.jpg",
+   "published_at": "2026-12-05T10:48:00Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "رسالة إلى السنة",
+     "text_en": "A message to the Sunnis",
+     "why_ar": "تؤطر الزيارة طائفياً",
+     "why_en": "Frames the visit in sectarian terms"
+    },
+    {
+     "text": "تحرير محافظة صلاح الدين",
+     "text_en": "the liberation of Salahuddin province",
+     "why_ar": "مصطلح إيجابي للعمليات العسكرية",
+     "why_en": "Positive term for the military operations"
+    },
+    {
+     "text": "السلاح المنفلت",
+     "text_en": "uncontrolled weapons",
+     "why_ar": "اقتباس يدين الفصائل المسلحة",
+     "why_en": "Quote condemning armed factions"
+    }
+   ],
+   "framing_ar": "تضع الزيارة ضمن مساعي الزيدي للتوازن الطائفي وحصر السلاح، مع تذكير بمجزرة سبايكر.",
+   "framing_en": "Places the visit in al-Zaidi's sectarian outreach and arms-control drive, recalling the Speicher massacre."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "زار رئيس الحكومة علي الزيدي ناحية العوجة في محافظة صلاح الدين، مسقط رأس صدام حسين.",
+   "text_en": "PM Ali al-Zaidi visited al-Awja in Salahuddin province, Saddam Hussein's birthplace.",
+   "highlights_ar": [
+    "رئيس الحكومة علي الزيدي",
+    "العوجة"
+   ],
+   "highlights_en": [
+    "PM Ali al-Zaidi",
+    "al-Awja"
+   ]
+  },
+  {
+   "text_ar": "أعلن الزيدي إطلاق عودة النازحين إلى العوجة بعد أكثر من عقد على نزوحهم.",
+   "text_en": "Al-Zaidi launched the return of displaced residents to al-Awja after more than a decade of displacement.",
+   "highlights_ar": [
+    "عودة النازحين",
+    "أكثر من عقد"
+   ],
+   "highlights_en": [
+    "return of displaced residents",
+    "more than a decade"
+   ]
+  },
+  {
+   "text_ar": "وجّه الزيدي بتخصيص 150 درجة وظيفية لأبناء العوجة في وزارة الداخلية ضمن موازنة 2027.",
+   "text_en": "Al-Zaidi ordered 150 jobs for al-Awja residents in the Interior Ministry in the 2027 budget.",
+   "highlights_ar": [
+    "150 درجة وظيفية",
+    "وزارة الداخلية"
+   ],
+   "highlights_en": [
+    "150 jobs",
+    "Interior Ministry"
+   ]
+  },
+  {
+   "text_ar": "أعلنت الحكومة تمويلاً لإعادة تأهيل البنى التحتية تمهيداً للعودة.",
+   "text_en": "The government announced funding to rehabilitate infrastructure ahead of the return.",
+   "highlights_ar": [
+    "تمويلاً",
+    "البنى التحتية"
+   ],
+   "highlights_en": [
+    "funding",
+    "infrastructure"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "عدد العائلات المشمولة بالعودة نحو 500 عائلة (530 عائلة، أبدت 350 منها رغبتها في العودة)",
+   "claim_en": "About 500 families are covered by the return (530 families, 350 of which want to return)",
+   "asserted_by": [
+    "iran-allies",
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "al-mayadeen",
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic"
+   ]
+  },
+  {
+   "claim_ar": "قيمة التمويل المخصص نحو 19 مليون دولار",
+   "claim_en": "The allocated funding is about $19 million",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic"
+   ]
+  },
+  {
+   "claim_ar": "فصيل مسلح يسيطر على العوجة، وكان السلاح هو ما يمنع العودة",
+   "claim_en": "An armed faction controls al-Awja, and weapons were what blocked the return",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "تسمية المكان",
+   "concept_en": "Naming the place",
+   "terms": [
+    {
+     "term": "قرية صدام",
+     "term_en": "Saddam's village",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "مسقط رأس صدام حسين",
+     "term_en": "Saddam Hussein's birthplace",
+     "camps": [
+      "european",
+      "qatar",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "al-arabiya",
+      "al-jazeera-arabic",
+      "dw-arabic"
+     ]
+    },
+    {
+     "term": "ناحية العوجة",
+     "term_en": "al-Awja subdistrict",
+     "camps": [
+      "european",
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "dw-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف صدام حسين",
+   "concept_en": "Describing Saddam Hussein",
+   "terms": [
+    {
+     "term": "الرئيس الراحل",
+     "term_en": "the late president",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "dw-arabic"
+     ]
+    },
+    {
+     "term": "الرئيس العراقي السابق",
+     "term_en": "the former Iraqi president",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "تنظيم داعش، ومحاسبة الدولة للنازحين بجريرة المتطرفين",
+   "villain_en": "ISIS, and the state punishing the displaced for extremists' crimes",
+   "victim_ar": "نازحو العوجة",
+   "victim_en": "Al-Awja's displaced",
+   "hero_ar": "رئيس الحكومة الزيدي",
+   "hero_en": "PM al-Zaidi"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "العائلات النازحة",
+   "victim_en": "Displaced families",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "فصيل مسلح يسيطر على المنطقة وأطراف سياسية استخدمت الملف للمساومة",
+   "villain_en": "An armed faction controlling the area and political parties using the file for bargaining",
+   "victim_ar": "سكان العوجة الممنوعون من العودة",
+   "victim_en": "Al-Awja residents barred from returning",
+   "hero_ar": "موضع خلاف: جرأة الزيدي أم تغير موازين القوى",
+   "hero_en": "Contested: al-Zaidi's boldness or shifting balance of power"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "تنظيم داعش والسلاح المنفلت",
+   "villain_en": "ISIS and uncontrolled weapons",
+   "victim_ar": "النازحون وضحايا مجزرة سبايكر",
+   "victim_en": "The displaced and Speicher massacre victims",
+   "hero_ar": "حكومة الزيدي",
+   "hero_en": "Al-Zaidi's government"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Armed factions and waning Iranian influence are cited as factors in blocking or enabling the return).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (تُذكر فصائل مسلحة ونفوذ إيراني متراجع كعوامل في تعطيل العودة أو تحريكها)."
+  }
+ ],
+ "quiz": {
+  "article_index": 3,
+  "outlet_id": "al-jazeera-arabic",
+  "camp": "qatar",
+  "headline": "عودة نازحي العوجة.. هل حسمها القرار السياسي أو تغيُّر موازين القوى؟",
+  "headline_en": "Return of al-Awja's displaced.. settled by political decision or a shift in the balance of power?",
+  "why_en": "The headline treats the return as an open question of political decision versus shifting balance of power, an analytical framing that points to underlying power struggles over the area rather than reporting the visit itself.",
+  "why_ar": "يطرح العنوان العودة كسؤال مفتوح بين القرار السياسي وتغيّر موازين القوى، وهو تأطير تحليلي يشير إلى صراع النفوذ على المنطقة بدلاً من الاكتفاء بنقل خبر الزيارة."
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat and Al Jazeera both show the PM's delegation walking through a damaged, abandoned brick building in al-Awja, while DW Arabic uses a formal podium portrait of the PM in an official setting rather than an on-site image.",
+  "summary_ar": "تعرض الشرق الأوسط والجزيرة وفد رئيس الوزراء يتجول في مبنى طوبي متضرر ومهجور في العوجة، بينما تستخدم دي دبليو عربية صورة رسمية لرئيس الوزراء خلف منصة في مقر رسمي بدلاً من صورة من موقع الزيارة.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat shows the delegation inspecting a scorched, crumbling building, foregrounding neglect and damage at the site.",
+    "line_ar": "تعرض الشرق الأوسط الوفد وهو يتفقد مبنى متفحماً ومتهالكاً، مبرزةً الإهمال والدمار في الموقع."
+   },
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera shows the PM striding out with bodyguards, putting the visit and its security presence in front.",
+    "line_ar": "تعرض الجزيرة رئيس الوزراء يسير مع حراسه، مقدّمةً الزيارة والحضور الأمني."
+   },
+   {
+    "camp": "european",
+    "line_en": "DW Arabic uses a handout portrait of the PM at an official podium, presenting him as head of state rather than at the site.",
+    "line_ar": "تستخدم دي دبليو عربية صورة رسمية لرئيس الوزراء خلف منصة، مقدّمةً إياه كرجل دولة لا في موقع الزيارة."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1903470.jpeg.webp?VersionId=pbbpVr7jeszEkkB2JJZ341yr2TSM3Ad_",
+    "article_url": "https://aawsat.com/node/5349542",
+    "depicts": [
+     "officials",
+     "destruction"
+    ],
+    "description_en": "The PM and suited officials walk through a scorched, damaged brick arcade with rubble on the floor.",
+    "description_ar": "رئيس الوزراء ومسؤولون ببدلات رسمية يسيرون في رواق طوبي متفحم ومتضرر وعلى أرضه أنقاض.",
+    "emphasis_en": "Puts the decay of the abandoned village and the officials' inspection at the centre.",
+    "emphasis_ar": "يضع خراب القرية المهجورة وتفقد المسؤولين في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796498350.jpg?resize=1920%2C1080&quality=80",
+    "article_url": "https://www.aljazeera.net/politics/2026/12/5/%d8%b9%d9%88%d8%af%d8%a9-%d9%86%d8%a7%d8%b2%d8%ad%d9%8a-%d8%a7%d9%84%d8%b9%d9%88%d8%ac%d8%a9-%d9%87%d9%84-%d8%ad%d8%b3%d9%85%d9%87%d8%a7-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d8%b1?traffic_source=rss",
+    "depicts": [
+     "officials",
+     "security_forces"
+    ],
+    "description_en": "The PM walks out of a brick building surrounded by suited bodyguards, one in sunglasses leading.",
+    "description_ar": "رئيس الوزراء يخرج من مبنى طوبي محاطاً بحراس ببدلات، يتقدمهم أحدهم بنظارة شمسية.",
+    "emphasis_en": "Highlights the PM's on-site presence and the heavy security around the visit.",
+    "emphasis_ar": "يبرز حضور رئيس الوزراء في الموقع والحماية الأمنية المشددة حول الزيارة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "dw-arabic",
+    "camp": "european",
+    "url": "https://static.dw.com/image/80148901_6.jpg",
+    "article_url": "https://www.dw.com/ar/رسالة-إلى-السنة-الزيدي-يزور-العوجة-مسقط-رأس-صدام-حسين/a-80148625?maca=ara-rss-ar-all-1125-xml-mrss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Handout portrait of the PM standing at a podium bearing the Iraqi state emblem in a marble hall.",
+    "description_ar": "صورة رسمية لرئيس الوزراء واقفاً خلف منصة تحمل شعار الدولة العراقية في قاعة رخامية.",
+    "emphasis_en": "Presents the PM as a formal state figure, without showing al-Awja itself.",
+    "emphasis_ar": "يقدّم رئيس الوزراء بصفته الرسمية دون إظهار العوجة نفسها.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

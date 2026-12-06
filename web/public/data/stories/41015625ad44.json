@@ -1,19 +1,19 @@
 {
  "id": "41015625ad44",
- "headline_ar": "سقوط مقاتلة إف-16 أميركية قرب مضيق هرمز وإنقاذ طيارها وسط روايات متضاربة عن السبب",
- "headline_en": "US F-16 crashes near the Strait of Hormuz, pilot rescued amid conflicting accounts of the cause",
- "summary_ar": "سقطت مقاتلة أميركية من طراز إف-16 قرب مضيق هرمز يوم الجمعة، وأنقذت القوات الأميركية طيارها قرب ساحل عُمان بمشاركة زورق مسيّر. وقالت سنتكوم إن السبب قيد التحقيق، فيما أعلن مقر خاتم الأنبياء الإيراني أنها أُصيبت بصاروخ من مقاتلة أميركية أخرى، ونقلت تقارير عن مسؤول أميركي ترجيح إسقاطها بصاروخ أرض-جو.",
- "summary_en": "A US F-16 fell near the Strait of Hormuz on Friday, and US forces rescued its pilot near the coast of Oman with help from an uncrewed boat. CENTCOM said the cause is under investigation. Iran's Khatam al-Anbiya HQ said another US F-16 hit it, while one report cites a US official who believes it was downed by a surface-to-air missile.",
+ "headline_ar": "سقوط مقاتلة أميركية إف-16 قرب مضيق هرمز وإنقاذ طيارها وتضارب الروايات حول السبب",
+ "headline_en": "US F-16 crashes near Strait of Hormuz, pilot rescued amid conflicting accounts of cause",
+ "summary_ar": "سقطت مقاتلة أميركية من طراز إف-16 قرب مضيق هرمز يوم الجمعة، وأُنقذ طيارها قرب ساحل عُمان، فيما قالت سنتكوم إن سبب الحادث قيد التحقيق. وقال مقر خاتم الأنبياء الإيراني إن الطائرة أُصيبت بصاروخ من مقاتلة أميركية أخرى، بينما نقلت وسائل إعلام عن مسؤولين أميركيين ترجيح إسقاطها بصاروخ أرض-جو إيراني.",
+ "summary_en": "A US F-16 went down near the Strait of Hormuz on Friday and its pilot was rescued near the coast of Oman; CENTCOM said the cause is under investigation. Iran's Khatam al-Anbiya HQ said the jet was hit by a missile from another US F-16, while US officials quoted in the media believe it was downed by an Iranian surface-to-air missile.",
  "first_seen": "2026-12-05T02:15:22Z",
- "last_updated": "2026-12-05T15:38:09Z",
+ "last_updated": "2026-12-05T22:32:49Z",
  "article_count": 14,
  "outlet_count": 9,
  "coverage": {
+  "united-states": 3,
   "european": 3,
   "iran-allies": 4,
-  "israel": 1,
-  "united-states": 3,
-  "uae": 3
+  "israel": 2,
+  "uae": 2
  },
  "missing_camps": [
   "saudi-arabia",
@@ -31,11 +31,11 @@
  },
  "emotion_avg": 24,
  "emotion_by_camp": {
-  "european": 13,
-  "iran-allies": 38,
-  "israel": 20,
-  "united-states": 18,
-  "uae": 23
+  "united-states": 17,
+  "european": 17,
+  "iran-allies": 35,
+  "israel": 15,
+  "uae": 32
  },
  "tags": [
   "Iran",
@@ -50,66 +50,112 @@
   "شؤون عسكرية"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909156/1200/630/1-1909156.png",
-  "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/world/1909157-%D9%82%D8%A7%D8%B1%D8%A8-%D9%85%D8%B3%D9%8A%D8%B1-%D9%8A%D9%86%D9%82%D8%B0-%D8%B7%D9%8A%D8%A7%D8%B1%D8%A7-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8"
+  "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-06-07T051942Z_1069391327_RC2COLAJP360_RTRMADP_3_IRAN-CRISIS-USA-CEASEFIRE.jpg?fit=1000%2C714&ssl=1",
+  "outlet_id": "alhurra",
+  "article_url": "https://alhurra.com/59515"
  },
  "articles": [
   {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTS15cjhERng4YVBzdWNFV3FpOVk3b1R5WXdKaEFxZ3p3WnNyOXhFM1RIb0x5bVhDMVVXZkNMbUw4M0pRWEZIVFVGMks5aG56ZjFYRVd3cGQ3VG96aXcxOG5LcXBHaFFzdS1lampPZFJReUFrT3NBLUlpRUIxQTU1UjFLaEtpN2VoMGNiSW5sdjNwSW9QdHFRRGRhSUhvdzBDc1FqYVJLY1dDNV9DV2hxNQ?oc=5",
+   "title": "مصادر لـCNN: تحقيق أمريكي في احتمال إسقاط مقاتلة قرب مضيق هرمز بـ\"نيران صديقة\"",
+   "title_en": "Sources to CNN: US investigating possible downing of fighter near Strait of Hormuz by 'friendly fire'",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/06/us-investigating-downed-fighter-jet-near-strait-of-hormuz",
+   "published_at": "2026-12-05T22:32:49Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدم احتمال النيران الصديقة كموضوع تحقيق أميركي.",
+   "framing_en": "Frames friendly fire as a possibility under US investigation.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUUpJZkRsOVU1bnZoZG51bkdQa0FEdEUwRjNiTENVdkd3U2dGaXZJNnpPSzBXdWVTMEx0WkMyYlktXy1VLWg3dlNDQzdYc2tON3B0YjBTb0djem5LSmFxZEdScEJJR21nblRkVWsza0w5dXc1amR1T2s0RWdhSThTWDlxNmRNNWYxcTBHY2J2UWNSMV9CSHpWdklvQ3VDRTNmenBWYW0wb1l4bmdWeWxoSDVkbmM2MllaOHdxMVlwVjNrWnBYM29rZ1VsQWE?oc=5",
+   "title": "مصدران يكشفان لـCNN تفاصيل عملية إنقاذ طيار أمريكي بعد تحطم مقاتلته قرب مضيق هرمز",
+   "title_en": "Two sources reveal to CNN details of rescue of US pilot after his fighter crashed near Strait of Hormuz",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/05/pilot-rescued-after-us-fighter-jet-went-down-near-strait-of-hormuz-sources-say",
+   "published_at": "2026-12-05T21:06:25Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على تفاصيل عملية إنقاذ الطيار.",
+   "framing_en": "Focuses on the details of the pilot's rescue.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
    "outlet_id": "bbc-news-arabic",
    "url": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss",
-   "title": "سقوط مقاتلة أمريكية قرب مضيق هرمز وإنقاذ طيارها",
-   "title_en": "US fighter jet crashes near the Strait of Hormuz and its pilot is rescued",
+   "title": "سقوط مقاتلة أمريكية قرب مضيق هرمز وإنقاذ قائدها، وطهران تبدي استعدادها \"للحوار المشروط\"",
+   "title_en": "US fighter jet falls near Strait of Hormuz and its pilot rescued, as Tehran signals readiness for 'conditional dialogue'",
    "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/fcff/live/9fc0ab40-f075-11f1-99b6-a35a62fa4264.jpg",
-   "published_at": "2026-12-05T15:38:09Z",
+   "published_at": "2026-12-05T19:05:06Z",
    "via": "rss",
-   "emotion": 20,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "الجيش الأمريكي المأزوم والمنهك",
      "text_en": "the beleaguered and exhausted US army",
-     "why_ar": "وصف مهين منقول عن المتحدث الإيراني",
-     "why_en": "Disparaging description quoted from the Iranian spokesman"
+     "why_ar": "وصف مهين منقول عن المتحدث الإيراني.",
+     "why_en": "Disparaging description quoted from the Iranian spokesman."
+    },
+    {
+     "text": "تخبط في قيادة سنتكوم",
+     "text_en": "confusion in CENTCOM's leadership",
+     "why_ar": "اتهام منقول يصور القيادة الأميركية بالفوضى.",
+     "why_en": "Quoted accusation portraying US command as chaotic."
     }
    ],
-   "framing_ar": "يعرض الروايات الأميركية والإيرانية جنباً إلى جنب ضمن سياق الحرب والخسائر.",
-   "framing_en": "Presents US and Iranian accounts side by side within the context of the war and its losses."
+   "framing_ar": "يعرض الروايتين الأميركية والإيرانية ضمن سياق الحرب والخسائر واحتمالات الرد.",
+   "framing_en": "Presents both US and Iranian accounts within the context of war losses and possible US response."
   },
   {
    "outlet_id": "al-alam",
    "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQNXdJR0pmYlBiOU9ON2dFeU9aRTVTdGNNT2Z2UkVZVDNCX09Gd0huM2l0WXRNR3ZpRmNlYWVhUlN6TXlNVktvaU45WnEtckRvVXk3Wlp4UUVXeFlhbjJZZ04ta1NvYVU4S3puemJ4Z2hFMXZaeFBiemZpa2c5ZGN2Zlg0UU41M2FCSEphaDZGN2tEQmQ1RklCSk01TEl2QUJHZE9VTkJxY2dPTnhXWlhBdjJGZ3ZwdFRsTzFKMzZGWFlRME5QZTZZbWVZeU1MNUVGb2JPQ0V3NlJPMHBHRUhJTkxWdVBtRXM4cW1mUU14U3kwcDM5ckQ4aTh0QkNxV19Cd2xoRFBOWnM3WDJXMHRDbVlybGwzMkk1a2dmRnE4dWRsRFg5OHNpY1cwbW5YYXpQRGhZcmoxNi13NnlzSzVDSl84ZDY0bFFhZVNsNnk4VG9TdkRPbXhaY2ZUcmFqZU9aXzQyaHBMU09jZ1pvMHROQTI2aTJjTnprZXp6d3gyd003R0dnVThtcFZDXzBNejQzcEFWVzZzRQ?oc=5",
    "title": "سقوط إف-16 يكشف تصاعد الإرتباك داخل الجيش الأمريكي",
-   "title_en": "F-16 downing reveals mounting confusion within the US army",
+   "title_en": "F-16 crash exposes growing confusion within the US military",
    "image": "",
    "publisher_url": "http://www.alalam.ir/news/7711658/%D8%B3%D9%82%D9%88%D8%B7-%D8%A5%D9%81-16-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%A5%D8%B1%D8%AA%D8%A8%D8%A7%D9%83-%D8%AF%D8%A7%D8%AE%D9%84-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A",
    "photo": "https://media.alalam.ir/uploads/855x495/2026/12/05/179648117952259100.jpg",
    "published_at": "2026-12-05T15:16:58Z",
    "via": "google_news",
-   "emotion": 55,
+   "emotion": 60,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "تصاعد الإرتباك داخل الجيش الأمريكي",
-     "text_en": "mounting confusion within the US army",
-     "why_ar": "يقدّم الحادث دليلاً على ضعف الخصم",
-     "why_en": "Frames the incident as proof of enemy weakness"
+     "text_en": "growing confusion within the US military",
+     "why_ar": "يقدم الحادث دليلاً على ضعف الخصم.",
+     "why_en": "Presents the incident as proof of the adversary's weakness."
     },
     {
-     "text": "حاولت تحميل إيران مسؤولية إسقاط الطائرة",
-     "text_en": "tried to blame Iran for downing the plane",
-     "why_ar": "يتهم واشنطن بالتضليل",
-     "why_en": "Accuses Washington of deception"
+     "text": "قبل أن يتضح، أنها سقطت بنيران أمريكية",
+     "text_en": "before it became clear it fell to American fire",
+     "why_ar": "يعرض الرواية الإيرانية كحقيقة ثابتة.",
+     "why_en": "Treats the Iranian account as established fact."
+    },
+    {
+     "text": "من الدفاع إلى المواجهة",
+     "text_en": "from defence to confrontation",
+     "why_ar": "يمجد التحول الاستراتيجي الإيراني.",
+     "why_en": "Celebrates an Iranian strategic shift."
     }
    ],
-   "framing_ar": "يقدّم السقوط كنيران أميركية مؤكدة تكشف ارتباك القوات الأميركية أمام إيران.",
-   "framing_en": "Treats the downing as confirmed US fire that exposes US confusion when facing Iran."
+   "framing_ar": "يصور السقوط كدليل على ارتباك القوات الأميركية أمام إيران.",
+   "framing_en": "Frames the crash as evidence of US military confusion in the face of Iran."
   },
   {
    "outlet_id": "al-alam",
    "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQMEl3aEhjdUJPcU9vMlNuSHNlZzYyY2pDQ2VyQmNpWmtFaGQ3akdMN3VKcDRnWTlRQ3ppLWg2OGxoYnBGYUg1QzVMYTRRV0l2MFJnOG16bTVLbVhCU0FoLTVaNkpMLTAwOUl6RTl4c3lyR3JhcW1mcHI4bk5MQ3pySHFIZzktQjBsa3A0SU9fU0ZGOGF1RS15bEl4WnhNZ1dTbVVRbWY2RWhtNDdxN1VBa185OUhwbFprX1pQZ014c1JQOXM2d3VKd00zdDRkR0JFelJzOFVDZk0taUNYN2c1dk0ybzl6TEVFaTZyRlJidmVxOUZnLXFCN3FTdUpDblloS01XaXo0MW8tLVJIem5rb3ZPeXBmYzlNbC05eW1zX2JiRnN4bWdERVllYWl4c1VwME9FWjJYcXF1S2VTeTZDQ0s0R2g0cHlFOTBYOVo0UTJUNVRvV3Z4aWdRa25xZDBmYUlUNTVlSHhRVUhrTUphbV9ITlhGNHJ5YWQzSTBmbDlvTW4tNXEwdVRXUVVWVFRNbkJSbHk4WUluRWVXUWRHeFM3ZXlJSkZYdU5wUGZDSHNpenZyQVMtaG5PalFWVWZf?oc=5",
    "title": "سقوط إف-16 امريكية بنيران صديقة واصطياد زورق أمريكي مسير",
-   "title_en": "US F-16 downed by friendly fire, and a US drone boat hunted down",
+   "title_en": "US F-16 downed by friendly fire and a US drone boat hunted",
    "image": "",
    "publisher_url": "http://www.alalam.ir/news/7711643/%D8%B3%D9%82%D9%88%D8%B7-%D8%A5%D9%81-16-%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%B5%D8%AF%D9%8A%D9%82%D8%A9-%D9%88%D8%A7%D8%B5%D8%B7%D9%8A%D8%A7%D8%AF-%D8%B2%D9%88%D8%B1%D9%82-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%85%D8%B3%D9%8A%D8%B1",
    "photo": "https://media.alalam.ir/uploads/855x495/2026/12/05/179646923127301600.jpg",
@@ -119,42 +165,42 @@
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "اصطياد زورق أميركي مسير في كمين",
-     "text_en": "hunting down a US drone boat in an ambush",
-     "why_ar": "لغة احتفائية بإنجاز عسكري",
-     "why_en": "Celebratory language for a military feat"
+     "text": "اصطياد زورق أمريكي مسير في كمين",
+     "text_en": "hunting a US drone boat in an ambush",
+     "why_ar": "لغة صيد تحتفي بنجاح إيراني.",
+     "why_en": "Hunting language celebrating an Iranian success."
     }
    ],
-   "framing_ar": "يربط سقوط المقاتلة بنيران صديقة بنجاح إيراني ضد زورق أميركي.",
-   "framing_en": "Pairs the friendly-fire downing with an Iranian success against a US boat."
+   "framing_ar": "يعرض النيران الصديقة كحقيقة ويقرنها بإنجاز للحرس الثوري.",
+   "framing_en": "States friendly fire as fact and pairs it with an IRGC achievement."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261205-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%A4%D9%83%D8%AF-%D8%A3%D9%86-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A3%D9%81-16-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A3%D8%B3%D9%82%D8%B7%D8%AA-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%B5%D8%AF%D9%8A%D9%82%D8%A9",
    "title": "إيران تؤكد أن طائرة أف 16 الأمريكية أسقطت بنيران صديقة",
-   "title_en": "Iran confirms the US F-16 was downed by friendly fire",
+   "title_en": "Iran confirms US F-16 was downed by friendly fire",
    "image": "https://s.france24.com/media/display/8a3bd7ea-f0a7-11f1-af81-7347ce762d59/w:1024/p:16x9/AR-20261205-131117-131402-CS.jpg",
    "published_at": "2026-12-05T12:41:51Z",
    "via": "rss",
-   "emotion": 10,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "ينقل الرواية الإيرانية بإيجاز ومن دون تعليق.",
-   "framing_en": "Briefly relays the Iranian account without comment."
+   "framing_ar": "ينقل الرواية الإيرانية بشكل مباشر مع نسبتها إلى مصدرها.",
+   "framing_en": "Relays the Iranian account directly, attributed to its source."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261205-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D8%A4%D9%83%D8%AF-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D9%82%D8%A7%D8%A6%D8%AF-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D8%A8%D8%B9%D8%AF-%D8%B3%D9%82%D9%88%D8%B7%D9%87%D8%A7-%D9%81%D9%8A-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
    "title": "الجيش الأمريكي يؤكد إنقاذ قائد مقاتلة إف 16 بعد سقوطها في مضيق هرمز",
-   "title_en": "US military confirms rescue of F-16 pilot after it fell in the Strait of Hormuz",
+   "title_en": "US military confirms rescue of F-16 pilot after jet fell in Strait of Hormuz",
    "image": "https://s.france24.com/media/display/3b58caec-f099-11f1-a722-7347ce762d59/w:1024/p:16x9/AR-20261205-110832-110941-CS-01.jpg",
    "published_at": "2026-12-05T10:50:24Z",
    "via": "rss",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يجمع بين تأكيد الإنقاذ الأميركي والرواية الإيرانية بلغة محايدة.",
-   "framing_en": "Combines the US rescue confirmation with the Iranian claim in neutral terms."
+   "framing_ar": "يركز على الإنقاذ ويضيف الرواية الإيرانية.",
+   "framing_en": "Focuses on the rescue, adding the Iranian account."
   },
   {
    "outlet_id": "makan-33",
@@ -163,47 +209,42 @@
    "title_en": "Downing of US fighter near Strait of Hormuz sparks conflicting accounts between Washington and Tehran",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/makannews/1126635/",
+   "photo": "https://www.kan.org.il/media/yfqgj2wy/%d8%b7%d8%a7%d8%a6%d8%b1%d8%a9-%d9%85%d9%82%d8%a7%d8%aa%d9%84%d8%a9.jpg?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-05T11:47:47Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 25,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يقدّم الحادث كإسقاط تتضارب حوله روايتا واشنطن وطهران.",
-   "framing_en": "Frames the event as a downing disputed between Washington and Tehran.",
-   "photo": "",
-   "photo_tries": 1
+   "loaded_phrases": [
+    {
+     "text": "يزعم الجيش الإيراني",
+     "text_en": "the Iranian army claims",
+     "why_ar": "فعل يشكك في الرواية الإيرانية.",
+     "why_en": "Verb casting doubt on the Iranian account."
+    },
+    {
+     "text": "روايتين متباينتين",
+     "text_en": "two contradictory accounts",
+     "why_ar": "يبرز تناقض المصادر الإيرانية.",
+     "why_en": "Highlights inconsistency in Iranian sources."
+    }
+   ],
+   "framing_ar": "يرجح تقييم البنتاغون ويبرز تراجع وكالة مهر عن روايتها.",
+   "framing_en": "Leans on the Pentagon assessment and highlights Mehr retracting its report."
   },
   {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2cteHhGejZCbWZBNFJnZDhrdjNzRENBLW1TNlg0TWNfb0h2b051U3QwS0hFY0ZjSXgyUGw2dnEzNkJvQjJNUkJmTUNvcDZXakotbVF5cjcwUnBXd3FFUWVJRG1RODVuX19FWW9kVm02VlJYTTNma1lrLXFUdUZTRFZUaFNXOUFJSmxuWHJlRms4Mmw5Zkxma0JDQWtlbC16ekM5cS1Fc1NBblNiM1kzSEd1ZzJ1VzNkNkJwcXFiV2tfcGZQUXRXLXljSQ?oc=5",
-   "title": "إيران تعلق على كيفية سقوط المقاتلة الأمريكية قرب هرمز \"استنادا لمعلومات حصلت عليها\" | CNN Arabic | CNN",
-   "title_en": "Iran comments on how the US fighter fell near Hormuz, \"based on information it obtained\"",
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ2phZVFKT2FSUUFpN3RSWWJTQl9PLUw3NFZkUUNlTkJjdnhuWm90M21qakFNOXFTZGw4NlFhX3JuMUEwZ2tmczdfMWd6dnU5aFh0dkhIQmZWMkItQnhmSDVCZjdwaEFVdWpCRTRNeU14d3FlSWFTU3VaempzeTVUdDNCeUVaX3lFZ3Jn?oc=5",
+   "title": "مقاتلة اف 16 والأخبار والعناوين الرئيسية الأخيرة",
+   "title_en": "F-16 fighter jet and the latest news and headlines",
    "image": "",
-   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/05/irans-semi-official-mehr-news-agency-that-plane-was-shot-iranian-air-defenses",
-   "published_at": "2026-12-05T07:45:11Z",
+   "publisher_url": "https://www.i24news.tv/ar/tags/%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A7%D9%81-16",
+   "published_at": "2026-12-05T10:48:55Z",
    "via": "google_news",
-   "emotion": 15,
+   "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يقدّم الرواية الإيرانية كادعاء منسوب مع وضع مصدرها بين علامتي تنصيص.",
-   "framing_en": "Presents the Iranian version as an attributed claim, with its sourcing in quotation marks.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdExOaE51RUZxc0w3NmlMRng0LVV1UVh4LVJCbklTZHBTOWNCcGV5UUJ6SVBFY1IyenZfMlhucDNvVUlBanVNMUNPVWxhdzU2V3BNYnRQVGcyZ2JkV0dPTTdmU05RNmdLNXBqd1NUZ3pGa3Vtd3FEMUhVMHc1Ym9aOWhKNHBPMUZsTXJUU2VXSVNIelk4X3Z2NGJlYnZTU2RrRF9rSnoxNW5PeDV1eE4tTg?oc=5",
-   "title": "إنقاذ طيار أمريكي قرب ساحل عُمان.. أول تعليق للقيادة المركزية الأمريكية",
-   "title_en": "US pilot rescued off Oman's coast.. First comment from US Central Command",
-   "image": "",
-   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/05/centcom-first-reaction-f16-pilot-plane-rescue-oman-hurmoz",
-   "published_at": "2026-12-05T05:55:09Z",
-   "via": "google_news",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يركز على الإنقاذ والتعليق الرسمي الأميركي.",
-   "framing_en": "Focuses on the rescue and the official US comment.",
+   "framing_ar": "عنوان عام بلا تأطير واضح.",
+   "framing_en": "Generic headline with no clear framing.",
    "photo": "",
    "photo_tries": 1
   },
@@ -217,53 +258,53 @@
    "photo": "https://cdn.al-ain.com/images/2026/12/05/113-113502-iran-fighter-jet-crash_700x400.jpg",
    "published_at": "2026-12-05T07:35:03Z",
    "via": "google_news",
-   "emotion": 35,
+   "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "تنصلت إيران من المسؤولية",
      "text_en": "Iran disowned responsibility",
-     "why_ar": "يوحي بتهرب إيران من المسؤولية",
-     "why_en": "Implies Iranian evasion of responsibility"
+     "why_ar": "فعل يوحي بالتهرب.",
+     "why_en": "Verb implying evasion."
     },
     {
-     "text": "مفاجأة",
-     "text_en": "surprise",
-     "why_ar": "صياغة مثيرة للعنوان",
-     "why_en": "Sensational headline wording"
+     "text": "نادراً ما تمكنت الدفاعات الإيرانية",
+     "text_en": "Iranian defences have rarely managed",
+     "why_ar": "يقلل من قدرات إيران الدفاعية.",
+     "why_en": "Downplays Iranian defensive capability."
     }
    ],
-   "framing_ar": "يعرض الرواية الإيرانية بتشكك ويضعها في سياق ندرة إسقاط إيران للمقاتلات والضغوط عليها.",
-   "framing_en": "Relays the Iranian claim skeptically, noting Iran rarely downs fighters and is under pressure."
+   "framing_ar": "يعرض النفي الإيراني كمفاجأة ويضعه في سياق ضعف إيران تحت الحصار.",
+   "framing_en": "Presents Iran's denial as a surprise, set against Iran's weakness under blockade."
   },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlaGRHaVlYNHhmOGZQY1B3ZkdTR2tLQWRQOTJNVjJNbFQ4dTFhd2x6RUdoUDRDZVVWWjFIYVZGOWgzTXllWVRkWXEtdHZwR3AyVVJNc0ZQcXc1VE5IdE5taTdWV0tKUQ?oc=5",
    "title": "من الرصد إلى الإنقاذ.. «كورسير» طوق نجاة أمريكي في «هرمز»",
-   "title_en": "From detection to rescue.. \"Corsair\", an American lifeline in \"Hormuz\"",
+   "title_en": "From surveillance to rescue... 'Corsair', a US lifeline in 'Hormuz'",
    "image": "",
    "publisher_url": "https://al-ain.com/article/unmanned-boat-america-rescue",
    "photo": "https://cdn.al-ain.com/images/2026/12/05/216-061520-unmanned-boat-america-rescue_700x400.jpg",
    "published_at": "2026-12-05T02:15:22Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "طوق نجاة أمريكي",
-     "text_en": "an American lifeline",
-     "why_ar": "صورة إيجابية للتقنية الأميركية",
-     "why_en": "Positive imagery for US technology"
+     "text_en": "a US lifeline",
+     "why_ar": "وصف إيجابي للتقنية الأميركية.",
+     "why_en": "Positive portrayal of US technology."
     }
    ],
-   "framing_ar": "يركز على قدرات الزورق المسيّر الأميركي متجاهلاً سبب السقوط.",
-   "framing_en": "Centres on the US drone boat's capabilities, leaving aside the cause of the crash."
+   "framing_ar": "يركز على الزورق المسير الأميركي كبطل لعملية الإنقاذ.",
+   "framing_en": "Spotlights the US drone boat as the rescue's hero."
   },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOX2pOekFILW9rZ0pBYm9qTFdLUTRjSFd3NzNDU1dXQWhWQ3RjekJNczhmSkpkSzBxUDRCamRuX09hQm13amZIc1psZ29Ud3hlbmxPS3lrcXNEVTRZN3YxUHljcTN4UXNQNklxdEdpUk14bHljMVVzc3FFZVpfRk5tdlJBTTk2NkJUajBfbnlqQi1vVHlmV0dpUlJyMHhjNnhBcS1LVUE1Zzh4Z1VaQkdYZU1aS3U0S0laSTlnNVZhVEdyNHFROGNjUGxHcW5CQlBRekpYR29aUHhOeE05ay1NX1l1RExVQ1FFSVlxVG5RamduQWJKX0xTQ21rN3c1aUZNTjlQOVcyWGZlaW9TbDc5TC04bmRYbFphQTQ4NURYVWlJU0tzWHN6bXV4TE9OZWtyTlBOb0IxQ2JwX1hhM0RsWmlROWwtVTBxcVJrTWg0ZmdTU1hVcVVIdnFwSXdiZDRUYUpzcWtfWm9RUXQ3ZU5tYzMwWVV5M0huUERPRlNEVXBfZm5TYUc0TXFMSHRMaFg1eEQ4MnVMOVllbmtTWmJrNlBFZ21pd1VPcHUzMmhESHRMTnNNS1luSmJlTDJ5VDJuRVd5VkVkR1h3VXRGcmxtazNDaVFpLXhGMjBMVFJZd1A2LXgxTWNSVUhR?oc=5",
    "title": "\"خاتم الأنبياء\": المقاتلة الأميركية \"أف-16\" تحطمت بصاروخ من مقاتلة مماثلة جراء خطأ من \"سنتكوم\"",
-   "title_en": "\"Khatam al-Anbiya\": US F-16 crashed after a missile from a similar fighter due to a CENTCOM error",
+   "title_en": "'Khatam al-Anbiya': US F-16 crashed due to missile from a similar jet because of a CENTCOM error",
    "image": "",
    "publisher_url": "https://www.almayadeen.net/news/politics/%D8%AE%D8%A7%D8%AA%D9%85-%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D9%8A%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A5%D9%81-16-%D8%AA%D8%AD%D8%B7%D9%85%D8%AA-%D8%A8%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D9%85%D9%86-%D9%85%D9%82%D8%A7%D8%AA%D9%84",
    "published_at": "2026-12-05T07:24:05Z",
@@ -272,39 +313,33 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "جراء خطأ من \"سنتكوم\"",
-     "text_en": "due to an error by \"CENTCOM\"",
-     "why_ar": "يحمّل القيادة الأميركية المسؤولية",
-     "why_en": "Places the blame on the US command"
+     "text": "جراء خطأ من سنتكوم",
+     "text_en": "due to a CENTCOM error",
+     "why_ar": "يحمل القيادة الأميركية المسؤولية.",
+     "why_en": "Assigns blame to US command."
     }
    ],
-   "framing_ar": "يتبنى الرواية الإيرانية في العنوان محمّلاً سنتكوم المسؤولية.",
-   "framing_en": "Headlines the Iranian account, blaming CENTCOM.",
+   "framing_ar": "ينقل رواية النيران الصديقة الإيرانية في العنوان.",
+   "framing_en": "Carries the Iranian friendly-fire account in the headline.",
    "photo": "",
    "photo_tries": 1
   },
   {
    "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPMzRKOVZGRTN5UzFuTjRyMWNKczRLa2xLM1BnWjlCWlktdC1HZ2w3ODNuOWxKTVhnVi1KdnVLU0xpc1JRUUdzZHBwbDFpR05sbGQ3T3Vxci1wWmFkVDMtbWJKTjM5NTU5S2V1RDlmcVRfMjRJYVNiS1U0ZWowUklsODFHMW1KdEdBSmhXS1VZSlRNenZQYzB4cjlheTdCZEJOYi14Q0hNSXZ0bGxtWXR3V3pBU24wT3BzVXMxS25OY2Y2WE11YTJFVHNuQWhXRHRoYi1RX2U4QkxJN1QxbTdMUS0xWDAzSXQ0YkZhNzdfWVpIejRDMXZSTm16bDJ4QWpHcktGTEpYMnA1WDgzMF9rRVJGeTRLUE85OFl6ay02SzlFajV1UzZUWU43STZMZXFfUGV6dkQ0eVc1UXpPRlFwU21DOGpHY2J1d2U2X2FXVmpxMXVST0hHV0V0c2U4VU85SG9zS2g1b0tqSHRmN21oZDBGbk1peGw1elpqOUVSSFZ2cXlXcjVLRmlpMXg5VGtfVmJCYVJLMFVweWY3WERiUnktSmc0YnpuQVFqNzB4S3hYQWVQOHZGT2hNVExwS3U0ZUZzUERvcUZyX3BmcnlQOVNkTXpTWUdwUENPT3oyVzgxZW5ETWF0X1dVT0ZrV0xYWklR?oc=5",
-   "title": "القيادة المركزية الأميركية تؤكد حادثة مقاتلة \"أف-16\": السبب قيد التحقيق",
-   "title_en": "US Central Command confirms F-16 incident: cause under investigation",
+   "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxQdkk0Q1hpZzRWeW4zdmRjSDVycFRsQi04SmNRWnZSM1U5SDdFRktKclUxcXZsRk51eGFPOGVCNi1VcFRPcC02UUZnNnpEekZDZEVPR1RYclRIT3JvOF9mZF94VFpFamY4Qk1DYzlwZS1NbmFYN2MxeE56TXU4WEd6MVRkUTVTOW9YV185ZW1NeTktamx4QjJvR0JRU2RJRmN3OF9HUTNlcFE2Wk5Gd0tjUUFwaHp4RVExVU94ZnlaSzl1VklGdnVKWkxucVJldlpYOTRhM1dmVmNlVFJHZFptODlhWEV2a3N3eHdLeXZwaGx4X0tvTWo2TFNWRkZnbVJudjQ1bXVYc0IzMTBGR0Q1LVRRNUhFRFhZbmoteThQR2Zvb3ZGN3A3V0swdXE5TlY1b1BkZFJuT3djbkN3TzZKcEdzcS1ub0k0S1RMLWFGTDFSbERmNWV4ZGFVQVg1eWlDMWtGcHZDR0JVVURTN0VCZW83V0NkLXMzZWhrMFhQR2tXODJveTAxQkduZGJ0eHJOYng3R1BZeVdwcHhSR2Y4MjBieVc4WW5VNWNLSWN6UHNYV1pDTUROdG5EWnBXWU8xZ2RWbm1odDl0YlgtRUNKa0RxenJPUVNrbUNXRTM5VFFhYi1nVnFJdjdPRlhhX0RCTXVUeG11eWRoWnIwSjV1amVIdjNOcTA?oc=5",
+   "title": "إيران: مصادر لوكالة \"مهر\": بحسب المصادر استهدفت المقاتلة الأميركية بواسطة منظومة \"15 خرداد\" للدفاع الجوي",
+   "title_en": "Iran: Sources to Mehr: according to sources, the US fighter was targeted by the '15 Khordad' air defence system",
    "image": "",
-   "publisher_url": "https://staging-ar.almayadeen.net/news/politics/%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D8%A7%D9%84%D8%B3%D8%A8%D8%A8-%D9%82%D9%8A%D8%AF",
-   "photo": "https://media-front.almayadeen.net/media/image/2023/5/25/821ea2ee-0824-4459-8216-cdeba35d5bf4.jpg?v=6&width=1000",
-   "published_at": "2026-12-05T07:19:55Z",
+   "publisher_url": "https://www.almayadeen.net/latestnews/2026/12/5/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D9%85%D9%87%D8%B1-%D8%A8%D8%AD%D8%B3%D8%A8-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83",
+   "published_at": "2026-12-05T06:30:32Z",
    "via": "google_news",
-   "emotion": 30,
+   "emotion": 15,
    "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "منذ بداية العدوان على إيران",
-     "text_en": "since the start of the aggression against Iran",
-     "why_ar": "يصف الحرب بالعدوان",
-     "why_en": "Labels the war as aggression"
-    }
-   ],
-   "framing_ar": "ينقل الرواية الأميركية الرسمية ويضعها في سياق خسائر واشنطن في العدوان على إيران.",
-   "framing_en": "Reports the official US version, set against Washington's losses in the 'aggression' on Iran."
+   "loaded_phrases": [],
+   "framing_ar": "ينقل رواية مصادر مهر عن إسقاط إيراني للطائرة.",
+   "framing_en": "Relays Mehr sources claiming an Iranian shootdown.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "alhurra",
@@ -314,38 +349,24 @@
    "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-06-07T051942Z_1069391327_RC2COLAJP360_RTRMADP_3_IRAN-CRISIS-USA-CEASEFIRE.jpg?fit=1000%2C714&ssl=1",
    "published_at": "2026-12-05T06:18:40Z",
    "via": "rss",
-   "emotion": 30,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "فبإمكاننا القضاء عليهم متى شئنا",
      "text_en": "we can wipe them out whenever we want",
-     "why_ar": "تهديد منقول عن ترامب",
-     "why_en": "A threat quoted from Trump"
+     "why_ar": "تهديد منقول عن ترامب.",
+     "why_en": "Threat quoted from Trump."
     },
     {
-     "text": "لا يمثل مفاجئة ولا تغييرا في ميزان القوى",
-     "text_en": "is no surprise and no change in the balance of power",
-     "why_ar": "يقلل من أهمية الإسقاط المحتمل",
-     "why_en": "Downplays the possible downing"
+     "text": "تتفوق الولايات المتحدة بمراحل",
+     "text_en": "the US is far superior",
+     "why_ar": "يؤكد التفوق الأميركي ويقلل من الحادث.",
+     "why_en": "Asserts US superiority and minimises the incident."
     }
    ],
-   "framing_ar": "يركز على الإنقاذ ويناقش احتمال الاستهداف الإيراني مع التأكيد على التفوق الأميركي.",
-   "framing_en": "Focuses on the rescue, weighing possible Iranian fire while stressing US superiority."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/world/1909157-%D9%82%D8%A7%D8%B1%D8%A8-%D9%85%D8%B3%D9%8A%D8%B1-%D9%8A%D9%86%D9%82%D8%B0-%D8%B7%D9%8A%D8%A7%D8%B1%D8%A7-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
-   "title": "قارب مسيّر ينقذ طياراً أميركياً.. هكذا تطور الإنقاذ في الحرب",
-   "title_en": "Drone boat rescues US pilot.. how rescue has evolved in the war",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909156/1200/630/1-1909156.png",
-   "published_at": "2026-12-05T06:12:12Z",
-   "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يتناول الحادث كمثال على تطور تقنيات الإنقاذ دون التطرق إلى السبب.",
-   "framing_en": "Treats the incident as a case study in evolving rescue technology, without addressing the cause."
+   "framing_ar": "يركز على الإنقاذ ويطرح احتمالي الإسقاط الإيراني أو الخلل التقني مع تأكيد التفوق الأميركي.",
+   "framing_en": "Focuses on the rescue, weighing Iranian fire or technical fault while stressing US superiority."
   }
  ],
  "agreed_facts": [
@@ -354,160 +375,162 @@
    "text_en": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday.",
    "highlights_ar": [
     "مقاتلة أميركية من طراز إف-16",
-    "مضيق هرمز",
-    "الجمعة"
+    "مضيق هرمز"
    ],
    "highlights_en": [
     "US F-16 fighter jet",
-    "Strait of Hormuz",
-    "Friday"
+    "Strait of Hormuz"
    ]
   },
   {
-   "text_ar": "تم إنقاذ الطيار وهو في حالة جيدة، وفق سنتكوم وترامب.",
-   "text_en": "The pilot was rescued and is in good condition, according to CENTCOM and Trump.",
+   "text_ar": "تم إنقاذ الطيار وأكدت سنتكوم نجاح عملية الإنقاذ.",
+   "text_en": "The pilot was rescued, and CENTCOM confirmed the rescue.",
    "highlights_ar": [
     "إنقاذ الطيار",
-    "حالة جيدة"
+    "سنتكوم"
    ],
    "highlights_en": [
     "pilot was rescued",
-    "good condition"
+    "CENTCOM"
    ]
   },
   {
-   "text_ar": "أعلنت سنتكوم أن السبب الدقيق للحادث قيد التحقيق.",
-   "text_en": "CENTCOM said the exact cause is under investigation.",
-   "highlights_ar": [
-    "سنتكوم",
-    "السبب الدقيق للحادث قيد التحقيق"
-   ],
-   "highlights_en": [
-    "CENTCOM",
-    "exact cause is under investigation"
-   ]
-  },
-  {
-   "text_ar": "أعلن مقر خاتم الأنبياء الإيراني أن الطائرة أُصيبت بصاروخ من مقاتلة أميركية أخرى.",
-   "text_en": "Iran's Khatam al-Anbiya HQ said the jet was hit by a missile from another US fighter.",
+   "text_ar": "قال مقر خاتم الأنبياء الإيراني إن المقاتلة أُصيبت بصاروخ من مقاتلة أميركية أخرى.",
+   "text_en": "Iran's Khatam al-Anbiya HQ said the jet was hit by a missile from another US F-16.",
    "highlights_ar": [
     "مقر خاتم الأنبياء",
     "مقاتلة أميركية أخرى"
    ],
    "highlights_en": [
     "Khatam al-Anbiya HQ",
-    "another US fighter"
+    "another US F-16"
+   ]
+  },
+  {
+   "text_ar": "الجيش الأميركي يقول إن السبب الدقيق للحادث قيد التحقيق.",
+   "text_en": "The US military says the exact cause of the incident is under investigation.",
+   "highlights_ar": [
+    "السبب الدقيق",
+    "قيد التحقيق"
+   ],
+   "highlights_en": [
+    "exact cause",
+    "under investigation"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "المقاتلة سقطت بنيران صديقة أطلقتها إف-16 أميركية أخرى نتيجة خطأ من سنتكوم.",
+   "claim_ar": "المقاتلة سقطت بنيران صديقة من مقاتلة إف-16 أميركية أخرى بسبب خطأ من سنتكوم.",
    "claim_en": "The jet was downed by friendly fire from another US F-16 due to a CENTCOM error.",
    "asserted_by": [
     "european",
     "iran-allies",
+    "israel",
     "uae",
     "united-states"
    ],
    "disputed_by": [
     "european",
+    "israel",
     "united-states"
    ],
    "asserted_by_outlets": [
     "al-ain-news",
     "al-alam",
     "al-mayadeen",
+    "bbc-news-arabic",
     "cnn-arabic",
-    "france-24-arabic"
+    "france-24-arabic",
+    "makan-33"
    ],
    "disputed_by_outlets": [
     "alhurra",
-    "bbc-news-arabic"
+    "bbc-news-arabic",
+    "makan-33"
    ]
   },
   {
-   "claim_ar": "يُعتقد أن المقاتلة أُسقطت بصاروخ أرض-جو.",
-   "claim_en": "The jet is believed to have been shot down by a surface-to-air missile.",
+   "claim_ar": "المقاتلة أُسقطت بصاروخ أرض-جو إيراني.",
+   "claim_en": "The jet was shot down by an Iranian surface-to-air missile.",
    "asserted_by": [
-    "european"
-   ],
-   "disputed_by": [
-    "iran-allies"
-   ],
-   "asserted_by_outlets": [
-    "bbc-news-arabic"
-   ],
-   "disputed_by_outlets": [
-    "al-alam",
-    "al-mayadeen"
-   ]
-  },
-  {
-   "claim_ar": "ربما تعرضت الطائرة لإصابة، وعلى الأرجح أُصيبت، وفق ترامب.",
-   "claim_en": "The plane may have been hit, and probably was, according to Trump.",
-   "asserted_by": [
+    "european",
     "iran-allies",
-    "uae",
-    "united-states"
+    "israel"
    ],
    "disputed_by": [
-    "iran-allies"
+    "iran-allies",
+    "uae"
    ],
    "asserted_by_outlets": [
-    "al-ain-news",
     "al-mayadeen",
-    "alhurra"
+    "bbc-news-arabic",
+    "makan-33"
    ],
    "disputed_by_outlets": [
+    "al-ain-news",
     "al-alam"
    ]
   },
   {
-   "claim_ar": "حاولت واشنطن تحميل إيران المسؤولية قبل أن يتضح أن الطائرة سقطت بنيران أميركية.",
-   "claim_en": "Washington tried to blame Iran before it became clear the jet fell to US fire.",
+   "claim_ar": "ربما يعود السقوط إلى خلل تقني في الطائرة.",
+   "claim_en": "The crash may have been caused by a technical fault in the aircraft.",
+   "asserted_by": [
+    "uae",
+    "united-states"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "alhurra"
+   ],
+   "disputed_by_outlets": [
+    "al-alam",
+    "makan-33"
+   ]
+  },
+  {
+   "claim_ar": "الحرس الثوري اصطاد زورقاً أميركياً مسيراً في كمين، مقابل إعلان سنتكوم تدمير مسيرة بحرية إيرانية تزرع ألغاماً.",
+   "claim_en": "The IRGC captured a US drone boat in an ambush, versus CENTCOM saying it destroyed an Iranian naval drone laying mines.",
    "asserted_by": [
     "iran-allies"
    ],
    "disputed_by": [
     "european",
-    "uae",
-    "united-states"
+    "israel"
    ],
    "asserted_by_outlets": [
     "al-alam"
    ],
    "disputed_by_outlets": [
-    "al-ain-news",
-    "alhurra",
-    "bbc-news-arabic"
-   ]
-  },
-  {
-   "claim_ar": "قد يكون السبب خللاً تقنياً لأن الدفاعات الإيرانية دُمّرت بمعظمها.",
-   "claim_en": "The cause may be technical, as most Iranian air defences were destroyed.",
-   "asserted_by": [
-    "united-states"
-   ],
-   "disputed_by": [
-    "iran-allies"
-   ],
-   "asserted_by_outlets": [
-    "alhurra"
-   ],
-   "disputed_by_outlets": [
-    "al-alam"
+    "bbc-news-arabic",
+    "makan-33"
    ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "ما حدث للطائرة",
-   "concept_en": "What happened to the jet",
+   "concept_ar": "وصف ما حدث للطائرة",
+   "concept_en": "Describing what happened to the jet",
    "terms": [
     {
+     "term": "إسقاط",
+     "term_en": "shooting down",
+     "camps": [
+      "israel",
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic",
+      "makan-33"
+     ]
+    },
+    {
      "term": "سقوط",
-     "term_en": "fall / crash",
+     "term_en": "fall/crash",
      "camps": [
       "european",
       "iran-allies",
@@ -521,35 +544,15 @@
      ]
     },
     {
-     "term": "إسقاط",
-     "term_en": "downing / shooting down",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
-      "makan-33"
-     ]
-    },
-    {
      "term": "تحطم",
-     "term_en": "crash",
+     "term_en": "crash/wreck",
      "camps": [
       "iran-allies",
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "al-mayadeen"
-     ]
-    },
-    {
-     "term": "حادثة",
-     "term_en": "incident",
-     "camps": [
-      "iran-allies",
+      "uae",
       "united-states"
      ],
      "outlets": [
+      "al-ain-news",
       "al-mayadeen",
       "cnn-arabic"
      ]
@@ -557,55 +560,9 @@
    ]
   },
   {
-   "concept_ar": "الحرب بين الولايات المتحدة وإيران",
-   "concept_en": "The US–Iran war",
+   "concept_ar": "تقديم الرواية الإيرانية",
+   "concept_en": "Presenting the Iranian account",
    "terms": [
-    {
-     "term": "العدوان على إيران",
-     "term_en": "the aggression against Iran",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen"
-     ]
-    },
-    {
-     "term": "الحرب الأمريكية مع إيران",
-     "term_en": "the American war with Iran",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "bbc-news-arabic"
-     ]
-    },
-    {
-     "term": "حرب إيران",
-     "term_en": "the Iran war",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "موقف إيران من الحادث",
-   "concept_en": "Iran's stance on the incident",
-   "terms": [
-    {
-     "term": "تنصلت إيران من المسؤولية",
-     "term_en": "Iran disowned responsibility",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
-     ]
-    },
     {
      "term": "إيران تؤكد",
      "term_en": "Iran confirms",
@@ -617,8 +574,28 @@
      ]
     },
     {
-     "term": "يكشف تصاعد الإرتباك داخل الجيش الأمريكي",
-     "term_en": "reveals mounting confusion within the US army",
+     "term": "يزعم الجيش الإيراني",
+     "term_en": "the Iranian army claims",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
+    {
+     "term": "تكشف عن مفاجأة",
+     "term_en": "reveals a surprise",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "كشف المتحدث",
+     "term_en": "the spokesman revealed",
      "camps": [
       "iran-allies"
      ],
@@ -629,12 +606,12 @@
    ]
   },
   {
-   "concept_ar": "التعامل مع الزوارق المسيّرة",
-   "concept_en": "Action against drone boats",
+   "concept_ar": "تسمية الحرس الإيراني",
+   "concept_en": "Naming the Iranian Guard",
    "terms": [
     {
-     "term": "اصطياد زورق أمريكي مسير في كمين",
-     "term_en": "hunting down a US drone boat in an ambush",
+     "term": "حرس الثورة الاسلامية",
+     "term_en": "Islamic Revolution Guard",
      "camps": [
       "iran-allies"
      ],
@@ -643,13 +620,15 @@
      ]
     },
     {
-     "term": "دمرت مسيّرة بحرية إيرانية",
-     "term_en": "destroyed an Iranian naval drone",
+     "term": "الحرس الثوري الإيراني",
+     "term_en": "Iranian Revolutionary Guard",
      "camps": [
-      "european"
+      "european",
+      "israel"
      ],
      "outlets": [
-      "bbc-news-arabic"
+      "bbc-news-arabic",
+      "makan-33"
      ]
     }
    ]
@@ -657,145 +636,100 @@
  ],
  "blame_map": [
   {
+   "camp": "united-states",
+   "villain_ar": "إيران (بشكل مشروط إن ثبت)",
+   "villain_en": "Iran (conditionally, if confirmed)",
+   "victim_ar": "الطيار الأميركي",
+   "victim_en": "The US pilot",
+   "hero_ar": "قوات الإنقاذ الأميركية والزورق المسير",
+   "hero_en": "US rescue forces and the drone boat"
+  },
+  {
    "camp": "european",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "iran-allies",
-   "villain_ar": "الجيش الأميركي وقيادة سنتكوم",
-   "villain_en": "The US military and CENTCOM command",
-   "victim_ar": "إيران في ظل العدوان والحصار",
-   "victim_en": "Iran, under aggression and blockade",
-   "hero_ar": "القوات الإيرانية وحرس الثورة",
-   "hero_en": "Iranian forces and the Revolutionary Guard"
-  },
-  {
-   "camp": "israel",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "united-states",
-   "villain_ar": "إيران كمستهدِف محتمل",
-   "villain_en": "Iran as possible attacker",
    "victim_ar": "الطيار الأميركي",
    "victim_en": "The US pilot",
    "hero_ar": "قوات الإنقاذ الأميركية",
    "hero_en": "US rescue forces"
   },
   {
-   "camp": "uae",
-   "villain_ar": "إيران التي عرقلت الملاحة وتنصلت من المسؤولية",
-   "villain_en": "Iran, which disrupted shipping and disowned responsibility",
+   "camp": "iran-allies",
+   "villain_ar": "سنتكوم وقيادة الجيش الأميركي",
+   "villain_en": "CENTCOM and US military command",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "القوات المسلحة الإيرانية والحرس الثوري",
+   "hero_en": "Iranian armed forces and the IRGC"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "إيران وفق تقييم البنتاغون",
+   "villain_en": "Iran, per the Pentagon assessment",
    "victim_ar": "الطيار الأميركي",
    "victim_en": "The US pilot",
-   "hero_ar": "الزورق المسيّر كورسير وفرق الإنقاذ الأميركية",
-   "hero_en": "The Corsair drone boat and US rescue teams"
+   "hero_ar": "القوات الأميركية المنقذة",
+   "hero_en": "US forces that rescued the pilot"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "الطيار الأميركي",
+   "victim_en": "The US pilot",
+   "hero_ar": "الزورق المسير كورسير",
+   "hero_en": "The Corsair drone boat"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "al-alam",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is a party to the war and issued the friendly-fire account).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران طرف في الحرب وأصدرت رواية النيران الصديقة)."
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is suspected by US officials of downing the jet and denies it).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران متهمة أميركياً بإسقاط الطائرة وتنفي ذلك)."
   },
   {
    "outlet_id": "al-mayadeen",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is a party to the war and issued the friendly-fire account).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران طرف في الحرب وأصدرت رواية النيران الصديقة)."
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is suspected by US officials of downing the jet and denies it).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران متهمة أميركياً بإسقاط الطائرة وتنفي ذلك)."
   }
  ],
  "quiz": {
-  "article_index": 1,
+  "article_index": 3,
   "outlet_id": "al-alam",
   "camp": "iran-allies",
   "headline": "سقوط إف-16 يكشف تصاعد الإرتباك داخل الجيش الأمريكي",
-  "headline_en": "F-16 downing reveals mounting confusion within the US army",
-  "why_en": "The headline presents the crash as revealing \"escalating confusion inside the US military,\" interpreting the incident as a sign of American disarray rather than reporting the event or its disputed cause.",
-  "why_ar": "يقدّم العنوان سقوط الطائرة على أنه يكشف \"تصاعد الإرباك داخل الجيش الأمريكي\"، فيفسّر الحادثة كدليل على اضطراب أمريكي بدل الاكتفاء بنقل الخبر أو الروايات المتضاربة حول سببه."
- },
- "blindspot_check": {
-  "checked": true,
-  "found": [
-   {
-    "camp": "saudi-arabia",
-    "outlet_id": "al-arabiya",
-    "title": "سقوط مقاتلة إف-16 أميركية قرب هرمز.. وإنقاذ الطيار بزورق مسيّر",
-    "url": "https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/05/%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A7%D9%8116-%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%82%D8%B1%D8%A8-%D9%87%D8%B1%D9%85%D8%B2-%D9%88%D8%A7%D9%86%D9%82%D8%A7%D8%B0-%D8%A7%D9%84%D8%B7%D9%8A%D8%A7%D8%B1-%D8%A8%D8%B2%D9%88%D8%B1%D9%82-%D9%85%D8%B3%D9%8A-%D8%B1"
-   },
-   {
-    "camp": "saudi-arabia",
-    "outlet_id": "asharq-al-awsat",
-    "title": "سقوط مقاتلة «إف-16» قرب إيران... ترمب يعلن إنقاذ الطيار وطهران تتحدث عن نيران صديقة",
-    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9%E2%80%8B/5349192-%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D9%82%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%A7%D9%84%D8%B7%D9%8A%D8%A7%D8%B1-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86"
-   },
-   {
-    "camp": "saudi-arabia",
-    "outlet_id": "al-arabiya",
-    "title": "سنتكوم عن سقوط إف 16: الطيار قفز قرب سواحل عمان وهو بخير",
-    "url": "https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/05/%D8%B3%D9%86%D8%AA%D9%83%D9%88%D9%85-%D8%B9%D9%86-%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%81-16-%D8%A7%D9%84%D8%B7%D9%8A%D8%A7%D8%B1-%D9%82%D9%81%D8%B2-%D9%82%D8%B1%D8%A8-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D8%B9%D9%85%D8%A7%D9%86-%D9%88%D9%87%D9%88-%D8%A8%D8%AE%D9%8A%D8%B1"
-   },
-   {
-    "camp": "saudi-arabia",
-    "outlet_id": "independent-arabia",
-    "title": "سقوط \"أف-16\" أميركية قرب هرمز وترمب: الطيار بخير",
-    "url": "https://www.independentarabia.com/node/664441/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B3%D9%82%D9%88%D8%B7-%D8%A3%D9%81-16-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%82%D8%B1%D8%A8-%D9%87%D8%B1%D9%85%D8%B2-%D9%88%D8%AA%D8%B1%D9%85%D8%A8-%D8%A7%D9%84%D8%B7%D9%8A%D8%A7%D8%B1-%D8%A8%D8%AE%D9%8A%D8%B1"
-   },
-   {
-    "camp": "saudi-arabia",
-    "outlet_id": "independent-arabia",
-    "title": "سقوط \"إف-16\" أميركية قرب هرمز وترمب: الطيار بخير",
-    "url": "https://www.independentarabia.com/node/664441/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B3%D9%82%D9%88%D8%B7-%D8%A5%D9%81-16-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%82%D8%B1%D8%A8-%D9%87%D8%B1%D9%85%D8%B2-%D9%88%D8%AA%D8%B1%D9%85%D8%A8-%D8%A7%D9%84%D8%B7%D9%8A%D8%A7%D8%B1-%D8%A8%D8%AE%D9%8A%D8%B1"
-   },
-   {
-    "camp": "qatar",
-    "outlet_id": "al-jazeera-arabic",
-    "title": "سقوط مقاتلة أمريكية قرب هرمز وإيران تعلق",
-    "url": "https://www.aljazeera.net/news/2026/12/5/%D8%B9%D8%A7%D8%AC%D9%84-%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D8%AC%D9%88%D8%B1%D9%86%D8%A7%D9%84-%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16"
-   }
-  ],
-  "blindspot": null,
-  "missing_camps": [
-   "independent"
-  ]
+  "headline_en": "F-16 crash exposes growing confusion within the US military",
+  "why_en": "The headline treats the crash as evidence of \"escalating confusion inside the US army,\" presenting the incident as a sign of American military disarray rather than reporting the competing accounts of its cause.",
+  "why_ar": "يقدّم العنوان سقوط الطائرة دليلاً على \"تصاعد الإرتباك داخل الجيش الأمريكي\"، فيعرض الحادثة علامةً على اضطراب عسكري أميركي بدلاً من نقل الروايات المتضاربة حول سببها."
  },
  "visuals": {
-  "summary_en": "Every photo here shows military hardware or broadcast material, with no people harmed. UAE outlets put the uncrewed rescue boat in front of readers, while BBC, Al-Mayadeen and Alhurra used generic F-16 file photos, and France 24 added a Tehran correspondent and grainy strike footage.",
-  "summary_ar": "تُظهر جميع الصور هنا معدات عسكرية أو مواد بث، دون أي مصابين. أبرزت المنافذ الإماراتية قارب الإنقاذ المسيّر، بينما استخدمت بي بي سي والميادين والحرة صوراً أرشيفية عامة لمقاتلات إف-16، وأضافت فرانس 24 مراسلها في طهران ولقطات ضربة غير واضحة.",
+  "summary_en": "The European, Israeli and UAE outlets, plus Alhurra, mostly used file photos of intact F-16s in flight rather than images of the crash itself. France 24 added a Tehran correspondent and strike-camera footage, and Al-Ain showed an unmanned rescue boat.",
+  "summary_ar": "استخدمت المنابر الأوروبية والإسرائيلية والإماراتية والحرة في الغالب صوراً أرشيفية لمقاتلات إف-16 سليمة أثناء الطيران بدلاً من صور الحادث نفسه. وأضافت فرانس 24 مراسلها في طهران ولقطات من كاميرا استهداف، فيما عرضت العين زورقاً مسيّراً للإنقاذ.",
   "by_camp": [
    {
     "camp": "european",
-    "line_en": "BBC used a generic F-16 file photo; France 24 showed its Tehran correspondent beside F-16 footage, plus grainy thermal strike video.",
-    "line_ar": "استخدمت بي بي سي صورة أرشيفية عامة لمقاتلة إف-16، وعرضت فرانس 24 مراسلها في طهران إلى جانب لقطات إف-16، ومقطعاً حرارياً لضربة."
+    "line_en": "BBC used a file photo of an F-16, while France 24 showed its Tehran correspondent relaying Iran's friendly-fire claim and grainy strike-camera footage.",
+    "line_ar": "استخدمت بي بي سي صورة أرشيفية لمقاتلة إف-16، بينما عرضت فرانس 24 مراسلها في طهران ينقل رواية النيران الصديقة الإيرانية، ولقطات استهداف ضبابية."
+   },
+   {
+    "camp": "israel",
+    "line_en": "Makan 33 used a generic file photo of an F-16 in flight.",
+    "line_ar": "استخدم موقع مكان 33 صورة أرشيفية عامة لمقاتلة إف-16 في الجو."
    },
    {
     "camp": "uae",
-    "line_en": "Al-Ain and Sky News Arabia focused on the Corsair uncrewed boat credited with the rescue, alongside one F-16 file photo from Al-Ain.",
-    "line_ar": "ركّزت العين الإخبارية وسكاي نيوز عربية على قارب كورساير المسيّر المنسوب إليه الإنقاذ، مع صورة أرشيفية لإف-16 من العين."
-   },
-   {
-    "camp": "iran-allies",
-    "line_en": "Al-Mayadeen used a generic file photo of an F-16 landing.",
-    "line_ar": "استخدمت الميادين صورة أرشيفية عامة لمقاتلة إف-16 أثناء الهبوط."
+    "line_en": "Al-Ain showed a file photo of an F-16 taking off and a Corsair unmanned boat, putting US rescue technology forward.",
+    "line_ar": "عرضت العين صورة أرشيفية لمقاتلة إف-16 تقلع وزورق كورسير المسيّر، مقدّمةً تقنية الإنقاذ الأمريكية."
    },
    {
     "camp": "united-states",
-    "line_en": "Alhurra used a US military file photo of an F-16 refuelling at night over Dubai.",
-    "line_ar": "استخدمت الحرة صورة أرشيفية عسكرية أميركية لمقاتلة إف-16 تتزود بالوقود ليلاً فوق دبي."
+    "line_en": "Alhurra used a file photo of an F-16 refuelling at night over Dubai.",
+    "line_ar": "استخدمت الحرة صورة أرشيفية لمقاتلة إف-16 تتزود بالوقود ليلاً فوق دبي."
    }
   ],
   "images": [
    {
-    "article_index": 0,
+    "article_index": 2,
     "outlet_id": "bbc-news-arabic",
     "camp": "european",
     "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/fcff/live/9fc0ab40-f075-11f1-99b6-a35a62fa4264.jpg",
@@ -803,10 +737,10 @@
     "depicts": [
      "military_hardware"
     ],
-    "description_en": "A US Air Force F-16 flying against a clear blue sky.",
-    "description_ar": "مقاتلة إف-16 تابعة لسلاح الجو الأميركي تحلّق في سماء صافية.",
-    "emphasis_en": "Shows the aircraft type intact in flight; a generic file photo, not the crash.",
-    "emphasis_ar": "يُظهر نوع الطائرة سليمة أثناء التحليق؛ صورة أرشيفية عامة وليست للحادث.",
+    "description_en": "An intact US F-16 flying against a blue sky; a generic file photo.",
+    "description_ar": "مقاتلة إف-16 أمريكية سليمة تحلق في سماء زرقاء؛ صورة أرشيفية عامة.",
+    "emphasis_en": "Puts the aircraft type at the centre, not the crash or rescue.",
+    "emphasis_ar": "يبرز طراز الطائرة لا الحادث أو الإنقاذ.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -814,7 +748,7 @@
     "matches_story": "no"
    },
    {
-    "article_index": 3,
+    "article_index": 5,
     "outlet_id": "france-24-arabic",
     "camp": "european",
     "url": "https://s.france24.com/media/display/8a3bd7ea-f0a7-11f1-af81-7347ce762d59/w:1024/p:16x9/AR-20261205-131117-131402-CS.jpg",
@@ -823,10 +757,10 @@
      "military_hardware",
      "other"
     ],
-    "description_en": "TV screenshot of a France 24 correspondent in Tehran beside F-16 footage, with a caption on Iran's friendly-fire claim.",
-    "description_ar": "لقطة شاشة لمراسل فرانس 24 في طهران بجوار لقطات إف-16، مع شريط عن الرواية الإيرانية بالنيران الصديقة.",
-    "emphasis_en": "Puts the Iranian account and its reporting from Tehran at the centre.",
-    "emphasis_ar": "يضع الرواية الإيرانية والتغطية من طهران في الواجهة.",
+    "description_en": "TV frame showing an F-16 in the sky beside a France 24 correspondent in Tehran, with a caption on Iran's friendly-fire claim.",
+    "description_ar": "لقطة تلفزيونية لمقاتلة إف-16 في السماء بجانب مراسل فرانس 24 في طهران، مع عنوان عن رواية إيران بشأن النيران الصديقة.",
+    "emphasis_en": "Foregrounds the Iranian account of the cause, reported from Tehran.",
+    "emphasis_ar": "يقدّم الرواية الإيرانية عن السبب كما نُقلت من طهران.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -834,7 +768,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 4,
+    "article_index": 6,
     "outlet_id": "france-24-arabic",
     "camp": "european",
     "url": "https://s.france24.com/media/display/3b58caec-f099-11f1-a722-7347ce762d59/w:1024/p:16x9/AR-20261205-110832-110941-CS-01.jpg",
@@ -843,10 +777,10 @@
      "destruction",
      "military_hardware"
     ],
-    "description_en": "Grainy thermal targeting footage marked 'UNCLASSIFIED' showing an explosion.",
-    "description_ar": "لقطات استهداف حرارية غير واضحة تحمل عبارة «غير سري» وتُظهر انفجاراً.",
-    "emphasis_en": "Puts military strike imagery forward; it is unclear whether it relates to this crash.",
-    "emphasis_ar": "يبرز صور الضربات العسكرية؛ ولا يتضح ارتباطها بهذا الحادث.",
+    "description_en": "Black-and-white targeting-camera footage marked 'UNCLASSIFIED' showing a large explosion.",
+    "description_ar": "لقطات بالأبيض والأسود من كاميرا استهداف عليها كلمة «غير سري» تُظهر انفجاراً كبيراً.",
+    "emphasis_en": "Shows military strike imagery, framing the event as part of armed confrontation.",
+    "emphasis_ar": "يعرض صور ضربة عسكرية، مقدّماً الحدث كجزء من مواجهة مسلحة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -854,18 +788,18 @@
     "matches_story": "unclear"
    },
    {
-    "article_index": 8,
-    "outlet_id": "al-ain-news",
-    "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/05/113-113502-iran-fighter-jet-crash_700x400.jpg",
-    "article_url": "https://al-ain.com/article/iran-fighter-jet-crash",
+    "article_index": 7,
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/yfqgj2wy/%d8%b7%d8%a7%d8%a6%d8%b1%d8%a9-%d9%85%d9%82%d8%a7%d8%aa%d9%84%d8%a9.jpg?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/makannews/1126635/",
     "depicts": [
      "military_hardware"
     ],
-    "description_en": "An F-16 with a Texas-flag tail taking off with afterburner lit.",
-    "description_ar": "مقاتلة إف-16 بذيل يحمل علم تكساس تقلع مع تشغيل الحارق اللاحق.",
-    "emphasis_en": "Shows the aircraft type in a powerful pose; a generic file photo, not the crash.",
-    "emphasis_ar": "يُظهر نوع الطائرة في وضع قوي؛ صورة أرشيفية عامة وليست للحادث.",
+    "description_en": "An intact F-16 seen from below in flight; a generic file photo.",
+    "description_ar": "مقاتلة إف-16 سليمة تظهر من الأسفل أثناء الطيران؛ صورة أرشيفية عامة.",
+    "emphasis_en": "Shows the jet type only, not the incident.",
+    "emphasis_ar": "يُظهر طراز المقاتلة فقط لا الحادث.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -876,34 +810,15 @@
     "article_index": 9,
     "outlet_id": "al-ain-news",
     "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/05/216-061520-unmanned-boat-america-rescue_700x400.jpg",
-    "article_url": "https://al-ain.com/article/unmanned-boat-america-rescue",
+    "url": "https://cdn.al-ain.com/images/2026/12/05/113-113502-iran-fighter-jet-crash_700x400.jpg",
+    "article_url": "https://al-ain.com/article/iran-fighter-jet-crash",
     "depicts": [
      "military_hardware"
     ],
-    "description_en": "A grey Corsair uncrewed boat speeding through waves, apparently a maker's photo.",
-    "description_ar": "قارب كورساير مسيّر رمادي يشق الأمواج بسرعة، ويبدو أنها صورة من الشركة المصنّعة.",
-    "emphasis_en": "Puts the US rescue technology, not the crash, in front of the reader.",
-    "emphasis_ar": "يضع تقنية الإنقاذ الأميركية، لا الحادث، أمام القارئ.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 11,
-    "outlet_id": "al-mayadeen",
-    "camp": "iran-allies",
-    "url": "https://media-front.almayadeen.net/media/image/2023/5/25/821ea2ee-0824-4459-8216-cdeba35d5bf4.jpg?v=6&width=1000",
-    "article_url": "https://staging-ar.almayadeen.net/news/politics/%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D8%A7%D9%84%D8%B3%D8%A8%D8%A8-%D9%82%D9%8A%D8%AF",
-    "depicts": [
-     "military_hardware"
-    ],
-    "description_en": "An F-16 with landing gear down against a cloudy sky.",
-    "description_ar": "مقاتلة إف-16 بعجلات هبوط ممدودة في سماء غائمة.",
-    "emphasis_en": "Shows the aircraft type intact; a generic file photo, not the crash.",
-    "emphasis_ar": "يُظهر نوع الطائرة سليمة؛ صورة أرشيفية عامة وليست للحادث.",
+    "description_en": "An F-16 taking off with afterburner lit; a generic file photo.",
+    "description_ar": "مقاتلة إف-16 تقلع والحارق اللاحق مشتعل؛ صورة أرشيفية عامة.",
+    "emphasis_en": "Shows US air power in action rather than the crash.",
+    "emphasis_ar": "يُبرز القوة الجوية الأمريكية في العمل بدلاً من الحادث.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -911,7 +826,26 @@
     "matches_story": "no"
    },
    {
-    "article_index": 12,
+    "article_index": 10,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/05/216-061520-unmanned-boat-america-rescue_700x400.jpg",
+    "article_url": "https://al-ain.com/article/unmanned-boat-america-rescue",
+    "depicts": [
+     "military_hardware"
+    ],
+    "description_en": "A grey Corsair unmanned surface boat speeding across the sea.",
+    "description_ar": "زورق كورسير رمادي غير مأهول يندفع فوق سطح البحر.",
+    "emphasis_en": "Puts US rescue and surveillance technology at the centre.",
+    "emphasis_ar": "يضع تقنية الإنقاذ والرصد الأمريكية في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 13,
     "outlet_id": "alhurra",
     "camp": "united-states",
     "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-06-07T051942Z_1069391327_RC2COLAJP360_RTRMADP_3_IRAN-CRISIS-USA-CEASEFIRE.jpg?fit=1000%2C714&ssl=1",
@@ -919,35 +853,15 @@
     "depicts": [
      "military_hardware"
     ],
-    "description_en": "An F-16 refuelling from a tanker at night over the lit-up Palm Jumeirah in Dubai.",
-    "description_ar": "مقاتلة إف-16 تتزود بالوقود من طائرة صهريج ليلاً فوق نخلة جميرا المضاءة في دبي.",
-    "emphasis_en": "Shows routine US air operations in the Gulf; a file photo, not the crash.",
-    "emphasis_ar": "يُظهر عمليات جوية أميركية روتينية في الخليج؛ صورة أرشيفية وليست للحادث.",
+    "description_en": "An F-16 refuelling from a tanker at night above Dubai's Palm island; a file photo.",
+    "description_ar": "مقاتلة إف-16 تتزود بالوقود من طائرة صهريج ليلاً فوق جزيرة النخلة في دبي؛ صورة أرشيفية.",
+    "emphasis_en": "Shows routine US air operations in the Gulf, not the crash.",
+    "emphasis_ar": "يُظهر عمليات جوية أمريكية اعتيادية في الخليج لا الحادث.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
     "matches_story": "no"
-   },
-   {
-    "article_index": 13,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909156/1200/630/1-1909156.png",
-    "article_url": "https://www.skynewsarabia.com/world/1909157-%D9%82%D8%A7%D8%B1%D8%A8-%D9%85%D8%B3%D9%8A%D8%B1-%D9%8A%D9%86%D9%82%D8%B0-%D8%B7%D9%8A%D8%A7%D8%B1%D8%A7-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
-    "depicts": [
-     "map_graphic",
-     "military_hardware"
-    ],
-    "description_en": "Infographic of the Corsair uncrewed boat listing its length, range and payload.",
-    "description_ar": "إنفوغرافيك لقارب كورساير المسيّر يعرض طوله ومداه وحمولته.",
-    "emphasis_en": "Frames the story around the rescue boat's technical capabilities.",
-    "emphasis_ar": "يؤطر القصة حول القدرات التقنية لقارب الإنقاذ.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
    }
   ]
  }

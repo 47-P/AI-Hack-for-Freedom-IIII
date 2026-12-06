@@ -1,0 +1,800 @@
+{
+ "id": "f8658edc8279",
+ "headline_ar": "آيزنكوت يسابق المهلة لتشكيل حكومة إسرائيلية وسط خلاف التجنيد ودعم الأحزاب العربية",
+ "headline_en": "Eisenkot races the deadline to form an Israeli government amid disputes over conscription and Arab party support",
+ "summary_ar": "يسعى زعيم حزب «يشار» غادي آيزنكوت، المكلف من الرئيس هرتسوغ، إلى تشكيل حكومة قبل انتهاء المهلة يوم الأحد 6 ديسمبر. ويتفاوض مع الأحزاب الحريدية التي تختلف معه حول تجنيد طلاب المعاهد الدينية، ويدرس بديلاً هو «حكومة طوارئ وطنية» أقلية بدعم عربي من الخارج. ويعقّد المشهد رفض بينيت حكومة تعتمد على القائمة المشتركة وانفصال ستة من نوابه للتفاوض مع آيزنكوت.",
+ "summary_en": "Yashar leader Gadi Eisenkot, tasked by President Herzog, is trying to form a government before the mandate ends on Sunday, 6 December. He is negotiating with Haredi parties that disagree with him over drafting yeshiva students, and is weighing a fallback minority 'national emergency government' backed by Arab parties from outside the coalition. Bennett's refusal to accept a government relying on the Joint List, and the split of six of his MKs to negotiate with Eisenkot, complicate the picture.",
+ "first_seen": "2026-12-04T15:02:11Z",
+ "last_updated": "2026-12-05T23:58:33Z",
+ "article_count": 11,
+ "outlet_count": 8,
+ "coverage": {
+  "saudi-arabia": 1,
+  "qatar": 1,
+  "israel": 4,
+  "uae": 3,
+  "united-states": 2
+ },
+ "missing_camps": [
+  "iran-allies",
+  "european",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "iran-allies",
+   "european"
+  ],
+  "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and European public broadcasters.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها وهيئات البث العامة الأوروبية."
+ },
+ "emotion_avg": 22,
+ "emotion_by_camp": {
+  "saudi-arabia": 20,
+  "qatar": 20,
+  "israel": 24,
+  "uae": 17,
+  "united-states": 30
+ },
+ "tags": [
+  "Israel",
+  "Israeli politics",
+  "Coalition talks",
+  "Knesset"
+ ],
+ "tags_ar": [
+  "إسرائيل",
+  "السياسة الإسرائيلية",
+  "مفاوضات الائتلاف",
+  "الكنيست"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/04/1908969/1200/630/1-1908969.jpg",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1909159-%D8%A7%D9%84%D8%A7%D8%A6%D8%AA%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%88%D8%A7%D8%B3%D8%B9-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D9%87%D8%B0%D9%87-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5349527",
+   "title": "آيزنكوت يلوّح بتشكيل «حكومة أقلية»",
+   "title_en": "Eisenkot brandishes a «minority government»",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1903467.jpeg.webp?VersionId=j1sK30vEARWjcghOdPnE.xqvz39sY1iY",
+   "published_at": "2026-12-05T23:58:33Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ناقلات مخالفة",
+     "text_en": "violating tankers",
+     "why_ar": "وصف «الحرس الثوري» المنقول يجرّم الناقلات المستهدفة",
+     "why_en": "The quoted IRGC wording casts the targeted tankers as offenders"
+    }
+   ],
+   "framing_ar": "العنوان عن حكومة أقلية لآيزنكوت، لكن النص يتناول هجمات على ناقلات في مضيق هرمز ولا يتطرق للحكومة.",
+   "framing_en": "The headline is about an Eisenkot minority government, but the body covers tanker attacks in Hormuz and never addresses the government."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2026/12/6/%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%a8%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%82%d8%a8%d9%8a%d9%84?traffic_source=rss",
+   "title": "توقعات بإعلان حكومة آيزنكوت قُبيل انتهاء المهلة الدستورية الأحد",
+   "title_en": "Eisenkot government expected to be announced just before constitutional deadline on Sunday",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/11/epa_6b07e7c0656b-1795680192.jpg?resize=1920%2C1440",
+   "published_at": "2026-12-05T19:56:11Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "حكومة التهرب من الخدمة العسكرية",
+     "text_en": "government of draft evasion",
+     "why_ar": "عبارة بينيت المنقولة تصف الحكومة بشكل سلبي",
+     "why_en": "Bennett's quoted phrase brands the government negatively"
+    },
+    {
+     "text": "تسير وأعينها مفتوحة على مصراعيها نحو كارثة",
+     "text_en": "walking with eyes wide open toward disaster",
+     "why_ar": "تهويل منقول عن بينيت",
+     "why_en": "Alarmist language quoted from Bennett"
+    }
+   ],
+   "framing_ar": "يقدّم المسعى كمحاولة لإنهاء حكم نتنياهو، مع إبراز دعم القائمة المشتركة كحزام أمان.",
+   "framing_en": "Frames the effort as a bid to end Netanyahu's rule, highlighting Joint List support as a safety belt."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMlh6QUFXeXp1d0R0WGxCeW55OFhCVk9UYWpCeW5FdUxuU1VIWk5XNlpMWUZzWlpEb0hJWlFzMUFQdndqT1hmTFZ0bmdZQWZUOURmVklLN0hRa3o4TUhHN2QwZXk1QVpCRVZyb2dTXzZNbFNQeENCUkQ0aHlBY2RGeGtCTWFNamFfdHc?oc=5",
+   "title": "بينيت ينفي التواطؤ مع نتنياهو: \"آيزنكوت لا يرغب حقاً في حكومة وحدة\"",
+   "title_en": "Bennett denies collusion with Netanyahu: 'Eisenkot doesn't really want a unity government'",
+   "image": "",
+   "published_at": "2026-12-05T18:47:48Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "التواطؤ",
+     "text_en": "collusion",
+     "why_ar": "كلمة اتهامية تُطرح ثم تُنفى",
+     "why_en": "An accusatory word raised in order to be denied"
+    }
+   ],
+   "framing_ar": "يقدّم رواية بينيت ويحمّل آيزنكوت مسؤولية غياب حكومة الوحدة.",
+   "framing_en": "Presents Bennett's version, putting the onus for no unity government on Eisenkot."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1VaTlg4eGhBUTh3emVDNHZGRzk0TVNUZGlhT284VWZha2hzZkJGUmlIYkRrMzZsbXZMNEVrdDBjR2tlZWdZMHpkVU1WVU10MTdWQ1p3SkUxdms2cWJHTjcxY0tYbWVkRTB5Y2ZOTWh5NUx4RzdQMnIyZUlJMG9lU2x3aFNfSVhHenc?oc=5",
+   "title": "إسرائيل: اليهود الأرثوذكس يقتربون من التوصل إلى اتفاق مع غادي آيزنكوت",
+   "title_en": "Israel: Orthodox Jews close to reaching an agreement with Gadi Eisenkot",
+   "image": "",
+   "published_at": "2026-12-05T18:02:42Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدّم المفاوضات مع الحريديم على أنها تقترب من النجاح.",
+   "framing_en": "Presents Haredi talks as nearing success."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfYW5KV1lJdE5aQzdnVG5SSzdVd1F6RjRULWxlajA1SzUtNkl6Tjh1aF9IcXA4Y05RZGE1N1VJNEp4VVRmbWtQSU9hVFhXNF84bk1Ja3k1elJEeHFjanROWkpod1NBcEk?oc=5",
+   "title": "مهلة الـ28 يوما تحسم المشهد.. آيزنكوت يضع اللمسات الأخيرة لحكومته",
+   "title_en": "The 28-day deadline settles the scene.. Eisenkot puts final touches on his government",
+   "image": "",
+   "published_at": "2026-12-05T18:32:22Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يصوّر تشكيل الحكومة على أنه شبه منجز.",
+   "framing_en": "Portrays the government as nearly complete."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1909234-%D8%A7%D9%84%D8%AA%D8%AC%D9%86%D9%8A%D8%AF-%D9%8A%D8%B9%D9%82%D8%AF-%D9%85%D8%B3%D8%A7%D8%B9%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9",
+   "title": "\"التجنيد\" يعقد مساعي آيزنكوت لتشكيل حكومة إسرائيلية",
+   "title_en": "'Conscription' complicates Eisenkot's efforts to form an Israeli government",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909233/1200/630/1-1909233.JPG",
+   "published_at": "2026-12-05T18:03:57Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركّز على بند التحقق من حضور طلاب المعاهد الدينية كعقبة قانونية وسياسية.",
+   "framing_en": "Focuses on the yeshiva attendance clause as the legal and political obstacle."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1909159-%D8%A7%D9%84%D8%A7%D8%A6%D8%AA%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%88%D8%A7%D8%B3%D8%B9-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D9%87%D8%B0%D9%87-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+   "title": "من الائتلاف الواسع إلى حكومة الطوارئ.. هذه خيارات إيزنكوت",
+   "title_en": "From a broad coalition to an emergency government.. these are Eisenkot's options",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/04/1908969/1200/630/1-1908969.jpg",
+   "published_at": "2026-12-05T07:15:44Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تحليل تفسيري لخيارات آيزنكوت الثلاثة، بما فيها عرض نتنياهو لحكومة وحدة.",
+   "framing_en": "Explanatory breakdown of Eisenkot's options, including Netanyahu's unity offer."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5peUVKd1F2RXdGbkpWRXpNcU1uaFNFcVN2Uk1BUFliTVY2azBRSW5PcWxOb2ZHRFFtQ3E4T0hRQmhJTmd6VHRodjEzczBpbFlVRDJPMm1QbExUUWJ3YmxzUE9saTFGMmZ3?oc=5",
+   "title": "ستة نواب يتحدّون بينيت ويفاوضون آيزنكوت",
+   "title_en": "Six MKs defy Bennett and negotiate with Eisenkot",
+   "image": "",
+   "publisher_url": "https://www.makan.org.il/content/news/makan-news/1126631/",
+   "photo": "https://www.kan.org.il/media/aquaqrb1/screenshot-2025-12-23-140432.webp?rmode=pad&width=1200&height=630",
+   "published_at": "2026-12-05T10:59:34Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "يتحدّون بينيت",
+     "text_en": "defy Bennett",
+     "why_ar": "يصوّر الانفصال كمواجهة شخصية",
+     "why_en": "Casts the split as a personal confrontation"
+    },
+    {
+     "text": "كذب",
+     "text_en": "a lie",
+     "why_ar": "نفي حاد منقول عن بينيت",
+     "why_en": "Bennett's sharp quoted denial"
+    }
+   ],
+   "framing_ar": "يركّز على صراع بينيت مع النواب الستة وأبعاده القانونية.",
+   "framing_en": "Centres on Bennett's clash with the six MKs and its legal angles."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tU1FaMUxKOThGalFfSVJEVjg5ZWd1elVIM3J0d1Y1V25HR3FGeFg4ZGVBcG5XUTRCQ2tKUEVnb0NvNGs3RzdaaTBxS0lvMGJGSlZwX1paTGtwM1lMUHl2Q004N3AtRUVhNE1TbXhrSGJaem8?oc=5",
+   "title": "آيزنكوت أمام خمسة سيناريوهات لتشكيل الحكومة وسط انقسامات سياسية",
+   "title_en": "Eisenkot faces five scenarios for forming the government amid political divisions",
+   "image": "",
+   "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1126621/",
+   "photo": "https://www.kan.org.il/media/aljohtoo/%d7%a2%d7%95%d7%aa%d7%a7-%d7%a9%d7%9c-%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%9c%d7%9c%d7%90-%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-2.webp?rmode=pad&width=1200&height=630",
+   "published_at": "2026-12-05T09:10:10Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يبرز انقسامات القائمة المشتركة ومطالب التجمع بمقابل سياسي.",
+   "framing_en": "Highlights Joint List divisions and Balad's demand for a political price."
+  },
+  {
+   "outlet_id": "alhurra",
+   "url": "https://alhurra.com/59415",
+   "title": "الكنيست الجديد يقلب معادلات ائتلاف نتنياهو",
+   "title_en": "The new Knesset overturns the equations of Netanyahu's coalition",
+   "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-02T123044Z_1438652259_RC2NZOA9A943_RTRMADP_3_ISRAEL-POLITICS.jpg?fit=1200%2C800&ssl=1",
+   "published_at": "2026-12-04T18:31:03Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "يقلب معادلات",
+     "text_en": "overturns the equations",
+     "why_ar": "صياغة درامية لتحوّل موازين القوى",
+     "why_en": "Dramatic phrasing for the power shift"
+    }
+   ],
+   "framing_ar": "يصوّر معسكر التغيير وهو يفكك إرث ائتلاف نتنياهو التشريعي.",
+   "framing_en": "Shows the change camp unwinding Netanyahu's coalition's legislative legacy."
+  },
+  {
+   "outlet_id": "al-monitor",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZWZfVDBYeG5KbXJDTnJHb3Q2ZHVtZExnYUxGSWJXQmQyeE1DZUFsSm9oRDNfY3RVVHQwZlA0WmtYLXpOYy1CeHFpS1I1SUIteDhXMF84bi01UFdOMndlaF9hNU45SkNkVnBKcGRudkpEZ3A5Umg1allTeU9NT1JLampoVllHUHNpT21qbnVBbkhhRkJGbXpCZlY2cHJnN1E2SnkteGJNMDQwR1VZWDdTUXg5b2M?oc=5",
+   "title": "أيزنكوت يقترب من السلطة: ما الذي سيتغير بالنسبة لإسرائيل والمنطقة؟",
+   "title_en": "Eisenkot nears power: what will change for Israel and the region?",
+   "image": "",
+   "publisher_url": "https://www.al-monitor.com/ar/originals/2026/12/ayznkwt-yqtrb-mn-alsltt-ma-aldhy-sytghyr-balnsbt-lasrayyl-walmntqt",
+   "published_at": "2026-12-04T15:02:11Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "بديلاً حقيقياً",
+     "text_en": "a real alternative",
+     "why_ar": "تقييم إيجابي لآيزنكوت",
+     "why_en": "A favourable judgement of Eisenkot"
+    },
+    {
+     "text": "نجا منها بأعجوبة",
+     "text_en": "miraculously survived",
+     "why_ar": "سرد بطولي لسيرته",
+     "why_en": "Heroic biographical narrative"
+    }
+   ],
+   "framing_ar": "تحليل يقدّم آيزنكوت كقائد جديد ينهي حقبة نتنياهو التاريخية.",
+   "framing_en": "Analysis casting Eisenkot as a new leader ending Netanyahu's historic era.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "كُلّف غادي آيزنكوت زعيم حزب «يشار» بتشكيل الحكومة الإسرائيلية الجديدة.",
+   "text_en": "Gadi Eisenkot, leader of the Yashar party, is tasked with forming the new Israeli government.",
+   "highlights_ar": [
+    "غادي آيزنكوت",
+    "الحكومة الإسرائيلية"
+   ],
+   "highlights_en": [
+    "Gadi Eisenkot",
+    "Israeli government"
+   ]
+  },
+  {
+   "text_ar": "تنتهي المهلة الممنوحة له يوم الأحد 6 ديسمبر، ويمكن للرئيس هرتسوغ تمديدها حتى 14 يوماً.",
+   "text_en": "His mandate expires on Sunday, 6 December, and President Herzog can extend it by up to 14 days.",
+   "highlights_ar": [
+    "الأحد 6 ديسمبر",
+    "هرتسوغ",
+    "14 يوماً"
+   ],
+   "highlights_en": [
+    "Sunday, 6 December",
+    "Herzog",
+    "14 days"
+   ]
+  },
+  {
+   "text_ar": "يدرس آيزنكوت تشكيل حكومة طوارئ وطنية محدودة القاعدة إذا تعذّر الائتلاف الواسع.",
+   "text_en": "Eisenkot is considering a narrow national emergency government if a broad coalition fails.",
+   "highlights_ar": [
+    "حكومة طوارئ وطنية",
+    "الائتلاف الواسع"
+   ],
+   "highlights_en": [
+    "national emergency government",
+    "broad coalition"
+   ]
+  },
+  {
+   "text_ar": "الخلاف حول تجنيد الحريديم يعرقل الاتفاق مع حزب يهدوت هتوراه.",
+   "text_en": "The dispute over Haredi conscription is holding up a deal with United Torah Judaism.",
+   "highlights_ar": [
+    "تجنيد الحريديم",
+    "يهدوت هتوراه"
+   ],
+   "highlights_en": [
+    "Haredi conscription",
+    "United Torah Judaism"
+   ]
+  },
+  {
+   "text_ar": "رفض نفتالي بينيت حكومة تعتمد على القائمة المشتركة، بينما واصل ستة نواب من حزبه التفاوض مع آيزنكوت.",
+   "text_en": "Naftali Bennett rejected a government relying on the Joint List, while six MKs from his party kept negotiating with Eisenkot.",
+   "highlights_ar": [
+    "نفتالي بينيت",
+    "القائمة المشتركة",
+    "ستة نواب"
+   ],
+   "highlights_en": [
+    "Naftali Bennett",
+    "Joint List",
+    "six MKs"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "نواب القائمة المشتركة ملتزمون بدعم تشكيل حكومة آيزنكوت",
+   "claim_en": "Joint List MKs are committed to backing an Eisenkot government",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "makan-33"
+   ]
+  },
+  {
+   "claim_ar": "الأحزاب الحريدية تقترب من اتفاق مع آيزنكوت",
+   "claim_en": "The ultra-Orthodox parties are close to a deal with Eisenkot",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [
+    "israel",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "makan-33",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "تعهّد آيزنكوت بعدم طلب تمديد المهلة",
+   "claim_en": "Eisenkot pledged not to seek an extension of the mandate",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "makan-33"
+   ]
+  },
+  {
+   "claim_ar": "بينيت حاول إفشال تشكيل الحكومة ولم يكن مستعداً للسماح لآيزنكوت بتشكيلها",
+   "claim_en": "Bennett tried to thwart the government and was unwilling to let Eisenkot form it",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "makan-33"
+   ],
+   "disputed_by_outlets": [
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الائتلاف المحتمل يملك 48 مقعداً",
+   "claim_en": "The prospective coalition holds 48 seats",
+   "asserted_by": [
+    "israel",
+    "qatar"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "makan-33"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الحكومة البديلة الضيقة",
+   "concept_en": "The narrow fallback government",
+   "terms": [
+    {
+     "term": "حكومة أقلية",
+     "term_en": "minority government",
+     "camps": [
+      "israel",
+      "qatar",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "asharq-al-awsat",
+      "makan-33"
+     ]
+    },
+    {
+     "term": "حكومة طوارئ وطنية",
+     "term_en": "national emergency government",
+     "camps": [
+      "qatar",
+      "uae"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "حكومة ضيقة",
+     "term_en": "narrow government",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "النواب الستة الذين تركوا كتلة بينيت",
+   "concept_en": "The six MKs who left Bennett's faction",
+   "terms": [
+    {
+     "term": "نواب منشقين",
+     "term_en": "defector MKs",
+     "camps": [
+      "israel",
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "makan-33"
+     ]
+    },
+    {
+     "term": "النواب المنفصلين",
+     "term_en": "the separated MKs",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
+    {
+     "term": "يتحدّون بينيت",
+     "term_en": "defying Bennett",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "إعفاء الحريديم من الخدمة العسكرية",
+   "concept_en": "Haredi exemption from military service",
+   "terms": [
+    {
+     "term": "حكومة التهرب من الخدمة العسكرية",
+     "term_en": "draft-dodging government",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "إعفاء طلاب المعاهد الدينية من الخدمة العسكرية",
+     "term_en": "exempting yeshiva students from military service",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الدعم العربي من خارج الائتلاف",
+   "concept_en": "Arab support from outside the coalition",
+   "terms": [
+    {
+     "term": "حزام أمان",
+     "term_en": "safety belt",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "شبكة أمان سياسية",
+     "term_en": "political safety net",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "بينيت بوصفه عائقاً (وهو ينفي)",
+   "villain_en": "Bennett as an obstacle (he denies it)",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "ائتلاف نتنياهو السابق وتعديلاته القضائية",
+   "villain_en": "Netanyahu's former coalition and its judicial changes",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "آيزنكوت بوصفه بديلاً حقيقياً",
+   "hero_en": "Eisenkot as a real alternative"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "i24news-arabic",
+   "reason_en": "Backed by the Israeli state, a party to this story (The next government of the Israeli state is the subject of the talks).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة المقبلة لدولة إسرائيل هي موضوع المفاوضات)."
+  },
+  {
+   "outlet_id": "makan-33",
+   "reason_en": "Backed by the Israeli state, a party to this story (The next government of the Israeli state is the subject of the talks).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة المقبلة لدولة إسرائيل هي موضوع المفاوضات)."
+  }
+ ],
+ "quiz": {
+  "article_index": 10,
+  "outlet_id": "al-monitor",
+  "camp": "united-states",
+  "headline": "أيزنكوت يقترب من السلطة: ما الذي سيتغير بالنسبة لإسرائيل والمنطقة؟",
+  "headline_en": "Eisenkot nears power: what will change for Israel and the region?",
+  "why_en": "The headline frames the story around what will change for 'Israel and the region,' an outward-looking regional-impact angle typical of US-backed Arabic outlets that explain events for a broad Arab audience.",
+  "why_ar": "يركّز العنوان على ما سيتغير «بالنسبة لإسرائيل والمنطقة»، وهي زاوية تفسيرية تتناول الأثر الإقليمي، وهو ما يميّز المنابر العربية المدعومة أمريكياً الموجّهة لجمهور عربي واسع."
+ },
+ "visuals": {
+  "summary_en": "All photos show politicians rather than events: Asharq Al-Awsat shows Eisenkot in a relaxed meeting with opposition figures, Al Jazeera and Sky News Arabia show Eisenkot alone at party events, Makan 33 shows Bennett and an Eisenkot–Netanyahu pairing, and Alhurra shows Netanyahu seated in the Knesset.",
+  "summary_ar": "تُظهر جميع الصور سياسيين لا أحداثاً ميدانية: الشرق الأوسط تعرض آيزنكوت في لقاء ودي مع شخصيات معارضة، والجزيرة وسكاي نيوز عربية تعرضان آيزنكوت منفرداً، ومكان 33 تعرض بينيت وصورة تجمع آيزنكوت ونتنياهو، والحرة تعرض نتنياهو جالساً في الكنيست.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed Eisenkot smiling in an informal meeting with other opposition leaders, emphasising coalition-building.",
+    "line_ar": "عرضت الشرق الأوسط آيزنكوت مبتسماً في لقاء غير رسمي مع قادة معارضين، مبرزةً بناء الائتلاف."
+   },
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera Arabic showed Eisenkot alone sipping coffee in front of his party's backdrop.",
+    "line_ar": "عرضت الجزيرة آيزنكوت منفرداً يحتسي القهوة أمام خلفية حزبه."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed Eisenkot alone, once at a press podium with papers and once in a close-up portrait.",
+    "line_ar": "عرضت سكاي نيوز عربية آيزنكوت منفرداً، مرة على منصة صحفية ومرة في صورة مقربة."
+   },
+   {
+    "camp": "israel",
+    "line_en": "Makan 33 showed Bennett at a podium and a composite setting Eisenkot against Netanyahu, highlighting political rivalry.",
+    "line_ar": "عرضت مكان 33 بينيت على منصة وصورة مركبة تضع آيزنكوت مقابل نتنياهو، مبرزةً التنافس السياسي."
+   },
+   {
+    "camp": "united-states",
+    "line_en": "Alhurra showed Netanyahu seated in the Knesset, keeping the focus on his coalition.",
+    "line_ar": "عرضت الحرة نتنياهو جالساً في الكنيست، مركّزةً على ائتلافه."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1903467.jpeg.webp?VersionId=j1sK30vEARWjcghOdPnE.xqvz39sY1iY",
+    "article_url": "https://aawsat.com/node/5349527",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Eisenkot, Lapid, Lieberman and other politicians chat around a coffee table in a living room.",
+    "description_ar": "آيزنكوت ولابيد وليبرمان وسياسيون آخرون يتحادثون حول طاولة في غرفة جلوس.",
+    "emphasis_en": "Puts a friendly, informal opposition alliance in front of the reader.",
+    "emphasis_ar": "يضع أمام القارئ تحالفاً معارضاً ودياً وغير رسمي.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/11/epa_6b07e7c0656b-1795680192.jpg?resize=1920%2C1440",
+    "article_url": "https://www.aljazeera.net/news/2026/12/6/%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%a8%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%82%d8%a8%d9%8a%d9%84?traffic_source=rss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Eisenkot drinks from a small cup in front of a blue Yashar party backdrop.",
+    "description_ar": "آيزنكوت يشرب من فنجان صغير أمام خلفية زرقاء لحزب ياشار.",
+    "emphasis_en": "Shows the candidate alone in a calm, personal moment.",
+    "emphasis_ar": "يُظهر المرشح منفرداً في لحظة هادئة وشخصية.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/05/1909233/1200/630/1-1909233.JPG",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1909234-%D8%A7%D9%84%D8%AA%D8%AC%D9%86%D9%8A%D8%AF-%D9%8A%D8%B9%D9%82%D8%AF-%D9%85%D8%B3%D8%A7%D8%B9%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Eisenkot holds papers at a podium beside an Israeli flag as cameramen film.",
+    "description_ar": "آيزنكوت يحمل أوراقاً على منصة بجانب علم إسرائيلي بينما يصوّره مصورون.",
+    "emphasis_en": "Frames Eisenkot as a leader making a formal statement.",
+    "emphasis_ar": "يقدّم آيزنكوت قائداً يدلي ببيان رسمي.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/04/1908969/1200/630/1-1908969.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1909159-%D8%A7%D9%84%D8%A7%D8%A6%D8%AA%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%88%D8%A7%D8%B3%D8%B9-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D9%87%D8%B0%D9%87-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Close-up portrait of Eisenkot with a serious expression.",
+    "description_ar": "صورة مقربة لآيزنكوت بملامح جادة.",
+    "emphasis_en": "Centres the person facing difficult choices.",
+    "emphasis_ar": "يضع في المركز الشخص الذي يواجه خيارات صعبة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 7,
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/aquaqrb1/screenshot-2025-12-23-140432.webp?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/1126631/",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Naftali Bennett speaks at a podium between Israeli flags.",
+    "description_ar": "نفتالي بينيت يتحدث على منصة بين علمين إسرائيليين.",
+    "emphasis_en": "Puts Bennett, whose MKs are splitting off, at the centre.",
+    "emphasis_ar": "يضع بينيت، الذي ينشق عنه نوابه، في المركز.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 8,
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/aljohtoo/%d7%a2%d7%95%d7%aa%d7%a7-%d7%a9%d7%9c-%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%9c%d7%9c%d7%90-%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-2.webp?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1126621/",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Composite image of Netanyahu and Eisenkot side by side, both speaking.",
+    "description_ar": "صورة مركبة لنتنياهو وآيزنكوت جنباً إلى جنب وهما يتحدثان.",
+    "emphasis_en": "Frames the story as a contest between Eisenkot and Netanyahu.",
+    "emphasis_ar": "يقدّم القصة كمنافسة بين آيزنكوت ونتنياهو.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 9,
+    "outlet_id": "alhurra",
+    "camp": "united-states",
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-02T123044Z_1438652259_RC2NZOA9A943_RTRMADP_3_ISRAEL-POLITICS.jpg?fit=1200%2C800&ssl=1",
+    "article_url": "https://alhurra.com/59415",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Netanyahu sits with another minister in the Knesset chamber.",
+    "description_ar": "نتنياهو يجلس مع وزير آخر في قاعة الكنيست.",
+    "emphasis_en": "Keeps the focus on Netanyahu and parliament rather than Eisenkot.",
+    "emphasis_ar": "يبقي التركيز على نتنياهو والبرلمان بدلاً من آيزنكوت.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}
