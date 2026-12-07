@@ -1,0 +1,350 @@
+{
+ "id": "de33db9b2572",
+ "headline_ar": "آيزنكوت والأحزاب الحريدية: مفاوضات تشكيل الحكومة بين التعثر والاقتراب من اتفاق",
+ "headline_en": "Eisenkot and the Haredi parties: coalition talks between deadlock and a near-deal",
+ "summary_ar": "يتفاوض غادي آيزنكوت، المكلف بتشكيل الحكومة الإسرائيلية، مع تحالف «يهدوت هتوراة» الحريدي قبيل انتهاء تفويضه، ويتمحور الخلاف حول قانون تجنيد الحريديم. تختلف التغطيات في تقدير مدى قرب الاتفاق، بين من يبرز استمرار الخلافات ومن يتحدث عن اقتراب التوصل إليه.",
+ "summary_en": "Gadi Eisenkot, tasked with forming Israel's government, is negotiating with the Haredi United Torah Judaism alliance as his mandate nears expiry, with the Haredi conscription law at the core. Coverage differs on how close a deal is, some stressing ongoing disputes, others an approaching agreement.",
+ "first_seen": "2026-12-05T18:02:42Z",
+ "last_updated": "2026-12-06T20:14:46Z",
+ "article_count": 3,
+ "outlet_count": 3,
+ "coverage": {
+  "israel": 2,
+  "iran-allies": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "uae",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "iran-allies",
+   "israel"
+  ],
+  "note_en": "Covered almost only by outlets aligned with Iran and its allies and Israeli outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 18,
+ "emotion_by_camp": {
+  "israel": 25,
+  "iran-allies": 5
+ },
+ "tags": [
+  "Israel",
+  "Israeli Politics",
+  "Haredi Conscription",
+  "Government Formation"
+ ],
+ "tags_ar": [
+  "إسرائيل",
+  "السياسة الإسرائيلية",
+  "تجنيد الحريديم",
+  "تشكيل الحكومة"
+ ],
+ "image": null,
+ "articles": [
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FcHVDdk4yQ2RleWZ6aWx6aUFpSlliVGRhTU5mcTBOdHJSMzJ1ZTZUZVd4UnNhQzlmTVJiOGQ1bFE2ZWt2VUVjakVoTmRfOWg2cGpFRlJHM1ZlMmRVcXVJei12d0pLRUIwM0pWUDEzLThvTl83cFRJamNDRQ?oc=5",
+   "title": "استمرار الخلافات الجوهرية بين ايزنكوت وياهدوت هتوراة",
+   "title_en": "Fundamental disputes continue between Eisenkot and United Torah Judaism",
+   "image": "",
+   "publisher_url": "https://www.makan.org.il/makan/content/news/makan-news/p-11711/1127022/",
+   "photo": "https://www.kan.org.il/media/e2vpecyg/%d7%a2%d7%95%d7%aa%d7%a7-%d7%a9%d7%9c-%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%9c%d7%9c%d7%90-%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-4.webp?rmode=pad&width=1200&height=630",
+   "published_at": "2026-12-06T20:14:46Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "جهات تتماهى مع أعدائنا، وتريد أن تنتصر إيران على إسرائيل",
+     "text_en": "parties that identify with our enemies and want Iran to defeat Israel",
+     "why_ar": "اقتباس من وزير ليكودي يصم الأحزاب العربية بالعداء",
+     "why_en": "Quoted Likud minister brands Arab parties as enemy-aligned"
+    },
+    {
+     "text": "قتلة ابنه",
+     "text_en": "his son's murderers",
+     "why_ar": "اقتباس يربط المفاوضات بهجوم السابع من أكتوبر بلغة عاطفية",
+     "why_en": "Quote ties the talks to October 7 in emotive terms"
+    },
+    {
+     "text": "تعرّض للخداع",
+     "text_en": "was deceived",
+     "why_ar": "اتهام مقتبس لآيزنكوت بالخداع",
+     "why_en": "Quoted accusation of deception against Eisenkot"
+    }
+   ],
+   "framing_ar": "تؤطر الحدث كمهمة متعثرة قبيل انتهاء المهلة، مع إبراز انتقادات اليمين لآيزنكوت.",
+   "framing_en": "Frames the talks as stalling near the deadline, foregrounding right-wing criticism of Eisenkot."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQbkFEMGxYZzJLYmt5UnlQc0Q4M0gzOHE2YmhIQUtXSWNyM1djODlsazByeWgtZDRnUmxpZUR1QWxabTVKZXgwYjdkMVJMZEJDVV8xTnhJUDFNVnhKeHZvb2syZHNNd3FmZ1RBbmJCV3FPTDZzamVDaU10RHktcFBaRTc3d01nb1Z4bmsxLUZSLWl2SEdrRnk5TXRVYVRmQ2tpRU1IZktXWU15R3BYUWtGUXY0TWFndWFrMUk1SFFOREJaYklyTzJEWW45d1Iyck1GeWdSUDZybHlzME9JeUNhUGJXS09uUUoxLTRDNk1FOTdTUGl2WnBVWmp3LUQ4UTI3bUNSOUpvcHRWYjE0azRfNHFfYVItYWd5TmY2TkkxcmxTaFVscTg2dEZwUUpia1JkcWluMTMwMUgza29FTTl1eTdLM0VETW42Yl9ncHpOS2s1ajdPbEs3UUsxb1pNM3BuM0wxbEpWeWNnWjBkeV9iS1NfYTViWlktTDBfNWY4bFlzOGhKNnRRbERPMjRBNy0tQmMzejVlX0FnTG45bV9iYWJudXEySzU4S3BUeWRNR0tDSTdvTnExRHVkSUE0SHFZaENtWk0ycnhJQlRxeFVZX0NYblBDY0FhQms2Z3dONXNkVnQtd2duM01PMTZLa3Vub3Y4YXpPdjdwUl9ablVR?oc=5",
+   "title": "وسائل إعلام إسرائيليّة: آيزنكوت: المفاوضات مع الحريديم لم تنضج بعد وسنواصلها بشكل مكث",
+   "title_en": "Israeli media: Eisenkot: talks with the Haredim have not matured yet and we will continue them intensively",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/latestnews/2026/12/6/%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%AF%D9%8A%D9%85-%D9%84%D9%85-%D8%AA%D9%86%D8%B6%D8%AC",
+   "published_at": "2026-12-06T19:53:44Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تنقل عن الإعلام الإسرائيلي أن المفاوضات لم تنضج وستستمر.",
+   "framing_en": "Relays via Israeli media that talks are unripe and will continue.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1VaTlg4eGhBUTh3emVDNHZGRzk0TVNUZGlhT284VWZha2hzZkJGUmlIYkRrMzZsbXZMNEVrdDBjR2tlZWdZMHpkVU1WVU10MTdWQ1p3SkUxdms2cWJHTjcxY0tYbWVkRTB5Y2ZOTWh5NUx4RzdQMnIyZUlJMG9lU2x3aFNfSVhHenc?oc=5",
+   "title": "إسرائيل: اليهود الأرثوذكس يقتربون من التوصل إلى اتفاق مع غادي آيزنكوت",
+   "title_en": "Israel: Orthodox Jews close to reaching a deal with Gadi Eisenkot",
+   "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-77745552",
+   "photo": "https://cdn.i24news.tv/uploads/cd/c2/6f/d8/7e/1d/2a/a1/4c/38/8c/90/08/c2/70/45/cdc26fd87e1d2aa14c388c9008c27045.jpg",
+   "published_at": "2026-12-05T18:02:42Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "قد تكون الساعات القليلة القادمة حاسمة بالنسبة للمستقبل السياسي لإسرائيل",
+     "text_en": "the next few hours may be decisive for Israel's political future",
+     "why_ar": "لغة تضخيمية تبرز الترقب",
+     "why_en": "Dramatizing language heightening suspense"
+    },
+    {
+     "text": "لقد انطلق القطار بالفعل",
+     "text_en": "the train has already left the station",
+     "why_ar": "اقتباس يوحي بحتمية الاتفاق",
+     "why_en": "Quote implying a deal is inevitable"
+    }
+   ],
+   "framing_ar": "تؤطر الحدث كاتفاق وشيك يمثل العقبة الأخيرة أمام حكومة آيزنكوت.",
+   "framing_en": "Frames the talks as a near-deal, the last hurdle before Eisenkot's government."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "غادي آيزنكوت يجري مفاوضات مع الأحزاب الحريدية بشأن تشكيل الحكومة.",
+   "text_en": "Gadi Eisenkot is holding negotiations with the Haredi parties over forming a government.",
+   "highlights_ar": [
+    "غادي آيزنكوت",
+    "مفاوضات",
+    "الأحزاب الحريدية"
+   ],
+   "highlights_en": [
+    "Gadi Eisenkot",
+    "negotiations",
+    "Haredi parties"
+   ]
+  },
+  {
+   "text_ar": "المفاوضات لم تُحسم بعد ولم يصدر رد نهائي من الحريديم.",
+   "text_en": "The talks are not yet concluded and no final answer has come from the Haredim.",
+   "highlights_ar": [
+    "لم تُحسم بعد",
+    "رد نهائي"
+   ],
+   "highlights_en": [
+    "not yet concluded",
+    "final answer"
+   ]
+  },
+  {
+   "text_ar": "يدور الخلاف الأساسي حول قانون تجنيد الحريديم وموقف الحاخامات.",
+   "text_en": "The core issue is the Haredi conscription law and the rabbis' position.",
+   "highlights_ar": [
+    "قانون تجنيد الحريديم",
+    "الحاخامات"
+   ],
+   "highlights_en": [
+    "Haredi conscription law",
+    "rabbis'"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الحريديم يقتربون من التوصل إلى اتفاق مع آيزنكوت.",
+   "claim_en": "The Haredim are close to reaching a deal with Eisenkot.",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-mayadeen",
+    "makan-33"
+   ]
+  },
+  {
+   "claim_ar": "الحاخامات تراجعوا عن تفاهمات سابقة ويرفضون الدعوة لتجنيد جميع غير الدارسين والرقابة البيومترية.",
+   "claim_en": "The rabbis backtracked on earlier understandings and reject calling for conscription of all non-students and biometric monitoring.",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "makan-33"
+   ],
+   "disputed_by_outlets": [
+    "i24news-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "اليهود الحريديم",
+   "concept_en": "Ultra-Orthodox Jews",
+   "terms": [
+    {
+     "term": "الأحزاب الحريدية",
+     "term_en": "the Haredi parties",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
+    {
+     "term": "الحريديم",
+     "term_en": "the Haredim",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "اليهود الأرثوذكس",
+     "term_en": "the Orthodox Jews",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "اليهود المتشددين",
+     "term_en": "the hardline Jews",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "israel",
+   "villain_ar": "لا أحد صراحة؛ تنقل مكان انتقادات لآيزنكوت من الليكود وحاخام صهيوني ديني",
+   "villain_en": "none explicitly; Makan quotes Likud and a religious-Zionist rabbi attacking Eisenkot",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "i24news-arabic",
+   "reason_en": "Backed by the Israeli state, a party to this story (Israeli government formation is the outlets' own state's domestic politics).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (تشكيل الحكومة الإسرائيلية شأن داخلي لدولة المنفذ)."
+  },
+  {
+   "outlet_id": "makan-33",
+   "reason_en": "Backed by the Israeli state, a party to this story (Israeli government formation is the outlets' own state's domestic politics).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (تشكيل الحكومة الإسرائيلية شأن داخلي لدولة المنفذ)."
+  }
+ ],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "وسائل إعلام إسرائيليّة: آيزنكوت: المفاوضات مع الحريديم لم تنضج بعد وسنواصلها بشكل مكث",
+  "headline_en": "Israeli media: Eisenkot: talks with the Haredim have not matured yet and we will continue them intensively",
+  "why_en": "The headline opens by attributing the news to \"Israeli media\" (وسائل إعلام إسرائيليّة), a sourcing formula typical of outlets that relay Israeli politics from the outside rather than reporting it directly.",
+  "why_ar": "يبدأ العنوان بنسب الخبر إلى \"وسائل إعلام إسرائيليّة\"، وهي صيغة إسناد شائعة لدى وسائل الإعلام التي تنقل الشأن الإسرائيلي من الخارج بدل تغطيته مباشرة."
+ },
+ "visuals": {
+  "summary_en": "Both photos come from Israel-camp outlets: Makan 33 shows the two negotiating figures side by side as a face-off, while i24NEWS Arabic shows a large crowd of Haredi men at a nighttime gathering, putting the community behind the party at the centre rather than the negotiators.",
+  "summary_ar": "الصورتان من وسيلتين في معسكر إسرائيل: مكان 33 تعرض الشخصيتين المتفاوضتين جنباً إلى جنب كمواجهة، بينما تعرض i24NEWS عربي حشداً كبيراً من الرجال الحريديم في تجمع ليلي، فتضع المجتمع الذي يقف خلف الحزب في الواجهة بدلاً من المفاوضين.",
+  "by_camp": [
+   {
+    "camp": "israel",
+    "line_en": "Makan 33 paired portraits of Eisenkot and a Haredi politician, while i24NEWS Arabic showed a crowd of Haredi men at a night event.",
+    "line_ar": "قرنت مكان 33 صورتي آيزنكوت وسياسي حريدي، بينما عرضت i24NEWS عربي حشداً من الرجال الحريديم في فعالية ليلية."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/e2vpecyg/%d7%a2%d7%95%d7%aa%d7%a7-%d7%a9%d7%9c-%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%9c%d7%9c%d7%90-%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-4.webp?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/makan/content/news/makan-news/p-11711/1127022/",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A composite of two head-and-shoulders portraits: Gadi Eisenkot on the left and an older Haredi man in a skullcap and glasses on the right, against a blue background.",
+    "description_ar": "صورة مركبة لوجهين: غادي آيزنكوت على اليسار ورجل حريدي مسن يرتدي قلنسوة ونظارة على اليمين، على خلفية زرقاء.",
+    "emphasis_en": "Frames the story as a personal standoff between the two negotiating sides, with both men looking serious.",
+    "emphasis_ar": "تقدم القصة كمواجهة شخصية بين طرفي التفاوض، مع ملامح جادة على الرجلين.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/cd/c2/6f/d8/7e/1d/2a/a1/4c/38/8c/90/08/c2/70/45/cdc26fd87e1d2aa14c388c9008c27045.jpg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-77745552",
+    "depicts": [
+     "crowds_protest",
+     "everyday_life"
+    ],
+    "description_en": "A dense crowd of Haredi men in black hats and coats, some dancing or raising a cane, at a nighttime outdoor gathering with stands behind them.",
+    "description_ar": "حشد كثيف من الرجال الحريديم بقبعات ومعاطف سوداء، بعضهم يرقص أو يرفع عصا، في تجمع ليلي في الهواء الطلق وخلفهم مدرجات.",
+    "emphasis_en": "Puts the Haredi community as a crowd at the centre rather than the negotiators; the gathering appears to be a religious event, not the talks themselves.",
+    "emphasis_ar": "تضع المجتمع الحريدي كحشد في الواجهة بدلاً من المفاوضين؛ ويبدو التجمع مناسبة دينية لا المفاوضات نفسها.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}
