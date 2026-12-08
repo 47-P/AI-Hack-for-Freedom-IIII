@@ -1,72 +1,128 @@
 {
  "id": "12c348fa9135",
- "headline_ar": "مقتل قائد الجناح العسكري لحماس نافذ صبيح في غارة إسرائيلية على مدينة غزة",
- "headline_en": "Hamas military wing commander Nafez Subeih killed in Israeli strike on Gaza City",
- "summary_ar": "أعلن الجيش الإسرائيلي والشاباك مقتل نافذ صبيح، قائد كتائب القسام، في غارة جوية استهدفت شقة سكنية في مدينة غزة فجر الأحد. وأكدت كتائب القسام مقتله مع ثلاثة من قادتها، فيما تباينت الأرقام حول عدد القتلى المدنيين.",
- "summary_en": "Israel's army and Shin Bet announced that Nafez Subeih, commander of the Qassam Brigades, was killed in an airstrike on a residential apartment in Gaza City early Sunday. The Qassam Brigades confirmed his death along with three other commanders, while reported civilian tolls varied.",
+ "headline_ar": "مقتل قائد كتائب القسام نافذ صبيح بغارة إسرائيلية في مدينة غزة",
+ "headline_en": "Qassam Brigades commander Nafez Sobeih killed in Israeli strike in Gaza City",
+ "summary_ar": "أعلن الجيش الإسرائيلي والشاباك اغتيال نافذ صبيح، قائد الجناح العسكري لحماس، في غارة جوية على مدينة غزة، وأكدت كتائب القسام مقتله مع ثلاثة من قادتها. ركزت وسائل إعلام محور إيران على التعازي ووصفت العملية بالجريمة، بينما نقلت وسائل الإعلام الإسرائيلية البيانات الرسمية عن دوره العسكري.",
+ "summary_en": "The Israeli army and Shin Bet announced the killing of Nafez Sobeih, head of Hamas's military wing, in an airstrike on Gaza City, and the Qassam Brigades confirmed his death along with three other commanders. Iran-aligned outlets focused on condolences and called it a crime, while Israeli outlets relayed official statements on his military role.",
  "first_seen": "2026-12-06T06:24:18Z",
- "last_updated": "2026-12-06T23:25:32Z",
- "article_count": 10,
- "outlet_count": 7,
+ "last_updated": "2026-12-07T12:33:45Z",
+ "article_count": 8,
+ "outlet_count": 4,
  "coverage": {
-  "iran-allies": 2,
-  "uae": 2,
-  "israel": 4,
-  "european": 2
+  "iran-allies": 4,
+  "israel": 4
  },
  "missing_camps": [
   "saudi-arabia",
   "qatar",
+  "uae",
+  "european",
   "united-states",
   "independent"
  ],
- "blindspot": null,
- "emotion_avg": 30,
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "iran-allies",
+   "israel"
+  ],
+  "note_en": "Covered almost only by outlets aligned with Iran and its allies and Israeli outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 39,
  "emotion_by_camp": {
-  "iran-allies": 62,
-  "uae": 20,
-  "israel": 24,
-  "european": 22
+  "iran-allies": 58,
+  "israel": 20
  },
  "tags": [
   "Gaza",
   "Hamas",
   "Israel",
-  "Targeted killings"
+  "Assassinations"
  ],
  "tags_ar": [
   "غزة",
   "حماس",
   "إسرائيل",
-  "الاغتيالات"
+  "اغتيالات"
  ],
- "image": {
-  "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/48d1/live/71665290-f18d-11f1-9de7-17714087e269.png",
-  "outlet_id": "bbc-news-arabic",
-  "article_url": "https://www.bbc.com/arabic/articles/c6y80197z58mo?at_medium=RSS&at_campaign=rss"
- },
+ "image": null,
  "articles": [
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nSDFrUjJJaVV4WXBxR2tHc3N3ZDlaV3J1alotYXhfMmxoYjg4QlA4SUlhTl9PbVhpd3hNdzdPa3dicFB4WXc1Ng?oc=5",
+   "title": "الحية يؤكد قدرة المقاومة على تجديد قيادتها واستمرار مشروع التحرير رغم جرائم الاغتيال الصهيونية",
+   "title_en": "Al-Hayya affirms the resistance's ability to renew its leadership and continue the liberation project despite Zionist assassination crimes",
+   "image": "",
+   "published_at": "2026-12-07T12:33:45Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "جرائم الاغتيال الصهيونية",
+     "text_en": "Zionist assassination crimes",
+     "why_ar": "يصف العملية بالجريمة وينعت إسرائيل بالصهيونية",
+     "why_en": "Labels the strike a crime and Israel as Zionist"
+    },
+    {
+     "text": "مشروع التحرير",
+     "text_en": "the liberation project",
+     "why_ar": "يضفي شرعية تحررية على حماس",
+     "why_en": "Casts Hamas's struggle as liberation"
+    }
+   ],
+   "framing_ar": "يقدّم الاغتيال جريمة لن توقف المقاومة.",
+   "framing_en": "Frames the killing as a crime that will not stop the resistance."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PNW1QcUJ5NUlWWnAyMmdMNlRPbklCckp1YjNwMFZUX3VoSHU5blJyUV9RNGthM2dOU0V4ZHNSX2I2b0ZkVTVxQQ?oc=5",
+   "title": "حزب الله يعزّي حماس باستشهاد قائد هيئة الأركان ويؤكد: جرائم العدو لن تزيد المقاومة إلا صلابة",
+   "title_en": "Hezbollah condoles Hamas on the martyrdom of its chief of staff, affirms: the enemy's crimes will only make the resistance more steadfast",
+   "image": "",
+   "published_at": "2026-12-07T07:21:53Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "استشهاد",
+     "text_en": "martyrdom",
+     "why_ar": "يضفي صفة الشهادة على القتيل",
+     "why_en": "Confers martyr status"
+    },
+    {
+     "text": "جرائم العدو",
+     "text_en": "the enemy's crimes",
+     "why_ar": "يصف إسرائيل بالعدو وأفعالها بالجرائم",
+     "why_en": "Calls Israel the enemy and its acts crimes"
+    }
+   ],
+   "framing_ar": "تضامن محور المقاومة مع حماس بعد فقدان قائدها.",
+   "framing_en": "Resistance-axis solidarity with Hamas after losing its commander."
+  },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPdF9RX3hmNXo1eUpkR2pTdGhnVkFvU21pd3kwc3ByTm5DMjVVanNlNi1BMFVfUmZ6OHA1MTRKMTBiam01NFFwSTlkcUhscE5qbktzaHBoU3FPZEVZbGJXeF9tM09kaG5rLUJjeVZpSTY0ZHNrd2VZSlM4TE0xdVZJOTJHRS1paUdVTFRDQm5XcVlxNS14WU9SOW5nVUVNUVZ3YXJ4WmRja2VwZzFJVjFtSlJjSzQ4SENwUU5qdWpSWlNVcXdqdDRIRHR4aWdBY21CeFMwdDN1b2RvbDViUnhOa2w3OGEyMlpDWVhXaW1zTkRiSFJVb09pajR5elduVXlUeFF4SDN0Zm1LSDFUaXRJMjNPaXlHREN5Mmg0d3N2NE5pcUp1dWpWXy1YYzJuallLR3k0dVJYVlJYd1haLWE2bFNSZEZzdlhZVFJXdk5TVWtZVVZzel85UkgyVjZsN0I2Qk9aVmtzQk00NGlZSEhJdkw4eWFqekV5eDlFakpVZXh3Z1JicFN6OHc3RmRUZzhNZEVVZU9JLTExU1BJQ3lHamlGVERrVUs5My1V?oc=5",
    "title": "اغتيال قائد كتائب القسام في غزة رغم وقف إطلاق النار",
-   "title_en": "Qassam Brigades commander assassinated in Gaza despite ceasefire",
+   "title_en": "Assassination of the Qassam Brigades commander in Gaza despite the ceasefire",
    "image": "",
    "publisher_url": "https://www.almayadeen.net/tv-reports/%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%82%D8%A7%D8%A6%D8%AF-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D9%82%D8%B3%D8%A7%D9%85-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%B1%D8%BA%D9%85-%D9%88%D9%82%D9%81-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1",
    "published_at": "2026-12-06T23:25:32Z",
    "via": "google_news",
-   "emotion": 40,
-   "emotion_label": "charged",
+   "emotion": 35,
+   "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "رغم وقف إطلاق النار",
      "text_en": "despite the ceasefire",
-     "why_ar": "يقدّم الغارة كخرق للتهدئة",
-     "why_en": "Frames the strike as a ceasefire violation"
+     "why_ar": "يوحي بخرق إسرائيلي للهدنة",
+     "why_en": "Implies an Israeli ceasefire violation"
     }
    ],
-   "framing_ar": "يقدّم الاغتيال كانتهاك إسرائيلي لوقف إطلاق النار.",
-   "framing_en": "Frames the killing as an Israeli breach of the ceasefire.",
+   "framing_ar": "يقدّم العملية اغتيالاً يخرق وقف إطلاق النار.",
+   "framing_en": "Presents the strike as an assassination breaching the ceasefire.",
    "photo": "",
    "photo_tries": 1
   },
@@ -74,56 +130,42 @@
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxPZzVIQXk0UkJaTUpiVDRiRTFfVklPZF81aFVvZHo0d1gtRmpEQVhiV3dfcFo4NVQxNmx3OTd2MkJqQmVtQUlRV25sNG5pZk1wTWh0aFZtellHR19DRFVsX180dzRYSnZ5VHh2RUgzUVJhZEE5WG9VNmRGZHNaTFNSazFrNUxOMldfVExqeXRNMUNNNU9EMWV3bGdwUXpPUi1DZTJ1S01kZDlZc2x1WWVrT05XcjVtZlhPUVQxUW0za3Q0OVQ1WlJzV05XSWpxLVRWbmVURTZmUm40RG9oOUNFcFR3SHlONERqMXdDcXd1OThNTEUyS1U0V042Y1A1dTZYaEtOVy1rSHFFemp3d3pXWlZXcXhFdzk4bEVBdHFCRTd0eHJnRjRjQXcyUFA4ME0yQ2x3V3dHUUMxX01vYVN6bjRBa1JIX25GMFlYczFub2V4ZGkxd3RhekNPN29PelprNTVlNmlyTlVUSW5HZVhQdnQ4Q3Fta2lYbXEtSkJ6S21Ca2Y3WEVwcVRXZFFqZGk3UGtxNi0yREtna1Y1WFZaNHNhNjRObWl6QkR0RURhcUI0UG9nYnpHU1lTNG9qNFNEaENpZGJxTVFUWV9vd3dHMjM5WXZZZk9iaDkxal9rVXV4dkZ5ZTJEdnM0Z3U3WmtETDRoNFVycFpyOTA5cjFCeA?oc=5",
    "title": "السيد الحوثي معزياً حماس وكتائب القسام بالقادة الشهداء: سيظل موقفنا ثابتاً معكم",
-   "title_en": "Sayyed al-Houthi consoles Hamas and Qassam over the martyred leaders: our stance with you will remain firm",
+   "title_en": "Sayyed al-Houthi condoling Hamas and the Qassam Brigades on the martyred leaders: our position with you will remain firm",
    "image": "",
    "publisher_url": "https://staging-ar.almayadeen.net/news/politics/%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D9%8A%D8%B9%D8%B2%D9%8A-%D8%AD%D9%85%D8%A7%D8%B3-%D9%88%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D9%82%D8%B3%D8%A7%D9%85-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%A9-%D8%A3%D9%84%D9%85%D9%83%D9%85-%D8%A3%D9%84%D9%85%D9%86%D8%A7-%D9%88%D8%B3%D9%8A",
    "photo": "https://media-front.almayadeen.net/media/image/2026/10/8/fde47122-91ad-43a2-aa98-838c19698178.jpg?v=4&width=1000",
    "published_at": "2026-12-06T18:31:34Z",
    "via": "google_news",
-   "emotion": 85,
+   "emotion": 75,
    "emotion_label": "inflammatory",
    "loaded_phrases": [
     {
      "text": "الجريمة الوحشية",
      "text_en": "the brutal crime",
-     "why_ar": "يصف الغارة بأنها جريمة",
-     "why_en": "Labels the strike a crime"
-    },
-    {
-     "text": "سلسلة الإجرام الصهيوني",
-     "text_en": "the chain of Zionist criminality",
-     "why_ar": "تعميم اتهامي ضد إسرائيل",
-     "why_en": "Sweeping accusatory label for Israel"
+     "why_ar": "وصف انفعالي للغارة",
+     "why_en": "Emotive description of the strike"
     },
     {
      "text": "هذا العدو المجرم",
      "text_en": "this criminal enemy",
-     "why_ar": "لغة عدائية صريحة",
-     "why_en": "Openly hostile language"
+     "why_ar": "شيطنة صريحة لإسرائيل",
+     "why_en": "Open demonisation of Israel"
+    },
+    {
+     "text": "مسيرةٍ حافلة من الجهاد والعطاء والتضحية",
+     "text_en": "a rich career of jihad, giving and sacrifice",
+     "why_ar": "تمجيد القتلى بصوت المنفذ نفسه",
+     "why_en": "Glorifies the dead in the outlet's own voice"
     }
    ],
-   "framing_ar": "يحتفي بصبيح شهيداً بطلاً ويحمّل إسرائيل والأنظمة المتخاذلة المسؤولية.",
-   "framing_en": "Celebrates Subeih as a heroic martyr and blames Israel and passive regimes."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1909364-%D9%85%D9%82%D8%AA%D9%84-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D9%85%D9%86%D8%B2%D9%84%D8%A7-%D8%A8%D8%BA%D8%B2%D8%A9",
-   "title": "إسرائيل تعلن قتل قائد عسكري في حركة حماس بقطاع غزة",
-   "title_en": "Israel announces killing of a Hamas military commander in the Gaza Strip",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/07/1909363/1200/630/1-1909363.jpg",
-   "published_at": "2026-12-06T23:24:25Z",
-   "via": "rss",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تقرير ميداني مقتضب ينقل روايات متعددة حول هوية المستهدف.",
-   "framing_en": "Brief field report citing multiple versions of the target's identity."
+   "framing_ar": "رثاء بطولي لصبيح وإدانة لإسرائيل والأنظمة الإسلامية.",
+   "framing_en": "Heroic eulogy of Sobeih and condemnation of Israel and Muslim regimes."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXg3c1Q0V3VYWjFXZlhXUXVMMUo1OENkWVNkNFhZUTBFRU5zZkZ5MmlWNFBUdXBKVHZfREh6Z3ZFM1ZzMlRuNmdVWlpuRGR1cXNvNjRHSWVxQW1SV3Jpc2F0eDE4bWsyUUZPQjdFWUgya3V1QlUzTExxbGhnZHlqS28xbnUzYUkzYkszelVUX0VsTV8ycURYcHNraHpqTXN6?oc=5",
    "title": "نافذ أبو صبيح والأخبار والعناوين الرئيسية الأخيرة",
-   "title_en": "Nafez Abu Subeih and the latest news and top headlines",
+   "title_en": "Nafez Abu Sobeih and the latest news and top headlines",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/tags/%D9%86%D8%A7%D9%81%D8%B0-%D8%A3%D8%A8%D9%88-%D8%B5%D8%A8%D9%8A%D8%AD",
    "published_at": "2026-12-06T20:39:43Z",
@@ -131,8 +173,8 @@
    "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان تجميعي محايد للأخبار.",
-   "framing_en": "Neutral news-aggregation headline.",
+   "framing_ar": "صفحة تجميع أخبار محايدة عن صبيح.",
+   "framing_en": "A neutral news-aggregation page on Sobeih.",
    "photo": "",
    "photo_tries": 1
   },
@@ -140,58 +182,24 @@
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNlREY3puNjVuUEQ3UmQ3eldhYWl4RDc1dTZZRE40akYzaHhhSk83TzdwaVRxY05uV2dHVUhvZjRjZjQtOWpCVmkyZE5QZkRlYjgxNmRCRWszLWdIUHFMYUFRNGR0MlZEYlNTZ3FWZzNldjItd0JUbF9OSXZ5UnJxZFNYazFJRVNRMWc?oc=5",
    "title": "تفاصيل جديدة عن اغتيال نافذ صبيح.. لماذا أُحبطت محاولات استهدافه سابقاً؟",
-   "title_en": "New details on Nafez Subeih's assassination.. why were earlier attempts to target him foiled?",
+   "title_en": "New details on the assassination of Nafez Sobeih.. why were earlier attempts to target him foiled?",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-1bfb5978",
-   "photo": "https://cdn.i24news.tv/uploads/6f/ed/d5/a0/21/0f/5f/ef/76/41/a1/3e/3c/97/9a/17/6fedd5a0210f5fef7641a13e3c979a17.jpg",
    "published_at": "2026-12-06T20:02:08Z",
    "via": "google_news",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "خشية سقوط ضحايا مدنيين",
-     "text_en": "for fear of civilian casualties",
-     "why_ar": "يبرز حرص إسرائيل على المدنيين",
-     "why_en": "Highlights Israeli concern for civilians"
-    }
-   ],
-   "framing_ar": "يركّز على الإنجاز الاستخباري الإسرائيلي وضبط النفس تجاه المدنيين.",
-   "framing_en": "Focuses on Israeli intelligence success and restraint toward civilians."
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261206-%D9%85%D9%86-%D9%87%D9%88-%D9%86%D8%A7%D9%81%D8%B0-%D8%B5%D8%A8%D9%8A%D8%AD-%D9%82%D8%A7%D8%A6%D8%AF-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D9%82%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%8A-%D8%A7%D8%BA%D8%AA%D8%A7%D9%84%D8%AA%D9%87-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
-   "title": "من هو نافذ صبيح قائد كتائب القسام الذي اغتالته إسرائيل في غزة؟",
-   "title_en": "Who is Nafez Subeih, the Qassam commander assassinated by Israel in Gaza?",
-   "image": "https://s.france24.com/media/display/09f96d0c-f18f-11f1-8821-7347ce762d59/w:1024/p:16x9/AR-20261206-160443-160606-CS.jpg",
-   "published_at": "2026-12-06T16:29:00Z",
-   "via": "rss",
-   "emotion": 20,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يقدّم الخبر مع إبراز مقتل طفل ومراهق في الغارة.",
-   "framing_en": "Reports the killing while highlighting a child and a teen killed."
-  },
-  {
-   "outlet_id": "bbc-news-arabic",
-   "url": "https://www.bbc.com/arabic/articles/c6y80197z58mo?at_medium=RSS&at_campaign=rss",
-   "title": "اغتيال قائد الجناح العسكري لحركة حماس نافذ صبيح في غارة إسرائيلية",
-   "title_en": "Hamas military wing commander Nafez Subeih assassinated in Israeli strike",
-   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/48d1/live/71665290-f18d-11f1-9de7-17714087e269.png",
-   "published_at": "2026-12-06T16:01:17Z",
-   "via": "rss",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يعرض روايتي إسرائيل والقسام بالتوازي مع أرقام وزارة الصحة.",
-   "framing_en": "Presents Israeli and Qassam accounts side by side with health ministry figures."
+   "framing_ar": "يركز على الجانب الاستخباري والعملياتي للاغتيال.",
+   "framing_en": "Focuses on the intelligence and operational side of the killing.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "makan-33",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xeldyT0dRTUUyQ2M1bGpKdmphVDBERUZJTG1aQXViVmdTeFZpWWhIVVVBYWxPUnVxT1cyNHVRTFpsTkJ3aUZ1Um5USkQ1dVpmS0laMWcxSUYyVlByZjdKYXZHMXQtRUI0eXdWNXVvcVQ2dnc?oc=5",
    "title": "حماس تؤكد رسميا مقتل قائدها العسكري نافذ صبيح",
-   "title_en": "Hamas officially confirms the killing of its military commander Nafez Subeih",
+   "title_en": "Hamas officially confirms the killing of its military commander Nafez Sobeih",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11083/1127060/",
    "photo": "https://www.kan.org.il/media/jj1h3hhh/whatsapp-image-2026-12-06-at-095016-1.jpeg?rmode=pad&width=1200&height=630",
@@ -199,257 +207,173 @@
    "via": "google_news",
    "emotion": 15,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يركّز على تأكيد حماس ودور صبيح في إعادة بناء قدراتها.",
-   "framing_en": "Stresses Hamas's confirmation and Subeih's role in rebuilding its capabilities."
+   "loaded_phrases": [
+    {
+     "text": "جيش الدفاع",
+     "text_en": "the Defense Forces",
+     "why_ar": "يتبنى التسمية الرسمية الإسرائيلية للجيش",
+     "why_en": "Adopts the official Israeli name for the army"
+    }
+   ],
+   "framing_ar": "تأكيد حماس للمقتل مع إبراز دوره في إعادة بناء قدراتها وفق البيان الإسرائيلي.",
+   "framing_en": "Hamas's confirmation, highlighting his role in rebuilding its capabilities per the Israeli statement."
   },
   {
    "outlet_id": "makan-33",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rRmw1MldlX1NTdWpsa1Y4RUNSdWlYX3ktUTFnVmNmc1hpSmRNZUhjdGtqNERqMEpWRU83RGlxeGVFTkp4Qy1jLU1WZzZxY1h4Y3hFbzhlcG9VNmEweG94VmZ6NV9ZaFNwX28zdVQwZUttcVk?oc=5",
    "title": "استهداف قائد الجناح العسكري لحماس نافذ صبيح",
-   "title_en": "Hamas military wing commander Nafez Subeih targeted",
+   "title_en": "Targeting of Hamas military wing commander Nafez Sobeih",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11693/1126861/",
    "photo": "https://www.kan.org.il/media/hl2legui/%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%9c%d7%9c%d7%90-%d7%a9%d7%9d-1.webp?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-06T06:24:18Z",
    "via": "google_news",
-   "emotion": 50,
+   "emotion": 45,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "حركة حماس الإرهابية",
      "text_en": "the terrorist Hamas movement",
-     "why_ar": "وصف رسمي إسرائيلي يصنّف حماس إرهابية",
-     "why_en": "Official Israeli label branding Hamas terrorist"
+     "why_ar": "وصم الحركة بالإرهاب",
+     "why_en": "Brands the movement as terrorist"
     },
     {
      "text": "المخرب",
      "text_en": "the saboteur/terrorist",
-     "why_ar": "تسمية تجريمية للقتيل",
-     "why_en": "Criminalising label for the dead man"
+     "why_ar": "مصطلح إسرائيلي مهين للمقاتلين الفلسطينيين",
+     "why_en": "Derogatory Israeli term for Palestinian fighters"
     },
     {
      "text": "القضاء على",
      "text_en": "elimination of",
-     "why_ar": "لغة عسكرية تُظهر القتل إنجازاً",
+     "why_ar": "لغة عسكرية تقدم القتل إنجازاً",
      "why_en": "Military language presenting the killing as an achievement"
     }
    ],
-   "framing_ar": "يقدّم العملية إنجازاً للجيش والشاباك ضد قيادي إرهابي.",
-   "framing_en": "Presents the operation as an army and Shin Bet success against a terrorist leader."
-  },
-  {
-   "outlet_id": "erem-news",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1ZzV2WUxmeWtrUzExTkVtYjJuR0hVR25pT3MybzNrZldZTF8xLUpUU3lNZ00yN2xFVGFNQjJtR3NjX2VMWDdiZG95VUxfQ3dV?oc=5",
-   "title": "إسرائيل تغتال رأس هرم القسام.. من هو نافذ صبيح؟ (فيديو إرم)",
-   "title_en": "Israel assassinates the head of Qassam's pyramid.. who is Nafez Subeih? (Erem video)",
-   "image": "",
-   "publisher_url": "https://www.eremnews.com/videos/5ben0kw",
-   "photo": "https://cdn.eremnews.com/media/5c3a0753-7712-4e0c-8712-d7034268e060_v3",
-   "published_at": "2026-12-06T15:30:45Z",
-   "via": "google_news",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "رأس هرم القسام",
-     "text_en": "head of Qassam's pyramid",
-     "why_ar": "يبرز أهمية الضربة",
-     "why_en": "Dramatises the strike's significance"
-    }
-   ],
-   "framing_ar": "سيرة ذاتية لصبيح مع الإشارة لغياب تأكيد حماس.",
-   "framing_en": "Profile of Subeih noting the lack of Hamas confirmation."
+   "framing_ar": "إنجاز أمني إسرائيلي ضمن حملة مستمرة على قادة حماس.",
+   "framing_en": "An Israeli security achievement in an ongoing campaign against Hamas leaders."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "شنّت إسرائيل غارة جوية على مدينة غزة استهدفت قائداً عسكرياً في حماس.",
-   "text_en": "Israel carried out an airstrike on Gaza City targeting a Hamas military commander.",
+   "text_ar": "قُتل نافذ صبيح، قائد الجناح العسكري لحماس، في غارة إسرائيلية على مدينة غزة.",
+   "text_en": "Nafez Sobeih, commander of Hamas's military wing, was killed in an Israeli strike on Gaza City.",
    "highlights_ar": [
-    "إسرائيل غارة جوية",
+    "نافذ صبيح",
+    "غارة إسرائيلية",
     "مدينة غزة"
    ],
    "highlights_en": [
-    "Israel",
-    "airstrike",
+    "Nafez Sobeih",
+    "Israeli strike",
     "Gaza City"
    ]
   },
   {
-   "text_ar": "الغارة أصابت شقة أو منزلاً سكنياً.",
-   "text_en": "The strike hit a residential apartment or house.",
+   "text_ar": "قُتل معه ثلاثة قادة آخرون من كتائب القسام.",
+   "text_en": "Three other commanders of the Qassam Brigades were killed with him.",
    "highlights_ar": [
-    "شقة أو منزلاً سكنياً"
+    "ثلاثة قادة"
    ],
    "highlights_en": [
-    "residential apartment or house"
+    "Three other commanders"
    ]
   },
   {
-   "text_ar": "نافذ صبيح كان قائد الجناح العسكري لحماس خلفاً لـمحمد عودة.",
-   "text_en": "Nafez Subeih was commander of Hamas's military wing, succeeding Mohammed Odeh.",
+   "text_ar": "استهدفت الغارة شقة سكنية ليلاً أو فجراً.",
+   "text_en": "The strike hit a residential apartment overnight or at dawn.",
    "highlights_ar": [
-    "نافذ صبيح",
-    "قائد الجناح العسكري لحماس",
-    "محمد عودة"
+    "شقة سكنية",
+    "فجراً"
    ],
    "highlights_en": [
-    "Nafez Subeih",
-    "commander of Hamas's military wing",
-    "Mohammed Odeh"
+    "residential apartment",
+    "dawn"
    ]
   },
   {
-   "text_ar": "صبيح هو خامس قائد للجناح العسكري يُقتل منذ اندلاع الحرب.",
-   "text_en": "Subeih was the fifth commander of the military wing since the war began.",
+   "text_ar": "حماس وكتائب القسام أكدتا مقتل صبيح رسمياً.",
+   "text_en": "Hamas and the Qassam Brigades officially confirmed Sobeih's death.",
    "highlights_ar": [
-    "خامس قائد",
-    "اندلاع الحرب"
+    "حماس وكتائب القسام"
    ],
    "highlights_en": [
-    "fifth commander",
-    "the war began"
+    "Hamas and the Qassam Brigades"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الغارة قتلت صبيح وثلاثة قادة آخرين فقط من القسام",
-   "claim_en": "The strike killed Subeih and three other Qassam commanders",
+   "claim_ar": "الاغتيال وقع رغم سريان وقف إطلاق النار.",
+   "claim_en": "The assassination took place despite a ceasefire in force.",
    "asserted_by": [
-    "european",
-    "iran-allies",
-    "israel"
+    "iran-allies"
    ],
    "disputed_by": [
-    "european",
-    "uae"
+    "israel"
    ],
    "asserted_by_outlets": [
-    "al-mayadeen",
-    "bbc-news-arabic",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
     "makan-33"
-   ],
-   "disputed_by_outlets": [
-    "france-24-arabic",
-    "sky-news-arabia"
    ]
   },
   {
-   "claim_ar": "بين القتلى أطفال، منهم طفل في السادسة ومراهق في السادسة عشرة",
-   "claim_en": "Children were among the dead, including a 6-year-old and a 16-year-old",
+   "claim_ar": "العملية جريمة وحشية ضمن سلسلة الإجرام الصهيوني بحق أهل غزة.",
+   "claim_en": "The operation was a brutal crime in a chain of Zionist crimes against Gaza's people.",
    "asserted_by": [
-    "european"
+    "iran-allies"
    ],
    "disputed_by": [
     "israel"
    ],
    "asserted_by_outlets": [
-    "bbc-news-arabic",
-    "france-24-arabic"
+    "al-masirah",
+    "al-mayadeen"
    ],
    "disputed_by_outlets": [
-    "i24news-arabic"
+    "makan-33"
    ]
   },
   {
-   "claim_ar": "إسرائيل اتخذت تدابير لتجنب إيذاء المدنيين وأجّلت ضربات سابقة لهذا السبب",
-   "claim_en": "Israel took measures to avoid civilian harm and called off earlier strikes for that reason",
+   "claim_ar": "صبيح كان ضالعاً في اعتداءات ضد إسرائيل ويقود إعادة بناء قدرات حماس العسكرية.",
+   "claim_en": "Sobeih was involved in attacks on Israel and was leading the rebuilding of Hamas's military capabilities.",
    "asserted_by": [
-    "european",
     "israel"
    ],
    "disputed_by": [
     "iran-allies"
    ],
    "asserted_by_outlets": [
-    "bbc-news-arabic",
-    "i24news-arabic"
+    "makan-33"
    ],
    "disputed_by_outlets": [
     "al-mayadeen"
    ]
   },
   {
-   "claim_ar": "عدد الضحايا: ستة قتلى و12 جريحاً",
-   "claim_en": "Toll: six killed and 12 wounded",
-   "asserted_by": [
-    "european"
-   ],
-   "disputed_by": [
-    "israel",
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "bbc-news-arabic"
-   ],
-   "disputed_by_outlets": [
-    "makan-33",
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "الغارة استهدفت نائب قائد كتيبة في حماس",
-   "claim_en": "The strike targeted a deputy Hamas battalion commander",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "european",
-    "iran-allies",
-    "israel",
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-mayadeen",
-    "bbc-news-arabic",
-    "erem-news",
-    "france-24-arabic",
-    "i24news-arabic",
-    "makan-33"
-   ]
-  },
-  {
-   "claim_ar": "حماس أكدت مقتل صبيح رسمياً",
-   "claim_en": "Hamas officially confirmed Subeih's death",
-   "asserted_by": [
-    "european",
-    "iran-allies",
-    "israel"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "al-mayadeen",
-    "bbc-news-arabic",
-    "makan-33"
-   ],
-   "disputed_by_outlets": [
-    "erem-news"
-   ]
-  },
-  {
-   "claim_ar": "الاغتيال وقع رغم وقف إطلاق النار",
-   "claim_en": "The killing took place despite a ceasefire",
+   "claim_ar": "المقاومة قادرة على تجديد قيادتها ولن تزيدها الاغتيالات إلا صلابة.",
+   "claim_en": "The resistance can renew its leadership and assassinations will only make it stronger.",
    "asserted_by": [
     "iran-allies"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "israel"
+   ],
    "asserted_by_outlets": [
+    "al-masirah",
     "al-mayadeen"
    ],
-   "disputed_by_outlets": []
+   "disputed_by_outlets": [
+    "makan-33"
+   ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "وصف مقتل صبيح",
-   "concept_en": "Describing Subeih's death",
+   "concept_ar": "موت صبيح",
+   "concept_en": "Sobeih's death",
    "terms": [
     {
      "term": "استشهاد",
@@ -458,24 +382,18 @@
       "iran-allies"
      ],
      "outlets": [
+      "al-masirah",
       "al-mayadeen"
      ]
     },
     {
-     "term": "اغتيال",
-     "term_en": "assassination",
+     "term": "مقتل",
+     "term_en": "killing",
      "camps": [
-      "european",
-      "iran-allies",
-      "israel",
-      "uae"
+      "israel"
      ],
      "outlets": [
-      "al-mayadeen",
-      "bbc-news-arabic",
-      "erem-news",
-      "france-24-arabic",
-      "i24news-arabic"
+      "makan-33"
      ]
     },
     {
@@ -489,37 +407,24 @@
      ]
     },
     {
-     "term": "مقتل",
-     "term_en": "killing",
+     "term": "اغتيال",
+     "term_en": "assassination",
      "camps": [
-      "european",
-      "israel",
-      "uae"
+      "iran-allies",
+      "israel"
      ],
      "outlets": [
-      "bbc-news-arabic",
-      "makan-33",
-      "sky-news-arabia"
+      "al-mayadeen",
+      "i24news-arabic",
+      "makan-33"
      ]
     }
    ]
   },
   {
-   "concept_ar": "وصف حماس وعناصرها",
-   "concept_en": "Describing Hamas and its members",
+   "concept_ar": "صبيح ورفاقه",
+   "concept_en": "Sobeih and his comrades",
    "terms": [
-    {
-     "term": "حركة المقاومة الإسلامية",
-     "term_en": "Islamic Resistance Movement",
-     "camps": [
-      "european",
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen",
-      "bbc-news-arabic"
-     ]
-    },
     {
      "term": "المجاهدين",
      "term_en": "the mujahideen",
@@ -527,6 +432,33 @@
       "iran-allies"
      ],
      "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "المخرب",
+     "term_en": "the saboteur/terrorist",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "حماس",
+   "concept_en": "Hamas",
+   "terms": [
+    {
+     "term": "المقاومة",
+     "term_en": "the resistance",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah",
       "al-mayadeen"
      ]
     },
@@ -539,71 +471,32 @@
      "outlets": [
       "makan-33"
      ]
-    },
-    {
-     "term": "المخرب",
-     "term_en": "the saboteur/terrorist",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
-      "makan-33"
-     ]
-    },
-    {
-     "term": "ناشطين في حماس",
-     "term_en": "Hamas operatives",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
-      "i24news-arabic"
-     ]
     }
    ]
   },
   {
-   "concept_ar": "وصف إسرائيل",
-   "concept_en": "Describing Israel",
+   "concept_ar": "إسرائيل وجيشها",
+   "concept_en": "Israel and its army",
    "terms": [
     {
-     "term": "الاحتلال",
-     "term_en": "the occupation",
+     "term": "العدو الصهيوني / الاحتلال",
+     "term_en": "the Zionist enemy / the occupation",
      "camps": [
       "iran-allies"
      ],
      "outlets": [
-      "al-mayadeen"
-     ]
-    },
-    {
-     "term": "العدو المجرم",
-     "term_en": "the criminal enemy",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
+      "al-masirah",
       "al-mayadeen"
      ]
     },
     {
      "term": "جيش الدفاع",
-     "term_en": "the Defense Army",
+     "term_en": "the Defense Forces",
      "camps": [
       "israel"
      ],
      "outlets": [
       "makan-33"
-     ]
-    },
-    {
-     "term": "القوات الإسرائيلية",
-     "term_en": "Israeli forces",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "france-24-arabic"
      ]
     }
    ]
@@ -612,90 +505,62 @@
  "blame_map": [
   {
    "camp": "iran-allies",
-   "villain_ar": "إسرائيل (الاحتلال الصهيوني) والأنظمة الإسلامية المتخاذلة",
-   "villain_en": "Israel (the Zionist occupation) and complicit Muslim regimes",
+   "villain_ar": "إسرائيل (العدو الصهيوني) والأنظمة الإسلامية المتخاذلة",
+   "villain_en": "Israel (the Zionist enemy) and complicit Muslim regimes",
    "victim_ar": "صبيح ورفاقه وأهل غزة",
-   "victim_en": "Subeih, his comrades and the people of Gaza",
-   "hero_ar": "صبيح ومجاهدو القسام",
-   "hero_en": "Subeih and the Qassam fighters"
+   "victim_en": "Sobeih, his comrades and Gaza's people",
+   "hero_ar": "صبيح والمقاومة",
+   "hero_en": "Sobeih and the resistance"
   },
   {
    "camp": "israel",
-   "villain_ar": "صبيح وحماس",
-   "villain_en": "Subeih and Hamas",
-   "victim_ar": "إسرائيل والرهائن",
-   "victim_en": "Israel and the hostages",
+   "villain_ar": "حماس وصبيح",
+   "villain_en": "Hamas and Sobeih",
+   "victim_ar": "إسرائيل",
+   "victim_en": "Israel",
    "hero_ar": "الجيش الإسرائيلي والشاباك",
    "hero_en": "The Israeli army and Shin Bet"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "الفلسطينيون الذين قُتلوا في الغارة",
-   "victim_en": "Palestinians killed in the strike",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "european",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "المدنيون ومنهم أطفال",
-   "victim_en": "Civilians, including children",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel carried out the strike that killed Subeih).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (إسرائيل نفّذت الغارة التي قتلت صبيح)."
+   "reason_en": "Backed by the Israeli state, a party to this story (The Israeli army and Shin Bet carried out the strike).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الجيش الإسرائيلي والشاباك نفذا الغارة)."
   },
   {
    "outlet_id": "makan-33",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel carried out the strike that killed Subeih).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (إسرائيل نفّذت الغارة التي قتلت صبيح)."
+   "reason_en": "Backed by the Israeli state, a party to this story (The Israeli army and Shin Bet carried out the strike).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الجيش الإسرائيلي والشاباك نفذا الغارة)."
   }
  ],
  "quiz": {
   "article_index": 1,
-  "outlet_id": "al-mayadeen",
+  "outlet_id": "al-masirah",
   "camp": "iran-allies",
-  "headline": "السيد الحوثي معزياً حماس وكتائب القسام بالقادة الشهداء: سيظل موقفنا ثابتاً معكم",
-  "headline_en": "Sayyed al-Houthi consoles Hamas and Qassam over the martyred leaders: our stance with you will remain firm",
-  "why_en": "The headline centers a Houthi leader's condolences, calls the dead commanders \"martyrs,\" and pledges steadfast solidarity, presenting the event from the perspective of an allied movement.",
-  "why_ar": "يركز العنوان على تعزية زعيم الحوثيين، ويصف القادة القتلى بـ\"الشهداء\"، ويؤكد ثبات الموقف إلى جانبهم، فيعرض الحدث من منظور حركة حليفة."
+  "headline": "حزب الله يعزّي حماس باستشهاد قائد هيئة الأركان ويؤكد: جرائم العدو لن تزيد المقاومة إلا صلابة",
+  "headline_en": "Hezbollah condoles Hamas on the martyrdom of its chief of staff, affirms: the enemy's crimes will only make the resistance more steadfast",
+  "why_en": "The headline uses \"استشهاد\" (martyrdom) for the commander's death and \"جرائم العدو\" (the enemy's crimes) for the strike, wording typical of outlets aligned with the resistance axis.",
+  "why_ar": "يستخدم العنوان كلمة \"استشهاد\" لوصف مقتل القائد وعبارة \"جرائم العدو\" لوصف الغارة، وهي مفردات معتادة لدى المنابر المتحالفة مع محور المقاومة."
  },
  "visuals": {
-  "summary_en": "Israeli outlets showed Subeih himself in uniform or on an army graphic stamped 'eliminated', and UAE outlets paired a portrait with a strike-and-smoke scene. European outlets showed rescue work and a wrecked apartment, while Al-Mayadeen showed the Houthi leader who offered condolences.",
-  "summary_ar": "عرضت المنافذ الإسرائيلية صبيح نفسه بالزي العسكري أو على رسم للجيش مختوم بعبارة «تم القضاء عليه»، وجمعت المنافذ الإماراتية بين صورة شخصية ومشهد غارة ودخان. أما المنافذ الأوروبية فعرضت أعمال الإنقاذ وشقة مدمرة، فيما عرضت الميادين زعيم الحوثيين الذي قدّم التعزية.",
+  "summary_en": "Al-Mayadeen's photo shows Houthi leader Abdul-Malik al-Houthi giving a televised address, which centres the reaction and statement of solidarity rather than the strike itself. Makan 33's photos centre the killed commander: one is an Israeli army graphic labelling him 'eliminated' and a terrorist leader, and the other shows him in Qassam uniform.",
+  "summary_ar": "تُظهر صورة الميادين زعيم الحوثيين عبد الملك الحوثي في كلمة متلفزة، فتضع ردّ الفعل وموقف التضامن في المقدمة بدلاً من الغارة نفسها. أما صورتا مكان 33 فتركّزان على القائد المقتول: إحداهما رسم بياني للجيش الإسرائيلي يصفه بأنه «تم القضاء عليه» وبأنه قائد «إرهابي»، والأخرى تُظهره بزيّ كتائب القسام.",
   "by_camp": [
    {
     "camp": "iran-allies",
-    "line_en": "Al-Mayadeen showed Houthi leader Abdul-Malik al-Houthi giving his condolence speech, not the strike itself.",
-    "line_ar": "عرضت الميادين زعيم الحوثيين عبد الملك الحوثي في كلمة التعزية، لا الغارة نفسها."
-   },
-   {
-    "camp": "uae",
-    "line_en": "Sky News Arabia showed a large explosion near tents, and Erem News used a dramatised portrait of Subeih set against a ruined, smoking city.",
-    "line_ar": "عرضت سكاي نيوز عربية انفجاراً ضخماً قرب خيام، واستخدمت إرم نيوز صورة شخصية درامية لصبيح على خلفية مدينة مدمرة يتصاعد منها الدخان."
+    "line_en": "Al-Mayadeen showed Abdul-Malik al-Houthi delivering a speech, putting the condolences and the pledge of support in front of the reader.",
+    "line_ar": "عرضت الميادين عبد الملك الحوثي وهو يلقي كلمة، فوضعت التعزية وإعلان الدعم أمام القارئ."
    },
    {
     "camp": "israel",
-    "line_en": "The Israeli outlets showed Subeih as a uniformed Qassam commander, including an army graphic that labels Hamas terrorist and marks him 'eliminated'.",
-    "line_ar": "عرضت المنافذ الإسرائيلية صبيح قائداً بزي القسام، ومنها رسم للجيش يصف حماس بالإرهابية ويعلن «تم القضاء عليه»."
-   },
-   {
-    "camp": "european",
-    "line_en": "The European outlets showed rescue workers at a collapsed building and the rubble of a struck apartment, putting the aftermath on the ground at the centre.",
-    "line_ar": "عرضت المنافذ الأوروبية مسعفين عند مبنى منهار وركام شقة مستهدفة، فوضعت آثار الضربة على الأرض في الواجهة."
+    "line_en": "Makan 33 showed the commander himself, once in an official Israeli 'eliminated' graphic and once in Qassam military uniform.",
+    "line_ar": "عرض مكان 33 القائد نفسه، مرة في رسم إسرائيلي رسمي يصفه بأنه «تم القضاء عليه» ومرة بالزي العسكري لكتائب القسام."
    }
   ],
   "images": [
    {
-    "article_index": 1,
+    "article_index": 3,
     "outlet_id": "al-mayadeen",
     "camp": "iran-allies",
     "url": "https://media-front.almayadeen.net/media/image/2026/10/8/fde47122-91ad-43a2-aa98-838c19698178.jpg?v=4&width=1000",
@@ -703,10 +568,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Abdul-Malik al-Houthi seated at a microphone in front of religious and political slogan posters.",
-    "description_ar": "عبد الملك الحوثي جالساً أمام ميكروفون وخلفه لافتات دينية وشعارات سياسية.",
-    "emphasis_en": "Puts an allied leader's statement of solidarity at the centre instead of the strike.",
-    "emphasis_ar": "يضع موقف تضامن زعيم حليف في الواجهة بدلاً من الغارة.",
+    "description_en": "Abdul-Malik al-Houthi speaks behind microphones, with slogan and Quranic-verse posters on the wall behind him.",
+    "description_ar": "عبد الملك الحوثي يتحدث خلف الميكروفونات، وخلفه على الجدار ملصقان يحملان شعاراً وآية قرآنية.",
+    "emphasis_en": "Puts the Houthi leader's condolence statement and political stance at the centre, rather than the killed commander or the strike.",
+    "emphasis_ar": "يضع بيان التعزية لزعيم الحوثيين وموقفه السياسي في الصدارة، لا القائد المقتول ولا الغارة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -716,76 +581,19 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 2,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/07/1909363/1200/630/1-1909363.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909364-%D9%85%D9%82%D8%AA%D9%84-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D9%85%D9%86%D8%B2%D9%84%D8%A7-%D8%A8%D8%BA%D8%B2%D8%A9",
-    "depicts": [
-     "destruction"
-    ],
-    "description_en": "A large plume of black smoke rises from an explosion behind tents and buildings in Gaza.",
-    "description_ar": "عمود كبير من الدخان الأسود يتصاعد من انفجار خلف خيام ومبانٍ في غزة.",
-    "emphasis_en": "Shows the strike as a blast in an area of displacement tents; this may be a file photo rather than this strike.",
-    "emphasis_ar": "يُظهر الضربة انفجاراً في منطقة خيام نازحين، وقد تكون صورة أرشيفية لا لهذه الغارة.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 4,
-    "outlet_id": "i24news-arabic",
-    "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/6f/ed/d5/a0/21/0f/5f/ef/76/41/a1/3e/3c/97/9a/17/6fedd5a0210f5fef7641a13e3c979a17.jpg",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-1bfb5978",
-    "depicts": [
-     "fighters_weapons"
-    ],
-    "description_en": "Close-up of Nafez Subeih wearing a camouflage cap and uniform.",
-    "description_ar": "لقطة قريبة لنافذ صبيح بقبعة وزي مموهين.",
-    "emphasis_en": "Presents the target as a military commander.",
-    "emphasis_ar": "يقدّم المستهدف بوصفه قائداً عسكرياً.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 5,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/09f96d0c-f18f-11f1-8821-7347ce762d59/w:1024/p:16x9/AR-20261206-160443-160606-CS.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261206-%D9%85%D9%86-%D9%87%D9%88-%D9%86%D8%A7%D9%81%D8%B0-%D8%B5%D8%A8%D9%8A%D8%AD-%D9%82%D8%A7%D8%A6%D8%AF-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D9%82%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%8A-%D8%A7%D8%BA%D8%AA%D8%A7%D9%84%D8%AA%D9%87-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
-    "depicts": [
-     "destruction",
-     "crowds_protest"
-    ],
-    "description_en": "Civil defence workers and residents dig through a damaged building in Gaza; a body or wounded person may be partly visible.",
-    "description_ar": "عناصر الدفاع المدني وسكان يبحثون في مبنى متضرر بغزة، وقد يظهر جزء من جثة أو مصاب.",
-    "emphasis_en": "Puts the rescue effort and possible casualties at the centre.",
-    "emphasis_ar": "يضع جهود الإنقاذ والضحايا المحتملين في الواجهة.",
-    "intensity": 2,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
     "article_index": 6,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/48d1/live/71665290-f18d-11f1-9de7-17714087e269.png",
-    "article_url": "https://www.bbc.com/arabic/articles/c6y80197z58mo?at_medium=RSS&at_campaign=rss",
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/jj1h3hhh/whatsapp-image-2026-12-06-at-095016-1.jpeg?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11083/1127060/",
     "depicts": [
-     "destruction"
+     "map_graphic",
+     "officials"
     ],
-    "description_en": "The interior of an apartment reduced to rubble, with a person standing among the debris.",
-    "description_ar": "داخل شقة تحولت إلى ركام، وشخص يقف بين الأنقاض.",
-    "emphasis_en": "Shows the physical damage to the residential building that was struck.",
-    "emphasis_ar": "يُظهر الدمار المادي في المبنى السكني المستهدف.",
+    "description_en": "An Israeli army and Shin Bet graphic shows a portrait of Nafez Sobeih stamped 'eliminated', with text describing his role in Hamas's military wing.",
+    "description_ar": "رسم بياني للجيش الإسرائيلي والشاباك يتضمن صورة لنافذ صبيح مختومة بعبارة «تم القضاء عليه» مع نص يشرح دوره في الجناح العسكري لحماس.",
+    "emphasis_en": "Presents the killing as a completed military operation against a 'terrorist' commander, in the army's own wording.",
+    "emphasis_ar": "يقدّم القتل كعملية عسكرية منجزة ضد قائد «إرهابي» بلغة الجيش نفسه.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -796,56 +604,16 @@
     "article_index": 7,
     "outlet_id": "makan-33",
     "camp": "israel",
-    "url": "https://www.kan.org.il/media/jj1h3hhh/whatsapp-image-2026-12-06-at-095016-1.jpeg?rmode=pad&width=1200&height=630",
-    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11083/1127060/",
-    "depicts": [
-     "map_graphic",
-     "fighters_weapons"
-    ],
-    "description_en": "Israeli army graphic with Subeih's photo, the stamp 'eliminated' and text calling Hamas terrorist.",
-    "description_ar": "رسم للجيش الإسرائيلي يضم صورة صبيح وختم «تم القضاء عليه» ونصاً يصف حماس بالإرهابية.",
-    "emphasis_en": "Presents the killing in the army's own words, as the removal of a terrorist leader.",
-    "emphasis_ar": "يعرض عملية القتل بلغة الجيش نفسه، بوصفها تصفية لقائد إرهابي.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 8,
-    "outlet_id": "makan-33",
-    "camp": "israel",
     "url": "https://www.kan.org.il/media/hl2legui/%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%9c%d7%9c%d7%90-%d7%a9%d7%9d-1.webp?rmode=pad&width=1200&height=630",
     "article_url": "https://www.makan.org.il/content/news/makan-news/p-11693/1126861/",
     "depicts": [
      "fighters_weapons"
     ],
-    "description_en": "Subeih in a Qassam Brigades camouflage uniform with a Palestinian flag patch.",
-    "description_ar": "صبيح بزي القسام المموه مع شارة العلم الفلسطيني.",
-    "emphasis_en": "Shows the target as an armed group commander.",
-    "emphasis_ar": "يُظهر المستهدف قائداً في جماعة مسلحة.",
+    "description_en": "A man in camouflage uniform bearing a Qassam Brigades badge and a Palestinian flag patch, against a dark background.",
+    "description_ar": "رجل يرتدي زياً مموهاً عليه شارة كتائب القسام ورقعة العلم الفلسطيني، أمام خلفية داكنة.",
+    "emphasis_en": "Shows the target as a uniformed military commander.",
+    "emphasis_ar": "يُظهر المستهدف كقائد عسكري بالزي الرسمي.",
     "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 9,
-    "outlet_id": "erem-news",
-    "camp": "uae",
-    "url": "https://cdn.eremnews.com/media/5c3a0753-7712-4e0c-8712-d7034268e060_v3",
-    "article_url": "https://www.eremnews.com/videos/5ben0kw",
-    "depicts": [
-     "fighters_weapons",
-     "destruction"
-    ],
-    "description_en": "Composite of Subeih in uniform in front of a ruined, smoking city, with a targeting frame and a drone overlay.",
-    "description_ar": "صورة مركبة لصبيح بالزي العسكري أمام مدينة مدمرة يتصاعد منها الدخان، مع إطار استهداف وطائرة مسيّرة.",
-    "emphasis_en": "Dramatises the commander as the object of a manhunt amid destruction.",
-    "emphasis_ar": "يقدّم القائد بصورة درامية هدفاً لمطاردة وسط الدمار.",
-    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
