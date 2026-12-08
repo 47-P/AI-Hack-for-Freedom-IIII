@@ -1,143 +1,214 @@
 {
  "id": "2ee06fb804be",
- "headline_ar": "ترامب يهدد بسحب القوات الأميركية ووقف دعم أوكرانيا إذا أُغلقت الحكومة",
- "headline_en": "Trump threatens troop withdrawals and a halt to Ukraine aid if the government shuts down",
- "summary_ar": "هدد الرئيس الأميركي دونالد ترامب عبر \"تروث سوشيال\" بسحب أو نقل قوات أميركية من أوروبا وآسيا وأفريقيا ووقف المساعدات الخارجية، بما فيها لأوكرانيا، إذا وقع إغلاق حكومي. وأفادت تقارير نقلاً عن \"وول ستريت جورنال\" بوجود مسودة مذكرة في البنتاغون تقضي بوقف دعم أوكرانيا وسحب آلاف الجنود من أوروبا. ويأتي ذلك قبل انتهاء مهلة التمويل الحكومي.",
- "summary_en": "US President Donald Trump threatened on Truth Social to pull or move US troops from Europe, Asia and Africa and to halt foreign aid, including to Ukraine, if the government shuts down. Reports citing the Wall Street Journal described a draft Pentagon memo to halt Ukraine support and withdraw thousands of troops from Europe. This comes ahead of a government funding deadline.",
+ "headline_ar": "ترامب يهدد بسحب قوات أميركية من الخارج ووقف دعم أوكرانيا إذا حصل إغلاق حكومي",
+ "headline_en": "Trump threatens to pull US troops abroad and halt Ukraine aid if the government shuts down",
+ "summary_ar": "هدد الرئيس الأميركي دونالد ترامب بسحب قوات أميركية من أوروبا وآسيا ومناطق أخرى ووقف المساعدات الخارجية، بما فيها لأوكرانيا، إذا فشل الكونغرس في تفادي إغلاق حكومي قبل مهلة الجمعة. وأفادت تقارير بأن وزير الدفاع بيت هيغسيث أعد مسودة مذكرة لتعليق الدعم لأوكرانيا وإعادة نشر قوات من أوروبا في حال الإغلاق.",
+ "summary_en": "US President Donald Trump threatened to withdraw US troops from Europe, Asia and elsewhere and halt foreign aid, including to Ukraine, if Congress fails to avert a government shutdown before Friday's deadline. Reports say Defense Secretary Pete Hegseth drafted a memo to suspend Ukraine support and redeploy troops from Europe in the event of a shutdown.",
  "first_seen": "2026-12-07T18:45:32Z",
- "last_updated": "2026-12-08T01:18:20Z",
- "article_count": 8,
- "outlet_count": 6,
+ "last_updated": "2026-12-08T15:44:24Z",
+ "article_count": 9,
+ "outlet_count": 8,
  "coverage": {
-  "united-states": 2,
-  "uae": 3,
-  "iran-allies": 1,
   "saudi-arabia": 1,
-  "qatar": 1
+  "european": 3,
+  "uae": 2,
+  "united-states": 2,
+  "iran-allies": 1
  },
  "missing_camps": [
+  "qatar",
   "israel",
-  "european",
   "independent"
  ],
  "blindspot": {
   "kind": "ignored",
   "camps": [
-   "israel",
-   "european"
+   "qatar",
+   "israel"
   ],
-  "note_en": "Widely covered, but not by Israeli outlets and European public broadcasters.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية وهيئات البث العامة الأوروبية."
+  "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
  },
- "emotion_avg": 24,
+ "emotion_avg": 23,
  "emotion_by_camp": {
-  "united-states": 20,
-  "uae": 27,
-  "iran-allies": 30,
   "saudi-arabia": 25,
-  "qatar": 20
+  "european": 18,
+  "uae": 28,
+  "united-states": 22,
+  "iran-allies": 30
  },
  "tags": [
   "United States",
   "Ukraine",
-  "US Politics",
-  "NATO"
+  "NATO",
+  "Government shutdown"
  ],
  "tags_ar": [
   "الولايات المتحدة",
   "أوكرانيا",
-  "السياسة الأميركية",
-  "الناتو"
+  "الناتو",
+  "الإغلاق الحكومي"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909086/1200/630/1-1909086.jpg",
-  "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/world/1909625-%D8%AD%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D9%88%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA"
+  "url": "https://static.dw.com/image/79989693_6.jpg",
+  "outlet_id": "dw-arabic",
+  "article_url": "https://www.dw.com/ar/بين-سحب-القوات-ووقف-المساعدات-ترامب-يحذر-من-عواقب-الإغلاق-الحكومي/a-80164441?maca=ara-rss-ar-all-1125-xml-mrss"
  },
  "articles": [
   {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbnZFQW0wTnJueVdRTTdlaE1KM0syRXVfTUtqcmUydnViTWVwZGRHZ1ZIRkljRmlXeTQ2VHFVY1hHX0hDRXpRTE9PNmFSdjRyNTFDS0tsbmZSWjdvTGI5WFNXb0hnZEVldWdvRkRMOTRiU1AyTDVXWWpGaHJ5emFZOGJyMGY4ZGxvUXdvZXVlUC1kZGp3UFF5dTJqRy1fMElzUHNaZUtXMVVmZnE5c3B2SUw5MklCWUpkMnk1UmgtOWM?oc=5",
-   "title": "اطلعت عليها CNN.. مسودة توضح تفاصيل تهديد ترامب بـ\"سحب القوات الأمريكية\" | CNN Arabic | CNN",
-   "title_en": "Seen by CNN.. A draft details Trump's threat to 'withdraw US troops'",
-   "image": "",
-   "published_at": "2026-12-08T01:18:20Z",
-   "via": "google_news",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يقدم التهديد كخبر حصري مستند إلى وثيقة اطلعت عليها الشبكة.",
-   "framing_en": "Presents the threat as an exclusive based on a document the network saw."
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYXdlMFp2bDhoelNrMzFCUTVXV0liOEhTbDhidlMyaXdva25rM2wySTJ4b29rOGFURW5DTFVPdmhfS0tROWUxNzFiZVJRdFF6UGNoOTFiOGJkbXVhYVFwbzJzV3gteXRuOGlSZy1fT2ZONkNUSzI3dDhPNVpreW02cExEeXJfNTVIRzRfNTlET3dvNU5WSTduVDBXTE43VXV4Z29uVmZHbHBHX0hDUkdrWTdB?oc=5",
-   "title": "ترامب يهدد بـ\"سحب القوات الأمريكية من حول العالم\" في هذه الحالة | CNN Arabic | CNN",
-   "title_en": "Trump threatens to 'withdraw US troops from around the world' in this case",
-   "image": "",
-   "published_at": "2026-12-07T20:33:07Z",
-   "via": "google_news",
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5350550",
+   "title": "ترمب يربط دعم أوكرانيا وبقاء قواته في أوروبا بتفادي الإغلاق الحكومي",
+   "title_en": "Trump ties Ukraine support and keeping his forces in Europe to averting a government shutdown",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1906159.jpeg.webp?VersionId=Xlw4J9WMvJSy78Jq15TRKfdlceiM6Vuk",
+   "published_at": "2026-12-08T15:44:24Z",
+   "via": "rss",
    "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "في هذه الحالة",
-     "text_en": "in this case",
-     "why_ar": "صياغة تشويقية تخفي الشرط لجذب القارئ.",
-     "why_en": "Teaser wording that hides the condition to draw clicks."
+     "text": "وزير الحرب",
+     "text_en": "Secretary of War",
+     "why_ar": "يتبنى التسمية الجديدة للإدارة بدل وزير الدفاع",
+     "why_en": "Adopts the administration's new title instead of defense secretary"
+    },
+    {
+     "text": "يضغط على كييف أكثر مما يضغط على موسكو",
+     "text_en": "pressures Kyiv more than Moscow",
+     "why_ar": "اقتباس يصور ترامب منحازاً ضد أوكرانيا",
+     "why_en": "Quote casting Trump as biased against Ukraine"
     }
    ],
-   "framing_ar": "يبرز اتساع التهديد عالمياً دون ذكر الشرط في العنوان.",
-   "framing_en": "Highlights the global scope of the threat without naming the condition."
+   "framing_ar": "يقدم التهديد كورقة ضغط تمس أوكرانيا والناتو وتصطدم بقيود قانونية.",
+   "framing_en": "Frames the threat as leverage hitting Ukraine and NATO and running into legal limits."
   },
   {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/world/1909654-%D9%87%D9%8A%D8%BA%D8%B3%D9%8A%D8%AB-%D9%8A%D9%84%D9%88%D8%AD-%D8%A8%D9%88%D9%82%D9%81-%D8%AF%D8%B9%D9%85-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D8%B3%D8%AD%D8%A8-%D9%82%D9%88%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7",
-   "title": "هيغسيث يلوح بوقف دعم أوكرانيا وسحب قوات أميركية من أوروبا",
-   "title_en": "Hegseth signals halting Ukraine support and withdrawing US troops from Europe",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/08/1909653/1200/630/1-1909653.jpg",
-   "published_at": "2026-12-08T00:55:48Z",
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261208-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%B3%D8%AD%D8%A8-%D9%82%D9%88%D8%A7%D8%AA-%D9%85%D9%86-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%88%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%84%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A5%D8%B0%D8%A7-%D8%AD%D8%B5%D9%84-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D9%81%D9%8A-%D8%A8%D9%84%D8%A7%D8%AF%D9%87",
+   "title": "ترامب يهدد بسحب قوات من أوروبا وخفض التمويل لأوكرانيا إذا حصل إغلاق حكومي في بلاده",
+   "title_en": "Trump threatens to pull troops from Europe and cut Ukraine funding if a government shutdown happens in his country",
+   "image": "https://s.france24.com/media/display/2293c99a-f313-11f1-9200-bb901a9e300d/w:1024/p:16x9/AR-20261208-142051-142429-CS.jpg",
+   "published_at": "2026-12-08T15:25:35Z",
    "via": "rss",
    "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "مضللة تماما",
-     "text_en": "completely misguided",
-     "why_ar": "اقتباس من ترامب يهاجم أولويات الكونغرس.",
-     "why_en": "Trump quote attacking Congress's priorities."
+     "text": "هزيمة قاسية",
+     "text_en": "a harsh defeat",
+     "why_ar": "وصف مشحون لخسارة الجمهوريين",
+     "why_en": "Charged description of the Republican loss"
     }
    ],
-   "framing_ar": "يقدم التهديد كأداة ضغط في مفاوضات الميزانية مع تفاصيل المذكرة والقيود القانونية.",
-   "framing_en": "Frames the threat as budget leverage, detailing the memo and legal limits."
+   "framing_ar": "يقدم التهديد كضغط من ترامب في سباق مع الوقت والديمقراطيون في موقع قوة.",
+   "framing_en": "Frames the threat as Trump pressure in a race against time with Democrats in a strong position."
   },
   {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/world/1909625-%D8%AD%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D9%88%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA",
-   "title": "حال الإغلاق الحكومي.. ترامب يهدد بسحب القوات ووقف المساعدات",
-   "title_en": "In case of government shutdown.. Trump threatens to withdraw troops and halt aid",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909086/1200/630/1-1909086.jpg",
-   "published_at": "2026-12-07T19:12:59Z",
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c5kg7pmmm0rwo?at_medium=RSS&at_campaign=rss",
+   "title": "البنتاغون يستعد لسحب قوات من أوروبا ووقف المساعدات لأوكرانيا في حال حدوث إغلاق حكومي",
+   "title_en": "Pentagon prepares to pull troops from Europe and halt Ukraine aid in the event of a government shutdown",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+   "published_at": "2026-12-08T08:58:16Z",
    "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على مذكرة البنتاغون كأداة ضغط على الحزبين وتبعاتها على الناتو.",
+   "framing_en": "Focuses on the Pentagon memo as pressure on both parties and its NATO implications."
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/بين-سحب-القوات-ووقف-المساعدات-ترامب-يحذر-من-عواقب-الإغلاق-الحكومي/a-80164441?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "بين سحب القوات ووقف المساعدات.. ترامب يحذر من عواقب الإغلاق الحكومي",
+   "title_en": "Between troop withdrawals and halting aid.. Trump warns of shutdown consequences",
+   "image": "https://static.dw.com/image/79989693_6.jpg",
+   "published_at": "2026-12-08T08:58:00Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الأشخاص الذين دخلوا البلاد بصورة غير قانونية",
+     "text_en": "people who entered the country illegally",
+     "why_ar": "عبارة ترامب منسوبة إليه وتستهدف الجالية الصومالية",
+     "why_en": "Trump's attributed phrase targeting the Somali community"
+    }
+   ],
+   "framing_ar": "يعرض التحذير ضمن سياق الإغلاقات السابقة وأثرها على الموظفين.",
+   "framing_en": "Presents the warning in the context of past shutdowns and their toll on workers."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92cktESEtoalNWdmVLZF9SZ25GYlI4bDdUQ1pmYVIyRm9jQ1pnTWFxRHNBOFVTQWN2M2JnZVdnVjZ0emtWTFozbm5wcndDQ0xmbGtZQm1R?oc=5",
+   "title": "قبل مهلة الجمعة.. ترامب يهدد بوقف مساعدات أوكرانيا وسحب القوات من الخارج",
+   "title_en": "Before Friday deadline.. Trump threatens to halt Ukraine aid and pull troops from abroad",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/world/9pbys85",
+   "photo": "https://cdn.eremnews.com/media/c2bf8b0f-3a39-4cd7-b1d5-8c651c292691_v3",
+   "published_at": "2026-12-08T08:57:57Z",
+   "via": "google_news",
    "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "زاعما",
-     "text_en": "claiming",
-     "why_ar": "يشكك في ادعاء ترامب بشأن الجالية الصومالية.",
-     "why_en": "Signals doubt about Trump's claim on the Somali community."
+     "text": "الطرف المعتدي",
+     "text_en": "the aggressor party",
+     "why_ar": "اقتباس من زيلينسكي يصف روسيا بالمعتدية",
+     "why_en": "Zelensky quote labelling Russia the aggressor"
     }
    ],
-   "framing_ar": "يعرض التهديد ضمن سياق مهلة التمويل ويضيف توعده للمهاجرين.",
-   "framing_en": "Places the threat in the funding-deadline context and adds his migrant-aid threat."
+   "framing_ar": "يقابل التهديد الأميركي باستمرار الدعم الأوروبي لكييف ويشكك في قابلية تنفيذه.",
+   "framing_en": "Contrasts the US threat with continued European aid to Kyiv and questions its feasibility."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbnZFQW0wTnJueVdRTTdlaE1KM0syRXVfTUtqcmUydnViTWVwZGRHZ1ZIRkljRmlXeTQ2VHFVY1hHX0hDRXpRTE9PNmFSdjRyNTFDS0tsbmZSWjdvTGI5WFNXb0hnZEVldWdvRkRMOTRiU1AyTDVXWWpGaHJ5emFZOGJyMGY4ZGxvUXdvZXVlUC1kZGp3UFF5dTJqRy1fMElzUHNaZUtXMVVmZnE5c3B2SUw5MklCWUpkMnk1UmgtOWM?oc=5",
+   "title": "اطلعت عليها CNN.. مسودة توضح تفاصيل تهديد ترامب بـ\"سحب القوات الأمريكية\"",
+   "title_en": "Seen by CNN.. a draft details Trump's threat to 'withdraw US troops'",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/08/draft-pentagon-order-threatens-to-cut-off-ukraine-pull-troops-from-europe-i",
+   "published_at": "2026-12-08T01:18:02Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدم المسودة كسبق صحفي يوضح التهديد.",
+   "framing_en": "Presents the draft as an exclusive explaining the threat.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYXdlMFp2bDhoelNrMzFCUTVXV0liOEhTbDhidlMyaXdva25rM2wySTJ4b29rOGFURW5DTFVPdmhfS0tROWUxNzFiZVJRdFF6UGNoOTFiOGJkbXVhYVFwbzJzV3gteXRuOGlSZy1fT2ZONkNUSzI3dDhPNVpreW02cExEeXJfNTVIRzRfNTlET3dvNU5WSTduVDBXTE43VXV4Z29uVmZHbHBHX0hDUkdrWTdB?oc=5",
+   "title": "ترامب يهدد بـ\"سحب القوات الأمريكية من حول العالم\" في هذه الحالة",
+   "title_en": "Trump threatens to 'withdraw US troops from around the world' in this case",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/08/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world",
+   "published_at": "2026-12-07T20:36:32Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "في هذه الحالة",
+     "text_en": "in this case",
+     "why_ar": "صياغة تشويقية تحجب الشرط",
+     "why_en": "Teaser wording hiding the condition"
+    }
+   ],
+   "framing_ar": "يبرز شمولية التهديد عالمياً بصياغة جاذبة للنقر.",
+   "framing_en": "Highlights the global scope of the threat in clickbait style.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPbzRGNHpzYlRMZnBDRTNFNkVaZm5YY1d4LUhvQjdhQVdWcTA2NktQNWJGZFlLNU5FTkdxR0lOR05IeF9oaXZndnI4cGtBdGZwUkdneHFscjJFenYyM3V2ckRDQ1RQNXZYVUwtUzJ0ZWtxTzVnMWNJam1BX0x3RWptY0V4YzRhd0xWRFBWMXV5YWpTQlREWUg5eFdMei1RS0w0NkVMRHRreUVqd2ZUTjFPTVNKcUNDd3U4T3lJaG5DRlFmVXVZdzRmbXBLbGJDM0pZOGZqcUJrU1JTVkpTOEtJYWVPWDBJNDNTUTgwbzlfcEl4bldYS1VtSDB3dnE1cWRZV2plMEszd2Q5T05KZ1ROY0I1SlN6WDdJMVFQTVRXMmw3Wmt1aWxyMXZRYVFUUGtFdnBLWkdlNEtWeE56ZFZXUGNfSW93azJNUWdEbDJPLUtPX3NMQUZtUm9mZjBvMEh4THgwWW9rTFhwaDUtUUFPZng0ZE13dm9ramRPYUR1U1A0bWFEeVRsZHZWT1prMDNFMVByNEhhd1F4bXdveEdsV0RTallDWWZZb0M4WUxSMzhLbkZwUG81MEhuaGpwMzVnaEJXRkFjeXljV3FCZnFkblliWWJhT1hSeFc5eDVfZGY5dkdsMmdPMENLRF9WaE9Z?oc=5",
    "title": "حال الإغلاق الحكومي.. ترامب يتوعّد بسحب قوات من أوروبا وآسيا ووقف تمويل أوكرانيا",
-   "title_en": "In case of government shutdown.. Trump vows to pull troops from Europe and Asia and halt Ukraine funding",
+   "title_en": "In case of shutdown.. Trump vows to pull troops from Europe and Asia and halt Ukraine funding",
    "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%AD%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%B3%D8%AD%D8%A8-%D9%82%D9%88%D8%A7%D8%AA-%D9%85%D9%86-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%88%D8%A2%D8%B3%D9%8A%D8%A7-%D9%88%D9%88",
    "published_at": "2026-12-07T21:27:14Z",
    "via": "google_news",
    "emotion": 30,
@@ -145,81 +216,50 @@
    "loaded_phrases": [
     {
      "text": "يتوعّد",
-     "text_en": "vows menacingly",
-     "why_ar": "فعل يحمل دلالة الوعيد والتهديد.",
-     "why_en": "Verb carries a sense of menace."
+     "text_en": "menaces/vows",
+     "why_ar": "فعل يحمل نبرة وعيد",
+     "why_en": "Verb carrying a menacing tone"
     }
    ],
-   "framing_ar": "يصور ترامب متوعداً بسحب القوات ووقف تمويل أوكرانيا.",
-   "framing_en": "Portrays Trump as menacing troop pullouts and cutting Ukraine funding."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5350237",
-   "title": "ترمب يتوعد بسحب قوات من أوروبا وآسيا في حال حصول إغلاق حكومي",
-   "title_en": "Trump vows to withdraw troops from Europe and Asia if a government shutdown occurs",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1905481.jpeg.webp?VersionId=VGyM.6pcUXMpxGGmxtJfoGa0u.3DFARN",
-   "published_at": "2026-12-07T21:09:09Z",
-   "via": "rss",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "هزيمة قاسية",
-     "text_en": "harsh defeat",
-     "why_ar": "وصف حاد لخسارة الجمهوريين في الانتخابات.",
-     "why_en": "Strong description of the Republicans' election loss."
-    },
-    {
-     "text": "يترقب الحلفاء ... بقلق",
-     "text_en": "allies anxiously await",
-     "why_ar": "يبرز قلق حلفاء الناتو.",
-     "why_en": "Emphasises NATO allies' anxiety."
-    }
-   ],
-   "framing_ar": "يضع التهديد في سياق ضعف الجمهوريين وقلق الحلفاء ويصحح وجود قوات في أوكرانيا.",
-   "framing_en": "Frames the threat amid Republican weakness and allied anxiety, noting no US troops are in Ukraine."
-  },
-  {
-   "outlet_id": "al-jazeera-arabic",
-   "url": "https://www.aljazeera.net/news/2026/12/8/%d8%b9%d8%a7%d8%ac%d9%84-%d9%88%d9%88%d9%84-%d8%b3%d8%aa%d8%b1%d9%8a%d8%aa-%d8%ac%d9%88%d8%b1%d9%86%d8%a7%d9%84-%d8%b9%d9%86-%d9%85%d8%b0%d9%83%d8%b1%d8%a9-%d9%87%d9%8a%d8%ba%d8%b3%d9%8a%d8%ab?traffic_source=rss",
-   "title": "عاجل.. وول ستريت جورنال عن مذكرة: هيغسيث سيوقف دعم أوكرانيا ويسحب آلاف الجنود من أوروبا إذا لم يتم التوصل لخطة إنفاق",
-   "title_en": "Breaking.. WSJ, citing memo: Hegseth will halt Ukraine support and withdraw thousands of troops from Europe if no spending plan is reached",
-   "image": "https://www.aljazeera.net/wp-content/uploads/2020/05/Al-Jazeera-Breaking-News.jpg?resize=1200%2C630",
-   "published_at": "2026-12-07T21:00:35Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "خبر عاجل ينقل مضمون المذكرة عن وول ستريت جورنال.",
-   "framing_en": "Breaking item relaying the memo's content from the WSJ."
+   "framing_ar": "يقدم ترامب متوعداً حلفاءه وأوكرانيا.",
+   "framing_en": "Presents Trump as menacing allies and Ukraine.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43M1ZYdjl4OEE4bE40TDE0dzNfRjBxUWdQVmJBMXVzSkpWNWJkem9FQVRkM0ZNSDBwS05MVVA1WnZGVHBvSVVIcXU5Yk5RZE5oWW4zdUhCT1NpcU1OWE1r?oc=5",
    "title": "«سأسحب قواتنا بالخارج».. ترامب يحذر الديمقراطيين من الإغلاق الحكومي",
-   "title_en": "'I will withdraw our troops abroad'.. Trump warns Democrats over government shutdown",
+   "title_en": "'I will pull our troops abroad'.. Trump warns Democrats against a government shutdown",
    "image": "",
+   "publisher_url": "https://al-ain.com/article/trump-warning-democrats",
+   "photo": "https://cdn.al-ain.com/images/2026/12/07/204-224532-trump-warning-democrats_700x400.jpg",
    "published_at": "2026-12-07T18:45:32Z",
    "via": "google_news",
-   "emotion": 35,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "«سأسحب قواتنا بالخارج»",
-     "text_en": "'I will withdraw our troops abroad'",
-     "why_ar": "صياغة على لسان ترامب بصيغة المتكلم تزيد حدة العنوان.",
-     "why_en": "First-person paraphrase put in Trump's mouth sharpens the headline."
+     "text": "جميع سكان الصومال، 98% منهم يتلقون مساعدات اجتماعية",
+     "text_en": "all the Somali residents, 98% of whom receive welfare",
+     "why_ar": "ادعاء ترامب منقول دون تعليق",
+     "why_en": "Trump's claim relayed without comment"
+    },
+    {
+     "text": "يستمتعون بانتصاراتهم",
+     "text_en": "relishing their victories",
+     "why_ar": "وصف ذو نبرة تهكمية للديمقراطيين",
+     "why_en": "Slightly mocking description of Democrats"
     }
    ],
-   "framing_ar": "يقدم التهديد كتحذير موجه إلى الديمقراطيين بوصفهم الطرف المسؤول.",
-   "framing_en": "Frames the threat as a warning aimed at Democrats as the responsible party."
+   "framing_ar": "يقدم الخبر كمواجهة بين ترامب والديمقراطيين بعد فوزهم بالكونغرس.",
+   "framing_en": "Frames the story as a Trump–Democrats showdown after their congressional win."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "هدد ترامب بـسحب قوات أميركية من الخارج في حال حدوث إغلاق حكومي.",
-   "text_en": "Trump threatened to withdraw US troops abroad if a government shutdown occurs.",
+   "text_ar": "هدد ترامب بـسحب قوات أميركية من الخارج إذا حصل إغلاق حكومي.",
+   "text_en": "Trump threatened to withdraw US troops from abroad if there is a government shutdown.",
    "highlights_ar": [
     "ترامب",
     "سحب قوات أميركية",
@@ -232,184 +272,213 @@
    ]
   },
   {
-   "text_ar": "شمل التهديد وقف المساعدات أو التمويل المقدم لـأوكرانيا.",
-   "text_en": "The threat included halting aid or funding to Ukraine.",
+   "text_ar": "شمل التهديد وقف المساعدات الخارجية بما فيها لأوكرانيا.",
+   "text_en": "The threat included halting foreign aid, including to Ukraine.",
    "highlights_ar": [
-    "وقف المساعدات",
-    "أوكرانيا"
+    "وقف المساعدات الخارجية",
+    "لأوكرانيا"
    ],
    "highlights_en": [
-    "halting aid",
-    "Ukraine"
+    "halting foreign aid",
+    "to Ukraine"
    ]
   },
   {
-   "text_ar": "ذُكرت أوروبا وآسيا بين المناطق التي قد تُسحب منها القوات.",
-   "text_en": "Europe and Asia were named among regions troops could be pulled from.",
+   "text_ar": "تنتهي مهلة تمويل الحكومة يوم الجمعة.",
+   "text_en": "The government funding deadline expires on Friday.",
    "highlights_ar": [
-    "أوروبا وآسيا"
-   ],
-   "highlights_en": [
-    "Europe and Asia"
-   ]
-  },
-  {
-   "text_ar": "يأتي التهديد قبل مهلة التمويل الحكومي التي يسعى الكونغرس للتوصل خلالها إلى اتفاق.",
-   "text_en": "The threat comes ahead of a government funding deadline that Congress is trying to meet.",
-   "highlights_ar": [
-    "مهلة التمويل الحكومي",
-    "الكونغرس"
+    "مهلة تمويل الحكومة",
+    "الجمعة"
    ],
    "highlights_en": [
     "government funding deadline",
-    "Congress"
+    "Friday"
+   ]
+  },
+  {
+   "text_ar": "أعد البنتاغون بقيادة بيت هيغسيث مسودة مذكرة لتعليق دعم أوكرانيا وسحب قوات من أوروبا.",
+   "text_en": "The Pentagon under Pete Hegseth drafted a memo to suspend Ukraine support and pull troops from Europe.",
+   "highlights_ar": [
+    "البنتاغون",
+    "بيت هيغسيث",
+    "أوروبا"
+   ],
+   "highlights_en": [
+    "Pentagon",
+    "Pete Hegseth",
+    "Europe"
+   ]
+  },
+  {
+   "text_ar": "حمّل ترامب الديمقراطيين مسؤولية أي إغلاق، بعد فوزهم في انتخابات التجديد النصفي.",
+   "text_en": "Trump blamed Democrats for any shutdown, following their win in the midterm elections.",
+   "highlights_ar": [
+    "الديمقراطيين",
+    "انتخابات التجديد النصفي"
+   ],
+   "highlights_en": [
+    "Democrats",
+    "midterm elections"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "مسودة مذكرة في البنتاغون تُعد لوقف كل أشكال دعم أوكرانيا وسحب آلاف الجنود من أوروبا فور الإغلاق.",
-   "claim_en": "A draft Pentagon memo is ready to halt all Ukraine support and withdraw thousands of troops from Europe once a shutdown starts.",
+   "claim_ar": "يملك ترامب صلاحية الأمر بسحب القوات الأميركية.",
+   "claim_en": "Trump has the authority to order US troop withdrawals.",
    "asserted_by": [
-    "qatar",
-    "uae",
-    "united-states"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-jazeera-arabic",
-    "cnn-arabic",
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "الديمقراطيون هم من سيفرضون الإغلاق الحكومي.",
-   "claim_en": "Democrats would be the ones forcing a government shutdown.",
-   "asserted_by": [
-    "uae"
+    "european"
    ],
    "disputed_by": [
+    "saudi-arabia",
     "uae"
    ],
    "asserted_by_outlets": [
-    "al-ain-news"
+    "bbc-news-arabic"
    ],
    "disputed_by_outlets": [
-    "sky-news-arabia"
+    "asharq-al-awsat",
+    "erem-news"
    ]
   },
   {
-   "claim_ar": "للولايات المتحدة قوات في أوكرانيا يمكن سحبها.",
-   "claim_en": "The US has troops in Ukraine that could be withdrawn.",
+   "claim_ar": "الانسحاب يشمل آسيا وأفريقيا ومناطق أخرى إلى جانب أوروبا.",
+   "claim_en": "The withdrawal covers Asia, Africa and other regions as well as Europe.",
    "asserted_by": [
+    "european",
+    "iran-allies",
     "uae"
    ],
    "disputed_by": [
     "saudi-arabia"
    ],
    "asserted_by_outlets": [
-    "sky-news-arabia"
+    "al-ain-news",
+    "al-mayadeen",
+    "dw-arabic",
+    "erem-news",
+    "france-24-arabic"
    ],
    "disputed_by_outlets": [
     "asharq-al-awsat"
    ]
   },
   {
-   "claim_ar": "الكونغرس مستعد لمنح أوكرانيا أموالاً وأسلحة بلا حدود بينما يرفض تمويل البنتاغون.",
-   "claim_en": "Congress is willing to give Ukraine unlimited money and weapons while refusing to fund the Pentagon.",
+   "claim_ar": "التهديد يشمل قوات أميركية في أوكرانيا.",
+   "claim_en": "The threat covers US troops in Ukraine.",
    "asserted_by": [
+    "european",
     "uae"
    ],
    "disputed_by": [
-    "saudi-arabia"
+    "uae"
    ],
    "asserted_by_outlets": [
-    "sky-news-arabia"
+    "al-ain-news",
+    "bbc-news-arabic",
+    "dw-arabic"
    ],
    "disputed_by_outlets": [
-    "asharq-al-awsat"
+    "erem-news"
    ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "وصف تصريح ترامب",
-   "concept_en": "Describing Trump's statement",
+   "concept_ar": "منصب هيغسيث",
+   "concept_en": "Hegseth's title",
    "terms": [
     {
-     "term": "يهدد",
-     "term_en": "threatens",
+     "term": "وزير الحرب",
+     "term_en": "Secretary of War",
      "camps": [
-      "uae",
-      "united-states"
-     ],
-     "outlets": [
-      "cnn-arabic",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "يتوعّد",
-     "term_en": "vows menacingly",
-     "camps": [
-      "iran-allies",
       "saudi-arabia"
      ],
      "outlets": [
-      "al-mayadeen",
       "asharq-al-awsat"
      ]
     },
     {
-     "term": "يحذر",
-     "term_en": "warns",
+     "term": "وزير الدفاع",
+     "term_en": "Secretary of Defense",
      "camps": [
+      "european",
       "uae"
      ],
      "outlets": [
-      "al-ain-news"
-     ]
-    },
-    {
-     "term": "يلوح",
-     "term_en": "brandishes / signals",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
+      "bbc-news-arabic",
+      "dw-arabic",
+      "erem-news"
      ]
     }
    ]
   },
   {
-   "concept_ar": "ترجمة ما سيحدث للقوات",
-   "concept_en": "Rendering what would happen to the troops",
+   "concept_ar": "وصف تصريح ترامب",
+   "concept_en": "Describing Trump's statement",
    "terms": [
     {
-     "term": "سحب قواتنا",
-     "term_en": "withdraw our troops",
+     "term": "توعد",
+     "term_en": "vowed/menaced",
      "camps": [
+      "european",
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "هدد",
+     "term_en": "threatened",
+     "camps": [
+      "european",
       "uae",
       "united-states"
      ],
      "outlets": [
-      "al-ain-news",
+      "bbc-news-arabic",
       "cnn-arabic",
-      "sky-news-arabia"
+      "erem-news"
      ]
     },
     {
-     "term": "نقل قواتنا",
-     "term_en": "move our troops",
+     "term": "حذر",
+     "term_en": "warned",
      "camps": [
-      "saudi-arabia",
+      "european",
       "uae"
      ],
      "outlets": [
-      "asharq-al-awsat",
-      "sky-news-arabia"
+      "al-ain-news",
+      "dw-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "المهاجرون غير النظاميين",
+   "concept_en": "Undocumented migrants",
+   "terms": [
+    {
+     "term": "الأشخاص الذين دخلوا البلاد بصورة غير قانونية",
+     "term_en": "people who entered the country illegally",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    },
+    {
+     "term": "الأشخاص الذين دخلوا بلادنا بطريقة غير شرعية",
+     "term_en": "people who entered our country illegitimately",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
      ]
     }
    ]
@@ -417,20 +486,38 @@
  ],
  "blame_map": [
   {
-   "camp": "united-states",
+   "camp": "saudi-arabia",
+   "villain_ar": "إدارة ترامب التي تضغط على كييف",
+   "villain_en": "Trump administration pressuring Kyiv",
+   "victim_ar": "أوكرانيا وحلفاء الناتو",
+   "victim_en": "Ukraine and NATO allies",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
+   "victim_ar": "أوكرانيا والموظفون الفيدراليون",
+   "victim_en": "Ukraine and federal employees",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "uae",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
+   "villain_ar": "لا أحد (ينقل لوم ترامب للديمقراطيين)",
+   "villain_en": "none (relays Trump blaming Democrats)",
    "victim_ar": "أوكرانيا",
    "victim_en": "Ukraine",
+   "hero_ar": "الدول الأوروبية الداعمة لكييف",
+   "hero_en": "European states backing Kyiv"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -442,71 +529,127 @@
    "victim_en": "Ukraine",
    "hero_ar": "لا أحد",
    "hero_en": "none"
-  },
-  {
-   "camp": "saudi-arabia",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "أوكرانيا وحلفاء الناتو",
-   "victim_en": "Ukraine and NATO allies",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "qatar",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
   }
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 0,
+  "article_index": 5,
   "outlet_id": "cnn-arabic",
   "camp": "united-states",
-  "headline": "اطلعت عليها CNN.. مسودة توضح تفاصيل تهديد ترامب بـ\"سحب القوات الأمريكية\" | CNN Arabic | CNN",
-  "headline_en": "Seen by CNN.. A draft details Trump's threat to 'withdraw US troops'",
-  "why_en": "The headline promotes its own outlet by name, saying 'CNN has seen' the draft, which points to CNN's own Arabic service.",
-  "why_ar": "يُبرز العنوان اسم الوسيلة نفسها بعبارة \"اطلعت عليها CNN\"، ما يشير إلى الخدمة العربية لشبكة CNN."
+  "headline": "اطلعت عليها CNN.. مسودة توضح تفاصيل تهديد ترامب بـ\"سحب القوات الأمريكية\"",
+  "headline_en": "Seen by CNN.. a draft details Trump's threat to 'withdraw US troops'",
+  "why_en": "The headline opens by crediting a named outlet's exclusive access to a draft, a self-referential sourcing style typical of a US network's Arabic service.",
+  "why_ar": "يبدأ العنوان بنسب الاطلاع الحصري على المسودة إلى وسيلة إعلامية بعينها، وهو أسلوب إحالة ذاتية في ذكر المصدر معتاد في الخدمة العربية لشبكة أميركية."
  },
- "visuals": {
-  "summary_en": "Sky News Arabia and Asharq Al-Awsat illustrated the story with close-ups of the officials making the threat, Hegseth pointing and Trump speaking, while Al Jazeera used only its generic 'breaking' graphic.",
-  "summary_ar": "اختارت سكاي نيوز عربية والشرق الأوسط صوراً مقرّبة للمسؤولين أصحاب التهديد، هيغسيث مشيراً بيده وترامب متحدثاً، بينما استخدمت الجزيرة شعارها العام للأخبار العاجلة فقط.",
-  "by_camp": [
+ "blindspot_check": {
+  "checked": true,
+  "found": [
    {
-    "camp": "uae",
-    "line_en": "Sky News Arabia showed the two officials behind the threat: Hegseth pointing at a podium and Trump gesturing to reporters at the White House.",
-    "line_ar": "عرضت سكاي نيوز عربية المسؤولَين صاحبَي التهديد: هيغسيث يشير بيده على منصة، وترامب يلوّح بإصبعه أمام الصحفيين في البيت الأبيض."
-   },
-   {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed a tight close-up of Trump speaking forcefully at a microphone.",
-    "line_ar": "عرضت الشرق الأوسط لقطة مقرّبة لترامب يتحدث بحدّة أمام الميكروفون."
+    "camp": "qatar",
+    "outlet_id": "al-jazeera-arabic",
+    "title": "هيغسيث يخطط لوقف دعم أوكرانيا وسحب آلاف الجنود من أوروبا في حال الإغلاق الحكومي",
+    "url": "https://www.aljazeera.net/news/2026/12/8/%D8%B9%D8%A7%D8%AC%D9%84-%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D8%AC%D9%88%D8%B1%D9%86%D8%A7%D9%84-%D8%B9%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%87%D9%8A%D8%BA%D8%B3%D9%8A%D8%AB"
    },
    {
     "camp": "qatar",
-    "line_en": "Al Jazeera used its own 'breaking news' logo card, not a photo of the event.",
-    "line_ar": "استخدمت الجزيرة بطاقة شعارها للأخبار العاجلة، لا صورة من الحدث."
+    "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+    "title": "هيغسيث يعتزم وقف دعم أوكرانيا إذا تعثر تمويل الحكومة",
+    "url": "https://www.alaraby.co.uk/politics/%D9%87%D9%8A%D8%BA%D8%B3%D9%8A%D8%AB-%D9%8A%D8%B9%D8%AA%D8%B2%D9%85-%D9%88%D9%82%D9%81-%D8%AF%D8%B9%D9%85-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A5%D8%B0%D8%A7-%D8%AA%D8%B9%D8%AB%D8%B1-%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9"
+   },
+   {
+    "camp": "qatar",
+    "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+    "title": "هيغسيث يعتزم وقف دعم أوكرانيا إذا تعثر تمويل الحكومة",
+    "url": "https://www.alaraby.co.uk/politics/%D9%87%D9%8A%D8%BA%D8%B3%D9%8A%D8%AB-%D9%8A%D8%B9%D8%AA%D8%B2%D9%85-%D9%88%D9%82%D9%81-%D8%AF%D8%B9%D9%85-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A5%D8%B0%D8%A7-%D8%AA%D8%B9%D8%AB%D8%B1-%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9?amp"
+   }
+  ],
+  "blindspot": {
+   "kind": "ignored",
+   "camps": [
+    "israel"
+   ],
+   "note_en": "Widely covered, but our search of Israeli outlets we track found no report.",
+   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام الإسرائيلية التي نتابعها لم يعثر على أي تقرير عنها."
+  },
+  "missing_camps": [
+   "israel",
+   "independent"
+  ]
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat showed Ukraine's president at a solemn wreath-laying, putting the Ukrainian side in view, while the European and UAE outlets centred US figures: Trump in portraits or on the move, and BBC Arabic Defense Secretary Hegseth.",
+  "summary_ar": "عرضت الشرق الأوسط الرئيس الأوكراني في مراسم وضع إكليل زهور، فأبرزت الجانب الأوكراني، بينما ركّزت المنابر الأوروبية والإماراتية على شخصيات أميركية: ترامب في صور شخصية أو أثناء تنقّله، ووزير الدفاع هيغسيث لدى بي بي سي عربي.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed Zelensky and his wife at a wreath-laying with honour guards, putting Ukraine's leadership at the centre.",
+    "line_ar": "عرضت الشرق الأوسط زيلينسكي وزوجته في مراسم وضع إكليل مع حرس شرف، فوضعت القيادة الأوكرانية في الواجهة."
+   },
+   {
+    "camp": "european",
+    "line_en": "European outlets focused on US decision-makers: Trump at an event and seated at a meeting, and Hegseth in close-up.",
+    "line_ar": "ركّزت المنابر الأوروبية على صانعي القرار الأميركيين: ترامب في مناسبة وجالساً في اجتماع، وهيغسيث في لقطة قريبة."
+   },
+   {
+    "camp": "uae",
+    "line_en": "UAE outlets used images of Trump alone, a stern close-up and a night shot of him walking, keeping the focus on him as the source of the threat.",
+    "line_ar": "استخدمت المنابر الإماراتية صوراً لترامب وحده، لقطة قريبة جادّة وأخرى ليلية وهو يسير، فأبقت التركيز عليه بوصفه مصدر التهديد."
    }
   ],
   "images": [
    {
-    "article_index": 2,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/08/1909653/1200/630/1-1909653.jpg",
-    "article_url": "https://www.skynewsarabia.com/world/1909654-%D9%87%D9%8A%D8%BA%D8%B3%D9%8A%D8%AB-%D9%8A%D9%84%D9%88%D8%AD-%D8%A8%D9%88%D9%82%D9%81-%D8%AF%D8%B9%D9%85-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D8%B3%D8%AD%D8%A8-%D9%82%D9%88%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7",
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1906159.jpeg.webp?VersionId=Xlw4J9WMvJSy78Jq15TRKfdlceiM6Vuk",
+    "article_url": "https://aawsat.com/node/5350550",
+    "depicts": [
+     "officials",
+     "security_forces"
+    ],
+    "description_en": "Zelensky and his wife stand with bowed heads as uniformed guards lay a wreath in Ukrainian colours.",
+    "description_ar": "زيلينسكي وزوجته يقفان مطأطئي الرأس بينما يضع جنود بزيّ رسمي إكليلاً بألوان العلم الأوكراني.",
+    "emphasis_en": "Puts Ukraine, the potential loser of US aid, in front of the reader in a sombre setting.",
+    "emphasis_ar": "يضع أوكرانيا، المعرّضة لخسارة الدعم الأميركي، أمام القارئ في أجواء حزينة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/2293c99a-f313-11f1-9200-bb901a9e300d/w:1024/p:16x9/AR-20261208-142051-142429-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261208-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%B3%D8%AD%D8%A8-%D9%82%D9%88%D8%A7%D8%AA-%D9%85%D9%86-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%88%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%84%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A5%D8%B0%D8%A7-%D8%AD%D8%B5%D9%84-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D9%81%D9%8A-%D8%A8%D9%84%D8%A7%D8%AF%D9%87",
     "depicts": [
      "officials"
     ],
-    "description_en": "US Defense Secretary Pete Hegseth speaks at a microphone, pointing toward the camera.",
-    "description_ar": "وزير الدفاع الأميركي بيت هيغسيث يتحدث أمام ميكروفون ويشير بيده نحو الكاميرا.",
-    "emphasis_en": "Puts Hegseth's personal, assertive stance at the centre of the story.",
-    "emphasis_ar": "تضع موقف هيغسيث الحازم في صدارة الخبر.",
-    "intensity": 1,
+    "description_en": "TV screenshot of Trump and Melania at the Kennedy Center Honors beside a France 24 correspondent in Washington.",
+    "description_ar": "لقطة تلفزيونية لترامب وميلانيا في حفل جوائز مركز كينيدي إلى جانب مراسل فرانس 24 في واشنطن.",
+    "emphasis_en": "Frames the story as Washington news, with Trump at a formal social event and a correspondent's analysis.",
+    "emphasis_ar": "يقدّم الخبر بوصفه شأناً من واشنطن، مع ترامب في مناسبة رسمية وتحليل مراسل.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c5kg7pmmm0rwo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Close-up of US Defense Secretary Pete Hegseth.",
+    "description_ar": "لقطة قريبة لوزير الدفاع الأميركي بيت هيغسيث.",
+    "emphasis_en": "Centres the Pentagon and the official reported to have drafted the memo.",
+    "emphasis_ar": "يضع البنتاغون والمسؤول الذي قيل إنه أعدّ المذكرة في المركز.",
+    "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
@@ -514,17 +657,36 @@
    },
    {
     "article_index": 3,
-    "outlet_id": "sky-news-arabia",
+    "outlet_id": "dw-arabic",
+    "camp": "european",
+    "url": "https://static.dw.com/image/79989693_6.jpg",
+    "article_url": "https://www.dw.com/ar/بين-سحب-القوات-ووقف-المساعدات-ترامب-يحذر-من-عواقب-الإغلاق-الحكومي/a-80164441?maca=ara-rss-ar-all-1125-xml-mrss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Trump seated at a meeting table with an earpiece, looking toward the camera.",
+    "description_ar": "ترامب جالس إلى طاولة اجتماع يضع سماعة أذن وينظر نحو الكاميرا.",
+    "emphasis_en": "Shows Trump in a diplomatic or official setting as the decision-maker.",
+    "emphasis_ar": "يظهر ترامب في إطار رسمي أو دبلوماسي بوصفه صاحب القرار.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "erem-news",
     "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/04/1909086/1200/630/1-1909086.jpg",
-    "article_url": "https://www.skynewsarabia.com/world/1909625-%D8%AD%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D9%88%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA",
+    "url": "https://cdn.eremnews.com/media/c2bf8b0f-3a39-4cd7-b1d5-8c651c292691_v3",
+    "article_url": "https://www.eremnews.com/news/world/9pbys85",
     "depicts": [
      "officials"
     ],
-    "description_en": "Trump raises a finger while speaking to reporters' microphones outside the White House.",
-    "description_ar": "ترامب يرفع إصبعه متحدثاً أمام ميكروفونات الصحفيين خارج البيت الأبيض.",
-    "emphasis_en": "Presents the threat as a presidential statement delivered to the press.",
-    "emphasis_ar": "تقدّم التهديد كتصريح رئاسي موجّه إلى الصحافة.",
+    "description_en": "Close-up portrait of Trump with a serious expression.",
+    "description_ar": "صورة شخصية قريبة لترامب بملامح جادّة.",
+    "emphasis_en": "Puts Trump's personal resolve at the centre of the threat.",
+    "emphasis_ar": "يضع حزم ترامب الشخصي في قلب التهديد.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -532,44 +694,23 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 5,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1905481.jpeg.webp?VersionId=VGyM.6pcUXMpxGGmxtJfoGa0u.3DFARN",
-    "article_url": "https://aawsat.com/node/5350237",
+    "article_index": 8,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/07/204-224532-trump-warning-democrats_700x400.jpg",
+    "article_url": "https://al-ain.com/article/trump-warning-democrats",
     "depicts": [
      "officials"
     ],
-    "description_en": "Close-up of Trump speaking emphatically at a microphone at an event.",
-    "description_ar": "لقطة مقرّبة لترامب يتحدث بانفعال أمام ميكروفون في فعالية.",
-    "emphasis_en": "Foregrounds Trump himself and the forcefulness of his warning.",
-    "emphasis_ar": "تُبرز ترامب نفسه وحدّة تحذيره.",
-    "intensity": 1,
+    "description_en": "Trump walking on a tarmac at night, with an aide behind him.",
+    "description_ar": "ترامب يسير على مدرج ليلاً وخلفه أحد مساعديه.",
+    "emphasis_en": "Shows Trump on the move, a generic image of the president rather than of the policy.",
+    "emphasis_ar": "يظهر ترامب أثناء تنقّله، صورة عامة للرئيس لا للسياسة ذاتها.",
+    "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
     "matches_story": "yes"
-   },
-   {
-    "article_index": 6,
-    "outlet_id": "al-jazeera-arabic",
-    "camp": "qatar",
-    "url": "https://www.aljazeera.net/wp-content/uploads/2020/05/Al-Jazeera-Breaking-News.jpg?resize=1200%2C630",
-    "article_url": "https://www.aljazeera.net/news/2026/12/8/%d8%b9%d8%a7%d8%ac%d9%84-%d9%88%d9%88%d9%84-%d8%b3%d8%aa%d8%b1%d9%8a%d8%aa-%d8%ac%d9%88%d8%b1%d9%86%d8%a7%d9%84-%d8%b9%d9%86-%d9%85%d8%b0%d9%83%d8%b1%d8%a9-%d9%87%d9%8a%d8%ba%d8%b3%d9%8a%d8%ab?traffic_source=rss",
-    "depicts": [
-     "other"
-    ],
-    "description_en": "Al Jazeera's logo beside the word 'breaking' on a plain background.",
-    "description_ar": "شعار الجزيرة بجانب كلمة «عاجل» على خلفية بيضاء.",
-    "emphasis_en": "Signals urgency only; it is a generic outlet graphic, not a photo of the event.",
-    "emphasis_ar": "تشير إلى العجلة فقط؛ وهي رسم عام للقناة وليست صورة من الحدث.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": {
-     "month": "2020-05"
-    },
-    "matches_story": "no"
    }
   ]
  }

@@ -1,0 +1,610 @@
+{
+ "id": "14b37e380a00",
+ "headline_ar": "استهداف ناقلة الغاز القطرية «أم صلال» في الخليج وقطر تحمّل إيران المسؤولية وسط إدانات خليجية",
+ "headline_en": "Qatari LNG tanker Umm Salal attacked in the Gulf; Qatar blames Iran amid Gulf condemnation",
+ "summary_ar": "تعرضت ناقلة الغاز الطبيعي المسال «أم صلال» التابعة لشركة «ناقلات» القطرية لهجوم يوم الاثنين. ودانت الخارجية القطرية الهجوم ونسبته إلى إيران وطالبتها بوقف الأعمال العدائية، مع الاحتفاظ بحق اتخاذ التدابير اللازمة، فيما دانته السعودية والإمارات.",
+ "summary_en": "The Qatari LNG tanker Umm Salal, owned by Nakilat, was attacked on Monday. Qatar's foreign ministry condemned the attack, attributed it to Iran, demanded Iran halt hostile acts and reserved its right to take necessary measures; Saudi Arabia and the UAE also condemned it.",
+ "first_seen": "2026-12-08T08:00:07Z",
+ "last_updated": "2026-12-08T16:59:28Z",
+ "article_count": 9,
+ "outlet_count": 7,
+ "coverage": {
+  "united-states": 2,
+  "uae": 2,
+  "saudi-arabia": 2,
+  "qatar": 2,
+  "european": 1
+ },
+ "missing_camps": [
+  "iran-allies",
+  "israel",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "iran-allies",
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 34,
+ "emotion_by_camp": {
+  "united-states": 25,
+  "uae": 50,
+  "saudi-arabia": 32,
+  "qatar": 35,
+  "european": 20
+ },
+ "tags": [
+  "Qatar",
+  "Iran",
+  "Strait of Hormuz",
+  "Energy"
+ ],
+ "tags_ar": [
+  "قطر",
+  "إيران",
+  "مضيق هرمز",
+  "الطاقة"
+ ],
+ "image": {
+  "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/62e7/live/1b8fd020-f2dd-11f1-99b6-a35a62fa4264.jpg",
+  "outlet_id": "bbc-news-arabic",
+  "article_url": "https://www.bbc.com/arabic/articles/cwlym0pgn290o?at_medium=RSS&at_campaign=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "al-monitor",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWlUSmtWM05FblVaRm54OE9IeU1QSTF1bjNwWHJBZzY3TXFRT2JNcE1GaklRS1dvSE1EMG9DTWRidlJDNVUtUXZEV1NwdmFUekFrRG5UcG9PYjdYUjZNSjAtaXFUX2VoMThZLVU0dkRscUxSMTA2U2xHSDg4M2hqeFlDeWtYNVNxU2IybnJXOHFtVU9xYnY4TWZCMzNkb1ZhV1owQ3ZLcXRwRVdBcVIxX3F1UWYtZVZPanNZSzFhVEVTTERmSnktNg?oc=5",
+   "title": "قطر تُحمّل إيران مسؤولية الهجوم على ناقلة الغاز الطبيعي المسال في مضيق هرمز، في حين تتراجع الصادرات",
+   "title_en": "Qatar blames Iran for attack on LNG tanker in Strait of Hormuz as exports decline",
+   "image": "",
+   "publisher_url": "https://www.al-monitor.com/ar/originals/2026/12/qtr-tuhmwl-ayran-mswwlyt-alhjwm-ly-naqlt-alghaz-altbyy-almsal-fy-mdyq-hrmz-fy-hyn",
+   "published_at": "2026-12-08T16:59:28Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدم الهجوم كاتهام قطري لإيران في سياق تعثر صادرات الغاز.",
+   "framing_en": "Frames the attack as a Qatari accusation against Iran amid stalled gas exports.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkUtSG1XWGFIb1FZWGozWFJ5amtwZEZ4d1Q3LXhKQnBqSjVpOC1xM0RnWUpPU0RWZ01WRkFOSk5YY1l3VHFQdFhLZ3VmNEF6UW9UNnVQQUF4UFN3amhwN29BLXdqTElBUE1aNU1nTi03QTNMRy1VNU55VUU4d1VNZw?oc=5",
+   "title": "«تهديد جسيم للملاحة».. الإمارات تدين هجوم إيرانيا استهدف ناقلة غاز قطرية",
+   "title_en": "'Grave threat to navigation'.. UAE condemns Iranian attack targeting Qatari gas tanker",
+   "image": "",
+   "publisher_url": "https://al-ain.com/article/uae-condemns-iranian-attack-on-qatari-gas-tanker",
+   "photo": "https://cdn.al-ain.com/images/2026/12/08/155-195116-uae-condemns-iranian-attack-on-qatari-gas-tanker_700x400.jpg",
+   "published_at": "2026-12-08T15:51:16Z",
+   "via": "google_news",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الهجوم الإيراني العدواني",
+     "text_en": "the aggressive Iranian attack",
+     "why_ar": "ينسب الفعل لإيران بصيغة الجزم ويضيف وصف العدوانية",
+     "why_en": "States Iranian responsibility as fact and adds 'aggressive'"
+    },
+    {
+     "text": "دولة قطر الشقيقة",
+     "text_en": "the sisterly State of Qatar",
+     "why_ar": "لغة تضامن أخوي تحدد الاصطفاف",
+     "why_en": "Fraternal solidarity language signalling alignment"
+    }
+   ],
+   "framing_ar": "يقدم الهجوم كعدوان إيراني يستوجب تضامناً خليجياً.",
+   "framing_en": "Frames the attack as Iranian aggression calling for Gulf solidarity."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNZGRZX0xJVFlrZmJvWTJEZ0t0LWg3eUtSOUFzem5KcUtrRG1pdGxfNWY0bHotaXc5V1pGcmNmWXdKY082bDRVWTloYXljWTRjMGttTWRLZTUxcHdRUjRxbHNlMzRoYjJUU1RVYVZ2N2IxTlR5Sy1WUlZrVS1iZUhBazFGcXZ2ck1vcjdpWW9BdWRyMjhCQTZqTU1EV2VKNE9TUGRlNUdHZEItRkFBWjI3b2RyUmxsSWFybWsyU3FTdnAxSk1OblFZdWVOaTBvM1liTjAxZXhZeVNrQWlfWEZVLTZGT2dDZl8xYzdfUi1pWElISHQ5akptSllWT0RIa2w3Nk1ITTJjU0xVQVBlYThVV1dIZ3d2Y2JTYjRHTUMyNkRWLURpWkxHZjI5U0hxRzZSMG55eWFkd25kSFh4WVplM3o0Q3FNNkhNakNlZkp0TDVPWjhHeE80dHdSX01pV3BiU2lZUlhBejI1QWdfcG9YdWVjWWpBTkRDUTRnbTlpVEdWWFEtN3lVNDRSOTlCam5WV2g5dVZ5OUI5dzVLRFB1bmduc0NubHV6OEFPSWUwcENVTUZxcFJUeDE3Q1RpYnNE0gHGA0FVX3lxTFA5MEVjaE5jUnhyUGZGRHZzNkVJVEpQLUVyaG5JbjZyMzVkNVFiWDJ5QVFqNkhrYW5lOFFtUVdZeWM4YmUzQlcya2I4SUdWdWN6TlFSWFJ2dWJkczRIQWoyYkFkTTN3Tlc4Q3VKQ0xMVjBDRXo0N0VDWGNubkUteHk4Q09Kdk1sRF94RWRMZ1Z0OW1FcmZsTjViWWh1dUo5MU53Skx2SnFfVFlrWVdTRUh6a1lZNkhiMGs0YmRrdXlneE5XQ1pKajlpZ0kybVhSYXBWaTBtaU9MN08wUXByb0c3dXcyQnpxUmtVNkZqbDdFeF9oQ2h0TVV3TDhfVGFFNGtTNUxWS2hIMjNvbUZJaGtIbFhTR0ozZ1NNYkg3Um5uSzdhT0NKQm1GYzN3SF9udWhRd1FtUzNHNnB4N2pSejhSQmM0ZHpDT09CazlENjltWXZDaEM1b2VuR3BKd2FOZ21ETWdGQWpqc1p3MklrZ29wcHlsdGx0X3NGSS03SFVVV3RkRkNuNUVXWmxLTnlxS1JDNnUxeXNkc2VtODRsdVdXUmFHdFhJY0RzRWhKS1RlX0dldmFOTkU3Q2w1RUtsR2JPTnREcFE?oc=5",
+   "title": "السعودية تدين وتستنكر بشدة استهداف ناقلة غاز قطرية",
+   "title_en": "Saudi Arabia strongly condemns and denounces targeting of Qatari gas tanker",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/saudi-today/2026/12/08/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D9%88%D8%AA%D8%B3%D8%AA%D9%86%D9%83%D8%B1-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%BA%D8%A7%D8%B2-%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-",
+   "published_at": "2026-12-08T14:01:00Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على الإدانة السعودية والتضامن مع قطر.",
+   "framing_en": "Focuses on Saudi condemnation and solidarity with Qatar.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQM3lSaTRURTRpOEdJc3FaQ1ZnTG5LSWFPZVRudjI4M1FlVUQ1bVFaYUJaU2pWdVZsOUNSTTJJX1JldkpoMklPYjhKVU43Y043d1JKbkNQcVo2clBkLXhHNU5xckhBQS1RLWN2Y3BGel9IUWY1ZEVPYWRvMW02R1FhTnM0ODN3OXpTV2ZleGs0WjBZakVDOXhxejBqd3JMMkUtdXczNF93YU5jSXc2UGdtYnBjVjc4dXJDbHdfMTh0OUZHcUxPYnRMMzRLVzB5QjhwYUl2Vmd5SmNtVE9RRDFqREpWT212OWFseHJTcThkbWh5T0FZNExSNVBPYXZSR2V4UmJsQkwySEE0djlaa2tKckt3MTRQcXJpTWlUQ3lHYnNfTHNiVzFlcUdSbnBxaW1QLTlwWUwtdnl2MU1QM3FsZFhRTlV0NWlPOVc4WHlyQ2oyMlJjRnROc0o2VkpNeGlYeXNIbFFXOG5mQk9iZmcyaXN6S2gwcHR6MlpDQk5pT1NuQjhfcmdtNjJDNDlYWVdUR0hCalprbE5INEM0LVBJQXd1anJNbkg3U2dDMzBra3dqTW95YlJMR21kLWdFVDVTR0ZMSmZWcjZEZFVCM1A1LTdSV0ctUXZkbHdTR2NOdl9GM1hY0gHqA0FVX3lxTE5kVW9zc3YtaGRTQ3VlSW9haHVBRWlrOVdoQWV5YjVzS3ZRVllRNWVDX09TbW5INERMSEtoWTNBX0Jua2NRZWFOeE90Y3Z5dEtYVFNfZ0ZZQ2V6Y1hJd3c0UGRialc2cWRUdVhDV3RCX0JRRVNOT21WMXN5aXd5MVV0bnFqT0pEYUtVTlNOS2E1MF8tcWQtMlE0cVFYd2IwdzdvNDliaXlneTYxUXc3X3BtOGI1UGxOMXpKWEw5bk5ETnljRkJYX3l3UlJRRFkteE9XcnJsMjdKTVhVTTdoLUpjVDlnSHZnREh5REJTTXFqd09NU1A1UFdmNDdFQVc3em9rRGlyY1FnUVMtcjlvQTJKOE5LZkpES3ZlLUdtcElJazVjYkhHeWNpVnlIdmpOekkyMmpSWWhDU1lpREYwTTNuQUVFc3RQeFgtdGtJOXluUFA3M0FoYzc2bVhXVllqdXVjQi1TNG10WWdDMHI1Ylc2M25uSjlQZDNaV0ZaQ2RnMkRwUlg5aEw0YTFsUWZRdE81V1RUME5vYlJ0Y1c1bFp5NXRUOWkyeUJoWHhjQy10WGpiZnJxVnMwWnlVSWFieHlVbFhJUnJ6dl90WmhxLWF2bFl0U1N3V2QzVTlZNTh0dTQ4UDJpY3FJLXc?oc=5",
+   "title": "قطر: استهداف إيران للناقلة \"أم صلال\" يقوض جهود خفض التصعيد",
+   "title_en": "Qatar: Iran's targeting of tanker 'Umm Salal' undermines de-escalation efforts",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/arab-and-world/gulf/2026/12/08/%D9%82%D8%B7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%A7%D9%85-%D8%B5%D9%84%D8%A7%D9%84-%D9%8A%D9%82%D9%88%D8%B6-%D8%AC%D9%87%D9%88%D8%AF-%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
+   "published_at": "2026-12-08T09:26:00Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل الموقف القطري الذي يحمّل إيران المسؤولية.",
+   "framing_en": "Relays Qatar's position blaming Iran.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJcWVXaEU0V3ZWSUlQVWZaeUlRUUZlckRzRDAzajcwTHBpZm5Mb1BoMWs3Nzg4d1VxZnQ0UEJzb2YzMnZwQl94eXdDZTlaQ0EyOERDQ1FwUExMMGVu?oc=5",
+   "title": "قطر تدين الهجوم الإيراني على ناقلة \"أم صلال\" وتحتفظ بحق الرد",
+   "title_en": "Qatar condemns Iranian attack on tanker 'Umm Salal' and reserves right to respond",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/arab-world/x6817dj",
+   "photo": "https://cdn.eremnews.com/media/641c3bc6-bf62-4184-adb5-656f08bb1dd6",
+   "published_at": "2026-12-08T11:44:59Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تستهدف إيران بشكل متكرر السفن",
+     "text_en": "Iran repeatedly targets ships",
+     "why_ar": "يضع الحادث ضمن نمط إيراني متكرر بصيغة الجزم",
+     "why_en": "Places the incident in an asserted pattern of Iranian behaviour"
+    },
+    {
+     "text": "تحتفظ بحق الرد",
+     "text_en": "reserves the right to respond",
+     "why_ar": "يبرز احتمال الرد القطري في العنوان",
+     "why_en": "Headlines the prospect of Qatari retaliation"
+    }
+   ],
+   "framing_ar": "يقدم الهجوم كجزء من سلوك إيراني متكرر ويبرز حق قطر في الرد.",
+   "framing_en": "Frames the attack as part of a recurring Iranian pattern and stresses Qatar's right to respond."
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxORGdOYl8tTnNxVG9DNFVodmlpWkYtWXZNNDlIN2EyOUFRUTNXYmRXeXlJQkt4LVBOTjMzSkZRUFYxTXlTTHJpYjhGSTM3dWNVQzE3bUl1Wmd1VGo1dGtSLXRwMS1VN2x3em5JcnVFYkZEcnpEcS05OEhYLU42cm1UX0wzaHZoOVJIQmRUalJsa18zLWViY0dKM1lpYURQelFxTXFJclZ4dEo4WmZIdjNVRGtRb1pPcTdNVXhtX2wwMWtjRGdMRDROVFczaXEzZVNoQWFab0VSSnlQWlU4Vk5GUzRyVTBHdVAyM0szb05HeHkyVnBmSE81MXZSSVB2ZXpRVFBjUTZCNUFXdzJnNjE5RzdVdTRFZW43THRiUFNTLVlMRDBKSE5fM28xcE1rZkdyUEhBS0h3YmNmRkM3RkQzeHZiWEJVSDh4VVRnd2x1bUxnQUxtRUc0aUF5eUZVRTAxUkNtcWVBTlRPOENkSkg5VlhsTTZQcFVjanY1NVU1VTR4RUlOOUlIN2RlaGNFMjBadzlRXzdaeC05ZHUyVXVNOEdaUlhvaURXNm5qWXlCSmloSWwxTEpVM1hBaFZvRXJySVRjbTdDSHJfM1JmSV9MYjhPb3B0VWlVbk1HOWU1WDIzUnNpdU43NFBZck9NT3phY2dPejgxTdIB_ANBVV95cUxNdjNfQ1NyZGx0QzRFZ0p4VThocU1ueXN5UjNZMy0zVW5uNzl2aDdUTDJJbHQ4c0ZFRlJ2SUxEcUNfbTF1RmdXVGRQMFJhcll5aGdCZHQwMndOSVBfSDUyV3d2MjFzMnprWk1tTVBoRVBjVndCS1doM184NC1BTkpYS3hBNW1rakJLV2Z1aGV0WEo3NzBVRFZwWG5YZHZNenBqM24wU1laMkJ3QkdOUTdpdkVjOGY0SXkyRkxlY3N1U29HZHhlUDJlOWxycjh6SWRkcjFZX1F5SlZSQ1NaWTZHc29sTi16NnRuelVReGxDR2hRRGlLSmtqNnF3SjNpQmloSzZmQVBrT3IzdjJkOE9Fb0c0Vl9pWFljTkhTNk4yYlRNNEJfSVlKU1J2QVpMbndRZWdDenNuU1ZYMWZGYk93anYzM1p4eUFkU3ZjdXRzUURTQ0J3VTVXV0dROWlCd29mWXcxaGNBdEpWdXA4LVNyZnptcl9KVTJfZnlCU0Z1bW5kaGJtR0lpNzFUczZscmtHaUwwS1p2WWZ4ZE1Rajg1UGJuTFA2QnZmZ2RYUC0yUDY0VFJjcGlOS1FqVWdBaEpsX2RNSmVERHpmNmVlTlR6TWFRLVVnQU1vNlVCaUJSZHdCVVhkbXpTSTA4dWhORkVGenY2bkJCeFZxaUdG?oc=5",
+   "title": "الاعتداء على سفينة \"أم صلال\" القطرية لنقل الغاز المسال في الخليج",
+   "title_en": "Assault on Qatari LNG ship 'Umm Salal' in the Gulf",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/economy/%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%B9%D9%84%D9%89-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%A3%D9%85-%D8%B5%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC",
+   "published_at": "2026-12-08T09:14:21Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الاعتداء",
+     "text_en": "the assault/aggression",
+     "why_ar": "لفظ يحمل معنى العدوان دون تسمية الفاعل",
+     "why_en": "Implies aggression without naming the perpetrator"
+    }
+   ],
+   "framing_ar": "يقدم الحادث كاعتداء على سفينة قطرية دون تحديد المسؤول.",
+   "framing_en": "Frames the incident as an assault on a Qatari ship without naming a culprit.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPSXBwV3NWNjlmdmNSVXlNYU5XVVhfY1BkQ2NQLW9WaWJOa0pJMUN1UHk1eWV0X0V0WjNwSVZkcVNZSFd6OHJGdVZpODcxZVZVaDdjQmI5MGFEVWF1M0NIaFVUSzA3dUFUc1d1LUJ3Ml9Md3A4NENrcGg0c0c0YWktYTdaS0lhazN0VHprMTdEVTk4ejVQdTd6NTUyMDFER3ZOeDk4cVRmbk4xaExIVlBXcHdEbTlXWU9YcXlSWmZCME1Ud2RNUUlFa29OVkQ1emd1M294MXpyQl9uU2RmZzFtTWNFREZtTm8xNkpYNHpMbHpialdNQWRudFZxZXZPcWkyTTh6c0I5TTE4Sld4YkREcVBueGRHbzZyQi0tZlZaR2hqWnVHWGlnNWJQQmdpX0w1YnRoOHlEd2JuWll6RG1sVU5OWGNGN084T3l4eXpVS2J1dlIwZi05clRjWEhoTGtsbXpidXcwSmNTbVczZVNvYW15S1NOeXlTVlJNSVJJZndtZGlvb1hkZHplQzZQLVdnM1hNaVg5Z2QwLWN4WUZMM2xicXBwVmN6cTNhdzRuSEE2SzBkaTgyYTZqQ1pabGwtLWFXaUF0RTdTb0dXakFJcFAxS3duZ2IxbXBKbnNBa3dNV1U2U3YyeTkxYWNTaC0wYV94ZjlESkRZV1dOQnk5TjJaV0VRcUFGX19hZkJLNA?oc=5",
+   "title": "الاعتداء على سفينة \"أم صلال\" القطرية لنقل الغاز المسال خلال إبحارها",
+   "title_en": "Assault on Qatari LNG ship 'Umm Salal' while sailing",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/economy/%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%B9%D9%84%D9%89-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%A3%D9%85-%D8%B5%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%84-%D8%AE%D9%84%D8%A7%D9%84-%D8%A5%D8%A8%D8%AD%D8%A7%D8%B1%D9%87%D8%A7",
+   "published_at": "2026-12-08T09:14:21Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الاعتداء",
+     "text_en": "the assault/aggression",
+     "why_ar": "لفظ يحمل معنى العدوان دون تسمية الفاعل",
+     "why_en": "Implies aggression without naming the perpetrator"
+    }
+   ],
+   "framing_ar": "يركز على الاعتداء أثناء الإبحار دون تسمية الفاعل.",
+   "framing_en": "Focuses on the assault during transit without naming the attacker.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbS1ZTy1rWVQ3UkxiRmVlRVlTMlV3elBYeFJWOW40SnNGTmxhTDRTX3hhNUJMZklweDlJSGMzT1hxUnFKQlh4VHp3YjRYcWRMNUNiR0hGR3BzMGx4dHV0RDRNSkc4bm8tZFFiT29pZm1lTFVUOXpVeTQ4Y2Q5T3lZRVY2cE1zVzNwVHAxQk8xdE5rUk13VHJ6Ykx3?oc=5",
+   "title": "\"يقوض جهود خفض التصعيد\".. قطر تعلق على استهداف إيران إحدى ناقلاتها",
+   "title_en": "'Undermines de-escalation efforts'.. Qatar comments on Iran's targeting of one of its tankers",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/08/qatar-condemns0iran-targeting-gas-tanker",
+   "published_at": "2026-12-08T08:07:13Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل تعليق قطر على استهداف إيراني لناقلتها.",
+   "framing_en": "Relays Qatar's comment on an Iranian targeting of its tanker.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cwlym0pgn290o?at_medium=RSS&at_campaign=rss",
+   "title": "قطر تدين استهداف ناقلة غاز طبيعي تابعة لها، و طهران تعلن احتراق أربع ناقلات نفط في هرمز",
+   "title_en": "Qatar condemns targeting of its natural gas tanker, and Tehran announces four oil tankers ablaze in Hormuz",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/62e7/live/1b8fd020-f2dd-11f1-99b6-a35a62fa4264.jpg",
+   "published_at": "2026-12-08T08:00:07Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يضع الهجوم ضمن سياق الحرب الأمريكية الإيرانية الأوسع وينقل روايات متعددة.",
+   "framing_en": "Places the attack within the wider US-Iran war, relaying multiple accounts."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "تعرضت ناقلة الغاز الطبيعي المسال «أم صلال» القطرية لهجوم.",
+   "text_en": "The Qatari LNG tanker Umm Salal was attacked.",
+   "highlights_ar": [
+    "«أم صلال»",
+    "لهجوم"
+   ],
+   "highlights_en": [
+    "Umm Salal",
+    "attacked"
+   ]
+  },
+  {
+   "text_ar": "الناقلة تابعة لشركة قطر لنقل الغاز «ناقلات».",
+   "text_en": "The tanker belongs to Qatar Gas Transport Company (Nakilat).",
+   "highlights_ar": [
+    "قطر لنقل الغاز «ناقلات»"
+   ],
+   "highlights_en": [
+    "Qatar Gas Transport Company (Nakilat)"
+   ]
+  },
+  {
+   "text_ar": "دانت وزارة الخارجية القطرية الهجوم واعتبرته تصعيداً خطيراً يقوض جهود خفض التصعيد.",
+   "text_en": "Qatar's foreign ministry condemned the attack as a serious escalation undermining de-escalation efforts.",
+   "highlights_ar": [
+    "وزارة الخارجية القطرية",
+    "تصعيداً خطيراً"
+   ],
+   "highlights_en": [
+    "Qatar's foreign ministry",
+    "serious escalation"
+   ]
+  },
+  {
+   "text_ar": "وصفت قطر الهجوم بأنه تهديد لأمن الملاحة وإمدادات الطاقة العالمية.",
+   "text_en": "Qatar called the attack a threat to maritime security and global energy supplies.",
+   "highlights_ar": [
+    "لأمن الملاحة",
+    "إمدادات الطاقة العالمية"
+   ],
+   "highlights_en": [
+    "maritime security",
+    "global energy supplies"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "إيران هي من نفذت الهجوم على الناقلة",
+   "claim_en": "Iran carried out the attack on the tanker",
+   "asserted_by": [
+    "european",
+    "saudi-arabia",
+    "uae",
+    "united-states"
+   ],
+   "disputed_by": [
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "al-arabiya",
+    "al-monitor",
+    "bbc-news-arabic",
+    "cnn-arabic",
+    "erem-news"
+   ],
+   "disputed_by_outlets": [
+    "al-araby-tv-al-araby-al-jadeed"
+   ]
+  },
+  {
+   "claim_ar": "الناقلة أصيبت بجسم مجهول أثناء عبورها الخليج دون إصابات في الطاقم",
+   "claim_en": "The ship was hit by an unidentified object while crossing the Gulf, with no crew injuries",
+   "asserted_by": [
+    "united-states"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-monitor"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "إيران تستهدف بشكل متكرر السفن التي تعبر المضيق دون إذنها",
+   "claim_en": "Iran repeatedly targets ships crossing the strait without its permission",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف ما تعرضت له الناقلة",
+   "concept_en": "Naming what happened to the tanker",
+   "terms": [
+    {
+     "term": "الاعتداء",
+     "term_en": "the aggression/assault",
+     "camps": [
+      "qatar",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "al-araby-tv-al-araby-al-jadeed"
+     ]
+    },
+    {
+     "term": "الهجوم الإيراني العدواني",
+     "term_en": "the aggressive Iranian attack",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "الهجوم",
+     "term_en": "the attack",
+     "camps": [
+      "european",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "al-monitor",
+      "bbc-news-arabic",
+      "erem-news"
+     ]
+    },
+    {
+     "term": "استهداف",
+     "term_en": "targeting",
+     "camps": [
+      "european",
+      "saudi-arabia",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "bbc-news-arabic",
+      "cnn-arabic",
+      "erem-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "نسبة الفعل إلى إيران",
+   "concept_en": "Attributing the act to Iran",
+   "terms": [
+    {
+     "term": "قطر تُحمّل إيران مسؤولية",
+     "term_en": "Qatar holds Iran responsible",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "al-monitor"
+     ]
+    },
+    {
+     "term": "هجوم إيراني",
+     "term_en": "an Iranian attack",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "erem-news"
+     ]
+    },
+    {
+     "term": "استهداف إيران",
+     "term_en": "Iran's targeting",
+     "camps": [
+      "saudi-arabia",
+      "united-states"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "cnn-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "united-states",
+   "villain_ar": "إيران (وفق الاتهام القطري)",
+   "villain_en": "Iran (per Qatar's accusation)",
+   "victim_ar": "قطر وصادراتها من الغاز",
+   "victim_en": "Qatar and its gas exports",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "إيران",
+   "villain_en": "Iran",
+   "victim_ar": "قطر والملاحة البحرية",
+   "victim_en": "Qatar and maritime navigation",
+   "hero_ar": "الإمارات المتضامنة مع قطر",
+   "hero_en": "The UAE, in solidarity with Qatar"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "إيران (وفق قطر)",
+   "villain_en": "Iran (per Qatar)",
+   "victim_ar": "قطر",
+   "victim_en": "Qatar",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "لا أحد (المهاجم غير مسمى)",
+   "villain_en": "none (attacker unnamed)",
+   "victim_ar": "سفينة «أم صلال» القطرية",
+   "victim_en": "The Qatari ship Umm Salal",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "إيران (وفق البيان القطري)",
+   "villain_en": "Iran (per Qatar's statement)",
+   "victim_ar": "قطر والملاحة في هرمز",
+   "victim_en": "Qatar and Hormuz shipping",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "reason_en": "Backed by Qatar, a party to this story (Flag state of the targeted tanker).",
+   "reason_ar": "مدعومة من قطر، وهي طرف في هذه القصة (دولة الناقلة المستهدفة)."
+  }
+ ],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-ain-news",
+  "camp": "uae",
+  "headline": "«تهديد جسيم للملاحة».. الإمارات تدين هجوم إيرانيا استهدف ناقلة غاز قطرية",
+  "headline_en": "'Grave threat to navigation'.. UAE condemns Iranian attack targeting Qatari gas tanker",
+  "why_en": "The headline leads with the UAE's own condemnation, quoting \"grave threat to navigation\" and calling the attack Iranian outright, which centers the Emirati government's position.",
+  "why_ar": "يتصدّر العنوان موقف الإمارات نفسها، ويقتبس عبارة «تهديد جسيم للملاحة»، ويصف الهجوم صراحةً بأنه إيراني، فيضع موقف الحكومة الإماراتية في الواجهة."
+ },
+ "blindspot_check": {
+  "checked": true,
+  "found": [
+   {
+    "camp": "iran-allies",
+    "outlet_id": "al-mayadeen",
+    "title": "قطر: وزارة الخارجية: قطر تندد بالهجوم الإيراني على ناقلة الغاز الطبيعي المسال القطرية \"أم صلال\"",
+    "url": "https://www.almayadeen.net/latestnews/2026/12/8/%D9%82%D8%B7%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%82%D8%B7%D8%B1-%D8%AA%D9%86%D8%AF%D8%AF-%D8%A8%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%B9%D9%84%D9%89-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2"
+   }
+  ],
+  "blindspot": {
+   "kind": "ignored",
+   "camps": [
+    "israel"
+   ],
+   "note_en": "Widely covered, but our search of Israeli outlets we track found no report.",
+   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام الإسرائيلية التي نتابعها لم يعثر على أي تقرير عنها."
+  },
+  "missing_camps": [
+   "israel",
+   "independent"
+  ]
+ },
+ "visuals": {
+  "summary_en": "None of the three photos shows the attacked tanker itself. The two UAE-camp outlets used state symbols: Al-Ain used the UAE foreign ministry emblem and Erem News used a Qatari flag over the Doha skyline. BBC Arabic (European camp) used a hazy sea scene with wooden dhows, pointing to maritime traffic in the area.",
+  "summary_ar": "لا تُظهر أيٌّ من الصور الثلاث الناقلة المستهدفة نفسها. استخدم منفذا المعسكر الإماراتي رموزاً رسمية: شعار وزارة الخارجية الإماراتية في العين الإخبارية، والعلم القطري فوق أفق الدوحة في إرم نيوز. أما بي بي سي عربي (المعسكر الأوروبي) فاختارت مشهداً بحرياً ضبابياً لمراكب خشبية، في إشارة إلى الملاحة في المنطقة.",
+  "by_camp": [
+   {
+    "camp": "uae",
+    "line_en": "Al-Ain and Erem News used official and national symbols, the UAE foreign ministry emblem and Qatar's flag, which put the diplomatic condemnation at the centre.",
+    "line_ar": "استخدمت العين الإخبارية وإرم نيوز رموزاً رسمية ووطنية، هي شعار الخارجية الإماراتية والعلم القطري، فوضعتا الإدانة الدبلوماسية في الواجهة."
+   },
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic showed a calm, hazy sea with wooden dhows, which points to Gulf shipping rather than the attack itself.",
+    "line_ar": "عرضت بي بي سي عربي بحراً هادئاً ضبابياً تتناثر فيه مراكب خشبية، في إشارة إلى الملاحة الخليجية لا إلى الهجوم نفسه."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 1,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/08/155-195116-uae-condemns-iranian-attack-on-qatari-gas-tanker_700x400.jpg",
+    "article_url": "https://al-ain.com/article/uae-condemns-iranian-attack-on-qatari-gas-tanker",
+    "depicts": [
+     "officials",
+     "other"
+    ],
+    "description_en": "The emblem of the UAE Ministry of Foreign Affairs, a golden falcon above Arabic and English text.",
+    "description_ar": "شعار وزارة الخارجية الإماراتية: صقر ذهبي فوق نص بالعربية والإنجليزية.",
+    "emphasis_en": "Puts the UAE's official statement of condemnation in front of the reader.",
+    "emphasis_ar": "يضع بيان الإدانة الرسمي الإماراتي أمام القارئ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/641c3bc6-bf62-4184-adb5-656f08bb1dd6",
+    "article_url": "https://www.eremnews.com/news/arab-world/x6817dj",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "A Qatari flag on a tall flagpole, with the Doha skyline behind it.",
+    "description_ar": "علم قطر يرفرف على سارية عالية وخلفه أفق مدينة الدوحة.",
+    "emphasis_en": "Emphasises Qatar as a state and its national response, not the tanker.",
+    "emphasis_ar": "يبرز قطر بوصفها دولة وموقفها الوطني، لا الناقلة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 8,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/62e7/live/1b8fd020-f2dd-11f1-99b6-a35a62fa4264.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cwlym0pgn290o?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "Several wooden dhows anchored on a hazy grey sea.",
+    "description_ar": "عدة مراكب خشبية راسية في بحر رمادي يلفّه الضباب.",
+    "emphasis_en": "Points to maritime traffic in the Gulf in general; it does not show the attacked LNG tanker.",
+    "emphasis_ar": "يشير إلى الملاحة البحرية في الخليج عموماً، ولا يُظهر ناقلة الغاز المستهدفة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "no"
+   }
+  ]
+ }
+}
