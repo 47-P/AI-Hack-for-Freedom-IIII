@@ -1,42 +1,52 @@
 {
  "id": "c96558169014",
- "headline_ar": "الأمطار والعواصف تغرق خيام النازحين في غزة",
- "headline_en": "Storms flood displaced people's tents in Gaza",
- "summary_ar": "أغرقت أمطار غزيرة ورياح عاتية آلاف خيام النازحين في قطاع غزة وألحقت أضراراً بمواقع النزوح، ما فاقم معاناة مئات الآلاف من الفلسطينيين. وتختلف التغطيات في أعداد الخيام المتضررة والضحايا، وفي مدى تحميل إسرائيل المسؤولية.",
- "summary_en": "Heavy rain and strong winds flooded thousands of displaced people's tents in Gaza and damaged displacement sites, worsening conditions for hundreds of thousands of Palestinians. Outlets differ on the numbers of damaged tents and deaths, and on how far Israel is held responsible.",
+ "headline_ar": "عواصف الشتاء تغرق خيام النازحين في غزة",
+ "headline_en": "Winter storms flood displacement tents in Gaza",
+ "summary_ar": "أغرقت أمطار غزيرة ورياح شديدة خيام النازحين ومواقع النزوح في قطاع غزة، وسُجّلت وفيات بسبب البرد والغرق وانهيار جدار. وتتباين الأرقام المنشورة لعدد الخيام المتضررة والوفيات، كما تختلف الوسائل في تحميل المسؤولية لإسرائيل أو للطقس.",
+ "summary_en": "Heavy rain and strong winds flooded tents and displacement sites across the Gaza Strip, with deaths reported from cold, drowning and a wall collapse. Outlets give differing figures for damaged tents and deaths, and differ on whether Israel or the weather is to blame.",
  "first_seen": "2026-12-07T14:12:46Z",
- "last_updated": "2026-12-08T14:38:43Z",
- "article_count": 5,
- "outlet_count": 5,
+ "last_updated": "2026-12-08T18:37:51Z",
+ "article_count": 8,
+ "outlet_count": 7,
  "coverage": {
+  "united-states": 1,
+  "iran-allies": 4,
   "european": 1,
-  "iran-allies": 1,
-  "uae": 2,
+  "uae": 1,
   "independent": 1
  },
  "missing_camps": [
   "saudi-arabia",
   "qatar",
-  "israel",
-  "united-states"
+  "israel"
  ],
- "blindspot": null,
- "emotion_avg": 41,
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "saudi-arabia",
+   "qatar",
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by Saudi-backed outlets, Qatari-backed outlets and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية، وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 36,
  "emotion_by_camp": {
-  "european": 40,
-  "iran-allies": 25,
-  "uae": 35,
-  "independent": 70
+  "united-states": 15,
+  "iran-allies": 40,
+  "european": 20,
+  "uae": 30,
+  "independent": 65
  },
  "tags": [
   "Gaza",
-  "Humanitarian crisis",
+  "Humanitarian",
   "Weather",
   "Displacement"
  ],
  "tags_ar": [
   "غزة",
-  "أزمة إنسانية",
+  "الوضع الإنساني",
   "الطقس",
   "النزوح"
  ],
@@ -47,46 +57,120 @@
  },
  "articles": [
   {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261208-%D8%BA%D8%B2%D8%A9-%D8%A8%D9%8A%D9%86-%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%B9%D9%88%D8%A7%D8%B5%D9%81-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B9%D8%AB%D8%B1-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA",
-   "title": "غزة بين نار الغارات وعواصف الشتاء.. أزمة إنسانية تتفاقم وسط تعثر المفاوضات",
-   "title_en": "Gaza between the fire of airstrikes and winter storms.. a worsening humanitarian crisis amid stalled negotiations",
-   "image": "https://s.france24.com/media/display/0da77960-f312-11f1-989b-6f4f4903fd92/w:1024/p:16x9/AR-20261208-133534-133706-CS.jpg",
-   "published_at": "2026-12-08T14:38:43Z",
-   "via": "rss",
+   "outlet_id": "al-monitor",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa1M5OFJZX21mbWdUMzFXR2FtWlN5MkVtSnhiNUVZU0xNbnJ0M3l0NmNMS0d0Ylh5UzdiWWlnbnFvRkxZX3pITnMwV2VhcHlnTDhoV0hZVW5OOVQ0TXJoeVM2cXBuOExzUTktRVhCdXZHakVYZkVxT1BfYjV1SktCWVVhTG5IUnhwVzlzdTFKR1FOenJyMEloaUNzUERCVmI2ZkM4Y29TVlMxOW9tRWVtYzZtS091aktkNmN6ZU9QZThkdw?oc=5",
+   "title": "تسببت فيضانات غزة في نزوح 220 ألف فلسطيني، بينما لقيت امرأة مصرعها جراء انهيار الجدار.",
+   "title_en": "Gaza floods displace 220,000 Palestinians, while a woman is killed by a wall collapse",
+   "image": "",
+   "publisher_url": "https://www.al-monitor.com/ar/originals/2026/12/tsbbt-fydanat-ghzt-fy-nzwh-220-alf-flstyny-bynma-lqyt-amrat-msrha-jra-anhyar",
+   "published_at": "2026-12-08T18:37:51Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير وقائعي يعرض الأرقام الرسمية والأممية ويربط الأزمة بالحملة العسكرية الإسرائيلية مع نقل رواية كوغات.",
+   "framing_en": "Factual report of official and UN figures, linking the crisis to the Israeli campaign while carrying COGAT's account.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQZ2FscHMxWGNCeFdGRWlvdDZkSy1WbEdnMnl6RHloXzFudjdSdHFpZ0FLd3RBZ25fTjZ6WnFMLTNmMW1iWVNaTUlEWGJnM1VHbk9wOHRpOElpakN0Ym9BQlZ5Y2sxU2Nmd2l3djk0UE5yem5uMFJDclBqWW8xTjNVMkxlWkY5Z1g0Z3R3NGFNNVdsN09iT3lSMXhoS1h3dFN5WEwtLTU1c19DdHpiVUlxNEFDMUdBb1V3UEZVVEM1N3ZxZ1pJaGtCYXU2TlNmMUVHa2RBYWNNWmNBZ3lQZWFDeUt0RUFna3FjTmRYb3lOeW5VVURnLU9YT1AwSm0zbml6QkROR0x6MXFyTENwbFNMMXhDeDE0Z3VpSmpKbWVzWk1HalhCbzV6M2ZoNkhmaVN6SDlvd1JGRENOeklubW9oRm5YX3RjZkh3eXJQdEtubC1XRUx2ZHRtOFlqSFNEdWNnTnNqeW42NGJyQWxsTm5nbUxyb3lfWG93NE9sb2R6MHBxSWJOSlRUMGo5VEd5M0swMWRpNFd0QjQyeWFFb3NUeXI2eHpaLWZBRFZwbEhpZDM?oc=5",
+   "title": "الصحة العالمية: 950 ألف فلسطيني بغزة مهددون بالفيضانات",
+   "title_en": "WHO: 950,000 Palestinians in Gaza threatened by floods",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7714378/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-950-%D8%A3%D9%84%D9%81-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A-%D8%A8%D8%BA%D8%B2%D8%A9-%D9%85%D9%87%D8%AF%D8%AF%D9%88%D9%86-%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/08/179674894078980500.jpg",
+   "published_at": "2026-12-08T17:41:29Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يؤطر الحدث كأزمة صحية وإنسانية عبر بيانات منظمات الأمم المتحدة.",
+   "framing_en": "Frames the event as a health and humanitarian crisis via UN agency data."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxPMWk4dlZSNEtPdXN4TDdUVlhwOFJqLXlEcVoxaWpEbkVTNnREVW9OaF9YUlU3aW1Tcjc2ZHIyTTBXTktQczBheUhaWHh5NnIySmt3LU0ybjd4N0J0T0wxUEJhX1N6S1RLT2hGaFphbmM3cmlwcWhmdEprRldsU1N5REdJYjJzN1Myd3ZCeDdxVEN3eGFnMmcxR0ozNHBaTWI1MXd3NHppc2p5aFF6bExURmVacU9vTnpnSHR2VEJqNTlxb3VxVW40U2h6aTZ4ZTRDSWVMajJfWUxqNkUyZmpLOUFMNzY5Nks4dE41b1VoNURoT2ZKaXRRZTJJMDJ1YlRkd2pUWUFmSjRQbkNXeFhsb2VnV3cyUzBaUUxhRWxxamF6d1E5a3dtYndURlhWZ29WRjM2OVR0cWpzWGF1U2ZUaWthNkp6aXBnZWJSbTZHTXRfRDFqb2xNWjdPMm9kVExoOTRDMHY0XzVJY251eVdVOGUwa3FkU1BFMklBeGl6bFdmVUc1R3FuQzJBaEI1aHpvN0RpX0xFOTlYVXdTanM2Um9OeEJPRFJhUnZJeEJtanExMTZITl8wNkpXMXdIUGtPekF5aDVIcHYyUUxBcDZlbG1ub0o4RjQwQUtRODhhSy1jQkd2U1hCMVhuX0RsSWxKc0E?oc=5",
+   "title": "تفاقم مأساة النازحين في قطاع غزة مع اشتداد المنخفضات الجوية وغرق الخيام بمياه الأمطار",
+   "title_en": "The tragedy of the displaced in the Gaza Strip worsens as weather depressions intensify and tents drown in rainwater",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/reports-tv-iraq/%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D9%85%D8%A3%D8%B3%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9-%D9%85%D8%B9-%D8%A7%D8%B4%D8%AA%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9",
+   "published_at": "2026-12-08T15:19:28Z",
+   "via": "google_news",
    "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "نار الغارات",
-     "text_en": "the fire of airstrikes",
-     "why_ar": "صورة مجازية تربط العاصفة بالقصف",
-     "why_en": "Imagery tying the storm to the bombing"
-    },
-    {
-     "text": "الكارثة المتفاقمة",
-     "text_en": "the worsening catastrophe",
-     "why_ar": "وصف درامي للوضع",
-     "why_en": "Dramatic description of the situation"
+     "text": "تفاقم مأساة النازحين",
+     "text_en": "the tragedy of the displaced worsens",
+     "why_ar": "لغة عاطفية تؤكد المعاناة",
+     "why_en": "Emotive wording stressing suffering"
     }
    ],
-   "framing_ar": "تقدم العواصف جزءاً من أزمة إنسانية أوسع تشمل الغارات وتعثر المفاوضات.",
-   "framing_en": "Frames the storms as part of a wider crisis including strikes and stalled talks."
+   "framing_ar": "يؤطر الحدث كمأساة إنسانية متفاقمة.",
+   "framing_en": "Frames the event as a worsening human tragedy.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQbWc5ZXh1VUxqQVQ3N0thbV94VlNHSjBPN3pGbWR5MUlRR1llSUxqUFl2WG9mbllZTEd5Y1VCX2Y5ZlJ3VFo4X19RR3NLZDBMUWRtLWwxVThxNjY1X1NnMmh3U0pSVmtrS3oxREpkMkwxamQzem8zNkhUYXFzaTVMdXJSZld3ZDN6VEVUT1ZzLVdoMkY4YkZndWg4QTZicTJfcEMwcjBSSGhQWWtKOFNpUWxValFQTHVFeXZielY2M240dkZib1Fac1Y4UDlyRHJfeW5fMy14SlFqYmhEalNYaFVqRGFFTEhOSnVZekkzWUpQT3VQNkJKZnNDV29reHNFZzU1MFY2a3BEUFU2cW05ZWlRQ2poYmVoaHdSdjRORk5MdVpLMTZfRWxYbUFUcWZoUFVoWkJpaXU2RktGY1loM0YyNjAwakZ5RUJUYmFicFRNTENoUEk2LS1nN2RKVVdlSEZjM0E3WTQyTi14SWJB?oc=5",
    "title": "خيام غزة تغرق.. طقس بارد وثلوج في 11 دولة عربية",
-   "title_en": "Gaza's tents drown.. cold weather and snow in 11 Arab countries",
+   "title_en": "Gaza's tents are drowning.. cold weather and snow in 11 Arab countries",
    "image": "",
    "publisher_url": "https://www.almayadeen.net/environment/%D8%AE%D9%8A%D8%A7%D9%85-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%BA%D8%B1%D9%82-%D8%B7%D9%82%D8%B3-%D8%A8%D8%A7%D8%B1%D8%AF-%D9%88%D8%AB%D9%84%D9%88%D8%AC-%D9%81%D9%8A-11-%D8%AF%D9%88%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
    "published_at": "2026-12-08T13:28:11Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تدرج غرق خيام غزة ضمن موجة طقس إقليمية.",
-   "framing_en": "Places Gaza's flooded tents within a regional weather story.",
+   "framing_ar": "يضع غرق خيام غزة ضمن نشرة طقس إقليمية.",
+   "framing_en": "Places Gaza's flooded tents within a regional weather roundup.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c31742dp81nqo?at_medium=RSS&at_campaign=rss",
+   "title": "وفيات في فصل الشتاء في غزة، كيف يموت الإنسان من البرد؟",
+   "title_en": "Winter deaths in Gaza: how does a person die from the cold?",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/170a/live/b771d730-f315-11f1-99a1-253766e7ad8b.jpg",
+   "published_at": "2026-12-08T14:02:34Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على الوفيات من البرد ويشرح طبياً انخفاض حرارة الجسم.",
+   "framing_en": "Focuses on cold-related deaths with a medical explainer on hypothermia."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKMEd6ZEhaa04tZ1dYT0lLaV9PQllVbzhUc2VOdWliZUozVXBxU1kzc1o3V0FTaG44SlFhNHBQWDNBWEwyS3E0dQ?oc=5",
+   "title": "غزة: 9 وفيات وتضرر 120 ألف خيمة وسط حصار العدو الصهيوني ومنع معدات الإنقاذ",
+   "title_en": "Gaza: 9 deaths and 120,000 tents damaged amid the Zionist enemy's siege and ban on rescue equipment",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/315906",
+   "published_at": "2026-12-08T11:16:07Z",
+   "via": "google_news",
+   "emotion": 70,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "العدو الصهيوني",
+     "text_en": "the Zionist enemy",
+     "why_ar": "تسمية عدائية لإسرائيل",
+     "why_en": "Hostile label for Israel"
+    },
+    {
+     "text": "حصار العدو الصهيوني ومنع معدات الإنقاذ",
+     "text_en": "the Zionist enemy's siege and ban on rescue equipment",
+     "why_ar": "يحمّل إسرائيل المسؤولية المباشرة",
+     "why_en": "Assigns direct blame to Israel"
+    }
+   ],
+   "framing_ar": "يحمّل إسرائيل مسؤولية الكارثة عبر الحصار.",
+   "framing_en": "Blames Israel's siege for the disaster.",
    "photo": "",
    "photo_tries": 1
   },
@@ -94,7 +178,7 @@
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hanhzSXJjRjZrUzdVQy1tcFhkbElvc3lSWUVCaUJRRGRHMW1kcGFBXzlfZnpKYnltVTNfSXJaTFI5dk94Q2drZlp2QjJobUwxZXItT1FpekItdkl4TFMxaHNuOWMyaHBHS0Y1Q1FodE54SmVFUGZnTA?oc=5",
    "title": "بين السيول والركام.. عواصف الشتاء تحاصر نازحي غزة",
-   "title_en": "Between floods and rubble.. winter storms besiege Gaza's displaced",
+   "title_en": "Between torrents and rubble.. winter storms besiege Gaza's displaced",
    "image": "",
    "publisher_url": "https://al-ain.com/article/gaza-flooding-displaced-palestinians-tents",
    "photo": "https://cdn.al-ain.com/images/2026/12/08/204-150432-gaza-flooding-displaced-palestinians-tents_700x400.jpg",
@@ -102,45 +186,9 @@
    "via": "google_news",
    "emotion": 30,
    "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "عواصف الشتاء تحاصر نازحي غزة",
-     "text_en": "winter storms besiege Gaza's displaced",
-     "why_ar": "يُسند الحصار إلى الطقس لا إلى طرف سياسي",
-     "why_en": "Attributes the 'siege' to weather rather than a political actor"
-    }
-   ],
-   "framing_ar": "قصة إنسانية تركز على الإغاثة وتعرض النفي الإسرائيلي لعرقلة المساعدات.",
-   "framing_en": "A human story focused on relief, including Israel's denial of blocking aid."
-  },
-  {
-   "outlet_id": "erem-news",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuT25KVDBFLWlaQk9LQl96V2dLZWhzQmE2TVRrbVUzek5FX3plUTRndXBkc1Q0ODZnSGxuNGh6WHJUUXRmT0h4SnNSY0ZxT25xd0llQmM4TlBCNEFN?oc=5",
-   "title": "تدمير 120 ألف خيمة وتضرر 1600 موقع نزوح جراء الأمطار في غزة",
-   "title_en": "120,000 tents destroyed and 1,600 displacement sites damaged by rain in Gaza",
-   "image": "",
-   "publisher_url": "https://www.eremnews.com/news/arab-world/iurtyc0",
-   "photo": "https://cdn.eremnews.com/media/c49d85e1-237f-45ab-b7fc-1c5091975089_v3",
-   "published_at": "2026-12-08T09:27:57Z",
-   "via": "google_news",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "موقع نزوح قسري",
-     "text_en": "forced displacement site",
-     "why_ar": "يؤكد أن النزوح مفروض بالقوة",
-     "why_en": "Stresses the displacement was forced"
-    },
-    {
-     "text": "تدمير الاحتلال لمنظومة الخدمات",
-     "text_en": "the occupation's destruction of the services system",
-     "why_ar": "يحمّل إسرائيل مسؤولية العجز",
-     "why_en": "Blames Israel for the inability to respond"
-    }
-   ],
-   "framing_ar": "تنقل أرقام المكتب الحكومي في غزة وتربط الكارثة بالحصار وإغلاق المعابر.",
-   "framing_en": "Relays Gaza government figures, linking the disaster to the siege and closed crossings."
+   "loaded_phrases": [],
+   "framing_ar": "قصة إنسانية تعرض معاناة النازحين وجهود الإغاثة ونفي إسرائيل عرقلة المساعدات.",
+   "framing_en": "Human-interest story on the displaced, relief efforts and Israel's denial of blocking aid."
   },
   {
    "outlet_id": "mada-masr",
@@ -150,158 +198,180 @@
    "image": "https://www.madamasr.com/wp-content/uploads/2026/12/HY7iq9-XcAE9n43.jpg",
    "published_at": "2026-12-07T14:12:46Z",
    "via": "rss",
-   "emotion": 70,
+   "emotion": 65,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "قتلهم الاحتلال وليس الشتاء",
      "text_en": "The occupation killed them, not the winter",
-     "why_ar": "يحمّل إسرائيل مباشرة مسؤولية الوفيات",
-     "why_en": "Directly blames Israel for the deaths"
+     "why_ar": "ينسب الوفيات الطبيعية مباشرة إلى إسرائيل",
+     "why_en": "Attributes weather deaths directly to Israel"
+    },
+    {
+     "text": "قوات الاحتلال",
+     "text_en": "occupation forces",
+     "why_ar": "مصطلح يحمل موقفاً سياسياً",
+     "why_en": "Politically loaded term"
     },
     {
      "text": "القطاع المنكوب",
      "text_en": "the stricken Strip",
-     "why_ar": "وصف عاطفي للقطاع",
-     "why_en": "Emotive description of Gaza"
-    },
-    {
-     "text": "النهار عذاب والليل عذاب أشد وأبرد",
-     "text_en": "the day is torment and the night a harsher, colder torment",
-     "why_ar": "شهادة مؤثرة تبرز المعاناة",
-     "why_en": "Emotive testimony highlighting suffering"
+     "why_ar": "وصف عاطفي للمعاناة",
+     "why_en": "Emotive description of suffering"
     }
    ],
-   "framing_ar": "تحمّل الاحتلال مسؤولية الوفيات وتربط العاصفة بالقصف والاعتداءات.",
-   "framing_en": "Blames the occupation for the deaths and ties the storm to strikes and attacks."
+   "framing_ar": "يربط معاناة الشتاء بالاحتلال والقصف المستمر عبر شهادات النازحين.",
+   "framing_en": "Ties winter suffering to the occupation and ongoing strikes through displaced people's testimonies."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "أغرقت الأمطار والعواصف خيام النازحين في قطاع غزة.",
-   "text_en": "Rain and storms flooded displaced people's tents in the Gaza Strip.",
+   "text_ar": "أمطار غزيرة ورياح شديدة أغرقت أو أتلفت خيام النازحين في قطاع غزة.",
+   "text_en": "Heavy rain and strong winds flooded or damaged displacement tents in the Gaza Strip.",
    "highlights_ar": [
-    "الأمطار والعواصف",
-    "خيام النازحين",
-    "قطاع غزة"
+    "أمطار غزيرة ورياح شديدة",
+    "خيام النازحين"
    ],
    "highlights_en": [
-    "Rain and storms",
-    "displaced people's tents",
-    "Gaza Strip"
+    "Heavy rain and strong winds",
+    "displacement tents"
    ]
   },
   {
-   "text_ar": "تضرر مئات الآلاف من النازحين الفلسطينيين الذين يعيشون في خيام هشة.",
-   "text_en": "Hundreds of thousands of displaced Palestinians living in flimsy tents were affected.",
+   "text_ar": "معظم سكان القطاع النازحين يعيشون في خيام ومساكن مؤقتة لا توفر حماية كافية من البرد والمطر.",
+   "text_en": "Most displaced Gazans live in tents and makeshift shelters that offer little protection from cold and rain.",
    "highlights_ar": [
-    "مئات الآلاف من النازحين",
-    "خيام"
+    "خيام ومساكن مؤقتة",
+    "البرد والمطر"
    ],
    "highlights_en": [
-    "Hundreds of thousands of displaced",
-    "tents"
+    "tents and makeshift shelters",
+    "cold and rain"
    ]
   },
   {
-   "text_ar": "تضررت مواقع النزوح على نطاق واسع، ومنها المواصي في خان يونس.",
-   "text_en": "Displacement sites were widely damaged, including al-Mawasi in Khan Younis.",
+   "text_ar": "سُجّلت وفيات مرتبطة بالطقس، بينها امرأة قضت إثر انهيار جدار.",
+   "text_en": "Weather-related deaths were reported, including a woman killed by a wall collapse.",
    "highlights_ar": [
-    "مواقع النزوح",
-    "المواصي"
+    "وفيات",
+    "امرأة",
+    "انهيار جدار"
    ],
    "highlights_en": [
-    "Displacement sites",
-    "al-Mawasi"
+    "deaths",
+    "woman",
+    "wall collapse"
+   ]
+  },
+  {
+   "text_ar": "منطقة المواصي الساحلية المكتظة بالنازحين كانت من الأكثر تضرراً.",
+   "text_en": "The crowded coastal Mawasi area was among the hardest hit.",
+   "highlights_ar": [
+    "المواصي",
+    "الأكثر تضرراً"
+   ],
+   "highlights_en": [
+    "Mawasi",
+    "hardest hit"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "تدمير 120 ألف خيمة وتضرر أكثر من 1600 موقع نزوح",
-   "claim_en": "120,000 tents destroyed and more than 1,600 displacement sites damaged",
+   "claim_ar": "تضررت أو غرقت نحو 103,600 خيمة.",
+   "claim_en": "About 103,600 tents were flooded or damaged.",
    "asserted_by": [
-    "uae"
+    "european",
+    "uae",
+    "united-states"
    ],
    "disputed_by": [
     "independent",
-    "uae"
+    "iran-allies"
    ],
    "asserted_by_outlets": [
-    "erem-news"
+    "al-ain-news",
+    "al-monitor",
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah",
+    "mada-masr"
+   ]
+  },
+  {
+   "claim_ar": "إسرائيل تفرض حصاراً وتمنع دخول معدات الإنقاذ.",
+   "claim_en": "Israel is imposing a siege and blocking rescue equipment.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "uae",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah"
    ],
    "disputed_by_outlets": [
     "al-ain-news",
-    "mada-masr"
+    "al-monitor"
    ]
   },
   {
-   "claim_ar": "المنخفضات الجوية أودت بحياة 9 فلسطينيين",
-   "claim_en": "The weather systems killed 9 Palestinians",
+   "claim_ar": "الاحتلال وليس الشتاء هو من قتل الضحايا.",
+   "claim_en": "The occupation, not the winter, killed the victims.",
    "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "independent"
-   ],
-   "asserted_by_outlets": [
-    "erem-news"
-   ],
-   "disputed_by_outlets": [
-    "mada-masr"
-   ]
-  },
-  {
-   "claim_ar": "الحصار وإغلاق المعابر يمنعان الاستجابة للأزمة",
-   "claim_en": "The siege and closed crossings prevent a response to the crisis",
-   "asserted_by": [
-    "independent",
-    "uae"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "erem-news",
-    "mada-masr"
-   ],
-   "disputed_by_outlets": [
-    "al-ain-news"
-   ]
-  },
-  {
-   "claim_ar": "الغارات الإسرائيلية مستمرة بالتزامن مع العواصف",
-   "claim_en": "Israeli strikes continue alongside the storms",
-   "asserted_by": [
-    "european",
     "independent"
    ],
    "disputed_by": [
-    "uae"
+    "european"
    ],
    "asserted_by_outlets": [
-    "france-24-arabic",
     "mada-masr"
    ],
    "disputed_by_outlets": [
-    "al-ain-news"
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "عدد الوفيات المرتبطة بالطقس 13 خلال شهر.",
+   "claim_en": "Weather-related deaths number 13 over a month.",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah"
    ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "إسرائيل وقواتها",
-   "concept_en": "Israel and its forces",
+   "concept_ar": "تسمية إسرائيل وقواتها",
+   "concept_en": "Naming Israel and its forces",
    "terms": [
     {
-     "term": "الاحتلال",
-     "term_en": "the occupation",
+     "term": "العدو الصهيوني",
+     "term_en": "the Zionist enemy",
      "camps": [
-      "independent",
-      "uae"
+      "iran-allies"
      ],
      "outlets": [
-      "erem-news",
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "قوات الاحتلال",
+     "term_en": "occupation forces",
+     "camps": [
+      "independent"
+     ],
+     "outlets": [
       "mada-masr"
      ]
     },
@@ -309,60 +379,28 @@
      "term": "القوات الإسرائيلية",
      "term_en": "Israeli forces",
      "camps": [
-      "european",
       "uae"
      ],
      "outlets": [
-      "al-ain-news",
-      "france-24-arabic"
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "الحملة العسكرية الإسرائيلية",
+     "term_en": "the Israeli military campaign",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "al-monitor"
      ]
     }
    ]
   },
   {
-   "concept_ar": "أماكن إيواء النازحين",
-   "concept_en": "Shelters of the displaced",
+   "concept_ar": "وصف الوفيات",
+   "concept_en": "Describing the deaths",
    "terms": [
-    {
-     "term": "موقع نزوح قسري",
-     "term_en": "forced displacement site",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "erem-news"
-     ]
-    },
-    {
-     "term": "مخيمات النزوح",
-     "term_en": "displacement camps",
-     "camps": [
-      "european",
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "france-24-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "الوفيات",
-   "concept_en": "The dead",
-   "terms": [
-    {
-     "term": "ضحايا",
-     "term_en": "victims",
-     "camps": [
-      "european",
-      "uae"
-     ],
-     "outlets": [
-      "erem-news",
-      "france-24-arabic"
-     ]
-    },
     {
      "term": "قتلهم الاحتلال",
      "term_en": "the occupation killed them",
@@ -372,57 +410,88 @@
      "outlets": [
       "mada-masr"
      ]
+    },
+    {
+     "term": "وفيات",
+     "term_en": "deaths",
+     "camps": [
+      "european",
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah",
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "لقيت مصرعها",
+     "term_en": "met her death",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "al-monitor"
+     ]
     }
    ]
   }
  ],
  "blame_map": [
   {
-   "camp": "european",
-   "villain_ar": "الغارات الإسرائيلية والطقس القاسي",
-   "villain_en": "Israeli strikes and harsh weather",
+   "camp": "united-states",
+   "villain_ar": "لا أحد صراحة؛ تُذكر الحملة العسكرية الإسرائيلية كسبب لأزمة السكن",
+   "villain_en": "None explicit; Israeli military campaign cited as cause of housing crisis",
+   "victim_ar": "النازحون الفلسطينيون",
+   "victim_en": "Displaced Palestinians",
+   "hero_ar": "فرق الإنقاذ",
+   "hero_en": "Rescue teams"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "العدو الصهيوني وحصاره",
+   "villain_en": "The Zionist enemy and its siege",
    "victim_ar": "النازحون الفلسطينيون",
    "victim_en": "Displaced Palestinians",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
-   "camp": "iran-allies",
+   "camp": "european",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "سكان خيام غزة",
-   "victim_en": "Gaza's tent dwellers",
+   "victim_ar": "النازحون، خاصة كبار السن والأطفال",
+   "victim_en": "The displaced, especially elderly and children",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "uae",
-   "villain_ar": "العواصف، والحصار والاحتلال وفق المكتب الحكومي",
-   "villain_en": "The storms; the siege and occupation per Gaza's media office",
-   "victim_ar": "العائلات النازحة والأطفال",
-   "victim_en": "Displaced families and children",
-   "hero_ar": "عمال الإغاثة والمنظمات الإنسانية",
-   "hero_en": "Aid workers and humanitarian groups"
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "نازحو غزة",
+   "victim_en": "Gaza's displaced",
+   "hero_ar": "عمال الإغاثة (يونيسف، المطبخ المركزي العالمي)",
+   "hero_en": "Aid workers (UNICEF, World Central Kitchen)"
   },
   {
    "camp": "independent",
    "villain_ar": "الاحتلال الإسرائيلي",
    "villain_en": "The Israeli occupation",
-   "victim_ar": "النازحون والأطفال في غزة",
-   "victim_en": "Gaza's displaced and children",
+   "victim_ar": "النازحون الفلسطينيون",
+   "victim_en": "Displaced Palestinians",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 4,
-  "outlet_id": "mada-masr",
-  "camp": "independent",
-  "headline": "قتلهم الاحتلال وليس الشتاء",
-  "headline_en": "The occupation killed them, not the winter",
-  "why_en": "The headline uses the term \"the occupation\" and assigns the deaths directly to Israel rather than to the weather, framing the event as a matter of responsibility.",
-  "why_ar": "يستخدم العنوان مصطلح \"الاحتلال\" وينسب الوفيات إليه مباشرة لا إلى الطقس، فيقدّم الحدث بوصفه مسألة مسؤولية."
+  "article_index": 5,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "غزة: 9 وفيات وتضرر 120 ألف خيمة وسط حصار العدو الصهيوني ومنع معدات الإنقاذ",
+  "headline_en": "Gaza: 9 deaths and 120,000 tents damaged amid the Zionist enemy's siege and ban on rescue equipment",
+  "why_en": "The headline uses the term \"the Zionist enemy\" and links the deaths and damaged tents to a siege and a ban on rescue equipment, wording typical of Iran-aligned outlets.",
+  "why_ar": "يستخدم العنوان عبارة \"العدو الصهيوني\" ويربط الوفيات وتضرر الخيام بالحصار ومنع معدات الإنقاذ، وهي صياغة شائعة في المنافذ المتحالفة مع إيران."
  },
  "blindspot_check": {
   "checked": true,
@@ -431,7 +500,7 @@
     "camp": "saudi-arabia",
     "outlet_id": "al-arabiya",
     "title": "غزة تغرق في البرد.. 4 وفيات واللجنة المصرية تواصل جهود الإغاثة",
-    "url": "https://www.alarabiya.net/amp/arab-and-world/egypt/2026/12/07/%D8%BA%D8%B2%D8%A9-%D8%AA%D8%BA%D8%B1%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-4-%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D9%88%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AC%D9%87%D9%88%D8%AF-%D8%A7%D9%84%D8%A7%D8%BA%D8%A7%D8%AB%D8%A9"
+    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/07/%D8%BA%D8%B2%D8%A9-%D8%AA%D8%BA%D8%B1%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-4-%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D9%88%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AC%D9%87%D9%88%D8%AF-%D8%A7%D9%84%D8%A7%D8%BA%D8%A7%D8%AB%D8%A9"
    },
    {
     "camp": "saudi-arabia",
@@ -441,21 +510,21 @@
    },
    {
     "camp": "saudi-arabia",
-    "outlet_id": "independent-arabia",
-    "title": "الأمطار الغزيرة تغرق خيام النازحين في قطاع غزة|فيديوهات وأخبار سياسية | شاشة إندبندنت عربية الحصرية\"",
-    "url": "https://www.independentarabia.com/tv/video/%D8%B4%D8%A7%D8%B4%D8%A9-%D8%A7%D9%86%D8%AF%D8%A8%D9%86%D8%AF%D9%86%D8%AA-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D8%AA%D8%BA%D8%B1%D9%82-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9-0f7Koo6s"
+    "outlet_id": "asharq-al-awsat",
+    "title": "الأمطار تغرق غزة في مشهد كارثي متكرر",
+    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5348253-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D8%BA%D8%B1%D9%82-%D8%BA%D8%B2%D8%A9-%D9%81%D9%8A-%D9%85%D8%B4%D9%87%D8%AF-%D9%83%D8%A7%D8%B1%D8%AB%D9%8A-%D9%85%D8%AA%D9%83%D8%B1%D8%B1"
    },
    {
     "camp": "saudi-arabia",
     "outlet_id": "al-arabiya",
     "title": "غزة تغرق في البرد.. 4 وفيات واللجنة المصرية تواصل جهود الإغاثة",
-    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/07/%D8%BA%D8%B2%D8%A9-%D8%AA%D8%BA%D8%B1%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-4-%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D9%88%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AC%D9%87%D9%88%D8%AF-%D8%A7%D9%84%D8%A7%D8%BA%D8%A7%D8%AB%D8%A9"
+    "url": "https://www.alarabiya.net/amp/arab-and-world/egypt/2026/12/07/%D8%BA%D8%B2%D8%A9-%D8%AA%D8%BA%D8%B1%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-4-%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D9%88%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AC%D9%87%D9%88%D8%AF-%D8%A7%D9%84%D8%A7%D8%BA%D8%A7%D8%AB%D8%A9"
    },
    {
     "camp": "qatar",
-    "outlet_id": "al-araby-tv-al-araby-al-jadeed",
-    "title": "أمطار غزيرة متواصلة في غزة تفاقم الكارثة",
-    "url": "https://www.alaraby.co.uk/society/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%85%D8%AA%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D8%AB%D8%A9"
+    "outlet_id": "al-jazeera-arabic",
+    "title": "حين تغرق خيام غزة.. تصبح النجاة معركة للمسنين وذوي الإعاقة",
+    "url": "https://www.aljazeera.net/politics/2026/12/6/%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D8%B7%D8%B1-%D8%AC%D8%B1%D8%AD%D9%89-%D9%85%D8%B3%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1"
    },
    {
     "camp": "qatar",
@@ -465,9 +534,9 @@
    },
    {
     "camp": "qatar",
-    "outlet_id": "al-jazeera-arabic",
-    "title": "رضع وأطفال يرتجفون من البرد في خيام غزة الغارقة بالمياه",
-    "url": "https://www.aljazeera.net/politics/2026/12/5/%D8%BA%D8%B2%D8%A9-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A8%D8%B1%D8%AF-%D8%B4%D8%AA%D8%A7%D8%A1-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86-%D8%BA%D8%B1%D9%82-%D8%A3%D8%B7%D9%81%D8%A7%D9%84"
+    "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+    "title": "غزة: وفاة فلسطينية وسقوط جرحى في انهيار جدار متصدع وسط المنخفض الجوي",
+    "url": "https://www.alaraby.co.uk/society/%D8%BA%D8%B2%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D9%88%D8%B3%D9%82%D9%88%D8%B7-%D8%AC%D8%B1%D8%AD%D9%89-%D9%81%D9%8A-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%AC%D8%AF%D8%A7%D8%B1-%D9%85%D8%AA%D8%B5%D8%AF%D8%B9-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A?amp"
    },
    {
     "camp": "qatar",
@@ -479,53 +548,50 @@
   "blindspot": {
    "kind": "ignored",
    "camps": [
-    "israel",
-    "united-states"
+    "israel"
    ],
-   "note_en": "Widely covered, but our search of Israeli outlets and US-based outlets we track found no report.",
-   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام الإسرائيلية ووسائل الإعلام الأمريكية التي نتابعها لم يعثر على أي تقرير عنها."
+   "note_en": "Widely covered, but our search of Israeli outlets we track found no report.",
+   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام الإسرائيلية التي نتابعها لم يعثر على أي تقرير عنها."
   },
   "missing_camps": [
-   "israel",
-   "united-states"
+   "israel"
   ]
  },
  "visuals": {
-  "summary_en": "All four photos show flooded tent camps for displaced people in Gaza, with no graphic content. France 24 and Erem News show people wading through deep floodwater among tents; Al-Ain adds war rubble to the flooding, and Mada Masr shows a man struggling through a camp covered in mud and foam.",
-  "summary_ar": "تُظهر الصور الأربع مخيمات خيام للنازحين في غزة غمرتها المياه، دون أي محتوى صادم. تعرض فرانس 24 وإرم نيوز أشخاصاً يخوضون في مياه عميقة بين الخيام، وتضيف العين ركام الحرب إلى مشهد السيول، فيما تُظهر مدى مصر رجلاً يكافح للتقدم في مخيم يغطيه الطين والزبد.",
+  "summary_en": "BBC News Arabic showed a family warming their hands around a fire, putting cold and endurance at the centre. Al-Ain News and Mada Masr both showed people wading through flooded, damaged displacement areas, putting the storm's physical damage to camps in front of the reader.",
+  "summary_ar": "عرضت بي بي سي عربي عائلة تتدفأ حول نار، فوضعت البرد والصمود في الواجهة. أما العين الإخبارية ومدى مصر فعرضتا أشخاصاً يخوضون في مياه السيول بين الخيام والركام، فأبرزتا الأضرار المادية التي ألحقتها العاصفة بالمخيمات.",
   "by_camp": [
    {
     "camp": "european",
-    "line_en": "France 24 showed children and a man wading through floodwater between makeshift tents under a dark sky.",
-    "line_ar": "عرضت فرانس 24 أطفالاً ورجلاً يخوضون في مياه الفيضان بين خيام مؤقتة تحت سماء داكنة."
+    "line_en": "BBC News Arabic showed a displaced family, including children, warming themselves by a small fire.",
+    "line_ar": "عرضت بي بي سي عربي عائلة نازحة، بينهم أطفال، تتدفأ حول نار صغيرة."
    },
    {
     "camp": "uae",
-    "line_en": "Al-Ain and Erem News showed displaced people carrying water containers and household items through flooded camps, one set against destroyed buildings.",
-    "line_ar": "عرضت العين وإرم نيوز نازحين يحملون أوعية المياه وأغراضاً منزلية عبر مخيمات غارقة، وفي إحدى الصورتين تظهر مبانٍ مدمرة في الخلفية."
+    "line_en": "Al-Ain News showed people carrying water containers through a flooded path between tents and rubble.",
+    "line_ar": "عرضت العين الإخبارية أشخاصاً يحملون عبوات مياه عبر ممر غمرته السيول بين الخيام والركام."
    },
    {
     "camp": "independent",
-    "line_en": "Mada Masr showed a man on his knees struggling through a mud- and foam-covered camp, with a child standing nearby.",
-    "line_ar": "عرضت مدى مصر رجلاً جاثياً على ركبتيه يكافح للتقدم في مخيم يغطيه الطين والزبد، وبالقرب منه طفل واقف."
+    "line_en": "Mada Masr showed a man struggling through deep flood water and foam between tents.",
+    "line_ar": "عرض موقع مدى مصر رجلاً يكافح وسط مياه سيول عميقة وزبد بين الخيام."
    }
   ],
   "images": [
    {
-    "article_index": 0,
-    "outlet_id": "france-24-arabic",
+    "article_index": 4,
+    "outlet_id": "bbc-news-arabic",
     "camp": "european",
-    "url": "https://s.france24.com/media/display/0da77960-f312-11f1-989b-6f4f4903fd92/w:1024/p:16x9/AR-20261208-133534-133706-CS.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261208-%D8%BA%D8%B2%D8%A9-%D8%A8%D9%8A%D9%86-%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%B9%D9%88%D8%A7%D8%B5%D9%81-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B9%D8%AB%D8%B1-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/170a/live/b771d730-f315-11f1-99a1-253766e7ad8b.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c31742dp81nqo?at_medium=RSS&at_campaign=rss",
     "depicts": [
-     "everyday_life",
      "children",
-     "destruction"
+     "everyday_life"
     ],
-    "description_en": "Two children and a man walk through brown floodwater beside worn tents under a stormy sky.",
-    "description_ar": "طفلان ورجل يسيرون في مياه موحلة بجوار خيام متهالكة تحت سماء عاصفة.",
-    "emphasis_en": "Puts the exposure of displaced families, including children, to winter flooding at the centre.",
-    "emphasis_ar": "يضع تعرض العائلات النازحة، ومنها الأطفال، لفيضانات الشتاء في الواجهة.",
+    "description_en": "A woman, a man and two children sit around a small fire in a metal can, warming their hands; one boy holds a cat.",
+    "description_ar": "امرأة ورجل وطفلان يجلسون حول نار صغيرة في علبة معدنية يدفئون أيديهم، وأحد الصبيين يحمل قطة.",
+    "emphasis_en": "Puts the cold and a family's daily coping at the centre, rather than flood damage.",
+    "emphasis_ar": "يضع البرد وتأقلم العائلة اليومي في الواجهة بدلاً من أضرار السيول.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -533,19 +599,20 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 2,
+    "article_index": 6,
     "outlet_id": "al-ain-news",
     "camp": "uae",
     "url": "https://cdn.al-ain.com/images/2026/12/08/204-150432-gaza-flooding-displaced-palestinians-tents_700x400.jpg",
     "article_url": "https://al-ain.com/article/gaza-flooding-displaced-palestinians-tents",
     "depicts": [
+     "destruction",
      "everyday_life",
-     "destruction"
+     "children"
     ],
-    "description_en": "People carry water containers through a stream of runoff between tents and sandbags, with collapsed buildings behind them.",
-    "description_ar": "أشخاص يحملون أوعية مياه عبر سيل يجري بين الخيام وأكياس الرمل، وخلفهم مبانٍ منهارة.",
-    "emphasis_en": "Links the storm damage to the wider war destruction surrounding the camps.",
-    "emphasis_ar": "يربط أضرار العاصفة بدمار الحرب الأوسع المحيط بالمخيمات.",
+    "description_en": "People, some young, carry water containers through a muddy flooded path lined with sandbags, tents and collapsed concrete.",
+    "description_ar": "أشخاص، بعضهم صغار السن، يحملون عبوات مياه عبر ممر موحل غمرته المياه تحيط به أكياس رمل وخيام وكتل خرسانية منهارة.",
+    "emphasis_en": "Shows displaced people caught between flood water and wartime rubble.",
+    "emphasis_ar": "يُظهر النازحين محاصرين بين مياه السيول وركام الحرب.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -553,40 +620,19 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 3,
-    "outlet_id": "erem-news",
-    "camp": "uae",
-    "url": "https://cdn.eremnews.com/media/c49d85e1-237f-45ab-b7fc-1c5091975089_v3",
-    "article_url": "https://www.eremnews.com/news/arab-world/iurtyc0",
-    "depicts": [
-     "everyday_life",
-     "destruction"
-    ],
-    "description_en": "A woman in black wades knee-deep through floodwater between tents, carrying kitchen bowls.",
-    "description_ar": "امرأة بلباس أسود تخوض في مياه تصل إلى ركبتيها بين الخيام وهي تحمل أواني مطبخ.",
-    "emphasis_en": "Focuses on one woman trying to save household belongings in a flooded camp.",
-    "emphasis_ar": "يركز على امرأة تحاول إنقاذ أغراض منزلها في مخيم غارق.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 4,
+    "article_index": 7,
     "outlet_id": "mada-masr",
     "camp": "independent",
     "url": "https://www.madamasr.com/wp-content/uploads/2026/12/HY7iq9-XcAE9n43.jpg",
     "article_url": "https://www.madamasr.com/2026/12/07/news/u/%d9%82%d8%aa%d9%84%d9%87%d9%85-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d9%88%d9%84%d9%8a%d8%b3-%d8%a7%d9%84%d8%b4%d8%aa%d8%a7%d8%a1/",
     "depicts": [
-     "everyday_life",
      "destruction",
-     "children"
+     "everyday_life"
     ],
-    "description_en": "A man on his knees struggles through mud and foam between tents as another man and a child stand nearby.",
-    "description_ar": "رجل جاثٍ على ركبتيه يكافح للتقدم في الطين والزبد بين الخيام، وبالقرب منه رجل آخر وطفل.",
-    "emphasis_en": "Highlights physical struggle and helplessness in a camp swamped by the storm.",
-    "emphasis_ar": "يبرز المعاناة الجسدية والعجز في مخيم اجتاحته العاصفة.",
+    "description_en": "A man wades knee-deep through foamy flood water between tents while others stand nearby, including a child.",
+    "description_ar": "رجل يخوض في مياه سيول مزبدة حتى ركبتيه بين الخيام، وبالقرب منه آخرون بينهم طفل.",
+    "emphasis_en": "Puts the severity of the flooding inside the tent camp in front of the reader.",
+    "emphasis_ar": "يضع شدة الغمر داخل مخيم الخيام أمام القارئ.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,

@@ -1,0 +1,342 @@
+{
+ "id": "8d48d83b69a4",
+ "headline_ar": "غارات التحالف على صنعاء تطال مستشفى الخمسين",
+ "headline_en": "Coalition strikes on Sanaa damage al-Khamsin hospital",
+ "summary_ar": "شُنّت غارات جوية على صنعاء طالت محيط مستشفى الخمسين أو ألحقت به أضراراً، وتنسبها التغطية إلى السعودية أو التحالف الذي تقوده. تتحدث وسائل إعلام الحوثيين عن عشرات الضحايا واحتراق سيارات الكادر الصحي، بينما تكتفي CNN بالعربية بذكر ألسنة لهب قرب مستشفى وتصعيد الغارات.",
+ "summary_en": "Air strikes on Sanaa hit near, or damaged, al-Khamsin hospital, and coverage attributes them to Saudi Arabia or the coalition it leads. Houthi media report dozens of casualties and burned health-staff vehicles, while CNN Arabic only mentions flames near a hospital and escalating strikes.",
+ "first_seen": "2026-12-08T12:00:00Z",
+ "last_updated": "2026-12-09T08:09:28Z",
+ "article_count": 3,
+ "outlet_count": 3,
+ "coverage": {
+  "united-states": 1,
+  "iran-allies": 2
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "uae",
+  "israel",
+  "european",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "iran-allies",
+   "united-states"
+  ],
+  "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 42,
+ "emotion_by_camp": {
+  "united-states": 25,
+  "iran-allies": 50
+ },
+ "tags": [
+  "Yemen",
+  "Saudi-led coalition",
+  "Airstrikes",
+  "Health care"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "التحالف بقيادة السعودية",
+  "غارات جوية",
+  "القطاع الصحي"
+ ],
+ "image": null,
+ "articles": [
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdzRUQ3lLUzJwa1pKYXhFbS12WEdwUDhGTmFlZ3FlcXZTanZGclpFU2RibzJkdFFkOUVLeTRmYWZZNDBZZkpsT3ZMT3FaOU5Jd3NzSy0tUW1qalgzTFlrR2FIbzNBd1BkcDFOZnNuTDVPSDNoRUh1c0tQLWFobHVYTDA5WmJ2WHVEdEJvdHlydG9nTTF0NG01WmpBcWFvS3ozVGRvZzZad1ZnYVE?oc=5",
+   "title": "ألسنة لهب قرب مستشفى باليمن.. والتحالف بقيادة السعودية يصعد غاراته الجوية",
+   "title_en": "Flames near a hospital in Yemen.. and the Saudi-led coalition escalates its air strikes",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/video/2026/12/09/v206767-sanaa-yemen-strikes-saudi-arabia-houthis-digvid",
+   "published_at": "2026-12-09T08:09:28Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "يصعد غاراته الجوية",
+     "text_en": "escalates its air strikes",
+     "why_ar": "يصوّر التحالف طرفاً مصعِّداً، لكن بلغة إخبارية معتدلة",
+     "why_en": "Casts the coalition as escalating, though in measured news language"
+    }
+   ],
+   "framing_ar": "تقدّم الحدث كتصعيد عسكري للتحالف مع إشارة غامضة إلى حرائق قرب مستشفى دون تسميته أو ذكر ضحايا.",
+   "framing_en": "Frames the event as a coalition military escalation, vaguely noting flames near an unnamed hospital with no casualties mentioned.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5dEZqc0MtdVNJY2FueVJ1MEd3RGIwVkdLTE5SWFJDSnBuVjVvT0wxMEFiOWZpQ1M0YVdrcGpKSloxUjVmTmt0dw?oc=5",
+   "title": "أكثر من 88 شهيداً وجريحاً واحتراق 30 سيارة للكادر الصحي بمستشفى الخمسين في غارات مكثفة على صنعاء والمحافظات",
+   "title_en": "More than 88 martyrs and wounded and 30 health-staff cars burned at al-Khamsin hospital in intensive raids on Sanaa and the provinces",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/315910",
+   "published_at": "2026-12-08T22:32:55Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "شهيداً",
+     "text_en": "martyrs",
+     "why_ar": "مصطلح ديني يضفي قدسية على القتلى ويحمّل الحدث شحنة عاطفية",
+     "why_en": "Religious term sanctifying the dead and adding emotional weight"
+    },
+    {
+     "text": "غارات مكثفة",
+     "text_en": "intensive raids",
+     "why_ar": "يبرز شدة القصف واتساعه",
+     "why_en": "Stresses the severity and scale of the bombing"
+    }
+   ],
+   "framing_ar": "تركّز على الخسائر البشرية واستهداف القطاع الصحي لإبراز حجم المعاناة.",
+   "framing_en": "Focuses on human losses and damage to the health sector to highlight the scale of suffering.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNcHhUZUQyZXlTSVF0ckFpR1Q2MkljZ2ZrcC12MkRVSnRIUzNTR2lVWnk4QUp0b1VGdmJ2XzRkc2xmd0ZCR0tuV1pPVVJjRFo5NjRSVkgzU0kzazVLM1pSZjJEOHdvdGd4M0w2MVlvbTlVbkJJMlI2R05uSlh2QUt2TU5CV2E4ZWQyZkFqSjBBS2plZFZEM2dhcEZtQkQweEh5WU03c1Faa2hUSmRaS3l6TzE4YWdmTDRwZ2lteUZ4ZVl5WFZUQjJrS0k5dE11RjlKRXQ4M3JvVmhuX2xDLURSSlBGTXktb3ZtenVQZnFXNHU0NFlIVlJTdGQxS0lTNVFsR1ZDWGNwMHJyRmFkOWNlWEt2U3ZLTmo5NUUwZEpfTHNnakFEcTB4azU1TUNyNEZJbUJtU3VFYjcyMnNFWEJjUm0yYW9VRjh2dnZoX1RSYVZpbGYzTmZBT05ad1lKUHpYcmVkSTFjMnZrR1hGWU9rejRBS1l1TFhOYXpYcEJhUDBYelRNYUVsYW14RUJUN2RGekNTTmxmQXRLYjc2UGprUXlUeGlpY2l0WF9uaUc5bTZjR2RkS3RuN3Fjd0hhM1VMUW1IR1FtNDBTUmhweWg4LWxscy1VWk41bGNWd3FZUmNvNXFNdWUwQg?oc=5",
+   "title": "أضرار في مستشفى الخمسين بصنعاء جراء اعتداء سعودي",
+   "title_en": "Damage to al-Khamsin hospital in Sanaa as a result of Saudi aggression",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/episodes-tv/2026/12/8/%D8%A3%D8%B6%D8%B1%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D8%AE%D9%85%D8%B3%D9%8A%D9%86-%D8%A8%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D8%A7%D8%AA",
+   "published_at": "2026-12-08T12:00:00Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "اعتداء سعودي",
+     "text_en": "Saudi aggression",
+     "why_ar": "يصف الغارات بالعدوان وينسبها مباشرة إلى السعودية لا إلى التحالف",
+     "why_en": "Labels the strikes as aggression and pins them directly on Saudi Arabia rather than the coalition"
+    }
+   ],
+   "framing_ar": "تقدّم الحدث كاعتداء سعودي ألحق أضراراً بمنشأة طبية مدنية.",
+   "framing_en": "Presents the event as Saudi aggression that damaged a civilian medical facility.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "شُنّت غارات جوية على صنعاء في اليمن.",
+   "text_en": "Air strikes were carried out on Sanaa in Yemen.",
+   "highlights_ar": [
+    "غارات جوية",
+    "صنعاء"
+   ],
+   "highlights_en": [
+    "Air strikes",
+    "Sanaa"
+   ]
+  },
+  {
+   "text_ar": "طالت آثار الغارات مستشفى في صنعاء أو محيطه.",
+   "text_en": "The strikes affected a hospital in Sanaa or its surroundings.",
+   "highlights_ar": [
+    "مستشفى"
+   ],
+   "highlights_en": [
+    "hospital"
+   ]
+  },
+  {
+   "text_ar": "تُنسب الغارات إلى السعودية أو التحالف الذي تقوده، ولا يعترض أي منفذ على ذلك.",
+   "text_en": "The strikes are attributed to Saudi Arabia or the coalition it leads, and no outlet contests this.",
+   "highlights_ar": [
+    "السعودية",
+    "التحالف الذي تقوده"
+   ],
+   "highlights_en": [
+    "Saudi Arabia",
+    "coalition it leads"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "سقط أكثر من 88 شهيداً وجريحاً في الغارات.",
+   "claim_en": "More than 88 people were martyred or wounded in the strikes.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-masirah"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "احترقت 30 سيارة تابعة للكادر الصحي في مستشفى الخمسين.",
+   "claim_en": "30 vehicles belonging to health staff at al-Khamsin hospital were burned.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-masirah"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "لحقت أضرار بالمستشفى نفسه، لا مجرد حرائق قربه.",
+   "claim_en": "The hospital itself was damaged, not merely affected by fire nearby.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "cnn-arabic"
+   ]
+  },
+  {
+   "claim_ar": "امتدت الغارات المكثفة إلى محافظات أخرى غير صنعاء.",
+   "claim_en": "The intensive strikes extended to other provinces beyond Sanaa.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-masirah"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف الضربات",
+   "concept_en": "Describing the strikes",
+   "terms": [
+    {
+     "term": "غاراته الجوية",
+     "term_en": "its air strikes",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "غارات مكثفة",
+     "term_en": "intensive strikes",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "اعتداء سعودي",
+     "term_en": "Saudi aggression",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الجهة المنفذة",
+   "concept_en": "The attacking party",
+   "terms": [
+    {
+     "term": "التحالف بقيادة السعودية",
+     "term_en": "the Saudi-led coalition",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "سعودي",
+     "term_en": "Saudi",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الضحايا",
+   "concept_en": "The casualties",
+   "terms": [
+    {
+     "term": "شهيداً وجريحاً",
+     "term_en": "martyrs and wounded",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "united-states",
+   "villain_ar": "التحالف بقيادة السعودية (ضمنياً كطرف مصعِّد)",
+   "villain_en": "The Saudi-led coalition (implicitly, as escalating)",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "السعودية وغاراتها",
+   "villain_en": "Saudi Arabia and its strikes",
+   "victim_ar": "مستشفى الخمسين وكادره الصحي والضحايا المدنيون",
+   "victim_en": "Al-Khamsin hospital, its health staff and civilian casualties",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis control Sanaa, the target of the strikes, and own Al-Masirah).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون يسيطرون على صنعاء المستهدفة بالغارات، ويملكون قناة المسيرة)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis control Sanaa, the target of the strikes, and own Al-Masirah).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون يسيطرون على صنعاء المستهدفة بالغارات، ويملكون قناة المسيرة)."
+  }
+ ],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "أكثر من 88 شهيداً وجريحاً واحتراق 30 سيارة للكادر الصحي بمستشفى الخمسين في غارات مكثفة على صنعاء والمحافظات",
+  "headline_en": "More than 88 martyrs and wounded and 30 health-staff cars burned at al-Khamsin hospital in intensive raids on Sanaa and the provinces",
+  "why_en": "The headline calls the casualties \"martyrs\" (شهيداً) and stresses the detailed toll, including burned health-staff vehicles, which is typical of Houthi-aligned reporting.",
+  "why_ar": "يصف العنوان الضحايا بـ\"الشهداء\" ويبرز حصيلة مفصلة تشمل احتراق سيارات الكادر الصحي، وهو أسلوب معتاد في الإعلام المتحالف مع الحوثيين."
+ }
+}
