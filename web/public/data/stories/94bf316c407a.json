@@ -1,118 +1,191 @@
 {
  "id": "94bf316c407a",
- "headline_ar": "الكشف عن تشكيلة حكومة آيزنكوت وتوزيع الحقائب قبل تصويت الثقة في الكنيست",
- "headline_en": "Eisenkot government lineup and portfolio allocation revealed ahead of Knesset confidence vote",
- "summary_ar": "كشف رئيس الوزراء الإسرائيلي المكلف غادي آيزنكوت عن تشكيلة حكومته بعد اتفاق ائتلافي مع حزب يهدوت هتوراه، على أن تُعرض على الكنيست في تصويت ثقة الخميس. وتشمل التشكيلة تعيين ليبرمان وزيرا للدفاع ولابيد للخارجية وغولان للأمن الداخلي، وقد يُحسم التصويت بفارق صوت واحد.",
- "summary_en": "Israeli PM-designate Gadi Eisenkot revealed his cabinet lineup after a coalition deal with United Torah Judaism, ahead of a Knesset confidence vote on Thursday. The lineup names Lieberman as defence minister, Lapid as foreign minister and Golan as internal security minister; the vote may hinge on a single member.",
+ "headline_ar": "آيزنكوت يكشف تشكيلة حكومته قبل تصويت الثقة في الكنيست",
+ "headline_en": "Eisenkot unveils his cabinet line-up ahead of Knesset confidence vote",
+ "summary_ar": "كشف غادي آيزنكوت، زعيم حزب \"يشار\"، تشكيلة الحكومة الإسرائيلية الـ38 قبل تصويت الكنيست على منحها الثقة يوم الخميس. يتولى ليبرمان الدفاع، ولابيد الخارجية، وغولان الأمن الداخلي، وليران أفيشار بن حورين المالية كأول امرأة في المنصب. وتختلف التغطيات في عدد الوزراء وفي مدى ثبات مشاركة \"يهدوت هتوراه\" ودعم الأحزاب العربية.",
+ "summary_en": "Gadi Eisenkot, leader of the Yashar party, unveiled the line-up of Israel's 38th government ahead of a Thursday Knesset confidence vote. Lieberman takes defence, Lapid foreign affairs, Golan internal security, and Liran Avishar Ben Horin becomes the first woman finance minister. Coverage differs on the number of ministers and on how firm the participation of United Torah Judaism and the backing of Arab parties are.",
  "first_seen": "2026-12-09T15:13:40Z",
- "last_updated": "2026-12-09T21:05:17Z",
- "article_count": 3,
- "outlet_count": 3,
+ "last_updated": "2026-12-10T22:21:23Z",
+ "article_count": 10,
+ "outlet_count": 8,
  "coverage": {
-  "uae": 2,
-  "israel": 1
+  "uae": 4,
+  "european": 2,
+  "united-states": 1,
+  "israel": 3
  },
  "missing_camps": [
   "saudi-arabia",
   "qatar",
   "iran-allies",
-  "european",
-  "united-states",
   "independent"
  ],
- "blindspot": {
-  "kind": "only",
-  "camps": [
-   "uae",
-   "israel"
-  ],
-  "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
-  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
- },
- "emotion_avg": 14,
+ "blindspot": null,
+ "emotion_avg": 12,
  "emotion_by_camp": {
-  "uae": 18,
-  "israel": 5
+  "uae": 16,
+  "european": 9,
+  "united-states": 15,
+  "israel": 6
  },
  "tags": [
   "Israel",
-  "Israeli Politics",
-  "Knesset",
-  "Coalition Government"
+  "Israeli politics",
+  "Government formation",
+  "Knesset"
  ],
  "tags_ar": [
   "إسرائيل",
   "السياسة الإسرائيلية",
-  "الكنيست",
-  "الحكومة الائتلافية"
+  "تشكيل الحكومة",
+  "الكنيست"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2026/12/10/1910185/1200/630/1-1910185.jpg",
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/07/1909463/1200/630/1-1909463.JPG",
   "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/middle-east/1910184-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D9%85%D9%8A-%D9%88%D8%B2%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9"
+  "article_url": "https://www.skynewsarabia.com/middle-east/1910369-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9"
  },
  "articles": [
   {
-   "outlet_id": "al-ain-news",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oN1ZYU25zTUlmR2I2MVY4bmp3TnkzNUlZYmNaX3dyTkR3Zk5WLS1RWldmcm5KUmR5ZTlPTm9sRmdsVHMzRzFzbnN6RVRXRGZ1bnBHVXJiaGtFcm5hdV9yNUstMkR6WDdj?oc=5",
-   "title": "تُعرض على الكنيست الخميس.. «العين الإخبارية» تنشر تشكيلة حكومة آيزنكوت",
-   "title_en": "To be presented to the Knesset Thursday.. 'Al-Ain News' publishes Eisenkot government lineup",
-   "image": "",
-   "publisher_url": "https://al-ain.com/article/eisenkot-the-knesset-netanyahu",
-   "photo": "https://cdn.al-ain.com/images/2026/12/10/216-010517-eisenkot-the-knesset-netanyahu_700x400.jpg",
-   "published_at": "2026-12-09T21:05:17Z",
-   "via": "google_news",
-   "emotion": 12,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "نتنياهو وحلفائه من اليمين المتطرف",
-     "text_en": "Netanyahu and his far-right allies",
-     "why_ar": "وصف أيديولوجي سلبي لمعسكر نتنياهو",
-     "why_en": "Negative ideological label for Netanyahu's camp"
-    }
-   ],
-   "framing_ar": "يقدم الخبر كسبق صحفي يعرض التشكيلة الكاملة ويركز على حسم التصويت لصالح آيزنكوت.",
-   "framing_en": "Presents the story as a scoop listing the full lineup and stressing Eisenkot's edge in the vote."
-  },
-  {
    "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1910184-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D9%85%D9%8A-%D9%88%D8%B2%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9",
-   "title": "آيزنكوت يعلن اسمي وزيري الدفاع والخارجية في حكومته المرتقبة",
-   "title_en": "Eisenkot announces his defence and foreign ministers in his upcoming government",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/10/1910185/1200/630/1-1910185.jpg",
-   "published_at": "2026-12-09T20:58:56Z",
+   "url": "https://www.skynewsarabia.com/middle-east/1910467-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%AC%D9%88%D9%87-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%82%D8%AF%D9%8A%D9%85%D8%A9",
+   "title": "أبرز وزراء حكومة آيزنكوت.. وجوه \"جديدة قديمة\"",
+   "title_en": "Top ministers in Eisenkot's government.. 'new old' faces",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/11/1910462/1200/630/1-1910462.JPG",
+   "published_at": "2026-12-10T22:21:23Z",
    "via": "rss",
    "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "المستوطنين المتطرفين في الضفة الغربية المحتلة",
-     "text_en": "extremist settlers in the occupied West Bank",
-     "why_ar": "يصف المستوطنين بالتطرف والضفة بالمحتلة",
-     "why_en": "Labels settlers extremist and the West Bank occupied"
+     "text": "صقر في وزارة الدفاع",
+     "text_en": "a hawk at the defence ministry",
+     "why_ar": "وصف أيديولوجي لليبرمان",
+     "why_en": "Ideological label for Lieberman"
     },
     {
-     "text": "داعمة للإرهاب",
-     "text_en": "supporting terrorism",
-     "why_ar": "اقتباس اتهامي من نتنياهو ضد الأحزاب العربية",
-     "why_en": "Accusatory Netanyahu quote against Arab-led parties"
+     "text": "الحرب والقصف المدمر في غزة",
+     "text_en": "the war and devastating bombardment in Gaza",
+     "why_ar": "لغة وصفية مشحونة",
+     "why_en": "Charged descriptive language"
     },
     {
-     "text": "ائتلافه الهش",
-     "text_en": "his fragile coalition",
-     "why_ar": "يبرز ضعف ائتلاف آيزنكوت",
-     "why_en": "Emphasises the weakness of Eisenkot's coalition"
+     "text": "الانزلاق نحو اليمين المتطرف",
+     "text_en": "sliding towards the extreme right",
+     "why_ar": "يصور التحول السياسي سلبًا",
+     "why_en": "Casts the political shift negatively"
     }
    ],
-   "framing_ar": "يصور الحدث كمسعى لإطاحة نتنياهو، مع إبراز تحدي غولان للمستوطنين واتهامات نتنياهو بالتزوير.",
-   "framing_en": "Frames the event as a bid to oust Netanyahu, highlighting Golan versus settlers and Netanyahu's fraud accusations."
+   "framing_ar": "ملفات شخصية للوزراء البارزين مع التركيز على مواقفهم من غزة والفلسطينيين والأحزاب العربية.",
+   "framing_en": "Profiles of key ministers, stressing their stances on Gaza, Palestinians and Arab parties."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1910369-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9",
+   "title": "آيزنكوت يكشف تشكيلة حكومته المقبلة",
+   "title_en": "Eisenkot unveils his upcoming government line-up",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/07/1909463/1200/630/1-1909463.JPG",
+   "published_at": "2026-12-10T11:23:19Z",
+   "via": "rss",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عرض إجرائي للقائمة الكاملة مع إبراز الرقم القياسي للنساء.",
+   "framing_en": "Procedural listing of the full cabinet, highlighting the record number of women."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D9%84%D8%A7%D8%A8%D9%8A%D8%AF-%D8%A8%D9%86-%D8%AD%D9%88%D8%B1%D9%8A%D9%86-%D9%85%D9%86-%D9%87%D9%85-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%BA%D8%A7%D8%AF%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+   "title": "ليبرمان ولابيد وبن حورين... من هم أبرز وزراء الحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت؟",
+   "title_en": "Lieberman, Lapid and Ben Horin... who are the top ministers of Israel's new government led by Gadi Eisenkot?",
+   "image": "https://s.france24.com/media/display/df5de680-f4be-11f1-87a9-f7e012e49acf/w:1024/p:16x9/AP26314586413445.jpg",
+   "published_at": "2026-12-10T20:10:52Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "من الصقور إلى ذوي الحضور التلفزيوني الجذاب",
+     "text_en": "from hawks to those with charismatic TV presence",
+     "why_ar": "توصيف تلويني للوزراء",
+     "why_en": "Colourful characterisation of ministers"
+    }
+   ],
+   "framing_ar": "مقدمة موجزة تقدم الحكومة عبر تنوع شخصياتها.",
+   "framing_en": "Brief teaser presenting the cabinet through its diverse personalities."
+  },
+  {
+   "outlet_id": "alhurra",
+   "url": "https://alhurra.com/60855",
+   "title": "وزراء بارزون في “حكومة آيزنكوت”",
+   "title_en": "Prominent ministers in the 'Eisenkot government'",
+   "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-10T183726Z_597929923_RC235PA8J1FQ_RTRMADP_3_ISRAEL-POLITICS-1.jpg?fit=1200%2C801&ssl=1",
+   "published_at": "2026-12-10T19:44:30Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الحرب والقصف المدمر في غزة",
+     "text_en": "the war and devastating bombardment in Gaza",
+     "why_ar": "لغة وصفية مشحونة",
+     "why_en": "Charged descriptive language"
+    }
+   ],
+   "framing_ar": "ملفات مختصرة للوزراء البارزين مع إشارة إلى مهمة استعادة صورة إسرائيل.",
+   "framing_en": "Short profiles of top ministers, noting the task of restoring Israel's image."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1cG5VUldZenRCWE1BX3h0aWxXYUZycmlWMXdIN2NSYjI4YldFTnhXTzh0MWh6dzlwN3N6UXpDMHkxUHVuZTBMYXlyWTExXzgzZWk2TVF3VnlpeFQ5QkxJTnpWZmlOUEJLb0szeEw0S1pjMVE?oc=5",
+   "title": "وزارة المالية تتولاها امرأة لأول مرة في الحكومة",
+   "title_en": "Finance ministry to be held by a woman for the first time in the government",
+   "image": "",
+   "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1128692/",
+   "photo": "https://www.kan.org.il/media/0wpdhbys/%d9%84%d9%8a%d8%b1%d8%a7%d9%86.jfif?rmode=pad&width=1200&height=630",
+   "published_at": "2026-12-10T15:37:35Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تغطية رسمية تبرز تعيين أول وزيرة للمالية والرقم القياسي للنساء.",
+   "framing_en": "Official-style coverage foregrounding the first woman finance minister and record female representation."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/crd61e26x1g6o?at_medium=RSS&at_campaign=rss",
+   "title": "من اليمين القومي إلى اليسار والحريديم: من يحكم إسرائيل مع آيزنكوت؟",
+   "title_en": "From the nationalist right to the left and the Haredim: who will govern Israel with Eisenkot?",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/83ba/live/8f2df8b0-f4a2-11f1-8195-9b194497d3ab.jpg",
+   "published_at": "2026-12-10T14:35:24Z",
+   "via": "rss",
+   "emotion": 8,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تحليل لتنوع الائتلاف الأيديولوجي وتركيبة المجلس الأمني المصغر.",
+   "framing_en": "Analysis of the coalition's ideological diversity and security cabinet composition."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXhXSEhwR1NnYWUydUpDQmMyTEYzOThUbHh2djhkcU9tc3dQTlBOOVpyemtsSkxNRXlDMklEVDFrcjdkZ3diUEJMd3lMTHl4by1WMlpzb0hTUUdFZ3FFOEJBdlBnbnhkRTV1dzE4XzBNeG02Q2hlR1RObGhMQ0ZNN240VUpvaEVGNVdNc1dveTlWY0NFNzFF?oc=5",
+   "title": "هكذا ستبدو الحكومة الإسرائيلية الـ38: القائمة الكاملة للوزراء",
+   "title_en": "This is what Israel's 38th government will look like: the full list of ministers",
+   "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/israeli-election-2026/artc-aa0d4b2a",
+   "photo": "https://cdn.i24news.tv/uploads/2d/7a/ce/e1/dc/51/48/ed/56/29/17/7d/57/6f/aa/60/2d7acee1dc5148ed5629177d576faa60.jpg",
+   "published_at": "2026-12-10T12:40:51Z",
+   "via": "google_news",
+   "emotion": 8,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "القائمة الكاملة مع إبراز تحفظات حاخامات يهدوت هتوراه.",
+   "framing_en": "Full list, highlighting UTJ members' lack of rabbinic approval."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOWkF4ZXJEc244R0NEUmpVeEk2VUdXaDB0aVJTcjd2WlppM0o2bGZ4TW8xNmdpZU1xalplUFNIMFVkcko1NnJoNXdneHh3cDFOQlRkSjR0T2pHWU5PQmZ3RW1kVElOVDBkc003NlZvSFRHR24yRVpFYkJzZzFfYVIwalFCaE91UEN2N2dDclE4TVlkRldjU05tZEpmLWN6M0diakZxU2lwQXJCWlctV1lGMzJNbWRmcDZUcGEzLTRMWHp1VkRfU1FBV2I2eGIwR0tCWDkwajhVTDhqY1QxYnRYWTUzTWVNazI2R1djUVpLTkk4OEVFajNqX2M2Yl9XbjczZnpOYUdGUlc2MkthQ2Z5Yk53R3poaU9LcGQ1U2tOYWNkR3ZR?oc=5",
    "title": "كيف ستُدار حكومة آيزنكوت؟ تفاصيل توزيع الوزارات واللجان البرلمانية",
-   "title_en": "How will the Eisenkot government be run? Details of the allocation of ministries and parliamentary committees",
+   "title_en": "How will Eisenkot's government be run? Details of the distribution of ministries and parliamentary committees",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9/artc-1aca6b48",
    "published_at": "2026-12-09T15:13:40Z",
@@ -120,141 +193,327 @@
    "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان إجرائي يركز على آلية إدارة الحكومة وتوزيع الوزارات واللجان.",
-   "framing_en": "A procedural headline focused on how the government will operate and how ministries and committees are allocated.",
-   "photo": "https://cdn.i24news.tv/uploads/ca/3d/2c/76/ad/1a/ca/16/1d/a9/a9/b2/f9/af/ec/94/ca3d2c76ad1aca161da9a9b2f9afec94.jpg",
+   "framing_ar": "عنوان فقط يركز على آليات إدارة الحكومة وتوزيع اللجان.",
+   "framing_en": "Headline only, focused on how the government and committees will be organised.",
+   "photo": "",
    "photo_tries": 1
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YbV9BdkZvYjhhUno3UkZiTmlfaF9adnF5eV92QWpkNkRYZm1taG9WelExX3NPU1dpNGttQWNlVXc5VGlzU0FQdFpyb0wxbC1LTE1XQjRB?oc=5",
+   "title": "تشكيلة مقلصة وتمثيل نسائي قياسي.. الكنيست يستعد لمنح الثقة لحكومة آيزنكوت",
+   "title_en": "A slimmed-down line-up and record female representation.. Knesset prepares to grant confidence to Eisenkot's government",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/world/7mft5i4",
+   "photo": "https://cdn.eremnews.com/media/d8277d0c-9ab6-4331-afef-30b455ddc4a1_v3",
+   "published_at": "2026-12-10T09:55:24Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "وزارات جديدة غير ضرورية لإرضاء الشركاء",
+     "text_en": "unnecessary new ministries to placate partners",
+     "why_ar": "انتقاد ضمني لحكومة نتنياهو",
+     "why_en": "Implicit criticism of Netanyahu's government"
+    },
+    {
+     "text": "فك التحالف التاريخي",
+     "text_en": "broke the historic alliance",
+     "why_ar": "يقدم آيزنكوت كمنجز",
+     "why_en": "Presents Eisenkot as achiever"
+    }
+   ],
+   "framing_ar": "تركيز على حسابات التصويت وإنجازات آيزنكوت في تقليص الحكومة.",
+   "framing_en": "Focus on vote arithmetic and Eisenkot's success in trimming the cabinet."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oN1ZYU25zTUlmR2I2MVY4bmp3TnkzNUlZYmNaX3dyTkR3Zk5WLS1RWldmcm5KUmR5ZTlPTm9sRmdsVHMzRzFzbnN6RVRXRGZ1bnBHVXJiaGtFcm5hdV9yNUstMkR6WDdj?oc=5",
+   "title": "تُعرض على الكنيست الخميس.. «العين الإخبارية» تنشر تشكيلة حكومة آيزنكوت",
+   "title_en": "To be presented to the Knesset Thursday.. 'Al-Ain News' publishes Eisenkot's government line-up",
+   "image": "",
+   "publisher_url": "https://al-ain.com/article/eisenkot-the-knesset-netanyahu",
+   "photo": "https://cdn.al-ain.com/images/2026/12/10/216-010517-eisenkot-the-knesset-netanyahu_700x400.jpg",
+   "published_at": "2026-12-09T21:05:17Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "نتنياهو وحلفائه من اليمين المتطرف",
+     "text_en": "Netanyahu and his far-right allies",
+     "why_ar": "توصيف سلبي لمعسكر نتنياهو",
+     "why_en": "Negative label for Netanyahu's camp"
+    },
+    {
+     "text": "على المحك",
+     "text_en": "at stake",
+     "why_ar": "يضفي طابعًا دراميًا على التصويت",
+     "why_en": "Dramatises the vote"
+    }
+   ],
+   "framing_ar": "تصويت حاسم قد يطيح بنتنياهو ويتوقف على صوت واحد.",
+   "framing_en": "A decisive, knife-edge vote that could unseat Netanyahu."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "غادي آيزنكوت كشف عن تشكيلة حكومته وتوزيع الحقائب الوزارية.",
-   "text_en": "Gadi Eisenkot revealed his cabinet lineup and portfolio allocation.",
+   "text_ar": "كشف غادي آيزنكوت تشكيلة حكومته قبل تصويت الثقة في الكنيست المقرر الخميس.",
+   "text_en": "Gadi Eisenkot unveiled his cabinet before the Knesset confidence vote set for Thursday.",
    "highlights_ar": [
     "غادي آيزنكوت",
-    "تشكيلة حكومته وتوزيع الحقائب الوزارية"
+    "تصويت الثقة في الكنيست"
    ],
    "highlights_en": [
     "Gadi Eisenkot",
-    "cabinet lineup and portfolio allocation"
+    "Knesset confidence vote"
    ]
   },
   {
-   "text_ar": "توصل حزب يشار إلى اتفاق ائتلافي مع حزب يهدوت هتوراه (7 مقاعد) يوم الأربعاء.",
-   "text_en": "Yashar reached a coalition deal with United Torah Judaism (7 seats) on Wednesday.",
-   "highlights_ar": [
-    "يشار",
-    "اتفاق ائتلافي",
-    "يهدوت هتوراه"
-   ],
-   "highlights_en": [
-    "Yashar",
-    "coalition deal",
-    "United Torah Judaism"
-   ]
-  },
-  {
-   "text_ar": "يجري الكنيست تصويت الثقة الحاسم على الحكومة يوم الخميس.",
-   "text_en": "The Knesset holds a decisive confidence vote on the government on Thursday.",
-   "highlights_ar": [
-    "تصويت الثقة الحاسم",
-    "الخميس"
-   ],
-   "highlights_en": [
-    "decisive confidence vote",
-    "Thursday"
-   ]
-  },
-  {
-   "text_ar": "عُيّن أفيغدور ليبرمان وزيرا للدفاع ويائير لابيد للخارجية ويائير غولان للأمن الداخلي.",
-   "text_en": "Avigdor Lieberman is named defence minister, Yair Lapid foreign minister and Yair Golan internal security minister.",
+   "text_ar": "يتولى أفيغدور ليبرمان حقيبة الدفاع، ويائير لابيد وزارة الخارجية.",
+   "text_en": "Avigdor Lieberman takes the defence portfolio and Yair Lapid the foreign ministry.",
    "highlights_ar": [
     "أفيغدور ليبرمان",
-    "يائير لابيد",
-    "يائير غولان"
+    "يائير لابيد"
    ],
    "highlights_en": [
     "Avigdor Lieberman",
-    "Yair Lapid",
-    "Yair Golan"
+    "Yair Lapid"
    ]
   },
   {
-   "text_ar": "يضم تكتل آيزنكوت 47 عضوا مقابل 46 لنتنياهو من أصل 120، بعد انتخابات 27 أكتوبر غير الحاسمة.",
-   "text_en": "Eisenkot's bloc has 47 members versus 46 for Netanyahu out of 120, after the inconclusive 27 October election.",
+   "text_ar": "ستكون ليران أفيشار بن حورين أول امرأة تتولى وزارة المالية في إسرائيل.",
+   "text_en": "Liran Avishar Ben Horin will be the first woman to run Israel's finance ministry.",
    "highlights_ar": [
-    "47 عضوا",
-    "46",
-    "27 أكتوبر"
+    "ليران أفيشار بن حورين",
+    "أول امرأة"
    ],
    "highlights_en": [
-    "47 members",
-    "46",
-    "27 October"
+    "Liran Avishar Ben Horin",
+    "first woman"
+   ]
+  },
+  {
+   "text_ar": "يتولى يائير غولان زعيم حزب \"الديمقراطيون\" الوزارة التي أشرف عليها إيتمار بن غفير.",
+   "text_en": "Yair Golan, leader of the Democrats, takes over the ministry previously run by Itamar Ben Gvir.",
+   "highlights_ar": [
+    "يائير غولان",
+    "إيتمار بن غفير"
+   ],
+   "highlights_en": [
+    "Yair Golan",
+    "Itamar Ben Gvir"
+   ]
+  },
+  {
+   "text_ar": "الحكومة هي الـ38 في تاريخ إسرائيل وتنهي في حال إقرارها ولاية نتنياهو.",
+   "text_en": "It is Israel's 38th government and, if approved, ends Netanyahu's term.",
+   "highlights_ar": [
+    "الـ38",
+    "نتنياهو"
+   ],
+   "highlights_en": [
+    "38th",
+    "Netanyahu"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "نتنياهو يصف الحكومة الجديدة بأنها قائمة على \"تزوير انتخابي\" وتعتمد على أحزاب \"داعمة للإرهاب\".",
-   "claim_en": "Netanyahu calls the new government \"electoral fraud\" relying on parties \"supporting terrorism\".",
+   "claim_ar": "تضم الحكومة 24 وزيرًا",
+   "claim_en": "The government has 24 ministers",
    "asserted_by": [
+    "israel",
+    "uae"
+   ],
+   "disputed_by": [
+    "european",
+    "israel",
+    "uae",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "makan-33",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "alhurra",
+    "erem-news",
+    "france-24-arabic",
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "تضم الحكومة عشر وزيرات في رقم قياسي",
+   "claim_en": "The cabinet includes a record ten women ministers",
+   "asserted_by": [
+    "european",
+    "israel",
     "uae"
    ],
    "disputed_by": [],
    "asserted_by_outlets": [
+    "bbc-news-arabic",
+    "erem-news",
+    "i24news-arabic",
+    "makan-33",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": []
   },
   {
-   "claim_ar": "يُتوقع أن يتخذ غولان إجراءات صارمة ضد المستوطنين المتطرفين في الضفة الغربية.",
-   "claim_en": "Golan is expected to crack down on extremist settlers in the West Bank.",
+   "claim_ar": "لم يحصل بوروش وشتارك من يهدوت هتوراه على موافقة حاخاماتهم للانضمام للحكومة",
+   "claim_en": "UTJ's Porush and Stark have not received their rabbis' approval to join the government",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "تستند الحكومة إلى دعم أحزاب عربية في الكنيست",
+   "claim_en": "The government relies on support from Arab parties in the Knesset",
+   "asserted_by": [
+    "european",
+    "uae"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic",
+    "erem-news"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "لابيد ينتمي إلى حزب \"يش عتيد\" وليس \"معًا\"",
+   "claim_en": "Lapid represents Yesh Atid rather than the 'Together' (Bayahad) party",
+   "asserted_by": [
+    "european",
+    "israel",
+    "uae",
+    "united-states"
+   ],
+   "disputed_by": [
+    "israel",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "alhurra",
+    "bbc-news-arabic",
+    "makan-33",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "يملك حزب يهدوت هتوراه سبعة مقاعد",
+   "claim_en": "United Torah Judaism holds seven seats",
    "asserted_by": [
     "uae"
    ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "sky-news-arabia"
+   "disputed_by": [
+    "uae"
    ],
-   "disputed_by_outlets": []
+   "asserted_by_outlets": [
+    "al-ain-news"
+   ],
+   "disputed_by_outlets": [
+    "erem-news"
+   ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "حزب يهدوت هتوراه",
-   "concept_en": "United Torah Judaism party",
+   "concept_ar": "وزارة الدفاع الإسرائيلية",
+   "concept_en": "Israel's defence ministry",
    "terms": [
     {
-     "term": "حزب يهودي متشدد",
-     "term_en": "a hardline Jewish party",
+     "term": "وزارة الدفاع",
+     "term_en": "Ministry of Defence",
      "camps": [
-      "uae"
+      "european",
+      "uae",
+      "united-states"
      ],
      "outlets": [
+      "al-ain-news",
+      "alhurra",
+      "bbc-news-arabic",
+      "erem-news",
       "sky-news-arabia"
      ]
     },
     {
-     "term": "حزب يهدوت هتوراه",
-     "term_en": "United Torah Judaism party",
+     "term": "وزارة الأمن",
+     "term_en": "Ministry of Security",
      "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic",
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الوزارة المسندة إلى غولان",
+   "concept_en": "The ministry assigned to Golan",
+   "terms": [
+    {
+     "term": "وزارة الأمن القومي",
+     "term_en": "Ministry of National Security",
+     "camps": [
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "وزارة الأمن الداخلي",
+     "term_en": "Ministry of Internal Security",
+     "camps": [
+      "european",
+      "israel",
       "uae"
      ],
      "outlets": [
       "al-ain-news",
+      "bbc-news-arabic",
+      "erem-news",
+      "i24news-arabic",
+      "makan-33",
       "sky-news-arabia"
      ]
     }
    ]
   },
   {
-   "concept_ar": "نتنياهو",
-   "concept_en": "Netanyahu",
+   "concept_ar": "الضفة الغربية",
+   "concept_en": "The West Bank",
    "terms": [
     {
-     "term": "رئيس حكومة تصريف الأعمال",
-     "term_en": "caretaker prime minister",
+     "term": "الضفة الغربية المحتلة",
+     "term_en": "the occupied West Bank",
      "camps": [
       "uae"
      ],
@@ -263,14 +522,50 @@
      ]
     },
     {
-     "term": "نتنياهو وحلفائه من اليمين المتطرف",
-     "term_en": "Netanyahu and his far-right allies",
+     "term": "الضفة الغربية",
+     "term_en": "the West Bank",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "معسكر نتنياهو وبن غفير",
+   "concept_en": "Netanyahu's and Ben Gvir's camp",
+   "terms": [
+    {
+     "term": "اليمين المتطرف",
+     "term_en": "the extreme right",
      "camps": [
       "uae"
      ],
      "outlets": [
       "al-ain-news",
       "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "اليمين المتشدد",
+     "term_en": "the hardline right",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    },
+    {
+     "term": "اليمين القومي",
+     "term_en": "the nationalist right",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
      ]
     }
    ]
@@ -279,10 +574,28 @@
  "blame_map": [
   {
    "camp": "uae",
-   "villain_ar": "نتنياهو وحلفاؤه من اليمين المتطرف (ضمنيا)",
-   "villain_en": "Netanyahu and his far-right allies (implicitly)",
+   "villain_ar": "نتنياهو وحلفاؤه من اليمين المتطرف",
+   "villain_en": "Netanyahu and his far-right allies",
+   "victim_ar": "الفلسطينيون في غزة والضفة (إشارة عابرة)",
+   "victim_en": "Palestinians in Gaza and the West Bank (passing mention)",
+   "hero_ar": "آيزنكوت ضمنيًا",
+   "hero_en": "Eisenkot, implicitly"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
    "victim_ar": "لا أحد",
    "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "الفلسطينيون (إشارة عابرة)",
+   "victim_en": "Palestinians (passing mention)",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -299,48 +612,63 @@
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel's new government and Knesset are the subject of the story).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة الإسرائيلية الجديدة والكنيست هما محور الحدث)."
+   "reason_en": "Backed by the Israeli state, a party to this story (The state whose government is being formed).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الدولة التي تتشكل حكومتها)."
+  },
+  {
+   "outlet_id": "makan-33",
+   "reason_en": "Backed by the Israeli state, a party to this story (The state whose government is being formed).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الدولة التي تتشكل حكومتها)."
   }
  ],
  "quiz": {
-  "article_index": 2,
+  "article_index": 6,
   "outlet_id": "i24news-arabic",
   "camp": "israel",
-  "headline": "كيف ستُدار حكومة آيزنكوت؟ تفاصيل توزيع الوزارات واللجان البرلمانية",
-  "headline_en": "How will the Eisenkot government be run? Details of the allocation of ministries and parliamentary committees",
-  "why_en": "The headline focuses on internal governance mechanics, namely the distribution of ministries and parliamentary committees, which is the kind of procedural detail aimed at readers closely following Israeli domestic politics.",
-  "why_ar": "يركّز العنوان على آليات إدارة الحكم الداخلية، أي توزيع الوزارات واللجان البرلمانية، وهي تفاصيل إجرائية موجّهة لقرّاء يتابعون السياسة الإسرائيلية الداخلية عن كثب."
+  "headline": "هكذا ستبدو الحكومة الإسرائيلية الـ38: القائمة الكاملة للوزراء",
+  "headline_en": "This is what Israel's 38th government will look like: the full list of ministers",
+  "why_en": "The headline refers to \"the 38th Israeli government\" by its official sequence number and promises \"the full list of ministers\", an insider, procedural framing typical of domestic Israeli coverage.",
+  "why_ar": "يشير العنوان إلى \"الحكومة الإسرائيلية الـ38\" برقمها الرسمي ويعد بـ\"القائمة الكاملة للوزراء\"، وهي صياغة إجرائية من الداخل معتادة في التغطية الإسرائيلية المحلية."
  },
  "visuals": {
-  "summary_en": "All three photos show Israeli politicians in non-violent settings. The two UAE-backed outlets show Eisenkot alone at a podium and in an informal meeting with coalition partners. The Israeli outlet shows him being formally handed the mandate by President Herzog.",
-  "summary_ar": "تعرض الصور الثلاث سياسيين إسرائيليين في أجواء خالية من العنف. فقد أظهرت المنصتان المدعومتان إماراتياً آيزنكوت منفرداً على المنصة، ثم في لقاء ودي مع شركائه في الائتلاف. أما المنصة الإسرائيلية فأظهرته يتسلّم التكليف رسمياً من الرئيس هرتسوغ.",
+  "summary_en": "All camps illustrated the story with non-violent political imagery: the UAE outlets and BBC mostly led with Eisenkot celebrating with a thumbs-up or seated in the Knesset, France 24 and Alhurra showed formal Knesset group and chamber scenes, and the Israeli outlets showed a portrait of the new finance minister and Eisenkot's party team on stage.",
+  "summary_ar": "استخدمت جميع المعسكرات صوراً سياسية خالية من العنف: ركّزت المنافذ الإماراتية وبي بي سي غالباً على آيزنكوت محتفلاً برفع إبهامه أو جالساً في الكنيست، وعرضت فرانس 24 والحرة مشاهد رسمية للكنيست، بينما عرضت المنافذ الإسرائيلية صورة لوزيرة المالية الجديدة وفريق حزب آيزنكوت على المنصة.",
   "by_camp": [
    {
     "camp": "uae",
-    "line_en": "Al-Ain News showed Eisenkot alone at an official podium, and Sky News Arabia showed him chatting relaxed with his future ministers.",
-    "line_ar": "أظهرت العين الإخبارية آيزنكوت منفرداً على منصة رسمية، وأظهرته سكاي نيوز عربية في حديث مريح مع وزرائه المرتقبين."
+    "line_en": "UAE outlets centred Eisenkot himself: smiling in the Knesset, celebrating with a thumbs-up, or speaking formally at a podium.",
+    "line_ar": "ركّزت المنافذ الإماراتية على آيزنكوت نفسه: مبتسماً في الكنيست، أو محتفلاً برفع إبهامه، أو متحدثاً رسمياً من منصة."
+   },
+   {
+    "camp": "european",
+    "line_en": "France 24 used a formal Knesset group photo of senior politicians, while BBC used Eisenkot's thumbs-up celebration.",
+    "line_ar": "استخدمت فرانس 24 صورة جماعية رسمية لساسة بارزين في الكنيست، بينما استخدمت بي بي سي صورة آيزنكوت محتفلاً برفع إبهامه."
+   },
+   {
+    "camp": "united-states",
+    "line_en": "Alhurra showed a wide view of the Knesset plenum in session, putting the institution rather than any person in front.",
+    "line_ar": "عرضت الحرة لقطة واسعة لجلسة الكنيست، فأبرزت المؤسسة لا شخصاً بعينه."
    },
    {
     "camp": "israel",
-    "line_en": "i24NEWS Arabic showed the formal ceremony in which President Herzog hands Eisenkot the mandate to form a government.",
-    "line_ar": "أظهرت i24NEWS عربية المراسم الرسمية التي يسلّم فيها الرئيس هرتسوغ آيزنكوت كتاب التكليف بتشكيل الحكومة."
+    "line_en": "Makan 33 showed a portrait of the first woman finance minister, while i24NEWS showed Eisenkot's team applauding on stage.",
+    "line_ar": "عرضت مكان 33 صورة شخصية لأول وزيرة مالية، بينما عرضت i24NEWS فريق آيزنكوت يصفق على المنصة."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "al-ain-news",
+    "outlet_id": "sky-news-arabia",
     "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/10/216-010517-eisenkot-the-knesset-netanyahu_700x400.jpg",
-    "article_url": "https://al-ain.com/article/eisenkot-the-knesset-netanyahu",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/11/1910462/1200/630/1-1910462.JPG",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1910467-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%AC%D9%88%D9%87-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%82%D8%AF%D9%8A%D9%85%D8%A9",
     "depicts": [
      "officials"
     ],
-    "description_en": "Eisenkot stands at a podium between Israeli flags at the President's Residence.",
-    "description_ar": "آيزنكوت يقف خلف منصة بين أعلام إسرائيلية في مقر الرئاسة.",
-    "emphasis_en": "Puts Eisenkot alone at the centre as the leader in an official setting.",
-    "emphasis_ar": "يضع آيزنكوت وحده في الواجهة بوصفه قائداً في إطار رسمي.",
+    "description_en": "Eisenkot, smiling, sits in the Knesset among other politicians including Lieberman and Lapid.",
+    "description_ar": "آيزنكوت مبتسماً جالساً في الكنيست بين سياسيين آخرين بينهم ليبرمان ولابيد.",
+    "emphasis_en": "Puts the familiar faces of the new government in a relaxed, upbeat light.",
+    "emphasis_ar": "يقدّم الوجوه المعروفة في الحكومة الجديدة في أجواء مريحة ومتفائلة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -351,15 +679,15 @@
     "article_index": 1,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/10/1910185/1200/630/1-1910185.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1910184-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D9%85%D9%8A-%D9%88%D8%B2%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/07/1909463/1200/630/1-1909463.JPG",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1910369-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9",
     "depicts": [
      "officials"
     ],
-    "description_en": "Eisenkot sits smiling in a living room with Lapid, Lieberman and other politicians.",
-    "description_ar": "آيزنكوت يجلس مبتسماً في غرفة معيشة مع لابيد وليبرمان وسياسيين آخرين.",
-    "emphasis_en": "Highlights the coalition partners and a friendly, informal atmosphere among them.",
-    "emphasis_ar": "يبرز شركاء الائتلاف والأجواء الودية غير الرسمية بينهم.",
+    "description_en": "Eisenkot gives a thumbs-up at a podium with supporters behind him.",
+    "description_ar": "آيزنكوت يرفع إبهامه على منصة وخلفه مؤيدون.",
+    "emphasis_en": "Puts Eisenkot's personal triumph at the centre.",
+    "emphasis_ar": "يضع انتصار آيزنكوت الشخصي في الواجهة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -368,17 +696,132 @@
    },
    {
     "article_index": 2,
-    "outlet_id": "i24news-arabic",
-    "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/ca/3d/2c/76/ad/1a/ca/16/1d/a9/a9/b2/f9/af/ec/94/ca3d2c76ad1aca161da9a9b2f9afec94.jpg",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9/artc-1aca6b48",
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/df5de680-f4be-11f1-87a9-f7e012e49acf/w:1024/p:16x9/AP26314586413445.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D9%84%D8%A7%D8%A8%D9%8A%D8%AF-%D8%A8%D9%86-%D8%AD%D9%88%D8%B1%D9%8A%D9%86-%D9%85%D9%86-%D9%87%D9%85-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%BA%D8%A7%D8%AF%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
     "depicts": [
      "officials"
     ],
-    "description_en": "President Herzog and Eisenkot hold up the signed letter of mandate together.",
-    "description_ar": "الرئيس هرتسوغ وآيزنكوت يحملان معاً كتاب التكليف الموقّع.",
-    "emphasis_en": "Stresses the formal, constitutional legitimacy of the government-forming process.",
-    "emphasis_ar": "يؤكد الشرعية الرسمية والدستورية لعملية تشكيل الحكومة.",
+    "description_en": "Formal group photo of senior Israeli politicians in the Knesset hall with flags and the state emblem.",
+    "description_ar": "صورة جماعية رسمية لساسة إسرائيليين بارزين في قاعة الكنيست مع الأعلام وشعار الدولة.",
+    "emphasis_en": "Presents the government as an official, ceremonial collective.",
+    "emphasis_ar": "يقدّم الحكومة ككيان جماعي رسمي واحتفالي.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "alhurra",
+    "camp": "united-states",
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-10T183726Z_597929923_RC235PA8J1FQ_RTRMADP_3_ISRAEL-POLITICS-1.jpg?fit=1200%2C801&ssl=1",
+    "article_url": "https://alhurra.com/60855",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Wide view of the Knesset plenum in session, with a screen about forming the government.",
+    "description_ar": "لقطة واسعة لجلسة الكنيست العامة مع شاشة تشير إلى تشكيل الحكومة.",
+    "emphasis_en": "Puts the parliamentary procedure and institution in front of the reader.",
+    "emphasis_ar": "يضع الإجراء البرلماني والمؤسسة أمام القارئ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/0wpdhbys/%d9%84%d9%8a%d8%b1%d8%a7%d9%86.jfif?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1128692/",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Studio portrait of a smiling woman in a cream blazer, apparently the new finance minister.",
+    "description_ar": "صورة استوديو لامرأة مبتسمة ترتدي سترة فاتحة، يبدو أنها وزيرة المالية الجديدة.",
+    "emphasis_en": "Highlights the first woman to hold the finance ministry.",
+    "emphasis_ar": "يبرز أول امرأة تتولى وزارة المالية.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/83ba/live/8f2df8b0-f4a2-11f1-8195-9b194497d3ab.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/crd61e26x1g6o?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Eisenkot gives a thumbs-up at a podium with supporters behind him.",
+    "description_ar": "آيزنكوت يرفع إبهامه على منصة وخلفه مؤيدون.",
+    "emphasis_en": "Puts Eisenkot's personal victory at the centre.",
+    "emphasis_ar": "يضع فوز آيزنكوت الشخصي في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/2d/7a/ce/e1/dc/51/48/ed/56/29/17/7d/57/6f/aa/60/2d7acee1dc5148ed5629177d576faa60.jpg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/israeli-election-2026/artc-aa0d4b2a",
+    "depicts": [
+     "officials",
+     "crowds_protest"
+    ],
+    "description_en": "Eisenkot and his party's team stand on stage applauding.",
+    "description_ar": "آيزنكوت وفريق حزبه يقفون على المنصة يصفقون.",
+    "emphasis_en": "Shows the new team as a united, celebratory group including several women.",
+    "emphasis_ar": "يُظهر الفريق الجديد مجموعةً موحدة محتفلة تضم عدة نساء.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 8,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/d8277d0c-9ab6-4331-afef-30b455ddc4a1_v3",
+    "article_url": "https://www.eremnews.com/news/world/7mft5i4",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Eisenkot gives a thumbs-up at a podium with supporters behind him.",
+    "description_ar": "آيزنكوت يرفع إبهامه على منصة وخلفه مؤيدون.",
+    "emphasis_en": "Puts Eisenkot's personal triumph at the centre.",
+    "emphasis_ar": "يضع انتصار آيزنكوت الشخصي في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 9,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/10/216-010517-eisenkot-the-knesset-netanyahu_700x400.jpg",
+    "article_url": "https://al-ain.com/article/eisenkot-the-knesset-netanyahu",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Eisenkot speaks soberly at a podium between the Israeli flag and a presidential flag.",
+    "description_ar": "آيزنكوت يتحدث بجدية من منصة بين العلم الإسرائيلي وعلم رئاسي.",
+    "emphasis_en": "Presents Eisenkot in a formal, statesmanlike setting.",
+    "emphasis_ar": "يقدّم آيزنكوت في إطار رسمي يليق برجل دولة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

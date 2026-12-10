@@ -1,0 +1,613 @@
+{
+ "id": "c39edcaf7ecd",
+ "headline_ar": "إيران تغلق المدارس والجامعات لتوفير الطاقة",
+ "headline_en": "Iran closes schools and universities to save energy",
+ "summary_ar": "أغلقت السلطات الإيرانية المدارس والجامعات في عدد من المحافظات لتوفير الطاقة، في ظل نقص الإمدادات مع دخول الشتاء، بعد إعلانها عطلة رسمية عامة يوم الأربعاء. وتختلف التغطيات في عدد المحافظات المشمولة وفي تحديد أسباب الأزمة بين الحرب والحصار وسوء الإدارة.",
+ "summary_en": "Iranian authorities closed schools and universities in several provinces to save energy amid winter supply shortages, after declaring a nationwide public holiday on Wednesday. Coverage differs on how many provinces are affected and on the causes: war, blockade, or mismanagement.",
+ "first_seen": "2026-12-10T02:24:23Z",
+ "last_updated": "2026-12-10T22:39:41Z",
+ "article_count": 7,
+ "outlet_count": 4,
+ "coverage": {
+  "saudi-arabia": 1,
+  "uae": 2,
+  "qatar": 2,
+  "united-states": 2
+ },
+ "missing_camps": [
+  "iran-allies",
+  "israel",
+  "european",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 29,
+ "emotion_by_camp": {
+  "saudi-arabia": 40,
+  "uae": 32,
+  "qatar": 5,
+  "united-states": 42
+ },
+ "tags": [
+  "Iran",
+  "Energy",
+  "Sanctions",
+  "Education"
+ ],
+ "tags_ar": [
+  "إيران",
+  "الطاقة",
+  "العقوبات",
+  "التعليم"
+ ],
+ "image": {
+  "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/image-2026-12-09T175021.783.jpg?fit=941%2C627&ssl=1",
+  "outlet_id": "alhurra",
+  "article_url": "https://alhurra.com/60571"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5351448",
+   "title": "الحصار يشل مؤسسات إيران",
+   "title_en": "The blockade paralyses Iran's institutions",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1909131.jpeg.webp?VersionId=PHMo9OnAgFonyF_rYNGtHVGG.LfQPuX9",
+   "published_at": "2026-12-10T22:39:41Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الحصار يشل مؤسسات إيران",
+     "text_en": "The blockade paralyses Iran's institutions",
+     "why_ar": "يصور الإغلاق كشلل شامل بفعل الحصار",
+     "why_en": "Frames the closure as total paralysis caused by the blockade"
+    },
+    {
+     "text": "حالة من الشلل",
+     "text_en": "a state of paralysis",
+     "why_ar": "وصف درامي لإجراء ترشيدي",
+     "why_en": "Dramatic label for a conservation measure"
+    }
+   ],
+   "framing_ar": "يقدم الإغلاق دليلاً على شلل مؤسسات إيران بسبب الحصار والحرب، ضمن نشرة سياسية أوسع.",
+   "framing_en": "Presents the closure as evidence of Iran's institutions paralysed by blockade and war, within a wider political roundup."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1910443-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%AA%D8%BA%D9%84%D9%82-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D9%86%D8%B5%D9%81-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+   "title": "أزمة الطاقة تغلق مدارس وجامعات نصف محافظات إيران",
+   "title_en": "Energy crisis shuts schools and universities in half of Iran's provinces",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/10/1910442/1200/630/1-1910442.jpg",
+   "published_at": "2026-12-10T17:29:28Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يعرض الإغلاق كإجراء لمواجهة نقص مزمن في الغاز تفاقم بالضربات الأميركية والإسرائيلية والعقوبات.",
+   "framing_en": "Presents the closure as a response to a chronic gas shortage worsened by US-Israeli strikes and sanctions."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1910264-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%B5%D9%88%D9%85%D8%A7-%D9%8A%D8%B1%D8%AC%D8%AD-%D8%A7%D9%84%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1",
+   "title": "إيران تحت ضغط الطاقة والعقوبات.. صوما يرجح الانهيار",
+   "title_en": "Iran under energy and sanctions pressure.. Souma predicts collapse",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/09/1910060/1200/630/1-1910060.jpeg",
+   "published_at": "2026-12-10T07:20:51Z",
+   "via": "rss",
+   "emotion": 50,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "نهاية الطريق",
+     "text_en": "the end of the road",
+     "why_ar": "عبارة منسوبة لترامب توحي بحتمية الانهيار",
+     "why_en": "Trump-attributed phrase implying inevitable collapse"
+    },
+    {
+     "text": "غير قابل للاختراق",
+     "text_en": "impenetrable",
+     "why_ar": "يضخم فاعلية الحصار",
+     "why_en": "Amplifies the blockade's effectiveness"
+    },
+    {
+     "text": "انهيار اقتصادي شامل",
+     "text_en": "total economic collapse",
+     "why_ar": "تنبؤ قاطع من ضيف واحد",
+     "why_en": "Sweeping prediction from a single guest"
+    }
+   ],
+   "framing_ar": "يربط أزمة الطاقة بنجاح الضغط الأميركي ويقدم التفاوض مع ترامب خياراً وحيداً لطهران.",
+   "framing_en": "Links the energy crisis to successful US pressure and presents talks with Trump as Tehran's only option."
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxOTkZtZmJqUDFLS2xJN1pqRWplR1Z4b25sSE91MnlIOFZ6Xy1uQWloZXNFb0g3ZGZHY3J2VmVPUU91aXVhc0lOYklWRXlEdlpSeWpTN04tbzdkTWR3V2JJUUkyMk1Ed2xLaGVNdnJVdVl3OXlNbXptRXhTTmJSMHJ0VHhFRmg1Y2RYdlhHRFZicWVtVGszd29LOERSaDZ2bUstWEdDMS10TXYxdEQ2ZlZURHdOOWR0N1FMOHRDd0NaUFhEcGZQWWwta3dPeVpxTUhGdzlOV19GdlpZVUhVbFZPRFJFMS16Sk9zYnhHWUJTWm1hTWF6TzItZFdNSDdMZmJvS2xnbkc4R0pRS0JzZ2haVkZZbG5ZZl9Wd05FX3Z0SFFrQ3I1LWx3OEwtU1NyVVR6OFNnSVFFYm5vcWJGOFkyRk1jWHd4aDkwb2JEdWllanJNU1J6dmIyWW04Mmh0V2RGVFIxTUY3eFFKcmVNQ1czX3VHSDUxWUJJenRJbnFCcEhfOUZtaGlZN3JRUWV1NDQ2TTdNbnVNbTVlWXo5Y3R3VmdHeUdLbWFxTkZNeE55WlFWTG5hSWh5M2FST1dmckxQRGtHNkIxc0Y4Q28?oc=5",
+   "title": "إيران تغلق المدارس والجامعات في محافظتين لتوفير الطاقة",
+   "title_en": "Iran closes schools and universities in two provinces to save energy",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/economy/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%BA%D9%84%D9%82-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%AA%D9%8A%D9%86-%D9%84%D8%AA%D9%88%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9",
+   "published_at": "2026-12-10T13:10:40Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان إخباري مباشر دون تفسير للأسباب.",
+   "framing_en": "Straight news headline with no causal framing.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPV2hJX2h4UmZfaGViOEktQ2RKM1lJREtvY3Y3czJvUGh3NVF0WDJnd2lOLVVFTlU0S2Y0b1RySnFrQkppbVRZZnpubE1OUXlUWjZMcUNhLXA3NnBpMzByTERfYWZmY3U2aGNSZzNxRlh1SGNHcUlSODBYUmNOVGlzYkpMZklJZ2NnTjVxTTRKT1VMbk45aHB1cmxJMFBHaDdORUMzSC1JMVE4SU5jdWhvY2hhcEt1S2M0SU9IN3AzNDJ6cm82NEtQcHZ3RThTRUpHLVdMM1VzeVlPUWsxZkxnV25pOVZ4VVhJbklpTC1POGkwa2JMa1ppTlV4MzI0VXFRLXVJLVlPMC1aN3AyOEsxVnNOa3l5SnN2TUVSQkZMaG9oX3VjUnZacGpIZ0d5RmVHMUg2V1lsSjhGYml6S0ZqMGp6bUZJd2o5OVE3UXlhdmdORC1kbmNlYXEtTU1qb2NtZXlkZmpoWkMyM2dhYWc3SnU5VFhQblVkX293Zk1pakdjOUJ5NFZnY3BQOHRWTE1HSjF6MzdfaUlKR3JXdXV0RE5naTVYTmNmY0hWZzNqbl9oeXl3ZkF1Y01tMjNibUZCTXl2WTJIbVR6Vm8xcGhNdGpmclo4SkhDQWd3QldsdWFMTjlpYzBFVm1uWEx6LXRBM21fNFZ2aFdVc0JRTUHSAYMEQVVfeXFMT2dRLWpvMnV5dnBPZ01RSkx3M1RuMjRvRTl1dGVCSmJYVVJVWmpEV2djS282SFMtd1d1OTRweExOMlB4dUY2S3Z1UHRSUVZ1QmJ3em45eTQtS0plQndRdXVMaGZPNHM1aDdYNEhiejZfN2pvaUFTUVlxT041YWo5eXpYUU9qd3Nza0paOGRfNDBUeVlxU3NIMl9VaUVnVnJhaFlWZWFjRC1KRnpVR2F1WDFKcGZPR1lhYUdud0NYNUtNMVUzV3dTdGhvSUJfNS1IbTRaR25XRnlyME1BakZWLWJyQ2RWaFdrLXRtODR3M2NlRk9qaXJEZW5YRmVPWE1GNmpHRDZTOUtFWjBPVFAyTW1QdHpnWmZOcU9yUy13UHlWbDF0Ym5vTDlja2dHblU0cVcyaU9DZzhLTk1IRGRNRjJvSFlHRHdpd3AxYzh6c0FFaGkxR000NldwVGNMRk1aZ1A3QUkxQkx6NGxGVkY5bzYtY25KNWFFeTYwb3lIMGlCSWVUaFFSOG9lTW9SbGg5eEtzRnR5VG10elp4NXJyVGlhb0lmNUJTZ3ZySmltb2lzcVQ4MnRBZEpNeWVaVlptT0kxZkhsdk81bkg2R1cydWV4bkNmSDhPbHByR3M5dzZnd0pndXh1YXp0OGttZXNlVGc3MENZTVZCQXNDWllIS3diSk0?oc=5",
+   "title": "إيران تغلق المدارس والجامعات في عدد من المحافظات لتوفير الطاقة",
+   "title_en": "Iran closes schools and universities in several provinces to save energy",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/economy/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%BA%D9%84%D9%82-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D9%84%D8%AA%D9%88%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9",
+   "published_at": "2026-12-10T13:10:40Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان إخباري محدّث يذكر اتساع الإغلاق دون تفسير.",
+   "framing_en": "Updated straight headline noting the wider closure without interpretation.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "alhurra",
+   "url": "https://alhurra.com/60610",
+   "title": "طوارئ في إيران.. إغلاق حكومي والشركات تتوقف",
+   "title_en": "Emergency in Iran.. government shutdown and businesses halt",
+   "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-11-14T162049Z_777198907_RC2KNOA69BKT_RTRMADP_3_IRAN-CRISIS-GAS-SHORTAGE.jpg?fit=1200%2C800&ssl=1",
+   "published_at": "2026-12-10T06:22:05Z",
+   "via": "rss",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "أشبه بسيرك",
+     "text_en": "like a circus",
+     "why_ar": "اقتباس ساخر يصور الدولة كفوضى",
+     "why_en": "Mocking quote depicting the state as chaotic"
+    },
+    {
+     "text": "حلفائها وفصائلها المسلحة",
+     "text_en": "its allies and armed factions",
+     "why_ar": "يربط الأزمة بإنفاق إيران على وكلائها",
+     "why_en": "Ties the crisis to Iran's spending on proxies"
+    },
+    {
+     "text": "خلل عميق في كيفية إدارة الثروة",
+     "text_en": "deep flaw in managing wealth",
+     "why_ar": "يحمّل الحكومة المسؤولية لا الحرب",
+     "why_en": "Blames government rather than the war"
+    }
+   ],
+   "framing_ar": "يصور الأزمة كنتيجة سوء إدارة وأولويات إنفاق خاطئة للجمهورية الإسلامية، مع استياء شعبي.",
+   "framing_en": "Frames the crisis as the result of the Islamic Republic's mismanagement and spending priorities, amid public discontent."
+  },
+  {
+   "outlet_id": "alhurra",
+   "url": "https://alhurra.com/60571",
+   "title": "إيران تغلق أبوابها ليوم واحد",
+   "title_en": "Iran shuts its doors for one day",
+   "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/image-2026-12-09T175021.783.jpg?fit=941%2C627&ssl=1",
+   "published_at": "2026-12-10T02:24:23Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "المعاناة",
+     "text_en": "suffering",
+     "why_ar": "يبرز تصنيف غالوب للبؤس الشعبي",
+     "why_en": "Highlights Gallup's label of public misery"
+    }
+   ],
+   "framing_ar": "يعرض الإغلاق ليوم واحد بسبب الإنفلونزا ونقص الوقود ضمن صورة أوسع لتدهور أوضاع الإيرانيين.",
+   "framing_en": "Covers the one-day shutdown over flu and fuel shortage within a wider picture of Iranians' worsening conditions."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "أغلقت إيران المدارس والجامعات لتوفير الطاقة.",
+   "text_en": "Iran closed schools and universities to save energy.",
+   "highlights_ar": [
+    "إيران المدارس والجامعات",
+    "الطاقة"
+   ],
+   "highlights_en": [
+    "Iran",
+    "schools and universities",
+    "energy"
+   ]
+  },
+  {
+   "text_ar": "بدأ الإغلاق في محافظتي أذربيجان الغربية وكرمانشاه.",
+   "text_en": "The closure began in West Azerbaijan and Kermanshah provinces.",
+   "highlights_ar": [
+    "أذربيجان الغربية",
+    "كرمانشاه"
+   ],
+   "highlights_en": [
+    "West Azerbaijan",
+    "Kermanshah"
+   ]
+  },
+  {
+   "text_ar": "تعاني إيران نقصاً في إمدادات الطاقة تفاقم بسبب الحرب والعقوبات.",
+   "text_en": "Iran faces an energy supply shortage worsened by war and sanctions.",
+   "highlights_ar": [
+    "نقصاً في إمدادات الطاقة",
+    "الحرب والعقوبات"
+   ],
+   "highlights_en": [
+    "energy supply shortage",
+    "war and sanctions"
+   ]
+  },
+  {
+   "text_ar": "تشهد طهران انقطاعات للكهرباء تمتد ساعتين في بعض الأيام.",
+   "text_en": "Tehran sees power cuts lasting two hours on some days.",
+   "highlights_ar": [
+    "طهران",
+    "ساعتين"
+   ],
+   "highlights_en": [
+    "Tehran",
+    "two hours"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الإغلاق يشمل 16 من أصل 31 محافظة.",
+   "claim_en": "The closure covers 16 of 31 provinces.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "qatar",
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-araby-tv-al-araby-al-jadeed",
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "الإغلاق سببه الحصار والحرب اللذان شلّا مؤسسات إيران.",
+   "claim_en": "The closure is caused by the blockade and war that paralysed Iran's institutions.",
+   "asserted_by": [
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "alhurra"
+   ]
+  },
+  {
+   "claim_ar": "الأزمة ليست جديدة وتعود إلى سوء إدارة الثروة وإنفاق الموارد على الحلفاء والفصائل المسلحة.",
+   "claim_en": "The crisis is not new and stems from mismanaged wealth and spending on allies and armed factions.",
+   "asserted_by": [
+    "united-states"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "alhurra"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "العطلة الرسمية جاءت أيضاً للحد من انتشار الإنفلونزا.",
+   "claim_en": "The public holiday was also meant to curb the spread of flu.",
+   "asserted_by": [
+    "uae",
+    "united-states"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "alhurra",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "إيران تقترب من انهيار اقتصادي شامل.",
+   "claim_en": "Iran is nearing total economic collapse.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الضغط الاقتصادي على إيران",
+   "concept_en": "Economic pressure on Iran",
+   "terms": [
+    {
+     "term": "الحصار",
+     "term_en": "the blockade/siege",
+     "camps": [
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "العقوبات",
+     "term_en": "sanctions",
+     "camps": [
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "عملية المنبوذ الاقتصادي",
+     "term_en": "Operation Economic Pariah",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الأزمة",
+   "concept_en": "Describing the crisis",
+   "terms": [
+    {
+     "term": "الشلل",
+     "term_en": "paralysis",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "أزمة الطاقة",
+     "term_en": "energy crisis",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "طوارئ",
+     "term_en": "emergency",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "حلفاء إيران الإقليميون",
+   "concept_en": "Iran's regional allies",
+   "terms": [
+    {
+     "term": "حلفائها",
+     "term_en": "its allies",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "حلفائها وفصائلها المسلحة",
+     "term_en": "its allies and armed factions",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "الحصار والحرب",
+   "villain_en": "The blockade and the war",
+   "victim_ar": "مؤسسات إيران",
+   "victim_en": "Iran's institutions",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "القيادة الإيرانية الرافضة للتفاوض (بحسب الضيف)",
+   "villain_en": "Iran's leadership resisting talks (per guest)",
+   "victim_ar": "الطلاب والأهالي الإيرانيون",
+   "victim_en": "Iranian students and families",
+   "hero_ar": "حملة ضغط ترامب (بحسب الضيف)",
+   "hero_en": "Trump's pressure campaign (per guest)"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "سوء إدارة الجمهورية الإسلامية وتمويلها للحلفاء",
+   "villain_en": "Islamic Republic's mismanagement and funding of allies",
+   "victim_ar": "المواطنون الإيرانيون",
+   "victim_en": "Iranian citizens",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 0,
+  "outlet_id": "asharq-al-awsat",
+  "camp": "saudi-arabia",
+  "headline": "الحصار يشل مؤسسات إيران",
+  "headline_en": "The blockade paralyses Iran's institutions",
+  "why_en": "The headline names \"the blockade\" as the cause and says it \"paralyzes\" Iran's institutions. It frames the closures as a result of external pressure that is crippling the state, rather than as an energy-saving measure.",
+  "why_ar": "يذكر العنوان \"الحصار\" سبباً، ويصف أثره بأنه \"يشل\" مؤسسات إيران، فيقدّم الإغلاق نتيجةً لضغط خارجي يعطّل الدولة، لا إجراءً لتوفير الطاقة."
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat shows ordinary people on a Tehran street, and Alhurra shows the shortage's effects through workers warming at a fire and shuttered shops. Sky News Arabia uses a generic Iranian flag and a US Treasury official speaking, putting the state and US sanctions policy in front of the reader rather than daily life.",
+  "summary_ar": "تعرض الشرق الأوسط أشخاصاً عاديين في شارع بطهران، وتُظهر الحرة آثار الأزمة عبر عمال يتدفؤون حول نار ومحلات مغلقة. أما سكاي نيوز عربية فتستخدم صورة عامة للعلم الإيراني ومسؤولاً في وزارة الخزانة الأمريكية يتحدث، فتضع الدولة وسياسة العقوبات الأمريكية أمام القارئ بدلاً من الحياة اليومية.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed women going about daily life on a city street, with no visible sign of shortage.",
+    "line_ar": "عرضت الشرق الأوسط نساءً يمارسن حياتهن اليومية في شارع، دون أي مظهر واضح للأزمة."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed a file photo of the Iranian flag and a US Treasury official at a podium, focusing on the state and sanctions.",
+    "line_ar": "عرضت سكاي نيوز عربية صورة أرشيفية للعلم الإيراني ومسؤولاً في الخزانة الأمريكية على منصة، مركّزةً على الدولة والعقوبات."
+   },
+   {
+    "camp": "united-states",
+    "line_en": "Alhurra showed workers warming themselves at a small fire and closed shopfronts, putting the shortage's everyday effects at the centre.",
+    "line_ar": "عرضت الحرة عمالاً يتدفؤون حول نار صغيرة وواجهات محلات مغلقة، واضعةً آثار الأزمة اليومية في الصدارة."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1909131.jpeg.webp?VersionId=PHMo9OnAgFonyF_rYNGtHVGG.LfQPuX9",
+    "article_url": "https://aawsat.com/node/5351448",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "Women in winter clothes stand and walk on a busy city street.",
+    "description_ar": "نساء بملابس شتوية يقفن ويسرن في شارع مزدحم بالمدينة.",
+    "emphasis_en": "Puts ordinary Iranians in public life in front of the reader, without showing closures or shortages.",
+    "emphasis_ar": "تضع الإيرانيين العاديين في الحياة العامة أمام القارئ، دون إظهار الإغلاق أو النقص.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/10/1910442/1200/630/1-1910442.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1910443-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%AA%D8%BA%D9%84%D9%82-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D9%86%D8%B5%D9%81-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "An Iranian flag flies against clouds, in a Getty file photo.",
+    "description_ar": "علم إيراني يرفرف أمام الغيوم، في صورة أرشيفية من غيتي.",
+    "emphasis_en": "Puts the Iranian state as a symbol in front of the reader rather than the closures themselves.",
+    "emphasis_ar": "تقدّم الدولة الإيرانية رمزاً بدلاً من إظهار الإغلاقات نفسها.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/09/1910060/1200/630/1-1910060.jpeg",
+    "article_url": "https://www.skynewsarabia.com/world/1910264-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%B5%D9%88%D9%85%D8%A7-%D9%8A%D8%B1%D8%AC%D8%AD-%D8%A7%D9%84%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A US Treasury official speaks at a podium in front of American flags.",
+    "description_ar": "مسؤول في وزارة الخزانة الأمريكية يتحدث على منصة أمام أعلام أمريكية.",
+    "emphasis_en": "Puts US sanctions policy and Washington's voice at the centre of the story.",
+    "emphasis_ar": "تضع سياسة العقوبات الأمريكية وصوت واشنطن في قلب القصة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "alhurra",
+    "camp": "united-states",
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-11-14T162049Z_777198907_RC2KNOA69BKT_RTRMADP_3_IRAN-CRISIS-GAS-SHORTAGE.jpg?fit=1200%2C800&ssl=1",
+    "article_url": "https://alhurra.com/60610",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "Workers in a dim workshop warm their hands over a small fire on the floor.",
+    "description_ar": "عمال في ورشة معتمة يدفئون أيديهم فوق نار صغيرة على الأرض.",
+    "emphasis_en": "Puts the human hardship of the energy shortage at the centre.",
+    "emphasis_ar": "تضع المعاناة الإنسانية الناجمة عن نقص الطاقة في الصدارة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "alhurra",
+    "camp": "united-states",
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/image-2026-12-09T175021.783.jpg?fit=941%2C627&ssl=1",
+    "article_url": "https://alhurra.com/60571",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "A man walks past large shuttered shopfronts on a quiet street.",
+    "description_ar": "رجل يمر أمام واجهات محلات كبيرة مغلقة في شارع هادئ.",
+    "emphasis_en": "Shows the shutdown as closed businesses and an empty street.",
+    "emphasis_ar": "تُظهر الإغلاق على شكل محلات مغلقة وشارع شبه خالٍ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}
