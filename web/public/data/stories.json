@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:41:07Z",
+ "generated_at": "2026-12-10T03:18:29Z",
  "window_hours": 48,
  "stories": [
   {
@@ -52,22 +52,22 @@
    }
   },
   {
-   "id": "ae7877fb7122",
-   "headline_ar": "هجوم حوثي على برج المملكة في الرياض يسفر عن 13 إصابة",
+   "id": "93db556bec97",
+   "headline_ar": "هجوم حوثي على برج المملكة في الرياض يصيب 13 شخصاً",
    "headline_en": "Houthi attack on Kingdom Tower in Riyadh injures 13",
-   "summary_ar": "أصاب مقذوف أطلقه الحوثيون برج المملكة في الرياض فجر الأربعاء، بعد أن دعوا إلى إخلائه. وأعلن الدفاع المدني السعودي إصابة 13 شخصا ووقوع أضرار مادية. يأتي الهجوم بعد أيام من استهداف برج الفيصلية، وسط تبادل شبه يومي للضربات بين السعودية والحوثيين.",
-   "summary_en": "A Houthi-launched projectile struck Riyadh's Kingdom Tower early Wednesday, after the Houthis had called for its evacuation. Saudi Civil Defence reported 13 injured and material damage. The attack came days after Al Faisaliah Tower was targeted, amid near-daily exchanges of strikes between Saudi Arabia and the Houthis.",
-   "first_seen": "2026-12-08T23:27:00Z",
-   "last_updated": "2026-12-09T10:51:39Z",
+   "summary_ar": "استهدف هجوم تبنّاه الحوثيون برج المملكة في وسط الرياض فجر الأربعاء، ما أدى إلى إصابة 13 شخصاً، هم سبعة سعوديين وستة مقيمين، وإلى أضرار مادية، بحسب الدفاع المدني السعودي. وجاء الهجوم ضمن سلسلة ضربات طالت أبراجاً ومنشآت سعودية أخرى، في ظل تبادل للضربات بين السعودية والحوثيين.",
+   "summary_en": "A Houthi-claimed attack hit the Kingdom Tower in central Riyadh early Wednesday, injuring 13 people, seven Saudis and six residents, and causing material damage, according to Saudi Civil Defense. It came amid a series of strikes on other Saudi towers and facilities, as Saudi Arabia and the Houthis continue to exchange strikes.",
+   "first_seen": "2026-12-09T04:57:28Z",
+   "last_updated": "2026-12-10T00:06:03Z",
    "article_count": 14,
-   "outlet_count": 11,
+   "outlet_count": 10,
    "coverage": {
-    "united-states": 3,
+    "saudi-arabia": 1,
     "european": 3,
-    "iran-allies": 3,
-    "israel": 2,
-    "uae": 2,
-    "saudi-arabia": 1
+    "israel": 3,
+    "uae": 1,
+    "iran-allies": 2,
+    "united-states": 4
    },
    "missing_camps": [
     "qatar",
@@ -81,122 +81,128 @@
     "note_en": "Widely covered, but not by Qatari-backed outlets.",
     "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
    },
-   "emotion_avg": 23,
+   "emotion_avg": 28,
    "emotion_by_camp": {
-    "united-states": 25,
-    "european": 20,
-    "iran-allies": 37,
-    "israel": 15,
-    "uae": 18,
-    "saudi-arabia": 15
+    "saudi-arabia": 55,
+    "european": 18,
+    "israel": 13,
+    "uae": 45,
+    "iran-allies": 52,
+    "united-states": 22
    },
    "tags": [
+    "Yemen",
     "Saudi Arabia",
     "Houthis",
-    "Yemen",
     "Riyadh"
    ],
    "tags_ar": [
+    "اليمن",
     "السعودية",
     "الحوثيون",
-    "اليمن",
     "الرياض"
    ],
    "image": {
-    "url": "https://s.france24.com/media/display/889a1214-e3ee-11f1-801f-6d75ed565170/w:1024/p:16x9/000-A6BN49E.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261209-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2018-01-30T111938Z_132328545_RC15002861E0_RTRMADP_3_SAUDI-ARRESTS-CORRUPTION.jpg?fit=1200%2C833&ssl=1",
+    "outlet_id": "alhurra",
+    "article_url": "https://alhurra.com/60351"
    }
   },
   {
-   "id": "83f8687623ce",
-   "headline_ar": "انتخاب أولريش زيغموند من حزب البديل رئيسا لحكومة ساكسونيا-أنهالت",
-   "headline_en": "AfD's Ulrich Siegmund elected premier of Saxony-Anhalt",
-   "summary_ar": "انتخب برلمان ولاية ساكسونيا-أنهالت الألمانية أولريش زيغموند، مرشح حزب البديل من أجل ألمانيا، رئيسا لحكومة الولاية بـ44 صوتا، في سابقة هي الأولى لليمين المتطرف منذ 1945. ولأن الحزب يملك 39 مقعدا فقط، فقد صوت له نواب من كتل أخرى في اقتراع سري. وأثار الانتخاب قلقا واسعا وانتقادات، فيما وصفه المستشار ميرتس بنقطة تحول.",
-   "summary_en": "The Saxony-Anhalt state parliament elected AfD candidate Ulrich Siegmund as state premier with 44 votes, the first far-right head of a German state government since 1945. With only 39 AfD seats, MPs from other groups must have backed him in the secret ballot. The vote drew wide concern and criticism, and Chancellor Merz called it a turning point.",
-   "first_seen": "2026-12-08T10:10:33Z",
-   "last_updated": "2026-12-09T11:03:26Z",
-   "article_count": 12,
-   "outlet_count": 10,
+   "id": "868f9ef1da0c",
+   "headline_ar": "يهدوت هتوراه توقع اتفاقاً ائتلافياً مع آيزنكوت عشية تصويت الكنيست على الثقة",
+   "headline_en": "United Torah Judaism signs coalition deal with Eisenkot on the eve of Knesset confidence vote",
+   "summary_ar": "وقّع حزب يشار بزعامة غادي آيزنكوت يوم الأربعاء اتفاقاً ائتلافياً مع حزب يهدوت هتوراه الحريدي، في خطوة تعزز فرصه في خلافة بنيامين نتنياهو. ومن المقرر أن يصوت الكنيست الخميس على منح الثقة للحكومة. ويتضمن الاتفاق تسوية بشأن تجنيد طلاب المعاهد الدينية والحفاظ على الوضع القائم في قضايا الدين والدولة.",
+   "summary_en": "Gadi Eisenkot's Yashar party signed a coalition deal on Wednesday with the Haredi party United Torah Judaism, boosting his chances of succeeding Benjamin Netanyahu. The Knesset is due to hold a confidence vote on the government on Thursday. The deal includes an arrangement on drafting yeshiva students and keeps the status quo on religion-and-state issues.",
+   "first_seen": "2026-12-09T12:46:45Z",
+   "last_updated": "2026-12-10T03:01:00Z",
+   "article_count": 9,
+   "outlet_count": 9,
    "coverage": {
-    "european": 4,
-    "uae": 3,
-    "qatar": 1,
-    "iran-allies": 2,
-    "israel": 1,
-    "united-states": 1
+    "european": 2,
+    "united-states": 2,
+    "iran-allies": 1,
+    "israel": 2,
+    "uae": 2
    },
    "missing_camps": [
     "saudi-arabia",
+    "qatar",
     "independent"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
-     "saudi-arabia"
+     "saudi-arabia",
+     "qatar"
     ],
-    "note_en": "Widely covered, but not by Saudi-backed outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية."
+    "note_en": "Widely covered, but not by Saudi-backed outlets and Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
    },
-   "emotion_avg": 30,
+   "emotion_avg": 24,
    "emotion_by_camp": {
-    "european": 31,
-    "uae": 27,
-    "qatar": 45,
-    "iran-allies": 30,
-    "israel": 25,
-    "united-states": 20
+    "european": 18,
+    "united-states": 20,
+    "iran-allies": 40,
+    "israel": 20,
+    "uae": 30
    },
    "tags": [
-    "Germany",
-    "Far right",
-    "AfD",
-    "European politics"
+    "Israel",
+    "Israeli politics",
+    "Coalition government",
+    "Haredi conscription"
    ],
    "tags_ar": [
-    "ألمانيا",
-    "اليمين المتطرف",
-    "حزب البديل",
-    "السياسة الأوروبية"
+    "إسرائيل",
+    "السياسة الإسرائيلية",
+    "الحكومة الائتلافية",
+    "تجنيد الحريديم"
    ],
    "image": {
-    "url": "https://static.dw.com/image/80170843_6.jpg",
-    "outlet_id": "dw-arabic",
-    "article_url": "https://www.dw.com/ar/خبراء-يحذرون-من-حظر-البديل-بعد-ترؤسه-حكومة-ولاية-ساكسونياـ-أنهالت/live-80164731?maca=ara-rss-ar-all-1125-xml-mrss"
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/09/1910140/1200/630/1-1910140.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1910141-%D8%AD%D8%B2%D8%A8-%D8%AD%D8%B1%D9%8A%D8%AF%D9%8A-%D9%8A%D8%AF%D8%B9%D9%85-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%B9%D8%B4%D9%8A%D8%A9-%D8%AA%D8%B5%D9%88%D9%8A%D8%AA-%D8%A7%D9%84%D8%AB%D9%82%D8%A9"
    }
   },
   {
-   "id": "fb754295d044",
-   "headline_ar": "أنصار حزب الله يقطعون طرق بيروت احتجاجاً على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
-   "headline_en": "Hezbollah supporters block Beirut roads over referral of Dahr al-Baidar explosives case to Judicial Council",
-   "summary_ar": "قطع مناصرو حزب الله صباح الأربعاء طرقاً رئيسية في بيروت وضواحيها، بينها طريق المطار، احتجاجاً على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي، قبل أن ينسحبوا وتعيد القوى الأمنية فتح الطرق. وأكد الرئيس جوزيف عون أنه لا تراجع عن القرار، فيما تختلف التغطيات في وصف الاحتجاجات بين تحرك شعبي وأعمال شغب.",
-   "summary_en": "On Wednesday, Hezbollah supporters blocked major roads in Beirut and its suburbs, including the airport road, in protest at the referral of the Dahr al-Baidar explosives case to the Judicial Council. They later withdrew and security forces reopened the roads. President Joseph Aoun said there would be no retreat from the decision. Outlets differ on whether to describe the protests as a popular movement or as riots.",
-   "first_seen": "2026-12-08T18:10:17Z",
-   "last_updated": "2026-12-09T09:39:08Z",
+   "id": "2a509db36075",
+   "headline_ar": "أنصار حزب الله يقطعون طرقاً في بيروت ومناطق أخرى احتجاجاً على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
+   "headline_en": "Hezbollah supporters block roads in Beirut and beyond over referral of Dahr al-Baidar explosives case to the Judicial Council",
+   "summary_ar": "قطع مناصرو حزب الله صباح الأربعاء طرقاً رئيسية في بيروت وضواحيها والمتن والبقاع، في اليوم التاسع من احتجاجات على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي، قبل إعادة فتح الطرق بعد ساعات. وجاء ذلك غداة توقيع الرئيس جوزاف عون مرسوم الإحالة، فيما حمّل عون المحتجين مسؤولية تهديد السلم الأهلي.",
+   "summary_en": "On Wednesday, Hezbollah supporters blocked main roads in Beirut, its suburbs, Metn and the Bekaa on the ninth day of protests against referring the Dahr al-Baidar explosives case to the Judicial Council; roads reopened after a few hours. It came a day after President Joseph Aoun signed the referral decree, and Aoun held the protesters responsible for threatening civil peace.",
+   "first_seen": "2026-12-09T09:01:11Z",
+   "last_updated": "2026-12-10T00:09:52Z",
    "article_count": 14,
-   "outlet_count": 10,
+   "outlet_count": 9,
    "coverage": {
-    "iran-allies": 2,
-    "european": 3,
-    "israel": 1,
-    "uae": 5,
-    "saudi-arabia": 1,
-    "qatar": 1,
-    "united-states": 1
+    "saudi-arabia": 2,
+    "united-states": 2,
+    "european": 5,
+    "iran-allies": 3,
+    "uae": 2
    },
    "missing_camps": [
+    "qatar",
+    "israel",
     "independent"
    ],
-   "blindspot": null,
-   "emotion_avg": 31,
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar",
+     "israel"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 35,
    "emotion_by_camp": {
-    "iran-allies": 25,
-    "european": 22,
-    "israel": 20,
-    "uae": 42,
-    "saudi-arabia": 20,
-    "qatar": 30,
-    "united-states": 40
+    "saudi-arabia": 42,
+    "united-states": 42,
+    "european": 25,
+    "iran-allies": 43,
+    "uae": 30
    },
    "tags": [
     "Lebanon",
@@ -211,66 +217,9 @@
     "القضاء"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/09/1909985/1200/630/1-1909985.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909984-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%BA%D9%84%D9%82%D9%88%D9%86-%D8%B7%D8%B1%D9%82-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%88%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%82%D8%B1%D8%A7%D8%B1-%D8%B9%D9%88%D9%86"
-   }
-  },
-  {
-   "id": "720655f5c422",
-   "headline_ar": "سوريا تحيي الذكرى الثانية لسقوط الأسد والشرع يتعهد بالبناء",
-   "headline_en": "Syria marks second anniversary of Assad's fall as Sharaa pledges to rebuild",
-   "summary_ar": "أحيت سوريا في 8 ديسمبر الذكرى الثانية لسقوط نظام بشار الأسد باحتفالات في دمشق ومدن أخرى. وألقى الرئيس أحمد الشرع كلمة قال فيها إن البلاد وضعت اللبنات الأولى للدولة الجديدة، وتعهد بمواصلة البناء. وتباينت التغطيات بين التركيز على الإنجازات والانفتاح الخارجي، والتركيز على الغلاء والانتهاكات وملف المفقودين.",
-   "summary_en": "Syria marked the second anniversary of the fall of Bashar al-Assad's regime on 8 December with celebrations in Damascus and other cities. President Ahmed al-Sharaa gave a speech saying the country had laid the first building blocks of a new state and pledged to keep building. Coverage ranged from emphasis on achievements and diplomatic opening to focus on high prices, abuses and the missing.",
-   "first_seen": "2026-12-08T08:29:45Z",
-   "last_updated": "2026-12-09T06:22:41Z",
-   "article_count": 11,
-   "outlet_count": 9,
-   "coverage": {
-    "uae": 2,
-    "qatar": 2,
-    "european": 2,
-    "saudi-arabia": 2,
-    "united-states": 2,
-    "israel": 1
-   },
-   "missing_camps": [
-    "iran-allies",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "iran-allies"
-    ],
-    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها."
-   },
-   "emotion_avg": 29,
-   "emotion_by_camp": {
-    "uae": 28,
-    "qatar": 45,
-    "european": 15,
-    "saudi-arabia": 30,
-    "united-states": 18,
-    "israel": 45
-   },
-   "tags": [
-    "Syria",
-    "Assad's fall",
-    "Transitional justice",
-    "Economy"
-   ],
-   "tags_ar": [
-    "سوريا",
-    "سقوط الأسد",
-    "العدالة الانتقالية",
-    "الاقتصاد"
-   ],
-   "image": {
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/e24e/live/457f2b10-f319-11f1-99a1-253766e7ad8b.jpg",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b04b/live/2c287850-f3a1-11f1-a094-5fdc692f3e33.jpg",
     "outlet_id": "bbc-news-arabic",
-    "article_url": "https://www.bbc.com/arabic/articles/cmn90p3wreqvo?at_medium=RSS&at_campaign=rss"
+    "article_url": "https://www.bbc.com/arabic/articles/cv8e085pr3zno?at_medium=RSS&at_campaign=rss"
    }
   },
   {
@@ -321,410 +270,379 @@
    }
   },
   {
-   "id": "c96558169014",
-   "headline_ar": "عواصف الشتاء تغرق خيام النازحين في غزة",
-   "headline_en": "Winter storms flood displacement tents in Gaza",
-   "summary_ar": "أغرقت أمطار غزيرة ورياح شديدة خيام النازحين ومواقع النزوح في قطاع غزة، وسُجّلت وفيات بسبب البرد والغرق وانهيار جدار. وتتباين الأرقام المنشورة لعدد الخيام المتضررة والوفيات، كما تختلف الوسائل في تحميل المسؤولية لإسرائيل أو للطقس.",
-   "summary_en": "Heavy rain and strong winds flooded tents and displacement sites across the Gaza Strip, with deaths reported from cold, drowning and a wall collapse. Outlets give differing figures for damaged tents and deaths, and differ on whether Israel or the weather is to blame.",
-   "first_seen": "2026-12-07T14:12:46Z",
-   "last_updated": "2026-12-08T18:37:51Z",
-   "article_count": 8,
+   "id": "7152f5e353f2",
+   "headline_ar": "الكنيست يصوت الخميس على منح الثقة لحكومة آيزنكوت",
+   "headline_en": "Knesset to hold confidence vote on Eisenkot government Thursday",
+   "summary_ar": "يطرح غادي آيزنكوت، زعيم حزب «يشار»، حكومته على الكنيست يوم الخميس لنيل الثقة في تصويت قد ينهي ولاية بنيامين نتنياهو. وتفاوض آيزنكوت مع حزب «يهدوت هتوراه» الحريدي، فيما هاجم نتنياهو الحكومة المرتقبة ودعا أنصاره إلى التظاهر بسبب اعتمادها على دعم أحزاب عربية.",
+   "summary_en": "Gadi Eisenkot, leader of the Yashar party, presents his government to the Knesset on Thursday for a confidence vote that could end Benjamin Netanyahu's tenure. Eisenkot negotiated with the Haredi party United Torah Judaism, while Netanyahu attacked the incoming government and called supporters to protest its reliance on Arab parties' backing.",
+   "first_seen": "2026-12-09T07:28:40Z",
+   "last_updated": "2026-12-09T23:54:31Z",
+   "article_count": 7,
    "outlet_count": 7,
    "coverage": {
-    "united-states": 1,
-    "iran-allies": 4,
-    "european": 1,
+    "saudi-arabia": 1,
+    "israel": 2,
+    "iran-allies": 2,
     "uae": 1,
-    "independent": 1
+    "united-states": 1
    },
    "missing_camps": [
-    "saudi-arabia",
     "qatar",
-    "israel"
+    "european",
+    "independent"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
-     "saudi-arabia",
      "qatar",
-     "israel"
+     "european"
     ],
-    "note_en": "Widely covered, but not by Saudi-backed outlets, Qatari-backed outlets and Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية، وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+    "note_en": "Widely covered, but not by Qatari-backed outlets and European public broadcasters.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر وهيئات البث العامة الأوروبية."
    },
-   "emotion_avg": 36,
+   "emotion_avg": 23,
    "emotion_by_camp": {
-    "united-states": 15,
-    "iran-allies": 40,
-    "european": 20,
-    "uae": 30,
-    "independent": 65
-   },
-   "tags": [
-    "Gaza",
-    "Humanitarian",
-    "Weather",
-    "Displacement"
-   ],
-   "tags_ar": [
-    "غزة",
-    "الوضع الإنساني",
-    "الطقس",
-    "النزوح"
-   ],
-   "image": {
-    "url": "https://www.madamasr.com/wp-content/uploads/2026/12/HY7iq9-XcAE9n43.jpg",
-    "outlet_id": "mada-masr",
-    "article_url": "https://www.madamasr.com/2026/12/07/news/u/%d9%82%d8%aa%d9%84%d9%87%d9%85-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d9%88%d9%84%d9%8a%d8%b3-%d8%a7%d9%84%d8%b4%d8%aa%d8%a7%d8%a1/"
-   }
-  },
-  {
-   "id": "66d9ef2d4ede",
-   "headline_ar": "الكنيست يصوّت على حكومة آيزنكوت لتحل محل حكومة نتنياهو",
-   "headline_en": "Knesset to vote on Eisenkot government replacing Netanyahu's",
-   "summary_ar": "قرر رئيس الكنيست متان كهانا عقد جلسة الخميس للتصويت على منح الثقة لحكومة غادي آيزنكوت بدلاً من حكومة بنيامين نتنياهو. ويتفاوض آيزنكوت مع حزب يهدوت هتوراه الحريدي لضمان أغلبية، بينما دعا نتنياهو أنصاره إلى التظاهر ضد الحكومة.",
-   "summary_en": "Knesset Speaker Matan Kahana scheduled a Thursday session for a confidence vote on Gadi Eisenkot's government to replace Benjamin Netanyahu's. Eisenkot is negotiating with the ultra-Orthodox United Torah Judaism to secure a majority, while Netanyahu called on supporters to protest against the government.",
-   "first_seen": "2026-12-07T15:05:33Z",
-   "last_updated": "2026-12-09T09:51:02Z",
-   "article_count": 10,
-   "outlet_count": 6,
-   "coverage": {
-    "european": 2,
-    "united-states": 4,
-    "saudi-arabia": 1,
-    "israel": 3
-   },
-   "missing_camps": [
-    "qatar",
-    "uae",
-    "iran-allies",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 30,
-   "emotion_by_camp": {
-    "european": 25,
-    "united-states": 34,
-    "saudi-arabia": 15,
-    "israel": 33
+    "saudi-arabia": 20,
+    "israel": 18,
+    "iran-allies": 30,
+    "uae": 15,
+    "united-states": 30
    },
    "tags": [
     "Israel",
     "Knesset",
-    "Israeli Politics",
-    "Netanyahu"
+    "Netanyahu",
+    "Eisenkot"
    ],
    "tags_ar": [
     "إسرائيل",
     "الكنيست",
-    "السياسة الإسرائيلية",
-    "نتنياهو"
+    "نتنياهو",
+    "آيزنكوت"
    ],
    "image": {
-    "url": "https://s.france24.com/media/display/292b71e0-f3ae-11f1-b22a-bb901a9e300d/w:1024/p:16x9/AR-20261209-090341-090527-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261209-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%B9-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B3%D8%A7%D8%A8%D9%82-%D8%A7%D9%84%D8%B2%D9%85%D9%86-%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%A3%D8%BA%D9%84%D8%A8%D9%8A%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9"
-   }
-  },
-  {
-   "id": "ea7d18f670e2",
-   "headline_ar": "عون يوقع مرسوم إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي وسط احتجاجات أنصار حزب الله",
-   "headline_en": "Aoun signs decree referring Dahr al-Baidar explosives case to Judicial Council amid Hezbollah supporters' protests",
-   "summary_ar": "وقّع الرئيس اللبناني جوزيف عون مرسوم إحالة قضية المتفجرات المضبوطة في ضهر البيدر في أكتوبر إلى المجلس العدلي، بعد أسبوع من قرار الحكومة. ويحتج أنصار حزب الله، الذي أقر بملكية الشحنة، في الشوارع، فيما أكد عون أنه لا تراجع عن القرار.",
-   "summary_en": "Lebanese President Joseph Aoun signed a decree referring the case of explosives seized at Dahr al-Baidar in October to the Judicial Council, a week after the cabinet decision. Supporters of Hezbollah, which admitted owning the shipment, are protesting in the streets, while Aoun said there would be no backing down.",
-   "first_seen": "2026-12-08T10:01:40Z",
-   "last_updated": "2026-12-09T06:35:59Z",
-   "article_count": 9,
-   "outlet_count": 6,
-   "coverage": {
-    "uae": 4,
-    "iran-allies": 2,
-    "saudi-arabia": 1,
-    "united-states": 2
-   },
-   "missing_camps": [
-    "qatar",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 31,
-   "emotion_by_camp": {
-    "uae": 49,
-    "iran-allies": 18,
-    "saudi-arabia": 20,
-    "united-states": 15
-   },
-   "tags": [
-    "Lebanon",
-    "Hezbollah",
-    "Judiciary",
-    "Protests"
-   ],
-   "tags_ar": [
-    "لبنان",
-    "حزب الله",
-    "القضاء",
-    "احتجاجات"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/09/1909990/1200/630/1-1909990.jpg",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/09/1910152/1200/630/1-1910152.jpg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909992-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1-%D8%B4%D9%88%D8%A7%D8%B1%D8%B9-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9"
+    "article_url": "https://www.skynewsarabia.com/middle-east/1910153-%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%AA-%D9%8A%D8%B5%D9%88%D8%AA-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%A7%D9%84%D8%AB%D9%82%D8%A9-%D8%A8%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA"
    }
   },
   {
-   "id": "b180085c6c47",
-   "headline_ar": "واشنطن تتعهد بتشديد الضغط الاقتصادي على إيران",
-   "headline_en": "US vows tougher economic pressure on Iran",
-   "summary_ar": "أعلنت وزارة الخزانة الأمريكية عقوبات جديدة على شبكة شحن نقلت نفطاً إيرانياً، وتوعد الوزير سكوت بيسنت إيران بـ\"حساب\" خلال المئة يوم المقبلة من حملة الضغط الاقتصادي. وردّت بعثة إيران لدى الأمم المتحدة بوصف الحملة بأنها \"إرهاب اقتصادي\" وعقاب جماعي للشعب الإيراني.",
-   "summary_en": "The US Treasury announced new sanctions on a shipping network that moved Iranian oil, and Secretary Scott Bessent warned Iran of a \"reckoning\" over the next 100 days of the economic pressure campaign. Iran's UN mission responded by calling the campaign \"economic terrorism\" and collective punishment of the Iranian people.",
-   "first_seen": "2026-12-08T15:10:29Z",
-   "last_updated": "2026-12-09T04:40:18Z",
+   "id": "4943d864f445",
+   "headline_ar": "الكونغرس يحذف بنود تعزيز التعاون العسكري والاستخباراتي مع إسرائيل من قانون الدفاع",
+   "headline_en": "Congress drops US-Israel military and intelligence integration provisions from defense bill",
+   "summary_ar": "أصدر مجلسا النواب والشيوخ الأميركيان نسختي قانون تفويض الدفاع الوطني بقيمة 1.15 تريليون دولار دون بنود تعزيز التكامل العسكري وتبادل المعلومات الاستخباراتية مع إسرائيل. وتربط التغطية ذلك بتزايد الاعتراضات في الكونغرس على الدعم العسكري لإسرائيل، فيما تختلف المنابر في تفسير الأسباب ودلالاتها.",
+   "summary_en": "The US House and Senate released versions of the $1.15 trillion National Defense Authorization Act without provisions to deepen US-Israel military integration and intelligence sharing. Coverage links this to growing opposition in Congress to military support for Israel, while outlets differ on causes and implications.",
+   "first_seen": "2026-12-09T08:20:41Z",
+   "last_updated": "2026-12-09T23:49:19Z",
    "article_count": 6,
    "outlet_count": 6,
    "coverage": {
-    "iran-allies": 1,
-    "united-states": 2,
-    "uae": 2,
-    "saudi-arabia": 1
+    "european": 2,
+    "saudi-arabia": 1,
+    "united-states": 1,
+    "israel": 1,
+    "uae": 1
    },
    "missing_camps": [
     "qatar",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 45,
-   "emotion_by_camp": {
-    "iran-allies": 80,
-    "united-states": 18,
-    "uae": 52,
-    "saudi-arabia": 50
-   },
-   "tags": [
-    "Iran",
-    "United States",
-    "Sanctions",
-    "Oil"
-   ],
-   "tags_ar": [
-    "إيران",
-    "الولايات المتحدة",
-    "العقوبات",
-    "النفط"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/08/1909797/1200/630/1-1909797.jpeg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1909950-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%A8-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%B9%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84100-%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9"
-   }
-  },
-  {
-   "id": "b343db65a225",
-   "headline_ar": "بريطانيا تتهم رجلاً بريطانياً إيرانياً بالتجسس لصالح إيران وتستدعي السفير الإيراني",
-   "headline_en": "UK charges British-Iranian man with spying for Iran and summons Iranian ambassador",
-   "summary_ar": "وجّهت السلطات البريطانية تهمة بموجب قانون الأمن القومي لعام 2023 إلى رجل بريطاني إيراني يبلغ 45 عاماً، للاشتباه بمراقبته موظفين في وزارة الخارجية لصالح الاستخبارات الإيرانية. واستدعى وزير الخارجية إد ميليباند السفير الإيراني، فيما يمثل المتهم أمام محكمة وستمنستر.",
-   "summary_en": "UK authorities charged a 45-year-old British-Iranian man under the National Security Act 2023 on suspicion of surveilling Foreign Office staff for Iranian intelligence. Foreign Secretary Ed Miliband summoned the Iranian ambassador, and the accused is due before Westminster Magistrates' Court.",
-   "first_seen": "2026-12-09T06:18:53Z",
-   "last_updated": "2026-12-09T10:29:48Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "uae": 2,
-    "saudi-arabia": 1,
-    "united-states": 1,
-    "qatar": 1
-   },
-   "missing_camps": [
     "iran-allies",
-    "israel",
-    "european",
     "independent"
    ],
-   "blindspot": null,
-   "emotion_avg": 26,
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar",
+     "iran-allies"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets and outlets aligned with Iran and its allies.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
+   },
+   "emotion_avg": 27,
    "emotion_by_camp": {
-    "uae": 25,
-    "saudi-arabia": 25,
-    "united-states": 40,
-    "qatar": 15
+    "european": 22,
+    "saudi-arabia": 30,
+    "united-states": 20,
+    "israel": 45,
+    "uae": 20
    },
    "tags": [
-    "UK",
-    "Iran",
-    "Espionage",
-    "Diplomacy"
+    "US Congress",
+    "Israel",
+    "Defense",
+    "US-Israel Relations"
    ],
    "tags_ar": [
-    "بريطانيا",
-    "إيران",
-    "تجسس",
-    "دبلوماسية"
+    "الكونغرس الأميركي",
+    "إسرائيل",
+    "الدفاع",
+    "العلاقات الأميركية الإسرائيلية"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/09/1910051/1200/630/1-1910051.png",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1910054-%D8%A7%D8%AA%D9%87%D8%A7%D9%85-%D8%B1%D8%AC%D9%84-%D8%A8%D8%A7%D9%84%D8%AA%D8%AC%D8%B3%D8%B3-%D9%84%D8%B5%D8%A7%D9%84%D8%AD-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%84%D9%86%D8%AF%D9%86-%D8%AA%D8%B3%D8%AA%D8%AF%D8%B9%D9%8A-%D8%B3%D9%81%D9%8A%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86"
+    "url": "https://static.dw.com/image/80174488_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/الكونغرس-يحذف-بنوداً-لتعزيز-التعاون-العسكري-والاستخباراتي-مع-إسرائيل/a-80181759?maca=ara-rss-ar-all-1125-xml-mrss"
    }
   },
   {
-   "id": "286d75285e97",
-   "headline_ar": "جرف الصخر: مهلة حكومية لخروج كتائب حزب الله أم اتفاق على بقائها مؤقتاً؟",
-   "headline_en": "Jurf al-Sakhar: a government deadline for Kataib Hezbollah to leave, or a deal letting it stay for now?",
-   "summary_ar": "تقول الحكومة العراقية إنها ستنهي استبدال القطعات في جرف الصخر بحلول منتصف ديسمبر، وتنفي بقاء أي تشكيل مسلح هناك بعد ذلك. في المقابل، نقلت رويترز عن سياسيين أن رئيس الوزراء علي الزيدي وافق على بقاء مقاتلي كتائب حزب الله مؤقتاً تحت إشراف حكومي. وتحدثت الحرة عن مهلة تنتهي في 15 ديسمبر، يعقبها تطويق الناحية وقطع رواتب من يرفض الالتحاق بالدولة.",
-   "summary_en": "Iraq's government says it will finish replacing units in Jurf al-Sakhar by mid-December and denies any armed formation will remain there afterwards. Reuters, citing politicians, reported that PM Ali al-Zaidi agreed to let Kataib Hezbollah fighters stay temporarily under government supervision. Alhurra reported a 15 December deadline, after which the area would be cordoned and pay cut for those who refuse to join the state.",
-   "first_seen": "2026-12-09T07:11:28Z",
-   "last_updated": "2026-12-09T10:26:50Z",
+   "id": "e40c1c36ba46",
+   "headline_ar": "إيران تعطّل مؤسساتها ليوم واحد بسبب الإنفلونزا ونقص الوقود",
+   "headline_en": "Iran shuts down institutions for a day over flu and fuel shortages",
+   "summary_ar": "أغلقت إيران الأربعاء 9 ديسمبر المؤسسات الحكومية والعامة في أنحاء البلاد، وحوّلت المدارس والجامعات إلى التعليم عن بُعد. وقالت المتحدثة باسم الحكومة فاطمة مهاجراني إن القرار يهدف إلى الحد من انتشار الإنفلونزا وترشيد استهلاك الوقود. وتختلف التغطيات في مدى ربط أزمة الطاقة بالحرب والحصار والعقوبات.",
+   "summary_en": "On Wednesday, December 9, Iran closed government and public institutions nationwide and moved schools and universities to remote learning. Government spokeswoman Fatemeh Mohajerani said the aim was to curb the flu's spread and save fuel. Coverage differs on how far it links the energy crisis to the war, blockade and sanctions.",
+   "first_seen": "2026-12-08T16:58:29Z",
+   "last_updated": "2026-12-10T02:24:23Z",
    "article_count": 5,
    "outlet_count": 5,
    "coverage": {
-    "united-states": 1,
-    "uae": 1,
-    "saudi-arabia": 2,
-    "qatar": 1
-   },
-   "missing_camps": [
-    "iran-allies",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 28,
-   "emotion_by_camp": {
-    "united-states": 35,
-    "uae": 25,
-    "saudi-arabia": 22,
-    "qatar": 35
-   },
-   "tags": [
-    "Iraq",
-    "Kataib Hezbollah",
-    "Jurf al-Sakhar",
-    "Arms control"
-   ],
-   "tags_ar": [
-    "العراق",
-    "كتائب حزب الله",
-    "جرف الصخر",
-    "حصر السلاح"
-   ],
-   "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1906721.jpeg.webp?VersionId=J7FacPs9MEpak93zckDHg8qzKO38Tyf.",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5350750"
-   }
-  },
-  {
-   "id": "13cc3081fbf8",
-   "headline_ar": "قطر تتهم إيران باستهداف ناقلة الغاز «أم صلال» وطهران ترفض الاتهامات",
-   "headline_en": "Qatar accuses Iran of attacking LNG tanker Umm Salal; Iranian source rejects the accusations",
-   "summary_ar": "أصيبت ناقلة الغاز الطبيعي المسال «أم صلال» التابعة لشركة «ناقلات» القطرية يوم الاثنين بمقذوف مجهول قرب مضيق هرمز دون إصابات بين الطاقم. وفي اليوم التالي أدانت الخارجية القطرية الهجوم وحمّلت إيران المسؤولية، فيما أعرب مصدر إيراني عن أسفه لهذه الاتهامات معتبرا إياها غير مقبولة.",
-   "summary_en": "The Qatari LNG tanker Umm Salal, owned by Nakilat, was hit on Monday by an unknown projectile near the Strait of Hormuz, with no crew injuries. The next day Qatar's foreign ministry condemned the attack and blamed Iran, while an Iranian source called the accusations regrettable and unacceptable.",
-   "first_seen": "2026-12-08T11:44:59Z",
-   "last_updated": "2026-12-09T06:52:17Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "qatar": 1,
-    "iran-allies": 1,
-    "united-states": 1,
-    "uae": 2
+    "united-states": 2,
+    "european": 2,
+    "uae": 1
    },
    "missing_camps": [
     "saudi-arabia",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 39,
-   "emotion_by_camp": {
-    "qatar": 65,
-    "iran-allies": 40,
-    "united-states": 15,
-    "uae": 38
-   },
-   "tags": [
-    "Qatar",
-    "Iran",
-    "Strait of Hormuz",
-    "Energy"
-   ],
-   "tags_ar": [
-    "قطر",
-    "إيران",
-    "مضيق هرمز",
-    "الطاقة"
-   ],
-   "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/46a8s4da68sd4-1796808030.jpg?resize=1920%2C1280&quality=80",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/news/2026/12/9/%d9%87%d9%84-%d9%8a%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%a7%d9%84%d9%88%d8%b3%d9%8a%d8%b7-%d8%a7%d8%b3%d8%aa%d9%87%d8%ac%d8%a7%d9%86-%d8%b9%d9%84%d9%89?traffic_source=rss"
-   }
-  },
-  {
-   "id": "a32b53ba8d5c",
-   "headline_ar": "مايكروسوفت تدعو لاختبارات أمان إلزامية وتنظيم حكومي للذكاء الاصطناعي المتقدم",
-   "headline_en": "Microsoft calls for mandatory safety testing and government regulation of advanced AI",
-   "summary_ar": "دعا رئيس مايكروسوفت براد سميث الحكومات والكونغرس الأميركي إلى فرض ضوابط على أكثر نماذج الذكاء الاصطناعي تقدماً، تشمل اختبارات أمان إلزامية. ونقلت سكاي نيوز عربية عن بلومبرغ خطة من خمس خطوات تتضمن حدوداً قانونية وتقييمات حكومية، وأشارت إلى أن الدعوة تضع الشركة على خلاف مع نهج ترامب القائم على عدم التدخل.",
-   "summary_en": "Microsoft president Brad Smith urged governments and the US Congress to impose controls on the most advanced AI models, including mandatory safety testing. Sky News Arabia, citing Bloomberg, detailed a five-step plan with legal limits and government evaluations. It noted the call puts the company at odds with Trump's largely hands-off approach.",
-   "first_seen": "2026-12-08T14:06:25Z",
-   "last_updated": "2026-12-09T10:13:19Z",
-   "article_count": 5,
-   "outlet_count": 4,
-   "coverage": {
-    "qatar": 1,
-    "uae": 1,
-    "united-states": 2,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
+    "qatar",
     "iran-allies",
     "israel",
-    "european",
     "independent"
    ],
    "blindspot": null,
    "emotion_avg": 23,
    "emotion_by_camp": {
-    "qatar": 8,
-    "uae": 18,
-    "united-states": 40,
-    "saudi-arabia": 8
+    "united-states": 20,
+    "european": 28,
+    "uae": 20
    },
    "tags": [
-    "Artificial Intelligence",
-    "Technology",
-    "Regulation",
-    "United States"
+    "Iran",
+    "Energy",
+    "Public Health",
+    "Sanctions"
    ],
    "tags_ar": [
-    "الذكاء الاصطناعي",
-    "التكنولوجيا",
-    "التنظيم",
-    "الولايات المتحدة"
+    "إيران",
+    "الطاقة",
+    "الصحة العامة",
+    "العقوبات"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/09/1909977/1200/630/1-1909977.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/business/1909980-%D8%AE%D9%85%D8%B3-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%AA%D9%82%D8%AA%D8%B1%D8%AD%D9%87%D8%A7-%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA-%D9%84%D8%B6%D8%A8%D8%B7-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A"
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg",
+    "outlet_id": "bbc-news-arabic",
+    "article_url": "https://www.bbc.com/arabic/articles/c60qj24l24pzo?at_medium=RSS&at_campaign=rss"
+   }
+  },
+  {
+   "id": "87ed2ece3878",
+   "headline_ar": "مدير مكتب التحقيقات الفيدرالي كاش باتيل يزور موسكو في زيارة غير معلنة",
+   "headline_en": "FBI Director Kash Patel makes unannounced visit to Moscow",
+   "summary_ar": "أفادت تقارير نقلتها أكسيوس وغيرها بأن مدير مكتب التحقيقات الفيدرالي كاش باتيل زار روسيا والتقى مسؤولين روساً، في أول زيارة لمدير للمكتب منذ 2013. ورفض المكتب ووزير الخارجية روبيو تأكيد الزيارة، فيما رصدت وكالات روسية هبوط طائرة تابعة لوزارة العدل الأمريكية في موسكو. ولم تتضح أهداف الزيارة.",
+   "summary_en": "Reports citing Axios and others say FBI Director Kash Patel visited Russia and met Russian officials, the first such visit by an FBI director since 2013. The FBI and Secretary of State Rubio declined to confirm it, while Russian agencies reported a US Justice Department plane landing in Moscow. The visit's aims remain unclear.",
+   "first_seen": "2026-12-09T17:48:00Z",
+   "last_updated": "2026-12-09T22:58:04Z",
+   "article_count": 6,
+   "outlet_count": 5,
+   "coverage": {
+    "qatar": 2,
+    "saudi-arabia": 2,
+    "united-states": 1,
+    "uae": 1
+   },
+   "missing_camps": [
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 18,
+   "emotion_by_camp": {
+    "qatar": 20,
+    "saudi-arabia": 18,
+    "united-states": 20,
+    "uae": 10
+   },
+   "tags": [
+    "Russia",
+    "United States",
+    "Intelligence",
+    "Ukraine"
+   ],
+   "tags_ar": [
+    "روسيا",
+    "الولايات المتحدة",
+    "الاستخبارات",
+    "أوكرانيا"
+   ],
+   "image": {
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b19f4c93d158-1796863177.jpg?resize=1920%2C1440",
+    "outlet_id": "al-jazeera-arabic",
+    "article_url": "https://www.aljazeera.net/news/2026/12/10/%d9%85%d8%af%d9%8a%d8%b1-%d9%85%d9%83%d8%aa%d8%a8-%d8%a7%d9%84%d8%aa%d8%ad%d9%82%d9%8a%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%81%d9%8a-%d9%85%d9%88%d8%b3%d9%83%d9%88?traffic_source=rss"
+   }
+  },
+  {
+   "id": "04d40324c8c0",
+   "headline_ar": "عراقجي في بغداد: لقاءات مع الزيدي وكبار المسؤولين وسط ضغوط أميركية بشأن المعابر",
+   "headline_en": "Araghchi in Baghdad: talks with Zaidi and senior officials amid US pressure over border crossings",
+   "summary_ar": "زار وزير الخارجية الإيراني عباس عراقجي بغداد والتقى رئيس الوزراء علي الزيدي ورئيسي الجمهورية والبرلمان ونظيره فؤاد حسين. وتناولت التغطية العلاقات الثنائية والمعابر الحدودية في ظل ضغوط أميركية على العراق لإغلاقها، إضافة إلى مقترحات عراقية لخفض التوتر الإقليمي.",
+   "summary_en": "Iranian FM Abbas Araghchi visited Baghdad and met PM Ali al-Zaidi, the president, the parliament speaker and his counterpart Fuad Hussein. Coverage focused on bilateral ties and border crossings amid US pressure on Iraq to close them, plus Iraqi proposals to ease regional tension.",
+   "first_seen": "2026-12-08T22:21:40Z",
+   "last_updated": "2026-12-09T22:35:23Z",
+   "article_count": 7,
+   "outlet_count": 5,
+   "coverage": {
+    "united-states": 1,
+    "european": 2,
+    "iran-allies": 3,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "uae",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 21,
+   "emotion_by_camp": {
+    "united-states": 30,
+    "european": 15,
+    "iran-allies": 20,
+    "saudi-arabia": 30
+   },
+   "tags": [
+    "Iraq",
+    "Iran",
+    "Diplomacy",
+    "US Sanctions"
+   ],
+   "tags_ar": [
+    "العراق",
+    "إيران",
+    "دبلوماسية",
+    "العقوبات الأميركية"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/a651b6d2-f3ce-11f1-93e0-efe0e62d6892/w:1024/p:16x9/AR-20261209-134114-134256-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261209-%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%84%D9%83%D8%B3%D8%B1-%D8%A7%D9%84%D8%B9%D8%B2%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B7%D8%B1%D8%AD-%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%88%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86"
+   }
+  },
+  {
+   "id": "92eeebcc84dd",
+   "headline_ar": "الاحتياطي الفيدرالي الأميركي يرفع الفائدة ربع نقطة ويلمّح إلى زيادات في 2027",
+   "headline_en": "US Federal Reserve raises rates by a quarter point and signals more hikes in 2027",
+   "summary_ar": "رفع مجلس الاحتياطي الفيدرالي الأميركي سعر الفائدة 25 نقطة أساس إلى نطاق 4-4.25% بإجماع أعضاء اللجنة، مشيراً إلى أن التضخم لا يزال مرتفعاً. وتتوقع تقديرات المسؤولين زيادات إضافية في 2027. وأبرزت بعض التغطيات أن القرار جاء رغم دعوات الرئيس ترامب إلى خفض الفائدة.",
+   "summary_en": "The US Federal Reserve raised its rate by 25 basis points to a 4-4.25% range in a unanimous vote, saying inflation remains elevated. Officials' projections point to further hikes in 2027. Some coverage stressed that the move came despite President Trump's calls for rate cuts.",
+   "first_seen": "2026-12-09T01:05:22Z",
+   "last_updated": "2026-12-09T19:59:47Z",
+   "article_count": 7,
+   "outlet_count": 5,
+   "coverage": {
+    "saudi-arabia": 2,
+    "united-states": 1,
+    "qatar": 2,
+    "uae": 1,
+    "iran-allies": 1
+   },
+   "missing_camps": [
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "israel",
+     "european"
+    ],
+    "note_en": "Widely covered, but not by Israeli outlets and European public broadcasters.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية وهيئات البث العامة الأوروبية."
+   },
+   "emotion_avg": 15,
+   "emotion_by_camp": {
+    "saudi-arabia": 12,
+    "united-states": 30,
+    "qatar": 18,
+    "uae": 5,
+    "iran-allies": 10
+   },
+   "tags": [
+    "United States",
+    "Federal Reserve",
+    "Interest Rates",
+    "Economy"
+   ],
+   "tags_ar": [
+    "الولايات المتحدة",
+    "الاحتياطي الفيدرالي",
+    "أسعار الفائدة",
+    "الاقتصاد"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1907791.jpeg.webp?VersionId=_TCn3NJhzArcXKtCvNLkStgiNNwpc_cv",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5351030"
+   }
+  },
+  {
+   "id": "951d92626662",
+   "headline_ar": "نتنياهو يصعّد ضد آيزنكوت ويدعو إلى التظاهر عشية تصويت الكنيست على الثقة",
+   "headline_en": "Netanyahu escalates against Eisenkot and calls a protest on the eve of the Knesset confidence vote",
+   "summary_ar": "عشية تصويت الكنيست يوم الخميس على منح الثقة لحكومة غادي آيزنكوت، دعا نتنياهو أنصاره إلى التظاهر أمام الكنيست، ثم تغيّب عنها لأسباب أمنية بحسب قوله، ووجّه كلمة مسجلة هاجم فيها آيزنكوت لاعتماده على الأحزاب العربية. وجاء ذلك بعد توقيع آيزنكوت اتفاقاً ائتلافياً مع حزب يهدوت هتوراه الحريدي، الحليف التقليدي لنتنياهو.",
+   "summary_en": "On the eve of Thursday's Knesset vote of confidence in Gadi Eisenkot's government, Netanyahu urged supporters to protest outside the Knesset, then stayed away citing security reasons and sent a recorded message attacking Eisenkot for relying on Arab parties. This followed Eisenkot's coalition deal with the ultra-Orthodox United Torah Judaism, a traditional Netanyahu ally.",
+   "first_seen": "2026-12-09T08:47:54Z",
+   "last_updated": "2026-12-09T19:59:30Z",
+   "article_count": 6,
+   "outlet_count": 5,
+   "coverage": {
+    "saudi-arabia": 3,
+    "uae": 1,
+    "qatar": 1,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 32,
+   "emotion_by_camp": {
+    "saudi-arabia": 28,
+    "uae": 25,
+    "qatar": 50,
+    "united-states": 35
+   },
+   "tags": [
+    "Israel",
+    "Israeli Politics",
+    "Knesset",
+    "Netanyahu"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "السياسة الإسرائيلية",
+    "الكنيست",
+    "نتنياهو"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1907641.jpeg.webp?VersionId=fijhwVbsNG0_M__juwDqJxr4WbpKznbf",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5351010"
    }
   },
   {
    "id": "7de6a772a732",
-   "headline_ar": "مجلس الشيوخ الأميركي يرفض بفارق صوت واحد عرقلة الاتفاق النووي مع السعودية",
-   "headline_en": "US Senate rejects, by one vote, a bid to block the Saudi nuclear deal",
-   "summary_ar": "صوّت مجلس الشيوخ الأميركي الثلاثاء بنتيجة 50 مقابل 49 ضد قرار قدمه الديمقراطيان ميركلي وماركي لعرقلة اتفاق التعاون النووي المدني الذي أبرمته إدارة ترامب مع السعودية لمدة 30 عاماً. وأثار المعارضون مخاوف بشأن التخصيب وضمانات التفتيش، فيما دافع السيناتور الجمهوري جيم ريش عن الاتفاق بوصفه بديلاً عن لجوء الرياض إلى الصين.",
-   "summary_en": "On Tuesday the US Senate voted 50-49 against a resolution by Democrats Merkley and Markey to block the Trump administration's 30-year civil nuclear cooperation deal with Saudi Arabia. Opponents raised concerns over enrichment and inspection safeguards, while Republican Senator Jim Risch defended the deal as an alternative to Riyadh turning to China.",
+   "headline_ar": "مجلس الشيوخ الأميركي يرفض بفارق صوت واحد مسعى لعرقلة الاتفاق النووي المدني مع السعودية",
+   "headline_en": "US Senate rejects, by one vote, a bid to block the civil nuclear deal with Saudi Arabia",
+   "summary_ar": "رفض مجلس الشيوخ الأميركي بأغلبية 50 صوتاً مقابل 49 قراراً قدّمه ديمقراطيون لعرقلة اتفاق التعاون النووي المدني الذي أبرمته إدارة ترامب مع السعودية. ويمتد الاتفاق 30 عاماً، وقد يدخل حيز التنفيذ في 14 ديسمبر، وسط مخاوف بعض المشرعين من التخصيب وغياب البروتوكول الإضافي.",
+   "summary_en": "The US Senate voted 50-49 against a Democratic-led resolution to block the Trump administration's civil nuclear cooperation deal with Saudi Arabia. The 30-year deal may take effect on 14 December, amid some lawmakers' concerns over enrichment and the absence of the IAEA Additional Protocol.",
    "first_seen": "2026-12-09T00:02:29Z",
-   "last_updated": "2026-12-09T06:04:27Z",
-   "article_count": 4,
-   "outlet_count": 4,
+   "last_updated": "2026-12-09T11:43:02Z",
+   "article_count": 5,
+   "outlet_count": 5,
    "coverage": {
+    "israel": 1,
     "iran-allies": 1,
     "united-states": 3
    },
@@ -732,21 +650,13 @@
     "saudi-arabia",
     "qatar",
     "uae",
-    "israel",
     "european",
     "independent"
    ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "iran-allies",
-     "united-states"
-    ],
-    "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
-   },
+   "blindspot": null,
    "emotion_avg": 15,
    "emotion_by_camp": {
+    "israel": 15,
     "iran-allies": 10,
     "united-states": 17
    },
@@ -769,21 +679,68 @@
    }
   },
   {
-   "id": "ca88493d7f0f",
-   "headline_ar": "الأسواق تترقب قرار الاحتياطي الفيدرالي بشأن الفائدة",
-   "headline_en": "Markets await Federal Reserve rate decision",
-   "summary_ar": "تترقب الأسواق العالمية قرار مجلس الاحتياطي الفيدرالي الأميركي بشأن الفائدة، وسط توقعات برفعها ربع نقطة مئوية. وتراجع مؤشر نيكي الياباني بقيادة أسهم الرقائق، فيما ارتفعت الأسهم الأوروبية، وتراجع الذهب والنفط مقابل صعود الدولار.",
-   "summary_en": "Global markets awaited the US Federal Reserve's interest rate decision, with a quarter-point hike expected. Japan's Nikkei fell, led by chip stocks, while European shares rose, and gold and oil slipped as the dollar gained.",
-   "first_seen": "2026-12-09T07:59:03Z",
-   "last_updated": "2026-12-09T09:50:24Z",
-   "article_count": 4,
-   "outlet_count": 3,
+   "id": "def8a42502cc",
+   "headline_ar": "مصر ترفع أسعار الوقود بنحو 10% للمرة الثانية في 2026",
+   "headline_en": "Egypt raises fuel prices by about 10% for the second time in 2026",
+   "summary_ar": "أعلنت وزارة البترول المصرية رفع أسعار البنزين والسولار والبوتاجاز وغاز السيارات بنحو 10%، في ثاني زيادة خلال 2026. وعزت لجنة التسعير التلقائي القرار إلى تقلبات أسواق النفط العالمية وتغير أسعار صرف العملات.",
+   "summary_en": "Egypt's petroleum ministry raised prices of petrol, diesel, butane and vehicle gas by about 10%, the second increase in 2026. The automatic pricing committee cited volatile global oil markets and exchange-rate changes.",
+   "first_seen": "2026-12-09T22:06:00Z",
+   "last_updated": "2026-12-09T22:50:00Z",
+   "article_count": 5,
+   "outlet_count": 4,
    "coverage": {
-    "qatar": 2,
-    "saudi-arabia": 2
+    "saudi-arabia": 3,
+    "uae": 1,
+    "united-states": 1
    },
    "missing_camps": [
-    "uae",
+    "qatar",
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 9,
+   "emotion_by_camp": {
+    "saudi-arabia": 10,
+    "uae": 5,
+    "united-states": 10
+   },
+   "tags": [
+    "Egypt",
+    "Economy",
+    "Fuel prices",
+    "Subsidies"
+   ],
+   "tags_ar": [
+    "مصر",
+    "اقتصاد",
+    "أسعار الوقود",
+    "الدعم"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1907827.jpeg.webp?VersionId=1HUTP4Bif0jfRLreka5EF3WrFUoIMOvF",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5351060"
+   }
+  },
+  {
+   "id": "c0b1b1a8e1b3",
+   "headline_ar": "ترامب يلمح إلى ضربة جديدة تستهدف موقع جبل الفأس النووي الإيراني",
+   "headline_en": "Trump hints at new strike on Iran's Pickaxe Mountain nuclear site",
+   "summary_ar": "لمح الرئيس الأميركي دونالد ترامب الأربعاء إلى احتمال شن ضربة جديدة على موقع جبل الفأس النووي الإيراني، مؤكداً أن إيران لن تمتلك سلاحاً نووياً. ولم يعلن قراراً أو توقيتاً لأي ضربة، فيما نقلت بعض التغطيات تصريحات سابقة له قال فيها إنه لا حاجة حالياً لاستهداف الموقع.",
+   "summary_en": "US President Donald Trump hinted on Wednesday at a possible new strike on Iran's Pickaxe Mountain nuclear site, saying Iran will not have a nuclear weapon. He announced no decision or timing, and some coverage cited earlier remarks in which he said there was no current need to hit the site.",
+   "first_seen": "2026-12-09T22:08:00Z",
+   "last_updated": "2026-12-10T03:05:38Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 2,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
     "iran-allies",
     "israel",
     "european",
@@ -794,47 +751,155 @@
     "kind": "only",
     "camps": [
      "saudi-arabia",
-     "qatar"
+     "uae"
     ],
-    "note_en": "Covered almost only by Saudi-backed outlets and Qatari-backed outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
+    "note_en": "Covered almost only by Saudi-backed outlets and Emirati-backed outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من الإمارات."
    },
-   "emotion_avg": 9,
+   "emotion_avg": 24,
    "emotion_by_camp": {
-    "qatar": 5,
-    "saudi-arabia": 12
+    "uae": 24,
+    "saudi-arabia": 25
    },
    "tags": [
-    "Economy",
-    "Markets",
-    "Federal Reserve",
-    "Interest Rates"
+    "Iran",
+    "United States",
+    "Nuclear Program",
+    "Trump"
    ],
    "tags_ar": [
-    "اقتصاد",
-    "أسواق",
-    "الاحتياطي الفيدرالي",
-    "أسعار الفائدة"
+    "إيران",
+    "الولايات المتحدة",
+    "البرنامج النووي",
+    "ترامب"
    ],
    "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/03/getty_69b42acea7-1773415118.jpg?resize=1920%2C1440",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/ebusiness/2026/12/9/%d8%aa%d8%a8%d8%a7%d9%8a%d9%86-%d8%a7%d9%84%d8%a3%d8%b3%d9%87%d9%85-%d8%a7%d9%84%d8%a2%d8%b3%d9%8a%d9%88%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a%d8%a9?traffic_source=rss"
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/10/1910210/1200/630/1-1910210.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1910211-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%84%D9%85%D8%AD-%D9%84%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%8A%D8%AE%D8%B5-%D8%AC%D8%A8%D9%84-%D8%A7%D9%84%D9%81%D8%A3%D8%B3"
    }
   },
   {
-   "id": "5bdd3ff8f9e7",
-   "headline_ar": "مجتبى خامنئي يوجه رسالة إلى أهل السنة في إيران",
-   "headline_en": "Mojtaba Khamenei addresses a message to Iran's Sunni citizens",
-   "summary_ar": "وجّه مجتبى خامنئي رسالة إلى المواطنين من أهل السنة في إيران. وبحسب قناة العالم، وُجّهت الرسالة إلى مؤتمر لأئمة الجمعة والجماعة من أهل السنة وعائلات شهدائهم، وأشادت بتضحياتهم في «الحرب المفروضة الثالثة» ودعت إلى تجنب الخلافات الداخلية. واكتفت CNN بالعربية بعناوين تشير إلى الرسالة دون تفاصيل.",
-   "summary_en": "Mojtaba Khamenei sent a message to Sunni citizens of Iran. According to Al-Alam, it was addressed to a conference of Sunni Friday and congregational prayer leaders and martyrs' families. It praised their sacrifices in the 'third imposed war' and urged avoiding internal divisions. CNN Arabic ran only headlines noting the message, without details.",
-   "first_seen": "2026-12-09T07:57:00Z",
-   "last_updated": "2026-12-09T09:47:02Z",
-   "article_count": 4,
+   "id": "94bf316c407a",
+   "headline_ar": "الكشف عن تشكيلة حكومة آيزنكوت وتوزيع الحقائب قبل تصويت الثقة في الكنيست",
+   "headline_en": "Eisenkot government lineup and portfolio allocation revealed ahead of Knesset confidence vote",
+   "summary_ar": "كشف رئيس الوزراء الإسرائيلي المكلف غادي آيزنكوت عن تشكيلة حكومته بعد اتفاق ائتلافي مع حزب يهدوت هتوراه، على أن تُعرض على الكنيست في تصويت ثقة الخميس. وتشمل التشكيلة تعيين ليبرمان وزيرا للدفاع ولابيد للخارجية وغولان للأمن الداخلي، وقد يُحسم التصويت بفارق صوت واحد.",
+   "summary_en": "Israeli PM-designate Gadi Eisenkot revealed his cabinet lineup after a coalition deal with United Torah Judaism, ahead of a Knesset confidence vote on Thursday. The lineup names Lieberman as defence minister, Lapid as foreign minister and Golan as internal security minister; the vote may hinge on a single member.",
+   "first_seen": "2026-12-09T15:13:40Z",
+   "last_updated": "2026-12-09T21:05:17Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 2,
+    "israel": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "israel"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 14,
+   "emotion_by_camp": {
+    "uae": 18,
+    "israel": 5
+   },
+   "tags": [
+    "Israel",
+    "Israeli Politics",
+    "Knesset",
+    "Coalition Government"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "السياسة الإسرائيلية",
+    "الكنيست",
+    "الحكومة الائتلافية"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/10/1910185/1200/630/1-1910185.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1910184-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D9%85%D9%8A-%D9%88%D8%B2%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9"
+   }
+  },
+  {
+   "id": "af6acc9a0697",
+   "headline_ar": "قطر تحمّل إيران مسؤولية الهجوم على ناقلة الغاز «أم صلال»",
+   "headline_en": "Qatar blames Iran for attack on LNG tanker 'Umm Salal'",
+   "summary_ar": "تعرضت ناقلة الغاز الطبيعي المسال «أم صلال» التابعة لشركة قطر لنقل الغاز (ناقلات) لهجوم قرب مضيق هرمز. وأدانت قطر الهجوم وحمّلت إيران مسؤوليته. وتشير التغطية إلى تضرر صادرات الغاز القطرية ودور الدوحة وسيطاً بين واشنطن وطهران.",
+   "summary_en": "The LNG tanker Umm Salal, owned by Qatar Gas Transport (Nakilat), was attacked near the Strait of Hormuz. Qatar condemned the attack and held Iran responsible. Coverage notes damage to Qatar's gas exports and Doha's role as mediator between Washington and Tehran.",
+   "first_seen": "2026-12-08T16:59:28Z",
+   "last_updated": "2026-12-09T19:00:26Z",
+   "article_count": 3,
    "outlet_count": 3,
    "coverage": {
     "united-states": 2,
-    "iran-allies": 2
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "uae",
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "saudi-arabia",
+     "united-states"
+    ],
+    "note_en": "Covered almost only by Saudi-backed outlets and US-based outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الأمريكية."
+   },
+   "emotion_avg": 32,
+   "emotion_by_camp": {
+    "united-states": 30,
+    "saudi-arabia": 35
+   },
+   "tags": [
+    "Qatar",
+    "Iran",
+    "Strait of Hormuz",
+    "Energy"
+   ],
+   "tags_ar": [
+    "قطر",
+    "إيران",
+    "مضيق هرمز",
+    "الطاقة"
+   ],
+   "image": {
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/AFP__20261121__D89A3MJ__v3__MidRes__TopshotWarIranUsIsraelOmanEnvironmentSwim.jpg?fit=1200%2C800&ssl=1",
+    "outlet_id": "alhurra",
+    "article_url": "https://alhurra.com/60192"
+   }
+  },
+  {
+   "id": "742d56e18369",
+   "headline_ar": "رسالة مجتبى خامنئي إلى أهل السنة في إيران: إعلام محور إيران يحتفي بها وCNN تكتفي بالخبر",
+   "headline_en": "Mojtaba Khamenei's message to Iran's Sunnis: Iran-aligned media celebrate it, CNN reports it briefly",
+   "summary_ar": "وجّه مجتبى خامنئي رسالة إلى علماء ومواطني أهل السنة في إيران، قُرئت في مؤتمر بطهران لأئمة الجمعة السنة وأسر قتلاهم. وبحسب العالم والميادين دعت الرسالة إلى اليقظة والوحدة في وجه محاولات بث الفرقة، فيما اكتفت CNN بالعربية بعناوين تنقل الخبر.",
+   "summary_en": "Mojtaba Khamenei sent a message to Sunni clerics and citizens in Iran, read out at a Tehran conference of Sunni Friday prayer leaders and families of their dead. According to Al-Alam and Al-Mayadeen it called for vigilance and unity against attempts to sow division, while CNN Arabic ran only headlines reporting the message.",
+   "first_seen": "2026-12-09T08:36:21Z",
+   "last_updated": "2026-12-09T16:41:31Z",
+   "article_count": 5,
+   "outlet_count": 3,
+   "coverage": {
+    "iran-allies": 3,
+    "united-states": 2
    },
    "missing_camps": [
     "saudi-arabia",
@@ -853,72 +918,22 @@
     "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
     "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
    },
-   "emotion_avg": 38,
+   "emotion_avg": 37,
    "emotion_by_camp": {
-    "united-states": 8,
-    "iran-allies": 68
+    "iran-allies": 57,
+    "united-states": 8
    },
    "tags": [
     "Iran",
     "Sunnis",
-    "Religion",
-    "Politics"
+    "Mojtaba Khamenei",
+    "National unity"
    ],
    "tags_ar": [
     "إيران",
     "أهل السنة",
-    "الدين",
-    "السياسة"
-   ],
-   "image": null
-  },
-  {
-   "id": "8d48d83b69a4",
-   "headline_ar": "غارات التحالف على صنعاء تطال مستشفى الخمسين",
-   "headline_en": "Coalition strikes on Sanaa damage al-Khamsin hospital",
-   "summary_ar": "شُنّت غارات جوية على صنعاء طالت محيط مستشفى الخمسين أو ألحقت به أضراراً، وتنسبها التغطية إلى السعودية أو التحالف الذي تقوده. تتحدث وسائل إعلام الحوثيين عن عشرات الضحايا واحتراق سيارات الكادر الصحي، بينما تكتفي CNN بالعربية بذكر ألسنة لهب قرب مستشفى وتصعيد الغارات.",
-   "summary_en": "Air strikes on Sanaa hit near, or damaged, al-Khamsin hospital, and coverage attributes them to Saudi Arabia or the coalition it leads. Houthi media report dozens of casualties and burned health-staff vehicles, while CNN Arabic only mentions flames near a hospital and escalating strikes.",
-   "first_seen": "2026-12-08T12:00:00Z",
-   "last_updated": "2026-12-09T08:09:28Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "united-states": 1,
-    "iran-allies": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "uae",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "iran-allies",
-     "united-states"
-    ],
-    "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 42,
-   "emotion_by_camp": {
-    "united-states": 25,
-    "iran-allies": 50
-   },
-   "tags": [
-    "Yemen",
-    "Saudi-led coalition",
-    "Airstrikes",
-    "Health care"
-   ],
-   "tags_ar": [
-    "اليمن",
-    "التحالف بقيادة السعودية",
-    "غارات جوية",
-    "القطاع الصحي"
+    "مجتبى خامنئي",
+    "الوحدة الوطنية"
    ],
    "image": null
   }

@@ -1,14 +1,15 @@
 {
  "id": "7de6a772a732",
- "headline_ar": "مجلس الشيوخ الأميركي يرفض بفارق صوت واحد عرقلة الاتفاق النووي مع السعودية",
- "headline_en": "US Senate rejects, by one vote, a bid to block the Saudi nuclear deal",
- "summary_ar": "صوّت مجلس الشيوخ الأميركي الثلاثاء بنتيجة 50 مقابل 49 ضد قرار قدمه الديمقراطيان ميركلي وماركي لعرقلة اتفاق التعاون النووي المدني الذي أبرمته إدارة ترامب مع السعودية لمدة 30 عاماً. وأثار المعارضون مخاوف بشأن التخصيب وضمانات التفتيش، فيما دافع السيناتور الجمهوري جيم ريش عن الاتفاق بوصفه بديلاً عن لجوء الرياض إلى الصين.",
- "summary_en": "On Tuesday the US Senate voted 50-49 against a resolution by Democrats Merkley and Markey to block the Trump administration's 30-year civil nuclear cooperation deal with Saudi Arabia. Opponents raised concerns over enrichment and inspection safeguards, while Republican Senator Jim Risch defended the deal as an alternative to Riyadh turning to China.",
+ "headline_ar": "مجلس الشيوخ الأميركي يرفض بفارق صوت واحد مسعى لعرقلة الاتفاق النووي المدني مع السعودية",
+ "headline_en": "US Senate rejects, by one vote, a bid to block the civil nuclear deal with Saudi Arabia",
+ "summary_ar": "رفض مجلس الشيوخ الأميركي بأغلبية 50 صوتاً مقابل 49 قراراً قدّمه ديمقراطيون لعرقلة اتفاق التعاون النووي المدني الذي أبرمته إدارة ترامب مع السعودية. ويمتد الاتفاق 30 عاماً، وقد يدخل حيز التنفيذ في 14 ديسمبر، وسط مخاوف بعض المشرعين من التخصيب وغياب البروتوكول الإضافي.",
+ "summary_en": "The US Senate voted 50-49 against a Democratic-led resolution to block the Trump administration's civil nuclear cooperation deal with Saudi Arabia. The 30-year deal may take effect on 14 December, amid some lawmakers' concerns over enrichment and the absence of the IAEA Additional Protocol.",
  "first_seen": "2026-12-09T00:02:29Z",
- "last_updated": "2026-12-09T06:04:27Z",
- "article_count": 4,
- "outlet_count": 4,
+ "last_updated": "2026-12-09T11:43:02Z",
+ "article_count": 5,
+ "outlet_count": 5,
  "coverage": {
+  "israel": 1,
   "iran-allies": 1,
   "united-states": 3
  },
@@ -16,21 +17,13 @@
   "saudi-arabia",
   "qatar",
   "uae",
-  "israel",
   "european",
   "independent"
  ],
- "blindspot": {
-  "kind": "only",
-  "camps": [
-   "iran-allies",
-   "united-states"
-  ],
-  "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
-  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
- },
+ "blindspot": null,
  "emotion_avg": 15,
  "emotion_by_camp": {
+  "israel": 15,
   "iran-allies": 10,
   "united-states": 17
  },
@@ -53,6 +46,29 @@
  },
  "articles": [
   {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOXhqZWRTVjNRZTR3SldTQTRWVlJKN2U2Ujl4akZZRE13a2dHVVhDNlJDZTNGbE1XN2paRmlJckcxa290MkdWUkxWeFA0NUNONnZTOUZOUUQ0V2lwQjJZRWhuOVR0a1BlRFVpdTctc2l0VkhYN0o5Q2xEOHcyZXRnUlh0dHZBMGVndkE?oc=5",
+   "title": "مجلس الشيوخ الأميركي يحسم الجدل حول الاتفاق النووي مع السعودية",
+   "title_en": "US Senate settles the controversy over the nuclear deal with Saudi Arabia",
+   "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-04c05518",
+   "photo": "https://cdn.i24news.tv/uploads/a2/79/7c/73/3e/f1/9d/fd/85/c3/6d/e1/78/31/4c/bf/a2797c733ef19dfd85c36de178314cbf.jpg",
+   "published_at": "2026-12-09T11:43:02Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "يحسم الجدل",
+     "text_en": "settles the controversy",
+     "why_ar": "يوحي بنهاية حاسمة رغم الفارق الضئيل",
+     "why_en": "Implies a decisive end despite the narrow margin"
+    }
+   ],
+   "framing_ar": "يعرض التصويت حسماً للجدل ويوازن بين مخاوف الانتشار وضمانات الوكالة ويربطه بالتطبيع مع إسرائيل.",
+   "framing_en": "Presents the vote as settling the debate, balancing proliferation fears with IAEA assurances and linking it to normalisation with Israel."
+  },
+  {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNcnV2NU1ZbWx2am1nNWFZMTFkWnZBN2hIRmU3VS1XbC1QYWF4andPTi1IbUNSQ2FCS0FZeVV4djlpY1dMVFRIV05sT2Y3TlotZkVTdG05RXVsbUs4NkxlZVVLZW1aY2V0Nlh1RThXeVZnb19tanBqbVlaOUNFZFI1TmdpYkJ4YWpmTHpYZ0dUcUpNYW9HM1BQUl9aaXIxcFcyTWQyay16ZHZxYW10M09jcXlQYVQyRHYwZWlqbXZ6M1hNT0NPTmY0WEJRQ2ZJSXpDUW1oWXN5em5aVlFtYmJiU3g1SEZkSTVPM243X1RScmF3MEVEZlRVb0ZoOUxybm9kaHNkMlg4dUgtX250bHIzWnVkZkdOUkgxcmNqY1ZHajJhYlIwQ3l2bU5wbEFkUXcwVjREVzdaZzN0UHliNkdPUFRueWdoUlVHMG03cmloZUF0WmFMeExlZ2o0TVFCallFcEt6Yy1vOURJTlZfTWl4QWZmQk5LSXFvSzZta0VPVmp0Qm9KVEhLSFJVRE0tQUtDWDR6ZGxaWi0wb0F5eVdSb1plSFFRYW41RjBtLWZZbXZVd1NrWko2eVlpaHhzOUQxWXNMMjVsSkRaZ0J3N1RvblJFUXpEcmN0ZHRnNnhrSERkWWE3SEpKMmJ1Vl82VWdpWDNuZGVMWQ?oc=5",
    "title": "مجلس الشيوخ الأميركي يرفض بفارق صوت مسعى لعرقلة الاتفاق النووي مع السعودية",
@@ -64,8 +80,8 @@
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر مقتضب يبرز ضيق هامش التصويت.",
-   "framing_en": "A brief report highlighting the razor-thin vote margin.",
+   "framing_ar": "عنوان فقط يبرز ضيق الفارق في التصويت.",
+   "framing_en": "Headline only, stressing the narrow one-vote margin.",
    "photo": "",
    "photo_tries": 1
   },
@@ -83,24 +99,18 @@
     {
      "text": "معايير مزدوجة",
      "text_en": "double standards",
-     "why_ar": "اقتباس من ماركي يتهم الإدارة بالتناقض بين إيران والسعودية.",
-     "why_en": "Markey quote accusing the administration of inconsistency between Iran and Saudi Arabia."
-    },
-    {
-     "text": "مكسبا دبلوماسيا",
-     "text_en": "a diplomatic win",
-     "why_ar": "توصيف إيجابي للنتيجة من منظور الرياض.",
-     "why_en": "Positive characterisation of the outcome from Riyadh's perspective."
+     "why_ar": "اتهام منقول عن ماركي يقارن بإيران",
+     "why_en": "Quoted accusation from Markey contrasting with Iran"
     }
    ],
-   "framing_ar": "يؤطر التصويت كتقدم للسعودية نحو الاتفاق مع عرض حجج المعارضين والمؤيدين.",
-   "framing_en": "Frames the vote as progress for Saudi Arabia toward the deal, presenting both critics' and supporters' arguments."
+   "framing_ar": "يقدّم التصويت خطوة تقرّب السعودية من المساعدة الأميركية ومكسباً دبلوماسياً، مع عرض واسع لاعتراضات الديمقراطيين.",
+   "framing_en": "Frames the vote as bringing Saudi Arabia closer to US help and a diplomatic win, with extensive Democratic objections."
   },
   {
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS0JqV3g0dWRfZm54cldYSDNMWTRQbHdUTTR0cGp2WTl4eHk5QlhxUVRZTm9DVndpNFdFTjJfSUMyR2xWaFpwREJaWVhmVkU2ZE1rOHFoMnZvaWlCMmtiR1pLS1pVcU05STlpYmR6bUp0VThxMzVvRjFYcHgyTFNRVGYzOWZyZFRaV2tNMzNzZzI4SFVKV1gzd1dzVkpHeTVIVmZIeFQ0TzJKcjJqZmRmSHhMZEQ4NDZtRnBQdW5ZRTNhSTZjc3F0TjBnUDdoUVE?oc=5",
    "title": "\"الشيوخ\" الأمريكي يرفض مشروع قرار\"ديمقراطي\" يعارض الاتفاق النووي مع السعودية",
-   "title_en": "US \"Senate\" rejects \"Democratic\" draft resolution opposing the nuclear deal with Saudi Arabia",
+   "title_en": "US \"Senate\" rejects a \"Democratic\" draft resolution opposing the nuclear deal with Saudi Arabia",
    "image": "",
    "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/09/senate-rejects-democratic-led-resolution-of-disapproval-of-us-saudi-nuclear-deal",
    "published_at": "2026-12-09T01:41:11Z",
@@ -108,8 +118,8 @@
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يؤطر الحدث كخلاف حزبي بإبراز الطابع الديمقراطي للقرار.",
-   "framing_en": "Frames the event as a partisan contest by stressing the resolution's Democratic origin.",
+   "framing_ar": "عنوان فقط يبرز الطابع الحزبي للقرار المرفوض.",
+   "framing_en": "Headline only, highlighting the partisan nature of the rejected resolution.",
    "photo": "",
    "photo_tries": 1
   },
@@ -117,7 +127,7 @@
    "outlet_id": "al-monitor",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXFGRnhmQ1JzOVFnUGF5M3JsMFkxS1JIMlM1cHh0YUR3UFM2SU5QZ05PeERpZkJqbVFaZUd2eDR6QkkwUTgwWkRwUU5UbXluVHZlSXFueVhzVE5lR01pZWlGaWJXX0NrcXpPbFFvU1h5M3Ftc05lYkVEamxuVmVyS3phZm82aHBZTlkwUF9UdUVUX2tFMkxyOElBeGY2aWFtekhBb0RLUTNuX3dFdDBtcDJnT2dKMlRGTTNFVTJDbw?oc=5",
    "title": "رفض مجلس الشيوخ محاولة عرقلة الاتفاق النووي بين الولايات المتحدة والسعودية",
-   "title_en": "Senate rejects bid to block US-Saudi nuclear deal",
+   "title_en": "Senate rejects attempt to block US-Saudi nuclear deal",
    "image": "",
    "publisher_url": "https://www.al-monitor.com/ar/originals/2026/12/rfd-mjls-alshywkh-mhawlt-rqlt-alatfaq-alnwwy-byn-alwlayat-almthdt-walswdyt",
    "published_at": "2026-12-09T00:02:29Z",
@@ -128,18 +138,12 @@
     {
      "text": "تكنولوجيا القنابل النووية",
      "text_en": "nuclear bomb technology",
-     "why_ar": "اقتباس من ماركي يصور الاتفاق كنقل لتكنولوجيا الأسلحة.",
-     "why_en": "Markey quote casting the deal as sharing weapons technology."
-    },
-    {
-     "text": "مشكلة استراتيجية ضخمة",
-     "text_en": "a huge strategic problem",
-     "why_ar": "اقتباس تحذيري من السيناتور ريد.",
-     "why_en": "Alarmist quote from Senator Reed."
+     "why_ar": "تعبير منقول عن ماركي يصوّر الاتفاق تهديداً عسكرياً",
+     "why_en": "Markey quote casting the deal as a weapons threat"
     }
    ],
-   "framing_ar": "يركز على مخاوف منع الانتشار والتفاصيل الإجرائية والحزبية للتصويت مع رأي المؤيدين.",
-   "framing_en": "Focuses on non-proliferation concerns and procedural and partisan details of the vote, alongside supporters' views.",
+   "framing_ar": "يركّز على تفاصيل التصويت الحزبي ومخاوف عدم الانتشار مقابل حجة ريش بشأن الصين.",
+   "framing_en": "Focuses on partisan vote details and non-proliferation concerns versus Risch's China argument.",
    "photo": "",
    "photo_tries": 1
   }
@@ -158,32 +162,60 @@
    ]
   },
   {
-   "text_ar": "جاء التصويت بفارق صوت واحد (50 مقابل 49).",
-   "text_en": "The vote was decided by one vote (50 to 49).",
+   "text_ar": "جاء التصويت بفارق ضئيل: 50 صوتاً مقابل 49.",
+   "text_en": "The vote was narrow: 50 to 49.",
    "highlights_ar": [
-    "صوت واحد",
-    "50 مقابل 49"
+    "50 صوتاً مقابل 49"
    ],
    "highlights_en": [
-    "one vote",
     "50 to 49"
    ]
   },
   {
-   "text_ar": "قدّم القرار أعضاء ديمقراطيون معارضون للاتفاق.",
-   "text_en": "The resolution was put forward by Democratic senators opposed to the deal.",
+   "text_ar": "قدّم القرار ديمقراطيون في مجلس الشيوخ.",
+   "text_en": "The resolution was brought by Senate Democrats.",
    "highlights_ar": [
-    "أعضاء ديمقراطيون"
+    "ديمقراطيون"
    ],
    "highlights_en": [
-    "Democratic senators"
+    "Democrats"
+   ]
+  },
+  {
+   "text_ar": "الاتفاق أبرمته إدارة ترامب ويمتد 30 عاماً.",
+   "text_en": "The deal was concluded by the Trump administration and runs for 30 years.",
+   "highlights_ar": [
+    "إدارة ترامب",
+    "30 عاماً"
+   ],
+   "highlights_en": [
+    "Trump administration",
+    "30 years"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "نتيجة التصويت تقرّب السعودية من الاتفاق وتمثل مكسباً دبلوماسياً للرياض.",
-   "claim_en": "The vote brings Saudi Arabia closer to the deal and is a diplomatic win for Riyadh.",
+   "claim_ar": "ضمانات التفتيش في الاتفاق كافية، إذ وصفها مدير الوكالة الدولية للطاقة الذرية بأنها مُرضية.",
+   "claim_en": "The deal's inspection safeguards are adequate; the IAEA chief called them satisfactory.",
+   "asserted_by": [
+    "israel",
+    "united-states"
+   ],
+   "disputed_by": [
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-monitor",
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "alhurra"
+   ]
+  },
+  {
+   "claim_ar": "الاتفاق يطبّق معايير مزدوجة: يُمنع التخصيب على إيران ويُتاح للسعودية.",
+   "claim_en": "The deal applies a double standard: enrichment is barred for Iran but allowed for Saudi Arabia.",
    "asserted_by": [
     "united-states"
    ],
@@ -194,124 +226,36 @@
    "disputed_by_outlets": []
   },
   {
-   "claim_ar": "ضمانات التفتيش في الاتفاق كافية، إذ وصفها رئيس الوكالة الدولية للطاقة الذرية بأنها \"مرضية للغاية\".",
-   "claim_en": "The deal's inspection safeguards are adequate, with the IAEA chief calling them \"very satisfactory\".",
+   "claim_ar": "إدارة ترامب تتمسك بتطبيع السعودية مع إسرائيل عبر اتفاقيات أبراهام.",
+   "claim_en": "The Trump administration insists Saudi Arabia normalise with Israel via the Abraham Accords.",
    "asserted_by": [
-    "united-states"
+    "israel"
    ],
-   "disputed_by": [
-    "united-states"
-   ],
+   "disputed_by": [],
    "asserted_by_outlets": [
-    "al-monitor"
+    "i24news-arabic"
    ],
-   "disputed_by_outlets": [
-    "alhurra"
-   ]
-  },
-  {
-   "claim_ar": "الاتفاق يفتقر إلى ضمانات كافية لمنع السعودية من تطوير أسلحة نووية.",
-   "claim_en": "The deal lacks sufficient safeguards to stop Saudi Arabia developing nuclear weapons.",
-   "asserted_by": [
-    "united-states"
-   ],
-   "disputed_by": [
-    "united-states"
-   ],
-   "asserted_by_outlets": [
-    "al-monitor",
-    "alhurra"
-   ],
-   "disputed_by_outlets": [
-    "al-monitor"
-   ]
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "وصف الاتفاق",
-   "concept_en": "Naming the agreement",
+   "concept_ar": "وصف نتيجة التصويت",
+   "concept_en": "Describing the vote outcome",
    "terms": [
     {
-     "term": "اتفاق التعاون النووي",
-     "term_en": "nuclear cooperation agreement",
+     "term": "يحسم الجدل",
+     "term_en": "settles the controversy",
      "camps": [
-      "united-states"
+      "israel"
      ],
      "outlets": [
-      "alhurra"
+      "i24news-arabic"
      ]
     },
-    {
-     "term": "الاتفاق النووي المدني",
-     "term_en": "civil nuclear deal",
-     "camps": [
-      "united-states"
-     ],
-     "outlets": [
-      "al-monitor"
-     ]
-    },
-    {
-     "term": "الاتفاق النووي مع السعودية",
-     "term_en": "the nuclear deal with Saudi Arabia",
-     "camps": [
-      "iran-allies",
-      "united-states"
-     ],
-     "outlets": [
-      "al-mayadeen",
-      "cnn-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "وصف القرار المعارض",
-   "concept_en": "Describing the opposing resolution",
-   "terms": [
-    {
-     "term": "مسعى لعرقلة",
-     "term_en": "a bid to obstruct",
-     "camps": [
-      "iran-allies",
-      "united-states"
-     ],
-     "outlets": [
-      "al-mayadeen",
-      "al-monitor"
-     ]
-    },
-    {
-     "term": "مشروع قرار \"ديمقراطي\" يعارض",
-     "term_en": "a \"Democratic\" draft resolution opposing",
-     "camps": [
-      "united-states"
-     ],
-     "outlets": [
-      "cnn-arabic"
-     ]
-    },
-    {
-     "term": "محاولة عرقلة",
-     "term_en": "an attempt to obstruct",
-     "camps": [
-      "united-states"
-     ],
-     "outlets": [
-      "al-monitor",
-      "alhurra"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "وصف هامش التصويت",
-   "concept_en": "Describing the vote margin",
-   "terms": [
     {
      "term": "بفارق صوت",
-     "term_en": "by a single vote",
+     "term_en": "by a one-vote margin",
      "camps": [
       "iran-allies"
      ],
@@ -320,19 +264,70 @@
      ]
     },
     {
-     "term": "بفارق ضئيل",
-     "term_en": "by a narrow margin",
+     "term": "تطور جديد يقرب السعودية",
+     "term_en": "a new development brings Saudi Arabia closer",
      "camps": [
       "united-states"
      ],
      "outlets": [
       "alhurra"
      ]
+    },
+    {
+     "term": "مشروع قرار \"ديمقراطي\"",
+     "term_en": "a \"Democratic\" draft resolution",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "تسمية الاتفاق",
+   "concept_en": "Naming the agreement",
+   "terms": [
+    {
+     "term": "الاتفاق النووي",
+     "term_en": "the nuclear agreement",
+     "camps": [
+      "iran-allies",
+      "israel",
+      "united-states"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "al-monitor",
+      "alhurra",
+      "cnn-arabic",
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "الصفقة",
+     "term_en": "the deal",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "al-monitor"
+     ]
     }
    ]
   }
  ],
  "blame_map": [
+  {
+   "camp": "israel",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
   {
    "camp": "iran-allies",
    "villain_ar": "لا أحد",
@@ -346,35 +341,59 @@
    "camp": "united-states",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "نظام منع الانتشار النووي (بحسب المعارضين)",
-   "victim_en": "the non-proliferation regime (per critics)",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 1,
+  "article_index": 2,
   "outlet_id": "alhurra",
   "camp": "united-states",
   "headline": "تطور جديد يقرب السعودية من اتفاق نووي مع أميركا",
   "headline_en": "New development brings Saudi Arabia closer to a nuclear deal with America",
-  "why_en": "The headline leaves out the vote and the opposition entirely and presents the event as \"a new development\" that \"brings Saudi Arabia closer\" to a nuclear deal with America, framing it as progress toward the agreement.",
-  "why_ar": "يُغفل العنوان التصويت والمعارضة كلياً، ويقدّم الحدث بوصفه \"تطوراً جديداً\" \"يقرّب السعودية\" من اتفاق نووي مع أميركا، فيصوّره تقدّماً نحو إبرام الاتفاق."
+  "why_en": "The headline leaves out the vote and the opposition, and presents the outcome as a \"new development\" that \"brings Saudi Arabia closer\" to a deal with America, framing the story as progress for the bilateral partnership.",
+  "why_ar": "يتجاهل العنوان التصويت والمعارضة، ويقدّم النتيجة على أنها \"تطور جديد\" \"يقرّب السعودية\" من اتفاق مع أميركا، فيصوغ الخبر بوصفه تقدماً في الشراكة بين البلدين."
  },
  "visuals": {
-  "summary_en": "Only Alhurra's photo is available: it illustrates the Senate vote with a formal posed image of President Trump and Saudi Crown Prince Mohammed bin Salman in front of US and Saudi flags, framing the story as a bilateral partnership between leaders rather than as a congressional dispute.",
-  "summary_ar": "الصورة الوحيدة المتاحة هي صورة الحرة، وتُظهر الرئيس ترامب وولي العهد السعودي الأمير محمد بن سلمان في وقفة رسمية أمام العلمين الأميركي والسعودي، فتقدّم القصة كشراكة ثنائية بين القادة لا كخلاف داخل الكونغرس.",
+  "summary_en": "Both photos show Donald Trump and Saudi Crown Prince Mohammed bin Salman, keeping the focus on the two leaders rather than on the Senate vote. i24NEWS Arabic uses a candid moment of them walking and talking, while Alhurra uses a formal pose framed by US and Saudi flags.",
+  "summary_ar": "تُظهر الصورتان دونالد ترامب وولي العهد السعودي الأمير محمد بن سلمان، فتُبقيان التركيز على الزعيمين لا على تصويت مجلس الشيوخ. اختارت i24NEWS العربية لقطة عفوية لهما أثناء السير والحديث، بينما اختارت الحرة صورة رسمية تحيط بها الأعلام الأميركية والسعودية.",
   "by_camp": [
    {
+    "camp": "israel",
+    "line_en": "i24NEWS Arabic showed Trump and the Saudi crown prince in a relaxed, informal moment together.",
+    "line_ar": "عرضت i24NEWS العربية ترامب وولي العهد السعودي في لحظة ودية غير رسمية."
+   },
+   {
     "camp": "united-states",
-    "line_en": "Alhurra showed Trump and Mohammed bin Salman posing together before US and Saudi flags, putting the leaders' partnership at the centre.",
-    "line_ar": "عرضت الحرة ترامب ومحمد بن سلمان في وقفة مشتركة أمام العلمين الأميركي والسعودي، مبرزةً الشراكة بين القائدين."
+    "line_en": "Alhurra showed a formal state-visit pose of Trump and the Saudi crown prince between their national flags.",
+    "line_ar": "عرضت الحرة صورة رسمية لترامب وولي العهد السعودي بين علمي البلدين خلال زيارة دولة."
    }
   ],
   "images": [
    {
-    "article_index": 1,
+    "article_index": 0,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/a2/79/7c/73/3e/f1/9d/fd/85/c3/6d/e1/78/31/4c/bf/a2797c733ef19dfd85c36de178314cbf.jpg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-04c05518",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Donald Trump and Crown Prince Mohammed bin Salman walk side by side and talk at an indoor venue.",
+    "description_ar": "دونالد ترامب وولي العهد محمد بن سلمان يسيران جنباً إلى جنب ويتحدثان في مكان داخلي.",
+    "emphasis_en": "Puts the personal rapport between the two leaders at the centre of a story about a Senate vote.",
+    "emphasis_ar": "تضع العلاقة الشخصية بين الزعيمين في صدارة خبر يتعلق بتصويت في مجلس الشيوخ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
     "outlet_id": "alhurra",
     "camp": "united-states",
     "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-05-07T133145Z_704916371_RC24ZHACBZ9P_RTRMADP_3_USA-SAUDI.jpg?fit=1200%2C800&ssl=1",
@@ -382,10 +401,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Donald Trump and Saudi Crown Prince Mohammed bin Salman stand side by side at the White House, flanked by US and Saudi flags.",
-    "description_ar": "دونالد ترامب وولي العهد السعودي الأمير محمد بن سلمان يقفان جنباً إلى جنب في البيت الأبيض، وحولهما الأعلام الأميركية والسعودية.",
-    "emphasis_en": "Puts the leader-level US-Saudi relationship in front of the reader rather than the Senate vote or the safeguards debate.",
-    "emphasis_ar": "تضع العلاقة الأميركية السعودية على مستوى القادة أمام القارئ بدلاً من تصويت مجلس الشيوخ أو الجدل حول الضمانات.",
+    "description_en": "Trump and Mohammed bin Salman pose formally at the White House between US and Saudi flags.",
+    "description_ar": "ترامب ومحمد بن سلمان يقفان في وضع رسمي في البيت الأبيض بين الأعلام الأميركية والسعودية.",
+    "emphasis_en": "Frames the deal as a formal state-to-state partnership between Washington and Riyadh.",
+    "emphasis_ar": "تقدّم الاتفاق بوصفه شراكة رسمية بين واشنطن والرياض على مستوى الدولتين.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
