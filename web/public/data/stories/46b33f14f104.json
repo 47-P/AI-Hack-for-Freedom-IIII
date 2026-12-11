@@ -1,0 +1,372 @@
+{
+ "id": "46b33f14f104",
+ "headline_ar": "محسن رضائي يعلق على رحيل نتنياهو: حلم بهزيمة إيران وفشل",
+ "headline_en": "Mohsen Rezaei comments on Netanyahu's departure: he dreamed of defeating Iran and failed",
+ "summary_ar": "علّق المسؤول الإيراني محسن رضائي على خروج بنيامين نتنياهو من قيادة إسرائيل، قائلاً إنه كان يحلم بهزيمة إيران لكنه فشل. وصفته وسائل الإعلام الموالية لإيران بـ\"جزار غزة\"، بينما ركزت سي إن إن بالعربية على الإطاحة به.",
+ "summary_en": "Iranian official Mohsen Rezaei commented on Benjamin Netanyahu's exit from Israel's leadership, saying he had dreamed of defeating Iran but failed. Iran-aligned outlets called him the \"butcher of Gaza\", while CNN Arabic focused on his ouster.",
+ "first_seen": "2026-12-11T05:45:52Z",
+ "last_updated": "2026-12-11T12:37:00Z",
+ "article_count": 4,
+ "outlet_count": 4,
+ "coverage": {
+  "iran-allies": 3,
+  "united-states": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "uae",
+  "israel",
+  "european",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "iran-allies",
+   "united-states"
+  ],
+  "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 56,
+ "emotion_by_camp": {
+  "iran-allies": 65,
+  "united-states": 30
+ },
+ "tags": [
+  "Iran",
+  "Israel",
+  "Netanyahu",
+  "Gaza"
+ ],
+ "tags_ar": [
+  "إيران",
+  "إسرائيل",
+  "نتنياهو",
+  "غزة"
+ ],
+ "image": null,
+ "articles": [
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTSUdtQ0E5NWs3aVdkLWlFenhwSlgyRGRIV0J1ZTd2Z1hqMmsyT0NWMHVfTld0TmZxT2NIcWZUTTB2ckhVOGRrbw?oc=5",
+   "title": "رضائي: جزّار غزة الذي كان يحلم بهزيمة إيران هُزم ورحل",
+   "title_en": "Rezaei: The butcher of Gaza who dreamed of defeating Iran has been defeated and is gone",
+   "image": "",
+   "published_at": "2026-12-11T12:37:00Z",
+   "via": "google_news",
+   "emotion": 70,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "جزّار غزة",
+     "text_en": "butcher of Gaza",
+     "why_ar": "وصف مهين يُستخدم دون علامات تنصيص",
+     "why_en": "Derogatory epithet used without quotation marks"
+    },
+    {
+     "text": "هُزم ورحل",
+     "text_en": "was defeated and is gone",
+     "why_ar": "يصوّر الرحيل هزيمة",
+     "why_en": "Frames the exit as a defeat"
+    }
+   ],
+   "framing_ar": "يقدّم رحيل نتنياهو انتصاراً لإيران وهزيمة لـ\"جزار غزة\".",
+   "framing_en": "Presents Netanyahu's exit as Iran's victory and the defeat of the \"butcher of Gaza\"."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQMzRrb21qQ05GSnZOZWlXenpMMUJFUnBVZDRYQzdBMk15UVhJc0lGaEoxVlVHRVRYaW9wTXdncFp0cGNzV2pZUThYZFdqb3AyeUw5WnFRRzB1akZCMWE4R204aVdhSTFhUTJNRzc4MlVGT3lDdU5oN1U2WEw0RDY3c1NaV3E1VDEzTzlRSzRRend6azRPYU0zWHNwejhyMFFmaHRqeGZwQUM3eGppVjRpejRJVFYyWGZNcHBGTWViMnIyTHIxblRlVUJzT0o2ejZXcURTU19sa0FReXlrbXNjcTQxeHBvcE1HU2hNNThqYjZkSnk4LW5BMFo2MmQyQXdPd1l5XzVPbWpBOXdSUWlFcjRrbUFPQXl0S09qYklKdmlFZw?oc=5",
+   "title": "اللواء رضائي: جزار غزة فشل وتنحى",
+   "title_en": "Major General Rezaei: The butcher of Gaza failed and stepped down",
+   "image": "",
+   "published_at": "2026-12-11T11:26:15Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "جزار غزة",
+     "text_en": "butcher of Gaza",
+     "why_ar": "وصف مهين دون علامات تنصيص",
+     "why_en": "Derogatory epithet without quotation marks"
+    },
+    {
+     "text": "فشل وتنحى",
+     "text_en": "failed and stepped down",
+     "why_ar": "يربط التنحي بالفشل",
+     "why_en": "Ties the exit to failure"
+    }
+   ],
+   "framing_ar": "يبرز رضائي بلقبه العسكري ويصوّر تنحي نتنياهو فشلاً.",
+   "framing_en": "Highlights Rezaei's military rank and casts Netanyahu's exit as failure."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxONGM2OGFrclcwT1BXdllkVlY3cXFDT2stZ2ljWDVfUzlGQXVTRlUyOVowNTNqNkVaMnQ5eFVybHZobmxRNXpnaElKa25CQVZLWEphRi1uc29FbTlHU293bWhxeUF0cHM2U0FhWVJiMUxSY3VPeWozMXJUVW8zR1hCWjlVaTlwVmRxTTNSazNvS3B5VVJ2MFU3NkpNbjNfa2Zrb2RkM0IwbWRrMlpLQTJPamNRQ3dlcG96aTZwZXExdGxyUzluY0pONlczaGRhT1JFcmkxdE5tNXlPa0hHWHFBb3lzbFI2Mk9iX1N2VWRfNjdENEZ1RG1ONHlDSU85QWNSVVpaU0FwbjNGY3pOZmxXczYzTUtiT1AwWFFFNUVJWUJaM05LUlBOMV9Uam9lXzJmVnZrNnhDQlB4MzBPaWozX0k5WHdobm5jZVJLTm0xZjBxTENteE1SRy11WFItM3M5TEZIVFpwRW9tSHNNcXVKSy1JZzBlaXVRYUZEdTVZRHpKZjNBa2l6VjRKTmxMcGs4dkRub096czR2MW9ueElTLVJMWGo0MzBuazBhMlJsQ2I?oc=5",
+   "title": "رضائي: \"جزّار غزة\" الذي كان يحلم بهزيمة إيران هُزم ورحل",
+   "title_en": "Rezaei: The \"butcher of Gaza\" who dreamed of defeating Iran has been defeated and is gone",
+   "image": "",
+   "published_at": "2026-12-11T10:29:40Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "\"جزّار غزة\"",
+     "text_en": "\"butcher of Gaza\"",
+     "why_ar": "وصف مهين مع علامات تنصيص تنسبه لرضائي",
+     "why_en": "Derogatory epithet, quoted and attributed to Rezaei"
+    },
+    {
+     "text": "هُزم ورحل",
+     "text_en": "was defeated and is gone",
+     "why_ar": "يصوّر الرحيل هزيمة",
+     "why_en": "Frames the exit as a defeat"
+    }
+   ],
+   "framing_ar": "ينقل وصف رضائي لنتنياهو بالهزيمة أمام إيران مع نسب اللقب إليه.",
+   "framing_en": "Relays Rezaei's portrayal of Netanyahu as defeated by Iran, attributing the epithet to him."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2w5UjhIbXZmczFySEdRZWhTNURhd3YtZklHQWtNTTE2R2gzeWROMkQzemZPVUNURm8tZ3I2RC0zV3REeExOdEwtdWpPU0twTFFiSS0tWXRMendONGppZDlxanZ4c0hMbnJZUHVmYUxORlBrdTIxb29SS0pXYUNmNEtWdlNNODJvdlBHdjlsdTZ2ZlRoNjdOaHlvSVlqVEJEWnVwMV83Sk1vX1ViN2ZfZXFB?oc=5",
+   "title": "الإطاحة بنتنياهو من زعامة إسرائيل.. محسن رضائي يعلق: حلم بهزيمة إيران وفشل",
+   "title_en": "Netanyahu ousted from Israel's leadership.. Mohsen Rezaei comments: he dreamed of defeating Iran and failed",
+   "image": "",
+   "published_at": "2026-12-11T05:45:52Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الإطاحة بنتنياهو",
+     "text_en": "the ousting of Netanyahu",
+     "why_ar": "يصف الخروج بأنه إطاحة لا رحيلاً طوعياً",
+     "why_en": "Describes the exit as an ouster rather than a voluntary departure"
+    }
+   ],
+   "framing_ar": "يقدّم الخبر الرئيسي إطاحة نتنياهو وينقل تعليق رضائي دون ألقاب مهينة.",
+   "framing_en": "Leads with Netanyahu's ouster and reports Rezaei's comment without derogatory epithets."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "علّق محسن رضائي على رحيل نتنياهو عن السلطة.",
+   "text_en": "Mohsen Rezaei commented on Netanyahu's departure from power.",
+   "highlights_ar": [
+    "محسن رضائي",
+    "رحيل نتنياهو"
+   ],
+   "highlights_en": [
+    "Mohsen Rezaei",
+    "Netanyahu's departure"
+   ]
+  },
+  {
+   "text_ar": "قال رضائي إن نتنياهو فشل أو هُزم.",
+   "text_en": "Rezaei said Netanyahu had failed or been defeated.",
+   "highlights_ar": [
+    "فشل",
+    "هُزم"
+   ],
+   "highlights_en": [
+    "failed",
+    "defeated"
+   ]
+  },
+  {
+   "text_ar": "معظم التغطيات نقلت قوله إن نتنياهو كان يحلم بهزيمة إيران.",
+   "text_en": "Most coverage quoted him saying Netanyahu dreamed of defeating Iran.",
+   "highlights_ar": [
+    "يحلم بهزيمة إيران"
+   ],
+   "highlights_en": [
+    "dreamed of defeating Iran"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "نتنياهو أُطيح به من زعامة إسرائيل",
+   "claim_en": "Netanyahu was ousted from Israel's leadership",
+   "asserted_by": [
+    "united-states"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "cnn-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-alam"
+   ]
+  },
+  {
+   "claim_ar": "نتنياهو هو \"جزار غزة\"",
+   "claim_en": "Netanyahu is the \"butcher of Gaza\"",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-masirah",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "تسمية نتنياهو",
+   "concept_en": "How Netanyahu is named",
+   "terms": [
+    {
+     "term": "جزّار غزة",
+     "term_en": "Butcher of Gaza",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "نتنياهو",
+     "term_en": "Netanyahu",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "خروج نتنياهو من السلطة",
+   "concept_en": "Netanyahu's exit from power",
+   "terms": [
+    {
+     "term": "هُزم ورحل",
+     "term_en": "was defeated and left",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "فشل وتنحى",
+     "term_en": "failed and stepped down",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "الإطاحة",
+     "term_en": "the ousting",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "تسمية رضائي",
+   "concept_en": "How Rezaei is named",
+   "terms": [
+    {
+     "term": "اللواء رضائي",
+     "term_en": "Major General Rezaei",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "محسن رضائي",
+     "term_en": "Mohsen Rezaei",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "رضائي",
+     "term_en": "Rezaei",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "iran-allies",
+   "villain_ar": "نتنياهو",
+   "villain_en": "Netanyahu",
+   "victim_ar": "غزة (ضمنياً)",
+   "victim_en": "Gaza (implied)",
+   "hero_ar": "إيران",
+   "hero_en": "Iran"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran, via Rezaei, is the commenting party and the stated target of Netanyahu's aims).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران، ممثلة برضائي، طرف معلِّق وهدف معلن لمساعي نتنياهو)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran, via Rezaei, is the commenting party and the stated target of Netanyahu's aims).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران، ممثلة برضائي، طرف معلِّق وهدف معلن لمساعي نتنياهو)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran, via Rezaei, is the commenting party and the stated target of Netanyahu's aims).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران، ممثلة برضائي، طرف معلِّق وهدف معلن لمساعي نتنياهو)."
+  }
+ ],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-alam",
+  "camp": "iran-allies",
+  "headline": "اللواء رضائي: جزار غزة فشل وتنحى",
+  "headline_en": "Major General Rezaei: The butcher of Gaza failed and stepped down",
+  "why_en": "The headline calls Netanyahu \"butcher of Gaza\" without quotation marks and gives Rezaei the military title \"Major General\", presenting the speaker's characterization as the outlet's own wording.",
+  "why_ar": "يصف العنوان نتنياهو بـ\"جزار غزة\" دون علامات تنصيص ويمنح رضائي لقب \"اللواء\"، فيقدّم توصيف المتحدث بصياغة الوسيلة نفسها."
+ }
+}

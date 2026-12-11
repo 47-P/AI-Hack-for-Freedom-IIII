@@ -1,0 +1,444 @@
+{
+ "id": "4ba80b59f4d7",
+ "headline_ar": "اختراق أنظمة الهجرة يكشف بيانات جوازات سفر شخصيات بارزة",
+ "headline_en": "Immigration systems breach exposes passport data of prominent figures",
+ "summary_ar": "نشر باحث أمني يصف نفسه بالقرصان الأخلاقي، إيتون زفيير، صوراً محجوبة جزئياً لجوازات سفر شخصيات بارزة، بعد استغلاله ثغرات في أنظمة هجرة حكومية أبرزها النظام النيجيري. وتشمل البيانات جوازات ماكرون وبوريس جونسون والأمير هاري وغيرهم، فيما فتحت الحكومة البريطانية تحقيقاً عاجلاً.",
+ "summary_en": "A self-described ethical hacker, Eaton Zveare, published partly redacted images of prominent figures' passports after exploiting flaws in government immigration systems, chiefly Nigeria's. The data includes passports of Macron, Boris Johnson, Prince Harry and others, and the UK government opened an urgent investigation.",
+ "first_seen": "2026-12-10T15:35:00Z",
+ "last_updated": "2026-12-11T12:18:11Z",
+ "article_count": 5,
+ "outlet_count": 5,
+ "coverage": {
+  "saudi-arabia": 2,
+  "israel": 1,
+  "uae": 1,
+  "united-states": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "iran-allies",
+  "european",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 20,
+ "emotion_by_camp": {
+  "saudi-arabia": 18,
+  "israel": 30,
+  "uae": 20,
+  "united-states": 15
+ },
+ "tags": [
+  "Cybersecurity",
+  "Data Breach",
+  "Nigeria",
+  "UK"
+ ],
+ "tags_ar": [
+  "الأمن السيبراني",
+  "تسريب بيانات",
+  "نيجيريا",
+  "بريطانيا"
+ ],
+ "image": {
+  "url": "https://static.independent.co.uk/2026/12/11/10/56/powell-passport.jpeg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+  "outlet_id": "independent-arabia",
+  "article_url": "https://www.independent.co.uk/news/uk/politics/harry-meghan-passports-hacker-b3100911.html?reloaded=1-cached"
+ },
+ "articles": [
+  {
+   "outlet_id": "independent-arabia",
+   "url": "https://www.independent.co.uk/news/uk/politics/harry-meghan-passports-hacker-b3100911.html?reloaded=1-cached",
+   "title": "تسريب بيانات شخصيات بارزة يثير مخاوف أمنية في بريطانيا",
+   "title_en": "Leak of prominent figures' data raises security concerns in Britain",
+   "image": "https://static.independent.co.uk/2026/12/11/10/56/powell-passport.jpeg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+   "published_at": "2026-12-11T12:18:11Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يؤطر الحادثة كتهديد سيبراني متنامٍ للأمن البريطاني يفاقمه الذكاء الاصطناعي.",
+   "framing_en": "Frames the incident as a growing cyber threat to British security, amplified by AI."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTFJ6TGsxVkVZeGIyRUkwNFNyRXFCeC1GMlZ1UmhzcUMxUmN0VFJfemdNSUxkUDdzMlc5YVRwZ0Y2aEtBaF83U1hPZkhUcGdSOXJVZlF5ZTRkVnE4dVo3aGh3ZmU4TmFBSTh1TjBKUUtJQU1NbVgzYjBMWnBHTkFhMTNDVDY3WGhyMFZONkhXUVNaQklJMVNiTzV4WGVkbENLNkxGZEVXOHprdEhqaGpSSHdhVWZGMmwzejVzVWtqWDl0aVI4eGk5aE0zMV8?oc=5",
+   "title": "بيل غيتس وبوريس جونسون بين الضحايا.. تسريب يكشف جوازات سفر الملايين",
+   "title_en": "Bill Gates and Boris Johnson among the victims.. leak exposes passports of millions",
+   "image": "",
+   "published_at": "2026-12-11T10:26:19Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "بين الضحايا",
+     "text_en": "among the victims",
+     "why_ar": "يصوّر المشاهير كضحايا لإضفاء طابع شخصي ومثير.",
+     "why_en": "Casts celebrities as victims, adding a personal, attention-grabbing angle."
+    }
+   ],
+   "framing_ar": "يبرز أسماء المشاهير وحجم التسريب الذي يطال الملايين.",
+   "framing_en": "Highlights celebrity names and the scale of millions affected."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1910592-%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%88%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D9%87%D8%A7%D8%B1%D9%8A-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D9%8A%D9%83%D8%B4%D9%81-%D8%AC%D9%88%D8%A7%D8%B2%D8%A7%D8%AA-%D8%B3%D9%81%D8%B1-%D9%82%D8%A7%D8%AF%D8%A9",
+   "title": "من بينها ماكرون والأمير هاري.. اختراق يكشف جوازات سفر قادة",
+   "title_en": "Among them Macron and Prince Harry.. breach exposes leaders' passports",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/11/1910588/1200/630/1-1910588.jpeg",
+   "published_at": "2026-12-11T10:07:14Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يعرض الحادثة كثغرة في النظام النيجيري كشفها باحث نبّه السلطات الأميركية فعولجت.",
+   "framing_en": "Presents it as a Nigerian system flaw found by a researcher who alerted US authorities, after which it was fixed."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1NQaUNnN2tBbkd3djRIUHhpbWd2XzV5WFNaMlhKSU5iamRRd0dMMTdJTzd5dk1sMDlKOW9kMk91MXhwbUhlUTV1Ums2eGpRazV1YW1US3pxRlJLWlFPT0d1Qm1KSWRLd2daOXJJaDh2SFVxOTBMOXQ3cmZJZllMa3B1X01jMVcxdXVVRlRiRk1QaW8waEI4LWFTaDNLU1hSeTJuVmZ0R2FzUmdkaVBRSg?oc=5",
+   "title": "في حادثة اختراق بيانات.. كشف معلومات جوازات سفر ماكرون ومودي وبيل غيتس وشخصيات بارزة أخرى",
+   "title_en": "In a data breach incident.. passport details of Macron, Modi, Bill Gates and other prominent figures exposed",
+   "image": "",
+   "published_at": "2026-12-11T08:41:18Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على أسماء الشخصيات البارزة المكشوفة بلغة خبرية.",
+   "framing_en": "Focuses on the prominent names exposed, in factual tone."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxPLUE2TTdSYm9BQnNxM1VKYXJ1VWl5UGhFVUltWS1YRVU4RzhrZzJwYTRsNnJFeE5weWJOSFZGWXJzMVk1NkZxcUhtdVJ5UWw1RndMVG10T2xWeDR0U1dzMUlua2RRLUx3SER1U0x1M0M2TEVQTjVkM3NmLUVkemxReGhUUWxfOUFxZ19FWWtoUGlmakJPOUk5THFJZU9pNEhJUTREM3dfLXdMU3JqdF93bG1IcS1MakFMQWZOcktmWFJtRm5XallrN2VVZFZPWjc3MEl4eS0waEhENjN4bVBHY1JIN1RKN29jRGdpMWhaTXVRN3VLTWpYUXdyelFoa2Q2Z1RtbFJSZXdSVHFXVG02N1lSeDMyd0xtU010a0RYYWFmeVFKSjQ5VVVVZzgyWDVCSmYycUtRZGxJYmxxeXFXQU9Lc2xiTWVxb1VxUnMyZzhqQmRqZTlGWkNGd1ZzeExEY3piMDVNNUdESG1qNk1XVzduY2c5dUI2NmNIeDRCbTdQb1BSWFd1TFl0MG9xUVBjeGdlRW81ZDFpWnBPb3lRZFp3R2FKQ2EtV1J2ZVlGaC16ZmlqOV92bmljM2hxWVpsamlrY1NVQ3FEZDRhdUd5elNyZzBzakJiZlVRaGZhelNtZHRWeHhWdVBrbGFaMjZZTmFGVklrekhOUVZhM2NZQmUwZ0NJWWRoRW9NT2l0TW9pNHhlSnkxLVVROFNhcUpDQm14dkZOdTZZWVYtLTBfLUZHcTMyMi1rb3pCYjh6VQ?oc=5",
+   "title": "ثغرات في أنظمة الهجرة الحكومية تكشف بيانات ملايين من جوازات السفر",
+   "title_en": "Flaws in government immigration systems expose data of millions of passports",
+   "image": "",
+   "published_at": "2026-12-10T15:35:00Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على ثغرات الأنظمة الحكومية وحجم البيانات المكشوفة لا على الأسماء.",
+   "framing_en": "Focuses on government system flaws and data scale rather than names."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "كُشفت بيانات جوازات سفر لـشخصيات بارزة عبر ثغرات في أنظمة الهجرة.",
+   "text_en": "Passport data of prominent figures was exposed through flaws in immigration systems.",
+   "highlights_ar": [
+    "بيانات جوازات سفر",
+    "شخصيات بارزة"
+   ],
+   "highlights_en": [
+    "Passport data",
+    "prominent figures"
+   ]
+  },
+  {
+   "text_ar": "من بين المتضررين ماكرون وبوريس جونسون.",
+   "text_en": "Those affected include Macron and Boris Johnson.",
+   "highlights_ar": [
+    "ماكرون",
+    "بوريس جونسون"
+   ],
+   "highlights_en": [
+    "Macron",
+    "Boris Johnson"
+   ]
+  },
+  {
+   "text_ar": "الباحث إيتون زفيير نشر الصور بعد استغلال ثغرات في النظام النيجيري.",
+   "text_en": "Researcher Eaton Zveare published the images after exploiting flaws in the Nigerian system.",
+   "highlights_ar": [
+    "إيتون زفيير",
+    "النظام النيجيري"
+   ],
+   "highlights_en": [
+    "Eaton Zveare",
+    "Nigerian system"
+   ]
+  },
+  {
+   "text_ar": "الحكومة البريطانية تحقق بشكل عاجل في احتمال تسريب بيانات مواطنيها.",
+   "text_en": "The UK government is urgently investigating a possible leak of its nationals' data.",
+   "highlights_ar": [
+    "الحكومة البريطانية",
+    "بشكل عاجل"
+   ],
+   "highlights_en": [
+    "UK government",
+    "urgently"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "شمل التسريب بيانات ملايين الجوازات (3.3 مليون في النظام النيجيري وحده).",
+   "claim_en": "The leak covered millions of passports (3.3 million in the Nigerian system alone).",
+   "asserted_by": [
+    "israel",
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-arabiya",
+    "i24news-arabic",
+    "independent-arabia"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "طالت الثغرات أنظمة هجرة في ست دول.",
+   "claim_en": "The flaws affected immigration systems in six countries.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "independent-arabia"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "أبلغ الباحث السلطات الأميركية التي نبّهت نيجيريا، بدلاً من التواصل مع كل دولة مباشرة.",
+   "claim_en": "The researcher warned US authorities, who alerted Nigeria, rather than contacting each country directly.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "independent-arabia"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الحادثة",
+   "concept_en": "The incident",
+   "terms": [
+    {
+     "term": "تسريب",
+     "term_en": "leak",
+     "camps": [
+      "israel",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "i24news-arabic",
+      "independent-arabia"
+     ]
+    },
+    {
+     "term": "اختراق",
+     "term_en": "breach/hack",
+     "camps": [
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "ثغرات",
+     "term_en": "vulnerabilities",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "أصحاب الجوازات المكشوفة",
+   "concept_en": "Owners of exposed passports",
+   "terms": [
+    {
+     "term": "الضحايا",
+     "term_en": "the victims",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "شخصيات بارزة",
+     "term_en": "prominent figures",
+     "camps": [
+      "saudi-arabia",
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic",
+      "independent-arabia"
+     ]
+    },
+    {
+     "term": "قادة",
+     "term_en": "leaders",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "منفذ الاختراق",
+   "concept_en": "The person behind the breach",
+   "terms": [
+    {
+     "term": "قرصان أخلاقي",
+     "term_en": "ethical hacker",
+     "camps": [
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "independent-arabia",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "باحث في الأمن السيبراني",
+     "term_en": "cybersecurity researcher",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "ثغرات أنظمة الهجرة الحكومية وتهديدات سيبرانية متنامية",
+   "villain_en": "Flawed government immigration systems and growing cyber threats",
+   "victim_ar": "شخصيات بارزة وملايين حاملي الجوازات",
+   "victim_en": "Prominent figures and millions of passport holders",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "بيل غيتس وبوريس جونسون والملايين",
+   "victim_en": "Bill Gates, Boris Johnson and millions",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "خلل أمني في نظام الحدود النيجيري",
+   "villain_en": "Security flaw in Nigeria's border system",
+   "victim_ar": "قادة وشخصيات عامة",
+   "victim_en": "Leaders and public figures",
+   "hero_ar": "الباحث الذي نبّه السلطات",
+   "hero_en": "The researcher who alerted authorities"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "ماكرون ومودي وبيل غيتس وآخرون",
+   "victim_en": "Macron, Modi, Bill Gates and others",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 0,
+  "outlet_id": "independent-arabia",
+  "camp": "saudi-arabia",
+  "headline": "تسريب بيانات شخصيات بارزة يثير مخاوف أمنية في بريطانيا",
+  "headline_en": "Leak of prominent figures' data raises security concerns in Britain",
+  "why_en": "The headline omits the hacker, Nigeria and the named figures and centers the story on security concerns in Britain, a framing that leans on the UK investigation angle rather than the sensational celebrity names the other headlines lead with.",
+  "why_ar": "يتجاهل العنوان ذكر المخترق ونيجيريا والأسماء البارزة، ويركّز على المخاوف الأمنية في بريطانيا، أي على زاوية التحقيق البريطاني بدلاً من أسماء المشاهير التي تتصدر العناوين الأخرى."
+ },
+ "visuals": {
+  "summary_en": "Both photos show the leaked documents themselves, partly redacted. Independent Arabia's grid puts British figures' passports in front, matching its UK-security angle. Sky News Arabia's collage adds traveller profiles and diplomatic visa applications for world leaders such as Modi and Macron.",
+  "summary_ar": "تعرض الصورتان الوثائق المسرّبة نفسها مع حجب جزئي. تُبرز شبكة إندبندنت عربية جوازات شخصيات بريطانية بما يوافق زاوية الأمن البريطاني، فيما تضيف مجموعة سكاي نيوز عربية ملفات مسافرين وطلبات تأشيرات دبلوماسية لقادة مثل مودي وماكرون.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Independent Arabia showed a grid of nine partly redacted passports, mostly of British public figures and royals.",
+    "line_ar": "عرضت إندبندنت عربية شبكة من تسعة جوازات محجوبة جزئياً، معظمها لشخصيات عامة وأفراد من العائلة المالكة البريطانية."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed a collage of passports, traveller profiles and diplomatic visa applications, highlighting heads of state.",
+    "line_ar": "عرضت سكاي نيوز عربية مجموعة من الجوازات وملفات المسافرين وطلبات التأشيرات الدبلوماسية، مع إبراز رؤساء دول."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "independent-arabia",
+    "camp": "saudi-arabia",
+    "url": "https://static.independent.co.uk/2026/12/11/10/56/powell-passport.jpeg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+    "article_url": "https://www.independent.co.uk/news/uk/politics/harry-meghan-passports-hacker-b3100911.html?reloaded=1-cached",
+    "depicts": [
+     "officials",
+     "other"
+    ],
+    "description_en": "A grid of nine partly redacted passport pages of public figures, including Tony Blair, Boris Johnson, Prince Harry and Prince Edward.",
+    "description_ar": "شبكة من تسع صفحات جوازات سفر محجوبة جزئياً لشخصيات عامة، منها توني بلير وبوريس جونسون والأمير هاري والأمير إدوارد.",
+    "emphasis_en": "Puts the exposed personal documents of well-known British figures at the centre.",
+    "emphasis_ar": "يضع الوثائق الشخصية المكشوفة لشخصيات بريطانية معروفة في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/11/1910588/1200/630/1-1910588.jpeg",
+    "article_url": "https://www.skynewsarabia.com/world/1910592-%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%88%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D9%87%D8%A7%D8%B1%D9%8A-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D9%8A%D9%83%D8%B4%D9%81-%D8%AC%D9%88%D8%A7%D8%B2%D8%A7%D8%AA-%D8%B3%D9%81%D8%B1-%D9%82%D8%A7%D8%AF%D8%A9",
+    "depicts": [
+     "officials",
+     "other"
+    ],
+    "description_en": "A collage of leaked US passports, traveller profiles and diplomatic visa application screens for Narendra Modi and Emmanuel Macron, partly redacted.",
+    "description_ar": "مجموعة من جوازات أمريكية مسرّبة وملفات مسافرين وشاشات طلبات تأشيرة دبلوماسية لناريندرا مودي وإيمانويل ماكرون، محجوبة جزئياً.",
+    "emphasis_en": "Shows the breach as reaching heads of state and the systems that hold their data.",
+    "emphasis_ar": "يُظهر الاختراق على أنه طال رؤساء دول والأنظمة التي تحفظ بياناتهم.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}
