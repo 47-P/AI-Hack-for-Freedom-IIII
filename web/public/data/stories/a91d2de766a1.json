@@ -1,0 +1,728 @@
+{
+ "id": "a91d2de766a1",
+ "headline_ar": "ترامب يعلن موافقة بوتين على هدنتين في أوكرانيا خلال الأعياد",
+ "headline_en": "Trump says Putin agreed to two holiday truces in Ukraine",
+ "summary_ar": "أعلن الرئيس الأمريكي دونالد ترامب بعد اتصال هاتفي مع فلاديمير بوتين أن الأخير وافق على هدنتين في أوكرانيا من 31 ديسمبر إلى 2 يناير ومن 6 إلى 8 يناير، فيما لا تزال هدنة 24-26 ديسمبر قيد الدراسة. وأيد زيلينسكي وقف إطلاق النار، وأُعلن عن تبادل 3404 أسرى. وتزامن ذلك مع ضربات وتفجير سيارة مفخخة في كييف.",
+ "summary_en": "After a phone call with Vladimir Putin, US President Donald Trump said Putin agreed to two truces in Ukraine, Dec 31–Jan 2 and Jan 6–8, while a Dec 24–26 truce is still under consideration. Zelensky voiced support for a ceasefire, and an exchange of 3,404 prisoners was announced. This coincided with strikes and a car bombing in Kyiv.",
+ "first_seen": "2026-12-11T17:58:29Z",
+ "last_updated": "2026-12-12T04:09:05Z",
+ "article_count": 10,
+ "outlet_count": 8,
+ "coverage": {
+  "qatar": 1,
+  "saudi-arabia": 3,
+  "european": 3,
+  "uae": 2,
+  "united-states": 1
+ },
+ "missing_camps": [
+  "iran-allies",
+  "israel",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "iran-allies",
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 16,
+ "emotion_by_camp": {
+  "qatar": 30,
+  "saudi-arabia": 15,
+  "european": 15,
+  "uae": 18,
+  "united-states": 5
+ },
+ "tags": [
+  "Ukraine",
+  "Russia",
+  "United States",
+  "Ceasefire"
+ ],
+ "tags_ar": [
+  "أوكرانيا",
+  "روسيا",
+  "الولايات المتحدة",
+  "وقف إطلاق النار"
+ ],
+ "image": {
+  "url": "https://s.france24.com/media/display/3be3ad8c-f5a9-11f1-a5ba-af8654021c81/w:1024/p:16x9/2026-12-08T105505Z-1825930482-RC2M3PA6JFXC-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg",
+  "outlet_id": "france-24-arabic",
+  "article_url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261211-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%A3%D9%85%D9%84%D9%87%D9%85%D8%A7-%D9%81%D8%B1%D8%B5%D8%A9-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8"
+ },
+ "articles": [
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2026/12/12/%d8%a8%d8%a7%d9%84%d8%aa%d8%b2%d8%a7%d9%85%d9%86-%d9%85%d8%b9-%d9%85%d9%82%d8%aa%d8%b1%d8%ad%d8%a7%d8%aa-%d8%a7%d9%84%d9%87%d8%af%d9%86%d8%a9-%d8%b2%d9%8a%d9%84%d9%8a%d9%86%d8%b3%d9%83%d9%8a?traffic_source=rss",
+   "title": "زيلينسكي يجدد دعوته لترمب لزيارة أوكرانيا بالتزامن مع مقترحات الهدنة",
+   "title_en": "Zelensky renews invitation for Trump to visit Ukraine as truce proposals emerge",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b1ce17f86d62-1797054847.jpg?resize=1920%2C1440",
+   "published_at": "2026-12-12T04:09:05Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ترمب لا يريد انتصار كييف",
+     "text_en": "Trump does not want Kyiv to win",
+     "why_ar": "عنوان فرعي يبرز اتهام زيلينسكي لواشنطن",
+     "why_en": "Subheading foregrounds Zelensky's accusation against Washington"
+    },
+    {
+     "text": "حربها الشاملة على البلاد",
+     "text_en": "its full-scale war on the country",
+     "why_ar": "يحمّل روسيا صراحة مسؤولية الحرب",
+     "why_en": "Explicitly assigns the war to Russia"
+    },
+    {
+     "text": "لجم",
+     "text_en": "rein in",
+     "why_ar": "تعبير يصوّر بوتين طرفاً يجب كبحه",
+     "why_en": "Casts Putin as someone to be restrained"
+    }
+   ],
+   "framing_ar": "يركز على مطالب زيلينسكي وتشكيكه في نوايا إدارة ترامب أكثر من الهدنة نفسها.",
+   "framing_en": "Focuses on Zelensky's appeals and his doubts about Trump's intentions more than the truce itself."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxNVG9HMHhkVWtnYjBQalhlTGlEaWRObXdkWWNJVGFIWTVyWXd4UEN4RDZrSTFyb19UeE9FajJWZEd1UHBDWTExVG9NWFZULTZwZFhjSHl0by1jWVVubXE5VFVrRWdqSmdMUlFnVFVjZTBtSVQ1dlljZVA4TlVyaFpMTnVEbjFWeU82SXBlOVVEZTVQSnFyRWR4Ni02VENtbWZuVHRXLUpqWVVqQUlnV2Fyc0p2c3BOLWpIWm5KWG9CZnp1S3NWLU1ZOHFKbW43ODFUZHg0dU5uZWxmaDZVcUIyOENHLXNCVEhxUXRCdVcxb3dBRmdsVHVkTjhScDdvSkZzYXJFRU5hbUh4QnY5czJaSHRfUVFqaUxzVnNpY1EzZU9CczRZVG1GU2RPUEF4bnA4anBORWJiR1FZM1BOSHlNNV9zdjhYUDJELWsyNGxlNDhiSkJHMWhJRGMtUUdQaHk1OThJeGk2VEREYVNNVDRDN3dYXzFyU0hWRWRXWGxVS25NTmtsTGFUeXF0WEp0aGtTNktSTlBkSnB2ZmlpbEE5Vjd4aEN4bHd2VG9oVnlqS1NDVnhuYUcyQk1uV1NKWFJfYnh6QktXaVdHV1VHMDhQSXNMSm1ZSjRyRkhMSmJJX2FCZGFiNmptZ01EQXJpbHp2WGxTUUtzZ0NsSlJBRmV2eWVBVXhDVVFjS3lQNHlqQV93Qk5uU28wclY4bV91d9IBowRBVV95cUxNYTBXSWVaM1pBd1R0UVpSSHRLOFZEVmRZdlhPNVk1VGxlandaSzFRVkkyUC01aXJvTTItVHhRNmVDNC1kajFoU2lMYTBReTk5NXlDZUFPazZhRjdtdHlFZnhqdjBybTQzWENyX0JjSE95aS1jVTFCSVRZTlhyVG9ldTJxcldkQUxTQUVfY1ltNk1VTF83YWJOdFZod3lZRTJmMXk4Q1NNVkpGd2FiRFR1Mm1yVWFoN2Fabmd6OGxHNkRUY0paczhnbFRPVDRwM0VpYUprYnA5Y29STGpfcWhlSG9vc3kwUlhYbTdZc0dwMWFaVUFfb2tWcllxaFpXMVZkMHpqeUF2TkwzUVU0b2hyaTNPUFZrenBudTd6TGMzSTljb0ZtMFB5cmRUSDZudVNOQXdWQVVTbnY0S0ZjbGVEUnNsV1F1dS0zUU1KcUJhc3hZT3FwSWsyd2lFd09NMmROUW1KY0ZmYmEySDdvT0VLYm4wbEhmcVdpMi1jNlk3ZnVtXy14REpMenBhZHhZM0s2bnR3YmxVQ1M4Nk42QWpGX3U1ci14U1BhVVF0NVRlTjJ5TVk0MEFTZVlMRzhZMW5Xd0JEYnhyMDFVQjJpeE4tVlE5bTdxNjg3WkRWLXYtM3c1SGxMVW9rMUtmOFJscy1DSklQN1JTdjRYZ0U2WXhzVU01cXIwR2ZDUTlLYXlwWXcxUmpNZ1JUcHR5Z0hDOEdxZm9v?oc=5",
+   "title": "وسط مساعٍ لهدنة الأعياد.. زيلينسكي يدعو ترامب إلى كييف برسالة لافتة",
+   "title_en": "Amid efforts for a holiday truce.. Zelensky invites Trump to Kyiv with a striking message",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/arab-and-world/2026/12/12/%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%AF%D8%B9%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D8%B3%D8%B7-%D9%85%D8%B3%D8%A7%D8%B9-%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A7%D8%B9%D9%8A%D8%A7%D8%AF",
+   "published_at": "2026-12-12T03:15:00Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "برسالة لافتة",
+     "text_en": "with a striking message",
+     "why_ar": "صياغة تشويقية لجذب الانتباه",
+     "why_en": "Teaser wording to draw attention"
+    }
+   ],
+   "framing_ar": "يقدم دعوة زيلينسكي لترامب في سياق مساعي الهدنة.",
+   "framing_en": "Presents Zelensky's invitation to Trump within the truce efforts.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxOYWdkUWtaVDV5cWZXMHdCQWdYVWVCVWtqZlNRSXZUTGQ1ZGlpenZvSXJZQVlqTnVqdVc3RXVaTHBKSnhnWjQ0OUdMYkJYNWdKRHYzZThOdXE5NEphcVhyeVM5MjZHelZyMVN5QkhHa0pYa2Q0NGFZZV85bzBKeWhsbks5VG5NQUdqSm9aQWh3ZWR1RTZxX3g1djlHQVJTdXlfLUN4cWFlaDl0NEdjdk54TGl2c1Fiakc5azJ0LTc0dTNGcXNjczZBekp5LTBMbEltOXpKaXRfMWNiVWUyajlsMnl1SzRWVlBqeVM5anF3WTJjbGRCOFQxNTliVHdBRzZVVTFhc3hzdUQwWUhvdnN1ZTVaX1dKb2NSamhxODhvdkZUdzlsT1hVeERLX1VSbHktNkdWWC1iaHBSRnV2c1dDeHJONzFxQjdxOEl5Nm50bTFLNUpLOGdwNXBsWXR6NTJzSG4yVVU2dXhyZW53UExfQVFLc1dSTjFkb3RZSWs0dk0yN0xGYjByakFTZUV3MGtUcHphYXlWbTFqRXR0YW93ZnhqaU9Cb1dYb2xrX0Fvc01FQXNIQm5Ic2tqNHZoNEw4UGNRVEhTNUYxZFhzNzZWcXFrcTYyY2VjVjlWNzlSMW9iSnRGMkJxVGlWTmp2VXRJWjdkQlpOcjd4T0NHRGtiSXBaanVLMl9Ed1JyeDlWZXBWMXdIbGhDQkcwSFNvaFM1QWlndHh4QlYya212YjBoYk9SMmplMGlaYWfSAb8EQVVfeXFMUFA4aC1GeW0xZUpXSkFLYXVaZEVSRmlOOUZ0WmhWdEkxS1hqYjNabTh4Y3BhdWtYLWR6dkJOaW9IQW01OGV2NjVqWXp0UWZJa3cxbkVJMTNrSlBwVXprRGs4QXFRazE0NWVtcDNnY0RBOTd4Sy1Ya3FocXhvWkw3MXU1c2ZNRzFkZEtaZzFRQ2phTE1pbXdjT3I3V01pMmF6ZlRjZnVXeXpGMGFkNlVqZEtqSWpXU0ZCbEU2MF81a1B1SkNCU3JUX2xWVEc4dWVKM2gtX2R0dHNlTXphMl9GUnEwekZ5em9jUXB1X1pDTFVMNE04bXMxWGU5REVmdzVrbHN2cWItNWZhSE52QXZ0RmtpbU5QRnFiUXBfSEdHelk3cjVUTThlMC1KSWF3ZWMyclcxTDhLT2hjWFBkdW1ValRySnhSU2d3dk9TYjkyb2hCUzZxN3ZqSThZRVlFeTQwYThyTU1ITnBGcElMS3FqbXlmZjJzM3BuTmlwNE9JQlg1LUdfS0swaFBLV0dkc2ljYkVoOGNRU3o0Vlc0WG5DeTllVDJUaWZudlZ1akdPVFVYRmZvSlpJbjdhVlBsc2ZmdzZFd21wVHpqUE1kOV9nbDFDYTVhZ3EwM054ek9MRGVJbU1wTDZfQnEyQkdybkkzQTRsbW5KWnJIT3E4LTJzN2hIWVFldk5heHBWcHFEVWxreU9taEpVZHhDaVNzem9xOXVYQWdnVFNTNlhsSF9RNXdIYVFRT0hVdFJQOF9aUHM?oc=5",
+   "title": "تفاصيل 45 دقيقة بين ترامب وبوتين.. هدنتا الأعياد وتبادل الأسرى",
+   "title_en": "Details of 45 minutes between Trump and Putin.. the holiday truces and prisoner exchange",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/arab-and-world/2026/12/12/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-45-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D8%A8%D9%8A%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%87%D8%AF%D9%86%D8%AA%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D8%B5%D9%81%D9%82%D8%A9-%D9%84%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-3404-%D8%A7%D8%B3%D8%B1%D9%89",
+   "published_at": "2026-12-11T21:40:00Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدم الاتصال بين ترامب وبوتين كمصدر للهدنتين وتبادل الأسرى.",
+   "framing_en": "Presents the Trump–Putin call as the source of the truces and prisoner swap.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6wy4m1x2mwpo?at_medium=RSS&at_campaign=rss",
+   "title": "روسيا وأوكرانيا توافقان على وقف لإطلاق النار خلال فترة عيد الميلاد",
+   "title_en": "Russia and Ukraine agree to a ceasefire over the Christmas period",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/7354/live/8cbfd930-f5f2-11f1-8975-9b815e03aed8.jpg",
+   "published_at": "2026-12-12T00:38:57Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "هجوم إرهابي",
+     "text_en": "terrorist attack",
+     "why_ar": "وصف منسوب لجهاز الأمن الأوكراني للتفجير",
+     "why_en": "Ukrainian security service's label for the blast, quoted"
+    }
+   ],
+   "framing_ar": "يعرض روايتي واشنطن والكرملين حول صاحب المبادرة ويضع الهدنة في سياق يوم دامٍ.",
+   "framing_en": "Sets Washington's and the Kremlin's versions of who proposed it side by side, against a deadly day."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5351763",
+   "title": "ترمب يعلن موافقة بوتين على هدنة في أوكرانيا",
+   "title_en": "Trump announces Putin's agreement to a truce in Ukraine",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1910120.jpeg.webp?VersionId=JWw4IDMzP.0uj7zvyJKdBpgnLWCUWNpp",
+   "published_at": "2026-12-12T00:14:39Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "وابل من الهجمات الروسية",
+     "text_en": "a barrage of Russian attacks",
+     "why_ar": "صورة تبرز كثافة الهجمات الروسية",
+     "why_en": "Imagery stressing the intensity of Russian attacks"
+    }
+   ],
+   "framing_ar": "يقدم الهدنة إعلاناً أمريكياً ويقرنه بتفجير كييف والاتهام الأوكراني لروسيا.",
+   "framing_en": "Presents the truce as a US announcement paired with the Kyiv bombing and Ukraine's blame on Russia."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261211-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D9%87%D8%AF%D9%86%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D9%88%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%A3%D9%85%D9%84%D9%87%D9%85%D8%A7-%D9%81%D8%B1%D8%B5%D8%A9-%D9%84%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+   "title": "بوتين يوافق على هدنتين في أوكرانيا خلال الأعياد وزيلينسكي يأملهما \"فرصة لوقف الحرب\"",
+   "title_en": "Putin agrees to two holiday truces in Ukraine and Zelensky hopes they are \"a chance to stop the war\"",
+   "image": "https://s.france24.com/media/display/ad54adc6-f5aa-11f1-8463-f11af202405b/w:1024/p:16x9/AR-20261211-220644-220831-CS.jpg",
+   "published_at": "2026-12-11T21:51:35Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يعرض الهدنة كموافقة روسية مؤكدة من ترامب والكرملين مع أمل أوكراني.",
+   "framing_en": "Presents the truce as Russian agreement confirmed by Trump and the Kremlin, with Ukrainian hope."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261211-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%A3%D9%85%D9%84%D9%87%D9%85%D8%A7-%D9%81%D8%B1%D8%B5%D8%A9-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+   "title": "الحرب في أوكرانيا: بوتين وزيلينسكي يوافقان على هدنتين وتبادل الأسرى خلال أعياد نهاية العام",
+   "title_en": "War in Ukraine: Putin and Zelensky agree to two truces and a prisoner exchange over year-end holidays",
+   "image": "https://s.france24.com/media/display/3be3ad8c-f5a9-11f1-a5ba-af8654021c81/w:1024/p:16x9/2026-12-08T105505Z-1825930482-RC2M3PA6JFXC-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg",
+   "published_at": "2026-12-11T21:45:03Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدم الهدنة وتبادل الأسرى كاتفاق متبادل بين الطرفين.",
+   "framing_en": "Presents the truces and prisoner swap as a mutual agreement between both sides."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14VUZobzJYWmpQQ1d4VmpPbHVpWlVIejNlVEN1MTYwdVk1cC1zU241bUpKdkNNd01kdTl5dEN3bEoxR2VEUnRuMFVTbGlJSXR5WDJ2ZllyamNYNVNuVUpn?oc=5",
+   "title": "بوادر هدنة في أوكرانيا خلال فترة الأعياد",
+   "title_en": "Signs of a truce in Ukraine over the holiday period",
+   "image": "",
+   "publisher_url": "https://al-ain.com/article/new-ukraine-putin-trump",
+   "photo": "https://cdn.al-ain.com/images/2026/12/11/113-223803-new-ukraine-putin-trump_700x400.jpg",
+   "published_at": "2026-12-11T18:38:04Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ملطّخة بالدماء",
+     "text_en": "stained with blood",
+     "why_ar": "وصف حسي لآثار الضربة على الحافلة",
+     "why_en": "Vivid description of the strike's aftermath on the bus"
+    }
+   ],
+   "framing_ar": "يقدم الهدنة كتوافق يقترب بمبادرة أمريكية، مع إبراز أن أوكرانيا لم تعلن موقفها.",
+   "framing_en": "Presents the truce as an emerging US-initiated consensus, noting Ukraine had not stated its position."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV1hJaGxUdFpHbkZJU1BBQ0hkRDFQUXVWUDhCbnM3Yk1QZDlZclNyR1p5MmdQRzJudENaSHhnYzc1dTBSMU92Ylp6aUdMSEtuUTBycnBYb2N1Mnp4SVJWeG8zQjZpRTRHRld5ek1YYXRjMjk0c2xVaGp5UVpGdHJPNmd1T0ZPV3hLT0w3Vmhnc0tnTWhhYkd4UUp3TGtTaUo5b3lsSkhwN0Y?oc=5",
+   "title": "ترامب: بوتين وافق على وقف إطلاق النار لفترتين بأوكرانيا",
+   "title_en": "Trump: Putin agreed to a ceasefire for two periods in Ukraine",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/11/trump-putin-agreed-to-two-temporary-ceasefires-in-ukraine",
+   "published_at": "2026-12-11T17:59:35Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل إعلان ترامب منسوباً إليه دون إضافات.",
+   "framing_en": "Relays Trump's announcement, attributed, without additions.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1910667-%D8%AA%D8%B5%D8%A7%D9%84-%D9%8445-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%8A%D8%AA%D9%88%D8%A7%D9%81%D9%82%D8%A7%D9%86-%D9%87%D8%AF%D9%86%D8%AA%D9%8A%D9%86",
+   "title": "اتصال لـ45 دقيقة.. ترامب وبوتين يتوافقان على هدنتين",
+   "title_en": "A 45-minute call.. Trump and Putin reach accord on two truces",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/11/1910670/1200/630/1-1910670.jpg",
+   "published_at": "2026-12-11T17:58:29Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "هدية رائعة",
+     "text_en": "a wonderful gift",
+     "why_ar": "وصف ترامب الإيجابي لاتفاق الأسرى منقولاً",
+     "why_en": "Trump's upbeat description of the prisoner deal, quoted"
+    }
+   ],
+   "framing_ar": "يقدم الهدنة تفاهماً ثنائياً بين ترامب وبوتين ويبرز دور أبوظبي في مفاوضات الأسرى.",
+   "framing_en": "Presents the truce as a Trump–Putin understanding and highlights Abu Dhabi's role in the prisoner talks."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "قال ترامب إن بوتين وافق على هدنتين في أوكرانيا خلال أعياد نهاية العام بعد اتصال هاتفي بينهما.",
+   "text_en": "Trump said Putin agreed to two truces in Ukraine over the year-end holidays after a phone call between them.",
+   "highlights_ar": [
+    "ترامب",
+    "بوتين",
+    "هدنتين"
+   ],
+   "highlights_en": [
+    "Trump",
+    "Putin",
+    "two truces"
+   ]
+  },
+  {
+   "text_ar": "تمتد الهدنتان من 31 ديسمبر إلى 2 يناير ومن 6 إلى 8 يناير، بينما لا تزال هدنة 24-26 ديسمبر قيد الدراسة.",
+   "text_en": "The truces run from Dec 31 to Jan 2 and Jan 6 to 8, while a Dec 24–26 truce is still under consideration.",
+   "highlights_ar": [
+    "31 ديسمبر إلى 2 يناير",
+    "6 إلى 8 يناير",
+    "24-26 ديسمبر"
+   ],
+   "highlights_en": [
+    "Dec 31 to Jan 2",
+    "Jan 6 to 8",
+    "Dec 24–26"
+   ]
+  },
+  {
+   "text_ar": "أعرب زيلينسكي عن تأييده لوقف إطلاق النار وأمله في أن يفتح الطريق إلى سلام دائم.",
+   "text_en": "Zelensky expressed support for the ceasefire and hope it opens the way to a lasting peace.",
+   "highlights_ar": [
+    "زيلينسكي",
+    "سلام دائم"
+   ],
+   "highlights_en": [
+    "Zelensky",
+    "lasting peace"
+   ]
+  },
+  {
+   "text_ar": "أُعلن عن تبادل 3404 أسرى بواقع 1702 من كل جانب.",
+   "text_en": "An exchange of 3,404 prisoners was announced, 1,702 from each side.",
+   "highlights_ar": [
+    "تبادل 3404 أسرى",
+    "1702"
+   ],
+   "highlights_en": [
+    "exchange of 3,404 prisoners",
+    "1,702"
+   ]
+  },
+  {
+   "text_ar": "قُتل أربعة أشخاص بينهم ضباط كبار في تفجير سيارة مفخخة في كييف، واتهمت أوكرانيا روسيا بالوقوف وراءه.",
+   "text_en": "Four people, including senior officers, were killed in a car bombing in Kyiv, which Ukraine blamed on Russia.",
+   "highlights_ar": [
+    "أربعة أشخاص",
+    "تفجير سيارة مفخخة",
+    "كييف"
+   ],
+   "highlights_en": [
+    "Four people",
+    "car bombing",
+    "Kyiv"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "بوتين هو من اقترح الهدنتين وترامب أيّد الاقتراح، بحسب الكرملين.",
+   "claim_en": "Putin proposed the truces and Trump endorsed them, according to the Kremlin.",
+   "asserted_by": [
+    "european",
+    "uae"
+   ],
+   "disputed_by": [
+    "qatar",
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic",
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "أوكرانيا وافقت على الهدنتين.",
+   "claim_en": "Ukraine has agreed to the truces.",
+   "asserted_by": [
+    "european",
+    "qatar"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "bbc-news-arabic",
+    "france-24-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "إدارة ترامب لا تريد انتصار أوكرانيا في الحرب، بحسب زيلينسكي.",
+   "claim_en": "The Trump administration does not want Ukraine to win the war, according to Zelensky.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وقف القتال المؤقت",
+   "concept_en": "The temporary halt in fighting",
+   "terms": [
+    {
+     "term": "هدنة",
+     "term_en": "truce",
+     "camps": [
+      "european",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "al-arabiya",
+      "asharq-al-awsat",
+      "france-24-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "وقف إطلاق النار",
+     "term_en": "ceasefire",
+     "camps": [
+      "european",
+      "qatar",
+      "united-states"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "bbc-news-arabic",
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "تفجير السيارة في كييف",
+   "concept_en": "The car blast in Kyiv",
+   "terms": [
+    {
+     "term": "هجوم إرهابي",
+     "term_en": "terrorist attack",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "عملاً إرهابياً",
+     "term_en": "terrorist act",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "تفجير سيارة",
+     "term_en": "car bombing",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الحرب",
+   "concept_en": "The war",
+   "terms": [
+    {
+     "term": "حربها الشاملة على البلاد",
+     "term_en": "its (Russia's) full-scale war on the country",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "الحرب بينهما",
+     "term_en": "the war between them",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "الحرب في أوكرانيا",
+     "term_en": "the war in Ukraine",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "qatar",
+   "villain_ar": "روسيا، مع انتقاد لإدارة ترامب عبر تصريحات زيلينسكي",
+   "villain_en": "Russia, with criticism of the Trump administration via Zelensky",
+   "victim_ar": "أوكرانيا والمدنيون الأوكرانيون",
+   "victim_en": "Ukraine and Ukrainian civilians",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "روسيا (بحسب الاتهام الأوكراني بالتفجير)",
+   "villain_en": "Russia (per Ukraine's bombing accusation)",
+   "victim_ar": "الضباط الأوكرانيون القتلى",
+   "victim_en": "The Ukrainian officers killed",
+   "hero_ar": "ترامب كوسيط",
+   "hero_en": "Trump as broker"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "روسيا (ضربات الحافلات والتفجير المنسوب إليها)",
+   "villain_en": "Russia (bus strikes and the bombing attributed to it)",
+   "victim_ar": "المدنيون والعسكريون الأوكرانيون",
+   "victim_en": "Ukrainian civilians and officers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "ضحايا زابوريجيا وعائلات الأسرى",
+   "victim_en": "Zaporizhzhia victims and prisoners' families",
+   "hero_ar": "ترامب وبوتين كصانعي اتفاق",
+   "hero_en": "Trump and Putin as deal-makers"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-ain-news",
+   "reason_en": "Backed by the UAE, a party to this story (Abu Dhabi hosted the prisoner-exchange talks, per Sky News Arabia).",
+   "reason_ar": "مدعومة من الإمارات، وهي طرف في هذه القصة (استضافت أبوظبي مفاوضات تبادل الأسرى بحسب سكاي نيوز عربية)."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "reason_en": "Backed by the UAE, a party to this story (Abu Dhabi hosted the prisoner-exchange talks, per Sky News Arabia).",
+   "reason_ar": "مدعومة من الإمارات، وهي طرف في هذه القصة (استضافت أبوظبي مفاوضات تبادل الأسرى بحسب سكاي نيوز عربية)."
+  }
+ ],
+ "quiz": {
+  "article_index": 6,
+  "outlet_id": "france-24-arabic",
+  "camp": "european",
+  "headline": "الحرب في أوكرانيا: بوتين وزيلينسكي يوافقان على هدنتين وتبادل الأسرى خلال أعياد نهاية العام",
+  "headline_en": "War in Ukraine: Putin and Zelensky agree to two truces and a prisoner exchange over year-end holidays",
+  "why_en": "The headline opens with the series label \"The war in Ukraine:\" and pairs Putin and Zelensky as joint parties agreeing to the truces, giving both leaders equal billing instead of centring Trump's announcement.",
+  "why_ar": "يبدأ العنوان بعبارة التصنيف \"الحرب في أوكرانيا:\" ويضع بوتين وزيلينسكي معاً طرفين يوافقان على الهدنتين، فيمنح الزعيمين المكانة نفسها بدلاً من أن يتمحور حول إعلان ترامب."
+ },
+ "visuals": {
+  "summary_en": "Most photos centre the leaders involved (Zelensky, Trump, Putin), while Asharq Al-Awsat shows the aftermath of the Kyiv car bombing with a body at the scene, and BBC Arabic illustrates the holiday theme with a festive scene rather than the war.",
+  "summary_ar": "تركّز معظم الصور على القادة المعنيين (زيلينسكي وترامب وبوتين)، بينما تعرض الشرق الأوسط آثار تفجير السيارة في كييف مع جثة في الموقع، وتوضّح بي بي سي عربي موضوع الأعياد بمشهد احتفالي بعيد عن الحرب.",
+  "by_camp": [
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera shows Zelensky speaking and gesturing at Chatham House, putting his appeal to Trump in front.",
+    "line_ar": "تعرض الجزيرة زيلينسكي متحدثًا ومشيرًا بيده في تشاتام هاوس، مبرزةً مناشدته لترامب."
+   },
+   {
+    "camp": "european",
+    "line_en": "BBC Arabic and France 24 mix a festive Christmas scene, a Ukrainian villager, and a sombre Zelensky, leaning toward the human and holiday side.",
+    "line_ar": "تمزج بي بي سي عربي وفرانس 24 بين مشهد احتفالي بعيد الميلاد وقروي أوكراني وزيلينسكي بملامح جادة، مع ميل إلى الجانب الإنساني والاحتفالي."
+   },
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat shows police at a burnt-out car in Kyiv with a body on the ground, putting the violence alongside the truce news.",
+    "line_ar": "تعرض الشرق الأوسط الشرطة عند سيارة محترقة في كييف وجثة على الأرض، واضعةً العنف إلى جانب خبر الهدنة."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Al-Ain and Sky News Arabia show Trump alone and Trump with Putin, framing the truce as a deal between leaders.",
+    "line_ar": "تعرض العين وسكاي نيوز عربية ترامب منفردًا وترامب مع بوتين، مقدّمتين الهدنة كتفاهم بين الزعيمين."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b1ce17f86d62-1797054847.jpg?resize=1920%2C1440",
+    "article_url": "https://www.aljazeera.net/news/2026/12/12/%d8%a8%d8%a7%d9%84%d8%aa%d8%b2%d8%a7%d9%85%d9%86-%d9%85%d8%b9-%d9%85%d9%82%d8%aa%d8%b1%d8%ad%d8%a7%d8%aa-%d8%a7%d9%84%d9%87%d8%af%d9%86%d8%a9-%d8%b2%d9%8a%d9%84%d9%8a%d9%86%d8%b3%d9%83%d9%8a?traffic_source=rss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Zelensky gestures while speaking in front of a Chatham House backdrop.",
+    "description_ar": "زيلينسكي يشير بيده أثناء حديثه أمام خلفية تشاتام هاوس.",
+    "emphasis_en": "Puts Zelensky's appeal and voice at the centre.",
+    "emphasis_ar": "يضع مناشدة زيلينسكي وصوته في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/7354/live/8cbfd930-f5f2-11f1-8975-9b815e03aed8.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c6wy4m1x2mwpo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "A young woman in earmuffs looks up at a lit Christmas tree.",
+    "description_ar": "شابة ترتدي واقيات أذن تنظر إلى شجرة ميلاد مضاءة.",
+    "emphasis_en": "Illustrates the holiday theme; not a picture of the war or the truce itself.",
+    "emphasis_ar": "يوضح أجواء الأعياد، وليس صورة من الحرب أو الهدنة نفسها.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "no"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1910120.jpeg.webp?VersionId=JWw4IDMzP.0uj7zvyJKdBpgnLWCUWNpp",
+    "article_url": "https://aawsat.com/node/5351763",
+    "depicts": [
+     "destruction",
+     "casualties",
+     "security_forces"
+    ],
+    "description_en": "Police examine a burnt-out car in Kyiv, with a body lying on the street behind tape.",
+    "description_ar": "شرطة تفحص سيارة محترقة في كييف وجثة ملقاة على الشارع خلف شريط أمني.",
+    "emphasis_en": "Puts the Kyiv car bombing and its human toll next to the truce headline.",
+    "emphasis_ar": "يضع تفجير السيارة في كييف وضحيته إلى جانب عنوان الهدنة.",
+    "intensity": 2,
+    "graphic": true,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/ad54adc6-f5aa-11f1-8463-f11af202405b/w:1024/p:16x9/AR-20261211-220644-220831-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261211-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D9%87%D8%AF%D9%86%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D9%88%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%A3%D9%85%D9%84%D9%87%D9%85%D8%A7-%D9%81%D8%B1%D8%B5%D8%A9-%D9%84%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "A man in a woollen hat stands by a worn house, with a caption on the prisoner exchange.",
+    "description_ar": "رجل يعتمر قبعة صوفية يقف قرب منزل متهالك، مع تعليق عن تبادل الأسرى.",
+    "emphasis_en": "Puts an ordinary Ukrainian's life in a war area in front of the reader.",
+    "emphasis_ar": "يضع حياة مواطن أوكراني عادي في منطقة حرب أمام القارئ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/3be3ad8c-f5a9-11f1-a5ba-af8654021c81/w:1024/p:16x9/2026-12-08T105505Z-1825930482-RC2M3PA6JFXC-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261211-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%A3%D9%85%D9%84%D9%87%D9%85%D8%A7-%D9%81%D8%B1%D8%B5%D8%A9-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Zelensky stands with a serious look in front of a civil protection shelter sign.",
+    "description_ar": "زيلينسكي يقف بملامح جادة أمام لافتة ملاجئ الحماية المدنية.",
+    "emphasis_en": "Shows Zelensky as a sombre leader, with civil protection in the background.",
+    "emphasis_ar": "يظهر زيلينسكي قائدًا جادًا مع إشارة الحماية المدنية في الخلفية.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 7,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/11/113-223803-new-ukraine-putin-trump_700x400.jpg",
+    "article_url": "https://al-ain.com/article/new-ukraine-putin-trump",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Close-up of Trump with a stern expression.",
+    "description_ar": "لقطة مقربة لترامب بملامح صارمة.",
+    "emphasis_en": "Puts Trump at the centre as the one announcing the truce.",
+    "emphasis_ar": "يضع ترامب في المركز بوصفه من أعلن الهدنة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 9,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/11/1910670/1200/630/1-1910670.jpg",
+    "article_url": "https://www.skynewsarabia.com/world/1910667-%D8%AA%D8%B5%D8%A7%D9%84-%D9%8445-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%8A%D8%AA%D9%88%D8%A7%D9%81%D9%82%D8%A7%D9%86-%D9%87%D8%AF%D9%86%D8%AA%D9%8A%D9%86",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Trump and Putin face each other in conversation outdoors.",
+    "description_ar": "ترامب وبوتين يتحادثان وجهًا لوجه في الهواء الطلق.",
+    "emphasis_en": "Frames the truce as an understanding between the two leaders.",
+    "emphasis_ar": "يقدّم الهدنة كتفاهم بين الزعيمين.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

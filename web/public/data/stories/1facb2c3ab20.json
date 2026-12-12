@@ -1,64 +1,104 @@
 {
  "id": "1facb2c3ab20",
- "headline_ar": "ترامب يهنئ آيزنكوت ويدعوه لزيارة البيت الأبيض",
- "headline_en": "Trump congratulates Eisenkot and invites him to the White House",
- "summary_ar": "هنأ الرئيس الأميركي دونالد ترامب غادي آيزنكوت بعد أدائه اليمين رئيسا لوزراء إسرائيل، ودعاه إلى البيت الأبيض خلال اتصال هاتفي. وأكد الجانبان أهمية التحالف بين البلدين، فيما لم يُحدَّد موعد للزيارة وفق إحدى الروايات.",
- "summary_en": "US President Donald Trump congratulated Gadi Eisenkot after he was sworn in as Israel's prime minister and invited him to the White House in a phone call. Both sides stressed the alliance between the two countries; one report says no date was set for the visit.",
+ "headline_ar": "ترامب يدعو رئيس الوزراء الإسرائيلي الجديد آيزنكوت إلى البيت الأبيض",
+ "headline_en": "Trump invites new Israeli PM Eisenkot to the White House",
+ "summary_ar": "دعا الرئيس الأمريكي دونالد ترامب رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت إلى زيارة البيت الأبيض بعد خروج نتنياهو من السلطة. ركزت التغطية الإماراتية على ملفات إيران وغزة وعلى حزمة دعم أمريكية محتملة، بينما اكتفت المنافذ الإسرائيلية بعناوين عن الدعوة وموعد لقاء محتمل.",
+ "summary_en": "US President Donald Trump invited new Israeli Prime Minister Gadi Eisenkot to the White House after Netanyahu left office. UAE-based coverage focused on Iran, Gaza and a possible US support package, while Israeli outlets ran only headlines on the invitation and a possible meeting date.",
  "first_seen": "2026-12-10T19:06:43Z",
- "last_updated": "2026-12-11T14:00:13Z",
- "article_count": 5,
- "outlet_count": 5,
+ "last_updated": "2026-12-12T05:46:34Z",
+ "article_count": 4,
+ "outlet_count": 3,
  "coverage": {
-  "european": 1,
-  "israel": 2,
-  "uae": 1,
-  "united-states": 1
+  "uae": 2,
+  "israel": 2
  },
  "missing_camps": [
   "saudi-arabia",
   "qatar",
   "iran-allies",
+  "european",
+  "united-states",
   "independent"
  ],
- "blindspot": null,
- "emotion_avg": 7,
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "uae",
+   "israel"
+  ],
+  "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 15,
  "emotion_by_camp": {
-  "european": 8,
-  "israel": 4,
-  "uae": 12,
-  "united-states": 8
+  "uae": 25,
+  "israel": 5
  },
  "tags": [
   "Israel",
   "United States",
-  "Diplomacy",
-  "Israeli Politics"
+  "Iran",
+  "Gaza"
  ],
  "tags_ar": [
   "إسرائيل",
   "الولايات المتحدة",
-  "دبلوماسية",
-  "السياسة الإسرائيلية"
+  "إيران",
+  "غزة"
  ],
- "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2026/12/10/1910198/1200/630/1-1910198.png",
-  "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/middle-east/1910472-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D9%86%D8%A6-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%8A%D8%AF%D8%B9%D9%88%D9%87-%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6"
- },
+ "image": null,
  "articles": [
   {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261211-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D9%83%D9%8A%D9%81-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
-   "title": "ترامب يدعو آيزنكوت إلى البيت الأبيض… كيف استقبل العالم الحكومة الإسرائيلية الجديدة؟",
-   "title_en": "Trump invites Eisenkot to the White House… How did the world receive the new Israeli government?",
-   "image": "https://s.france24.com/media/display/8503e596-f558-11f1-9711-f11af202405b/w:1024/p:16x9/AR-20261211-100320-100519-CS.jpg",
-   "published_at": "2026-12-11T14:00:13Z",
-   "via": "rss",
-   "emotion": 8,
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SVEUyQVMwekptaW84VHNQTzZQV1dYQ0hEelpnZ0ZuLTRnNG91Rk1yYnFDWE40djJuUE04Y0ttbGtmOUR2bU5TYTdfNExSd2x3RC1NVThR?oc=5",
+   "title": "إيران وغزة \"في قلب المواجهة\".. ماذا يحمل لقاء ترامب وآيزنكوت بواشنطن؟",
+   "title_en": "Iran and Gaza \"at the heart of the confrontation\"... What does the Trump–Eisenkot meeting in Washington hold?",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/world/pgkjl0g",
+   "photo": "https://cdn.eremnews.com/media/eb6f92a7-4b73-4dc4-9a20-74cf4c919142_v3",
+   "published_at": "2026-12-12T05:46:34Z",
+   "via": "google_news",
+   "emotion": 20,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يضع الدعوة ضمن ردود الفعل الدولية على الحكومة الجديدة، بما فيها المواقف الأوروبية والفلسطينية.",
-   "framing_en": "Places the invitation within international reactions to the new government, including European and Palestinian views."
+   "loaded_phrases": [
+    {
+     "text": "في قلب المواجهة",
+     "text_en": "at the heart of the confrontation",
+     "why_ar": "صياغة درامية تصور اللقاء كساحة صراع",
+     "why_en": "Dramatic wording casting the meeting as a battleground"
+    }
+   ],
+   "framing_ar": "يصور اللقاء كاختبار أول للعلاقة الأمريكية الإسرائيلية بعد نتنياهو في ظل ائتلاف هش وملفات إيران وغزة.",
+   "framing_en": "Frames the meeting as a first test of US-Israel ties after Netanyahu, amid a fragile coalition and the Iran and Gaza files."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55dm5KcUZldGp6SHpvcTc5M2FwV2hNVHdPNm9rWm9Udkh5ajdDUkpPdUNmZXdZUF9QV2xYWFRlN3VONkpkQUFKZF9HamYtb09EdEt1SWRn?oc=5",
+   "title": "مصادر أمريكية لـ\"إرم نيوز\": ترامب يستعد لإعلان \"حزمة دعم\" خلال زيارة آيزنكوت",
+   "title_en": "US sources to \"Erem News\": Trump preparing to announce a \"support package\" during Eisenkot's visit",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/world/8oa24dt",
+   "photo": "https://cdn.eremnews.com/media/37387849-24ed-47d9-b2c5-c16f3f812bfc_v3",
+   "published_at": "2026-12-11T14:18:31Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "التهديد الإيراني",
+     "text_en": "the Iranian threat",
+     "why_ar": "يتبنى توصيف إيران كتهديد دون نسبه لمصدر",
+     "why_en": "Adopts the framing of Iran as a threat without attribution"
+    },
+    {
+     "text": "ضغوط عسكرية وضعها عليه نتنياهو",
+     "text_en": "military pressures Netanyahu placed on him",
+     "why_ar": "يصور نتنياهو عبئاً على ترامب",
+     "why_en": "Casts Netanyahu as a burden on Trump"
+    }
+   ],
+   "framing_ar": "يقدم آيزنكوت شريكاً قد يساعد ترامب على الخروج من الحرب مع إيران وتنفيذ خطته في غزة، مع دعم أمريكي مرتقب.",
+   "framing_en": "Presents Eisenkot as a partner who may help Trump exit the Iran war and implement his Gaza plan, backed by expected US support."
   },
   {
    "outlet_id": "makan-33",
@@ -68,65 +108,30 @@
    "image": "",
    "published_at": "2026-12-11T07:22:54Z",
    "via": "google_news",
-   "emotion": 3,
+   "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر مباشر عن الدعوة دون تفاصيل.",
-   "framing_en": "A plain report of the invitation without detail."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1910472-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D9%86%D8%A6-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%8A%D8%AF%D8%B9%D9%88%D9%87-%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
-   "title": "ترامب يهنئ آيزنكوت ويدعوه لزيارة البيت الأبيض",
-   "title_en": "Trump congratulates Eisenkot and invites him to visit the White House",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/10/1910198/1200/630/1-1910198.png",
-   "published_at": "2026-12-10T23:17:48Z",
-   "via": "rss",
-   "emotion": 12,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "العدوان الإيراني",
-     "text_en": "Iranian aggression",
-     "why_ar": "وصف سلبي لإيران منقول من بيان السفارة الأميركية.",
-     "why_en": "Negative label for Iran, quoted from the US embassy statement."
-    }
-   ],
-   "framing_ar": "يقدم الاتصال كتأكيد للتحالف الأميركي الإسرائيلي مع الإشارة إلى اتفاقيات أبراهام وخطة غزة.",
-   "framing_en": "Presents the call as reaffirming the US-Israel alliance, citing the Abraham Accords and the Gaza plan."
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejNUa25aSWZTT0pmOHN4QXpiZW80MThEczlzdWhabXF1ZkJYbkY0aTNHLVJNQVFnVDB1NEl2dnA1VHlJbVgtakxPRS1lRkpLRldaRmd4NHNVVkdUS2kxeWhDWWZTbUNQWFR6U2RvWkx3aGMwbkV6UHdCbzU4Nng2Rnl0QXo0ME5PSnNOb3JlYm1TT1JhZTlsei1lZ0s0WmMtR2JLVW1XOTFrZw?oc=5",
-   "title": "\"أول اتصال\" بين ترامب ورئيس وزراء إسرائيل الجديد بعد رحيل نتنياهو",
-   "title_en": "\"First call\" between Trump and Israel's new prime minister after Netanyahu's departure",
-   "image": "",
-   "published_at": "2026-12-10T22:59:19Z",
-   "via": "google_news",
-   "emotion": 8,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يبرز الاتصال كبداية مرحلة ما بعد نتنياهو.",
-   "framing_en": "Highlights the call as the start of the post-Netanyahu era."
+   "framing_ar": "خبر مقتضب يقتصر على الدعوة.",
+   "framing_en": "Brief report limited to the invitation."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSGNkd3ZxNWRZelRXLUtia2dwNFVxY3ljSnVHY3FrZnE3RDEya0RtUC1PVjZvVEZiSE9wS1ZVeXlSSExJY3E1T0NzVDFPN0RLbWlRT2F6LVM2VDZwaTBsSE90VTVkLXFhbUpTWXowUEhGb0FZbm1UXzNzbkVjSVZmcFFqNjVUVHlhUEE?oc=5",
    "title": "مصادر مطلعة لـi24NEWS: لقاء محتمل بين آيزنكوت وترامب قبل نهاية الشهر",
-   "title_en": "Informed sources to i24NEWS: possible Eisenkot-Trump meeting before the end of the month",
+   "title_en": "Informed sources to i24NEWS: possible Eisenkot–Trump meeting before the end of the month",
    "image": "",
    "published_at": "2026-12-10T19:06:43Z",
    "via": "google_news",
    "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يركز على توقيت اللقاء المرتقب استنادا إلى مصادر خاصة.",
-   "framing_en": "Focuses on the timing of the expected meeting, citing its own sources."
+   "framing_ar": "يركز على توقيت اللقاء المحتمل نقلاً عن مصادر مطلعة.",
+   "framing_en": "Focuses on the timing of the possible meeting, citing informed sources."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "ترامب دعا آيزنكوت لزيارة البيت الأبيض.",
+   "text_ar": "ترامب دعا آيزنكوت إلى زيارة البيت الأبيض.",
    "text_en": "Trump invited Eisenkot to visit the White House.",
    "highlights_ar": [
     "ترامب",
@@ -140,34 +145,22 @@
    ]
   },
   {
-   "text_ar": "آيزنكوت هو رئيس الوزراء الإسرائيلي الجديد.",
-   "text_en": "Eisenkot is Israel's new prime minister.",
+   "text_ar": "آيزنكوت هو رئيس الوزراء الإسرائيلي الجديد ومن المرتقب عقد لقاء بينه وبين ترامب.",
+   "text_en": "Eisenkot is the new Israeli prime minister and a meeting with Trump is expected.",
    "highlights_ar": [
-    "آيزنكوت",
-    "رئيس الوزراء الإسرائيلي الجديد"
+    "رئيس الوزراء الإسرائيلي الجديد",
+    "لقاء"
    ],
    "highlights_en": [
-    "Eisenkot",
-    "new prime minister"
-   ]
-  },
-  {
-   "text_ar": "جرى أول اتصال بين الرجلين بعد تولي آيزنكوت منصبه.",
-   "text_en": "The two men held a first call after Eisenkot took office.",
-   "highlights_ar": [
-    "أول اتصال",
-    "منصبه"
-   ],
-   "highlights_en": [
-    "first call",
-    "took office"
+    "new Israeli prime minister",
+    "meeting"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "قد يُعقد لقاء بين آيزنكوت وترامب قبل نهاية الشهر",
-   "claim_en": "An Eisenkot-Trump meeting may take place before the end of the month",
+   "claim_ar": "قد يُعقد لقاء آيزنكوت وترامب قبل نهاية الشهر.",
+   "claim_en": "The Eisenkot–Trump meeting may take place before the end of the month.",
    "asserted_by": [
     "israel"
    ],
@@ -178,45 +171,28 @@
     "i24news-arabic"
    ],
    "disputed_by_outlets": [
-    "sky-news-arabia"
+    "erem-news"
    ]
-  }
- ],
- "word_choices": [
+  },
   {
-   "concept_ar": "انتقال السلطة في إسرائيل",
-   "concept_en": "The change of government in Israel",
-   "terms": [
-    {
-     "term": "بعد رحيل نتنياهو",
-     "term_en": "after Netanyahu's departure",
-     "camps": [
-      "united-states"
-     ],
-     "outlets": [
-      "cnn-arabic"
-     ]
-    },
-    {
-     "term": "بعد أداء اليمين",
-     "term_en": "after taking the oath",
-     "camps": [
-      "european",
-      "uae"
-     ],
-     "outlets": [
-      "france-24-arabic",
-      "sky-news-arabia"
-     ]
-    }
-   ]
+   "claim_ar": "ترامب يستعد لإعلان حزمة دعم وضمانات أمنية لآيزنكوت خلال الزيارة.",
+   "claim_en": "Trump is preparing to announce a support package and security guarantees for Eisenkot during the visit.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
   }
  ],
+ "word_choices": [],
  "blame_map": [
   {
-   "camp": "european",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
+   "camp": "uae",
+   "villain_ar": "التهديد الإيراني، وضمنياً نتنياهو",
+   "villain_en": "The Iranian threat, and implicitly Netanyahu",
    "victim_ar": "لا أحد",
    "victim_en": "none",
    "hero_ar": "لا أحد",
@@ -230,95 +206,72 @@
    "victim_en": "none",
    "hero_ar": "لا أحد",
    "hero_en": "none"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "إيران (في بيان أميركي منقول)",
-   "villain_en": "Iran (in a quoted US statement)",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "united-states",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel's prime minister is the invited party).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (رئيس الوزراء الإسرائيلي هو الطرف المدعو)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's new prime minister is the invitee to Washington).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (رئيس الحكومة الإسرائيلية الجديد هو المدعو إلى واشنطن)."
   },
   {
    "outlet_id": "makan-33",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel's prime minister is the invited party).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (رئيس الوزراء الإسرائيلي هو الطرف المدعو)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's new prime minister is the invitee to Washington).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (رئيس الحكومة الإسرائيلية الجديد هو المدعو إلى واشنطن)."
   }
  ],
  "quiz": {
-  "article_index": 3,
-  "outlet_id": "cnn-arabic",
-  "camp": "united-states",
-  "headline": "\"أول اتصال\" بين ترامب ورئيس وزراء إسرائيل الجديد بعد رحيل نتنياهو",
-  "headline_en": "\"First call\" between Trump and Israel's new prime minister after Netanyahu's departure",
-  "why_en": "The headline frames the call as a \"first contact\" and highlights it as coming \"after Netanyahu's departure,\" centering the US-Israel relationship transition rather than the invitation itself.",
-  "why_ar": "يصف العنوان المكالمة بأنها \"أول اتصال\" ويبرز أنها جاءت \"بعد رحيل نتنياهو\"، مركّزاً على انتقال العلاقة الأمريكية الإسرائيلية بدلاً من الدعوة نفسها."
+  "article_index": 0,
+  "outlet_id": "erem-news",
+  "camp": "uae",
+  "headline": "إيران وغزة \"في قلب المواجهة\".. ماذا يحمل لقاء ترامب وآيزنكوت بواشنطن؟",
+  "headline_en": "Iran and Gaza \"at the heart of the confrontation\"... What does the Trump–Eisenkot meeting in Washington hold?",
+  "why_en": "The headline foregrounds Iran and Gaza as being \"at the heart of the confrontation,\" framing the visit around regional issues instead of simply reporting the invitation.",
+  "why_ar": "يضع العنوان إيران وغزة \"في قلب المواجهة\" في الصدارة، فيقدّم الزيارة من زاوية القضايا الإقليمية بدلاً من الاكتفاء بنقل خبر الدعوة."
  },
  "visuals": {
-  "summary_en": "France 24 Arabic used what appears to be archive footage of Gulf officials greeting an Israeli visitor at an airport, framing the story around regional reception. Sky News Arabia used a composite of Trump and Eisenkot facing each other, centring the two leaders themselves.",
-  "summary_ar": "استخدمت فرانس 24 عربي ما يبدو لقطات أرشيفية لمسؤولين خليجيين يستقبلون زائرا إسرائيليا في مطار، فأبرزت زاوية الاستقبال الإقليمي، بينما استخدمت سكاي نيوز عربية صورة مركبة لترامب وآيزنكوت متقابلين، فوضعت الزعيمين في الواجهة.",
+  "summary_en": "Erem News, the only outlet here with photos, illustrated both stories with portraits of Trump and Eisenkot. The images put the two leaders at the centre and show no scenes from Gaza or Iran.",
+  "summary_ar": "استخدم موقع إرم نيوز، وهو المنفذ الوحيد هنا الذي نشر صوراً، صوراً شخصية لترامب وآيزنكوت في القصتين. تضع الصور الزعيمين في الواجهة، ولا تعرض أي مشاهد من غزة أو إيران.",
   "by_camp": [
    {
-    "camp": "european",
-    "line_en": "France 24 Arabic showed an airport welcome of an Israeli official by Gulf dignitaries, apparently file footage rather than this event.",
-    "line_ar": "عرضت فرانس 24 عربي استقبالا في مطار لمسؤول إسرائيلي من قبل مسؤولين خليجيين، ويبدو أنها لقطات أرشيفية لا تخص هذا الحدث."
-   },
-   {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed a side-by-side composite of Trump and Eisenkot, putting the two leaders at the centre.",
-    "line_ar": "عرضت سكاي نيوز عربية صورة مركبة لترامب وآيزنكوت جنبا إلى جنب، واضعة الزعيمين في صدارة المشهد."
+    "line_en": "Erem News showed Trump and Eisenkot side by side as leaders, once as a dark stylised composite and once as a split image with Israeli flags.",
+    "line_ar": "عرض إرم نيوز ترامب وآيزنكوت جنباً إلى جنب بوصفهما زعيمين، مرة في تركيب فني داكن ومرة في صورة مقسومة مع أعلام إسرائيلية."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/8503e596-f558-11f1-9711-f11af202405b/w:1024/p:16x9/AR-20261211-100320-100519-CS.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261211-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D9%83%D9%8A%D9%81-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/eb6f92a7-4b73-4dc4-9a20-74cf4c919142_v3",
+    "article_url": "https://www.eremnews.com/news/world/pgkjl0g",
     "depicts": [
      "officials"
     ],
-    "description_en": "Men in Gulf dress greet a suited man beside a plane's red-carpeted stairs at an airport.",
-    "description_ar": "رجال بالزي الخليجي يستقبلون رجلا ببدلة رسمية قرب سلم طائرة مفروش بالسجاد الأحمر في مطار.",
-    "emphasis_en": "Puts Israeli-Gulf diplomatic ties in front of the reader rather than the Trump-Eisenkot call; it does not show Eisenkot or Trump.",
-    "emphasis_ar": "تضع العلاقات الدبلوماسية الإسرائيلية الخليجية أمام القارئ بدل الاتصال بين ترامب وآيزنكوت، ولا تظهر آيزنكوت أو ترامب.",
+    "description_en": "A stylised composite of Eisenkot and Trump, close together against a dark, moody background.",
+    "description_ar": "تركيب فني لآيزنكوت وترامب متقاربين على خلفية داكنة.",
+    "emphasis_en": "Presents the meeting as a weighty face-to-face encounter between the two leaders.",
+    "emphasis_ar": "يقدّم اللقاء بوصفه مواجهة جدية وجهاً لوجه بين الزعيمين.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "no"
+    "matches_story": "yes"
    },
    {
-    "article_index": 2,
-    "outlet_id": "sky-news-arabia",
+    "article_index": 1,
+    "outlet_id": "erem-news",
     "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/10/1910198/1200/630/1-1910198.png",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1910472-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D9%86%D8%A6-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%8A%D8%AF%D8%B9%D9%88%D9%87-%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+    "url": "https://cdn.eremnews.com/media/37387849-24ed-47d9-b2c5-c16f3f812bfc_v3",
+    "article_url": "https://www.eremnews.com/news/world/8oa24dt",
     "depicts": [
      "officials"
     ],
-    "description_en": "A composite image of Donald Trump and Gadi Eisenkot in suits facing each other against a dark background.",
-    "description_ar": "صورة مركبة لدونالد ترامب وغادي آيزنكوت ببدلات رسمية متقابلين أمام خلفية داكنة.",
-    "emphasis_en": "Centres the personal relationship between the two leaders named in the story.",
-    "emphasis_ar": "تبرز العلاقة الشخصية بين الزعيمين المذكورين في الخبر.",
+    "description_en": "A split image: Trump in a dark coat on the left, and Eisenkot speaking at a podium in front of Israeli flags on the right.",
+    "description_ar": "صورة مقسومة: ترامب بمعطف داكن على اليسار، وآيزنكوت يتحدث من منصة أمام أعلام إسرائيلية على اليمين.",
+    "emphasis_en": "Pairs the two leaders in official settings, placing Eisenkot in the role of Israel's head of government.",
+    "emphasis_ar": "تجمع الزعيمين في إطار رسمي، وتُظهر آيزنكوت في موقع رئيس الحكومة الإسرائيلية.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

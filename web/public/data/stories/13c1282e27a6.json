@@ -1,0 +1,297 @@
+{
+ "id": "13c1282e27a6",
+ "headline_ar": "رضائي: نتنياهو الذي حلم بهزيمة إيران رحل",
+ "headline_en": "Rezaei: Netanyahu, who dreamed of defeating Iran, is gone",
+ "summary_ar": "علّق المسؤول الإيراني محسن رضائي على رحيل بنيامين نتنياهو عن رئاسة الحكومة الإسرائيلية، قائلاً إنه حلم بهزيمة إيران ثم رحل. وأوردت الشرق الأوسط ردود فعل إيرانية أخرى وتولي غادي آيزنكوت رئاسة الحكومة، بينما اكتفت الميادين والمسيرة بعناوين تصف نتنياهو بـ«جزار غزة».",
+ "summary_en": "Iranian official Mohsen Rezaei commented on Benjamin Netanyahu's exit as Israeli prime minister, saying he had dreamed of defeating Iran and then left. Asharq Al-Awsat added other Iranian reactions and Gadi Eisenkot's takeover, while Al-Mayadeen and Al-Masirah ran headlines calling Netanyahu the \"butcher of Gaza\".",
+ "first_seen": "2026-12-11T10:29:40Z",
+ "last_updated": "2026-12-12T00:23:00Z",
+ "article_count": 3,
+ "outlet_count": 3,
+ "coverage": {
+  "saudi-arabia": 1,
+  "iran-allies": 2
+ },
+ "missing_camps": [
+  "qatar",
+  "uae",
+  "israel",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "saudi-arabia",
+   "iran-allies"
+  ],
+  "note_en": "Covered almost only by Saudi-backed outlets and outlets aligned with Iran and its allies.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
+ },
+ "emotion_avg": 53,
+ "emotion_by_camp": {
+  "saudi-arabia": 20,
+  "iran-allies": 70
+ },
+ "tags": [
+  "Iran",
+  "Israel",
+  "Netanyahu"
+ ],
+ "tags_ar": [
+  "إيران",
+  "إسرائيل",
+  "نتنياهو"
+ ],
+ "image": {
+  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1910122.jpeg.webp?VersionId=EmW_aMCibPZVCMHHwV0Q1JSq5ZnEdg0H",
+  "outlet_id": "asharq-al-awsat",
+  "article_url": "https://aawsat.com/node/5351765"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5351765",
+   "title": "طهران تنتظر ملامح المواجهة بعد التغيير الإسرائيلي",
+   "title_en": "Tehran awaits the shape of the confrontation after the Israeli change",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1910122.jpeg.webp?VersionId=EmW_aMCibPZVCMHHwV0Q1JSq5ZnEdg0H",
+   "published_at": "2026-12-12T00:23:00Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تعرض الحدث ضمن ترقب إيراني لمرحلة ما بعد نتنياهو، مع تعدد الآراء الإيرانية والتحذير من عداء خلفه.",
+   "framing_en": "Frames the event as Tehran awaiting the post-Netanyahu phase, citing varied Iranian views and warnings his successor is no less hostile."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTSUdtQ0E5NWs3aVdkLWlFenhwSlgyRGRIV0J1ZTd2Z1hqMmsyT0NWMHVfTld0TmZxT2NIcWZUTTB2ckhVOGRrbw?oc=5",
+   "title": "رضائي: جزّار غزة الذي كان يحلم بهزيمة إيران هُزم ورحل",
+   "title_en": "Rezaei: The butcher of Gaza who dreamed of defeating Iran was defeated and left",
+   "image": "",
+   "published_at": "2026-12-11T19:33:40Z",
+   "via": "google_news",
+   "emotion": 75,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "جزّار غزة",
+     "text_en": "the butcher of Gaza",
+     "why_ar": "وصف مهين بلا علامات اقتباس يتبنى موقفاً عدائياً",
+     "why_en": "Demeaning label used without quotation marks, adopting a hostile stance"
+    },
+    {
+     "text": "هُزم ورحل",
+     "text_en": "was defeated and left",
+     "why_ar": "يصوّر الرحيل كهزيمة أمام إيران",
+     "why_en": "Casts the departure as a defeat by Iran"
+    }
+   ],
+   "framing_ar": "يقدّم رحيل نتنياهو انتصاراً لإيران وهزيمة لـ«جزار غزة».",
+   "framing_en": "Presents Netanyahu's exit as a victory for Iran and a defeat for the \"butcher of Gaza\"."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxONGM2OGFrclcwT1BXdllkVlY3cXFDT2stZ2ljWDVfUzlGQXVTRlUyOVowNTNqNkVaMnQ5eFVybHZobmxRNXpnaElKa25CQVZLWEphRi1uc29FbTlHU293bWhxeUF0cHM2U0FhWVJiMUxSY3VPeWozMXJUVW8zR1hCWjlVaTlwVmRxTTNSazNvS3B5VVJ2MFU3NkpNbjNfa2Zrb2RkM0IwbWRrMlpLQTJPamNRQ3dlcG96aTZwZXExdGxyUzluY0pONlczaGRhT1JFcmkxdE5tNXlPa0hHWHFBb3lzbFI2Mk9iX1N2VWRfNjdENEZ1RG1ONHlDSU85QWNSVVpaU0FwbjNGY3pOZmxXczYzTUtiT1AwWFFFNUVJWUJaM05LUlBOMV9Uam9lXzJmVnZrNnhDQlB4MzBPaWozX0k5WHdobm5jZVJLTm0xZjBxTENteE1SRy11WFItM3M5TEZIVFpwRW9tSHNNcXVKSy1JZzBlaXVRYUZEdTVZRHpKZjNBa2l6VjRKTmxMcGs4dkRub096czR2MW9ueElTLVJMWGo0MzBuazBhMlJsQ2I?oc=5",
+   "title": "رضائي: \"جزّار غزة\" الذي كان يحلم بهزيمة إيران هُزم ورحل",
+   "title_en": "Rezaei: The \"butcher of Gaza\" who dreamed of defeating Iran was defeated and left",
+   "image": "",
+   "published_at": "2026-12-11T10:29:40Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "جزّار غزة",
+     "text_en": "the butcher of Gaza",
+     "why_ar": "وصف مهين وإن وُضع بين علامتي اقتباس",
+     "why_en": "Demeaning label, though placed in quotation marks"
+    },
+    {
+     "text": "هُزم ورحل",
+     "text_en": "was defeated and left",
+     "why_ar": "يصوّر الرحيل كهزيمة أمام إيران",
+     "why_en": "Casts the departure as a defeat by Iran"
+    }
+   ],
+   "framing_ar": "يبرز تصريح رضائي الذي يصوّر رحيل نتنياهو هزيمة أمام إيران.",
+   "framing_en": "Highlights Rezaei's remark casting Netanyahu's exit as a defeat by Iran."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "محسن رضائي علّق على رحيل نتنياهو.",
+   "text_en": "Mohsen Rezaei commented on Netanyahu's departure.",
+   "highlights_ar": [
+    "محسن رضائي",
+    "رحيل نتنياهو"
+   ],
+   "highlights_en": [
+    "Mohsen Rezaei",
+    "Netanyahu's departure"
+   ]
+  },
+  {
+   "text_ar": "قال رضائي إن نتنياهو حلم بهزيمة إيران لكنه رحل.",
+   "text_en": "Rezaei said Netanyahu dreamed of defeating Iran but has left.",
+   "highlights_ar": [
+    "حلم بهزيمة إيران",
+    "رحل"
+   ],
+   "highlights_en": [
+    "dreamed of defeating Iran",
+    "left"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "نتنياهو «هُزم» على يد إيران ورحل",
+   "claim_en": "Netanyahu was \"defeated\" and left",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الإشارة إلى نتنياهو",
+   "concept_en": "Referring to Netanyahu",
+   "terms": [
+    {
+     "term": "جزّار غزة",
+     "term_en": "the butcher of Gaza",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "بنيامين نتنياهو",
+     "term_en": "Benjamin Netanyahu",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف خروج نتنياهو",
+   "concept_en": "Describing Netanyahu's exit",
+   "terms": [
+    {
+     "term": "هُزم ورحل",
+     "term_en": "was defeated and left",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "فشل وتنحى",
+     "term_en": "failed and stepped down",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "نتنياهو",
+   "villain_en": "Netanyahu",
+   "victim_ar": "غزة",
+   "victim_en": "Gaza",
+   "hero_ar": "إيران",
+   "hero_en": "Iran"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is Netanyahu's adversary and its officials are the source of the remarks).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران خصم نتنياهو ومسؤولوها مصدر التصريحات)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is Netanyahu's adversary and its officials are the source of the remarks).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران خصم نتنياهو ومسؤولوها مصدر التصريحات)."
+  }
+ ],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "رضائي: جزّار غزة الذي كان يحلم بهزيمة إيران هُزم ورحل",
+  "headline_en": "Rezaei: The butcher of Gaza who dreamed of defeating Iran was defeated and left",
+  "why_en": "The headline calls Netanyahu \"butcher of Gaza\" without quotation marks, presenting the label as the outlet's own wording, and states he was \"defeated\" before leaving.",
+  "why_ar": "يصف العنوان نتنياهو بـ\"جزّار غزة\" دون علامات تنصيص، فيقدّم الوصف كأنه من صياغة الوسيلة نفسها، ويذكر أنه \"هُزم\" قبل أن يرحل."
+ },
+ "visuals": {
+  "summary_en": "Only Asharq Al-Awsat's photo is available: it illustrates an Iranian reaction story with a US Navy helicopter landing on a warship, putting military readiness at sea in front of the reader rather than the Iranian or Israeli figures named.",
+  "summary_ar": "الصورة المتاحة الوحيدة هي صورة الشرق الأوسط: توضّح قصة عن ردّ فعل إيراني بمروحية تابعة للبحرية الأميركية تهبط على سفينة حربية، فتضع الجاهزية العسكرية في البحر أمام القارئ بدلاً من الشخصيات الإيرانية أو الإسرائيلية المذكورة.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed a US Navy helicopter on a warship deck, framing the story around military confrontation rather than the people involved.",
+    "line_ar": "عرضت الشرق الأوسط مروحية للبحرية الأميركية على سطح سفينة حربية، مؤطّرةً القصة حول المواجهة العسكرية لا حول الأشخاص المعنيين."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1910122.jpeg.webp?VersionId=EmW_aMCibPZVCMHHwV0Q1JSq5ZnEdg0H",
+    "article_url": "https://aawsat.com/node/5351765",
+    "depicts": [
+     "military_hardware",
+     "security_forces"
+    ],
+    "description_en": "A naval helicopter numbered 706 lands on a warship deck at sea as a crew member in a yellow vest signals with raised arms.",
+    "description_ar": "مروحية بحرية تحمل الرقم 706 تهبط على سطح سفينة حربية في البحر بينما يشير أحد أفراد الطاقم بسترة صفراء بذراعيه المرفوعتين.",
+    "emphasis_en": "Puts US military presence and readiness in the region at the centre, rather than Rezaei, Netanyahu or Eisenkot.",
+    "emphasis_ar": "يضع الوجود والجاهزية العسكرية الأميركية في المنطقة في الواجهة، بدلاً من رضائي أو نتنياهو أو آيزنكوت.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}

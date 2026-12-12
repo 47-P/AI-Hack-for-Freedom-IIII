@@ -1,42 +1,32 @@
 {
  "id": "9e0425df2769",
- "headline_ar": "الكنيست يمنح الثقة لحكومة آيزنكوت وينهي ولاية نتنياهو",
- "headline_en": "Knesset approves Eisenkot government, ending Netanyahu's tenure",
- "summary_ar": "منح الكنيست الثقة لحكومة غادي آيزنكوت بأغلبية 58 صوتاً مقابل 50، فأدى اليمين رئيساً للحكومة الإسرائيلية الـ38. وانتقل نتنياهو إلى المعارضة متعهداً بإسقاط الحكومة. وتعد الحكومة حكومة أقلية تستند إلى ائتلاف متنوع ودعم القائمة العربية الموحدة.",
- "summary_en": "The Knesset approved Gadi Eisenkot's government by 58 votes to 50, and he was sworn in as head of Israel's 38th government. Netanyahu moved to the opposition, vowing to topple the government. It is a minority government resting on a mixed coalition and the support of the United Arab List.",
+ "headline_ar": "حكومة آيزنكوت تنال ثقة الكنيست وتنهي حكم نتنياهو",
+ "headline_en": "Eisenkot government wins Knesset confidence, ending Netanyahu's rule",
+ "summary_ar": "منح الكنيست الإسرائيلي الثقة لحكومة غادي آيزنكوت بأغلبية 58 صوتاً مقابل 50، فأدى اليمين رئيساً للوزراء، وانتقل نتنياهو إلى المعارضة. وتضم الحكومة 25 وزيراً من أحزاب يمينية ووسطية ويسارية ودينية، وحظيت بدعم القائمة العربية الموحدة. وتباينت التغطيات بين عرض الحدث كصفحة جديدة والتحذير من استخدامه لتلميع صورة إسرائيل.",
+ "summary_en": "The Knesset approved Gadi Eisenkot's government 58 to 50, and he was sworn in as prime minister, sending Netanyahu into opposition. The 25-minister cabinet spans right, centre, left and religious parties and was backed by the United Arab List. Coverage ranged from presenting it as a new chapter to warning that it could be used to polish Israel's image.",
  "first_seen": "2026-12-10T16:00:26Z",
- "last_updated": "2026-12-11T12:07:01Z",
- "article_count": 14,
- "outlet_count": 10,
+ "last_updated": "2026-12-11T16:58:28Z",
+ "article_count": 6,
+ "outlet_count": 5,
  "coverage": {
+  "iran-allies": 1,
   "independent": 1,
-  "united-states": 3,
-  "uae": 3,
-  "european": 1,
-  "qatar": 1,
-  "iran-allies": 3,
-  "israel": 2
+  "israel": 2,
+  "united-states": 2
  },
  "missing_camps": [
-  "saudi-arabia"
+  "saudi-arabia",
+  "qatar",
+  "uae",
+  "european"
  ],
- "blindspot": {
-  "kind": "ignored",
-  "camps": [
-   "saudi-arabia"
-  ],
-  "note_en": "Widely covered, but not by Saudi-backed outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية."
- },
- "emotion_avg": 22,
+ "blindspot": null,
+ "emotion_avg": 21,
  "emotion_by_camp": {
-  "independent": 68,
-  "united-states": 18,
-  "uae": 15,
-  "european": 20,
-  "qatar": 15,
-  "iran-allies": 33,
-  "israel": 5
+  "iran-allies": 10,
+  "independent": 65,
+  "israel": 5,
+  "united-states": 20
  },
  "tags": [
   "Israel",
@@ -57,165 +47,54 @@
  },
  "articles": [
   {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPSzEzV1ZjSk1HVUowVlhpM29IVFhaWjEwSERGOVp3UXQ5aEdlNXZRX2JheGswTmJ4ZTZpdzlxVnZjNGRDWGoxM2wwQnZ0NG82eU4tUEx4aUpncVVkc0xSamZWWFVJVVdtTmdRMjlVV3ZSSFk4TVY0aFRRZzR2aW1Qbnd2UGFYaE5ZOFk1TWs0aFVCbjRPakg1S1FyQTFieWNzM1QxX3NJSkFHbzlwZm9vQzR3NFhIaloyX2R0T2Z6aDhfS25rODE3Rnk5bUU4WXhlbV9STzJmbk1TR1puN2dOTTg2MVkxOF9lTzNpcVhEM0lpRWo1TTVwWjNkZVBnRWZxSUh5V2NKbDRpNnRpeTRTWVdZNUcwSWdmM0xEUUdhZHdNMHdRY2hKRkp0S0FteGRmWHVYZE1SeU1DdVF6bkFRM3MxZTEzZDIzVTFmRkx5Rzh5THRwRThXT082QVpTLTBMTlQzNG9WOUt6TFg5MmlzUFlDTjNNeDA4OHYtaTNMWEZHNnMyaVlKQ0NpWDlmYVUyc2Vj?oc=5",
+   "title": "آيزنكوت يتولى رئاسة الحكومة بعد 16 عاماً لنتنياهو",
+   "title_en": "Eisenkot takes over as prime minister after 16 years of Netanyahu",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/tv-reports/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%AA%D9%88%D9%84%D9%89-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A8%D8%B9%D8%AF-16-%D8%B9%D8%A7%D9%85%D8%A7-%D9%84%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+   "published_at": "2026-12-11T16:58:28Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب يركز على انتقال السلطة بعد حقبة نتنياهو الطويلة.",
+   "framing_en": "A brief item focused on the handover of power after Netanyahu's long era.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
    "outlet_id": "raseef22",
    "url": "https://raseef22.net/article/1102808-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%A3%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D9%88%D8%AA%D9%84%D9%85%D9%8A%D8%B9-%D8%B5%D9%88%D8%B1%D8%A9-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8",
    "title": "انتهى \"دور\" نتنياهو وجاء آيزنكوت",
-   "title_en": "Netanyahu's \"role\" is over and Eisenkot has arrived",
+   "title_en": "Netanyahu's \"role\" is over and Eisenkot has come",
    "image": "https://s.raseef22.net/storage/attachments/1103/567679.jpg/r/1000/567679.jpg",
    "published_at": "2026-12-11T12:07:01Z",
    "via": "rss",
-   "emotion": 68,
+   "emotion": 65,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "الملطخة يداه بالدم والحقد والعنصرية",
      "text_en": "whose hands are stained with blood, hatred and racism",
-     "why_ar": "وصف قدحي مباشر لنتنياهو",
-     "why_en": "Direct vilifying description of Netanyahu"
+     "why_ar": "وصف إدانة شخصية حاد لنتنياهو.",
+     "why_en": "A harsh personal condemnation of Netanyahu."
     },
     {
      "text": "الثلاثي الأشد تطرّفاً وتحريضاً",
-     "text_en": "the most extreme and inciting trio",
-     "why_ar": "حكم قيمي على قادة سياسيين",
-     "why_en": "Value judgement on political leaders"
+     "text_en": "the most extremist and inciting trio",
+     "why_ar": "تصنيف سلبي لنتنياهو وسموتريتش وبن غفير.",
+     "why_en": "A negative label for Netanyahu, Smotrich and Ben Gvir."
     },
     {
      "text": "حرب الإبادة في غزة",
-     "text_en": "the war of genocide in Gaza",
-     "why_ar": "توصيف قانوني مشحون للحرب",
-     "why_en": "Charged legal characterisation of the war"
+     "text_en": "the genocidal war in Gaza",
+     "why_ar": "يصف الحرب بالإبادة بصيغة تقريرية.",
+     "why_en": "Labels the war as genocide in the outlet's own voice."
     }
    ],
-   "framing_ar": "يصوّر رحيل نتنياهو كفرصة لتلميع صورة إسرائيل دون محاسبة.",
-   "framing_en": "Frames Netanyahu's exit as a chance to whitewash Israel's image without accountability."
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQTVMM2FjX2JTY2J2Rkx4RGpWVDVzNjRsRXk5Q2laTExTOGVuSEc5OEhNQTlRay1QWjNZRWNCNktxWDA5LS1fMWt2aWpjMWtjbUpURm01QkYybGtFdjgtRUlINzdoYTF5NUFCWmRacmRoRXNMQnk0Nm5LcVdaVXJVR3lpNk1lTk11SHpGYTBEeEc1VlR1bWxLZW9fckxWSWY0WlNaWmhpZXp3dkdtZFJ5T2w5TkVQeThvSTlPVEc4NjBjckp6MVBVTUJmVQ?oc=5",
-   "title": "بعد الإطاحة بنتنياهو.. آيزنكوت يؤدي اليمين رئيساً لوزراء إسرائيل",
-   "title_en": "After Netanyahu's ouster.. Eisenkot sworn in as Israel's prime minister",
-   "image": "",
-   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/11/eisenkots-government-wins-confidence-vote-ousting-netanyahu-as-prime-minister",
-   "published_at": "2026-12-11T12:00:50Z",
-   "via": "google_news",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يركز على أداء آيزنكوت اليمين بعد إطاحة نتنياهو.",
-   "framing_en": "Focuses on Eisenkot's swearing-in after ousting Netanyahu.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWw3cFh5T3pvNVZ1ZzR6T1RsSlBMeUp2Vk1HemlhemRlbWduRFh5M0RVeUVhQ0VlcFJqY2NvWHI0aGtFVFpNTlJFTlpHd3JFQWRKc1EzTEZXWHdQN2FRSUhkelVRSlYxV3BkaDh5UFhtNURwYUx6NHdrYWtVbTI1LUxPR0xVV0xaMjBuM19YSlJzQ1kz?oc=5",
-   "title": "إسرائيل.. حكومة آيزنكوت تنال ثقة \"الكنيست\".. وتُطيح بنتنياهو",
-   "title_en": "Israel.. Eisenkot government wins Knesset confidence.. and ousts Netanyahu",
-   "image": "",
-   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/10/key-session-to-oust-netanyahu-begins",
-   "published_at": "2026-12-10T16:10:57Z",
-   "via": "google_news",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يقدّم التصويت كإطاحة بنتنياهو.",
-   "framing_en": "Presents the vote as an ouster of Netanyahu.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1910615-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%AD%D8%A7%D8%B3%D9%85%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
-   "title": "بعد نتنياهو.. مواعيد حاسمة أمام حكومة آيزنكوت",
-   "title_en": "After Netanyahu.. crucial deadlines facing the Eisenkot government",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/11/1910611/1200/630/1-1910611.png",
-   "published_at": "2026-12-11T11:18:02Z",
-   "via": "rss",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يركز على التحديات والاستحقاقات التشريعية أمام الحكومة الجديدة.",
-   "framing_en": "Focuses on the legislative challenges and deadlines facing the new government."
-  },
-  {
-   "outlet_id": "bbc-news-arabic",
-   "url": "https://www.bbc.com/arabic/articles/c38x021ykrp7o?at_medium=RSS&at_campaign=rss",
-   "title": "غادي آيزنكوت يطيح بنتنياهو ويتولى رئاسة وزراء إسرائيل",
-   "title_en": "Gadi Eisenkot ousts Netanyahu and takes over as Israel's prime minister",
-   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/6252/live/7d2084c0-f4e4-11f1-b049-71404b6b1b11.jpg",
-   "published_at": "2026-12-11T10:36:41Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يغطي التنصيب والانقسام الداخلي وتعهد نتنياهو بالمواجهة.",
-   "framing_en": "Covers the swearing-in, internal division and Netanyahu's vow to fight on."
-  },
-  {
-   "outlet_id": "al-jazeera-arabic",
-   "url": "https://www.aljazeera.net/video/2026/12/11/%d8%a7%d9%84%d9%83%d9%86%d9%8a%d8%b3%d8%aa-%d9%8a%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d8%ab%d9%82%d8%a9-%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa?traffic_source=rss",
-   "title": "الكنيست يمنح الثقة لحكومة آيزنكوت ونتنياهو يراهن على إسقاطها",
-   "title_en": "Knesset grants confidence to Eisenkot government as Netanyahu bets on toppling it",
-   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796989737.jpg?resize=1920%2C1080&quality=80",
-   "published_at": "2026-12-11T10:02:42Z",
-   "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يبرز هشاشة الائتلاف والتنازلات للحريديم.",
-   "framing_en": "Highlights the coalition's fragility and concessions to the Haredim."
-  },
-  {
-   "outlet_id": "al-alam",
-   "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxNcHVWWnl0dUtXM2FhSWZvbnBlYlhPQm40SUswNE5NQXdiTmphZ2psWWVvVFVrbElPblE4Z1EwdGRNNFJrV2FQWHVwS0o2aDItSkQ0RUhPQWpfcWZSNDM1X2ZkMk5xdEZkcGxmeEVDV1I3cFRMOEpSeEhlNFVTSHc5WDdOZ290NVFfSmZBa1BkQW9YN1Q0QzVIQ1ZfNlJXRTRfQkNpUnp0c3NuTW1vTjZ0U0FaR1RVV1UwckVFUHdFZjd6VnFpQTdnQmxIQmo4aUY0WmtnOEJ3REUyNEhlbS16anN0TkpUREoxYk5nc1dDalpLSVVyRTNrU0ZUQnN1cmwwdEIyWmRRS0dWVVozXy0zMkdwQjlMRjVrUXFwOXEwNFNzcjE0R0R0UUNSYXM3QTlmR05NMGI4bS1jRG93VUJhSTlqdERYa3JoYlZvNlh3emM0b05BWDhSNGZhbWhTZVRuNC04SGN3MHlWbGh4cE1CR0cyOWpzZXFVSzJiYVF5cEtGLXpwWmczUExtTlQ5TEVSVnQxQUJfZ2tzWDVlRjZzMnhmZEQ3N3g4NnMwRU5IZUo5amIxNl94dTlReE1LcVB5SnZacjFZRUNiUHBuOHBRdkZMQ3VndXRQOXhncU9XVl8yTFdXeEczX19ObFlXUUZfZlhPUF9SYkhuR1RGdW52aVAxLUR0bGI4OXlFeHloSW9obTZfVk84?oc=5",
-   "title": "آيزنكوت يؤدي اليمين الدستورية بعد انتزاعه ثقة الكنيست وإنهائه عهد نتنياهو",
-   "title_en": "Eisenkot takes the constitutional oath after wresting Knesset confidence and ending Netanyahu's era",
-   "image": "",
-   "publisher_url": "https://www.alalam.ir/news/7716398/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%A4%D8%AF%D9%8A-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D8%B2%D8%A7%D8%B9%D9%87-%D8%AB%D9%82%D8%A9-%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%AA-%D9%88%D8%A5%D9%86%D9%87%D8%A7%D8%A6%D9%87-%D8%B9%D9%87%D8%AF",
-   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/11/179697153320690500.jpg",
-   "published_at": "2026-12-11T06:55:08Z",
-   "via": "google_news",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "حكومة الاحتلال",
-     "text_en": "the occupation government",
-     "why_ar": "تسمية تنزع الشرعية عن الحكومة",
-     "why_en": "Label delegitimising the government"
-    },
-    {
-     "text": "الكيان الإسرائيلي بوصفه مشروعا استيطانيا",
-     "text_en": "the Israeli entity as a settler-colonial project",
-     "why_ar": "اقتباس يصف إسرائيل بلغة عدائية",
-     "why_en": "Quoted hostile description of Israel"
-    }
-   ],
-   "framing_ar": "ينقل التصويت ثم موقف حماس بأن تغيير الوجوه لا يغيّر طبيعة إسرائيل.",
-   "framing_en": "Reports the vote, then Hamas's view that changing faces does not change Israel's nature."
-  },
-  {
-   "outlet_id": "al-alam",
-   "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxPa0E4Q3ZrUlZFQnVOTXJRYkE2V3lycTFOTUpJNElBUHhldm1VSWtPUnpkYUN5SUR5UkdGQ2lrUkNaS2sxZHBITzYzMXM2eFJ5OUw4NUg1VnUwY1lNbEVMODZSbzhBRGs2WTU1eWwtc0RKV0lQX0l4eTZJdjd2ZHlIN0N2bUVtaDhETlNtbEdrcDlaaV9kalN3bnA5SWpDUmZFMHMwVlZ2N2dhTG1jMEJ0WUdwcmNQQ1VBdDJkXzlLZWFFc3lncmNBcTQwZGZNX1Byd3BNWjA0Z0Vlcmt2WlMwNnU0bUhQbFNqYzNLWkY1aHJJQl9xdk9SdjdVeDhlRzBMMzQwLTRVTEhGMEJEY1FZMVRfYzNKWk90Wmw2UWhNZDBmbUd6V19PNjR5QkgwTTlNZXZyN1FnWGZnTnE1d1lITklCRlVLYnF2blZBSHlwcjFUTFBiYjJFenVSR0Jwck1WYWxMcHY2TDU3LTJGMzY4TkRPbzgtS3hqMTZuVHZMTE5jYlVReFpxRW5aZHNFWDZRVE1tTk9VbHZzQWN4QU9IZ0xJdmU0Vzk1eEpYVDhoby16UGU1ZjlTVEE5eXdUWjVlT1dCQg?oc=5",
-   "title": "الكنيست يمنح الثقة لحكومة آيزنكوت وينهي ولاية نتنياهو",
-   "title_en": "Knesset grants confidence to Eisenkot government and ends Netanyahu's term",
-   "image": "",
-   "publisher_url": "https://www.alalam.ir/news/7716243/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%AA-%D9%8A%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D8%AB%D9%82%D8%A9-%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%8A%D9%86%D9%87%D9%8A-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
-   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/11/179693614213581500.jpg",
-   "published_at": "2026-12-10T21:01:26Z",
-   "via": "google_news",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "\"إسرائيل\" تمر بأزمة حادة",
-     "text_en": "\"Israel\" is going through a severe crisis",
-     "why_ar": "وضع اسم إسرائيل بين علامتي تنصيص تشكيكاً",
-     "why_en": "Putting Israel's name in quotation marks to signal doubt"
-    }
-   ],
-   "framing_ar": "تقرير إجرائي عن التصويت مع إبراز أزمة إسرائيل الدولية.",
-   "framing_en": "Procedural vote report stressing Israel's international crisis."
+   "framing_ar": "يرحب برحيل نتنياهو لكنه يحذر من استخدام آيزنكوت لتلميع صورة إسرائيل والتهرب من المحاسبة.",
+   "framing_en": "Welcomes Netanyahu's exit but warns that Eisenkot may be used to polish Israel's image and evade accountability."
   },
   {
    "outlet_id": "makan-33",
@@ -224,98 +103,32 @@
    "title_en": "Eisenkot sworn in as head of the 38th government",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1128826/",
-   "photo": "https://www.kan.org.il/media/14xkc410/f261210ys00176.webp?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-10T22:08:15Z",
    "via": "google_news",
    "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تغطية إجرائية لتفاصيل التصويت والتنصيب.",
-   "framing_en": "Procedural coverage of the vote and swearing-in details."
+   "framing_ar": "تغطية إجرائية لأداء اليمين الدستورية.",
+   "framing_en": "Procedural coverage of the swearing-in.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "makan-33",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqRWxXMGgtZWRjRU8zUXVQMXVVaGhOSUstMDFGNDFXX0VCME01QzlCTW1ZaDZxaDk1a2hnQXFhUTdmVjhmVXZ6aHQwTFFmXzdReVlyS0tELTlvWWpVZTBLRWl5TFBpVUN3Sk9UZWVMZTliWDg?oc=5",
    "title": "انطلاق جلسة التصويت على حكومة آيزنكوت وأداء اليمين الدستورية",
-   "title_en": "Knesset session opens to vote on the Eisenkot government and swearing-in",
+   "title_en": "Session opens for the vote on the Eisenkot government and the swearing-in",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1128705/",
-   "photo": "https://www.kan.org.il/media/jrxm55bh/%d9%84%d8%a8%d9%8a%d8%af-%d8%a7%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%84%d9%8a%d8%a8%d8%b1%d9%85%d8%a7%d9%86-%d9%88%d8%ba%d9%88%d9%84%d8%a7%d9%86.jpg?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-10T16:00:26Z",
    "via": "google_news",
    "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يشرح جدول الجلسة وتركيبة الحكومة المرتقبة.",
-   "framing_en": "Explains the session agenda and expected cabinet line-up."
-  },
-  {
-   "outlet_id": "al-ain-news",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TNnE5TExhdk5wcTVfVFZzR3BzTFRzWmRqSDN2c0N2R3NzQVdDNEExQ2Vwbld6ZU5RU1dCVVBrMDh5QnhSSU9pR2ZsY0s3SzNvc3JzemlWZW16S2hMV0RfWTV2Zkg2Ty1MbzA0Q2dZTQ?oc=5",
-   "title": "غادي آيزنكوت يقصي نتنياهو من الحكم",
-   "title_en": "Gadi Eisenkot pushes Netanyahu out of power",
-   "image": "",
-   "publisher_url": "https://al-ain.com/article/gadi-eisenkot-ousts-netanyahu-power",
-   "photo": "https://cdn.al-ain.com/images/2026/12/11/113-015135-gadi-eisenkot-ousts-netanyahu-power_700x400.jpg",
-   "published_at": "2026-12-10T21:51:36Z",
-   "via": "google_news",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "يقصي نتنياهو من الحكم",
-     "text_en": "pushes Netanyahu out of power",
-     "why_ar": "فعل يوحي بالإبعاد القسري",
-     "why_en": "Verb suggesting forced removal"
-    }
-   ],
-   "framing_ar": "يركز على مفاجآت التصويت ودور النواب العرب الحاسم.",
-   "framing_en": "Focuses on vote surprises and the decisive role of Arab MPs."
-  },
-  {
-   "outlet_id": "al-ain-news",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82WnZGdmNUTGx4WFlJNkpISzlicnljdjA5RUNKMlIySFEta2hxVHF3WlRxRXduZXhoc0hUSTllSVVLVFpRakc0S1l0SkswQQ?oc=5",
-   "title": "الحكومة الإسرائيلية الـ38 تجتاز اختبار الثقة في الكنيست",
-   "title_en": "Israel's 38th government passes the Knesset confidence test",
-   "image": "",
-   "publisher_url": "https://al-ain.com/article/1796933808",
-   "photo": "https://cdn.al-ain.com/images/2026/12/11/216-002344-whatsapp-image-2026-12-10-at-10.22.46-pm_700x400.jpg",
-   "published_at": "2026-12-10T20:17:43Z",
-   "via": "google_news",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يعرض نتيجة التصويت وتشكيلة الحكومة بالتفصيل.",
-   "framing_en": "Presents the vote result and full cabinet line-up."
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxPSm1Sb1RWN1dtRXFVRTlycDZtOTFMdTd4TmpFd0ZKaXJqOEl6eWhVUHU3eFU2NkxfYzB6X3psak5FNzVweG5zQWJuYmNZLWZpR0xXUFBwTmpfZVE2aFNuTGR5dzN0enRwbTBiTE9IYjBMazBTNjJsanVYNFQ1MndweHlUdTZSZ3NuOW02WWdtcDl4TVY4YUNrT19ac3FyUjl0N19jRktJOUZ6cHJibFVzbWM1UGFNREN4OXlQeVQ4MmlHQVhkMjBhcXJSMFV4NllYZHlneklLQl9ybnNHOWF0eDhMZHMyRmJGMDBHcWdabnc2Sy1qaDRFZnJYaDd6dUtQVkNSQWNBcmJCY1pvaUJwMjh4aTBOS2RQY2hpekFMNGNmdExmRTlQS0ZYb2lNRmZiMS1seDQtWWJhb0I5TWx1RDlfUDNyaXEzMl9BaTZYLUJMeV9kNHZRekZmdjE0NkpSVmNxNUsyeGZyV2kycG14SjZtcFZmOExQVnBoSmliS3BjbDNSS3RXOERFU1cxdnNGWFhZeGl1UG4xYTJRQ0U5bVJyZVRDVk01X0xxVDRfSUN4T0o5UFB3Nk9MWG1xMmNjdGpEM3hQamc0eEU1?oc=5",
-   "title": "\"كنيست\" الاحتلال الإسرائيلي يمنح الثقة لحكومة آيزنكوت",
-   "title_en": "The Israeli occupation's \"Knesset\" grants confidence to the Eisenkot government",
-   "image": "",
-   "publisher_url": "https://staging-ar.almayadeen.net/news/politics/%D9%83%D9%86%D9%8A%D8%B3%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D8%AB%D9%82%D8%A9-%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
-   "photo": "https://media-front.almayadeen.net/media/image/2026/12/10/447123e2-4a0c-40bd-a5df-a471bec82b26.png?width=1000",
-   "published_at": "2026-12-10T21:11:35Z",
-   "via": "google_news",
-   "emotion": 45,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "\"كنيست\" الاحتلال الإسرائيلي",
-     "text_en": "the Israeli occupation's \"Knesset\"",
-     "why_ar": "تسمية تنزع الشرعية عن البرلمان",
-     "why_en": "Label delegitimising the parliament"
-    },
-    {
-     "text": "عملية \"طوفان الأقصى\" التي قادتها المقاومة الفلسطينية",
-     "text_en": "the \"Al-Aqsa Flood\" operation led by the Palestinian resistance",
-     "why_ar": "تسمية تمجد هجوم 7 أكتوبر",
-     "why_en": "Naming that valorises the 7 October attack"
-    }
-   ],
-   "framing_ar": "يقدّم التغيير كتبديل على رأس حكومة الاحتلال مع إبراز أزماتها.",
-   "framing_en": "Presents the change as a reshuffle atop an occupation government beset by crises."
+   "framing_ar": "خبر إجرائي عن بدء جلسة التصويت.",
+   "framing_en": "A procedural item on the start of the vote session.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "alhurra",
@@ -325,204 +138,244 @@
    "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-10-27T234336Z_784449807_RC2ZBOA2DDK4_RTRMADP_3_ISRAEL-ELECTION.jpg?fit=1200%2C801&ssl=1",
    "published_at": "2026-12-10T20:21:15Z",
    "via": "rss",
-   "emotion": 15,
+   "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "معارضة شرسة",
-     "text_en": "fierce opposition",
-     "why_ar": "وصف حاد لموقف نتنياهو",
-     "why_en": "Sharp description of Netanyahu's stance"
+     "text": "المصنفين على قوائم الإرهاب الأميركية",
+     "text_en": "designated on US terror lists",
+     "why_ar": "يعرّف حماس وحزب الله بالتصنيف الأمريكي.",
+     "why_en": "Defines Hamas and Hezbollah by the US terror designation."
+    },
+    {
+     "text": "من الصقور في المجال الأمني",
+     "text_en": "a hawk on security",
+     "why_ar": "توصيف سياسي لموقف آيزنكوت.",
+     "why_en": "A political characterisation of Eisenkot's stance."
     }
    ],
-   "framing_ar": "يقدّم آيزنكوت كفصل جديد أقل حدة لكنه صقر أمني.",
-   "framing_en": "Presents Eisenkot as a softer new chapter yet a security hawk."
+   "framing_ar": "يقدم الحكومة كتحول سياسي وصفحة جديدة مع التأكيد على تشدد آيزنكوت الأمني.",
+   "framing_en": "Presents the government as a political shift and new chapter while stressing Eisenkot's security hawkishness."
+  },
+  {
+   "outlet_id": "al-monitor",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSW5uTmpVQkV6RjdCN0tUd2hyNGdlUFhqQmt1VEpJaFctVVhtNXJnQV9XZFpPOEhZYlVVcExYVTNYSXAxVnNrbTN5bnZMMUtQTHJUcGJpUXhQNnl6bUk5bXJjdGNaWGtsUkw0OTVhUXdZMmV5bzVYTnpOaHZ5R0gyd2w4RXhoVU9BNllIaFE3UDFIaUpwdEhWRTI0bXpiUQ?oc=5",
+   "title": "أصبح آيزنكوت رئيسًا لوزراء إسرائيل، وأطاح بنتنياهو.",
+   "title_en": "Eisenkot became Israel's prime minister, and ousted Netanyahu.",
+   "image": "",
+   "publisher_url": "https://www.al-monitor.com/ar/originals/2026/12/asbh-ayznkwt-ryysana-lwzra-asrayyl-watah-bntnyahw",
+   "published_at": "2026-12-10T20:18:47Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "قبضة بنيامين نتنياهو على السلطة",
+     "text_en": "Benjamin Netanyahu's grip on power",
+     "why_ar": "يصور حكم نتنياهو كقبضة ممتدة.",
+     "why_en": "Portrays Netanyahu's rule as a prolonged grip."
+    },
+    {
+     "text": "حكومة الإخوان المسلمين",
+     "text_en": "Muslim Brotherhood government",
+     "why_ar": "اقتباس تحريضي من نتنياهو ضد الائتلاف.",
+     "why_en": "An inflammatory quote from Netanyahu against the coalition."
+    }
+   ],
+   "framing_ar": "تغطية تفصيلية لتوزيع الأصوات والحقائب وسيرة آيزنكوت وهجوم نتنياهو عليه.",
+   "framing_en": "Detailed coverage of the vote breakdown, portfolios, Eisenkot's biography and Netanyahu's attack on him.",
+   "photo": "",
+   "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "منح الكنيست الثقة لحكومة آيزنكوت بأغلبية 58 صوتاً مقابل 50.",
-   "text_en": "The Knesset approved Eisenkot's government by 58 votes to 50.",
+   "text_ar": "نالت حكومة آيزنكوت ثقة الكنيست وأدى آيزنكوت اليمين رئيساً للوزراء.",
+   "text_en": "Eisenkot's government won the confidence of the Knesset, and Eisenkot was sworn in as prime minister.",
    "highlights_ar": [
-    "الكنيست",
-    "58 صوتاً مقابل 50"
+    "حكومة آيزنكوت",
+    "الكنيست"
    ],
    "highlights_en": [
-    "Knesset",
-    "58 votes to 50"
+    "Eisenkot's government",
+    "Knesset"
    ]
   },
   {
-   "text_ar": "أصبح غادي آيزنكوت رئيساً للحكومة الإسرائيلية الـ38، وانتقل نتنياهو إلى المعارضة.",
-   "text_en": "Gadi Eisenkot became head of Israel's 38th government, and Netanyahu moved to the opposition.",
+   "text_ar": "انتهى حكم نتنياهو بتولي آيزنكوت رئاسة الحكومة.",
+   "text_en": "Netanyahu's rule ended as Eisenkot took over as prime minister.",
    "highlights_ar": [
-    "غادي آيزنكوت",
-    "نتنياهو إلى المعارضة"
+    "حكم نتنياهو"
    ],
    "highlights_en": [
-    "Gadi Eisenkot",
-    "Netanyahu moved to the opposition"
+    "Netanyahu's rule"
    ]
   },
   {
-   "text_ar": "صوّت نواب القائمة العربية الموحدة لصالح الحكومة، ولم تصوّت القائمة المشتركة لها.",
-   "text_en": "United Arab List MPs voted for the government, while the Joint List did not vote for it.",
+   "text_ar": "صوّت 58 نائباً لصالح الحكومة مقابل 50 ضدها.",
+   "text_en": "58 lawmakers voted for the government and 50 against it.",
    "highlights_ar": [
-    "القائمة العربية الموحدة",
-    "القائمة المشتركة"
+    "58 نائباً",
+    "50"
    ],
    "highlights_en": [
-    "United Arab List",
-    "Joint List"
+    "58 lawmakers",
+    "50"
    ]
   },
   {
-   "text_ar": "تعهد نتنياهو بالعمل على إسقاط الحكومة من المعارضة.",
-   "text_en": "Netanyahu vowed to work to topple the government from the opposition.",
+   "text_ar": "هنّأ الرئيس الأمريكي ترامب آيزنكوت وتحدث عنه بإيجابية.",
+   "text_en": "US President Trump congratulated Eisenkot and spoke positively about him.",
    "highlights_ar": [
-    "إسقاط الحكومة"
+    "الرئيس الأمريكي ترامب"
    ],
    "highlights_en": [
-    "topple the government"
+    "US President Trump"
    ]
   },
   {
-   "text_ar": "الحكومة الجديدة لا تملك الأغلبية المطلقة (61 مقعداً).",
-   "text_en": "The new government lacks an absolute majority (61 seats).",
+   "text_ar": "يرفض آيزنكوت حل الدولتين ويعدّ إيران تهديداً قائماً.",
+   "text_en": "Eisenkot rejects the two-state solution and sees Iran as an ongoing threat.",
    "highlights_ar": [
-    "الأغلبية المطلقة (61 مقعداً)"
+    "حل الدولتين",
+    "إيران"
    ],
    "highlights_en": [
-    "absolute majority (61 seats)"
+    "two-state solution",
+    "Iran"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "امتنع 11 نائباً عن التصويت وتغيب نائب واحد.",
-   "claim_en": "Eleven MPs abstained and one was absent.",
-   "asserted_by": [
-    "european",
-    "iran-allies",
-    "united-states"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "al-alam",
-    "al-mayadeen",
-    "alhurra",
-    "bbc-news-arabic"
-   ],
-   "disputed_by_outlets": [
-    "al-ain-news"
-   ]
-  },
-  {
-   "claim_ar": "نواب القائمة المشتركة امتنعوا عن التصويت ولم يغيبوا عنه.",
-   "claim_en": "Joint List MPs abstained rather than being absent from the vote.",
-   "asserted_by": [
-    "iran-allies",
-    "uae",
-    "united-states"
-   ],
-   "disputed_by": [
-    "israel"
-   ],
-   "asserted_by_outlets": [
-    "al-ain-news",
-    "al-alam",
-    "alhurra"
-   ],
-   "disputed_by_outlets": [
-    "makan-33"
-   ]
-  },
-  {
-   "claim_ar": "حكومة آيزنكوت تمثل صفحة جديدة ونهجاً مختلفاً عن الحكومة السابقة.",
-   "claim_en": "Eisenkot's government marks a new page and a different approach from its predecessor.",
-   "asserted_by": [
-    "european",
-    "united-states"
-   ],
-   "disputed_by": [
-    "independent",
-    "iran-allies"
-   ],
-   "asserted_by_outlets": [
-    "alhurra",
-    "bbc-news-arabic"
-   ],
-   "disputed_by_outlets": [
-    "al-alam",
-    "raseef22"
-   ]
-  },
-  {
-   "claim_ar": "صوّت بينيت ضد الحكومة لرفضه حكومة أقلية مدعومة من الأحزاب العربية.",
-   "claim_en": "Bennett voted against the government because he refused a minority government backed by Arab parties.",
+   "claim_ar": "حكم نتنياهو استمر 16 عاماً.",
+   "claim_en": "Netanyahu ruled for 16 years.",
    "asserted_by": [
     "iran-allies"
    ],
    "disputed_by": [
-    "uae"
+    "united-states"
    ],
    "asserted_by_outlets": [
     "al-mayadeen"
    ],
    "disputed_by_outlets": [
-    "al-ain-news"
+    "al-monitor"
    ]
+  },
+  {
+   "claim_ar": "حكومة آيزنكوت تمثل صفحة جديدة ونهجاً مختلفاً عن الحكومة السابقة.",
+   "claim_en": "Eisenkot's government represents a new chapter and a different approach from its predecessor.",
+   "asserted_by": [
+    "united-states"
+   ],
+   "disputed_by": [
+    "independent"
+   ],
+   "asserted_by_outlets": [
+    "al-monitor",
+    "alhurra"
+   ],
+   "disputed_by_outlets": [
+    "raseef22"
+   ]
+  },
+  {
+   "claim_ar": "إسرائيل ارتكبت إبادة في غزة وجرائم حرب في لبنان تستوجب المحاسبة.",
+   "claim_en": "Israel committed genocide in Gaza and war crimes in Lebanon that require accountability.",
+   "asserted_by": [
+    "independent"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "raseef22"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "المعارضة شكّلت \"حكومة الإخوان المسلمين\" باعتمادها على النواب العرب.",
+   "claim_en": "The opposition formed a \"Muslim Brotherhood government\" by relying on Arab lawmakers.",
+   "asserted_by": [],
+   "disputed_by": [],
+   "asserted_by_outlets": [],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "الحكومة الإسرائيلية",
-   "concept_en": "The Israeli government",
+   "concept_ar": "نهاية حكم نتنياهو",
+   "concept_en": "End of Netanyahu's rule",
    "terms": [
     {
-     "term": "حكومة الاحتلال",
-     "term_en": "the occupation government",
+     "term": "انتهى دور نتنياهو",
+     "term_en": "Netanyahu's 'role' is over",
      "camps": [
-      "iran-allies"
+      "independent"
      ],
      "outlets": [
-      "al-alam",
-      "al-mayadeen"
+      "raseef22"
      ]
     },
     {
-     "term": "الحكومة الإسرائيلية",
-     "term_en": "the Israeli government",
+     "term": "تُنهي حكم نتنياهو",
+     "term_en": "ends Netanyahu's rule",
      "camps": [
-      "european",
-      "israel",
-      "uae",
       "united-states"
      ],
      "outlets": [
-      "al-ain-news",
-      "alhurra",
-      "bbc-news-arabic",
-      "makan-33",
-      "sky-news-arabia"
+      "alhurra"
+     ]
+    },
+    {
+     "term": "أطاح بنتنياهو",
+     "term_en": "ousted Netanyahu",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "al-monitor"
      ]
     }
    ]
   },
   {
-   "concept_ar": "هجوم 7 أكتوبر 2023",
-   "concept_en": "The 7 October 2023 attack",
+   "concept_ar": "الضفة الغربية",
+   "concept_en": "The West Bank",
    "terms": [
     {
-     "term": "عملية \"طوفان الأقصى\" التي قادتها المقاومة الفلسطينية",
-     "term_en": "the \"Al-Aqsa Flood\" operation led by the Palestinian resistance",
+     "term": "الضفة الغربية المحتلة",
+     "term_en": "the occupied West Bank",
      "camps": [
-      "iran-allies"
+      "independent"
      ],
      "outlets": [
-      "al-mayadeen"
+      "raseef22"
+     ]
+    },
+    {
+     "term": "الضفة الغربية",
+     "term_en": "the West Bank",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "alhurra"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الحرب في غزة وهجوم 7 أكتوبر",
+   "concept_en": "The Gaza war and the October 7 attack",
+   "terms": [
+    {
+     "term": "حرب الإبادة في غزة",
+     "term_en": "the genocidal war in Gaza",
+     "camps": [
+      "independent"
+     ],
+     "outlets": [
+      "raseef22"
      ]
     },
     {
@@ -536,93 +389,13 @@
      ]
     },
     {
-     "term": "هجوم السابع من أكتوبر",
-     "term_en": "the 7 October attack",
+     "term": "هجوم حماس",
+     "term_en": "the Hamas attack",
      "camps": [
-      "independent",
-      "uae"
-     ],
-     "outlets": [
-      "raseef22",
-      "sky-news-arabia"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "إنهاء حكم نتنياهو",
-   "concept_en": "Ending Netanyahu's rule",
-   "terms": [
-    {
-     "term": "يطيح بنتنياهو",
-     "term_en": "ousts Netanyahu",
-     "camps": [
-      "european",
       "united-states"
      ],
      "outlets": [
-      "bbc-news-arabic",
-      "cnn-arabic"
-     ]
-    },
-    {
-     "term": "يقصي نتنياهو",
-     "term_en": "pushes Netanyahu out",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
-     ]
-    },
-    {
-     "term": "انتهى دور نتنياهو",
-     "term_en": "Netanyahu's 'role' is over",
-     "camps": [
-      "independent"
-     ],
-     "outlets": [
-      "raseef22"
-     ]
-    },
-    {
-     "term": "ينهي ولاية نتنياهو",
-     "term_en": "ends Netanyahu's term",
-     "camps": [
-      "iran-allies",
-      "united-states"
-     ],
-     "outlets": [
-      "al-alam",
-      "alhurra"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "الحرب في غزة",
-   "concept_en": "The war in Gaza",
-   "terms": [
-    {
-     "term": "حرب الإبادة",
-     "term_en": "war of genocide",
-     "camps": [
-      "independent"
-     ],
-     "outlets": [
-      "raseef22"
-     ]
-    },
-    {
-     "term": "الحرب",
-     "term_en": "the war",
-     "camps": [
-      "european",
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-alam",
-      "bbc-news-arabic"
+      "al-monitor"
      ]
     }
    ]
@@ -630,61 +403,34 @@
  ],
  "blame_map": [
   {
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
    "camp": "independent",
-   "villain_ar": "نتنياهو وسموتريتش وبن غفير والسياسات الإسرائيلية",
-   "villain_en": "Netanyahu, Smotrich, Ben Gvir and Israeli policies",
+   "villain_ar": "نتنياهو وسموتريتش وبن غفير",
+   "villain_en": "Netanyahu, Smotrich and Ben Gvir",
    "victim_ar": "الفلسطينيون في غزة",
    "victim_en": "Palestinians in Gaza",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
-   "camp": "united-states",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "european",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "qatar",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "iran-allies",
-   "villain_ar": "الاحتلال الإسرائيلي",
-   "villain_en": "the Israeli occupation",
-   "victim_ar": "الشعب الفلسطيني",
-   "victim_en": "the Palestinian people",
-   "hero_ar": "المقاومة الفلسطينية وصمود الشعب الفلسطيني",
-   "hero_en": "the Palestinian resistance and the steadfast Palestinian people"
-  },
-  {
    "camp": "israel",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
    "villain_ar": "لا أحد",
    "villain_en": "none",
    "victim_ar": "لا أحد",
@@ -697,61 +443,36 @@
   {
    "outlet_id": "makan-33",
    "reason_en": "Backed by the Israeli state, a party to this story (The state whose government changed).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الدولة التي جرى فيها تغيير الحكومة)."
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الدولة التي تغيّرت حكومتها)."
   }
  ],
  "quiz": {
-  "article_index": 12,
-  "outlet_id": "al-mayadeen",
-  "camp": "iran-allies",
-  "headline": "\"كنيست\" الاحتلال الإسرائيلي يمنح الثقة لحكومة آيزنكوت",
-  "headline_en": "The Israeli occupation's \"Knesset\" grants confidence to the Eisenkot government",
-  "why_en": "The headline calls the Knesset the \"Knesset of the Israeli occupation\", a descriptor typically used by outlets aligned with the Iran-allied camp.",
-  "why_ar": "يصف العنوان الكنيست بـ\"كنيست الاحتلال الإسرائيلي\"، وهو وصف تستخدمه عادة وسائل الإعلام المحسوبة على المعسكر المتحالف مع إيران."
+  "article_index": 2,
+  "outlet_id": "makan-33",
+  "camp": "israel",
+  "headline": "آيزنكوت يؤدي اليمين الدستورية رئيسًا للحكومة الـ38",
+  "headline_en": "Eisenkot sworn in as head of the 38th government",
+  "why_en": "The headline uses formal institutional language, \"sworn in as prime minister of the 38th government,\" counting the government in Israel's own official sequence the way domestic Israeli media would.",
+  "why_ar": "يستخدم العنوان لغة رسمية مؤسسية، \"يؤدي اليمين الدستورية رئيسًا للحكومة الـ38\"، فيعدّ الحكومة وفق التسلسل الرسمي الإسرائيلي كما يفعل الإعلام الإسرائيلي المحلي."
  },
  "visuals": {
-  "summary_en": "All photos show politics rather than violence: most outlets centre Eisenkot himself, smiling, embracing allies or giving a thumbs-up, while Al-Mayadeen and one Al-Ain photo show the Knesset chamber as a whole, and Raseef22 uses a collage that sets the Knesset beside ruined buildings and a judge's gavel.",
-  "summary_ar": "تُظهر جميع الصور مشاهد سياسية لا عنفاً: تضع معظم المنافذ آيزنكوت نفسه في الواجهة مبتسماً أو معانقاً حلفاءه أو رافعاً إبهامه، بينما تعرض الميادين وإحدى صور العين الإخبارية قاعة الكنيست كاملة، ويستخدم رصيف22 ملصقاً يضع الكنيست إلى جانب مبانٍ مدمّرة ومطرقة قاضٍ.",
+  "summary_en": "Raseef22 used an illustrated collage pairing the Knesset building with ruined buildings and a judge's gavel, linking the change of government to destruction and accountability. Alhurra showed Eisenkot smiling with a thumbs-up at a podium, putting a celebratory political moment at the centre.",
+  "summary_ar": "استخدم رصيف22 كولاجاً مصوّراً يجمع مبنى الكنيست بمبانٍ مدمّرة ومطرقة قاضٍ، رابطاً تغيير الحكومة بالدمار والمساءلة. أما الحرة فعرضت آيزنكوت مبتسماً رافعاً إبهامه خلف منصة، فوضعت لحظة احتفال سياسي في الصدارة.",
   "by_camp": [
    {
     "camp": "independent",
-    "line_en": "Raseef22 used an illustrated collage linking the Knesset building to destroyed buildings and a judge's gavel.",
-    "line_ar": "استخدم رصيف22 ملصقاً فنياً يربط مبنى الكنيست بمبانٍ مدمّرة ومطرقة قاضٍ."
-   },
-   {
-    "camp": "uae",
-    "line_en": "Sky News Arabia showed Eisenkot's address on TV screens in an Arab street, while Al-Ain showed him greeting smiling colleagues and the full Knesset chamber.",
-    "line_ar": "عرضت سكاي نيوز عربية خطاب آيزنكوت على شاشات في شارع عربي، فيما أظهرت العين الإخبارية مصافحته لزميلات مبتسمات وقاعة الكنيست كاملة."
-   },
-   {
-    "camp": "european",
-    "line_en": "BBC News Arabic showed Eisenkot in a warm embrace, a personal moment of victory.",
-    "line_ar": "عرضت بي بي سي عربي آيزنكوت في عناق حار، لحظة شخصية للفوز."
-   },
-   {
-    "camp": "qatar",
-    "line_en": "Al Jazeera showed Eisenkot alone at the Knesset podium holding papers.",
-    "line_ar": "عرضت الجزيرة آيزنكوت وحيداً عند منصة الكنيست حاملاً أوراقاً."
-   },
-   {
-    "camp": "israel",
-    "line_en": "Makan 33 showed Eisenkot seated with coalition partners and a portrait lineup of the coalition leaders.",
-    "line_ar": "عرض مكان 33 آيزنكوت جالساً مع شركائه في الائتلاف وصوراً متجاورة لقادة الائتلاف."
-   },
-   {
-    "camp": "iran-allies",
-    "line_en": "Al-Mayadeen showed a wide view of the Knesset chamber in session, with no focus on any leader.",
-    "line_ar": "عرضت الميادين لقطة واسعة لقاعة الكنيست أثناء الجلسة دون التركيز على أي زعيم."
+    "line_en": "Raseef22 chose a stylised collage setting the Knesset beside rubble and a gavel, raising destruction and accountability alongside the political change.",
+    "line_ar": "اختار رصيف22 كولاجاً فنياً يضع الكنيست بجانب الركام ومطرقة قاضٍ، مستحضراً الدمار والمساءلة إلى جانب التغيير السياسي."
    },
    {
     "camp": "united-states",
-    "line_en": "Alhurra showed Eisenkot giving a celebratory thumbs-up at a podium.",
-    "line_ar": "عرضت الحرة آيزنكوت رافعاً إبهامه احتفالاً عند منصة."
+    "line_en": "Alhurra showed a beaming Eisenkot giving a thumbs-up, framing the story as a celebratory victory.",
+    "line_ar": "عرضت الحرة آيزنكوت مبتسماً يرفع إبهامه، مقدّمةً الخبر بوصفه انتصاراً احتفالياً."
    }
   ],
   "images": [
    {
-    "article_index": 0,
+    "article_index": 1,
     "outlet_id": "raseef22",
     "camp": "independent",
     "url": "https://s.raseef22.net/storage/attachments/1103/567679.jpg/r/1000/567679.jpg",
@@ -760,10 +481,10 @@
      "destruction",
      "other"
     ],
-    "description_en": "A collage of the Knesset building, ruined buildings and a judge's gavel on a purple background.",
-    "description_ar": "ملصق فني يضم مبنى الكنيست ومبانٍ مدمّرة ومطرقة قاضٍ على خلفية بنفسجية.",
-    "emphasis_en": "Links the change of government to wartime destruction and legal accountability.",
-    "emphasis_ar": "يربط تغيير الحكومة بدمار الحرب وبالمساءلة القانونية.",
+    "description_en": "A collage on a purple background combining the Knesset building, ruined bombed-out buildings and a judge's gavel.",
+    "description_ar": "كولاج على خلفية بنفسجية يجمع مبنى الكنيست ومباني مدمّرة ومطرقة قاضٍ.",
+    "emphasis_en": "Places Israel's parliament alongside war destruction and justice, suggesting questions of accountability rather than celebration.",
+    "emphasis_ar": "يضع البرلمان الإسرائيلي إلى جانب دمار الحرب ورمز العدالة، موحياً بأسئلة المساءلة لا الاحتفال.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -771,160 +492,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 3,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/11/1910611/1200/630/1-1910611.png",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1910615-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%AD%D8%A7%D8%B3%D9%85%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
-    "depicts": [
-     "officials",
-     "everyday_life"
-    ],
-    "description_en": "A man in a keffiyeh walks past a shop of TV screens showing Eisenkot speaking.",
-    "description_ar": "رجل يرتدي كوفية يمرّ أمام متجر شاشات تعرض آيزنكوت وهو يتحدث.",
-    "emphasis_en": "Shows the news as seen from an Arab street.",
-    "emphasis_ar": "تُظهر الخبر كما يُشاهد من شارع عربي.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
     "article_index": 4,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/6252/live/7d2084c0-f4e4-11f1-b049-71404b6b1b11.jpg",
-    "article_url": "https://www.bbc.com/arabic/articles/c38x021ykrp7o?at_medium=RSS&at_campaign=rss",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Eisenkot embraces a man at an event, smiling.",
-    "description_ar": "آيزنكوت يعانق رجلاً في مناسبة وهو يبتسم.",
-    "emphasis_en": "Puts a warm, personal moment of victory in front of the reader.",
-    "emphasis_ar": "تضع أمام القارئ لحظة فوز شخصية ودافئة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 5,
-    "outlet_id": "al-jazeera-arabic",
-    "camp": "qatar",
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796989737.jpg?resize=1920%2C1080&quality=80",
-    "article_url": "https://www.aljazeera.net/video/2026/12/11/%d8%a7%d9%84%d9%83%d9%86%d9%8a%d8%b3%d8%aa-%d9%8a%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d8%ab%d9%82%d8%a9-%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa?traffic_source=rss",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Eisenkot stands at the Knesset podium holding papers, Israeli flags behind him.",
-    "description_ar": "آيزنكوت يقف عند منصة الكنيست حاملاً أوراقاً وخلفه أعلام إسرائيلية.",
-    "emphasis_en": "Presents him in a formal parliamentary role.",
-    "emphasis_ar": "تقدّمه في دور برلماني رسمي.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 8,
-    "outlet_id": "makan-33",
-    "camp": "israel",
-    "url": "https://www.kan.org.il/media/14xkc410/f261210ys00176.webp?rmode=pad&width=1200&height=630",
-    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1128826/",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Eisenkot sits smiling in the Knesset beside Lieberman, Lapid and other members.",
-    "description_ar": "آيزنكوت جالس مبتسماً في الكنيست بجانب ليبرمان ولبيد وأعضاء آخرين.",
-    "emphasis_en": "Shows the new coalition together and at ease.",
-    "emphasis_ar": "تُظهر الائتلاف الجديد مجتمعاً ومرتاحاً.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 9,
-    "outlet_id": "makan-33",
-    "camp": "israel",
-    "url": "https://www.kan.org.il/media/jrxm55bh/%d9%84%d8%a8%d9%8a%d8%af-%d8%a7%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%84%d9%8a%d8%a8%d8%b1%d9%85%d8%a7%d9%86-%d9%88%d8%ba%d9%88%d9%84%d8%a7%d9%86.jpg?rmode=pad&width=1200&height=630",
-    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1128705/",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Four side-by-side portraits of coalition leaders including Eisenkot, Lieberman and Lapid.",
-    "description_ar": "أربع صور متجاورة لقادة الائتلاف بينهم آيزنكوت وليبرمان ولبيد.",
-    "emphasis_en": "Frames the government as a partnership of several leaders.",
-    "emphasis_ar": "تقدّم الحكومة كشراكة بين عدة قادة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 10,
-    "outlet_id": "al-ain-news",
-    "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/11/113-015135-gadi-eisenkot-ousts-netanyahu-power_700x400.jpg",
-    "article_url": "https://al-ain.com/article/gadi-eisenkot-ousts-netanyahu-power",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Eisenkot shakes hands with smiling female lawmakers in the Knesset.",
-    "description_ar": "آيزنكوت يصافح نائبات مبتسمات في الكنيست.",
-    "emphasis_en": "Highlights celebration and support around the new prime minister.",
-    "emphasis_ar": "تبرز أجواء الاحتفال والدعم حول رئيس الوزراء الجديد.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 11,
-    "outlet_id": "al-ain-news",
-    "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/11/216-002344-whatsapp-image-2026-12-10-at-10.22.46-pm_700x400.jpg",
-    "article_url": "https://al-ain.com/article/1796933808",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Wide view of the Knesset plenum during a session, with a full gallery.",
-    "description_ar": "لقطة واسعة لهيئة الكنيست أثناء جلسة مع شرفة ممتلئة.",
-    "emphasis_en": "Focuses on the parliamentary procedure of the confidence vote.",
-    "emphasis_ar": "تركّز على الإجراء البرلماني لتصويت الثقة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 12,
-    "outlet_id": "al-mayadeen",
-    "camp": "iran-allies",
-    "url": "https://media-front.almayadeen.net/media/image/2026/12/10/447123e2-4a0c-40bd-a5df-a471bec82b26.png?width=1000",
-    "article_url": "https://staging-ar.almayadeen.net/news/politics/%D9%83%D9%86%D9%8A%D8%B3%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D8%AB%D9%82%D8%A9-%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Wide view of the Knesset chamber in session with a speaker at the podium.",
-    "description_ar": "لقطة واسعة لقاعة الكنيست أثناء الجلسة ومتحدث عند المنصة.",
-    "emphasis_en": "Shows the institution rather than any individual leader.",
-    "emphasis_ar": "تُظهر المؤسسة لا أي زعيم بعينه.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 13,
     "outlet_id": "alhurra",
     "camp": "united-states",
     "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-10-27T234336Z_784449807_RC2ZBOA2DDK4_RTRMADP_3_ISRAEL-ELECTION.jpg?fit=1200%2C801&ssl=1",
@@ -932,10 +500,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Eisenkot smiles and gives a thumbs-up at a podium before a blue backdrop.",
-    "description_ar": "آيزنكوت يبتسم ويرفع إبهامه عند منصة أمام خلفية زرقاء.",
-    "emphasis_en": "Puts his triumph and confidence at the centre.",
-    "emphasis_ar": "تضع انتصاره وثقته في الواجهة.",
+    "description_en": "Gadi Eisenkot smiles and raises a thumbs-up at a podium, with supporters behind him.",
+    "description_ar": "غادي آيزنكوت يبتسم ويرفع إبهامه خلف منصة وخلفه مؤيدون.",
+    "emphasis_en": "Puts the new prime minister's personal triumph and a festive mood at the centre.",
+    "emphasis_ar": "يضع انتصار رئيس الوزراء الجديد وأجواء الاحتفال في الصدارة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
