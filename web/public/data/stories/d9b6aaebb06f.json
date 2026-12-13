@@ -1,0 +1,485 @@
+{
+ "id": "d9b6aaebb06f",
+ "headline_ar": "انفجار واحتراق ناقلات نفط قرب مضيق هرمز وفق إعلانات إيرانية",
+ "headline_en": "Oil tankers explode and burn near the Strait of Hormuz, per Iranian announcements",
+ "summary_ar": "أعلنت القوات الإيرانية، وفق التغطية، انفجار واحتراق ناقلة نفط أو أكثر قرب مضيق هرمز. وتقول وسائل إعلام موالية لإيران إن الناقلات «مخالفة» اصطدمت بألغام بحرية بعد إطفاء أنظمة تحديد المواقع. كما تربط بعض التغطيات ذلك بإعلانات عن إسقاط أو السيطرة على مسيّرات وغواصات أمريكية غير مأهولة.",
+ "summary_en": "According to the coverage, Iranian forces announced that one or more oil tankers exploded and caught fire near the Strait of Hormuz. Iran-aligned outlets say the 'violating' tankers hit naval mines after switching off their positioning systems. Some reports pair this with claims of downing or seizing US drones and unmanned submarines.",
+ "first_seen": "2026-12-11T09:41:27Z",
+ "last_updated": "2026-12-12T16:35:15Z",
+ "article_count": 5,
+ "outlet_count": 4,
+ "coverage": {
+  "iran-allies": 4,
+  "united-states": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "uae",
+  "israel",
+  "european",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "iran-allies",
+   "united-states"
+  ],
+  "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 32,
+ "emotion_by_camp": {
+  "iran-allies": 36,
+  "united-states": 15
+ },
+ "tags": [
+  "Iran",
+  "Strait of Hormuz",
+  "Oil tankers",
+  "Maritime security"
+ ],
+ "tags_ar": [
+  "إيران",
+  "مضيق هرمز",
+  "ناقلات النفط",
+  "الأمن البحري"
+ ],
+ "image": null,
+ "articles": [
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43aldfYnJNM3FBd3pWdDZLV19hUHgzeUZCWWtIUFcydThTOU5UMFBIUlZfSXBMYUNORlN6MmdaQnE0NUlCZ0lLWg?oc=5",
+   "title": "الجيش الإيراني يعلن احتراق ناقلة نفط شرقي هرمز.. وحرس الثورة يسيطر على 3 طائرات أمريكية مسيّرة متطورة",
+   "title_en": "Iranian army announces oil tanker burning east of Hormuz.. and the Revolutionary Guard takes control of 3 advanced American drones",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/316153",
+   "published_at": "2026-12-12T16:35:15Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "يسيطر على 3 طائرات أمريكية مسيّرة متطورة",
+     "text_en": "takes control of 3 advanced American drones",
+     "why_ar": "يبرز إنجازًا عسكريًا إيرانيًا ضد الولايات المتحدة",
+     "why_en": "Highlights an Iranian military feat against the US"
+    }
+   ],
+   "framing_ar": "يقدّم احتراق الناقلة إلى جانب انتصار إيراني على مسيّرات أمريكية.",
+   "framing_en": "Presents the tanker fire alongside an Iranian win over US drones.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWRDUk80Uk1uMUZHR2dCV1RFTkQyeHVNTmdCV25zM1FpZFNLdWFTQVZiOWctSGFGOWlycUFyM2hJSVpONWpkYnRHaTVQMEM1YWE1RklmcjhMZWh4S3hmbmdodmFxX3dYSlktMExTQWNyWHUzS0N5QVpEQzVacF9ZZG92SDNud2xLR2NjM0V5OC1jcW0ySzV4SDRYZms?oc=5",
+   "title": "الحرس الثوري يعلن انفجار واحتراق ناقلة نفط عملاقة محملة بمليوني برميل جنوب مضيق هرمز",
+   "title_en": "Revolutionary Guard announces explosion and fire on a supertanker loaded with two million barrels south of the Strait of Hormuz",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/12/irgc-oil-tanker-explosion-strait-of-hormuz",
+   "published_at": "2026-12-12T13:24:21Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل الإعلان الإيراني مع التركيز على حجم الناقلة وحمولتها.",
+   "framing_en": "Relays the Iranian announcement, stressing the tanker's size and cargo.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNNkNGeHU2N0FSUHUxcXBLd043YWRIVUpTSm52YlV6d2ZpNDBtN0xrZDlZWmFFS3B3SDJHMXlNbnpyd2MzWTcyNzI3c1ZqbUhCRnNEZWpfdlhhQnIyQ3pzYl9Oa3dLM2tJWjVoWUVBUmo5QTBZdklvWlBpUjFwdGh3enJ5RE9fWHRvVFd4Ym5TSDJDUmxjR0RYNWlHSDFwdGJXcVhBZnZTUXlzcTEtZldjOTVjaVplcnR0c2diOFFnejFSdXlZc0o0QUJqS1dUUWV0SnZyRTdENWtpS3JLOVNIVHoyMk1GRUdiQzBUVnhJeFdNVlRUcTJFS1J4cFpkSGpwdE1XVnYwM2N4SVBOV0YwWHgzX3BseXVzVTBreW50Qnk0RjFpZ3lJM3p6Ui1oaGJlVFR6MmNKZmpTOVEtZ0NCdVg1TnBXRzVtX01JR2Vxd0Vvc0FMUmFFaUFmNDM3WXkwbjIyd19lcTVtNXJ6dzVUMzlsRExIT1hGMmxDdDJ4dVVpSExPVll3MF9UQ0pvS29jaHNOZUZyLVJqUTNwM2hFekxCR0V2c3pNOEpveV9DZ2k2OEFkd1RYaVZhSlBPWExZZVo1aWpvdExIN21ycG95N1ZOajdPN1dwTEJNNnJpY3ZCYlhtTXF3YXJn?oc=5",
+   "title": "حرس الثورة: حريق في ناقلة نفط مخالفة إثر اصطدامها بلغم بحري بمضيق هرمز",
+   "title_en": "Guard of the Revolution: fire on a violating oil tanker after it hit a naval mine in the Strait of Hormuz",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D8%A5%D8%AB%D8%B1-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85%D9%87%D8%A7-%D8%A8%D9%84%D8%BA%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A8",
+   "published_at": "2026-12-12T10:43:33Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ناقلة نفط مخالفة",
+     "text_en": "violating oil tanker",
+     "why_ar": "يحمّل الناقلة مسؤولية ما حدث لها",
+     "why_en": "Places responsibility on the tanker itself"
+    }
+   ],
+   "framing_ar": "يصوّر الحادث نتيجة مخالفة الناقلة واصطدامها بلغم.",
+   "framing_en": "Frames the incident as the result of the tanker's violation and a mine strike.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxNMmdaYzF4UXVOanI2OWR0SzhKMDBONDR0bUY2TmR6Yk8ySHQxV05SM3JuZ0kxNGh5bTk5YS0xMlpMeXpidzFxYzc2b2o0Yk9yeGZFT3A4a3A1cV9kdDBvVVQyZnAydENvc2JWU21ob0lZbkFJTjhaRGRRa0VhWWM0QzdGcEdzbDJxSmJ2VVVMOG1xZEZXOEZ2Ukh1WWtfQXhzOGVEZi1tQkhVcDBFTnZlUVljcWhjS1NoWkI5RzFlWHgzN3BOeHBMaWVrcU0wcmgyQUI1WlJQQ0hCTFJKbFFISG9PWjFhRzVCZmZiRUNLa2YwZW9uY0RaanduV1plVmJLaDl2MEQxY1hrSEdOZWI0Q3cyOXZmLWRxdDBtNkVFQnBydFRONHFZY1pBZDBaOFo0MC1hSWtjODR2QzVuNUFNbmh2emFtUTRyUVA0Rkk5UjZxWHdBd0RwRWM1OE5aNlJqMUM2MmxnM0YxT3prZXhyY0FUUTNHT3VrUE1qS0FYN0hick9KNHB1Sm02ZGxvRUV1TG5wM1dKaWphOTRDYjlLUThrTUVQRWRRZkJKaTZfLUhvZ0JLYm4xNjQwMGk0ZlgySVZEX1pjb2Eta1hRZXVVN3l2MlQxc200LUVSNGpUYnhGeVNJQmZUWm5Ka1Z6V1RteHhEN3Y3S2RYTVJnLXQzelZENVZ1aDFNUEE0NlVWY2E?oc=5",
+   "title": "الحرس الثوري: انفجار ناقلتي نفط مخالفتين شرق مضيق هرمز وشمال جزيرة غنم",
+   "title_en": "Revolutionary Guard: two violating oil tankers explode east of the Strait of Hormuz and north of Ghanem Island",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7716693/%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%AA%D9%8A%D9%86-%D8%B4%D8%B1%D9%82-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D9%88%D8%B4%D9%85%D8%A7%D9%84-%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/11/179699566783134400.jpg",
+   "published_at": "2026-12-11T13:50:21Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "ناقلتي نفط مخالفتين",
+     "text_en": "two violating oil tankers",
+     "why_ar": "يصف الناقلات بالمخالفة لتبرير ما حدث",
+     "why_en": "Labels the tankers as violators, justifying their fate"
+    },
+    {
+     "text": "عواقب وخيمة لا يمكن تداركها",
+     "text_en": "dire, irreversible consequences",
+     "why_ar": "لغة تحذير وتهديد",
+     "why_en": "Threatening, warning language"
+    },
+    {
+     "text": "مسارات وهمية وغير مصرح بها",
+     "text_en": "fake and unauthorized routes",
+     "why_ar": "يصوّر الناقلات بالتحايل",
+     "why_en": "Portrays the tankers as deceptive"
+    }
+   ],
+   "framing_ar": "يقدّم الانفجارات تحذيرًا لمن يخالف اللوائح الإيرانية في المضيق.",
+   "framing_en": "Presents the blasts as a warning to those defying Iranian rules in the strait."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxOdVZWQVJrem9jTm9xOWhLbnhRYUZkeFZTVkVxcWNtRWJiVm5ic0RSWXF1bDdtUVotUHl3cUxBQnpBVmhXajVCcFpRYk9tSEdBT3NzeDd6Sy1Ea0VvR1R4dVB1UE5TVms3UE1NV2NBbHVlZXBJLTJFUXM3VlB6b2h1QzZlSmNSc3V6SnVONm9Id2h2RHc0LW9VemZSTFFpVlk1VnktNjhIdWJ0OC1WYUZNcUtNQW41ZXhLVDRDXzJsVF85bkR2WGM4YUVSSWJhWUljc1J1aFY0NVYwUm95ZkdsYnRVTVBpcElmeDJxaVp5N2daazJpV3ZKejd6SmdWUWljTk56alZxQnBBWnp2ZGZFVnBkY3NFdGEzcmhEazVPZkxtd1BuZFRLS2VjSXN0WU4yMENLVDEyTDhpeG9odF9QYkVjZndSM19sakFWa1pqRU94d1BwMlo2WjdrUm1mdVRjbTkzeVJVYlV0bjVZaE5HSHRmRURrZ01aU2w3QkFjU3VlSS1LZmktR0V6Rk1ydGFTOXc1SVFhb3BsNVZDRjdhNkJSVHNnaVBQV0FjMnZsN0lOQVlKQldfcFlwUC16aWdjLThwbUZiSTJBT3YwWjhEUVdxdWFxMThRbm90RDRGX1pfRlRaOTN3eGJvZlA0Qzg3ZjBvMnR0QnNlbHVCa0lN?oc=5",
+   "title": "اصطياد ثالث غواصة غير مأهولة وإسقاط مسيرة وانفجار ناقلة مخالفة",
+   "title_en": "Hunting down a third unmanned submarine, downing a drone, and explosion of a violating tanker",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7716478/%D8%A7%D8%B5%D8%B7%D9%8A%D8%A7%D8%AF-%D8%AB%D8%A7%D9%84%D8%AB-%D8%BA%D9%88%D8%A7%D8%B5%D8%A9-%D8%BA%D9%8A%D8%B1-%D9%85%D8%A3%D9%87%D9%88%D9%84%D8%A9-%D9%88%D8%A5%D8%B3%D9%82%D8%A7%D8%B7-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%88%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/11/179698171215180900.jpg",
+   "published_at": "2026-12-11T09:41:27Z",
+   "via": "google_news",
+   "emotion": 50,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "اصطياد ثالث غواصة غير مأهولة",
+     "text_en": "hunting down a third unmanned submarine",
+     "why_ar": "لغة صيد احتفالية بالإنجاز",
+     "why_en": "Triumphant hunting imagery"
+    },
+    {
+     "text": "ألحقت خسائر واسعة بالقوة القتالية (59) التابعة للبحرية الأميركية",
+     "text_en": "inflicted heavy losses on the US Navy's Task Force 59",
+     "why_ar": "يضخّم الإنجاز العسكري ضد أمريكا",
+     "why_en": "Amplifies the military success against the US"
+    },
+    {
+     "text": "ناقلة نفط مخالفة إضافية",
+     "text_en": "an additional violating oil tanker",
+     "why_ar": "يلوم الناقلة على مصيرها",
+     "why_en": "Blames the tanker for its fate"
+    }
+   ],
+   "framing_ar": "يدمج انفجار الناقلة في سلسلة انتصارات إيرانية على القوات الأمريكية.",
+   "framing_en": "Folds the tanker blast into a string of Iranian victories over US forces."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "أعلنت القوات الإيرانية انفجار واحتراق ناقلة نفط.",
+   "text_en": "Iranian forces announced that an oil tanker exploded and caught fire.",
+   "highlights_ar": [
+    "القوات الإيرانية",
+    "احتراق ناقلة نفط"
+   ],
+   "highlights_en": [
+    "Iranian forces",
+    "oil tanker exploded and caught fire"
+   ]
+  },
+  {
+   "text_ar": "وقع الحادث في مياه مضيق هرمز أو قربه.",
+   "text_en": "The incident took place in or near the Strait of Hormuz.",
+   "highlights_ar": [
+    "مضيق هرمز"
+   ],
+   "highlights_en": [
+    "Strait of Hormuz"
+   ]
+  },
+  {
+   "text_ar": "المصدر الرئيسي للخبر هو بيان إيراني رسمي، غالبًا من الحرس الثوري.",
+   "text_en": "The main source is an official Iranian statement, mostly from the Revolutionary Guard.",
+   "highlights_ar": [
+    "بيان إيراني رسمي",
+    "الحرس الثوري"
+   ],
+   "highlights_en": [
+    "official Iranian statement",
+    "Revolutionary Guard"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الناقلات اصطدمت بألغام بحرية",
+   "claim_en": "The tankers struck naval mines",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah",
+    "cnn-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الناقلات «مخالفة» أطفأت أنظمة تحديد المواقع وسلكت مسارات غير مصرح بها",
+   "claim_en": "The tankers were 'violating' vessels that switched off positioning systems and took unauthorized routes",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "cnn-arabic"
+   ]
+  },
+  {
+   "claim_ar": "تضررت ناقلتان أو أكثر وليس ناقلة واحدة",
+   "claim_en": "Two or more tankers were hit, not one",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-alam"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah",
+    "al-mayadeen",
+    "cnn-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الناقلة عملاقة ومحملة بمليوني برميل وكانت جنوب المضيق",
+   "claim_en": "The tanker was a supertanker loaded with two million barrels, south of the strait",
+   "asserted_by": [
+    "united-states"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "cnn-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-alam",
+    "al-masirah"
+   ]
+  },
+  {
+   "claim_ar": "القوات الإيرانية سيطرت على أو أسقطت مسيّرات وغواصات أمريكية غير مأهولة",
+   "claim_en": "Iranian forces seized or downed US drones and unmanned submarines",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-masirah"
+   ],
+   "disputed_by_outlets": [
+    "cnn-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف الناقلة",
+   "concept_en": "Description of the tanker",
+   "terms": [
+    {
+     "term": "ناقلة نفط مخالفة",
+     "term_en": "violating oil tanker",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "ناقلة نفط عملاقة محملة بمليوني برميل",
+     "term_en": "supertanker loaded with two million barrels",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "ناقلة نفط",
+     "term_en": "oil tanker",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "التعامل مع المعدات الأمريكية",
+   "concept_en": "Handling of US equipment",
+   "terms": [
+    {
+     "term": "يسيطر على",
+     "term_en": "takes control of",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "اصطياد",
+     "term_en": "hunting/catching",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "اسم الحرس",
+   "concept_en": "Name of the Guard",
+   "terms": [
+    {
+     "term": "حرس الثورة",
+     "term_en": "Guard of the Revolution",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "الحرس الثوري",
+     "term_en": "Revolutionary Guard",
+     "camps": [
+      "iran-allies",
+      "united-states"
+     ],
+     "outlets": [
+      "al-alam",
+      "cnn-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الناقلات المخالفة التي تتجاهل اللوائح والقوات الأمريكية",
+   "villain_en": "Violating tankers ignoring regulations, and US forces",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "بحرية الحرس الثوري والجيش الإيراني",
+   "hero_en": "IRGC navy and the Iranian army"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "الناقلة العملاقة",
+   "victim_en": "The supertanker",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran announced the incident, controls the strait, and the blasts are attributed to its mines).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران هي الجهة المعلنة والمسيطرة على المضيق ويُنسب الحادث إلى ألغامها)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran announced the incident, controls the strait, and the blasts are attributed to its mines).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران هي الجهة المعلنة والمسيطرة على المضيق ويُنسب الحادث إلى ألغامها)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran announced the incident, controls the strait, and the blasts are attributed to its mines).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران هي الجهة المعلنة والمسيطرة على المضيق ويُنسب الحادث إلى ألغامها)."
+  }
+ ],
+ "quiz": {
+  "article_index": 4,
+  "outlet_id": "al-alam",
+  "camp": "iran-allies",
+  "headline": "اصطياد ثالث غواصة غير مأهولة وإسقاط مسيرة وانفجار ناقلة مخالفة",
+  "headline_en": "Hunting down a third unmanned submarine, downing a drone, and explosion of a violating tanker",
+  "why_en": "The headline uses the word \"hunting\" (اصطياد) for capturing an unmanned submarine and calls the tanker \"violating\" (مخالفة), which echoes the Iranian forces' own description of events.",
+  "why_ar": "يستخدم العنوان كلمة \"اصطياد\" لوصف الاستيلاء على غواصة غير مأهولة، ويصف الناقلة بأنها \"مخالفة\"، وهو ما يطابق وصف القوات الإيرانية نفسها للأحداث."
+ },
+ "blindspot_check": {
+  "checked": true,
+  "found": [
+   {
+    "camp": "saudi-arabia",
+    "outlet_id": "al-arabiya",
+    "title": "إيران تعلن اصطدام ناقلة نفط بلغم بحري جنوب مضيق هرمز",
+    "url": "https://www.alarabiya.net/amp/iran/2026/12/12/%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D8%A8%D9%84%D8%BA%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2"
+   },
+   {
+    "camp": "saudi-arabia",
+    "outlet_id": "al-arabiya",
+    "title": "الحرس الثوري: انفجار ناقلة نفط إثر اصطدامها بلغم في هرمز",
+    "url": "https://www.alarabiya.net/amp/programs/iraq-iran-war/2026/12/09/%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D8%A7%D8%AB%D8%B1-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85%D9%87%D8%A7-%D8%A8%D9%84%D8%BA%D9%85-%D9%81%D9%8A-%D9%87%D8%B1%D9%85%D8%B2"
+   },
+   {
+    "camp": "european",
+    "outlet_id": "france-24-arabic",
+    "title": "إغلاق عام جديد في إيران بسبب أزمة الطاقة وانفجارات في ناقلتي نفط بمضيق هرمز...تابعوا آخر التطورات",
+    "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261211-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%B9%D8%A7%D9%85-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A8%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%AA%D8%A7%D8%A8%D8%B9%D9%88%D8%A7-%D8%A2%D8%AE%D8%B1-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA"
+   }
+  ],
+  "blindspot": null,
+  "missing_camps": [
+   "qatar",
+   "uae",
+   "israel",
+   "independent"
+  ]
+ }
+}

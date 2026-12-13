@@ -1,0 +1,650 @@
+{
+ "id": "27e3dca952a8",
+ "headline_ar": "غارات منسوبة للسعودية على سجن في صعدة توقع عشرات القتلى",
+ "headline_en": "Strikes attributed to Saudi Arabia on Saada prison kill dozens",
+ "summary_ar": "أفادت التغطية بأن غارات جوية استهدفت سجناً أو مركز احتجاز تابعاً لجهاز الأمن والمخابرات في محافظة صعدة اليمنية، ما أدى إلى مقتل عشرات النزلاء. وتنسب وسائل الإعلام الغارات إلى السعودية، بعضها بصيغة الجزم وبعضها نقلاً عن الحوثيين، فيما تتراوح الحصيلة المعلنة بين 41 وأكثر من 55 قتيلاً.",
+ "summary_en": "Coverage reports that airstrikes hit a prison or detention centre run by the security and intelligence service in Yemen's Saada province, killing dozens of inmates. Outlets attribute the strikes to Saudi Arabia, some as fact and some citing the Houthis, with reported death tolls ranging from 41 to more than 55.",
+ "first_seen": "2026-12-12T07:26:41Z",
+ "last_updated": "2026-12-12T14:37:12Z",
+ "article_count": 7,
+ "outlet_count": 5,
+ "coverage": {
+  "iran-allies": 5,
+  "israel": 2
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "uae",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "iran-allies",
+   "israel"
+  ],
+  "note_en": "Covered almost only by outlets aligned with Iran and its allies and Israeli outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 51,
+ "emotion_by_camp": {
+  "iran-allies": 67,
+  "israel": 10
+ },
+ "tags": [
+  "Yemen",
+  "Saudi Arabia",
+  "Houthis",
+  "Airstrikes"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "السعودية",
+  "الحوثيون",
+  "غارات جوية"
+ ],
+ "image": null,
+ "articles": [
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxPS0d0ME1UNGNrc3MySTIxbkRiUWRfTFgydXJ5N2ZNSFlPN1dhN3Zsa1ZnVXpOZlJSU0tKQzZPaGlTOXM0VFozR3M2by1HTlctb244WFdGUEpMc2R1XzBxZm92MndtVVJBQjZfbzJjeE9ENlpNbGlOVkxvMWJXbkxxZzFNcEZ3bmxBWEwzUndHTHRXMFVTbXpVZjNKQldWUnhDMlBxdklvZFZBbnUyZjJEUmVvTGM4amZQQmdVVlZCeEcxVm1PWVN1bktGaVIteXB5bzA2OWV2Umlqcnd3aDlaQmsyRlR3ZVI0dnRmRkc3aFBIZDFxVzNmdkJMTFR1NmxCNU1fZ01hc3YzUU8wbWRhM1p4ZWlqR0VKTk1lOHZZUE9LODZrZ0RkY1RwVGhfeGo2WWpoajFockRuNW9oemc4ZEN1Rkt3eUEzT2xGZWxucFFRT3UtV0dGQnFZV0ZTdVFGTzN0b1RWUXkzck9tbHVnaEI4b05xR0xRNE1lck40dUFqeFZkd1BiQnJnYmwyVUZFRXJBLUFoaDVULTR2Q2VBODlUajNSQjlFcHU5VEg4LXl2SWVta3l1Q2NhVE9hQk1LaEo1OXdqM3I1RVUzcHpNOGVUUUpQUHVIakd0cDh2N0x0M0tMTTJJY2VCaGxTeDZhMGI5dE1lMA?oc=5",
+   "title": "غارات سعودية تستهدف سجن صعدة وتخلّف عشرات الضحايا تحت الرّكام",
+   "title_en": "Saudi strikes target Saada prison, leaving dozens of victims under the rubble",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7717553/%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B3%D8%AC%D9%86-%D8%B5%D8%B9%D8%AF%D8%A9-%D9%88%D8%AA%D8%AE%D9%84%D9%91%D9%81-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D8%B1%D9%91%D9%83%D8%A7%D9%85",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/12/179708468950577600.jpg",
+   "published_at": "2026-12-12T14:37:12Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تصعيد الاعتداءات السعودية",
+     "text_en": "escalation of Saudi aggressions",
+     "why_ar": "يصف الغارات بالاعتداء ضمن نمط مستمر",
+     "why_en": "Frames the strikes as aggression in an ongoing pattern"
+    },
+    {
+     "text": "بين شهيد وجريح",
+     "text_en": "martyrs and wounded",
+     "why_ar": "وصف القتلى بالشهداء",
+     "why_en": "Calls the dead martyrs"
+    },
+    {
+     "text": "ظلم وعدوان",
+     "text_en": "injustice and aggression",
+     "why_ar": "شهادة منقولة تحمل إدانة صريحة",
+     "why_en": "Quoted testimony carrying explicit condemnation"
+    }
+   ],
+   "framing_ar": "يقدّم الغارات كعدوان سعودي على منشأة مدنية عبر شهادة نزيل ناجٍ.",
+   "framing_en": "Frames the strikes as Saudi aggression on a civilian facility through a survivor's testimony."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNcnU2bjlrbGpERWlBVlJ5OE91QzVqa2NpczctT0pEMDVMdDIwVmhUZFJwRFhUbThsdTBFQ3M5em1MT3VlOVZXRWNiOWZPTXByWUdrend2WG9aU2J5dFJ4ejNkUFVGUnBmeXYwdUlnZC1iYWYxZThlX193NkJwR1JkMGppQTJJN1hqSm43WnA3UmpIWlU5WDNydXlOOVU2WnZCT013NEQ0bFZhaTJ0a2hTUHRLZjBvRGdyQzk1czM5RUU4bTVfdmpfang5OVJFMWZvRXBOc1Q0Ukc1V1h3ZW83WUpyR2ZPWGNhc3JTODNObEptUGFNamZRVWZSSXRXU3p6aExSbE1iMVNPME5EQndLbzE3VDltLWo0c2hCZF9aNzFWMGVxTnhNVmdVTG1XdWRfQXBRcFlSQVZYejBsbHM0NXFQRE15MEQtd2E0LTNsdUl4RExsV1JoZEFGMFdmZ2RmY0s1MkJZU28tWEZpUEFUQ0djWkdUdks3cnJV?oc=5",
+   "title": "عشرات الشهداء والجرحى في مجزرة سعودية بصعدة",
+   "title_en": "Dozens of martyrs and wounded in a Saudi massacre in Saada",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7717498/%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%AC%D8%B1%D8%AD%D9%89-%D9%81%D9%8A-%D9%85%D8%AC%D8%B2%D8%B1%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A8%D8%B5%D8%B9%D8%AF%D8%A9",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/12/179707390429730000.jpg",
+   "published_at": "2026-12-12T11:14:03Z",
+   "via": "google_news",
+   "emotion": 70,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "مجزرة سعودية",
+     "text_en": "Saudi massacre",
+     "why_ar": "وصف قاطع يحمّل السعودية مسؤولية مجزرة",
+     "why_en": "Categorical label blaming Saudi Arabia for a massacre"
+    },
+    {
+     "text": "لن تسقط بالتقادم ولن تمر دون رد",
+     "text_en": "will not lapse and will not pass without response",
+     "why_ar": "ينقل تهديداً بالرد",
+     "why_en": "Relays a threat of retaliation"
+    },
+    {
+     "text": "بعد انتهاء دورهم",
+     "text_en": "after their role ended",
+     "why_ar": "يوحي بأن السعودية غدرت بمتعاونين معها",
+     "why_en": "Implies Saudi Arabia betrayed its own collaborators"
+    }
+   ],
+   "framing_ar": "يضع الحادثة ضمن حملة قصف سعودية واسعة على المدنيين ويبرز إدانة أنصار الله.",
+   "framing_en": "Places the incident within a wide Saudi bombing campaign on civilians and highlights Ansarallah's condemnation."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5faEphdXA5c0Z4engwQTRIdHhBRFdKblR4c2ZDZ3hvWHlfNklYZk5zc3R5WXpFRHN2N3NIV0J2ZUdfMlZfUUlDT0lPdGtBNExkRkhSNXVYYTZfa2EwQ0pIU3pwSlQ1elp0MGxya1dnOTVCWGM?oc=5",
+   "title": "مقتل أكثر من 55 شخصًا بغارات سعودية على سجن في اليمن",
+   "title_en": "More than 55 people killed in Saudi strikes on a prison in Yemen",
+   "image": "",
+   "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11371/1129199/",
+   "published_at": "2026-12-12T14:03:24Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب ينسب الغارات للسعودية بلغة محايدة.",
+   "framing_en": "Brief report attributing the strikes to Saudi Arabia in neutral language.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaGRUOWRNWGJlV2RyN0htNE9COFlYZkdzV053OGNkT0hwWXVJd1hTakg0Y2JJR3FLLW5jT2xEMjREbl9oRVA2RUlURV90d3F6em5iWnhkRUxjdEJCQjJjYkxKNUZtbjBtZElCVDJtYlozX3QyVENMMHh3T2hMdUZVbmpnNmIxby1GRVZWbkgwc3VmVDF1eVF1TjhGM2hJeVh3ek4zTVJqdzhmRmJPLVdqUF9kcmhHU2hWVS0zVEg1M3BHdGcxRjlJQnhOWG1hYlQxWXVpaEtBWnJhUHNjdm1HUmh4WVplNXBsWUpSMXB3?oc=5",
+   "title": "التغطية متواصلة| مقتل 41 شخصاً على الأقل في غارة نُسبت إلى السعودية، وفقاً للحوثيين",
+   "title_en": "Ongoing coverage | At least 41 killed in strike attributed to Saudi Arabia, according to the Houthis",
+   "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84/artc-3b75635a",
+   "photo": "https://cdn.i24news.tv/uploads/1c/3c/2e/38/94/ce/4c/da/2e/c0/d1/1d/77/f6/2f/ba/1c3c2e3894ce4cda2ec0d11d77f62fba.jpg",
+   "published_at": "2026-12-12T13:37:49Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يورد الخبر ضمن تغطية متواصلة نقلاً عن الحوثيين دون تبنّي الرواية.",
+   "framing_en": "Mentions the story in a live blog, citing the Houthis without endorsing their account."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9IRDN1dlh2cktXb3Q2b18xaWVaNHB3cFpDdi1sVkJ2c2NHXzhFdGMzSnZvVEt3SHd1U0RpSndNbGxYZ3d4UU0ybg?oc=5",
+   "title": "جريمة إصلاحية صعدة.. العدو السعودي يقتل النزلاء ويغدر حتى بعملائه",
+   "title_en": "Saada correctional facility crime.. the Saudi enemy kills inmates and betrays even its own agents",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/316163",
+   "published_at": "2026-12-12T09:27:09Z",
+   "via": "google_news",
+   "emotion": 85,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "العدو السعودي",
+     "text_en": "the Saudi enemy",
+     "why_ar": "تسمية عدائية للطرف المنفذ",
+     "why_en": "Hostile label for the attacker"
+    },
+    {
+     "text": "يغدر حتى بعملائه",
+     "text_en": "betrays even its own agents",
+     "why_ar": "اتهام بالغدر والخيانة",
+     "why_en": "Accuses Saudi Arabia of treachery"
+    },
+    {
+     "text": "جريمة",
+     "text_en": "crime",
+     "why_ar": "يصف الغارة بالجريمة",
+     "why_en": "Labels the strike a crime"
+    }
+   ],
+   "framing_ar": "يصوّر الغارة جريمة سعودية تكشف غدر الرياض حتى بمتعاونيها.",
+   "framing_en": "Portrays the strike as a Saudi crime exposing Riyadh's betrayal even of its collaborators.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FVURoQTNxSTFFNExTOXh3SHl3VENhVjZEajFPQnlyWWxiU0hRSzJyX2xJQXVONDhSaGFkNDdTOUNoZlhvQ2JGbA?oc=5",
+   "title": "سياسي أنصار الله يدين استهداف إصلاحية صعدة ويؤكد: جرائم العدو السعودي بحق شعبنا لن تمرّ دون ردّ",
+   "title_en": "Ansarallah political office condemns targeting of Saada facility, affirms: crimes of the Saudi enemy against our people will not pass without response",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/316130",
+   "published_at": "2026-12-12T07:26:41Z",
+   "via": "google_news",
+   "emotion": 75,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "جرائم العدو السعودي",
+     "text_en": "crimes of the Saudi enemy",
+     "why_ar": "يجمع بين وصف الجريمة وتسمية العدو",
+     "why_en": "Combines crime label with 'enemy' naming"
+    },
+    {
+     "text": "لن تمرّ دون ردّ",
+     "text_en": "will not pass without response",
+     "why_ar": "تهديد بالرد",
+     "why_en": "Threat of retaliation"
+    }
+   ],
+   "framing_ar": "يركّز على إدانة أنصار الله ووعيدها بالرد.",
+   "framing_en": "Focuses on Ansarallah's condemnation and vow of retaliation.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQTlRPVUNLdHpJMU9wX0xSS3hOdlZhdnpwT2lIR0hwQ0p6Rjk0YmRNTnM1NzVXREVPQkVMOTg2Qk5DWVRnTjh5elFlUl96d3N6LW9FbngwUDdJSFUwQ1BETXRrWmlBOWJUUi1IcFZ2a244QkpEZ2pyWl90WWxXSFhsNkVSN1VkM0VBUDlodDRNOHlNdGpDVVJSSFhvdmYtWk9QSmt5TXc1cjBUWnhlazZXQ0g5VWJ5NWdCZjRtUm94NHdtU2JLYXR3d19weTRuaFdtLUFrM1FJT2NlVnQtTVJoLUpNSk5jaFFEZloxQ25TdHdnQmhZRUIyem1fa2xNQ1lzY3pQeWZPUWlVZllUZlNKS2k2Z1FWV2hJdlE5Xy1PNUdNOHNMZ19rNmFwNF9uNEp6QnJDT1ZJMUtEblJZOWkzWi1LcklwUE9CRHpwejBoVUVJZnZPM3dmMnY2cHczeW1yQzlRVHlHd09MTFQ5V21hdFNDdHM2N1lzTzBBRVNqeWd5NHA5ZzZ0SUVNaVR6WEh6dUpPRURTcTFuWEpYTG5FQ290WFF4NURjRWJ6VXQ4UmhmSlRSc2pkR2EwcVRVcWhoanl1ZUl6eFpiS0JOaTJQbXBkWlhuQ01PVUZ3?oc=5",
+   "title": "اليمن: حصيلة شهداء إصلاحية صعدة ترتفع إلى 55.. وقصف سعودي يطال المدنيين في 5 محافظات",
+   "title_en": "Yemen: Martyr toll at Saada correctional facility rises to 55.. and Saudi shelling hits civilians in 5 provinces",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A5%D8%B5%D9%84%D8%A7%D8%AD%D9%8A%D8%A9-%D8%B5%D8%B9%D8%AF%D8%A9-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-%D8%A5%D9%84%D9%89-41-%D9%88%D9%82%D8%B5%D9%81-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D8%B7%D8%A7%D9%84",
+   "published_at": "2026-12-12T08:21:05Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "حصيلة شهداء",
+     "text_en": "martyr toll",
+     "why_ar": "وصف القتلى بالشهداء",
+     "why_en": "Calls the dead martyrs"
+    },
+    {
+     "text": "قصف سعودي يطال المدنيين",
+     "text_en": "Saudi shelling hits civilians",
+     "why_ar": "يربط الحادثة باستهداف أوسع للمدنيين",
+     "why_en": "Links the incident to wider targeting of civilians"
+    }
+   ],
+   "framing_ar": "يعرض الحصيلة المتصاعدة ضمن قصف سعودي أوسع على المدنيين.",
+   "framing_en": "Presents the rising toll as part of broader Saudi shelling of civilians.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "استهدفت غارات جوية سجناً في محافظة صعدة باليمن.",
+   "text_en": "Airstrikes hit a prison in Yemen's Saada province.",
+   "highlights_ar": [
+    "غارات جوية",
+    "سجناً في محافظة صعدة"
+   ],
+   "highlights_en": [
+    "Airstrikes",
+    "prison in Yemen's Saada province"
+   ]
+  },
+  {
+   "text_ar": "أسفرت الغارات عن عشرات القتلى من النزلاء.",
+   "text_en": "The strikes killed dozens of inmates.",
+   "highlights_ar": [
+    "عشرات القتلى"
+   ],
+   "highlights_en": [
+    "dozens"
+   ]
+  },
+  {
+   "text_ar": "تُنسب الغارات إلى السعودية في جميع التغطيات.",
+   "text_en": "All coverage links the strikes to Saudi Arabia.",
+   "highlights_ar": [
+    "السعودية"
+   ],
+   "highlights_en": [
+    "Saudi Arabia"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "السعودية نفّذت الغارات (بصيغة الجزم)",
+   "claim_en": "Saudi Arabia carried out the strikes (stated as fact)",
+   "asserted_by": [
+    "iran-allies",
+    "israel"
+   ],
+   "disputed_by": [
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-masirah",
+    "al-mayadeen",
+    "makan-33"
+   ],
+   "disputed_by_outlets": [
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "حصيلة القتلى 55 أو أكثر",
+   "claim_en": "The death toll is 55 or more",
+   "asserted_by": [
+    "iran-allies",
+    "israel"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "al-mayadeen",
+    "makan-33"
+   ],
+   "disputed_by_outlets": [
+    "al-alam",
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "النزلاء المستهدفون كانوا يقدمون معلومات استخباراتية للجانب السعودي الذي غدر بهم",
+   "claim_en": "The targeted inmates had provided intelligence to the Saudi side, which betrayed them",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-masirah"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "من بين الضحايا أسرى مدرجون في صفقة تبادل اتُّفق عليها في عمّان",
+   "claim_en": "Victims included prisoners listed in an exchange deal agreed in Amman",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-alam"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "القصف السعودي طال مدنيين في عدة محافظات أخرى",
+   "claim_en": "Saudi strikes also hit civilians in several other provinces",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "القتلى",
+   "concept_en": "The dead",
+   "terms": [
+    {
+     "term": "شهداء",
+     "term_en": "martyrs",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "مقتل",
+     "term_en": "killing / killed",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic",
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الحادثة",
+   "concept_en": "Naming the event",
+   "terms": [
+    {
+     "term": "مجزرة",
+     "term_en": "massacre",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "جريمة",
+     "term_en": "crime",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "غارة",
+     "term_en": "strike",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic",
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "المنشأة المستهدفة",
+   "concept_en": "The targeted facility",
+   "terms": [
+    {
+     "term": "إصلاحية",
+     "term_en": "correctional facility",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "سجن",
+     "term_en": "prison",
+     "camps": [
+      "iran-allies",
+      "israel"
+     ],
+     "outlets": [
+      "al-alam",
+      "makan-33"
+     ]
+    },
+    {
+     "term": "مركز احتجاز",
+     "term_en": "detention centre",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الطرف المنفّذ",
+   "concept_en": "The attacker",
+   "terms": [
+    {
+     "term": "العدو السعودي",
+     "term_en": "the Saudi enemy",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "النظام السعودي",
+     "term_en": "the Saudi regime",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "غارة نُسبت إلى السعودية",
+     "term_en": "strike attributed to Saudi Arabia",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "السلطات/القوات في صنعاء",
+   "concept_en": "The Sanaa authorities/forces",
+   "terms": [
+    {
+     "term": "أنصار الله",
+     "term_en": "Ansarallah",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "القوات المسلحة اليمنية",
+     "term_en": "Yemeni Armed Forces",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "الحوثيون",
+     "term_en": "the Houthis",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "iran-allies",
+   "villain_ar": "العدو السعودي / النظام السعودي",
+   "villain_en": "The Saudi enemy / Saudi regime",
+   "victim_ar": "النزلاء والشعب اليمني",
+   "victim_en": "The inmates and the Yemeni people",
+   "hero_ar": "فرق الإسعاف والإنقاذ وأنصار الله",
+   "hero_en": "Rescue teams and Ansarallah"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "القتلى في مركز الاحتجاز",
+   "victim_en": "Those killed in the detention centre",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Ansarallah authorities run the targeted prison and vow retaliation).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (سلطات أنصار الله تدير السجن المستهدف وتتوعد بالرد)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Ansarallah authorities run the targeted prison and vow retaliation).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (سلطات أنصار الله تدير السجن المستهدف وتتوعد بالرد)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Ansarallah authorities run the targeted prison and vow retaliation).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (سلطات أنصار الله تدير السجن المستهدف وتتوعد بالرد)."
+  }
+ ],
+ "quiz": {
+  "article_index": 4,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "جريمة إصلاحية صعدة.. العدو السعودي يقتل النزلاء ويغدر حتى بعملائه",
+  "headline_en": "Saada correctional facility crime.. the Saudi enemy kills inmates and betrays even its own agents",
+  "why_en": "The headline calls the strike a \"crime\", refers to Saudi Arabia as \"the Saudi enemy\" and uses the Houthi term \"Islahiya\" for the prison, wording typical of Houthi-aligned outlets.",
+  "why_ar": "يصف العنوان الغارة بـ\"جريمة\" ويسمّي السعودية \"العدو السعودي\" ويستخدم تسمية \"إصلاحية\" للسجن، وهي مفردات معتادة في الإعلام المتحالف مع الحوثيين."
+ },
+ "blindspot_check": {
+  "checked": true,
+  "found": [
+   {
+    "camp": "european",
+    "outlet_id": "france-24-arabic",
+    "title": "ضربة سعودية في صنعاء و55 قتيلا في الهجوم على السجن في صعدة (الحوثيون)",
+    "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261212-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D9%8855-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D9%81%D9%8A-%D8%B5%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86"
+   },
+   {
+    "camp": "european",
+    "outlet_id": "france-24-arabic",
+    "title": "غارات سعودية تستهدف صنعاء وصعدة والحوثيون يهاجمون عدن والمركز المالي في الرياض وميناء جدة",
+    "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261212-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D8%B5%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D8%B9%D8%AF%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AC%D8%AF%D8%A9"
+   }
+  ],
+  "blindspot": null,
+  "missing_camps": [
+   "saudi-arabia",
+   "qatar",
+   "uae",
+   "united-states",
+   "independent"
+  ]
+ },
+ "visuals": {
+  "summary_en": "The only photo available, from i24NEWS Arabic, does not show the Saada prison strike; it shows an unrelated scene of Israeli police amid a crowd, apparently from its rolling live-coverage page.",
+  "summary_ar": "الصورة الوحيدة المتاحة، من i24NEWS عربي، لا تُظهر الغارة على سجن صعدة، بل مشهداً غير ذي صلة لشرطة إسرائيلية وسط حشد، على ما يبدو من صفحة التغطية المتواصلة.",
+  "by_camp": [
+   {
+    "camp": "israel",
+    "line_en": "i24NEWS Arabic used a photo of Israeli mounted police and a crowd at night, unrelated to the Yemen strike.",
+    "line_ar": "استخدمت i24NEWS عربي صورة لشرطة إسرائيلية خيّالة وحشد ليلاً، لا علاقة لها بالغارة في اليمن."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 3,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/1c/3c/2e/38/94/ce/4c/da/2e/c0/d1/1d/77/f6/2f/ba/1c3c2e3894ce4cda2ec0d11d77f62fba.jpg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84/artc-3b75635a",
+    "depicts": [
+     "security_forces",
+     "crowds_protest"
+    ],
+    "description_en": "A man in a kippah gestures among Israeli police officers, some on horseback, as people film with phones at a night-time gathering.",
+    "description_ar": "رجل يعتمر القلنسوة يشير بيده بين عناصر من الشرطة الإسرائيلية، بعضهم على ظهور الخيل، بينما يصوّر أشخاص بهواتفهم في تجمّع ليلي.",
+    "emphasis_en": "Puts an Israeli domestic policing scene in front of the reader rather than anything from Saada.",
+    "emphasis_ar": "تضع أمام القارئ مشهداً أمنياً داخلياً إسرائيلياً بدلاً من أي شيء من صعدة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "no"
+   }
+  ]
+ }
+}
