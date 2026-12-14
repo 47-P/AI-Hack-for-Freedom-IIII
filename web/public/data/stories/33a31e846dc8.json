@@ -1,388 +1,191 @@
 {
  "id": "33a31e846dc8",
- "headline_ar": "آيزنكوت يستعد للقاء ترامب في فلوريدا وسط تضارب حول الموعد",
- "headline_en": "Eisenkot prepares to meet Trump in Florida amid conflicting reports on timing",
- "summary_ar": "أفادت التغطية بأن رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت، الذي خلف بنيامين نتنياهو، يتوقع أن يلتقي الرئيس الأميركي دونالد ترامب في أول لقاء بينهما منذ توليه المنصب. وتباينت الروايات بين لقاء الأسبوع المقبل في منتجع مارالاغو، وعدم تحديد موعد، وإرجاء الزيارة إلى الشهر المقبل.",
- "summary_en": "Coverage reports that new Israeli Prime Minister Gadi Eisenkot, who succeeded Benjamin Netanyahu, is expected to meet US President Donald Trump in their first meeting since he took office. Accounts differ between a meeting next week at Mar-a-Lago, no date being set, and the trip being postponed to next month.",
+ "headline_ar": "لقاء مرتقب بين ترامب وآيزنكوت في منتجع مارالاغو بفلوريدا",
+ "headline_en": "Expected meeting between Trump and Eisenkot at Mar-a-Lago in Florida",
+ "summary_ar": "أفادت وسائل إعلام بأن السياسي الإسرائيلي غادي آيزنكوت سيلتقي الرئيس الأمريكي دونالد ترامب، وحددت معظمها الموعد بالأسبوع المقبل والمكان بمنتجع مارالاغو. غير أن تقريراً واحداً نقل أن الولايات المتحدة لم تحدد موعداً للقاء، وربطه بتأكيد واشنطن أن الاتفاق النووي مع السعودية مرهون باتفاقيات أبراهام.",
+ "summary_en": "Outlets reported that Israeli politician Gadi Eisenkot will meet US President Donald Trump, most placing it next week at the Mar-a-Lago resort. One report, however, said the US has set no date for the meeting, pairing this with Washington's restated position that a nuclear deal with Saudi Arabia depends on the Abraham Accords.",
  "first_seen": "2026-12-12T19:10:35Z",
- "last_updated": "2026-12-13T19:28:47Z",
- "article_count": 7,
- "outlet_count": 5,
+ "last_updated": "2026-12-14T05:33:04Z",
+ "article_count": 5,
+ "outlet_count": 4,
  "coverage": {
-  "israel": 2,
-  "united-states": 1,
-  "saudi-arabia": 3,
-  "uae": 1
+  "uae": 1,
+  "israel": 3,
+  "united-states": 1
  },
  "missing_camps": [
+  "saudi-arabia",
   "qatar",
   "iran-allies",
   "european",
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 17,
+ "emotion_avg": 5,
  "emotion_by_camp": {
-  "israel": 8,
-  "united-states": 5,
-  "saudi-arabia": 30,
-  "uae": 10
+  "uae": 12,
+  "israel": 4,
+  "united-states": 3
  },
  "tags": [
-  "Israel",
-  "United States",
-  "Israeli Politics",
+  "US-Israel",
+  "Trump",
+  "Israeli politics",
   "Diplomacy"
  ],
  "tags_ar": [
-  "إسرائيل",
-  "الولايات المتحدة",
+  "العلاقات الأمريكية الإسرائيلية",
+  "ترامب",
   "السياسة الإسرائيلية",
   "دبلوماسية"
  ],
- "image": {
-  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1911516.jpeg.webp?VersionId=mIsTUPmFIQLQ2Fb_7gNSFVeU_yVZpTFy",
-  "outlet_id": "asharq-al-awsat",
-  "article_url": "https://aawsat.com/node/5352248"
- },
+ "image": null,
  "articles": [
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJWWpibm1IakRXZ1RpRVJKY25RRGVqQXB2alpTazdSRVh4TjZKaDRtQWRhQkM2Z3dSRUVnYlRTMmNyNFJyR20xYUlGRlNtazlBemxLbWhHTEl3UTZaUVp1NVE2MnIwWlRxRWk0?oc=5",
+   "title": "لقاء ترامب وآيزنكوت.. لماذا مارالاغو وليس البيت الأبيض؟",
+   "title_en": "Trump-Eisenkot meeting.. why Mar-a-Lago and not the White House?",
+   "image": "",
+   "published_at": "2026-12-14T05:33:04Z",
+   "via": "google_news",
+   "emotion": 12,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يطرح اختيار مارالاغو بدل البيت الأبيض كسؤال يستدعي التفسير.",
+   "framing_en": "Frames the choice of Mar-a-Lago over the White House as a question needing explanation."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkcVBmb2htc2tzcURMTTZIZmFWNmVxeUpTVUkwOVhCTTN4VWZvUHRYWFZlaDhfQm9NWUVoc1RFWWRZTkJyZFYzNUFaV1M5MVBaMFZFUzVKY2ZCLUpQWFBLc2xoeHVGTG1STGo4Sy1OeEtxaWs?oc=5",
+   "title": "اجتماع مرتقب بين ترامب وآيزنكوت الأسبوع المقبل",
+   "title_en": "Expected meeting between Trump and Eisenkot next week",
+   "image": "",
+   "published_at": "2026-12-14T05:04:48Z",
+   "via": "google_news",
+   "emotion": 3,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مباشر عن موعد اللقاء دون تعليق.",
+   "framing_en": "Straight report of the meeting's timing without comment."
+  },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOEoyaTY1MTNaS2NxV2pkNmY3YjdMUHhST1M1TVNOamlfQlFfUmxxZi1FaG9uNEhrUFRxWDdUWkE5X3owNkFNbWxVZ2dXQWwyVjhCa2VPR3RJQnJhc3BnOHlnVFZMaDFHTU5rSkpXcWtFUTAyM0Vrc29idENVY2JQb3VERm45eWgteVN1ZW5fVVZMckxHcFgtc0hRLUZvUkJEN3FIOFdRTkItdUNRU25hZkVMS0pCQTA1OTloR0h4RGp6YXZkeG5JUFJOZ0M?oc=5",
    "title": "1. لقاء مرتقب بين آيزنكوت وترامب في الولايات المتحدة الأسبوع المقبل",
-   "title_en": "Expected meeting between Eisenkot and Trump in the United States next week",
+   "title_en": "1. Expected meeting between Eisenkot and Trump in the United States next week",
    "image": "",
    "published_at": "2026-12-13T19:28:47Z",
    "via": "google_news",
-   "emotion": 5,
+   "emotion": 3,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر مقتضب يقدم اللقاء كحدث مرتقب قريباً.",
-   "framing_en": "A brief item presenting the meeting as imminent."
+   "framing_ar": "خبر مقتضب يقدّم آيزنكوت أولاً ويحدد المكان والموعد.",
+   "framing_en": "Brief report placing Eisenkot first and giving place and timing."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSVVWaUFzaXpYM2V1RXBQYUhDTGtkSm9VSlJ1RzhMSmdSODl5anRtQmg4YTNjUFNlSVpfTU96dWU4ZUE5VW45a1VkaFV1TmdDTDBwLXlvaHg2NmtZY0tvYnNmYmR6OFJyencxMldLMVAyT0JTQnh2bFB0d2t2Tk5vXy1iMTl1QlRrR0E?oc=5",
    "title": "الولايات المتحدة تؤكد مجدداً أن الاتفاق النووي مع السعودية مرهون بـ\"اتفاقيات أبراهام\"، ولا موعد محدداً للقاء بين ترامب وآيزنكوت",
-   "title_en": "US reaffirms that nuclear deal with Saudi Arabia is conditional on the \"Abraham Accords\", and no date set for Trump-Eisenkot meeting",
+   "title_en": "The United States reaffirms that the nuclear deal with Saudi Arabia is conditional on the \"Abraham Accords\", and no set date for a Trump-Eisenkot meeting",
    "image": "",
    "published_at": "2026-12-12T19:10:35Z",
    "via": "google_news",
-   "emotion": 10,
+   "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يربط اللقاء بملف التطبيع السعودي ويشير إلى عدم تحديد موعد.",
-   "framing_en": "Links the meeting to Saudi normalization and notes no date is set."
+   "framing_ar": "يضع اللقاء في سياق موقف واشنطن من التطبيع السعودي ويشير إلى عدم تحديد موعد.",
+   "framing_en": "Places the meeting within Washington's stance on Saudi normalization and notes no date is set."
   },
   {
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNekM5YkpTZUJhUlR4b0dmYlNnbVN6ZEFUSVNpTkdFNUswQ2NOOVhmWm1qR3A3Z2JQOURqUXFOTkMyTHliWGVnd0p4TW5nVURybmpLOENldVVjWk9LMGJDZWw2OTc2YmI1V3pmS3ZHRjFoUlNLZElKOFpvbkI0ajctRTF4RjZkdWJyd0paNDJQSjQya0w4UEI4eTdibw?oc=5",
    "title": "مصادر لـCNN: آيزنكوت سيلتقي ترامب في منتجع مارالاغو الأسبوع المقبل",
-   "title_en": "Sources to CNN: Eisenkot will meet Trump at Mar-a-Lago resort next week",
+   "title_en": "Sources to CNN: Eisenkot will meet Trump at the Mar-a-Lago resort next week",
    "image": "",
    "published_at": "2026-12-13T19:22:26Z",
    "via": "google_news",
-   "emotion": 5,
+   "emotion": 3,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر حصري يؤكد موعد اللقاء ومكانه نقلاً عن مصادر.",
-   "framing_en": "An exclusive confirming the meeting's date and venue via sources."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5352307",
-   "title": "مسؤول إسرائيلي: لقاء مرتقب بين آيزنكوت وترمب هذا الشهر",
-   "title_en": "Israeli official: Eisenkot-Trump meeting expected this month",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1911924.jpeg.webp?VersionId=Rj0RbkjcyqcB_RkVUARWY7jAPaJBsbSU",
-   "published_at": "2026-12-13T18:09:20Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "حكومة أقلية هشة",
-     "text_en": "a fragile minority government",
-     "why_ar": "يصف الحكومة بالضعف وعدم الاستقرار.",
-     "why_en": "Characterizes the government as weak and unstable."
-    },
-    {
-     "text": "خطة ترمب المتعثرة",
-     "text_en": "Trump's faltering plan",
-     "why_ar": "يقيّم خطة غزة سلبياً.",
-     "why_en": "Negatively assesses the Gaza plan."
-    }
-   ],
-   "framing_ar": "يقدم اللقاء كفرصة لتخفيف الاحتكاك مع واشنطن بعد نتنياهو، ضمن سياق التوتر الإيراني.",
-   "framing_en": "Frames the meeting as a chance to ease friction with Washington post-Netanyahu, amid Iran tensions."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5352248",
-   "title": "آيزنكوت يرجئ لقاء ترمب بعد تهديدات نتنياهو بإشعال البلاد",
-   "title_en": "Eisenkot postpones meeting Trump after Netanyahu's threats to set the country ablaze",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1911516.jpeg.webp?VersionId=mIsTUPmFIQLQ2Fb_7gNSFVeU_yVZpTFy",
-   "published_at": "2026-12-13T15:36:38Z",
-   "via": "rss",
-   "emotion": 45,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "تهديدات نتنياهو بإشعال البلاد",
-     "text_en": "Netanyahu's threats to set the country ablaze",
-     "why_ar": "صياغة حادة تصور نتنياهو مصدر تهديد داخلي.",
-     "why_en": "Stark wording casting Netanyahu as an internal threat."
-    },
-    {
-     "text": "الفوضى التي يعد لها اليمين",
-     "text_en": "the chaos the right is preparing",
-     "why_ar": "ينسب لليمين نية إثارة الفوضى.",
-     "why_en": "Attributes intent to sow chaos to the right."
-    },
-    {
-     "text": "المتظاهرون المتطرفون",
-     "text_en": "the extremist protesters",
-     "why_ar": "يصف أنصار نتنياهو بالتطرف.",
-     "why_en": "Labels Netanyahu's supporters as extremists."
-    }
-   ],
-   "framing_ar": "يقدم تأجيل الزيارة نتيجة للصراع الداخلي وتهديدات معسكر نتنياهو.",
-   "framing_en": "Frames the delay as a result of domestic strife and threats from Netanyahu's camp."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/world/1910985-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A8%D8%AB-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
-   "title": "هيئة البث: آيزنكوت يستعد للقاء ترامب الأسبوع المقبل",
-   "title_en": "Broadcasting Authority: Eisenkot prepares to meet Trump next week",
-   "image": "https://www.skynewsarabia.com/images/v2/2026/12/10/1910198/1200/630/1-1910198.png",
-   "published_at": "2026-12-13T18:07:21Z",
-   "via": "rss",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يقدم اللقاء كخطوة لإعادة ضبط العلاقات الأميركية الإسرائيلية بعد توترات عهد نتنياهو.",
-   "framing_en": "Frames the meeting as a reset of US-Israeli ties after Netanyahu-era tensions."
-  },
-  {
-   "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNYUh6RFdIaXl2ZlZIUjdaMWtDYm5hXzJuNnlsR3BtQlppeGtNYnpBMjNOU0dnMnI0bXpzS2hwMHM3b0dKZTNFWUhOSnc3WUNWQ1h1bjlmaXFzTDNlc1IwWG1iRVIzc2JyU2w1Q0FmeExLUFhoSXVoQnp0cW9hNjJpQXR4aWhOSDF0WVprZzhBTEJiTnZpZC1lQXE4TU9uaHBRUkJTd0J2UTlIazF0U2lYN3MxNnNHM09CUjB6TmE3Vk5RLVltVVVEYzBNZVVwNGVfY0xUZzRWWW1RN1VDZlNQNm9TS0dqeUJOeHRlTTI4dmtmQlZLbnMyNzloQjN2anZsWEZ1TllDak5hc0YtaFdKY2p4NE9zTWZhb1hCanJ6NFlNVU1uOF9OUlVTcnY4bUxNak9ieXdrV05aRjlvNWpJZ1VjZ0NWeFNZdVRUc2cxWkVBcHQ1bDlIWWliRG82RFhfQ2JjalJXMUp2aUFfY0tTS2t4TVdKOFZmRXFybXBzTGpEaDJXUWFUalRBMUxkWFNRYmfSAZcDQVVfeXFMUE9XRGpLVk84czMtOEdSXzdmQl8yb2x3ZWw4Z3Z6ZENKeEQxeWNrNVZLSEN5NHpNMnlDeHh1a09sWFZHXzB4SDVlbV9oNmFIX3UwQWgyMllXV3BEYlpqUHByQ0x4czNxZ1ZpSWxla3V5SmtMUlVsUDhVdnRUTlNRNmQza3hVMHRHY0EzV094cnNJTXRtQzQyRGtxQXpHUDVkQWNmR05wb184XzByQnYyUTZTT1BNNVByT2xqZVlSQ3M3N2h4UlRRWXE5RXRnVF9YX2xLTUpVWW9LQVlodXZzWU53QjM2UmJ2U0tYX2tYQ0JNN0l5LWhmSi1KamFEMkJoU0dBaWFuVGRCV0cybEpVWUpoQjFlLXdTZFd5UEVoV0hYV29VaWEySlBXU0Rhbkt1YUZPcUxreVFXSGF2YmVWc0w2U29QcG9wbW44VElUb0hjem1lZEVVTTlYcERxajhLUFktZ3V6dGxBS3VJalVqYmtIM0Z5eDU5bEhVanhvNTUzR0QwNW4zdlc2RDVuNHJud3VJYVBUUU0?oc=5",
-   "title": "آيزنكوت يتأهب لزيارة ترامب وطي حقبة نتنياهو",
-   "title_en": "Eisenkot gears up to visit Trump and turn the page on the Netanyahu era",
-   "image": "",
-   "published_at": "2026-12-13T17:46:00Z",
-   "via": "google_news",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "طي حقبة نتنياهو",
-     "text_en": "turning the page on the Netanyahu era",
-     "why_ar": "يصور الزيارة كقطيعة مع عهد نتنياهو.",
-     "why_en": "Casts the visit as a break with the Netanyahu era."
-    }
-   ],
-   "framing_ar": "يقدم الزيارة كنهاية رمزية لحقبة نتنياهو.",
-   "framing_en": "Presents the visit as a symbolic end to the Netanyahu era."
+   "framing_ar": "ينسب الخبر إلى مصادر خاصة ويحدد المكان والموعد.",
+   "framing_en": "Attributes the news to its own sources and specifies venue and timing."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "غادي آيزنكوت أصبح رئيساً لوزراء إسرائيل خلفاً لـبنيامين نتنياهو.",
-   "text_en": "Gadi Eisenkot has become Israel's prime minister, succeeding Benjamin Netanyahu.",
+   "text_ar": "هناك لقاء مرتقب بين ترامب وآيزنكوت.",
+   "text_en": "An expected meeting between Trump and Eisenkot is being reported.",
    "highlights_ar": [
-    "غادي آيزنكوت",
-    "رئيساً لوزراء إسرائيل",
-    "بنيامين نتنياهو"
+    "لقاء مرتقب",
+    "ترامب",
+    "آيزنكوت"
    ],
    "highlights_en": [
-    "Gadi Eisenkot",
-    "Israel's prime minister",
-    "Benjamin Netanyahu"
+    "expected meeting",
+    "Trump",
+    "Eisenkot"
    ]
   },
   {
-   "text_ar": "يُتوقع عقد لقاء بين آيزنكوت وترامب في الولايات المتحدة.",
-   "text_en": "A meeting between Eisenkot and Trump is expected in the United States.",
+   "text_ar": "يُتوقع أن يُعقد اللقاء في الولايات المتحدة، وتحديداً في مارالاغو وفق بعض التقارير.",
+   "text_en": "The meeting is expected to take place in the United States, specifically at Mar-a-Lago according to some reports.",
    "highlights_ar": [
-    "لقاء بين آيزنكوت وترامب",
-    "الولايات المتحدة"
+    "الولايات المتحدة",
+    "مارالاغو"
    ],
    "highlights_en": [
-    "meeting between Eisenkot and Trump",
-    "United States"
-   ]
-  },
-  {
-   "text_ar": "سيكون اللقاء الأول بين الرجلين منذ تولي آيزنكوت رئاسة الحكومة.",
-   "text_en": "It would be the first meeting between the two since Eisenkot became prime minister.",
-   "highlights_ar": [
-    "الأول",
-    "رئاسة الحكومة"
-   ],
-   "highlights_en": [
-    "first meeting",
-    "prime minister"
-   ]
-  },
-  {
-   "text_ar": "ترامب هنأ آيزنكوت وأكد الجانبان متانة التعاون الأميركي الإسرائيلي.",
-   "text_en": "Trump congratulated Eisenkot and both stressed US-Israeli cooperation.",
-   "highlights_ar": [
-    "ترامب هنأ آيزنكوت",
-    "التعاون الأميركي الإسرائيلي"
-   ],
-   "highlights_en": [
-    "Trump congratulated Eisenkot",
-    "US-Israeli cooperation"
+    "United States",
+    "Mar-a-Lago"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "اللقاء سيُعقد الأسبوع المقبل في منتجع مارالاغو بفلوريدا",
-   "claim_en": "The meeting will take place next week at Mar-a-Lago in Florida",
+   "claim_ar": "اللقاء سيُعقد الأسبوع المقبل",
+   "claim_en": "The meeting will take place next week",
    "asserted_by": [
     "israel",
-    "uae",
     "united-states"
    ],
    "disputed_by": [
-    "israel",
-    "saudi-arabia"
+    "israel"
    ],
    "asserted_by_outlets": [
     "cnn-arabic",
     "i24news-arabic",
-    "sky-news-arabia"
+    "makan-33"
    ],
    "disputed_by_outlets": [
-    "asharq-al-awsat",
     "i24news-arabic"
    ]
   },
   {
-   "claim_ar": "آيزنكوت أرجأ لقاء ترامب إلى ما بعد رأس السنة بسبب تهديدات نتنياهو بإشعال البلاد",
-   "claim_en": "Eisenkot postponed meeting Trump until after New Year due to Netanyahu's threats to set the country ablaze",
+   "claim_ar": "مكان اللقاء منتجع مارالاغو وليس البيت الأبيض",
+   "claim_en": "The meeting venue is the Mar-a-Lago resort rather than the White House",
    "asserted_by": [
-    "saudi-arabia"
-   ],
-   "disputed_by": [
     "uae",
     "united-states"
    ],
+   "disputed_by": [],
    "asserted_by_outlets": [
-    "asharq-al-awsat"
+    "al-ain-news",
+    "cnn-arabic"
    ],
-   "disputed_by_outlets": [
-    "cnn-arabic",
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "لا يوجد موعد محدد للقاء ترامب وآيزنكوت",
-   "claim_en": "No date has been set for the Trump-Eisenkot meeting",
-   "asserted_by": [
-    "israel"
-   ],
-   "disputed_by": [
-    "uae",
-    "united-states"
-   ],
-   "asserted_by_outlets": [
-    "i24news-arabic"
-   ],
-   "disputed_by_outlets": [
-    "cnn-arabic",
-    "sky-news-arabia"
-   ]
+   "disputed_by_outlets": []
   }
  ],
- "word_choices": [
-  {
-   "concept_ar": "انتقال الحكم من نتنياهو",
-   "concept_en": "The transition from Netanyahu",
-   "terms": [
-    {
-     "term": "طي حقبة نتنياهو",
-     "term_en": "turning the page on the Netanyahu era",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "al-arabiya"
-     ]
-    },
-    {
-     "term": "خلفا لبنيامين نتنياهو",
-     "term_en": "succeeding Benjamin Netanyahu",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "حلول آيزنكوت محل رئيس الوزراء السابق",
-     "term_en": "Eisenkot replacing the former prime minister",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "مكان اللقاء",
-   "concept_en": "Meeting venue",
-   "terms": [
-    {
-     "term": "منتجع مارالاغو",
-     "term_en": "Mar-a-Lago resort",
-     "camps": [
-      "uae",
-      "united-states"
-     ],
-     "outlets": [
-      "cnn-arabic",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "فلوريدا",
-     "term_en": "Florida",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    },
-    {
-     "term": "الولايات المتحدة",
-     "term_en": "the United States",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
-      "i24news-arabic"
-     ]
-    },
-    {
-     "term": "واشنطن",
-     "term_en": "Washington",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    }
-   ]
-  }
- ],
+ "word_choices": [],
  "blame_map": [
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
   {
    "camp": "israel",
    "villain_ar": "لا أحد",
@@ -400,115 +203,27 @@
    "victim_en": "none",
    "hero_ar": "لا أحد",
    "hero_en": "none"
-  },
-  {
-   "camp": "saudi-arabia",
-   "villain_ar": "نتنياهو ومعسكر اليمين المتطرف",
-   "villain_en": "Netanyahu and the far-right camp",
-   "victim_ar": "حكومة آيزنكوت الجديدة",
-   "victim_en": "Eisenkot's new government",
-   "hero_ar": "آيزنكوت ضمنياً بوصفه طاوياً لحقبة نتنياهو",
-   "hero_en": "Eisenkot, implicitly, as closing the Netanyahu era"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel's prime minister is a party to the meeting).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (رئيس الوزراء الإسرائيلي طرف في اللقاء)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Eisenkot is an Israeli politician and a party to the meeting).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (آيزنكوت سياسي إسرائيلي وطرف في اللقاء)."
+  },
+  {
+   "outlet_id": "makan-33",
+   "reason_en": "Backed by the Israeli state, a party to this story (Eisenkot is an Israeli politician and a party to the meeting).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (آيزنكوت سياسي إسرائيلي وطرف في اللقاء)."
   }
  ],
  "quiz": {
-  "article_index": 1,
-  "outlet_id": "i24news-arabic",
-  "camp": "israel",
-  "headline": "الولايات المتحدة تؤكد مجدداً أن الاتفاق النووي مع السعودية مرهون بـ\"اتفاقيات أبراهام\"، ولا موعد محدداً للقاء بين ترامب وآيزنكوت",
-  "headline_en": "US reaffirms that nuclear deal with Saudi Arabia is conditional on the \"Abraham Accords\", and no date set for Trump-Eisenkot meeting",
-  "why_en": "The headline leads with the Saudi nuclear deal being conditioned on the \"Abraham Accords\", foregrounding Israeli normalization interests ahead of the meeting itself.",
-  "why_ar": "يبدأ العنوان بربط الاتفاق النووي مع السعودية بـ\"اتفاقيات أبراهام\"، مقدّماً مصلحة التطبيع الإسرائيلية على خبر اللقاء نفسه."
- },
- "visuals": {
-  "summary_en": "Asharq Al-Awsat showed Eisenkot addressing the Knesset and, for a second article, a night-time crowd scene, while Sky News Arabia used a composite placing Trump and Eisenkot face to face, centring the expected meeting itself.",
-  "summary_ar": "عرضت الشرق الأوسط آيزنكوت يخطب في الكنيست، ثم مشهد حشد ليلي في مقال ثانٍ، بينما استخدمت سكاي نيوز عربية صورة مركّبة تضع ترامب وآيزنكوت وجهاً لوجه، مبرزةً اللقاء المرتقب نفسه.",
-  "by_camp": [
-   {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed Eisenkot as a leader at the Knesset podium, and also a tense night-time crowd with a man in a skullcap at its centre.",
-    "line_ar": "عرضت الشرق الأوسط آيزنكوت قائداً على منصة الكنيست، وكذلك حشداً ليلياً متوتراً يتوسطه رجل يعتمر قلنسوة."
-   },
-   {
-    "camp": "uae",
-    "line_en": "Sky News Arabia put the two leaders side by side in a composite image, framing the story as a coming encounter between them.",
-    "line_ar": "وضعت سكاي نيوز عربية الزعيمين جنباً إلى جنب في صورة مركّبة، مقدّمةً القصة كلقاء مرتقب بينهما."
-   }
-  ],
-  "images": [
-   {
-    "article_index": 3,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1911924.jpeg.webp?VersionId=Rj0RbkjcyqcB_RkVUARWY7jAPaJBsbSU",
-    "article_url": "https://aawsat.com/node/5352307",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Eisenkot speaks at a podium in the Knesset, with an Israeli flag behind him.",
-    "description_ar": "آيزنكوت يتحدث من منصة في الكنيست وخلفه علم إسرائيل.",
-    "emphasis_en": "Presents Eisenkot in an official, institutional role as Israel's leader.",
-    "emphasis_ar": "يقدّم آيزنكوت في دور رسمي مؤسسي كزعيم لإسرائيل.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 4,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1911516.jpeg.webp?VersionId=mIsTUPmFIQLQ2Fb_7gNSFVeU_yVZpTFy",
-    "article_url": "https://aawsat.com/node/5352248",
-    "depicts": [
-     "crowds_protest"
-    ],
-    "description_en": "A man in glasses and a skullcap stands in a dense night-time crowd, flanked by people in face masks.",
-    "description_ar": "رجل يرتدي نظارة وقلنسوة يقف وسط حشد ليلي كثيف، ويحيط به أشخاص يضعون كمامات.",
-    "emphasis_en": "Puts street tension and political mobilisation in front of the reader rather than the meeting's principals.",
-    "emphasis_ar": "يضع أمام القارئ التوتر في الشارع والتعبئة السياسية بدلاً من طرفي اللقاء.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 5,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v2/2026/12/10/1910198/1200/630/1-1910198.png",
-    "article_url": "https://www.skynewsarabia.com/world/1910985-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A8%D8%AB-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "A composite image shows Trump and Eisenkot facing each other against a dark background, labelled as a screen grab.",
-    "description_ar": "صورة مركّبة تُظهر ترامب وآيزنكوت متقابلين على خلفية داكنة، مع إشارة إلى أنها لقطة شاشة.",
-    "emphasis_en": "Centres the anticipated meeting by visually pairing the two leaders.",
-    "emphasis_ar": "يبرز اللقاء المرتقب عبر الجمع البصري بين الزعيمين.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   }
-  ]
+  "article_index": 0,
+  "outlet_id": "al-ain-news",
+  "camp": "uae",
+  "headline": "لقاء ترامب وآيزنكوت.. لماذا مارالاغو وليس البيت الأبيض؟",
+  "headline_en": "Trump-Eisenkot meeting.. why Mar-a-Lago and not the White House?",
+  "why_en": "The headline frames the meeting as a question about why it is at Mar-a-Lago rather than the White House, an analytical outside-observer angle typical of a Gulf outlet rather than straight news reporting.",
+  "why_ar": "يطرح العنوان اللقاء في صيغة سؤال عن سبب عقده في مارالاغو بدلاً من البيت الأبيض، وهي زاوية تحليلية لمراقب خارجي تميّز منبراً خليجياً أكثر من الخبر المباشر."
  }
 }
