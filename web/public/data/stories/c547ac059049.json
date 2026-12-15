@@ -1,0 +1,324 @@
+{
+ "id": "c547ac059049",
+ "headline_ar": "إصابة ناقلة الغاز القطرية \"الخرسعة\" بجسم مجهول في مضيق هرمز",
+ "headline_en": "Qatari LNG tanker Al-Kharsaah hit by unknown object in Strait of Hormuz",
+ "summary_ar": "أعلنت شركة \"ناقلات\" القطرية تعرض ناقلتها للغاز المسال \"الخرسعة\" لأضرار بعد إصابتها بجسم مجهول أثناء عبور مضيق هرمز دون إصابات بين الطاقم. وتزامن ذلك مع إعلان الحرس الثوري الإيراني احتراق ناقلتين إثر اصطدامهما بألغام بحرية، وهي ثالث حادثة لناقلة قطرية منذ أواخر أكتوبر.",
+ "summary_en": "Qatar's Nakilat said its LNG tanker Al-Kharsaah was damaged after being hit by an unknown object while transiting the Strait of Hormuz, with no crew injured. Separately, Iran's IRGC said two tankers caught fire after hitting naval mines; it is the third incident involving a Qatari tanker since late October.",
+ "first_seen": "2026-12-15T07:47:00Z",
+ "last_updated": "2026-12-15T10:21:34Z",
+ "article_count": 4,
+ "outlet_count": 4,
+ "coverage": {
+  "united-states": 1,
+  "european": 1,
+  "qatar": 1,
+  "saudi-arabia": 1
+ },
+ "missing_camps": [
+  "uae",
+  "iran-allies",
+  "israel",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 15,
+ "emotion_by_camp": {
+  "united-states": 10,
+  "european": 15,
+  "qatar": 10,
+  "saudi-arabia": 25
+ },
+ "tags": [
+  "Qatar",
+  "Strait of Hormuz",
+  "Shipping",
+  "Iran"
+ ],
+ "tags_ar": [
+  "قطر",
+  "مضيق هرمز",
+  "الملاحة",
+  "إيران"
+ ],
+ "image": {
+  "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/52b7/live/3638d450-f867-11f1-a177-cdd300155b36.jpg",
+  "outlet_id": "bbc-news-arabic",
+  "article_url": "https://www.bbc.com/arabic/articles/cm9w9zld72xyo?at_medium=RSS&at_campaign=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOenhlanhzYWF6SFRLZFJGQ1NOVk1NejdMb3d0TGI0MEYzWUFac2JuQ05scVdLQ0FBcEhLQThQdGY0Z21CQU93VmN4WHBQenJCeDVOLXd2VG9rSW1tZUFvTFhGNTJZUDdfNUVPOXVBZFRNV3JVRFZROUZqaVJqNnR2QkZVQVdqQlBRaUtkN19MSlBsekRnYk54VlozaTlCQW81YUFOOEpvYw?oc=5",
+   "title": "ناقلة غاز قطرية تتعرض لأضرار إثر إصابتها بجسم مجهول في مضيق هرمز",
+   "title_en": "Qatari gas tanker damaged after being hit by unknown object in Strait of Hormuz",
+   "image": "",
+   "published_at": "2026-12-15T10:21:34Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب يركز على الأضرار دون تحديد الفاعل.",
+   "framing_en": "A brief report focused on the damage, naming no culprit."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cm9w9zld72xyo?at_medium=RSS&at_campaign=rss",
+   "title": "إصابة ناقلة غاز قطرية في هرمز، والحرس الثوري يعلن احتراق ناقلتين",
+   "title_en": "Qatari gas tanker hit in Hormuz, and Revolutionary Guard announces two tankers ablaze",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/52b7/live/3638d450-f867-11f1-a177-cdd300155b36.jpg",
+   "published_at": "2026-12-15T09:43:19Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تصعيد خطير",
+     "text_en": "dangerous escalation",
+     "why_ar": "وصف قطري منقول لحادث سابق يحمّل إيران المسؤولية ضمنياً",
+     "why_en": "Quoted Qatari description of an earlier incident implicitly blaming Iran"
+    }
+   ],
+   "framing_ar": "يضع الحادث في سياق الحرب والقيود الإيرانية على هرمز ويعرض الروايات القطرية والبريطانية والإيرانية والأمريكية جنباً إلى جنب.",
+   "framing_en": "Places the incident in the context of the war and Iran's Hormuz restrictions, setting Qatari, British, Iranian and US accounts side by side."
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQeFJvb1pJX2JsYUwzSVpKLVhnbTJKUG1Ca0JzVmZubk1FczhDTXhPQnVqRG8ycGNmdHZ4QUc5Vm12aHJ3MHZOUjJQSEc1a1VWRlB4bzhJS01nUjREcmlleGFhNU9jcHVvUldlckJnc3RGdVVHZ1dHa01yOFc2NVFaNmNteV80Zk9wXzZkMHJlb0gxT1E1UzFINl94Z3E4LTNSck9WUkVLX1gyRkxXeEg4RU9tc2s4TTNzSno2SnRjSnhyVFUzS0ZadmdoRXE2QUFjaVdiMHZXTkY5bzAyRVR2SzdhMDh0UlNmR0hCc0QxWGw3SVVmYXlmTlJaaUJhZmh1dk9lRjdOMEpSM2pZWTVhU0Q2SnhxQUdQdDUxV1RCcFI2VVR2bF9PWTh0TzhPcUQzMjRjSWlkYjJJcTdjaDRKdnoxdko0UlN5SGYxNzhzUlVtQ0xnajBxWi1JRlpjUXp2d0dRclNaQ2NodU4zSk5yZ25ObmZFcHpBRHhXNGkwMnItSmx1ckhzbVZ0NWtPZm1zX0U3UUtWOTVMWUxpMEJ1QkcyYVBWaTlSeTVwTVZIaFNpQ3o1MzJVcnBXcmpMWnJhMHNNWVBVX3ZWN0RtTVRZM3ppY202dw?oc=5",
+   "title": "إصابة ناقلة الغاز القطرية \"الخرسعة\" بجسم مجهول في مضيق هرمز",
+   "title_en": "Qatari gas tanker \"Al-Kharsaah\" hit by unknown object in Strait of Hormuz",
+   "image": "",
+   "published_at": "2026-12-15T07:58:26Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان واقعي يسمي الناقلة دون إسناد المسؤولية.",
+   "framing_en": "A factual headline naming the tanker without assigning responsibility."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxPcEVvM1diVUxpSGF2RkpMb0szbmhVWnIxNWpUZlloNU42TkRCMk1kcTRFTnl2MEE2MThVaVdkbXg0M1VPaVVJdzUxanF6bGRGR25OaDZlemZYYW9nNTR3WGliOVNLWURJamdmc2N1bnAwdnNEaDE4V2lEVVBfYlppNllRTHpidTh1UXl5OTQxdkRiN0c1U3o0V1ZKckxuQ2Nhdjl1d0RfbGM5Q2txS3haWlVybllIOFZoOERJeEtGME5yVGZ0cHlpMHFEM0haTkVsam1YbW1Jal9UQUVvVGh5R1dlczd6MzZwRWFCQTBEZGJCZ2VuTzFIVnRKU0Vxbk1hS18tUFIxY1ZWaGVkb1dMeTRsVDl6bThTdjNlQnVOUnd2ZHRDbkFsZ05udG41UWJ5aDItTko4bXlMcVc2UTBuX3FzeHhIUmdnX243RzlvSm9qUS1qT1VDc0s2c2VVTnJpb0tGa0NSMVlvR3Y1YUdlR3FYR3NCVmNMX09SLXgtU3p3RERpZXVfcThiOUdRb1dDaEVDNl8xeFhQemdJMEktaDFuUkJEMWdzc01BZzBMVUZLc2p5bkF5UnZuS3VaOF9BbEVDb2ZGN3V6S1hZcllSZloxQUVJZjRsZm5kaG5XT1B2Y3M1aEVDYnhTUXJocWtISVh6akxuclJuelZZX3FLWmpFU0YybHZIS2pJQnZ6NmtmOGxod0N2OHg2Smk1RkxpNURINzBrbnJTTVZXYWk4U1ZFYk9jMVNVVEM3dy1JN2t4V0ROVlE2X0UxWU52QXVwN2ItaHpOTWlRM3BiLWRlLXdvVzl4YXVPNThla0x6WHdRRDBYVFZvb0VvaDZwS25LcmRWS3Q3aHBtS2t10gGSBUFVX3lxTE1LUGV5b0hZZzh4Z0hqMUFwVGIyVGxRUUQzM2pUQzdBX3BZU1Y5QU1XbXF5RnRPZTFfU0lVcm9DZFgtbDR5Ni1yNXp1N183dk9TVThPUlBlcS1aQ2Y2Rm8xLUZUSElQUmtvMVkyRkQ1U2E2LWpMelo2ZlJqdUxVeFJjbE1qS3VOTXJvdGFMb2FyV2RMOUJKUDRJblZZWmpweU9Jc3A0a1BlTFpCMElJaDhDdVk1NDNwMGtweGp1YXpncjVJV0daNWxUMWlETjRfa2FlRS0wdUlJSlp2Ulh0WXNTSW5FSzFTbi1DZHNuODBsUFZBQ0dLY1dXVWZHb0FPMWpDT1B2bXlVSERLQ1JvS3dBcDNqWDhfcGpNUDVNWVlzU00yWlRNT2FLdS1FMjNTR2VVOGZBV2daMWdyLW01U0NMU0FkdlNtQzdOMXlaZFl6UFN3VzNMbi1xR240ZmpUTXRyTklTX2NCMkVjeUJjYk5PMDdyNHFYQ3JvUEZHMzVYc1lxZV9HeEJVRUU4MkNDX3UxcHBPLUpZdThueUJxSkZicFlGeWswYVpCeUpNX3czXzdJRzVTcnIydXZ4RXVWNURpQmVxNE1QSjF2S05scTRwVVhpNGhGdHhTRXJyS1cxUGEydFlJOEFFQ3ZxWFBWZnpJSU1QU0hYTkdtSlVGNFBwdjl5a192MDRfVE8xbUtfU1dZTGFoRUF1VHRKZEp6cEdMaGt3Skl0NUYzamtmenRwNlRJdFJEZWc2ZUFnaTVyb1NYak5yQlBSbXpZcFRMeHZqRTFiaWpQMVdGN1NFZUhsLWh2NWtPUVVaU2FsOHpxNnpubnh4Mll3T2pEdnBMZHhCMGVDUGp0UWR3X2JSakl1TVE?oc=5",
+   "title": "ثالث حادث خلال 5 أسابيع.. إصابة ناقلة الغاز القطرية \"الخرسعة\" بجسم مجهول في مضيق هرمز",
+   "title_en": "Third incident in 5 weeks.. Qatari gas tanker \"Al-Kharsaah\" hit by unknown object in Strait of Hormuz",
+   "image": "",
+   "published_at": "2026-12-15T07:47:00Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ثالث حادث خلال 5 أسابيع",
+     "text_en": "Third incident in 5 weeks",
+     "why_ar": "يبرز تكرار الحوادث ويوحي بنمط متصاعد",
+     "why_en": "Highlights repetition and suggests an escalating pattern"
+    }
+   ],
+   "framing_ar": "يؤطر الحادث كجزء من سلسلة متكررة من الهجمات على الناقلات القطرية.",
+   "framing_en": "Frames the incident as part of a recurring series of hits on Qatari tankers."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "تعرضت ناقلة الغاز القطرية \"الخرسعة\" للإصابة بـجسم مجهول في مضيق هرمز",
+   "text_en": "The Qatari LNG tanker Al-Kharsaah was hit by an unknown object in the Strait of Hormuz",
+   "highlights_ar": [
+    "ناقلة الغاز القطرية \"الخرسعة\"",
+    "جسم مجهول",
+    "مضيق هرمز"
+   ],
+   "highlights_en": [
+    "Qatari LNG tanker Al-Kharsaah",
+    "unknown object",
+    "Strait of Hormuz"
+   ]
+  },
+  {
+   "text_ar": "لحقت أضرار بالناقلة دون تحديد طبيعة الجسم أو مصدره",
+   "text_en": "The tanker sustained damage, with the object's nature or source not identified",
+   "highlights_ar": [
+    "أضرار",
+    "طبيعة الجسم أو مصدره"
+   ],
+   "highlights_en": [
+    "damage",
+    "object's nature or source"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الحرس الثوري يقول إن ناقلتين احترقتا إثر اصطدامهما بألغام بحرية في المضيق",
+   "claim_en": "The IRGC says two tankers caught fire after hitting naval mines in the strait",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [
+    "qatar",
+    "saudi-arabia",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-arabiya",
+    "al-araby-tv-al-araby-al-jadeed",
+    "cnn-arabic"
+   ]
+  },
+  {
+   "claim_ar": "إيران أعلنت احتراق خمس ناقلات الأحد، ونفت القيادة المركزية الأمريكية إصابة أي سفينة",
+   "claim_en": "Iran announced five tankers burned on Sunday; US CENTCOM denied any ship was hit",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "قطر اتهمت إيران باستهداف ناقلة \"أم صلال\" وطهران نفت",
+   "claim_en": "Qatar accused Iran of targeting the tanker Umm Salal; Tehran denied it",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "ما أصاب الناقلة",
+   "concept_en": "What hit the tanker",
+   "terms": [
+    {
+     "term": "جسم مجهول",
+     "term_en": "unknown object",
+     "camps": [
+      "european",
+      "qatar",
+      "saudi-arabia",
+      "united-states"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "al-araby-tv-al-araby-al-jadeed",
+      "bbc-news-arabic",
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "مقذوف مجهول",
+     "term_en": "unknown projectile",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "ألغام بحرية",
+     "term_en": "naval mines",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "ناقلة الغاز القطرية",
+   "victim_en": "The Qatari gas tanker",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد صراحة؛ مع ذكر اتهام قطر لإيران في حادث سابق",
+   "villain_en": "none explicitly; notes Qatar's earlier accusation against Iran",
+   "victim_ar": "ناقلات الغاز القطرية والملاحة التجارية",
+   "victim_en": "Qatari gas tankers and commercial shipping",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "ناقلة الغاز القطرية \"الخرسعة\"",
+   "victim_en": "The Qatari tanker Al-Kharsaah",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "ناقلات الغاز القطرية",
+   "victim_en": "Qatari gas tankers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "reason_en": "Backed by Qatar, a party to this story (The damaged tanker is Qatari-owned by Nakilat; Qatar accused Iran over an earlier incident).",
+   "reason_ar": "مدعومة من قطر، وهي طرف في هذه القصة (الناقلة المصابة قطرية وتملكها شركة ناقلات، وقطر اتهمت إيران في حادث سابق)."
+  }
+ ],
+ "quiz": {
+  "article_index": 3,
+  "outlet_id": "al-arabiya",
+  "camp": "saudi-arabia",
+  "headline": "ثالث حادث خلال 5 أسابيع.. إصابة ناقلة الغاز القطرية \"الخرسعة\" بجسم مجهول في مضيق هرمز",
+  "headline_en": "Third incident in 5 weeks.. Qatari gas tanker \"Al-Kharsaah\" hit by unknown object in Strait of Hormuz",
+  "why_en": "The headline leads with \"third incident in 5 weeks\", framing the event as part of a recurring pattern of threats to shipping rather than a single incident.",
+  "why_ar": "يبدأ العنوان بعبارة \"ثالث حادث خلال 5 أسابيع\"، فيقدّم الحدث جزءاً من نمط متكرر من التهديدات للملاحة لا حادثة منفردة."
+ },
+ "visuals": {
+  "summary_en": "Only BBC News Arabic's photo is available: a calm wide shot of several cargo ships and tankers at anchor in open water, with no visible damage or fire.",
+  "summary_ar": "الصورة المتاحة الوحيدة من بي بي سي نيوز عربي: لقطة واسعة هادئة لعدة سفن شحن وناقلات راسية في مياه مفتوحة، دون أضرار أو حرائق ظاهرة.",
+  "by_camp": [
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic showed a calm scene of anchored ships in the strait, not the damaged tanker itself.",
+    "line_ar": "عرضت بي بي سي نيوز عربي مشهداً هادئاً لسفن راسية في المضيق، لا الناقلة المصابة نفسها."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 1,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/52b7/live/3638d450-f867-11f1-a177-cdd300155b36.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cm9w9zld72xyo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "Several cargo ships and tankers anchored in calm blue water under a clear sky, with a small boat passing, plus the BBC News Arabic logo.",
+    "description_ar": "عدة سفن شحن وناقلات راسية في مياه زرقاء هادئة تحت سماء صافية، مع قارب صغير يعبر، وشعار بي بي سي نيوز عربي.",
+    "emphasis_en": "Puts the busy shipping lane in front of the reader rather than the incident, damage or any party to it.",
+    "emphasis_ar": "تضع أمام القارئ ممر الملاحة المزدحم بدلاً من الحادث أو الأضرار أو أي طرف فيه.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}

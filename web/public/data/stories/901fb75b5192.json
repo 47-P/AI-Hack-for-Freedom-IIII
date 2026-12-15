@@ -1,0 +1,461 @@
+{
+ "id": "901fb75b5192",
+ "headline_ar": "السعودية تعلن اعتراض صاروخ باليستي ومسيّرات حوثية باتجاه الرياض",
+ "headline_en": "Saudi Arabia says it intercepted a Houthi ballistic missile and drones aimed at Riyadh",
+ "summary_ar": "أعلن التحالف بقيادة السعودية فجر الثلاثاء اعتراض صاروخ باليستي أطلقه الحوثيون باتجاه الرياض، وأفادت تقارير بسماع انفجارات في العاصمة. وذكرت بعض التغطيات اعتراض مسيّرات أيضاً، فيما ركزت أخرى على تصاعد القتال في اليمن وغارات في تعز وهجوم على عدن.",
+ "summary_en": "The Saudi-led coalition announced early Tuesday that it intercepted a ballistic missile the Houthis fired toward Riyadh, and explosions were reported in the capital. Some coverage also reported drones intercepted, while others focused on wider fighting in Yemen, strikes in Taiz and an attack in Aden.",
+ "first_seen": "2026-12-15T03:12:15Z",
+ "last_updated": "2026-12-15T12:34:49Z",
+ "article_count": 4,
+ "outlet_count": 4,
+ "coverage": {
+  "saudi-arabia": 1,
+  "european": 1,
+  "iran-allies": 1,
+  "uae": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "israel",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 24,
+ "emotion_by_camp": {
+  "saudi-arabia": 40,
+  "european": 15,
+  "iran-allies": 30,
+  "uae": 10
+ },
+ "tags": [
+  "Yemen",
+  "Saudi Arabia",
+  "Houthis",
+  "Missile attacks"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "السعودية",
+  "الحوثيون",
+  "الهجمات الصاروخية"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/15/1911256/1200/630/1-1911256.JPG",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1911257-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%A8%D8%A7%D9%84%D8%B3%D8%AA%D9%8A-%D8%AD%D9%88%D8%AB%D9%8A-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5352956",
+   "title": "العليمي يبحث مع الرويلي تطورات العمليات العسكرية في اليمن",
+   "title_en": "Al-Alimi discusses developments of military operations in Yemen with Al-Ruwaili",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1913330.jpeg.webp?VersionId=2I1EP5YrkOLmGbvAYeu6yKFTvdN9jDRi",
+   "published_at": "2026-12-15T12:34:49Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "إنهاء الانقلاب الحوثي",
+     "text_en": "ending the Houthi coup",
+     "why_ar": "يصف الحوثيين بالانقلابيين ويضفي شرعية على العملية",
+     "why_en": "Labels the Houthis as coup-makers and legitimises the operation"
+    },
+    {
+     "text": "استكمال تحرير المناطق الخاضعة لسيطرتها",
+     "text_en": "completing the liberation of areas under its control",
+     "why_ar": "يقدم العمليات العسكرية بوصفها تحريراً",
+     "why_en": "Frames military operations as liberation"
+    },
+    {
+     "text": "تحالف دعم الشرعية",
+     "text_en": "Coalition to Support Legitimacy",
+     "why_ar": "تسمية رسمية منحازة للتحالف",
+     "why_en": "Official name favouring the coalition"
+    }
+   ],
+   "framing_ar": "يدمج الاعتراض في سياق الشراكة السعودية اليمنية ضد حوثيين مدعومين من إيران.",
+   "framing_en": "Places the interception within Saudi-Yemeni partnership against Iran-backed Houthis."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c61wrvegrq7vo?at_medium=RSS&at_campaign=rss",
+   "title": "هجوم جديد على خفر السواحل في عدن، والسعودية تعلن اعتراض صاروخ وست مسيّرات",
+   "title_en": "New attack on coast guard in Aden, and Saudi Arabia announces interception of a missile and six drones",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/f9fe/live/27d7a050-f879-11f1-8602-43a0ec90194e.jpg",
+   "published_at": "2026-12-15T12:03:22Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يعرض ضربات متبادلة بين الطرفين وينسب الادعاءات إلى مصادرها.",
+   "framing_en": "Presents tit-for-tat strikes by both sides, attributing claims to their sources."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPYjlDVWRXM2w5SjlCSnRYZHMtN0hLWXlrT2dfSmZUYlhoai02UVA3RWZiaTMwQ2M4LWliNGh0M2gxUDRaR0RvUUYybTUzcGk0Q2RNR0tpNlgtOUxwcUdjejEyTm1iQ0loeTFTTlFIbVE2V0w1Q3d3MmZLQXlHTndjLTNnMGdoREpGTFd1Q3NMdjNuNkVJeExBdHZUS2xMemhveUtpUlFHaHJLNzBiRFo0dFNMdS1VM1M4M0lleHNGbk5mNnBUVElwb2NsSHJnWXNUeTU4VTF6YmxQVko2LXQtVG1WMkNfcWFqd2VSU01UQ2hxMENLR0NHU1l3dDJacVVKMzZSQ2FCZlJBVFZFZDYxZ2JjVF9SOE95UWw3OGlBSlFrSVFBU0Rmb3VxTThEZWFVWWs2Wkp6dVhMRDlrUG9FQ25waGljbjV3VXNVcDZKaHZkMmlZbERzakxiY1lZbG5reW91SDhSS01aY21CcVhzZG5nc0pFUHN5V0NWdG5sLTdSSEp5SHo3S2dHeGQwcWRnYi13QTJxRTRGQnY0UFNWZy1tcl9HZk0yZ0pETU5ubThEdlpOWWtWWjI3bTVIQ09vb3NXS3M1ZHV0Y0QtMUtiS05mamg?oc=5",
+   "title": "انفجارات في الرياض وتعليق الملاحة الجوية بمطارات سعودية",
+   "title_en": "Explosions in Riyadh and air traffic suspended at Saudi airports",
+   "image": "",
+   "published_at": "2026-12-15T08:31:01Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يبرز أثر الهجوم داخل السعودية دون ذكر الاعتراض.",
+   "framing_en": "Highlights the attack's impact inside Saudi Arabia without mentioning interception."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1911257-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%A8%D8%A7%D9%84%D8%B3%D8%AA%D9%8A-%D8%AD%D9%88%D8%AB%D9%8A-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "title": "السعودية تعلن اعتراض صاروخ بالستي حوثي باتجاه الرياض",
+   "title_en": "Saudi Arabia announces interception of Houthi ballistic missile aimed at Riyadh",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/15/1911256/1200/630/1-1911256.JPG",
+   "published_at": "2026-12-15T03:12:15Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر موجز عن الاعتراض يذكر دعم إيران للحوثيين وانهيار الهدنة.",
+   "framing_en": "Brief interception report noting Iranian backing of the Houthis and the truce collapse."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "وقع هجوم على الرياض فجر الثلاثاء وسُمع دوي انفجار فيها.",
+   "text_en": "An attack targeted Riyadh early Tuesday, with explosions heard in the city.",
+   "highlights_ar": [
+    "الرياض",
+    "الثلاثاء"
+   ],
+   "highlights_en": [
+    "Riyadh",
+    "Tuesday"
+   ]
+  },
+  {
+   "text_ar": "أعلنت السعودية اعتراض صاروخ باليستي قالت إن الحوثيين أطلقوه باتجاه الرياض.",
+   "text_en": "Saudi Arabia announced it intercepted a ballistic missile it said the Houthis fired toward Riyadh.",
+   "highlights_ar": [
+    "صاروخ باليستي",
+    "الحوثيين"
+   ],
+   "highlights_en": [
+    "ballistic missile",
+    "Houthis"
+   ]
+  },
+  {
+   "text_ar": "تتعرض السعودية لهجمات حوثية شبه يومية فيما يشن التحالف غارات على معاقل الحوثيين.",
+   "text_en": "Saudi Arabia faces near-daily Houthi attacks while the coalition strikes Houthi strongholds.",
+   "highlights_ar": [
+    "شبه يومية",
+    "التحالف"
+   ],
+   "highlights_en": [
+    "near-daily",
+    "coalition"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "اعتُرضت ست طائرات مسيّرة إضافة إلى الصاروخ، ثلاث نحو الرياض وثلاث نحو غرب المملكة.",
+   "claim_en": "Six drones were intercepted alongside the missile, three toward Riyadh and three toward western Saudi Arabia.",
+   "asserted_by": [
+    "european",
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat",
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "غارة سعودية في تعز قتلت ثلاثة أطفال ورجلاً وفق الحوثيين.",
+   "claim_en": "A Saudi strike in Taiz killed three children and a man, according to the Houthis.",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "عُلّقت الملاحة الجوية في مطارات سعودية.",
+   "claim_en": "Air traffic was suspended at Saudi airports.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-alam"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "الهجمات اعتُرضت ودُمّرت بنجاح.",
+   "claim_en": "The attacks were successfully intercepted and destroyed.",
+   "asserted_by": [
+    "european",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat",
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-alam"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الحوثيون",
+   "concept_en": "The Houthis",
+   "terms": [
+    {
+     "term": "الانقلاب الحوثي",
+     "term_en": "the Houthi coup",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "جماعة أنصار الله الحوثية",
+     "term_en": "the Houthi Ansar Allah group",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "جماعة الحوثي اليمنية",
+     "term_en": "the Yemeni Houthi group",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "التحالف بقيادة السعودية",
+   "concept_en": "The Saudi-led coalition",
+   "terms": [
+    {
+     "term": "تحالف دعم الشرعية",
+     "term_en": "Coalition to Support Legitimacy",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "التحالف بقيادة المملكة",
+     "term_en": "the coalition led by the Kingdom",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "السيطرة على مناطق الحوثيين",
+   "concept_en": "Retaking Houthi-held areas",
+   "terms": [
+    {
+     "term": "استكمال تحرير المناطق",
+     "term_en": "completing the liberation of areas",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "تجدّد القتال",
+     "term_en": "renewed fighting",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "الجماعة الحوثية المدعومة من إيران",
+   "villain_en": "The Iran-backed Houthi group",
+   "victim_ar": "السعودية وسكان تعز",
+   "victim_en": "Saudi Arabia and Taiz residents",
+   "hero_ar": "التحالف بقيادة السعودية ومجلس القيادة الرئاسي",
+   "hero_en": "The Saudi-led coalition and the Presidential Leadership Council"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "المدنيون في عدن وتعز والسعودية",
+   "victim_en": "Civilians in Aden, Taiz and Saudi Arabia",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "جماعة الحوثي المدعومة من إيران",
+   "villain_en": "The Iran-backed Houthi group",
+   "victim_ar": "السعودية",
+   "victim_en": "Saudi Arabia",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Iran-allied Houthis launched the missile and drones).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون حلفاء إيران أطلقوا الصاروخ والمسيّرات)."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "reason_en": "Backed by Saudi Arabia, a party to this story (Target of the attacks and leader of the military coalition in Yemen).",
+   "reason_ar": "مدعومة من السعودية، وهي طرف في هذه القصة (هدف الهجمات وقائدة التحالف العسكري في اليمن)."
+  }
+ ],
+ "quiz": {
+  "article_index": 2,
+  "outlet_id": "al-alam",
+  "camp": "iran-allies",
+  "headline": "انفجارات في الرياض وتعليق الملاحة الجوية بمطارات سعودية",
+  "headline_en": "Explosions in Riyadh and air traffic suspended at Saudi airports",
+  "why_en": "The headline leads with explosions in Riyadh and suspended air traffic at Saudi airports, highlighting the attack's impact and leaving out any mention of interception.",
+  "why_ar": "يبدأ العنوان بالانفجارات في الرياض وتعليق الملاحة الجوية في المطارات السعودية، فيبرز أثر الهجوم ولا يذكر عملية الاعتراض."
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat showed a formal meeting between Yemen's Presidential Council head and a Saudi military chief, BBC Arabic showed an armed security checkpoint on a Yemeni street, and Sky News Arabia showed calm daytime traffic in Riyadh; none of the photos shows the interception or any damage.",
+  "summary_ar": "عرضت الشرق الأوسط لقاءً رسمياً بين رئيس مجلس القيادة اليمني وقائد عسكري سعودي، وعرضت بي بي سي عربي نقطة تفتيش أمنية مسلحة في شارع يمني، بينما عرضت سكاي نيوز عربية حركة سير هادئة نهاراً في الرياض؛ ولا تُظهر أي من الصور عملية الاعتراض أو أي أضرار.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat chose an official meeting under Saudi flags and royal portraits, putting coalition leadership and coordination in front of the reader.",
+    "line_ar": "اختارت الشرق الأوسط صورة لقاء رسمي تحت الأعلام السعودية وصور الملوك، فوضعت قيادة التحالف والتنسيق بين أطرافه أمام القارئ."
+   },
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic chose a uniformed guard checking a minibus on a Yemeni street, foregrounding security measures inside Yemen.",
+    "line_ar": "اختارت بي بي سي عربي صورة عنصر أمن بزي رسمي يفتش حافلة صغيرة في شارع يمني، فأبرزت الإجراءات الأمنية داخل اليمن."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia chose a file-style shot of normal traffic and skyscrapers in Riyadh, showing the targeted city as calm and intact.",
+    "line_ar": "اختارت سكاي نيوز عربية صورة أرشيفية الطابع لحركة سير عادية وناطحات سحاب في الرياض، فأظهرت المدينة المستهدفة هادئة وسليمة."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1913330.jpeg.webp?VersionId=2I1EP5YrkOLmGbvAYeu6yKFTvdN9jDRi",
+    "article_url": "https://aawsat.com/node/5352956",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Yemeni Presidential Council head Rashad al-Alimi sits with a Saudi general beneath portraits of Saudi kings and the crown prince.",
+    "description_ar": "رئيس مجلس القيادة الرئاسي رشاد العليمي يجلس مع جنرال سعودي تحت صور ملوك السعودية وولي العهد.",
+    "emphasis_en": "Puts official coalition coordination and Saudi state authority at the centre rather than the attack itself.",
+    "emphasis_ar": "يضع التنسيق الرسمي داخل التحالف وسلطة الدولة السعودية في الواجهة بدلاً من الهجوم نفسه.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/f9fe/live/27d7a050-f879-11f1-8602-43a0ec90194e.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c61wrvegrq7vo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "security_forces",
+     "everyday_life"
+    ],
+    "description_en": "An armed man in yellow camouflage checks a white minibus on a busy street with shops in Yemen.",
+    "description_ar": "رجل مسلح بزي مموه أصفر يفتش حافلة صغيرة بيضاء في شارع مزدحم بالمحلات في اليمن.",
+    "emphasis_en": "Shows security control on Yemeni streets, linking the story to the situation on the ground in Yemen.",
+    "emphasis_ar": "يُظهر السيطرة الأمنية في الشوارع اليمنية، رابطاً الخبر بالوضع الميداني في اليمن.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/15/1911256/1200/630/1-1911256.JPG",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1911257-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%A8%D8%A7%D9%84%D8%B3%D8%AA%D9%8A-%D8%AD%D9%88%D8%AB%D9%8A-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "Daytime traffic on a Riyadh highway with the Kingdom Centre tower in the background.",
+    "description_ar": "حركة سير نهارية على طريق سريع في الرياض مع برج المملكة في الخلفية.",
+    "emphasis_en": "Presents the target city as normal and undamaged, with no sign of the missile or interception.",
+    "emphasis_ar": "يقدّم المدينة المستهدفة طبيعية وسليمة، دون أي أثر للصاروخ أو عملية الاعتراض.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "no"
+   }
+  ]
+ }
+}
