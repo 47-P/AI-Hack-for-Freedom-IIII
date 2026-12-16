@@ -1,0 +1,277 @@
+{
+ "id": "1046e59fa2e6",
+ "headline_ar": "الحكومة الإسرائيلية تقر لجنة تحقيق رسمية في إخفاقات 7 أكتوبر",
+ "headline_en": "Israeli government approves state inquiry into October 7 failures",
+ "summary_ar": "تتناول التغطية لجنة تحقيق رسمية في أحداث 7 أكتوبر. وتفيد وسائل إعلام إسرائيلية بأن الليكود لا يعتزم مقاطعة اللجنة، فيما تربط i24 والعالم اللجنة بآيزنكوت وبتبعاتها على نتنياهو.",
+ "summary_en": "Coverage concerns an official commission of inquiry into the events of October 7. Israeli outlets report that Likud does not intend to boycott it, while i24 and Al-Alam link the inquiry to Eisenkot and its consequences for Netanyahu.",
+ "first_seen": "2026-12-14T14:37:39Z",
+ "last_updated": "2026-12-16T00:09:56Z",
+ "article_count": 4,
+ "outlet_count": 3,
+ "coverage": {
+  "israel": 3,
+  "iran-allies": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "uae",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "iran-allies",
+   "israel"
+  ],
+  "note_en": "Covered almost only by outlets aligned with Iran and its allies and Israeli outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 28,
+ "emotion_by_camp": {
+  "israel": 23,
+  "iran-allies": 40
+ },
+ "tags": [
+  "Israel",
+  "October 7",
+  "Inquiry Commission",
+  "Israeli Politics"
+ ],
+ "tags_ar": [
+  "إسرائيل",
+  "7 أكتوبر",
+  "لجنة تحقيق",
+  "السياسة الإسرائيلية"
+ ],
+ "image": null,
+ "articles": [
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JVG1DSHA0NHZxNHA1bXJ0NTZQV00tM2w3YkprRlJ1b2hXTlpzZFROOS1KYXlQRkx3N2NLdnlmS2lsMklRUmk0SkIxbDZSckUwc3ZXZnJMZDRFbVhWazBKeXkwR0FzX3JEbWh5dEVWMFQxVHhPN3hOTTR3OA?oc=5",
+   "title": "الليكود لا يعتزم مقاطعة لجنة التحقيق الرسمية في مجازر 7 أكتوبر",
+   "title_en": "Likud does not intend to boycott the official inquiry commission into the October 7 massacres",
+   "image": "",
+   "published_at": "2026-12-16T00:09:56Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "مجازر 7 أكتوبر",
+     "text_en": "October 7 massacres",
+     "why_ar": "وصف الأحداث بالمجازر يحمل حكماً أخلاقياً",
+     "why_en": "Calling the events massacres carries a moral judgment"
+    }
+   ],
+   "framing_ar": "يركز على موقف الليكود من التعاون مع اللجنة ويصف الأحداث بالمجازر.",
+   "framing_en": "Focuses on Likud's stance toward cooperating with the commission, describing the events as massacres."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52T25kek9nOWdkcUJIM2ZVVl9tSUNfOXNKTWMtR2NoNFNyN0hMOWIxaW1JX3I4cnpGNnUxVUtTVXZ4M0FSckxWanlYbFV2X1hDdTlfYnhxelJhdG1VVzktcHU5aWdZRWdaX0lsc2FWbDhqRVk?oc=5",
+   "title": "الليكود لا يعتزم مقاطعة لجنة التحقيق الرسمية",
+   "title_en": "Likud does not intend to boycott the official inquiry commission",
+   "image": "",
+   "published_at": "2026-12-15T16:06:23Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب عن موقف الليكود من لجنة التحقيق.",
+   "framing_en": "A brief report on Likud's position toward the inquiry commission."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmZFX2YtSDNOQUpMMGdNRlVZTzZRUzVETm5oYWF0NC0ySjlkaE5janR6VktWcGxtNHZVcm5VaHd5NWQ0UHBnTXpQdWRoTjBpeXJpdEFCb1FhYjNXSVhjNTBUcUgyVjBXeGJadUUwV0FMODFyOUx0UllnTS1fZjkyN1ZqODNYQ3Z4d3c?oc=5",
+   "title": "آيزنكوت يفي بوعد التحقيق في 7 أكتوبر.. ما الذي ينتظر نتنياهو سياسياً؟",
+   "title_en": "Eisenkot keeps his promise to investigate October 7.. what awaits Netanyahu politically?",
+   "image": "",
+   "published_at": "2026-12-15T15:25:08Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "يفي بوعد",
+     "text_en": "keeps his promise",
+     "why_ar": "يصور آيزنكوت بصورة إيجابية",
+     "why_en": "Casts Eisenkot positively"
+    }
+   ],
+   "framing_ar": "يقدم التحقيق كإنجاز لآيزنكوت وتحدٍّ سياسي لنتنياهو.",
+   "framing_en": "Presents the inquiry as Eisenkot's achievement and a political challenge for Netanyahu."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQT3pjOEdXekc0dHk1NnotajFuZmdWMzMxMjN3VGc5VVJOWjN6NXpBRnFsVUxZVVRfWUNQMUg4cjN6MC1QZXh1aTA2VUVnSTNrcGJOZWpJVmlVS2hPX2VOZ3VQRGNLRGQyTmZrX3hVX2xQZkJQUkF1bzlEbHR5NWtfRFhzM1Q3RnpfaW1LSjgwZmotaGd4QWJFTEVHelZyZVJTOFBFWWJWU2FLM3dWZlJhVXBOTm81dE5kRUxNWV9oaG0zbk84bEdYOXFMbzRCWTZTNFF2UHBaV09yWjh3WjRSSHVReU1RZC03SDBPT0NvcHhhWUhNZFoxYlY4eXFJSkg3b2c5a2VpLUhSaWVhMTFmdnFwdUpkN1R2a2hYMDlTYVQ3a1NrUGljWExPZk5tSEdwNnJnVDd1S2Z5UHF5UVZrUDNEUi1waVM0Y3JIdmpuZlQ4N3NMV29qM3hwREFJaWd1eXBQeDNMRkNiX3pfVFpDZFNGNzRKazJBUEd2cTJ1cXNsYTNSNmZnaHE0ellEVldjNmgzYUhoam5GSzdSYVdoWkJLU052amE1elNnQm1uWDRKOG5pMUtUTlhtOXNvUjFfQS1VNEZPby1XU2YzZkI1UFc4ZE9Bdw?oc=5",
+   "title": "أيزنكوت يفتح ملف إخفاق نتنياهو بلجنة تحقيق بطوفان الأقصى",
+   "title_en": "Eisenkot opens the file of Netanyahu's failure with an inquiry commission into Al-Aqsa Flood",
+   "image": "",
+   "published_at": "2026-12-14T14:37:39Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "إخفاق نتنياهو",
+     "text_en": "Netanyahu's failure",
+     "why_ar": "ينسب الإخفاق مباشرة لنتنياهو",
+     "why_en": "Attributes the failure directly to Netanyahu"
+    },
+    {
+     "text": "طوفان الأقصى",
+     "text_en": "Al-Aqsa Flood",
+     "why_ar": "يستخدم تسمية حماس للهجوم",
+     "why_en": "Uses Hamas's name for the attack"
+    }
+   ],
+   "framing_ar": "يؤطر التحقيق كمحاسبة لنتنياهو على إخفاقه في طوفان الأقصى.",
+   "framing_en": "Frames the inquiry as holding Netanyahu to account for his failure over Al-Aqsa Flood."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "هناك لجنة تحقيق رسمية في أحداث 7 أكتوبر.",
+   "text_en": "There is an official commission of inquiry into the events of October 7.",
+   "highlights_ar": [
+    "لجنة تحقيق رسمية",
+    "7 أكتوبر"
+   ],
+   "highlights_en": [
+    "official commission of inquiry",
+    "October 7"
+   ]
+  },
+  {
+   "text_ar": "آيزنكوت مرتبط بفتح التحقيق وفق i24 والعالم.",
+   "text_en": "Eisenkot is linked to opening the inquiry, according to i24 and Al-Alam.",
+   "highlights_ar": [
+    "آيزنكوت",
+    "التحقيق"
+   ],
+   "highlights_en": [
+    "Eisenkot",
+    "inquiry"
+   ]
+  },
+  {
+   "text_ar": "للتحقيق تبعات محتملة على نتنياهو.",
+   "text_en": "The inquiry carries possible consequences for Netanyahu.",
+   "highlights_ar": [
+    "نتنياهو"
+   ],
+   "highlights_en": [
+    "Netanyahu"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "التحقيق يتناول إخفاق نتنياهو تحديداً",
+   "claim_en": "The inquiry specifically targets Netanyahu's failure",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-alam"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "الليكود لن يقاطع لجنة التحقيق الرسمية",
+   "claim_en": "Likud will not boycott the official commission of inquiry",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "makan-33"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "أحداث 7 أكتوبر",
+   "concept_en": "The October 7 events",
+   "terms": [
+    {
+     "term": "مجازر 7 أكتوبر",
+     "term_en": "October 7 massacres",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
+    {
+     "term": "7 أكتوبر",
+     "term_en": "October 7",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic",
+      "makan-33"
+     ]
+    },
+    {
+     "term": "طوفان الأقصى",
+     "term_en": "Al-Aqsa Flood",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "israel",
+   "villain_ar": "مرتكبو مجازر 7 أكتوبر (ضمنياً)",
+   "villain_en": "Perpetrators of the October 7 massacres (implied)",
+   "victim_ar": "ضحايا المجازر (ضمنياً)",
+   "victim_en": "Victims of the massacres (implied)",
+   "hero_ar": "آيزنكوت لوفائه بوعده",
+   "hero_en": "Eisenkot, for keeping his promise"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "نتنياهو بسبب الإخفاق",
+   "villain_en": "Netanyahu, for the failure",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "i24news-arabic",
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's government and parties are establishing, and are subject to, the inquiry).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة والأحزاب الإسرائيلية هي من تشكل لجنة التحقيق وتخضع لها)."
+  },
+  {
+   "outlet_id": "makan-33",
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's government and parties are establishing, and are subject to, the inquiry).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة والأحزاب الإسرائيلية هي من تشكل لجنة التحقيق وتخضع لها)."
+  }
+ ],
+ "quiz": {
+  "article_index": 3,
+  "outlet_id": "al-alam",
+  "camp": "iran-allies",
+  "headline": "أيزنكوت يفتح ملف إخفاق نتنياهو بلجنة تحقيق بطوفان الأقصى",
+  "headline_en": "Eisenkot opens the file of Netanyahu's failure with an inquiry commission into Al-Aqsa Flood",
+  "why_en": "The headline calls October 7 \"Al-Aqsa Flood\", the name used by Hamas and its allies, and frames the inquiry as opening the file of Netanyahu's failure.",
+  "why_ar": "يسمّي العنوان أحداث 7 أكتوبر \"طوفان الأقصى\"، وهي التسمية التي تستخدمها حماس وحلفاؤها، ويصوّر التحقيق على أنه فتحٌ لملف إخفاق نتنياهو."
+ }
+}
