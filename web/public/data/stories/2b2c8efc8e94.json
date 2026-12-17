@@ -1,41 +1,41 @@
 {
  "id": "2b2c8efc8e94",
- "headline_ar": "ترامب يستخدم الفيتو ضد قانون نشر مزيد من ملفات إبستين والكونغرس يتحرك لتجاوزه",
- "headline_en": "Trump vetoes bill to release more Epstein files as Congress moves to override",
- "summary_ar": "استخدم الرئيس الأمريكي دونالد ترامب حق النقض قبل دقائق من انتهاء المهلة ضد مشروع قانون يلزم وزارة العدل بنشر مزيد من ملفات جيفري إبستين، بعد إقراره بأغلبية ساحقة في مجلس النواب وبالإجماع في مجلس الشيوخ. وبرر ترامب قراره بأن القانون غير دستوري ويضر بالشهود والضحايا، فيما دعا مشرعون من الحزبين إلى تجاوز الفيتو بأغلبية الثلثين.",
- "summary_en": "Minutes before the deadline, President Donald Trump vetoed a bill requiring the Justice Department to release more Jeffrey Epstein files, after it passed the House overwhelmingly and the Senate unanimously. Trump called the bill unconstitutional and harmful to witnesses and victims, while lawmakers from both parties urged a two-thirds override.",
+ "headline_ar": "الكونغرس يتجاوز فيتو ترامب على قانون نشر ملفات إبستين",
+ "headline_en": "Congress overrides Trump's veto on Epstein files bill",
+ "summary_ar": "استخدم ترامب الفيتو قبل دقائق من انتهاء المهلة ضد مشروع قانون ثانٍ يُلزم بنشر مزيد من ملفات إبستين ويتيح الطعن في حجب الوثائق. صوّت مجلس النواب بـ415 مقابل 5 ومجلس الشيوخ بـ98 مقابل 1 لتجاوز الفيتو فأصبح المشروع قانوناً، فيما قال ترامب إنه غير مفاجأ وليس لديه ما يخفيه ووصف القانون بأنه غير دستوري. تناولت بعض المنافذ مرحلة الفيتو فقط.",
+ "summary_en": "Minutes before the deadline, Trump vetoed a second bill requiring release of more Epstein files and allowing challenges to withheld documents. The House voted 415-5 and the Senate 98-1 to override, making it law; Trump said he was not surprised, had nothing to hide, and called the law unconstitutional. Some outlets covered only the veto stage.",
  "first_seen": "2026-12-17T04:47:54Z",
- "last_updated": "2026-12-17T10:04:00Z",
- "article_count": 10,
- "outlet_count": 9,
+ "last_updated": "2026-12-17T21:36:19Z",
+ "article_count": 14,
+ "outlet_count": 11,
  "coverage": {
-  "european": 3,
+  "european": 4,
+  "saudi-arabia": 1,
+  "united-states": 2,
   "iran-allies": 3,
-  "israel": 1,
   "uae": 2,
-  "united-states": 1
+  "israel": 2
  },
  "missing_camps": [
-  "saudi-arabia",
   "qatar",
   "independent"
  ],
  "blindspot": {
   "kind": "ignored",
   "camps": [
-   "saudi-arabia",
    "qatar"
   ],
-  "note_en": "Widely covered, but not by Saudi-backed outlets and Qatari-backed outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
+  "note_en": "Widely covered, but not by Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
  },
- "emotion_avg": 24,
+ "emotion_avg": 28,
  "emotion_by_camp": {
   "european": 22,
-  "iran-allies": 18,
-  "israel": 40,
-  "uae": 32,
-  "united-states": 10
+  "saudi-arabia": 20,
+  "united-states": 25,
+  "iran-allies": 32,
+  "uae": 30,
+  "israel": 40
  },
  "tags": [
   "United States",
@@ -50,16 +50,212 @@
   "ترامب"
  ],
  "image": {
-  "url": "https://s.france24.com/media/display/c38ce606-dc98-11f1-af0b-1beafce15fea/w:1024/p:16x9/AFP-20261109-D6YK6RR-v1-HighRes-UsPresidentDonaldTrumpFollowedByPresidentAndCeo.jpg",
-  "outlet_id": "france-24-arabic",
-  "article_url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261217-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D9%81%D9%8A%D8%AA%D9%88-%D8%B6%D8%AF-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86"
+  "url": "https://static.dw.com/image/75308986_6.jpg",
+  "outlet_id": "dw-arabic",
+  "article_url": "https://www.dw.com/ar/فيتو-من-ترامب-يمنع-نشر-مزيداً-من-ملفات-إبستين-والنواب-يصوت-لإبطاله/a-80247837?maca=ara-rss-ar-all-1125-xml-mrss"
  },
  "articles": [
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cw62ppgjp25vo?at_medium=RSS&at_campaign=rss",
+   "title": "ترامب يصف تجاوز الكونغرس لفيتو بشأن ملفات إبستين بأنه \"غير مفاجئ\"",
+   "title_en": "Trump calls Congress's override of his Epstein files veto 'not surprising'",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/6a36/live/823c8810-f9e8-11f1-83aa-1be806eb3ef7.jpg",
+   "published_at": "2026-12-17T21:36:19Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير متوازن يعرض حجج ترامب وانتقادات الضحايا والديمقراطيين.",
+   "framing_en": "Balanced report giving Trump's arguments alongside victims' and Democrats' criticism."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5353979",
+   "title": "مجلس الشيخ يتجاوز «فيتو» ترمب في ملفّ إبستين",
+   "title_en": "Senate overrides Trump's 'veto' on the Epstein file",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916583.jpeg.webp?VersionId=UEvRb2C5L8jWG6.ZLNWQNE1yaycC4jt8",
+   "published_at": "2026-12-17T20:52:09Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "توبيخاً لافتاً من الكونغرس",
+     "text_en": "a notable rebuke from Congress",
+     "why_ar": "يصوّر التصويت كتوبيخ شخصي لترامب.",
+     "why_en": "Casts the vote as a personal reprimand of Trump."
+    }
+   ],
+   "framing_ar": "يقدّم التجاوز كتوبيخ سياسي لترامب مع إبراز نفيه أن لديه ما يخفيه.",
+   "framing_en": "Frames the override as a political rebuke while foregrounding Trump's denial of hiding anything."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObFhvblF3anBROGdVUjJnQXlTbUdMejZRUHpPTDUxT1RVRWx2NEFvd3doakJZZ3hBRlAwbEpzQjZtV3BTWEUwNm1Pb19Bb2ZsdlVXMzlrczdweUNzZXgwZ25HR3VQR0FPQjk3RVppd0NUdVBFUUQ3Y3AwLWpqRUpqSEhuWjF2Uk1VZ1FGRU1Id0o1OTZzUVV4MGh3LTJVODVISVE?oc=5",
+   "title": "\"في الجانب الصحيح من التاريخ\".. نائب جمهوري يوجه رسالة لزملائه بشأن ملفات إبستين",
+   "title_en": "'On the right side of history'.. Republican lawmaker sends a message to colleagues on Epstein files",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/video/2026/12/17/v207253-massie-accountability-epstein-survivors-digvid",
+   "published_at": "2026-12-17T19:48:38Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "في الجانب الصحيح من التاريخ",
+     "text_en": "on the right side of history",
+     "why_ar": "عبارة أخلاقية تضع التصويت ضد الفيتو في خانة الصواب.",
+     "why_en": "Moral phrasing placing the override vote on the right side."
+    }
+   ],
+   "framing_ar": "يركّز على ضغط جمهوري داخلي لصالح الشفافية.",
+   "framing_en": "Focuses on internal Republican pressure for transparency.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRG5kRWctMWlYUWFzRXJHZGlNcFZXNUhJZ0pkQThVNmNqUXNwVVphUDZ5X0tLX0MtRHVLSm5HYUdTZ3pPM1ozdEJuZHFyX0J6QWNFYzd4eFl5ei1ITTE0VVA4SVlRaTBHcm43ZXFGTWI1dTlCY1p5dDdma2ZaYkFvR24wdm9iM0dweGpfZFlGZWtsUk1vTk9Bb2JYSTVUb1FrQ2t1d0pRZW54dGs5T1l1cWlBdl9rZlgxanIyUVV2RjBBNW9r?oc=5",
+   "title": "بعد تصويت مجلس النواب على تجاوز الفيتو.. تحرك جديد من ترامب بشأن ملفات إبستين",
+   "title_en": "After House vote to override the veto.. a new move by Trump on Epstein files",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/17/trump-congress-consider-alternative-to-epstein-files-bill-senate-override-veto",
+   "published_at": "2026-12-17T19:05:09Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدّم القصة كتطور إجرائي في مواجهة بين ترامب والكونغرس.",
+   "framing_en": "Presents the story as a procedural development in a Trump-Congress standoff.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D9%8A%D9%88%D9%85/20261217-%D9%86%D8%B4%D8%B1-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86-%D9%85%D8%A7%D8%B0%D8%A7-%D8%B9%D9%86-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D9%85%D8%A8",
+   "title": "نشر ملفات إبستين: ماذا عن تجاوز الكونغرس فيتو ترمب؟",
+   "title_en": "Publishing the Epstein files: what about Congress overriding Trump's veto?",
+   "image": "https://s.france24.com/media/display/4eaa53c0-fa50-11f1-923f-93f4f5b28d02/w:1024/p:16x9/Arabe-2026-12-17T19-17-09-585Z.jpg",
+   "published_at": "2026-12-17T19:46:43Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "فضيحة جيفري إبستين",
+     "text_en": "the Jeffrey Epstein scandal",
+     "why_ar": "وصف القضية بالفضيحة.",
+     "why_en": "Labels the case a scandal."
+    },
+    {
+     "text": "قرار أثار سخط الديمقراطيين والجمهوريين",
+     "text_en": "a decision that angered Democrats and Republicans",
+     "why_ar": "يبرز الغضب الحزبي المشترك.",
+     "why_en": "Highlights bipartisan anger."
+    }
+   ],
+   "framing_ar": "يصوّر الفيتو كقرار أغضب الحزبين ويستضيف صوتاً جمهورياً.",
+   "framing_en": "Frames the veto as angering both parties, with a Republican guest."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261217-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B4%D9%81%D8%A7%D9%81%D9%8A%D8%A9-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D8%B5%D9%88%D9%91%D8%AA-%D8%BA%D8%A7%D9%84%D8%A8%D9%8A%D8%A9-%D8%B3%D8%A7%D8%AD%D9%82%D8%A9-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+   "title": "ملفات إبستين: مجلس الشيوخ يتجاوز الفيتو الرئاسي رسميا وترامب يؤكد \"ليس لدي ما أخفيه\"",
+   "title_en": "Epstein files: Senate officially overrides the presidential veto and Trump insists 'I have nothing to hide'",
+   "image": "https://s.france24.com/media/display/ae546f8a-f9fc-11f1-a55b-dda51d11c6f2/w:1024/p:16x9/df8a9836f964fd8325237772da12982b914ac0d2.jpg",
+   "published_at": "2026-12-17T18:14:37Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب يقرن نتيجة التصويت بنفي ترامب.",
+   "framing_en": "Brief report pairing the vote result with Trump's denial."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOeTRoNEVqUVMyd1d1RERNam9QQVB4dEZGSERjVzczMmVYeDdYNXpIZWlpZEJPYzIwcEJKT1dzNzlfd2NScGZ1NHE5N0dKSy1ZeXhETGk4QWtYeHVoOE5yMHJ0OUxUeTZRMGgyWFRERnRza3JvT0hhSV9GeUdHVlRZaWpBcUotdkxpNVJGY21Dc01nc1AydWI1TmRjUElKTDE1MmpyaFhhUmFEZ0VzcVM2WjZTNjFmREtCYTdldmFYbVhnUFpsakVWMHBOT3hZTUZBc3JucEZZZkhHVTd2NF9JZTN1WUJuaVVKMUdrWlhPOTRsbzZlSkpINzBjZnlWaEk4WDRsWS1DMVRMVHBqbEp5XzNaSVZHT1I1R1J6UHlyY3hKRXAxOWNJQzVBWG5fTmh4akRzNWs1T2hRbXJrbG5VbVFYQXliTldCRTlCNkpTNmpiZVVSb0RNU2wtdmtrMkRjZDkyWFJvVHRjVmlTeWdJdVRQdE16YzBpenVzVDlXRTgzUFpIUlNVcTRiZGUzUGRla3RlQ25BbDdEWjJ4cXd1YnpwTDBZNG9kYTEycXpZb3FBOTIwZ1BaOTVualNIemdDMWI2cTc1V05YREVDckxGRDVfc0I5WFo2Y1dXNzRWcw?oc=5",
+   "title": "ترامب يريد إبقاء مزيد من ملفات إبستين بعيداً عن العلن.. ما التفاصيل؟",
+   "title_en": "Trump wants to keep more Epstein files out of the public eye.. what are the details?",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/video/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B1%D9%8A%D8%AF-%D8%A5%D8%A8%D9%82%D8%A7%D8%A1-%D9%85%D8%B2%D9%8A%D8%AF-%D9%85%D9%86-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86-%D8%A8%D8%B9%D9%8A%D8%AF%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D8%B9%D9%84%D9%86-%D9%85%D8%A7-%D8%A7%D9%84%D8%AA%D9%81",
+   "published_at": "2026-12-17T17:09:28Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "يريد إبقاء مزيد من ملفات إبستين بعيداً عن العلن",
+     "text_en": "wants to keep more Epstein files out of the public eye",
+     "why_ar": "ينسب إلى ترامب نية الإخفاء.",
+     "why_en": "Attributes a motive of concealment to Trump."
+    }
+   ],
+   "framing_ar": "يصوّر الفيتو كمحاولة متعمدة لإخفاء الملفات.",
+   "framing_en": "Frames the veto as a deliberate attempt to hide the files.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQMzRBWkdUY3JxQkd1b3d5TlNaVTJ1ME53NW5wdDdtNEQ3clQ5cjBnLVNJdWhUalYxZ3pFYVJ5a3BtQlAyRjBST2tTVFBMNjJOWVZLeThVRjlNaF80VGY2bTZXUk04enYyV1RZV1lxaGg4dUt0V0lYWkNaYjJNMWp1WHk1Y3otMjJSTGNlaTJsQlh2WXBXQ1dwdzhzaWhHT0lUelQ4S0Q2SEhGNTFSZU1zRmJIeDluc3FOMGJDbWROX1FBeUVFTVcxeTJCdFAycjlSNm56VTQ0amR3ZG93VnpDeElKc3hLekJNQ25yajg1aU9ma25EMDlPSWpGME9OaUJfeXNaSkgtVlNHU1o0VGlvVnNJNG1hakUweFNZSjB1eklFT3RmWVJDS3pqQlhLaktTc09yRlUtUFc5U1ozV0JLbXh6Nl8yaDNCc0tqSExoSzB0VzdubEQzRHNKR1dXMjc1eDdRcXYyOXVfd3V6NlRLZWw2alItcFR0WUhZb1h4eUJGaFZfZ3RyaHVHTTdKUkpRaHFORFFBWXV6M3RyMjhheFFoTk5RcVNYTXY2Qm5vTHFna28tb1VobWRvM2NNNi05UmhVeFFmSjMyVm4tQXpvalF2Sm1OcEJFdHlpNHlqM3k2V3ZjMUx1emlpXzZueThZ?oc=5",
+   "title": "مجلس النواب الأميركي يصوّت اليوم على تجاوز \"فيتو\" ترامب بشأن ملفات إبستين",
+   "title_en": "US House votes today on overriding Trump's 'veto' on Epstein files",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D8%B5%D9%88%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%84",
+   "published_at": "2026-12-17T08:39:49Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر إجرائي عن موعد التصويت.",
+   "framing_en": "Procedural notice of the vote.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1912019-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D8%B5%D9%88%D8%AA-%D9%84%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+   "title": "ملفات إبستين.. مجلس النواب يصوّت لتجاوز \"فيتو\" ترامب",
+   "title_en": "Epstein files.. House votes to override Trump's 'veto'",
+   "image": "https://www.skynewsarabia.com/images/v2/2021/01/13/1407011/1200/630/1-1407011.jpg",
+   "published_at": "2026-12-17T16:26:43Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير محايد يذكر ورود اسم ترامب في الوثائق مع نفيه وعدم اتهامه.",
+   "framing_en": "Neutral report noting Trump's name in the documents alongside his denial and no charges."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vdDFWSVQ0Y01uZjlGZHhSOFB5UmxkaGV6aHR3UkQyY1ZqdC1YQVlmZXNMTlZzekVPRkswcWhFcDczc1FUY1kzeldUNlZoSnYwdHVsbm5sZ2FRWWhFc19hUkdzeWREMHBuNlllemFQa0pjZkU?oc=5",
+   "title": "ترامب يتحدى الكونغرس بفيتو إبستين",
+   "title_en": "Trump defies Congress with Epstein veto",
+   "image": "",
+   "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1131286/",
+   "published_at": "2026-12-17T11:42:55Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "يتحدى الكونغرس",
+     "text_en": "defies Congress",
+     "why_ar": "يصوّر الفيتو كمواجهة وتحدٍّ.",
+     "why_en": "Casts the veto as confrontation and defiance."
+    }
+   ],
+   "framing_ar": "يقدّم الفيتو كتحدٍّ من ترامب للكونغرس.",
+   "framing_en": "Presents the veto as Trump challenging Congress.",
+   "photo": "",
+   "photo_tries": 1
+  },
   {
    "outlet_id": "dw-arabic",
    "url": "https://www.dw.com/ar/فيتو-من-ترامب-يمنع-نشر-مزيداً-من-ملفات-إبستين-والنواب-يصوت-لإبطاله/a-80247837?maca=ara-rss-ar-all-1125-xml-mrss",
    "title": "فيتو من ترامب يمنع نشر مزيداً من ملفات إبستين والنواب يصوت لإبطاله",
-   "title_en": "Trump veto blocks release of more Epstein files, and the House votes to override it",
+   "title_en": "Trump veto blocks release of more Epstein files and the House votes to overturn it",
    "image": "https://static.dw.com/image/75308986_6.jpg",
    "published_at": "2026-12-17T10:04:00Z",
    "via": "rss",
@@ -67,49 +263,55 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "الشعب الأميركي شفافية كاملة في هذه الفضيحة",
-     "text_en": "the American people expect full transparency in this scandal",
-     "why_ar": "اقتباس يصف القضية بالفضيحة",
-     "why_en": "Quoted line labels the affair a scandal"
+     "text": "قضية ظلت تلاحق إدارته",
+     "text_en": "a case that has kept haunting his administration",
+     "why_ar": "يوحي بعبء سياسي مستمر على الإدارة.",
+     "why_en": "Suggests a lingering political burden on the administration."
     }
    ],
-   "framing_ar": "تقدم الفيتو كمواجهة بين ترامب وكونغرس موحد من الحزبين مع عرض مبرراته بالتفصيل.",
-   "framing_en": "Frames the veto as Trump versus a bipartisan Congress, giving his reasons in detail."
+   "framing_ar": "يعرض الضغط الحزبي المشترك لإبطال الفيتو مع دفاع البيت الأبيض.",
+   "framing_en": "Shows bipartisan pressure to overturn the veto alongside the White House defence."
   },
   {
    "outlet_id": "al-alam",
    "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPT09wcUpqR0VuTlV4SEtMcjFvOUZVSVhNU3Q2WmFhekEwRGJxYW5mcFJQeHhQaEZWWHpBckdBN2Z5bVB0Q05UaFRINTR5bFhBcVRkeEM2ZllFYjdLVEVPVExCZFVMdzZicS1pcVdxUzBiRHRRM1NkYXBXajVxWmpUaFBfN09lblZyNjIxZzI4Um1DMTcyLVZDZGd5bl9WUlhLN0NvLVN1Z0VaSmdYZDY2ZEZEdjdkbkJCYXFNc0R0QkRuekkyOXRhU0VmWW5QZV9QamNnTkhDd0lUZV90YnpfYlBXLUd6b1JycFE1eUN3UVcxd3diMURfZktSejFZeE9ZRGZsb2NmaXlDVERrbzFsQXpORTdzdjRnX2lYazNldXV3d1RueGpOVzAybS1kbXRUWmZWa2FFU3h0cUNZeVpaeFhJMEppSlBXdVE0VWVubFl5SkZGVVlaVFNoMmVfTTFmZXlGOF9BTWVWUGdYUVFxc1cyckZmaG9HLTRaUFozTUpQTHUtcU5SQUhnMzJlMGlUeTU0UjU2WVlmQ3ZUMVpIUkg0Njd1UF8tWVRGZnE1OG1hdUhEZ0k3V1RjYUpUVjlhUVdKZGNUZHV3bWxXODEwYTEyMU15aDloMUxMV2ZyNE5HeWJGaGRmZHR3U3NwUGp3aWZmWXJ6MHBzdkpjdUZMeGZn?oc=5",
    "title": "ترامب يستخدم \"الفيتو\" ضد مشروع قانون للكشف عن مزيد من ملفات إبستين",
-   "title_en": "Trump uses the \"veto\" against a bill to reveal more Epstein files",
+   "title_en": "Trump uses the 'veto' against a bill to reveal more Epstein files",
    "image": "",
    "publisher_url": "https://www.alalam.ir/news/7721213/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%A7%D9%84%D9%81%D9%8A%D8%AA%D9%88-%D8%B6%D8%AF-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D9%84%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D9%85%D8%B2%D9%8A%D8%AF-%D9%85%D9%86-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86",
    "photo": "https://media.alalam.ir/uploads/855x495/2026/12/17/179749838722391000.jpg",
    "published_at": "2026-12-17T09:21:01Z",
    "via": "google_news",
-   "emotion": 35,
-   "emotion_label": "calm",
+   "emotion": 40,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "وادّعى ترامب",
-     "text_en": "Trump claimed",
-     "why_ar": "فعل يشكك في صدق تبرير ترامب",
-     "why_en": "Verb casts doubt on Trump's justification"
+     "text_en": "and Trump claimed",
+     "why_ar": "فعل يشكّك في صدق تبرير ترامب.",
+     "why_en": "Verb casting doubt on Trump's justification."
+    },
+    {
+     "text": "علاقة الصداقة التي جمعت ترامب بإبستين لأكثر من عقد",
+     "text_en": "the friendship that bound Trump to Epstein for over a decade",
+     "why_ar": "يربط ترامب شخصياً بإبستين.",
+     "why_en": "Ties Trump personally to Epstein."
     },
     {
      "text": "شبكة إجرامية عالمية",
      "text_en": "global criminal network",
-     "why_ar": "اقتباس يضخم حجم القضية",
-     "why_en": "Quote amplifies the scale of the affair"
+     "why_ar": "يضخّم القضية إلى مستوى جرائم ضد الإنسانية.",
+     "why_en": "Amplifies the case to crimes-against-humanity scale."
     }
    ],
-   "framing_ar": "تربط الفيتو بصداقة ترامب مع إبستين وبتحذيرات أممية من شبكة إجرامية عالمية.",
-   "framing_en": "Links the veto to Trump's friendship with Epstein and UN warnings of a global criminal network."
+   "framing_ar": "يربط الفيتو بصداقة ترامب مع إبستين وبشبكة إجرامية عالمية.",
+   "framing_en": "Links the veto to Trump's friendship with Epstein and a global criminal network."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1A0TlVlcUhiQVJsYUdJSlNtY1lfVnFYdjBfRjZIY3Q3YlpJOE04bnljYndsLTlrNlhITGVjQzdSY0x0V0hIUk1DRFJJRFVjaUFwNFY3MW9XUHNkRlhlRjVaUnEtVG45MWVmREJyeXJ6T1NGZWdpSkFSNW9QcWFtRVNHTml3WkhDaE9vTW93eE9OdlJqNk9GSnRCUDRLR0dQODM2cnZZRVpxcXd3Vzl3ZEt1cGdQcnBsLXVWOEY4clhjT0VPTXk5b0VFX3Q?oc=5",
    "title": "قبل انتهاء المهلة بدقائق.. ترامب يعطّل قانون نشر ملفات إبستين",
-   "title_en": "Minutes before the deadline... Trump obstructs the Epstein files release law",
+   "title_en": "Minutes before the deadline.. Trump blocks the law on publishing the Epstein files",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7/artc-366f5fc5",
    "photo": "https://cdn.i24news.tv/uploads/c5/3a/a0/ae/5f/2f/fc/27/20/70/6d/5b/19/0f/e0/d1/c53aa0ae5f2ffc2720706d5b190fe0d1.jpg",
@@ -120,237 +322,170 @@
    "loaded_phrases": [
     {
      "text": "ترامب يعطّل قانون نشر ملفات إبستين",
-     "text_en": "Trump obstructs the Epstein files law",
-     "why_ar": "فعل سلبي بدل الوصف الإجرائي",
-     "why_en": "Negative verb instead of procedural term"
+     "text_en": "Trump blocks the Epstein files law",
+     "why_ar": "يصوّر الفيتو كتعطيل.",
+     "why_en": "Casts the veto as obstruction."
     },
     {
      "text": "زعم ترامب",
      "text_en": "Trump alleged",
-     "why_ar": "يشكك في أقوال الرئيس",
-     "why_en": "Casts doubt on the president's statements"
+     "why_ar": "يشكّك في تصريحات ترامب.",
+     "why_en": "Casts doubt on Trump's statements."
     },
     {
      "text": "أثار القرار عاصفة",
      "text_en": "the decision sparked a storm",
-     "why_ar": "تصوير درامي لردود الفعل",
-     "why_en": "Dramatic depiction of reactions"
+     "why_ar": "لغة درامية للانتقادات.",
+     "why_en": "Dramatic language for the criticism."
     }
    ],
-   "framing_ar": "تبرز عزلة ترامب أمام انتقادات حادة من داخل حزبه الجمهوري.",
-   "framing_en": "Highlights Trump's isolation amid sharp criticism from his own Republican party."
-  },
-  {
-   "outlet_id": "bbc-news-arabic",
-   "url": "https://www.bbc.com/arabic/articles/cw62ppgjp25vo?at_medium=RSS&at_campaign=rss",
-   "title": "ترامب يستخدم الفيتو ضد مشروع نشر ملفات إبستين، والكونغرس يستعد لتجاوزه",
-   "title_en": "Trump vetoes Epstein files bill, and Congress prepares to override it",
-   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/6a36/live/823c8810-f9e8-11f1-83aa-1be806eb3ef7.jpg",
-   "published_at": "2026-12-17T08:52:19Z",
-   "via": "rss",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "حزب يحمي المتحرشين بالأطفال",
-     "text_en": "a party that protects child molesters",
-     "why_ar": "اقتباس حاد من نائبة جمهورية",
-     "why_en": "Harsh quote from a Republican congresswoman"
-    }
-   ],
-   "framing_ar": "تقدم الفيتو كخطوة مؤقتة يُتوقع تجاوزها، مع إبراز شكاوى الناجين.",
-   "framing_en": "Presents the veto as a likely short-lived move, foregrounding survivors' complaints."
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQMzRBWkdUY3JxQkd1b3d5TlNaVTJ1ME53NW5wdDdtNEQ3clQ5cjBnLVNJdWhUalYxZ3pFYVJ5a3BtQlAyRjBST2tTVFBMNjJOWVZLeThVRjlNaF80VGY2bTZXUk04enYyV1RZV1lxaGg4dUt0V0lYWkNaYjJNMWp1WHk1Y3otMjJSTGNlaTJsQlh2WXBXQ1dwdzhzaWhHT0lUelQ4S0Q2SEhGNTFSZU1zRmJIeDluc3FOMGJDbWROX1FBeUVFTVcxeTJCdFAycjlSNm56VTQ0amR3ZG93VnpDeElKc3hLekJNQ25yajg1aU9ma25EMDlPSWpGME9OaUJfeXNaSkgtVlNHU1o0VGlvVnNJNG1hakUweFNZSjB1eklFT3RmWVJDS3pqQlhLaktTc09yRlUtUFc5U1ozV0JLbXh6Nl8yaDNCc0tqSExoSzB0VzdubEQzRHNKR1dXMjc1eDdRcXYyOXVfd3V6NlRLZWw2alItcFR0WUhZb1h4eUJGaFZfZ3RyaHVHTTdKUkpRaHFORFFBWXV6M3RyMjhheFFoTk5RcVNYTXY2Qm5vTHFna28tb1VobWRvM2NNNi05UmhVeFFmSjMyVm4tQXpvalF2Sm1OcEJFdHlpNHlqM3k2V3ZjMUx1emlpXzZueThZ?oc=5",
-   "title": "مجلس النواب الأميركي يصوّت اليوم على تجاوز \"فيتو\" ترامب بشأن ملفات إبستين",
-   "title_en": "US House votes today on overriding Trump's \"veto\" on the Epstein files",
-   "image": "",
-   "publisher_url": "https://www.almayadeen.net/news/politics/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D8%B5%D9%88%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%84",
-   "published_at": "2026-12-17T08:39:49Z",
-   "via": "google_news",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "خبر عاجل يركز على تصويت تجاوز الفيتو.",
-   "framing_en": "Brief alert focused on the override vote.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPSzJCVnBHMGVEM2NUMGVfR0dVblREZXBkUU5QVkhQSDl0TzZBaWdUMW5CbmFQZE1zMFVzbzRnUGhHLVk3SXRSNEpuWU5BeUtPOHkzWW55b1YycXBxaG1TMGpiNmowRHZ6R3Z6b0RsM3RheHpOQ2Q5ekMyYTBXUGZlbDBzQ0M0RXVDY1duQkRveEhZOHdzeFZGSzhwZnQtTy00aFRPZVl5YkxhdWVodHZMbDNzdjczcnhWOHVXQUxVeDdRQ0NCQXNXMU81ZGt1RjBJYmdFS2F4dFVSdml5dHhGcW1FM3huODVSRTFWOUoxcHNoeVhYWjRFakxhdWtva3RkdWdRZnZnS0lyQnpJR2E3VjlSWEc4b281VHoxWDc3OUdoSVVsQkprYUY1Q2I5UVB2SmdwUXpWQUlZM2JUNnI0ZkhuekVkVXFSTm9tajF4N2pscF93ckNMU3hsa3VHV3BoejlNcDlzTEJyRXFUUzl6RVFjeUljeTdGV0NWMUM0Vmg5M254RVI1N0FsUmxBS3E0a0pFcjI0MWZ4RVc5bThHTFR2YUp4b1lwUWRSby16ZEk3R0xqTE13MXE2OWlnOHRBaTRZVUVicmNLc0k4MzA5aG9KUzl6Rzh5UWx3UDluVmRUZ1VVdHBtZEUzV3JvR0tGY3dkU0k2WDJVdDg3bmxidklveFppaWhL?oc=5",
-   "title": "الولايات المتحدة الأميركية: مجلس النواب سيصوت على تجاوز \"الفيتو\" الذي استخدمه ترامب ضد مشروع قانون كان سيلزم السلطات بنشر مزيد من ملفات إبستين",
-   "title_en": "USA: House to vote on overriding Trump's \"veto\" of a bill that would have required authorities to release more Epstein files",
-   "image": "",
-   "publisher_url": "https://www.almayadeen.net/latestnews/2026/12/17/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%B3%D9%8A%D8%B5%D9%88%D8%AA-%D8%B9%D9%84%D9%89-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A7%D9%84%D9%81%D9%8A%D8%AA",
-   "published_at": "2026-12-17T07:28:58Z",
-   "via": "google_news",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "خبر إجرائي عن تصويت مجلس النواب.",
-   "framing_en": "Procedural alert on the House vote.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261217-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D9%81%D9%8A%D8%AA%D9%88-%D8%B6%D8%AF-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86",
-   "title": "قضية جيفري إبستين: ترامب يستخدم الفيتو ضد مشروع قانون يتعلق بنشر مزيد من الملفات",
-   "title_en": "Jeffrey Epstein case: Trump vetoes a bill on releasing more files",
-   "image": "https://s.france24.com/media/display/c38ce606-dc98-11f1-af0b-1beafce15fea/w:1024/p:16x9/AFP-20261109-D6YK6RR-v1-HighRes-UsPresidentDonaldTrumpFollowedByPresidentAndCeo.jpg",
-   "published_at": "2026-12-17T06:40:15Z",
-   "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تقدم الفيتو كمقدمة لصدام محتمل مع الكونغرس.",
-   "framing_en": "Presents the veto as a prelude to a possible clash with Congress."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/world/1911830-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%8A%D8%AF-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9",
-   "title": "\"فيتو\" ترامب يعيد قضية إبستين إلى الواجهة",
-   "title_en": "Trump's \"veto\" brings the Epstein affair back to the forefront",
-   "image": "https://www.skynewsarabia.com/images/v1/2025/11/13/1833713/1200/630/1-1833713.jpg",
-   "published_at": "2026-12-17T05:26:31Z",
-   "via": "rss",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تركز على إعادة الفيتو القضية إلى الواجهة وعلى صداقة ترامب بإبستين.",
-   "framing_en": "Focuses on the veto reviving the affair and on Trump's friendship with Epstein."
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXZ3bnpCc1lETTRMTDZ4MEU3b3lxcGNUZUFzdi1hdWdKZ0I4SVI1MlJkMTZ4WWszX1RGcHBvenkteFA3YzVTWWI1WGJUOHRzdkUyNE11LVh6d25RSHB4V2F4UGh1dHdDOWFzSkhKOGFOeThqaG9EcWVERWIxVzZsdlNhdV81QTF2QnRnaGR2YjJQRDNPTmtya0l6NzRIYjFGU2ZLSnl0TEdtaDVuZkZhS1h6eXZadw?oc=5",
-   "title": "ترامب يستخدم \"الفيتو\" ضد مشروع قانون جديد بشأن ملفات إبستين قبيل الموعد النهائي عند منتصف الليل",
-   "title_en": "Trump uses the \"veto\" against a new bill on the Epstein files just before the midnight deadline",
-   "image": "",
-   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/17/trump-considers-vetoing-new-epstein-files-bill-deadline-sources-say",
-   "published_at": "2026-12-17T04:52:47Z",
-   "via": "google_news",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "عنوان إخباري يبرز توقيت الفيتو.",
-   "framing_en": "News headline stressing the veto's timing.",
-   "photo": "",
-   "photo_tries": 1
+   "framing_ar": "يركّز على عزلة ترامب أمام انتقادات من الحزبين بما فيها جمهوريون بارزون.",
+   "framing_en": "Highlights Trump's isolation amid bipartisan criticism, including prominent Republicans."
   },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DZ3ZsSUN6ME40aHZaUG0zNVRtSmNFYkhFaGctRFJpa2RZOHF4N0hYTWlnSkxKdmFnMmhQOHBrZ0NXbFJHZnlyNGRTS0E1X00?oc=5",
-   "title": "فيتو اللحظات الأخيرة.. ترامب يعطل كشف أسرار ملفات إبستين",
-   "title_en": "Last-minute veto... Trump blocks the uncovering of the Epstein files' secrets",
+   "title": "فيتو اللحظات الأخيرة.. ترامب يعطّل كشف أسرار ملفات إبستين",
+   "title_en": "Last-minute veto.. Trump blocks revealing the secrets of the Epstein files",
    "image": "",
    "publisher_url": "https://al-ain.com/article/usa-epstein",
    "photo": "https://cdn.al-ain.com/images/2026/12/17/204-084754-usa-epstein_700x400.jpg",
    "published_at": "2026-12-17T04:47:54Z",
    "via": "google_news",
-   "emotion": 40,
+   "emotion": 45,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "ترامب يعطل كشف أسرار ملفات إبستين",
-     "text_en": "Trump blocks the uncovering of the Epstein files' secrets",
-     "why_ar": "يوحي بأن ترامب يخفي أسراراً",
-     "why_en": "Implies Trump is hiding secrets"
+     "text": "يعطّل كشف أسرار ملفات إبستين",
+     "text_en": "blocks revealing the secrets of the Epstein files",
+     "why_ar": "يوحي بوجود أسرار يمنع ترامب كشفها.",
+     "why_en": "Implies hidden secrets Trump is preventing from coming out."
+    },
+    {
+     "text": "فيتو اللحظات الأخيرة",
+     "text_en": "last-minute veto",
+     "why_ar": "يضفي طابعاً درامياً على التوقيت.",
+     "why_en": "Dramatizes the timing."
     }
    ],
-   "framing_ar": "تصور الفيتو كعرقلة لكشف أسرار مع شرح ما كان سيتيحه القانون للضحايا.",
-   "framing_en": "Casts the veto as blocking secrets, explaining what the bill would have given victims."
+   "framing_ar": "يقدّم الفيتو كحجب لأسرار ويثير تساؤلات عن صداقة ترامب بإبستين.",
+   "framing_en": "Frames the veto as withholding secrets and raises questions about Trump's friendship with Epstein."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "استخدم ترامب حق النقض (الفيتو) ضد مشروع قانون يلزم السلطات بنشر مزيد من ملفات إبستين.",
-   "text_en": "Trump used his veto against a bill requiring authorities to release more Epstein files.",
+   "text_ar": "استخدم ترامب الفيتو ضد مشروع قانون للكشف عن مزيد من ملفات إبستين في اللحظات الأخيرة قبل المهلة.",
+   "text_en": "Trump vetoed a bill to release more Epstein files at the last minute before the deadline.",
    "highlights_ar": [
-    "ترامب",
-    "النقض (الفيتو)",
-    "مزيد من ملفات إبستين"
+    "ترامب الفيتو",
+    "ملفات إبستين",
+    "اللحظات الأخيرة"
    ],
    "highlights_en": [
-    "Trump",
-    "veto",
-    "more Epstein files"
+    "Trump vetoed",
+    "Epstein files",
+    "last minute"
    ]
   },
   {
-   "text_ar": "جاء الفيتو قبل دقائق من انتهاء المهلة عند منتصف الليل.",
-   "text_en": "The veto came minutes before the midnight deadline.",
+   "text_ar": "جيفري إبستين مدان بجرائم جنسية.",
+   "text_en": "Jeffrey Epstein was a convicted sex offender.",
    "highlights_ar": [
-    "قبل دقائق",
-    "المهلة"
+    "جيفري إبستين",
+    "بجرائم جنسية"
    ],
    "highlights_en": [
-    "minutes before",
-    "deadline"
+    "Jeffrey Epstein",
+    "sex offender"
    ]
   },
   {
-   "text_ar": "أُقر المشروع بأغلبية ساحقة في مجلس النواب وبالإجماع في مجلس الشيوخ.",
-   "text_en": "The bill passed the House overwhelmingly and the Senate unanimously.",
+   "text_ar": "وصف ترامب التشريع بأنه غير دستوري وقال إنه لن يعزز الشفافية.",
+   "text_en": "Trump called the legislation unconstitutional and said it would not increase transparency.",
+   "highlights_ar": [
+    "غير دستوري",
+    "لن يعزز الشفافية"
+   ],
+   "highlights_en": [
+    "unconstitutional",
+    "would not increase transparency"
+   ]
+  },
+  {
+   "text_ar": "أُقرّ المشروع أصلاً بأغلبية ساحقة في النواب وبالإجماع في الشيوخ، وصوّت النواب 415 مقابل 5 لتجاوز الفيتو.",
+   "text_en": "The bill originally passed overwhelmingly in the House and unanimously in the Senate; the House voted 415-5 to override.",
    "highlights_ar": [
     "بأغلبية ساحقة",
-    "بالإجماع"
+    "بالإجماع",
+    "415 مقابل 5"
    ],
    "highlights_en": [
     "overwhelmingly",
-    "unanimously"
+    "unanimously",
+    "415-5"
    ]
   },
   {
-   "text_ar": "يمكن للكونغرس تجاوز الفيتو وتحويل المشروع إلى قانون نافذ.",
-   "text_en": "Congress can override the veto and make the bill law.",
+   "text_ar": "تجاوز مجلس الشيوخ الفيتو بأغلبية 98 مقابل 1 فأصبح المشروع قانوناً، بحسب المنافذ التي غطّت التصويت.",
+   "text_en": "The Senate overrode the veto 98-1, making the bill law, per outlets covering the vote.",
    "highlights_ar": [
-    "للكونغرس",
-    "قانون نافذ"
+    "مجلس الشيوخ",
+    "98 مقابل 1",
+    "قانوناً"
    ],
    "highlights_en": [
-    "Congress",
+    "Senate",
+    "98-1",
     "law"
-   ]
-  },
-  {
-   "text_ar": "قال ترامب إن القانون لن يحقق مزيداً من الشفافية ووصفه بأنه معيب دستورياً.",
-   "text_en": "Trump said the bill would not bring more transparency and called it constitutionally flawed.",
-   "highlights_ar": [
-    "لن يحقق مزيداً من الشفافية",
-    "معيب دستورياً"
-   ],
-   "highlights_en": [
-    "would not bring more transparency",
-    "constitutionally flawed"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "قد تتضمن الوثائق غير المنشورة معلومات جديدة عن صداقة ترامب بإبستين التي استمرت أكثر من عقد.",
-   "claim_en": "Unreleased documents may hold new information on Trump's decade-plus friendship with Epstein.",
+   "claim_ar": "ليس لدى ترامب ما يخفيه ولم يكن إبستين صديقاً له.",
+   "claim_en": "Trump has nothing to hide and Epstein was not his friend.",
    "asserted_by": [
+    "european",
+    "saudi-arabia"
+   ],
+   "disputed_by": [
     "iran-allies",
     "uae"
    ],
-   "disputed_by": [
-    "israel"
-   ],
    "asserted_by_outlets": [
-    "al-ain-news",
-    "al-alam",
-    "sky-news-arabia"
+    "asharq-al-awsat",
+    "bbc-news-arabic",
+    "france-24-arabic"
    ],
    "disputed_by_outlets": [
-    "i24news-arabic"
+    "al-ain-news",
+    "al-alam"
    ]
   },
   {
-   "claim_ar": "ترامب قدّم للضحايا أكثر من أي شخص، والقانون سيضعف حماية هوياتهم.",
-   "claim_en": "Trump has done more for victims than anyone, and the bill would weaken protection of their identities.",
+   "claim_ar": "القانون يضر بضحايا إبستين والشهود الأبرياء ويقوّض حماية هوياتهم.",
+   "claim_en": "The law harms Epstein's victims and innocent witnesses and undermines protection of their identities.",
+   "asserted_by": [
+    "european",
+    "uae"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic",
+    "dw-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "al-alam"
+   ]
+  },
+  {
+   "claim_ar": "إدارة ترامب حققت الشفافية بنشر ملايين الوثائق وقدّمت للضحايا أكثر من أي أحد.",
+   "claim_en": "Trump's administration already delivered transparency by releasing millions of documents and did more for victims than anyone.",
    "asserted_by": [
     "european",
     "israel"
@@ -367,28 +502,12 @@
     "al-alam",
     "bbc-news-arabic"
    ]
-  },
-  {
-   "claim_ar": "الفيتو لن يصمد طويلاً وسيتجاوزه الكونغرس على الأرجح.",
-   "claim_en": "The veto will not last long and Congress is likely to override it.",
-   "asserted_by": [
-    "european"
-   ],
-   "disputed_by": [
-    "israel"
-   ],
-   "asserted_by_outlets": [
-    "bbc-news-arabic"
-   ],
-   "disputed_by_outlets": [
-    "i24news-arabic"
-   ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "فعل ترامب تجاه القانون",
-   "concept_en": "Trump's action on the bill",
+   "concept_ar": "خطوة ترامب ضد القانون",
+   "concept_en": "Trump's action against the bill",
    "terms": [
     {
      "term": "يستخدم الفيتو",
@@ -396,20 +515,18 @@
      "camps": [
       "european",
       "iran-allies",
-      "uae",
-      "united-states"
+      "uae"
      ],
      "outlets": [
       "al-alam",
-      "bbc-news-arabic",
-      "cnn-arabic",
+      "dw-arabic",
       "france-24-arabic",
       "sky-news-arabia"
      ]
     },
     {
      "term": "يعطّل",
-     "term_en": "obstructs / blocks",
+     "term_en": "blocks / obstructs",
      "camps": [
       "israel",
       "uae"
@@ -420,28 +537,89 @@
      ]
     },
     {
-     "term": "يعطل كشف أسرار",
-     "term_en": "blocks revealing the secrets",
+     "term": "يتحدى الكونغرس",
+     "term_en": "defies Congress",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
+    {
+     "term": "يريد إبقاء مزيد من ملفات إبستين بعيداً عن العلن",
+     "term_en": "wants to keep more Epstein files out of public view",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف قضية إبستين",
+   "concept_en": "Describing the Epstein affair",
+   "terms": [
+    {
+     "term": "قضية",
+     "term_en": "case",
+     "camps": [
+      "european",
+      "uae"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "فضيحة",
+     "term_en": "scandal",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "dw-arabic",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "أسرار",
+     "term_en": "secrets",
      "camps": [
       "uae"
      ],
      "outlets": [
       "al-ain-news"
      ]
+    },
+    {
+     "term": "شبكة إجرامية عالمية",
+     "term_en": "global criminal network",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
     }
    ]
   },
   {
-   "concept_ar": "نقل تبرير ترامب",
-   "concept_en": "Reporting Trump's justification",
+   "concept_ar": "نقل تصريحات ترامب",
+   "concept_en": "Reporting Trump's statements",
    "terms": [
     {
      "term": "قال",
      "term_en": "said",
      "camps": [
-      "european"
+      "european",
+      "saudi-arabia"
      ],
      "outlets": [
+      "asharq-al-awsat",
       "bbc-news-arabic",
       "dw-arabic"
      ]
@@ -467,83 +645,26 @@
      ]
     }
    ]
-  },
-  {
-   "concept_ar": "توصيف قضية إبستين",
-   "concept_en": "Describing the Epstein affair",
-   "terms": [
-    {
-     "term": "فضيحة",
-     "term_en": "scandal",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "dw-arabic"
-     ]
-    },
-    {
-     "term": "شبكة إجرامية عالمية",
-     "term_en": "global criminal network",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-alam"
-     ]
-    },
-    {
-     "term": "قضية ظلت تلاحق إدارته",
-     "term_en": "an issue that has dogged his administration",
-     "camps": [
-      "european",
-      "uae"
-     ],
-     "outlets": [
-      "dw-arabic",
-      "france-24-arabic",
-      "sky-news-arabia"
-     ]
-    }
-   ]
   }
  ],
  "blame_map": [
   {
    "camp": "european",
-   "villain_ar": "ترامب بقرار الفيتو كما ينتقده المشرعون",
-   "villain_en": "Trump's veto, as criticised by lawmakers",
-   "victim_ar": "ضحايا إبستين",
-   "victim_en": "Epstein's victims",
-   "hero_ar": "مشرعون من الحزبين يسعون لتجاوز الفيتو",
-   "hero_en": "Bipartisan lawmakers seeking an override"
+   "villain_ar": "ترامب ضمنياً بسبب الفيتو",
+   "villain_en": "Trump, implicitly, for the veto",
+   "victim_ar": "الناجون من إبستين",
+   "victim_en": "Epstein survivors",
+   "hero_ar": "الكونغرس بحزبيه",
+   "hero_en": "Bipartisan Congress"
   },
   {
-   "camp": "iran-allies",
-   "villain_ar": "ترامب",
-   "villain_en": "Trump",
-   "victim_ar": "أكثر من 1200 ضحية لإبستين",
-   "victim_en": "Epstein's 1,200+ victims",
-   "hero_ar": "خبراء الأمم المتحدة المستقلون",
-   "hero_en": "Independent UN experts"
-  },
-  {
-   "camp": "israel",
-   "villain_ar": "ترامب",
-   "villain_en": "Trump",
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
    "victim_ar": "لا أحد",
    "victim_en": "none",
-   "hero_ar": "منتقدون من الحزبين مثل كوتون وماسي",
-   "hero_en": "Bipartisan critics such as Cotton and Massie"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "ترامب ضمنياً",
-   "villain_en": "Trump, implicitly",
-   "victim_ar": "ضحايا إبستين",
-   "victim_en": "Epstein's victims",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
+   "hero_ar": "الكونغرس الذي وجّه توبيخاً لترامب",
+   "hero_en": "Congress, which rebuked Trump"
   },
   {
    "camp": "united-states",
@@ -551,43 +672,173 @@
    "villain_en": "none",
    "victim_ar": "لا أحد",
    "victim_en": "none",
+   "hero_ar": "نائب جمهوري يدعو إلى الشفافية",
+   "hero_en": "A Republican lawmaker urging transparency"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "ترامب الساعي لإخفاء الملفات",
+   "villain_en": "Trump, seeking to hide the files",
+   "victim_ar": "ضحايا شبكة إبستين",
+   "victim_en": "Victims of Epstein's network",
    "hero_ar": "لا أحد",
    "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "ترامب الذي يعطّل كشف الأسرار",
+   "villain_en": "Trump, blocking disclosure of secrets",
+   "victim_ar": "ضحايا إبستين",
+   "victim_en": "Epstein's victims",
+   "hero_ar": "النواب الجمهوريون والديمقراطيون",
+   "hero_en": "Republican and Democratic lawmakers"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "ترامب المتحدي للكونغرس",
+   "villain_en": "Trump, defying Congress",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "المنتقدون من الحزبين مثل توم كوتون",
+   "hero_en": "Bipartisan critics such as Tom Cotton"
   }
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 9,
-  "outlet_id": "al-ain-news",
-  "camp": "uae",
-  "headline": "فيتو اللحظات الأخيرة.. ترامب يعطل كشف أسرار ملفات إبستين",
-  "headline_en": "Last-minute veto... Trump blocks the uncovering of the Epstein files' secrets",
-  "why_en": "The headline uses dramatic wording such as \"last-minute veto\" and says Trump \"blocks revealing the secrets\" of the Epstein files, presenting the event in a suspense-driven style.",
-  "why_ar": "يستخدم العنوان صياغة درامية مثل \"فيتو اللحظات الأخيرة\" ويقول إن ترامب \"يعطل كشف أسرار\" ملفات إبستين، فيقدّم الحدث بأسلوب يركّز على الإثارة والتشويق."
+  "article_index": 6,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "ترامب يريد إبقاء مزيد من ملفات إبستين بعيداً عن العلن.. ما التفاصيل؟",
+  "headline_en": "Trump wants to keep more Epstein files out of the public eye.. what are the details?",
+  "why_en": "The headline frames the veto in terms of Trump's motive, saying he \"wants to keep more Epstein files away from the public\", where other outlets describe the procedural step.",
+  "why_ar": "يصوغ العنوان الفيتو بوصفه نيةً لدى ترامب، فيقول إنه \"يريد إبقاء مزيد من ملفات إبستين بعيداً عن العلن\"، بينما تصف عناوين أخرى الإجراء التشريعي نفسه."
  },
  "visuals": {
-  "summary_en": "European outlets split between an archival photo of Trump and Epstein together (DW) and solo shots of Trump at official events (BBC, France 24); i24NEWS paired the two men side by side, while the UAE outlets showed the Trump-Epstein photo posted in a street setting (Sky News Arabia) and Epstein alone (Al-Ain).",
-  "summary_ar": "تباينت المنافذ الأوروبية بين صورة أرشيفية تجمع ترامب وإبستين (DW) وصور منفردة لترامب في مناسبات رسمية (بي بي سي وفرانس 24)، بينما وضعت i24NEWS الرجلين جنباً إلى جنب، وعرضت المنافذ الإماراتية صورتهما ملصقة في الشارع (سكاي نيوز عربية) وإبستين وحده (العين).",
+  "summary_en": "Photos split between Trump alone (BBC, France 24), the archival Trump–Epstein pairing (Asharq Al-Awsat, DW, i24NEWS), the Capitol building (Sky News Arabia), Epstein alone (Al-Ain) and a TV studio discussion (France 24). Pictures linking Trump personally to Epstein put the relationship in front of the reader, while the Capitol and studio images keep the focus on the institutional process.",
+  "summary_ar": "توزعت الصور بين ترامب وحده (بي بي سي، فرانس 24)، والصورة الأرشيفية لترامب مع إبستين (الشرق الأوسط، دويتشه فيله، i24NEWS)، ومبنى الكابيتول (سكاي نيوز عربية)، وإبستين وحده (العين)، ونقاش في استوديو تلفزيوني (فرانس 24). الصور التي تجمع ترامب بإبستين تضع العلاقة بينهما أمام القارئ، بينما تُبقي صورتا الكابيتول والاستوديو التركيز على المسار المؤسسي.",
   "by_camp": [
    {
     "camp": "european",
-    "line_en": "DW showed an old photo of Trump and Epstein together, while BBC and France 24 showed Trump alone in official settings.",
-    "line_ar": "عرضت DW صورة قديمة لترامب وإبستين معاً، بينما عرضت بي بي سي وفرانس 24 ترامب وحده في أجواء رسمية."
+    "line_en": "BBC and France 24 showed Trump alone or a studio debate, while DW used an old photo of Trump with Epstein.",
+    "line_ar": "عرضت بي بي سي وفرانس 24 ترامب وحده أو نقاشاً في الاستوديو، بينما استخدمت دويتشه فيله صورة قديمة لترامب مع إبستين."
    },
    {
-    "camp": "israel",
-    "line_en": "i24NEWS placed a recent portrait of Trump beside Epstein's mugshot-style photo.",
-    "line_ar": "وضعت i24NEWS صورة حديثة لترامب بجانب صورة لإبستين تشبه صور السجلات الجنائية."
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat used an old photo of Trump and Epstein posing together.",
+    "line_ar": "استخدمت الشرق الأوسط صورة قديمة لترامب وإبستين معاً."
    },
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed the Trump-Epstein photo taped to a post among protest flyers, and Al-Ain showed Epstein alone.",
-    "line_ar": "عرضت سكاي نيوز عربية صورة ترامب وإبستين ملصقة على عمود بين منشورات احتجاجية، وعرضت العين إبستين وحده."
+    "line_en": "Sky News Arabia showed the Capitol building and Al-Ain showed Epstein alone, without Trump.",
+    "line_ar": "عرضت سكاي نيوز عربية مبنى الكابيتول، وعرضت العين إبستين وحده دون ترامب."
+   },
+   {
+    "camp": "israel",
+    "line_en": "i24NEWS placed a recent portrait of Trump side by side with Epstein's police mugshot.",
+    "line_ar": "وضعت i24NEWS صورة حديثة لترامب إلى جانب صورة إبستين الجنائية."
    }
   ],
   "images": [
    {
     "article_index": 0,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/6a36/live/823c8810-f9e8-11f1-83aa-1be806eb3ef7.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cw62ppgjp25vo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Close-up of Trump looking stern in front of national flags.",
+    "description_ar": "لقطة قريبة لترامب بملامح متجهمة أمام أعلام وطنية.",
+    "emphasis_en": "Puts Trump's personal reaction at the centre.",
+    "emphasis_ar": "تضع ردّ فعل ترامب الشخصي في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916583.jpeg.webp?VersionId=UEvRb2C5L8jWG6.ZLNWQNE1yaycC4jt8",
+    "article_url": "https://aawsat.com/node/5353979",
+    "depicts": [
+     "officials",
+     "other"
+    ],
+    "description_en": "Old photo of Epstein and Trump smiling together at an event.",
+    "description_ar": "صورة قديمة لإبستين وترامب مبتسمين معاً في مناسبة.",
+    "emphasis_en": "Puts Trump's past social ties to Epstein in front of the reader.",
+    "emphasis_ar": "تضع علاقة ترامب الاجتماعية السابقة بإبستين أمام القارئ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/4eaa53c0-fa50-11f1-923f-93f4f5b28d02/w:1024/p:16x9/Arabe-2026-12-17T19-17-09-585Z.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D9%8A%D9%88%D9%85/20261217-%D9%86%D8%B4%D8%B1-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86-%D9%85%D8%A7%D8%B0%D8%A7-%D8%B9%D9%86-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D9%85%D8%A8",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "France 24 studio with a presenter and a remote guest under a caption on the veto override.",
+    "description_ar": "استوديو فرانس 24 مع مذيع وضيف عن بُعد وعنوان عن تجاوز الفيتو.",
+    "emphasis_en": "Frames the story as a topic for analysis and debate.",
+    "emphasis_ar": "تقدّم القصة كموضوع للتحليل والنقاش.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/ae546f8a-f9fc-11f1-a55b-dda51d11c6f2/w:1024/p:16x9/df8a9836f964fd8325237772da12982b914ac0d2.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261217-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B4%D9%81%D8%A7%D9%81%D9%8A%D8%A9-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D8%B5%D9%88%D9%91%D8%AA-%D8%BA%D8%A7%D9%84%D8%A8%D9%8A%D8%A9-%D8%B3%D8%A7%D8%AD%D9%82%D8%A9-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Trump speaking at a microphone with his hand raised.",
+    "description_ar": "ترامب يتحدث أمام ميكروفون رافعاً يده.",
+    "emphasis_en": "Highlights Trump defending himself and pushing back.",
+    "emphasis_ar": "تُبرز ترامب وهو يدافع عن نفسه ويرد.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 8,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v2/2021/01/13/1407011/1200/630/1-1407011.jpg",
+    "article_url": "https://www.skynewsarabia.com/world/1912019-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D8%B5%D9%88%D8%AA-%D9%84%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "The US Capitol building at dusk.",
+    "description_ar": "مبنى الكابيتول الأمريكي عند الغروب.",
+    "emphasis_en": "Puts Congress as an institution at the centre rather than individuals.",
+    "emphasis_ar": "تضع الكونغرس كمؤسسة في الواجهة بدلاً من الأشخاص.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": {
+     "month": "2021-01"
+    },
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 10,
     "outlet_id": "dw-arabic",
     "camp": "european",
     "url": "https://static.dw.com/image/75308986_6.jpg",
@@ -596,10 +847,10 @@
      "officials",
      "other"
     ],
-    "description_en": "An archival photo of Jeffrey Epstein and Donald Trump posing together, smiling.",
-    "description_ar": "صورة أرشيفية لجيفري إبستين ودونالد ترامب يقفان معاً مبتسمين.",
-    "emphasis_en": "Puts the past personal association between Trump and Epstein at the centre.",
-    "emphasis_ar": "تضع العلاقة الشخصية السابقة بين ترامب وإبستين في الواجهة.",
+    "description_en": "Old photo of Epstein and Trump smiling together, credited to Capital Pictures.",
+    "description_ar": "صورة قديمة لإبستين وترامب مبتسمين معاً، منسوبة إلى كابيتال بيكتشرز.",
+    "emphasis_en": "Puts Trump's past acquaintance with Epstein in front of the reader.",
+    "emphasis_ar": "تضع معرفة ترامب السابقة بإبستين أمام القارئ.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -607,7 +858,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 2,
+    "article_index": 12,
     "outlet_id": "i24news-arabic",
     "camp": "israel",
     "url": "https://cdn.i24news.tv/uploads/c5/3a/a0/ae/5f/2f/fc/27/20/70/6d/5b/19/0f/e0/d1/c53aa0ae5f2ffc2720706d5b190fe0d1.jpg",
@@ -616,10 +867,10 @@
      "officials",
      "other"
     ],
-    "description_en": "A split image: a recent portrait of Trump on the left and a booking-style photo of Epstein on the right.",
-    "description_ar": "صورة مقسومة: صورة حديثة لترامب يساراً وصورة لإبستين بأسلوب صور التوقيف يميناً.",
-    "emphasis_en": "Links the two men visually, with Epstein shown as a criminal suspect.",
-    "emphasis_ar": "تربط الرجلين بصرياً مع إظهار إبستين كمتهم جنائي.",
+    "description_en": "Split image of Trump in a recent portrait and Epstein in a police mugshot.",
+    "description_ar": "صورة مقسومة لترامب في صورة حديثة وإبستين في صورة جنائية.",
+    "emphasis_en": "Pairs the president directly with Epstein as a criminal suspect.",
+    "emphasis_ar": "تقرن الرئيس مباشرة بإبستين بصفته متهماً جنائياً.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -627,67 +878,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 3,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/6a36/live/823c8810-f9e8-11f1-83aa-1be806eb3ef7.jpg",
-    "article_url": "https://www.bbc.com/arabic/articles/cw62ppgjp25vo?at_medium=RSS&at_campaign=rss",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Trump sits with a stern expression in front of flags at an official meeting.",
-    "description_ar": "ترامب جالس بملامح جادة أمام أعلام في اجتماع رسمي.",
-    "emphasis_en": "Focuses on Trump as the president making the decision, without Epstein.",
-    "emphasis_ar": "تركز على ترامب بوصفه الرئيس صاحب القرار دون إبستين.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 6,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/c38ce606-dc98-11f1-af0b-1beafce15fea/w:1024/p:16x9/AFP-20261109-D6YK6RR-v1-HighRes-UsPresidentDonaldTrumpFollowedByPresidentAndCeo.jpg",
-    "article_url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261217-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D9%81%D9%8A%D8%AA%D9%88-%D8%B6%D8%AF-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Trump gestures at the White House briefing room podium as a reporter raises a hand.",
-    "description_ar": "ترامب يلوّح بيديه على منصة غرفة الإحاطة في البيت الأبيض بينما يرفع صحفي يده.",
-    "emphasis_en": "Shows Trump in his official role, addressing questions from the press.",
-    "emphasis_ar": "تُظهر ترامب في دوره الرسمي وهو يواجه أسئلة الصحافة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 7,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2025/11/13/1833713/1200/630/1-1833713.jpg",
-    "article_url": "https://www.skynewsarabia.com/world/1911830-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%8A%D8%AF-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9",
-    "depicts": [
-     "crowds_protest",
-     "other"
-    ],
-    "description_en": "A printed photo of Epstein and Trump taped to a post alongside activist flyers.",
-    "description_ar": "صورة مطبوعة لإبستين وترامب ملصقة على عمود إلى جانب منشورات ناشطين.",
-    "emphasis_en": "Puts public and street-level attention to the Trump-Epstein link in front of the reader.",
-    "emphasis_ar": "تبرز الاهتمام الشعبي في الشارع بالصلة بين ترامب وإبستين.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": {
-     "month": "2025-11"
-    },
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 9,
+    "article_index": 13,
     "outlet_id": "al-ain-news",
     "camp": "uae",
     "url": "https://cdn.al-ain.com/images/2026/12/17/204-084754-usa-epstein_700x400.jpg",
@@ -695,10 +886,10 @@
     "depicts": [
      "other"
     ],
-    "description_en": "An older photo of Jeffrey Epstein smiling, with a woman blurred in the background.",
-    "description_ar": "صورة قديمة لجيفري إبستين مبتسماً وخلفه امرأة غير واضحة.",
-    "emphasis_en": "Centres Epstein himself rather than Trump or the veto.",
-    "emphasis_ar": "تركز على إبستين نفسه لا على ترامب أو الفيتو.",
+    "description_en": "Epstein smiling in a dark zip-up jacket.",
+    "description_ar": "إبستين مبتسماً بسترة داكنة بسحّاب.",
+    "emphasis_en": "Puts Epstein himself at the centre, not Trump or Congress.",
+    "emphasis_ar": "تضع إبستين نفسه في الواجهة لا ترامب أو الكونغرس.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

@@ -1,97 +1,110 @@
 {
  "id": "a7be28bb00a4",
- "headline_ar": "اعتداءات على مواطنين عرب خلال احتجاجات يمينية ضد حكومة آيزنكوت في إسرائيل",
- "headline_en": "Arab citizens attacked during right-wing protests against Eisenkot's government in Israel",
- "summary_ar": "شهدت احتجاجات لأنصار اليمين ضد حكومة غادي آيزنكوت في شمال إسرائيل اعتداءات على سائقين عرب وهتافات عنصرية، وأوقفت الشرطة 10 أشخاص. ووصف الوزير يائير غولان الأحداث بأنها \"إرهاب يهودي\" واتهم نتنياهو بالتحريض، فيما أفادت العربية بأن نتنياهو دان عنف أنصاره.",
- "summary_en": "Right-wing protests against Gadi Eisenkot's government in northern Israel saw attacks on Arab drivers and racist chants, and police detained 10 people. Minister Yair Golan called it \"Jewish terror\" and accused Netanyahu of incitement, while Al Arabiya reported that Netanyahu condemned his supporters' violence.",
+ "headline_ar": "اعتداءات متظاهرين يمينيين على مواطنين عرب في إسرائيل وسط احتجاجات ضد حكومة آيزنكوت",
+ "headline_en": "Right-wing protesters attack Arab citizens in Israel amid protests against Eisenkot's government",
+ "summary_ar": "شهدت إسرائيل احتجاجات لأنصار اليمين ضد حكومة آيزنكوت الجديدة، رافقتها اعتداءات وهتافات عنصرية ضد مواطنين عرب، بينها الاعتداء على سائق حافلة عربي. واعتقلت الشرطة عددا من المتظاهرين والمشتبهين، وسط مطالبات بوقف التحريض والاعتداءات.",
+ "summary_en": "Right-wing supporters in Israel protested against Eisenkot's new government, with the protests accompanied by attacks and racist chants against Arab citizens, including an assault on an Arab bus driver. Police arrested a number of protesters and suspects amid calls to stop the incitement and attacks.",
  "first_seen": "2026-12-16T23:48:38Z",
- "last_updated": "2026-12-17T09:45:00Z",
- "article_count": 6,
- "outlet_count": 5,
+ "last_updated": "2026-12-17T17:27:35Z",
+ "article_count": 4,
+ "outlet_count": 3,
  "coverage": {
-  "saudi-arabia": 1,
   "qatar": 1,
-  "israel": 3,
-  "uae": 1
+  "israel": 3
  },
  "missing_camps": [
+  "saudi-arabia",
+  "uae",
   "iran-allies",
   "european",
   "united-states",
   "independent"
  ],
- "blindspot": null,
- "emotion_avg": 41,
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "qatar",
+   "israel"
+  ],
+  "note_en": "Covered almost only by Qatari-backed outlets and Israeli outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 28,
  "emotion_by_camp": {
-  "saudi-arabia": 25,
-  "qatar": 60,
-  "israel": 35,
-  "uae": 55
+  "qatar": 35,
+  "israel": 25
  },
  "tags": [
   "Israel",
-  "Arab citizens",
-  "Racism",
-  "Israeli politics"
+  "Arab citizens of Israel",
+  "Protests",
+  "Netanyahu"
  ],
  "tags_ar": [
   "إسرائيل",
-  "المواطنون العرب",
-  "العنصرية",
-  "السياسة الإسرائيلية"
+  "المواطنون العرب في إسرائيل",
+  "احتجاجات",
+  "نتنياهو"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2026/12/17/1911825/1200/630/1-1911825.jpg",
-  "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/world/1911826-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D9%8A%D9%87%D9%88%D8%AF%D9%8A-%D9%8A%D8%AC%D8%AA%D8%A7%D8%AD-%D8%B4%D9%88%D8%A7%D8%B1%D8%B9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%BA%D9%88%D9%84%D8%A7%D9%86-%D9%8A%D8%AA%D9%87%D9%85-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88"
+  "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b243368-1797534568.jpg?resize=1920%2C1440",
+  "outlet_id": "al-jazeera-arabic",
+  "article_url": "https://www.aljazeera.net/news/2026/12/17/%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a7%d8%aa-%d9%88%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%81%d9%8a-%d8%aa%d9%84-%d8%a3%d8%a8%d9%8a%d8%a8-%d9%88%d8%a7%d9%84%d9%82%d8%af%d8%b3?traffic_source=rss"
  },
  "articles": [
   {
-   "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPT2h5OGlUU1RMS2V0WGI1bGw5cG02ZlhlMk9ZTzd0UzM5S2ZzYVk1blNTa0lBay1xUVlGNjFIMmM5U05kdkpsUWxnTmVnbEpyNXpkVEp3WTUxNjhnU3RLZ0lqZHh4VDZfRnRLenhleGZETENuRzRFUll4eE1yV3cxOEwwT2ZQRDhCQ1d6WHFfZk04ZVVPcVVjNVpPeHhuVlZwSnJucFBpcjkwcW9qZDlGZF9QS3JkVi1IdkYtdjl1aGIzRGd5YUVOcTVjMFNNYkkyTHJXWFF0eERGclloX3lkSUt1NkNqZmt0SVNiY3FCNWJkeW1kYUtrTVRnRE1Sd19mMElpSXFaMlN2MzNhaHRKX1lVRVBCdWZSXzRFS2hYb1ZxYW5tMW1aTXcxX2ZkaHgzclR5NWFIU081TVZ0STd3bXg1d2pPcFU2eTFfVC1adHRPa2QwakRVYnFudXE4NjlHOWhBckNEVkR6Ynk4VjRwY2FNZzRHM1J1VEhEeVpJWTdJX2Q2eGNIeE5QX1ZlaTQzWmFDMzNKdWczc3lCcVZhUlMySXpUcy1HQVBmUm12VTI0SW8wLWllS3BHTkhtM1ZxclJBTUxWcDdkS0JUX0NIa21jdVRJMjh0b3fSAd8DQVVfeXFMTU0xTUZZR3V5U0w2MG9iVkRzRkxaY1hkbVVpWFR2eW83Y2NENS1VVm05RTVKSzIxU0xoY29vbkp4TUc5VDNlVUo4VUR5VGlsUGUzNlFSOEJwc2N1UG04Q01RYjdlSDdmcnNFR1l1Sk9icnIwbi0zM0lMWW04al93X09BTkcxbU12MnhxcTZKRFlkdGR1N2pjQS02Z2JQeXdvdDJpUVppZURmNjZHVnJsTnFjUGctQllfWmdGOE5ESWdidXA2bmdtRmNhang4b0ZGUGdVSjRPTDhablNSdDlaZzRSakI2WVZkLXZnc1lFWVc5anBnX2Zqel9MdXJQanhNcXMyLURYVThrZ2pMMEpFMGNPSVRGQ01mRFN4YlE2RU1Mc1ptcXNySGlLbWxOeVp4VFUxbHJSMWN3R3FJdmJKdWlzZVdETTNLV2pZbHNUYUxUZVhOWDBCUUpaMm5TRjh1TGVjQkRCeFZRVE5pMUlmZmpGTlJvc3k0T1lLZXlkTTQ2Y3NLWlZvUTE3SC1wbC14M3BZUXp6QW5pcVBRRW5MMEdmRWhuNmpnbnNfWHhJZUlkZjBBdkhJTE02WExXak1hS0o5TGU5Sld2X1hGU0dRbkFYSHo5MHNtWERzOTR6Wms?oc=5",
-   "title": "نتنياهو يهاجم الحكومة الإسرائيلية.. ويدين عنف أنصاره المحتجين",
-   "title_en": "Netanyahu attacks the Israeli government.. and condemns the violence of his protesting supporters",
-   "image": "",
-   "published_at": "2026-12-17T09:45:00Z",
-   "via": "google_news",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تركز على موقف نتنياهو بوصفه منتقدا للحكومة ومدينا لعنف أنصاره.",
-   "framing_en": "Centers Netanyahu as both critic of the government and condemner of his supporters' violence."
-  },
-  {
    "outlet_id": "al-jazeera-arabic",
-   "url": "https://www.aljazeera.net/news/2026/12/17/%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d9%85%d8%aa%d8%b5%d8%a7%d8%b9%d8%af%d8%a9-%d8%b9%d9%84%d9%89-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84?traffic_source=rss",
-   "title": "اعتداءات متصاعدة على فلسطينيي الداخل وغولان يندد بالإرهاب اليهودي",
-   "title_en": "Escalating attacks on Palestinians of the interior, and Golan denounces Jewish terrorism",
-   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b22ed9d9796-1797451165.jpg?resize=1920%2C1440",
-   "published_at": "2026-12-17T08:46:09Z",
+   "url": "https://www.aljazeera.net/news/2026/12/17/%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a7%d8%aa-%d9%88%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%81%d9%8a-%d8%aa%d9%84-%d8%a3%d8%a8%d9%8a%d8%a8-%d9%88%d8%a7%d9%84%d9%82%d8%af%d8%b3?traffic_source=rss",
+   "title": "تخللتها هتافات ضد العرب.. مظاهرة لأنصار نتنياهو ضد حكومة آيزنكوت والشرطة تفرقهم",
+   "title_en": "Marked by chants against Arabs.. Netanyahu supporters demonstrate against Eisenkot's government and police disperse them",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b243368-1797534568.jpg?resize=1920%2C1440",
+   "published_at": "2026-12-17T17:27:35Z",
    "via": "rss",
-   "emotion": 60,
+   "emotion": 35,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "الإرهاب اليهودي",
-     "text_en": "Jewish terrorism",
-     "why_ar": "وصف قوي تتبناه العناوين من تصريح الوزير.",
-     "why_en": "Strong label adopted in the headline from the minister's remark."
+     "text": "تحريض ضد العرب",
+     "text_en": "Incitement against Arabs",
+     "why_ar": "عنوان فرعي يصف الاحتجاجات بالتحريض مباشرة",
+     "why_en": "Subheading directly characterizes the protests as incitement"
     },
     {
-     "text": "القدس المحتلة",
-     "text_en": "occupied Jerusalem",
-     "why_ar": "يضفي إطارا سياسيا على الموقع.",
-     "why_en": "Adds a political frame to the location."
+     "text": "التحريض المتواصل والمتصاعد من جانب نتنياهو",
+     "text_en": "the continuous and escalating incitement by Netanyahu",
+     "why_ar": "اقتباس يحمّل نتنياهو المسؤولية بشكل مباشر",
+     "why_en": "Quote assigning direct blame to Netanyahu"
     },
     {
-     "text": "عنصريين يهودا",
-     "text_en": "Jewish racists",
-     "why_ar": "يصف المعتدين بهويتهم الدينية وبالعنصرية.",
-     "why_en": "Labels attackers by religious identity and racism."
+     "text": "الموت للعرب",
+     "text_en": "Death to the Arabs",
+     "why_ar": "اقتباس لهتاف عنصري يبرز العداء",
+     "why_en": "Quoted racist chant highlighting hostility"
     }
    ],
-   "framing_ar": "تقدم الأحداث كموجة عنصرية متصاعدة ضد فلسطينيي الداخل مع تقصير الشرطة وتحميل نتنياهو المسؤولية.",
-   "framing_en": "Frames events as an escalating racist wave against Palestinian citizens, with police failure and Netanyahu blamed."
+   "framing_ar": "تؤطر الحدث بوصفه عنفا عنصريا يغذيه تحريض نتنياهو ضد حكومة تعتمد على نواب عرب.",
+   "framing_en": "Frames the event as racist violence fuelled by Netanyahu's incitement against a government relying on Arab MPs."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHc3hRbzQ5VFA5N1hVbkRzUWJxdWh5WmE1UXVjZzhHSE5yeFByMTNVa0xtbUJLQ2VLUVpmREp1NzBCMHY0bVQ5Ym12SFVTTVBXc1FscFBMNGlvY0p2RzRTbXhuNmNBLTNMa2lHSTlONEEybDA?oc=5",
+   "title": "مطالبات بوقف الاعتداءات العنصرية والتحريض ضد المواطنين العرب",
+   "title_en": "Calls to stop racist attacks and incitement against Arab citizens",
+   "image": "",
+   "published_at": "2026-12-17T13:41:00Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الاعتداءات العنصرية",
+     "text_en": "racist attacks",
+     "why_ar": "يصف الاعتداءات بالعنصرية صراحة",
+     "why_en": "Explicitly labels the attacks as racist"
+    }
+   ],
+   "framing_ar": "تؤطر الحدث عبر المطالبات بوقف الاعتداءات والتحريض ضد العرب.",
+   "framing_en": "Frames the event through calls to end attacks and incitement against Arabs."
   },
   {
    "outlet_id": "makan-33",
@@ -101,66 +114,11 @@
    "image": "",
    "published_at": "2026-12-17T07:49:20Z",
    "via": "google_news",
-   "emotion": 45,
+   "emotion": 30,
    "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "بصقوا عليّ ورشوا الغاز في وجهي",
-     "text_en": "they spat on me and sprayed gas in my face",
-     "why_ar": "شهادة شخصية مؤثرة تبرز معاناة الضحية.",
-     "why_en": "Vivid first-person testimony highlighting the victim's ordeal."
-    }
-   ],
-   "framing_ar": "تبرز رواية الضحية العربي مباشرة.",
-   "framing_en": "Foregrounds the Arab victim's own account."
-  },
-  {
-   "outlet_id": "makan-33",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BRWpZZGRnNDZzRFZZMWNwd25jSFdRMkNDTHNrLU1WOHN0NENacnZKdlBNYVZIZl85ZHBWQXNZUkxlT1FHZUFVYjd0YWczOE9zaDFPVlRGTS0yNEMwUXRsdWVuSVBMUEp4?oc=5",
-   "title": "آيزنكوت لهاكابي: الحكومة ستحارب الإرهاب اليهودي",
-   "title_en": "Eisenkot to Huckabee: The government will fight Jewish terror",
-   "image": "",
-   "published_at": "2026-12-17T05:49:25Z",
-   "via": "google_news",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "الإرهاب اليهودي",
-     "text_en": "Jewish terror",
-     "why_ar": "تسمية رسمية حادة للاعتداءات.",
-     "why_en": "Sharp official label for the attacks."
-    }
-   ],
-   "framing_ar": "تقدم الحكومة كطرف حازم يطمئن الحلفاء الأمريكيين.",
-   "framing_en": "Presents the government as resolute and reassuring the US ally."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/world/1911826-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D9%8A%D9%87%D9%88%D8%AF%D9%8A-%D9%8A%D8%AC%D8%AA%D8%A7%D8%AD-%D8%B4%D9%88%D8%A7%D8%B1%D8%B9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%BA%D9%88%D9%84%D8%A7%D9%86-%D9%8A%D8%AA%D9%87%D9%85-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
-   "title": "\"إرهاب يهودي\" يجتاح شوارع إسرائيل.. وغولان يتهم نتنياهو",
-   "title_en": "\"Jewish terror\" sweeps Israel's streets.. and Golan accuses Netanyahu",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/17/1911825/1200/630/1-1911825.jpg",
-   "published_at": "2026-12-17T07:01:59Z",
-   "via": "rss",
-   "emotion": 55,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "\"إرهاب يهودي\" يجتاح شوارع إسرائيل",
-     "text_en": "\"Jewish terror\" sweeps Israel's streets",
-     "why_ar": "عنوان مثير يوحي بانتشار واسع للعنف.",
-     "why_en": "Dramatic headline implying widespread violence."
-    },
-    {
-     "text": "الموت للعرب",
-     "text_en": "Death to the Arabs",
-     "why_ar": "نقل الهتاف العنصري يزيد الشحنة العاطفية.",
-     "why_en": "Quoting the racist chant raises emotional charge."
-    }
-   ],
-   "framing_ar": "تركز على الاتهامات السياسية لنتنياهو بالتحريض ضمن سياق الصراع على الحكومة.",
-   "framing_en": "Focuses on political accusations of incitement against Netanyahu amid the fight over the government."
+   "loaded_phrases": [],
+   "framing_ar": "تؤطر الحدث من خلال شهادة شخصية لضحية عربية.",
+   "framing_en": "Frames the event through a personal testimony from an Arab victim."
   },
   {
    "outlet_id": "i24news-arabic",
@@ -170,149 +128,82 @@
    "image": "",
    "published_at": "2026-12-16T23:48:38Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تقدم الحدث كخبر أمني مع التركيز على الإجراءات الشرطية.",
-   "framing_en": "Presents the event as a security story emphasizing police action."
+   "framing_ar": "تؤطر الحدث كخبر أمني عن اعتداءات وتوقيف مشتبهين.",
+   "framing_en": "Frames the event as a security report on attacks and arrests of suspects."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "شهدت احتجاجات يمينية ضد حكومة آيزنكوت اعتداءات على مواطنين عرب.",
-   "text_en": "Right-wing protests against Eisenkot's government saw attacks on Arab citizens.",
+   "text_ar": "تعرّض مواطنون عرب في إسرائيل إلى اعتداءات من قبل متظاهرين.",
+   "text_en": "Arab citizens in Israel were subjected to attacks by protesters.",
    "highlights_ar": [
-    "احتجاجات يمينية",
-    "حكومة آيزنكوت"
+    "مواطنون عرب",
+    "اعتداءات"
    ],
    "highlights_en": [
-    "Right-wing protests",
-    "Eisenkot's government"
+    "Arab citizens",
+    "attacks"
    ]
   },
   {
-   "text_ar": "تعرض سائق حافلة عربي للاعتداء من قبل متظاهرين في شمال إسرائيل.",
-   "text_en": "An Arab bus driver was attacked by protesters in northern Israel.",
+   "text_ar": "رافقت الاعتداءات تحريض وهتافات عنصرية ضد العرب.",
+   "text_en": "The attacks were accompanied by incitement and racist chants against Arabs.",
    "highlights_ar": [
-    "سائق حافلة عربي",
-    "شمال إسرائيل"
+    "تحريض",
+    "هتافات عنصرية"
    ],
    "highlights_en": [
-    "Arab bus driver",
-    "northern Israel"
+    "incitement",
+    "racist chants"
    ]
   },
   {
-   "text_ar": "أوقفت الشرطة الإسرائيلية 10 أشخاص على خلفية الاعتداءات.",
-   "text_en": "Israeli police detained 10 people over the attacks.",
+   "text_ar": "قامت الشرطة باعتقال أو توقيف مشتبهين ومتظاهرين.",
+   "text_en": "Police arrested or detained suspects and protesters.",
    "highlights_ar": [
-    "الشرطة الإسرائيلية",
-    "10 أشخاص"
+    "الشرطة",
+    "مشتبهين"
    ],
    "highlights_en": [
-    "Israeli police",
-    "10 people"
-   ]
-  },
-  {
-   "text_ar": "وصف مسؤولون في الحكومة الإسرائيلية الاعتداءات بأنها \"إرهاب يهودي\".",
-   "text_en": "Israeli government officials described the attacks as \"Jewish terror\".",
-   "highlights_ar": [
-    "\"إرهاب يهودي\""
-   ],
-   "highlights_en": [
-    "\"Jewish terror\""
+    "Police",
+    "suspects"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "العنف نتيجة مباشرة لتحريض نتنياهو ورجاله.",
-   "claim_en": "The violence is a direct result of incitement led by Netanyahu and his allies.",
-   "asserted_by": [
-    "qatar",
-    "uae"
-   ],
-   "disputed_by": [
-    "saudi-arabia"
-   ],
-   "asserted_by_outlets": [
-    "al-jazeera-arabic",
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-arabiya"
-   ]
-  },
-  {
-   "claim_ar": "الشرطة لم تستجب لاستغاثة سائق حافلة عربي تعرض للاعتداء.",
-   "claim_en": "Police did not respond to an attacked Arab bus driver's call for help.",
+   "claim_ar": "نتنياهو وحلفاؤه يتحملون مسؤولية تأجيج العنف ضد المواطنين العرب عبر التحريض المتواصل.",
+   "claim_en": "Netanyahu and his allies are responsible for fuelling violence against Arab citizens through continuous incitement.",
    "asserted_by": [
     "qatar"
    ],
-   "disputed_by": [
-    "uae"
-   ],
+   "disputed_by": [],
    "asserted_by_outlets": [
     "al-jazeera-arabic"
    ],
-   "disputed_by_outlets": [
-    "sky-news-arabia"
-   ]
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "الاعتداءات جزء من احتجاجات أنصار نتنياهو ضد حكومة آيزنكوت المدعومة من نواب عرب.",
+   "claim_en": "The attacks are part of protests by Netanyahu supporters against Eisenkot's government, backed by Arab MPs.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "الضحايا العرب",
-   "concept_en": "The Arab victims",
-   "terms": [
-    {
-     "term": "فلسطينيي الداخل",
-     "term_en": "Palestinians of the interior",
-     "camps": [
-      "qatar"
-     ],
-     "outlets": [
-      "al-jazeera-arabic"
-     ]
-    },
-    {
-     "term": "سائقين عرب",
-     "term_en": "Arab drivers",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "عرب",
-     "term_en": "Arabs",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
-      "i24news-arabic",
-      "makan-33"
-     ]
-    }
-   ]
-  },
-  {
    "concept_ar": "المعتدون",
    "concept_en": "The attackers",
    "terms": [
-    {
-     "term": "عنصريين يهودا",
-     "term_en": "Jewish racists",
-     "camps": [
-      "qatar"
-     ],
-     "outlets": [
-      "al-jazeera-arabic"
-     ]
-    },
     {
      "term": "اليمين المتطرف",
      "term_en": "the extreme right",
@@ -324,23 +215,23 @@
      ]
     },
     {
-     "term": "محتجون يمينيون",
-     "term_en": "right-wing protesters",
+     "term": "أنصار نتنياهو",
+     "term_en": "Netanyahu's supporters",
      "camps": [
-      "uae"
+      "qatar"
      ],
      "outlets": [
-      "sky-news-arabia"
+      "al-jazeera-arabic"
      ]
     },
     {
-     "term": "أنصاره المحتجين",
-     "term_en": "his protesting supporters",
+     "term": "المتظاهرون",
+     "term_en": "the protesters",
      "camps": [
-      "saudi-arabia"
+      "israel"
      ],
      "outlets": [
-      "al-arabiya"
+      "makan-33"
      ]
     },
     {
@@ -356,12 +247,12 @@
    ]
   },
   {
-   "concept_ar": "القدس",
-   "concept_en": "Jerusalem",
+   "concept_ar": "طبيعة الاعتداءات",
+   "concept_en": "Nature of the attacks",
    "terms": [
     {
-     "term": "القدس المحتلة",
-     "term_en": "occupied Jerusalem",
+     "term": "العنف العنصري",
+     "term_en": "racist violence",
      "camps": [
       "qatar"
      ],
@@ -370,33 +261,13 @@
      ]
     },
     {
-     "term": "القدس",
-     "term_en": "Jerusalem",
+     "term": "الاعتداءات العنصرية",
+     "term_en": "racist attacks",
      "camps": [
-      "uae"
+      "israel"
      ],
      "outlets": [
-      "sky-news-arabia"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "وصف الاعتداءات",
-   "concept_en": "Labeling the attacks",
-   "terms": [
-    {
-     "term": "الإرهاب اليهودي",
-     "term_en": "Jewish terror",
-     "camps": [
-      "israel",
-      "qatar",
-      "uae"
-     ],
-     "outlets": [
-      "al-jazeera-arabic",
-      "makan-33",
-      "sky-news-arabia"
+      "makan-33"
      ]
     },
     {
@@ -408,54 +279,26 @@
      "outlets": [
       "i24news-arabic"
      ]
-    },
-    {
-     "term": "عنف أنصاره",
-     "term_en": "his supporters' violence",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "al-arabiya"
-     ]
     }
    ]
   }
  ],
  "blame_map": [
   {
-   "camp": "saudi-arabia",
-   "villain_ar": "المحتجون العنيفون من أنصار نتنياهو",
-   "villain_en": "Violent protesters among Netanyahu's supporters",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
    "camp": "qatar",
-   "villain_ar": "اليمين الإسرائيلي المتطرف وتحريض نتنياهو",
-   "villain_en": "The Israeli far right and Netanyahu's incitement",
-   "victim_ar": "فلسطينيو الداخل من أطباء وسائقين",
-   "victim_en": "Palestinian citizens of Israel, including doctors and drivers",
+   "villain_ar": "نتنياهو وحلفاؤه والمتظاهرون من اليمين المتطرف",
+   "villain_en": "Netanyahu, his allies and far-right protesters",
+   "victim_ar": "المواطنون العرب",
+   "victim_en": "Arab citizens",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "israel",
-   "villain_ar": "المتظاهرون المعتدون (الإرهاب اليهودي)",
-   "villain_en": "Attacking protesters (Jewish terror)",
-   "victim_ar": "سائق الحافلة العربي",
-   "victim_en": "The Arab bus driver",
-   "hero_ar": "حكومة آيزنكوت المتعهدة بمحاربة الإرهاب اليهودي",
-   "hero_en": "Eisenkot's government pledging to fight Jewish terror"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "المحتجون اليمينيون ونتنياهو المتهم بالتحريض",
-   "villain_en": "Right-wing protesters and Netanyahu, accused of incitement",
-   "victim_ar": "السائقون العرب",
-   "victim_en": "Arab drivers",
+   "villain_ar": "المتظاهرون المعتدون",
+   "villain_en": "The attacking protesters",
+   "victim_ar": "المواطنون العرب، ومنهم سائق حافلة عربي",
+   "victim_en": "Arab citizens, including an Arab bus driver",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
@@ -463,73 +306,49 @@
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Events take place inside Israel and involve its government, police and opposition).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الأحداث تجري داخل إسرائيل وتشمل حكومتها وشرطتها ومعارضتها)."
+   "reason_en": "Backed by the Israeli state, a party to this story (The events take place inside Israel among its citizens, with Israeli police and government as actors).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الأحداث تقع داخل إسرائيل بين مواطنيها، والشرطة والحكومة الإسرائيلية طرفان فيها)."
   },
   {
    "outlet_id": "makan-33",
-   "reason_en": "Backed by the Israeli state, a party to this story (Events take place inside Israel and involve its government, police and opposition).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الأحداث تجري داخل إسرائيل وتشمل حكومتها وشرطتها ومعارضتها)."
+   "reason_en": "Backed by the Israeli state, a party to this story (The events take place inside Israel among its citizens, with Israeli police and government as actors).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الأحداث تقع داخل إسرائيل بين مواطنيها، والشرطة والحكومة الإسرائيلية طرفان فيها)."
   }
  ],
  "quiz": {
-  "article_index": 1,
+  "article_index": 0,
   "outlet_id": "al-jazeera-arabic",
   "camp": "qatar",
-  "headline": "اعتداءات متصاعدة على فلسطينيي الداخل وغولان يندد بالإرهاب اليهودي",
-  "headline_en": "Escalating attacks on Palestinians of the interior, and Golan denounces Jewish terrorism",
-  "why_en": "The headline uses the term \"Palestinians of the interior\" for Arab citizens of Israel and describes the attacks as \"escalating,\" a phrasing common in outlets that frame them within the Palestinian context.",
-  "why_ar": "يستخدم العنوان تعبير \"فلسطينيي الداخل\" لوصف المواطنين العرب في إسرائيل ويصف الاعتداءات بأنها \"متصاعدة\"، وهي صياغة شائعة لدى منابر تضع الحدث في سياق فلسطيني."
+  "headline": "تخللتها هتافات ضد العرب.. مظاهرة لأنصار نتنياهو ضد حكومة آيزنكوت والشرطة تفرقهم",
+  "headline_en": "Marked by chants against Arabs.. Netanyahu supporters demonstrate against Eisenkot's government and police disperse them",
+  "why_en": "The headline labels the protesters as \"Netanyahu supporters\" and leads with the anti-Arab chants, tying the incident to the political camp rather than describing it as attacks inside Israel.",
+  "why_ar": "يصف العنوان المتظاهرين بأنهم \"أنصار نتنياهو\" ويبدأ بالهتافات ضد العرب، فيربط الحادثة بمعسكر سياسي بدلاً من وصفها كاعتداءات داخل إسرائيل."
  },
  "visuals": {
-  "summary_en": "Al Jazeera's photo shows a damaged car surrounded by a large night-time crowd, putting the street confrontation and its aftermath in view, while Sky News Arabia's photo shows flag-waving protesters with a megaphone, centring the right-wing demonstration itself.",
-  "summary_ar": "تُظهر صورة الجزيرة سيارة متضررة وسط حشد ليلي كبير، فتضع المواجهة في الشارع وآثارها أمام القارئ، بينما تُظهر صورة سكاي نيوز عربية متظاهرين يرفعون الأعلام ومكبّر صوت، فتركّز على التظاهرة اليمينية نفسها.",
+  "summary_en": "Only Al Jazeera Arabic's photo is available: a night street scene of flag-waving protesters scattering as police use a water cannon, putting the police dispersal of the demonstration in front of the reader rather than the attacks on Arab citizens.",
+  "summary_ar": "الصورة المتاحة الوحيدة من الجزيرة: مشهد ليلي لمتظاهرين يرفعون الأعلام الإسرائيلية ويتفرقون تحت خراطيم المياه، فتبرز تفريق الشرطة للمظاهرة لا الاعتداءات على المواطنين العرب.",
   "by_camp": [
    {
     "camp": "qatar",
-    "line_en": "Al Jazeera showed a crowd around a damaged vehicle, with a man standing on it, foregrounding the street violence.",
-    "line_ar": "عرضت الجزيرة حشداً حول سيارة متضررة يقف عليها رجل، مبرزةً العنف في الشارع."
-   },
-   {
-    "camp": "uae",
-    "line_en": "Sky News Arabia showed protesters with Israeli flags and a megaphone, foregrounding the demonstration rather than its victims.",
-    "line_ar": "عرضت سكاي نيوز عربية متظاهرين بأعلام إسرائيلية ومكبّر صوت، مبرزةً التظاهرة لا ضحاياها."
+    "line_en": "Al Jazeera Arabic showed Israeli-flag-carrying protesters running from a police water cannon on a night street.",
+    "line_ar": "عرضت الجزيرة متظاهرين يحملون أعلامًا إسرائيلية يركضون هربًا من خراطيم مياه الشرطة في شارع ليلًا."
    }
   ],
   "images": [
    {
-    "article_index": 1,
+    "article_index": 0,
     "outlet_id": "al-jazeera-arabic",
     "camp": "qatar",
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b22ed9d9796-1797451165.jpg?resize=1920%2C1440",
-    "article_url": "https://www.aljazeera.net/news/2026/12/17/%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d9%85%d8%aa%d8%b5%d8%a7%d8%b9%d8%af%d8%a9-%d8%b9%d9%84%d9%89-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84?traffic_source=rss",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b243368-1797534568.jpg?resize=1920%2C1440",
+    "article_url": "https://www.aljazeera.net/news/2026/12/17/%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a7%d8%aa-%d9%88%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%81%d9%8a-%d8%aa%d9%84-%d8%a3%d8%a8%d9%8a%d8%a8-%d9%88%d8%a7%d9%84%d9%82%d8%af%d8%b3?traffic_source=rss",
     "depicts": [
      "crowds_protest",
-     "destruction"
+     "security_forces"
     ],
-    "description_en": "At night, a crowd surrounds a car with a smashed front and open door while a man stands on its hood and onlookers watch from above.",
-    "description_ar": "ليلاً، يحيط حشد بسيارة محطمة المقدمة ومفتوحة الباب بينما يقف رجل على غطاء محركها ويراقب متفرجون من الأعلى.",
-    "emphasis_en": "Puts the mob scene and the damaged vehicle at the centre, pointing to the attacks on drivers.",
-    "emphasis_ar": "تضع مشهد الحشد والسيارة المتضررة في الواجهة، في إشارة إلى الاعتداءات على السائقين.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 4,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/17/1911825/1200/630/1-1911825.jpg",
-    "article_url": "https://www.skynewsarabia.com/world/1911826-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D9%8A%D9%87%D9%88%D8%AF%D9%8A-%D9%8A%D8%AC%D8%AA%D8%A7%D8%AD-%D8%B4%D9%88%D8%A7%D8%B1%D8%B9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%BA%D9%88%D9%84%D8%A7%D9%86-%D9%8A%D8%AA%D9%87%D9%85-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
-    "depicts": [
-     "crowds_protest"
-    ],
-    "description_en": "A man shouts into a megaphone among young protesters carrying Israeli flags and a placard.",
-    "description_ar": "رجل يهتف عبر مكبّر صوت بين متظاهرين شبان يحملون أعلاماً إسرائيلية ولافتة.",
-    "emphasis_en": "Shows the right-wing protesters themselves, presenting the event as a flag-waving demonstration.",
-    "emphasis_ar": "تُظهر المتظاهرين اليمينيين أنفسهم، فتقدّم الحدث على أنه تظاهرة بالأعلام.",
+    "description_en": "At night, a crowd waving Israeli flags runs across a road among cars as a water cannon spray sweeps the street.",
+    "description_ar": "ليلًا، حشد يلوّح بالأعلام الإسرائيلية يركض عبر طريق بين السيارات بينما يرشّ مدفع مياه الشارع.",
+    "emphasis_en": "Puts the protest's scale and its forceful dispersal by police at the centre, without showing the Arab victims of the attacks.",
+    "emphasis_ar": "تضع حجم المظاهرة وتفريقها بالقوة من قبل الشرطة في الواجهة، دون إظهار الضحايا العرب للاعتداءات.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
