@@ -1,17 +1,17 @@
 {
  "id": "f6fd86db51d9",
- "headline_ar": "احتجاجات أنصار حزب الله ضد إحالة قضية متفجرات ضهر البيدر تمتد إلى النفايات والمصرف المركزي",
- "headline_en": "Hezbollah supporters' protests over the Dahr al-Baidar explosives referral spread to Beirut's garbage and the central bank",
- "summary_ar": "يواصل أنصار حزب الله احتجاجات بدأت مطلع ديسمبر رفضاً لقرار الحكومة إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي. وشملت التحركات منع شاحنات النفايات من الوصول إلى مطمر جنوب بيروت وقطع الطرق أمام مصرف لبنان ومواجهات مع القوى الأمنية، فيما تتمسك الحكومة بقرارها.",
- "summary_en": "Hezbollah supporters continue protests that began in early December against the government's referral of the Dahr al-Baidar explosives case to the Judicial Council. Actions have included blocking garbage trucks from a landfill south of Beirut, blocking roads to the central bank and clashes with security forces, while the government stands by its decision.",
+ "headline_ar": "احتجاجات أنصار حزب الله ضد الحكومة اللبنانية تدخل أسبوعها الثالث",
+ "headline_en": "Hezbollah-led protests against the Lebanese government enter their third week",
+ "summary_ar": "تتواصل احتجاجات أنصار حزب الله ضد الحكومة اللبنانية لليوم السادس عشر تقريباً، على خلفية قرار الحكومة إحالة قضية متفجرات ضهر البيدر المرتبطة بالحزب إلى المجلس العدلي. وتمددت الاحتجاجات إلى محيط مؤسسات رسمية منها مصرف لبنان، فيما يتوعد الحزب بعدم التراجع وتدعو الحكومة إلى الحزم.",
+ "summary_en": "Protests by Hezbollah supporters against the Lebanese government continue for roughly a 16th day, triggered by the government's referral of the Hezbollah-linked Dahr al-Baidar explosives case to the Judicial Council. Protests have spread to state institutions including the central bank, as Hezbollah vows not to back down and the government urges firmness.",
  "first_seen": "2026-12-15T20:09:32Z",
- "last_updated": "2026-12-16T17:24:29Z",
- "article_count": 8,
- "outlet_count": 5,
+ "last_updated": "2026-12-16T22:20:15Z",
+ "article_count": 5,
+ "outlet_count": 4,
  "coverage": {
-  "european": 3,
+  "uae": 1,
   "iran-allies": 2,
-  "uae": 2,
+  "european": 1,
   "united-states": 1
  },
  "missing_camps": [
@@ -21,12 +21,12 @@
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 43,
+ "emotion_avg": 40,
  "emotion_by_camp": {
-  "european": 25,
-  "iran-allies": 58,
-  "uae": 48,
-  "united-states": 60
+  "uae": 35,
+  "iran-allies": 48,
+  "european": 15,
+  "united-states": 55
  },
  "tags": [
   "Lebanon",
@@ -41,301 +41,216 @@
   "اقتصاد"
  ],
  "image": {
-  "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/25d2/live/f4444740-f93e-11f1-8195-9b194497d3ab.jpg",
-  "outlet_id": "bbc-news-arabic",
-  "article_url": "https://www.bbc.com/arabic/articles/cmj6ljg3k9xzo?at_medium=RSS&at_campaign=rss"
+  "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/AFP__20261214__E2EZ2XT__v3__HighRes__LebanonPoliticsProtestHezbollah.jpg?fit=1200%2C800&ssl=1",
+  "outlet_id": "alhurra",
+  "article_url": "https://alhurra.com/62159"
  },
  "articles": [
   {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261216-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A8%D9%8A%D8%A6%D8%A9-%D9%82%D9%85%D8%A7%D9%85%D8%A9-%D9%85%D8%B7%D9%85%D8%B1-%D9%82%D8%B7%D8%B9-%D8%B7%D8%B1%D9%82%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
-   "title": "النفايات تتكدس في بيروت... أزمة بيئية تتصاعد على وقع احتجاجات \"حزب الله\"",
-   "title_en": "Garbage piles up in Beirut... an environmental crisis escalates amid 'Hezbollah' protests",
-   "image": "https://s.france24.com/media/display/2bbe56e6-f946-11f1-a52a-216aed18483f/w:1024/p:16x9/f8d931e43fd99e105f4e04c00fb9deb273590369.jpg",
-   "published_at": "2026-12-16T17:24:29Z",
-   "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "أزمة بيئية ناتجة عن احتجاجات أنصار حزب الله.",
-   "framing_en": "An environmental crisis caused by Hezbollah supporters' protests."
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261216-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%8A%D9%88%D8%B6%D8%AD-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D9%82%D8%B6%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B9%D8%AF%D9%84%D9%8A",
-   "title": "لبنان: وزير العدل يوضح أسباب إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
-   "title_en": "Lebanon: Justice minister explains reasons for referring the Dahr al-Baidar explosives case to the Judicial Council",
-   "image": "https://s.france24.com/media/display/5d4a883e-f959-11f1-bd01-93f4f5b28d02/w:1024/p:16x9/AR-20261216-143738-143954-CS.jpg",
-   "published_at": "2026-12-16T15:26:16Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "عرض متوازن لدفاع الوزير واعتراض الحزب.",
-   "framing_en": "Balanced account of the minister's defence and the party's objection."
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hTjNVSjJNdnRIQmZVMEVQdmhJa25tSjF1dXVBUzJnMmdKX3hQTnN4Yk52T0ZVVWRyTTFtWmYya0IxM0pveDl6NGJ6M2RVZW1ldUYzQVNVZnJxdWxO?oc=5",
+   "title": "تصعيد في بيروت وتعثر حكومي وسط رفض حزب الله المبادرة الدولية",
+   "title_en": "Escalation in Beirut and government stumbling as Hezbollah rejects the international initiative",
+   "image": "",
+   "published_at": "2026-12-16T22:20:15Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تعثر حكومي",
+     "text_en": "government stumbling",
+     "why_ar": "يصور الحكومة عاجزة",
+     "why_en": "Portrays the government as faltering"
+    },
+    {
+     "text": "رفض حزب الله المبادرة الدولية",
+     "text_en": "Hezbollah rejects the international initiative",
+     "why_ar": "يحمّل الحزب مسؤولية الجمود",
+     "why_en": "Places blame for the deadlock on Hezbollah"
+    }
+   ],
+   "framing_ar": "يصور حزب الله معرقلاً للحلول ومسبباً للتصعيد.",
+   "framing_en": "Frames Hezbollah as obstructing solutions and driving escalation."
   },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPMzJVNmREN0JoRTNXaDFIdmg0MW1CUVVwbTAwb3NUWi1vU3Bhcm1TLVg3dVczOUhIaXZJbWtaUHJYQU1jM09NYnFRS212YnZXSVVTMkRNbWFtWjJuQUJhYWd6c3kzTHEwZzJ2Y3Q1alNjLXhTU3A1Umpsb0M0Ym0zX2Y0OVJPbzdDQ1dJbEdsY0wtd29TY3VMUTdidllWaEQtX25RNHVIMmUtMHVNX1ZWdnlPVDQ2Yy1jd0FzTXdnNzZreF9SdGZYdjk4TlV1YWx2Q05GLW9qR3JNUU5qcmlfTTNqcnF5WEtLV2xDQ3ZmUXRySmRvaGZaRDlrdVZXTTg0Y2hXQzlXYlNsRlBBdFNBbUpMWTBYYndMUmx2MG1LWU9XWlBTS083UXdUUVIxTWlQRmdKQlgwQkU5SlMya1ZYcVdMemVhY2g2V3ZSbnNwQUxieVU2Qkx2VGo5YmZhQW81Z3ZRNEloX1dxQ1ZDbVVmUjYtaEFhT0ZsRVBKZEJVTmRNY1JMTUNrS2JkLU12WTh3OTBybDkzVzE3amJhQkVrTDRZaWF4cmtVNWpCZFBjTWJmTzZpSHg0djVnMHF1YXViSXY2SHRIeHZIMlRfRTRac0owdWFzZWFUVW13Y1JWcGpmOFh6MVRpQl9DMWJ4VlVpZ2ZXOWpXS1dtM1hJeFJUdDllbUVWdHpJY0JKYVRjNW9RSzE4OVN6dmlMZ3NBSlhFVC1OZ0hJcFh3ZVU?oc=5",
    "title": "الحراك الشعبي في لبنان يدخل يومه الـ 16.. وحزب الله: لن نتراجع حتى إخضاع الحكومة",
-   "title_en": "Lebanon's popular movement enters its 16th day.. Hezbollah: We won't back down until the government is subdued",
+   "title_en": "Lebanon's popular movement enters its 16th day.. Hezbollah: we will not retreat until the government is subdued",
    "image": "",
    "published_at": "2026-12-16T14:31:47Z",
    "via": "google_news",
-   "emotion": 55,
+   "emotion": 45,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "الحراك الشعبي",
      "text_en": "the popular movement",
-     "why_ar": "يصوّر الاحتجاجات حراكاً شعبياً عاماً",
-     "why_en": "Casts the protests as a broad popular movement"
+     "why_ar": "يقدم الاحتجاجات الحزبية كحراك شعبي عام",
+     "why_en": "Presents party protests as a broad popular movement"
     },
     {
      "text": "إخضاع الحكومة",
      "text_en": "subduing the government",
-     "why_ar": "لغة مواجهة وتحدٍّ",
-     "why_en": "Confrontational, defiant language"
+     "why_ar": "لغة مواجهة حادة",
+     "why_en": "Combative language of submission"
     }
    ],
-   "framing_ar": "حراك شعبي صامد في مواجهة الحكومة.",
-   "framing_en": "A steadfast popular movement confronting the government."
+   "framing_ar": "يقدم الاحتجاجات كحراك شعبي مصمم في وجه الحكومة.",
+   "framing_en": "Frames the protests as a determined popular movement against the government."
   },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxQTWIxbTZWUjVTbDdwanNCVFdCWVVqR0dUT0toRDZveHRreEMzMXJVZFJOVVViaUJvLXhUVXdFU0RQRUZod1MwcjFfMDZmbTRQdk9TQ2dSWTBoYnRxRVAzQ1lQZURXZHBXQzNGTjg4YlZNbTdwRGZfVmoxYXA0alhPWlJTWDg2emd1ZmludzkzVTJaTGFaVFUza05TbVpFU2l3WWQtaEtLNGZjMFp5a3F5amU2b1dpN0pzeXVKOFhlUWhXNEhHbmdEOEdFdFVkOExnZndUZzE1NnFLNVpLTEpoWm81SVNIQ0oxazRhNTRIXzB1dGtjOWZmLVNISEE5LWt3S1JxZ1JaNGtXZ1Rqc1VQSGtXOVZhb0IweGRXaHlyV1dRN1FvNWdibzNnSDZZUkhsaVBRd3dDVlhDSXdRUDZkSlZCWVpmM1dsMnZkTWwwTTBvanhVSWtnUm9jQlROYjEtc3k5eWFQRFpOdU1RajFYWnNjQTA1V091YTQ2YjNaV254TUxTcWc4R1prcFJVRG5xNF95TTBxU2pULTFyYWljQXZPTGFzQXllWVpEdW1Pa05WWHF2UmFsT2ZnWVRpdkpJOWR5R2hiZWIxa1lkNkpxZXg5V083SDJRbXlWWE5MSUQ1QVlGNkNCSHF3?oc=5",
    "title": "الحراك الشعبي في لبنان يدخل يومه الـ16.. وحزب الله: لن نتراجع حتى إخضاع الحكومة التي تتجاوز الدستور",
-   "title_en": "Lebanon's popular movement enters its 16th day.. Hezbollah: We won't back down until the government that oversteps the constitution is subdued",
+   "title_en": "Lebanon's popular movement enters its 16th day.. Hezbollah: we will not retreat until the government that oversteps the constitution is subdued",
    "image": "",
    "published_at": "2026-12-16T09:30:09Z",
    "via": "google_news",
-   "emotion": 60,
+   "emotion": 50,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "الحكومة التي تتجاوز الدستور",
-     "text_en": "the government that oversteps the constitution",
-     "why_ar": "يتهم الحكومة بعدم الشرعية",
-     "why_en": "Accuses the government of illegitimacy"
+     "text": "الحراك الشعبي",
+     "text_en": "the popular movement",
+     "why_ar": "يقدم الاحتجاجات الحزبية كحراك شعبي عام",
+     "why_en": "Presents party protests as a broad popular movement"
     },
     {
      "text": "إخضاع الحكومة",
      "text_en": "subduing the government",
-     "why_ar": "لغة مواجهة",
-     "why_en": "Confrontational language"
-    }
-   ],
-   "framing_ar": "الحكومة هي المخالفة للدستور والحراك يصحح ذلك.",
-   "framing_en": "The government is the constitutional violator; the movement corrects it."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1911722-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%BA%D8%B1%D9%82-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A8%D8%A7%D9%84%D9%86%D9%81%D8%A7%D9%8A%D8%A7%D8%AA-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9",
-   "title": "احتجاجات حزب الله تغرق بيروت بالنفايات.. وتحذيرات من كارثة",
-   "title_en": "Hezbollah protests drown Beirut in garbage.. and warnings of disaster",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/16/1911723/1200/630/1-1911723.jpg",
-   "published_at": "2026-12-16T14:17:06Z",
-   "via": "rss",
-   "emotion": 55,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "تغرق بيروت بالنفايات",
-     "text_en": "drown Beirut in garbage",
-     "why_ar": "صورة مبالغة تحمّل الحزب المسؤولية",
-     "why_en": "Hyperbolic image blaming the party"
+     "why_ar": "لغة مواجهة حادة",
+     "why_en": "Combative language of submission"
     },
     {
-     "text": "أغلقه حزب الله لأسباب سياسية",
-     "text_en": "Hezbollah closed it for political reasons",
-     "why_ar": "اتهام مباشر بالتسييس",
-     "why_en": "Direct accusation of politicisation"
-    },
-    {
-     "text": "أعمال شغب",
-     "text_en": "riots",
-     "why_ar": "يصف الاحتجاجات بالفوضى",
-     "why_en": "Labels the protests as disorder"
+     "text": "التي تتجاوز الدستور",
+     "text_en": "which oversteps the constitution",
+     "why_ar": "يطعن في شرعية الحكومة",
+     "why_en": "Questions the government's legitimacy"
     }
    ],
-   "framing_ar": "حزب الله يعاقب سكان بيروت لأغراض سياسية.",
-   "framing_en": "Hezbollah is punishing Beirut residents for political ends."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1911669-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B6%D8%B9-%D9%86%D9%81%D8%B3%D9%87-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86",
-   "title": "وزير العدل اللبناني: حزب الله يضع نفسه فوق القانون",
-   "title_en": "Lebanese justice minister: Hezbollah puts itself above the law",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/16/1911666/1200/630/1-1911666.jpeg",
-   "published_at": "2026-12-16T10:45:22Z",
-   "via": "rss",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "يضع نفسه فوق القانون",
-     "text_en": "puts itself above the law",
-     "why_ar": "اتهام يتصدر العنوان",
-     "why_en": "Accusation placed in the headline"
-    },
-    {
-     "text": "ما يقوم به الحزب هو ضد الدولة",
-     "text_en": "what the party is doing is against the state",
-     "why_ar": "يصوّر الحزب خصماً للدولة",
-     "why_en": "Casts the party as an enemy of the state"
-    }
-   ],
-   "framing_ar": "الدولة تطبق القانون وحزب الله يرفض المساءلة.",
-   "framing_en": "The state applies the law; Hezbollah rejects accountability."
+   "framing_ar": "يصور الحكومة متجاوزة للدستور والاحتجاج دفاعاً عنه.",
+   "framing_en": "Frames the government as unconstitutional and the protests as defending the constitution."
   },
   {
    "outlet_id": "bbc-news-arabic",
    "url": "https://www.bbc.com/arabic/articles/cmj6ljg3k9xzo?at_medium=RSS&at_campaign=rss",
    "title": "احتجاجات أنصار حزب الله تتصاعد في لبنان والحكومة تدعو إلى الحزم في فرض الأمن",
-   "title_en": "Hezbollah supporters' protests escalate in Lebanon and the government calls for firmness in imposing security",
+   "title_en": "Hezbollah supporters' protests escalate in Lebanon as the government calls for firmness in enforcing security",
    "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/25d2/live/f4444740-f93e-11f1-8195-9b194497d3ab.jpg",
    "published_at": "2026-12-16T11:37:55Z",
    "via": "rss",
-   "emotion": 25,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تصعيد متبادل بين المحتجين والحكومة بعرض مواقف الطرفين.",
-   "framing_en": "Mutual escalation between protesters and government, quoting both sides."
+   "framing_ar": "يعرض المواجهات ومواقف الطرفين والخلفية القضائية بلغة خبرية.",
+   "framing_en": "Reports clashes, both sides' positions and the judicial background in wire-style language."
   },
   {
    "outlet_id": "alhurra",
    "url": "https://alhurra.com/62159",
    "title": "هل بدأ حزب الله الحرب على الليرة اللبنانية؟",
-   "title_en": "Has Hezbollah started a war on the Lebanese pound?",
+   "title_en": "Has Hezbollah started the war on the Lebanese lira?",
    "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/AFP__20261214__E2EZ2XT__v3__HighRes__LebanonPoliticsProtestHezbollah.jpg?fit=1200%2C800&ssl=1",
    "published_at": "2026-12-15T20:09:32Z",
    "via": "rss",
-   "emotion": 60,
+   "emotion": 55,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "هل بدأ حزب الله الحرب على الليرة اللبنانية؟",
-     "text_en": "Has Hezbollah started a war on the Lebanese pound?",
-     "why_ar": "عنوان استفهامي يوحي بنية عدائية",
-     "why_en": "Leading question implying hostile intent"
+     "text": "الحرب على الليرة اللبنانية",
+     "text_en": "the war on the Lebanese lira",
+     "why_ar": "يصور الاحتجاج هجوماً متعمداً على العملة",
+     "why_en": "Casts the protest as a deliberate attack on the currency"
     },
     {
-     "text": "تصنفها واشنطن منظمة إرهابية",
-     "text_en": "designated a terrorist organisation by Washington",
-     "why_ar": "وصم الحزب في سياق الخبر",
-     "why_en": "Stigmatising label inserted into the story"
+     "text": "التي تصنفها واشنطن منظمة إرهابية",
+     "text_en": "which Washington designates a terrorist organization",
+     "why_ar": "يربط الحزب بالإرهاب",
+     "why_en": "Ties the party to terrorism"
     },
     {
-     "text": "مخيفة",
-     "text_en": "frightening",
-     "why_ar": "يضخم الخطر عبر مصدر مجهول",
-     "why_en": "Amplifies danger via an anonymous source"
+     "text": "أعمال شغب",
+     "text_en": "riots",
+     "why_ar": "ينزع الطابع السلمي عن الاحتجاجات",
+     "why_en": "Strips the protests of a peaceful character"
     }
    ],
-   "framing_ar": "احتجاجات الحزب تهديد متعمد للاستقرار النقدي.",
-   "framing_en": "The party's protests are a deliberate threat to monetary stability."
+   "framing_ar": "يصور تحركات حزب الله تهديداً للاستقرار النقدي والاقتصاد.",
+   "framing_en": "Frames Hezbollah's actions as a threat to monetary stability and the economy."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "يواصل أنصار حزب الله احتجاجاتهم منذ أكثر من أسبوعين دون تراجع.",
-   "text_en": "Hezbollah supporters have kept protesting for more than two weeks without backing down.",
+   "text_ar": "دخلت احتجاجات حزب الله ضد الحكومة اللبنانية يومها السادس عشر تقريباً.",
+   "text_en": "Hezbollah's protests against the Lebanese government have reached roughly their 16th day.",
    "highlights_ar": [
-    "أنصار حزب الله",
-    "أسبوعين"
+    "احتجاجات حزب الله",
+    "الحكومة اللبنانية",
+    "السادس عشر"
    ],
    "highlights_en": [
-    "Hezbollah supporters",
-    "two weeks"
+    "Hezbollah's protests",
+    "Lebanese government",
+    "16th day"
    ]
   },
   {
-   "text_ar": "الاحتجاجات موجهة ضد الحكومة اللبنانية التي تتمسك بقرارها.",
-   "text_en": "The protests target the Lebanese government, which is sticking to its decision.",
-   "highlights_ar": [
-    "الحكومة اللبنانية"
-   ],
-   "highlights_en": [
-    "Lebanese government"
-   ]
-  },
-  {
-   "text_ar": "القرار يقضي بإحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي.",
-   "text_en": "The decision refers the Dahr al-Baidar explosives case to the Judicial Council.",
-   "highlights_ar": [
-    "متفجرات ضهر البيدر",
-    "المجلس العدلي"
-   ],
-   "highlights_en": [
-    "Dahr al-Baidar explosives",
-    "Judicial Council"
-   ]
-  },
-  {
-   "text_ar": "أقر حزب الله بملكية المتفجرات وقال إنها مخصصة لمواجهة إسرائيل.",
-   "text_en": "Hezbollah acknowledged owning the explosives, saying they were meant to confront Israel.",
+   "text_ar": "يرفض حزب الله التراجع ويلوّح بـالتصعيد في بيروت.",
+   "text_en": "Hezbollah refuses to back down and signals escalation in Beirut.",
    "highlights_ar": [
     "حزب الله",
-    "لمواجهة إسرائيل"
+    "التصعيد",
+    "بيروت"
    ],
    "highlights_en": [
     "Hezbollah",
-    "to confront Israel"
+    "escalation",
+    "Beirut"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "حزب الله يضع نفسه فوق القانون، والإحالة قانونية ولا تستهدف أي مكون.",
-   "claim_en": "Hezbollah puts itself above the law; the referral is legal and targets no community.",
-   "asserted_by": [
-    "european",
-    "uae"
-   ],
-   "disputed_by": [
-    "iran-allies"
-   ],
-   "asserted_by_outlets": [
-    "france-24-arabic",
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-mayadeen"
-   ]
-  },
-  {
    "claim_ar": "الحكومة تتجاوز الدستور ويجب إخضاعها.",
-   "claim_en": "The government is overstepping the constitution and must be made to yield.",
+   "claim_en": "The government is overstepping the constitution and must be made to submit.",
    "asserted_by": [
     "iran-allies"
    ],
    "disputed_by": [
-    "uae"
+    "european",
+    "united-states"
    ],
    "asserted_by_outlets": [
     "al-mayadeen"
    ],
    "disputed_by_outlets": [
-    "sky-news-arabia"
+    "alhurra",
+    "bbc-news-arabic"
    ]
   },
   {
-   "claim_ar": "حزب الله أغلق المطمر لأسباب سياسية مسبباً كارثة بيئية وصحية.",
-   "claim_en": "Hezbollah shut the landfill for political reasons, causing an environmental and health disaster.",
+   "claim_ar": "الاحتجاجات حراك شعبي وليست أعمال شغب يقودها أنصار حزب.",
+   "claim_en": "The protests are a popular movement rather than riots by party supporters.",
    "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
     "european",
-    "uae"
+    "united-states"
    ],
-   "disputed_by": [],
    "asserted_by_outlets": [
-    "france-24-arabic",
-    "sky-news-arabia"
+    "al-mayadeen"
    ],
-   "disputed_by_outlets": []
+   "disputed_by_outlets": [
+    "alhurra",
+    "bbc-news-arabic"
+   ]
   },
   {
    "claim_ar": "إغلاق المصرف المركزي يخفي نية للتلاعب بسعر الصرف والضغط على الدولة.",
-   "claim_en": "Shutting the central bank hides an intent to manipulate the exchange rate and pressure the state.",
+   "claim_en": "Closing the central bank hides an intent to manipulate the exchange rate and pressure the state.",
    "asserted_by": [
     "united-states"
    ],
@@ -344,12 +259,24 @@
     "alhurra"
    ],
    "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "حزب الله رفض مبادرة دولية لحل الأزمة.",
+   "claim_en": "Hezbollah rejected an international initiative to resolve the crisis.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "الاحتجاجات",
-   "concept_en": "The protests",
+   "concept_ar": "وصف الاحتجاجات",
+   "concept_en": "Describing the protests",
    "terms": [
     {
      "term": "الحراك الشعبي",
@@ -362,20 +289,8 @@
      ]
     },
     {
-     "term": "احتجاجات حزب الله",
-     "term_en": "Hezbollah's protests",
-     "camps": [
-      "european",
-      "uae"
-     ],
-     "outlets": [
-      "france-24-arabic",
-      "sky-news-arabia"
-     ]
-    },
-    {
      "term": "احتجاجات أنصار حزب الله",
-     "term_en": "protests by Hezbollah supporters",
+     "term_en": "protests of Hezbollah supporters",
      "camps": [
       "european",
       "united-states"
@@ -389,30 +304,28 @@
      "term": "أعمال شغب",
      "term_en": "riots",
      "camps": [
-      "uae",
-      "united-states"
-     ],
-     "outlets": [
-      "alhurra",
-      "sky-news-arabia"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "حزب الله",
-   "concept_en": "Hezbollah",
-   "terms": [
-    {
-     "term": "جماعة حزب الله التي تصنفها واشنطن منظمة إرهابية",
-     "term_en": "the Hezbollah group, designated a terrorist organisation by Washington",
-     "camps": [
       "united-states"
      ],
      "outlets": [
       "alhurra"
      ]
     },
+    {
+     "term": "تصعيد",
+     "term_en": "escalation",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "تسمية حزب الله",
+   "concept_en": "Naming Hezbollah",
+   "terms": [
     {
      "term": "حزب الله",
      "term_en": "Hezbollah",
@@ -424,51 +337,17 @@
      "outlets": [
       "al-mayadeen",
       "bbc-news-arabic",
-      "france-24-arabic",
-      "sky-news-arabia"
+      "erem-news"
      ]
     },
     {
-     "term": "المقاومة",
-     "term_en": "the resistance",
+     "term": "جماعة حزب الله التي تصنفها واشنطن منظمة إرهابية",
+     "term_en": "the Hezbollah group, which Washington designates a terrorist organization",
      "camps": [
-      "european",
       "united-states"
      ],
      "outlets": [
-      "alhurra",
-      "bbc-news-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "الحكومة",
-   "concept_en": "The government",
-   "terms": [
-    {
-     "term": "الحكومة التي تتجاوز الدستور",
-     "term_en": "the government that oversteps the constitution",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen"
-     ]
-    },
-    {
-     "term": "الحكومة اللبنانية",
-     "term_en": "the Lebanese government",
-     "camps": [
-      "european",
-      "uae",
-      "united-states"
-     ],
-     "outlets": [
-      "alhurra",
-      "bbc-news-arabic",
-      "france-24-arabic",
-      "sky-news-arabia"
+      "alhurra"
      ]
     }
    ]
@@ -476,38 +355,38 @@
  ],
  "blame_map": [
   {
-   "camp": "european",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "سكان بيروت",
-   "victim_en": "Beirut residents",
+   "camp": "uae",
+   "villain_ar": "حزب الله",
+   "villain_en": "Hezbollah",
+   "victim_ar": "الحكومة اللبنانية",
+   "victim_en": "The Lebanese government",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "iran-allies",
-   "villain_ar": "الحكومة اللبنانية",
-   "villain_en": "The Lebanese government",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
+   "villain_ar": "الحكومة المتجاوزة للدستور",
+   "villain_en": "A government overstepping the constitution",
+   "victim_ar": "الدستور والشعب اللبناني",
+   "victim_en": "The constitution and the Lebanese people",
    "hero_ar": "الحراك الشعبي وحزب الله",
    "hero_en": "The popular movement and Hezbollah"
   },
   {
-   "camp": "uae",
-   "villain_ar": "حزب الله",
-   "villain_en": "Hezbollah",
-   "victim_ar": "سكان بيروت والدولة",
-   "victim_en": "Beirut residents and the state",
-   "hero_ar": "وزير العدل والحكومة",
-   "hero_en": "The justice minister and government"
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "عناصر الجيش والقوى الأمنية المصابون",
+   "victim_en": "Injured army and security personnel",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
   },
   {
    "camp": "united-states",
    "villain_ar": "حزب الله",
    "villain_en": "Hezbollah",
    "victim_ar": "الليرة والاقتصاد اللبناني",
-   "victim_en": "The Lebanese pound and economy",
+   "victim_en": "The Lebanese lira and economy",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
@@ -515,74 +394,50 @@
  "conflict_flags": [
   {
    "outlet_id": "al-mayadeen",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, an Iran ally, leads the protests).",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, an Iranian ally, leads the protests).",
    "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف إيران، يقود الاحتجاجات)."
   }
  ],
  "quiz": {
-  "article_index": 3,
+  "article_index": 2,
   "outlet_id": "al-mayadeen",
   "camp": "iran-allies",
   "headline": "الحراك الشعبي في لبنان يدخل يومه الـ16.. وحزب الله: لن نتراجع حتى إخضاع الحكومة التي تتجاوز الدستور",
-  "headline_en": "Lebanon's popular movement enters its 16th day.. Hezbollah: We won't back down until the government that oversteps the constitution is subdued",
-  "why_en": "The headline calls the protests a \"popular movement\" (al-hirak al-sha'bi), counts its days, and describes the government as one that \"oversteps the constitution,\" adopting the protesters' framing.",
-  "why_ar": "يصف العنوان الاحتجاجات بـ\"الحراك الشعبي\" ويعدّ أيامها، ويصف الحكومة بأنها \"تتجاوز الدستور\"، متبنياً رواية المحتجين."
+  "headline_en": "Lebanon's popular movement enters its 16th day.. Hezbollah: we will not retreat until the government that oversteps the constitution is subdued",
+  "why_en": "The headline calls the protests a \"popular movement\" and quotes Hezbollah's view that the government \"bypasses the constitution\", which presents the protesters' side as the frame of the story.",
+  "why_ar": "يصف العنوان الاحتجاجات بـ\"الحراك الشعبي\" وينقل وصف حزب الله للحكومة بأنها \"تتجاوز الدستور\"، فيجعل رواية المحتجين إطاراً للخبر."
  },
  "visuals": {
-  "summary_en": "European and UAE outlets paired piles of uncollected garbage in Beirut with the justice minister at a press conference, while BBC showed a night-time street confrontation and Alhurra showed security forces guarding the central bank.",
-  "summary_ar": "جمعت المنافذ الأوروبية والإماراتية بين صور أكوام النفايات المتراكمة في بيروت ووزير العدل في مؤتمر صحفي، بينما عرضت بي بي سي مواجهة ليلية في الشارع، وعرضت الحرة قوات أمنية تحرس المصرف المركزي.",
+  "summary_en": "BBC News Arabic shows a night street scene of protest tension, with laser beams and a small fire, while Alhurra shows masked, armed security forces guarding the central bank, putting the state's security response and the economic institution at the centre.",
+  "summary_ar": "تعرض بي بي سي عربي مشهداً ليلياً لتوتر احتجاجي في شارع مع أشعة ليزر ونار صغيرة، بينما تعرض الحرة عناصر أمن ملثمين ومسلحين يحرسون مصرف لبنان، فتضع الاستجابة الأمنية للدولة والمؤسسة الاقتصادية في الواجهة.",
   "by_camp": [
    {
     "camp": "european",
-    "line_en": "France 24 showed garbage piled in a Beirut street and the justice minister speaking, while BBC showed lasers and a fire in a night-time street standoff.",
-    "line_ar": "عرضت فرانس 24 نفايات متكدسة في شارع ببيروت ووزير العدل متحدثًا، بينما عرضت بي بي سي أشعة ليزر ونارًا في مواجهة ليلية بالشارع."
-   },
-   {
-    "camp": "uae",
-    "line_en": "Sky News Arabia showed residents walking past a large garbage heap and the justice minister at a press conference.",
-    "line_ar": "عرضت سكاي نيوز عربية مارة بجانب كومة نفايات كبيرة ووزير العدل في مؤتمر صحفي."
+    "line_en": "BBC News Arabic chose a nighttime street confrontation scene with lasers and burning debris, foregrounding the protest itself.",
+    "line_ar": "اختارت بي بي سي عربي مشهد مواجهة ليلية في الشارع مع أشعة ليزر ونفايات مشتعلة، مبرزةً الاحتجاج نفسه."
    },
    {
     "camp": "united-states",
-    "line_en": "Alhurra showed masked, helmeted security forces lined up outside the Banque du Liban.",
-    "line_ar": "عرضت الحرة عناصر أمن ملثمين بخوذ مصطفين أمام مصرف لبنان."
+    "line_en": "Alhurra chose masked soldiers and riot police outside the central bank, foregrounding state security and the financial institution.",
+    "line_ar": "اختارت الحرة جنوداً ملثمين وشرطة مكافحة شغب أمام مصرف لبنان، مبرزةً أمن الدولة والمؤسسة المالية."
    }
   ],
   "images": [
    {
-    "article_index": 0,
-    "outlet_id": "france-24-arabic",
+    "article_index": 3,
+    "outlet_id": "bbc-news-arabic",
     "camp": "european",
-    "url": "https://s.france24.com/media/display/2bbe56e6-f946-11f1-a52a-216aed18483f/w:1024/p:16x9/f8d931e43fd99e105f4e04c00fb9deb273590369.jpg",
-    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261216-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A8%D9%8A%D8%A6%D8%A9-%D9%82%D9%85%D8%A7%D9%85%D8%A9-%D9%85%D8%B7%D9%85%D8%B1-%D9%82%D8%B7%D8%B9-%D8%B7%D8%B1%D9%82%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/25d2/live/f4444740-f93e-11f1-8195-9b194497d3ab.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cmj6ljg3k9xzo?at_medium=RSS&at_campaign=rss",
     "depicts": [
-     "destruction",
-     "everyday_life"
+     "crowds_protest",
+     "destruction"
     ],
-    "description_en": "A man walks past a large pile of garbage bags and boxes in front of a mural-covered wall in Beirut.",
-    "description_ar": "رجل يمر بجانب كومة كبيرة من أكياس النفايات والصناديق أمام جدار مزين بجدارية في بيروت.",
-    "emphasis_en": "Puts the daily-life impact of the garbage build-up at the centre.",
-    "emphasis_ar": "يضع أثر تراكم النفايات على الحياة اليومية في الصدارة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 1,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/5d4a883e-f959-11f1-bd01-93f4f5b28d02/w:1024/p:16x9/AR-20261216-143738-143954-CS.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261216-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%8A%D9%88%D8%B6%D8%AD-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D9%82%D8%B6%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B9%D8%AF%D9%84%D9%8A",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Archive TV frame of the justice minister speaking at a microphone-filled podium beside a France 24 correspondent in Beirut.",
-    "description_ar": "لقطة تلفزيونية أرشيفية لوزير العدل متحدثًا أمام ميكروفونات إلى جانب مراسل فرانس 24 في بيروت.",
-    "emphasis_en": "Puts the government's legal explanation and its criticism of the protests in front of the reader.",
-    "emphasis_ar": "يضع تفسير الحكومة القانوني وانتقادها للاحتجاجات أمام القارئ.",
-    "intensity": 0,
+    "description_en": "A dark street at night with green laser beams aimed toward a group of people standing at a barrier and a small pile of burning debris.",
+    "description_ar": "شارع مظلم ليلاً تتجه فيه أشعة ليزر خضراء نحو مجموعة أشخاص يقفون عند حاجز، مع كومة صغيرة من النفايات المشتعلة.",
+    "emphasis_en": "Puts the tense, street-level atmosphere of the protests in front of the reader.",
+    "emphasis_ar": "يضع أمام القارئ أجواء التوتر الميداني للاحتجاجات في الشارع.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
@@ -590,65 +445,6 @@
    },
    {
     "article_index": 4,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/16/1911723/1200/630/1-1911723.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1911722-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%BA%D8%B1%D9%82-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A8%D8%A7%D9%84%D9%86%D9%81%D8%A7%D9%8A%D8%A7%D8%AA-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9",
-    "depicts": [
-     "destruction",
-     "everyday_life"
-    ],
-    "description_en": "People walk along a Beirut street lined with a long heap of uncollected garbage.",
-    "description_ar": "أشخاص يسيرون في شارع ببيروت تمتد على جانبه كومة طويلة من النفايات غير المجموعة.",
-    "emphasis_en": "Shows the scale of the garbage crisis linked in the headline to the protests.",
-    "emphasis_ar": "يُظهر حجم أزمة النفايات التي يربطها العنوان بالاحتجاجات.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 5,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/16/1911666/1200/630/1-1911666.jpeg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1911669-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B6%D8%B9-%D9%86%D9%81%D8%B3%D9%87-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "The Lebanese justice minister speaks at a press conference behind many media microphones.",
-    "description_ar": "وزير العدل اللبناني يتحدث في مؤتمر صحفي خلف ميكروفونات عديدة لوسائل الإعلام.",
-    "emphasis_en": "Centres the official voice accusing Hezbollah of placing itself above the law.",
-    "emphasis_ar": "يضع في المركز الصوت الرسمي الذي يتهم حزب الله بوضع نفسه فوق القانون.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 6,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/25d2/live/f4444740-f93e-11f1-8195-9b194497d3ab.jpg",
-    "article_url": "https://www.bbc.com/arabic/articles/cmj6ljg3k9xzo?at_medium=RSS&at_campaign=rss",
-    "depicts": [
-     "crowds_protest",
-     "security_forces"
-    ],
-    "description_en": "Green laser beams cross a dark street toward a line of people near a small fire during a night confrontation.",
-    "description_ar": "أشعة ليزر خضراء تعبر شارعًا مظلمًا نحو صف من الأشخاص قرب نار صغيرة خلال مواجهة ليلية.",
-    "emphasis_en": "Puts the tension and confrontation of the street protests at the centre.",
-    "emphasis_ar": "يضع التوتر والمواجهة في احتجاجات الشارع في الصدارة.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 7,
     "outlet_id": "alhurra",
     "camp": "united-states",
     "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/AFP__20261214__E2EZ2XT__v3__HighRes__LebanonPoliticsProtestHezbollah.jpg?fit=1200%2C800&ssl=1",
@@ -656,10 +452,10 @@
     "depicts": [
      "security_forces"
     ],
-    "description_en": "Masked soldiers and riot police stand guard outside the Banque du Liban building.",
-    "description_ar": "جنود ملثمون وعناصر من شرطة مكافحة الشغب يقفون حراسة أمام مبنى مصرف لبنان.",
-    "emphasis_en": "Shows the central bank as a site needing heavy security protection.",
-    "emphasis_ar": "يُظهر المصرف المركزي موقعًا يحتاج إلى حماية أمنية مشددة.",
+    "description_en": "Masked, helmeted soldiers and riot police stand guard outside the Banque du Liban building.",
+    "description_ar": "جنود ملثمون بخوذ وعناصر شرطة مكافحة الشغب يقفون حراسةً أمام مبنى مصرف لبنان.",
+    "emphasis_en": "Puts the security deployment protecting the central bank at the centre, linking the protests to the state's financial institution.",
+    "emphasis_ar": "يضع الانتشار الأمني لحماية المصرف المركزي في الواجهة، رابطاً الاحتجاجات بالمؤسسة المالية للدولة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,

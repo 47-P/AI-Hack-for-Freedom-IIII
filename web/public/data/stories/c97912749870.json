@@ -1,49 +1,77 @@
 {
  "id": "c97912749870",
- "headline_ar": "كايا كالاس تزور إسرائيل وتلتقي وزير الخارجية يائير لابيد",
- "headline_en": "Kaja Kallas visits Israel and meets Foreign Minister Yair Lapid",
- "summary_ar": "وصلت مسؤولة السياسة الخارجية في الاتحاد الأوروبي كايا كالاس إلى إسرائيل للقاء وزير الخارجية يائير لابيد. وتختلف التغطيات في تصوير الزيارة: بين مطالب أوروبية من حكومة آيزنكوت، وعرض لإعادة ضبط العلاقات مقابل مسعى إسرائيلي لتجميد التهديد بالعقوبات، وأول زيارة أوروبية رفيعة منذ تولي آيزنكوت.",
- "summary_en": "EU foreign policy chief Kaja Kallas arrived in Israel to meet Foreign Minister Yair Lapid. Coverage frames the visit differently: as European demands on the Eisenkot government, as an offer to reset ties while Lapid seeks to freeze a sanctions threat, or as the first senior European visit since Eisenkot took office.",
+ "headline_ar": "كالاس في إسرائيل: لقاء مع لابيد وسط مساعٍ لإعادة ضبط العلاقات الأوروبية الإسرائيلية",
+ "headline_en": "Kallas in Israel: meeting with Lapid amid efforts to reset EU-Israel ties",
+ "summary_ar": "وصلت مسؤولة السياسة الخارجية في الاتحاد الأوروبي كايا كالاس إلى إسرائيل والتقت وزير الخارجية يائير لابيد. وتأتي الزيارة في ظل حكومة إسرائيلية جديدة برئاسة غادي آيزنكوت تسعى، وفق التغطية، إلى ترميم العلاقات مع أوروبا بعد توترات في عهد نتانياهو على خلفية حرب غزة.",
+ "summary_en": "EU foreign policy chief Kaja Kallas arrived in Israel and met Foreign Minister Yair Lapid. According to the coverage, the visit comes as a new Israeli government led by Gadi Eisenkot seeks to repair ties with Europe after tensions under Netanyahu over the Gaza war.",
  "first_seen": "2026-12-15T08:07:55Z",
- "last_updated": "2026-12-16T10:17:54Z",
+ "last_updated": "2026-12-16T18:56:57Z",
  "article_count": 5,
  "outlet_count": 4,
  "coverage": {
+  "european": 1,
   "iran-allies": 1,
   "united-states": 1,
-  "israel": 3
+  "israel": 2
  },
  "missing_camps": [
   "saudi-arabia",
   "qatar",
   "uae",
-  "european",
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 12,
+ "emotion_avg": 14,
  "emotion_by_camp": {
+  "european": 20,
   "iran-allies": 25,
   "united-states": 15,
-  "israel": 7
+  "israel": 5
  },
  "tags": [
   "Israel",
   "European Union",
-  "Diplomacy"
+  "Diplomacy",
+  "Gaza"
  ],
  "tags_ar": [
   "إسرائيل",
   "الاتحاد الأوروبي",
-  "دبلوماسية"
+  "دبلوماسية",
+  "غزة"
  ],
- "image": null,
+ "image": {
+  "url": "https://s.france24.com/media/display/b7cc93f8-f86c-11f1-a861-81092073cb3d/w:1024/p:16x9/2026-12-15T094440Z-1193244320-RC298PAOZNWQ-RTRMADP-3-ISRAEL-POLITICS-EU.jpg",
+  "outlet_id": "france-24-arabic",
+  "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261216-%D9%87%D9%84-%D9%8A%D9%83%D9%81%D9%8A-%D8%B1%D8%AD%D9%8A%D9%84-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%AA%D8%B1%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9"
+ },
  "articles": [
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261216-%D9%87%D9%84-%D9%8A%D9%83%D9%81%D9%8A-%D8%B1%D8%AD%D9%8A%D9%84-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%AA%D8%B1%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9",
+   "title": "هل يمهد إبعاد نتانياهو عن السلطة لإعادة صياغة العلاقات الإسرائيلية الأوروبية؟",
+   "title_en": "Does removing Netanyahu from power pave the way for reshaping Israeli-European relations?",
+   "image": "https://s.france24.com/media/display/b7cc93f8-f86c-11f1-a861-81092073cb3d/w:1024/p:16x9/2026-12-15T094440Z-1193244320-RC298PAOZNWQ-RTRMADP-3-ISRAEL-POLITICS-EU.jpg",
+   "published_at": "2026-12-16T18:56:57Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تؤيد حكومة غادي آيزنكوت الاستيطان في الضفة الغربية وتستبعد حل الدولتين",
+     "text_en": "Gadi Eisenkot's government supports settlement in the West Bank and rules out the two-state solution",
+     "why_ar": "يبرز نقاط الخلاف مع أوروبا ويشكك في جدوى التغيير",
+     "why_en": "Highlights points of friction with Europe and questions whether change is real"
+    }
+   ],
+   "framing_ar": "تطرح الزيارة سؤالاً عما إذا كانت الخلافات مع أوروبا مرتبطة بنتانياهو أم بالسياسة الإسرائيلية نفسها.",
+   "framing_en": "Frames the reset as questionable, asking whether disputes stem from Netanyahu or Israeli policy itself."
+  },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxOZXUyYV9Sc0I3M09mM09lcUNqRFpRY0M0QjhfUU5oR1g2eDQxTnJlc3dqQVBuLWY5RXhZNlZPN1FIRkV2UlNhRFN2ekhkVkpGdzdrbFdtWW5mcGRSaWlsaEphSlNmX21XcmwxTktnNGZWUVBVZjM3SFJKaVliYTJ5WmlBLUgweFRzRWpoczhTbW50UXA3YmxTVGlXNGJOZUtYNXd1bXJPZl9rcHJkcGp2V3R6R2RsMXlORVRDNVRwcVItWGFpX2lXeTRIZmVPMnJ0QXA0QzQ5M1ZlbTZHMW44WFdXSmFqR3dOeVhVcnN3Ulo0WmZlYjdKcUVzcVgxUGxaV0NBbWRlbWR2ZGw0aEtnTHppTzF3ODd5bEZfNUFiSnh0VHFTTmQ0MjJhZDNKUTM0NDlHLTJVNHdXZmctc2pBMVZWSmY5ZHpRWGJpWmVURWdkWXo5cDJOdjBkcmtpSEhSdVpfYVBFU2xBcDVIM204Nk1GX01FeVNzb1I3T0ZOTlN3UjBvMWlQbHVhNEhWZWk1cmRIXzFlbHpsZ0hjTGJmdVZfRlE1ZGM0SlJKLUhrNHJ6aENta3NwMmUtbnBZeGZXRGVTWkUzVDV0N0p3cWVreE0wRW1xeXc3UEVFU0ljX0stSUdJVmF2dTdWOF9SNFdkMmpEYU1XUQ?oc=5",
    "title": "إعلام إسرائيلي: كالاس في \"إسرائيل\".. ما المطالب الأوروبية من حكومة آيزنكوت؟",
-   "title_en": "Israeli media: Kallas in \"Israel\".. What are the European demands on the Eisenkot government?",
+   "title_en": "Israeli media: Kallas in \"Israel\"... what are Europe's demands of the Eisenkot government?",
    "image": "",
    "published_at": "2026-12-16T10:17:54Z",
    "via": "google_news",
@@ -52,54 +80,27 @@
    "loaded_phrases": [
     {
      "text": "\"إسرائيل\"",
-     "text_en": "\"Israel\" (in quotes)",
-     "why_ar": "وضع اسم الدولة بين علامتي تنصيص يوحي بعدم الاعتراف بها",
-     "why_en": "Scare quotes around the state's name signal non-recognition"
-    },
-    {
-     "text": "المطالب الأوروبية",
-     "text_en": "European demands",
-     "why_ar": "يصوّر الزيارة كضغط على الحكومة الإسرائيلية",
-     "why_en": "Frames the visit as pressure on the Israeli government"
+     "text_en": "\"Israel\"",
+     "why_ar": "وضع الاسم بين علامتي تنصيص يشير إلى عدم الاعتراف بإسرائيل",
+     "why_en": "Scare quotes signal non-recognition of Israel"
     }
    ],
-   "framing_ar": "تصوّر الزيارة كحمل مطالب أوروبية إلى حكومة آيزنكوت، نقلاً عن الإعلام الإسرائيلي.",
-   "framing_en": "Frames the visit as Europe bringing demands to the Eisenkot government, citing Israeli media."
+   "framing_ar": "يقدم الزيارة نقلاً عن الإعلام الإسرائيلي مع التركيز على مطالب أوروبية من الحكومة الإسرائيلية.",
+   "framing_en": "Presents the visit via Israeli media, focusing on European demands of the Israeli government."
   },
   {
    "outlet_id": "al-monitor",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXJXelRPLU9hMHFpNVZjUmtNUWNfYm0wM2wyXzVISnEwUi00TnZkdlVUenR6NHBJMVZKczdnVTZLUG9iamt4UEFad2FjRV80UjVBZmk1ZUdCWnBFbVBXRk5IalNZdGphTWFMSml5aGxvWEwyQUZIZ0ZWQjNHZmM2VlRaNUFUWEp2OG1ZWV9YNFR4QzJoa0RBZFJfTW1rQk9wN1hMcWI0SjR6Q19FN0xCanY3ZTNKSFRQbnllc0RKZXcyN1drZG5SRA?oc=5",
    "title": "يقدم كالاس، رئيس الاتحاد الأوروبي، عرضاً لإسرائيل لإعادة ضبط العلاقات، بينما يعمل لابيد على تجميد التهديد بالعقوبات.",
-   "title_en": "EU chief Kallas offers Israel a reset of relations, while Lapid works to freeze the sanctions threat",
+   "title_en": "EU chief Kallas offers Israel a deal to reset relations, while Lapid works to freeze the threat of sanctions.",
    "image": "",
    "published_at": "2026-12-15T19:47:55Z",
    "via": "google_news",
    "emotion": 15,
    "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "تجميد التهديد بالعقوبات",
-     "text_en": "freeze the threat of sanctions",
-     "why_ar": "يبرز وجود تهديد أوروبي بعقوبات على إسرائيل",
-     "why_en": "Highlights a European sanctions threat hanging over Israel"
-    }
-   ],
-   "framing_ar": "تصوّر الزيارة كصفقة دبلوماسية: عرض أوروبي لتحسين العلاقات مقابل سعي إسرائيلي لتفادي العقوبات.",
-   "framing_en": "Frames the visit as diplomatic bargaining: an EU reset offer versus Israeli efforts to avert sanctions."
-  },
-  {
-   "outlet_id": "i24news-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMnpNclFjUzBLSHd5TE9tb1lDQ2lEc3NOQWhISDR3YW9ueHY3VFEzaWdRSGZZbF9mVDEwQWItQlZYaDJlOTZqeWd5WkJ4dnQxVWtxYzgxWFB0WEpXdVYxOHVCR0ZzMnE5RHBSM3Q2WWxtY0U3TzE5Ri1DclFoWVIzUGQ4eUlCOVlXQUE?oc=5",
-   "title": "أول زيارة أوروبية رفيعة منذ تولي آيزنكوت.. كايا كالاس تلتقي يائير لابيد",
-   "title_en": "First senior European visit since Eisenkot took office.. Kaja Kallas meets Yair Lapid",
-   "image": "",
-   "published_at": "2026-12-15T12:30:06Z",
-   "via": "google_news",
-   "emotion": 10,
-   "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تبرز الزيارة كمحطة دبلوماسية مهمة للحكومة الإسرائيلية الجديدة.",
-   "framing_en": "Presents the visit as a diplomatic milestone for the new Israeli government."
+   "framing_ar": "يصور الزيارة كصفقة دبلوماسية لإعادة ضبط العلاقات مقابل تجميد العقوبات.",
+   "framing_en": "Frames the visit as a diplomatic reset deal tied to freezing sanctions."
   },
   {
    "outlet_id": "makan-33",
@@ -112,8 +113,8 @@
    "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر إجرائي محايد عن وصول المسؤولة الأوروبية للقاء لابيد.",
-   "framing_en": "Neutral procedural report of the EU official's arrival to meet Lapid."
+   "framing_ar": "خبر بروتوكولي مقتضب عن وصول المسؤولة الأوروبية.",
+   "framing_en": "Brief protocol report on the EU official's arrival."
   },
   {
    "outlet_id": "makan-33",
@@ -126,48 +127,66 @@
    "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر محايد يقتصر على انعقاد اللقاء بين الطرفين.",
-   "framing_en": "Neutral report limited to the meeting taking place."
+   "framing_ar": "خبر بروتوكولي محايد عن انعقاد اللقاء.",
+   "framing_en": "Neutral protocol report that the meeting took place."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "كايا كالاس تزور إسرائيل.",
-   "text_en": "Kaja Kallas is visiting Israel.",
+   "text_ar": "كالاس، مسؤولة السياسة الخارجية في الاتحاد الأوروبي، تزور إسرائيل.",
+   "text_en": "Kallas, the EU's foreign policy chief, is visiting Israel.",
    "highlights_ar": [
-    "كايا كالاس",
-    "إسرائيل"
+    "كالاس",
+    "تزور إسرائيل"
    ],
    "highlights_en": [
-    "Kaja Kallas",
-    "Israel"
+    "Kallas",
+    "visiting Israel"
    ]
   },
   {
-   "text_ar": "الزيارة تتضمن لقاءً مع وزير الخارجية يائير لابيد.",
-   "text_en": "The visit includes a meeting with Foreign Minister Yair Lapid.",
+   "text_ar": "تلتقي كالاس وزير الخارجية لابيد.",
+   "text_en": "Kallas meets Foreign Minister Lapid.",
    "highlights_ar": [
-    "وزير الخارجية يائير لابيد"
+    "وزير الخارجية لابيد"
    ],
    "highlights_en": [
-    "Foreign Minister Yair Lapid"
+    "Foreign Minister Lapid"
    ]
   },
   {
-   "text_ar": "كالاس تمثل الاتحاد الأوروبي.",
-   "text_en": "Kallas represents the European Union.",
+   "text_ar": "تأتي الزيارة في عهد حكومة آيزنكوت الجديدة.",
+   "text_en": "The visit takes place under the new Eisenkot government.",
    "highlights_ar": [
-    "الاتحاد الأوروبي"
+    "حكومة آيزنكوت"
    ],
    "highlights_en": [
-    "European Union"
+    "Eisenkot government"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الاتحاد الأوروبي يحمل مطالب إلى حكومة آيزنكوت",
-   "claim_en": "The EU is bringing demands to the Eisenkot government",
+   "claim_ar": "كالاس تقدم عرضاً لإسرائيل لإعادة ضبط العلاقات، ولابيد يعمل على تجميد التهديد بالعقوبات.",
+   "claim_en": "Kallas brings Israel an offer to reset relations, while Lapid works to freeze the threat of sanctions.",
+   "asserted_by": [
+    "united-states"
+   ],
+   "disputed_by": [
+    "european",
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "al-monitor"
+   ],
+   "disputed_by_outlets": [
+    "al-mayadeen",
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "لأوروبا مطالب من حكومة آيزنكوت.",
+   "claim_en": "Europe has demands of the Eisenkot government.",
    "asserted_by": [
     "iran-allies"
    ],
@@ -182,63 +201,21 @@
    ]
   },
   {
-   "claim_ar": "كالاس تقدم لإسرائيل عرضاً لإعادة ضبط العلاقات بينما يسعى لابيد لتجميد التهديد بالعقوبات",
-   "claim_en": "Kallas offers Israel a reset of relations while Lapid works to freeze the sanctions threat",
+   "claim_ar": "الخلافات مع أوروبا قد تتجاوز شخص نتانياهو، إذ تؤيد الحكومة الجديدة الاستيطان وتستبعد حل الدولتين.",
+   "claim_en": "Disputes with Europe may go beyond Netanyahu personally, as the new government backs settlement and rules out a two-state solution.",
    "asserted_by": [
-    "united-states"
-   ],
-   "disputed_by": [
-    "iran-allies"
-   ],
-   "asserted_by_outlets": [
-    "al-monitor"
-   ],
-   "disputed_by_outlets": [
-    "al-mayadeen"
-   ]
-  },
-  {
-   "claim_ar": "هذه أول زيارة أوروبية رفيعة منذ تولي آيزنكوت",
-   "claim_en": "This is the first senior European visit since Eisenkot took office",
-   "asserted_by": [
-    "israel"
+    "european"
    ],
    "disputed_by": [],
    "asserted_by_outlets": [
-    "i24news-arabic"
+    "france-24-arabic"
    ],
    "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "اسم الدولة المضيفة",
-   "concept_en": "Name of the host state",
-   "terms": [
-    {
-     "term": "\"إسرائيل\" (بين علامتي تنصيص)",
-     "term_en": "\"Israel\" (in scare quotes)",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen"
-     ]
-    },
-    {
-     "term": "إسرائيل",
-     "term_en": "Israel",
-     "camps": [
-      "united-states"
-     ],
-     "outlets": [
-      "al-monitor"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "صفة كالاس",
+   "concept_ar": "منصب كالاس",
    "concept_en": "Kallas's title",
    "terms": [
     {
@@ -253,7 +230,7 @@
     },
     {
      "term": "رئيس الاتحاد الأوروبي",
-     "term_en": "EU chief",
+     "term_en": "EU head",
      "camps": [
       "united-states"
      ],
@@ -264,12 +241,12 @@
    ]
   },
   {
-   "concept_ar": "طبيعة الموقف الأوروبي",
-   "concept_en": "Nature of the European stance",
+   "concept_ar": "تسمية إسرائيل",
+   "concept_en": "Naming Israel",
    "terms": [
     {
-     "term": "المطالب الأوروبية",
-     "term_en": "European demands",
+     "term": "\"إسرائيل\"",
+     "term_en": "\"Israel\" (in scare quotes)",
      "camps": [
       "iran-allies"
      ],
@@ -278,13 +255,43 @@
      ]
     },
     {
-     "term": "عرضاً لإعادة ضبط العلاقات",
-     "term_en": "an offer to reset relations",
+     "term": "إسرائيل",
+     "term_en": "Israel",
      "camps": [
+      "european",
+      "israel",
       "united-states"
      ],
      "outlets": [
-      "al-monitor"
+      "al-monitor",
+      "france-24-arabic",
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "خروج نتانياهو من الحكم",
+   "concept_en": "Netanyahu leaving power",
+   "terms": [
+    {
+     "term": "إبعاد نتانياهو عن السلطة",
+     "term_en": "removal of Netanyahu from power",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "رحيل نتانياهو",
+     "term_en": "Netanyahu's departure",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
      ]
     }
    ]
@@ -292,9 +299,18 @@
  ],
  "blame_map": [
   {
+   "camp": "european",
+   "villain_ar": "السياسة الإسرائيلية الداعمة للاستيطان والرافضة لحل الدولتين",
+   "villain_en": "Israeli policy backing settlement and rejecting two states",
+   "victim_ar": "العلاقات الإسرائيلية الأوروبية",
+   "victim_en": "Israeli-European relations",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
    "camp": "iran-allies",
-   "villain_ar": "لا أحد صراحة؛ حكومة آيزنكوت تُصوَّر كطرف مطالَب",
-   "villain_en": "none explicit; Eisenkot government cast as the party facing demands",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
    "victim_ar": "لا أحد",
    "victim_en": "none",
    "hero_ar": "لا أحد",
@@ -321,23 +337,50 @@
  ],
  "conflict_flags": [
   {
-   "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (The Israeli government hosts the visit and its foreign minister Lapid is a party to the meeting).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة الإسرائيلية تستضيف الزيارة ووزير خارجيتها لابيد طرف في اللقاء)."
-  },
-  {
    "outlet_id": "makan-33",
-   "reason_en": "Backed by the Israeli state, a party to this story (The Israeli government hosts the visit and its foreign minister Lapid is a party to the meeting).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة الإسرائيلية تستضيف الزيارة ووزير خارجيتها لابيد طرف في اللقاء)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's government and FM Lapid host the visit).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة الإسرائيلية ووزير خارجيتها لابيد يستضيفان الزيارة)."
   }
  ],
  "quiz": {
-  "article_index": 0,
+  "article_index": 1,
   "outlet_id": "al-mayadeen",
   "camp": "iran-allies",
   "headline": "إعلام إسرائيلي: كالاس في \"إسرائيل\".. ما المطالب الأوروبية من حكومة آيزنكوت؟",
-  "headline_en": "Israeli media: Kallas in \"Israel\".. What are the European demands on the Eisenkot government?",
-  "why_en": "The headline puts Israel in quotation marks and frames the visit around European demands on the Eisenkot government, both distinctive wording choices.",
-  "why_ar": "يضع العنوان كلمة \"إسرائيل\" بين علامتي تنصيص ويؤطّر الزيارة حول المطالب الأوروبية من حكومة آيزنكوت، وهما اختياران لافتان في الصياغة."
+  "headline_en": "Israeli media: Kallas in \"Israel\"... what are Europe's demands of the Eisenkot government?",
+  "why_en": "The headline puts Israel in quotation marks and attributes the news to \"Israeli media,\" a distancing style typical of outlets aligned with the Iran-led axis.",
+  "why_ar": "يضع العنوان كلمة إسرائيل بين علامتي تنصيص وينسب الخبر إلى \"إعلام إسرائيلي\"، وهو أسلوب في إبداء المسافة يشيع لدى وسائل الإعلام المتحالفة مع المحور الذي تقوده إيران."
+ },
+ "visuals": {
+  "summary_en": "Only France 24 Arabic (european camp) supplied a photo: a warm handshake between Kallas and Lapid at an Israeli Foreign Ministry podium, putting diplomatic rapprochement at the centre.",
+  "summary_ar": "قدّمت فرانس 24 عربي (المعسكر الأوروبي) وحدها صورة: مصافحة ودّية بين كالاس ولابيد على منصة وزارة الخارجية الإسرائيلية، ما يضع التقارب الدبلوماسي في الواجهة.",
+  "by_camp": [
+   {
+    "camp": "european",
+    "line_en": "France 24 Arabic showed Kallas and Lapid smiling and shaking hands at a joint press event, foregrounding cordial diplomacy.",
+    "line_ar": "عرضت فرانس 24 عربي كالاس ولابيد يبتسمان ويتصافحان في مؤتمر صحفي مشترك، مبرزةً الدبلوماسية الودّية."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/b7cc93f8-f86c-11f1-a861-81092073cb3d/w:1024/p:16x9/2026-12-15T094440Z-1193244320-RC298PAOZNWQ-RTRMADP-3-ISRAEL-POLITICS-EU.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261216-%D9%87%D9%84-%D9%8A%D9%83%D9%81%D9%8A-%D8%B1%D8%AD%D9%8A%D9%84-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%AA%D8%B1%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Kaja Kallas and Yair Lapid smile and shake hands between podiums marked 'State of Israel Ministry of Foreign Affairs', with an EU flag at the side.",
+    "description_ar": "كايا كالاس ويائير لابيد يبتسمان ويتصافحان بين منصتين تحملان شعار وزارة الخارجية الإسرائيلية، مع علم الاتحاد الأوروبي على الجانب.",
+    "emphasis_en": "Puts a friendly official encounter and the warming of EU-Israel ties in front of the reader.",
+    "emphasis_ar": "يضع أمام القارئ لقاءً رسمياً ودّياً وتحسّن العلاقات الأوروبية الإسرائيلية.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
  }
 }
