@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:14:46Z",
+ "generated_at": "2026-12-18T05:34:58Z",
  "window_hours": 48,
  "stories": [
   {
@@ -52,21 +52,21 @@
    }
   },
   {
-   "id": "2b2c8efc8e94",
-   "headline_ar": "الكونغرس يتجاوز فيتو ترامب على قانون نشر ملفات إبستين",
-   "headline_en": "Congress overrides Trump's veto on Epstein files bill",
-   "summary_ar": "استخدم ترامب الفيتو قبل دقائق من انتهاء المهلة ضد مشروع قانون ثانٍ يُلزم بنشر مزيد من ملفات إبستين ويتيح الطعن في حجب الوثائق. صوّت مجلس النواب بـ415 مقابل 5 ومجلس الشيوخ بـ98 مقابل 1 لتجاوز الفيتو فأصبح المشروع قانوناً، فيما قال ترامب إنه غير مفاجأ وليس لديه ما يخفيه ووصف القانون بأنه غير دستوري. تناولت بعض المنافذ مرحلة الفيتو فقط.",
-   "summary_en": "Minutes before the deadline, Trump vetoed a second bill requiring release of more Epstein files and allowing challenges to withheld documents. The House voted 415-5 and the Senate 98-1 to override, making it law; Trump said he was not surprised, had nothing to hide, and called the law unconstitutional. Some outlets covered only the veto stage.",
-   "first_seen": "2026-12-17T04:47:54Z",
-   "last_updated": "2026-12-17T21:36:19Z",
+   "id": "e37244ceb8f8",
+   "headline_ar": "الكونغرس الأميركي يتجاوز فيتو ترامب بشأن ملفات إبستين",
+   "headline_en": "US Congress overrides Trump veto on Epstein files bill",
+   "summary_ar": "استخدم الرئيس ترامب حق النقض قبل دقائق من انتهاء المهلة ضد مشروع قانون يلزم السلطات بنشر مزيد من ملفات إبستين، معتبراً إياه مخالفاً للدستور. وصوّت مجلس النواب بأغلبية 415 مقابل 5 ومجلس الشيوخ بأغلبية 98 مقابل 1 لتجاوز الفيتو، فأصبح المشروع قانوناً. وقال ترامب إنه ليس لديه ما يخفيه.",
+   "summary_en": "President Trump vetoed, minutes before the deadline, a bill requiring release of more Epstein files, calling it unconstitutional. The House voted 415-5 and the Senate 98-1 to override, making the bill law. Trump said he has nothing to hide.",
+   "first_seen": "2026-12-17T09:12:47Z",
+   "last_updated": "2026-12-18T05:20:59Z",
    "article_count": 14,
    "outlet_count": 11,
    "coverage": {
-    "european": 4,
-    "saudi-arabia": 1,
     "united-states": 2,
+    "saudi-arabia": 2,
+    "european": 4,
     "iran-allies": 3,
-    "uae": 2,
+    "uae": 1,
     "israel": 2
    },
    "missing_camps": [
@@ -81,23 +81,23 @@
     "note_en": "Widely covered, but not by Qatari-backed outlets.",
     "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
    },
-   "emotion_avg": 28,
+   "emotion_avg": 27,
    "emotion_by_camp": {
+    "united-states": 35,
+    "saudi-arabia": 15,
     "european": 22,
-    "saudi-arabia": 20,
-    "united-states": 25,
     "iran-allies": 32,
-    "uae": 30,
-    "israel": 40
+    "uae": 10,
+    "israel": 42
    },
    "tags": [
-    "United States",
-    "Epstein files",
+    "US Politics",
+    "Epstein Files",
     "Congress",
     "Trump"
    ],
    "tags_ar": [
-    "الولايات المتحدة",
+    "السياسة الأميركية",
     "ملفات إبستين",
     "الكونغرس",
     "ترامب"
@@ -109,20 +109,77 @@
    }
   },
   {
+   "id": "07ce6b35a083",
+   "headline_ar": "مجلس السلام يوقع مع مصر اتفاقاً لتدريب شرطة مدنية جديدة في غزة",
+   "headline_en": "Board of Peace signs deal with Egypt to train a new Gaza civil police force",
+   "summary_ar": "وقّع مجلس السلام التابع لترامب واللجنة الوطنية لإدارة غزة مذكرة تفاهم مع مصر في القاهرة يوم الخميس لتدريب عناصر شرطة فلسطينية جديدة في القطاع. وتختلف التغطيات في أعداد المتدربين والمتقدمين وموعد البدء، وفي الإشارة إلى دور الحكومة الإسرائيلية السابقة وحماس.",
+   "summary_en": "Trump's Board of Peace and the National Committee for the Administration of Gaza signed a memorandum with Egypt in Cairo on Thursday to train a new Palestinian police force for Gaza. Coverage differs on trainee and applicant numbers, start dates, and on the roles of Israel's previous government and Hamas.",
+   "first_seen": "2026-12-17T14:37:29Z",
+   "last_updated": "2026-12-18T04:55:01Z",
+   "article_count": 9,
+   "outlet_count": 8,
+   "coverage": {
+    "european": 2,
+    "united-states": 1,
+    "uae": 3,
+    "saudi-arabia": 2,
+    "israel": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "iran-allies",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar",
+     "iran-allies"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets and outlets aligned with Iran and its allies.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
+   },
+   "emotion_avg": 20,
+   "emotion_by_camp": {
+    "european": 12,
+    "united-states": 20,
+    "uae": 27,
+    "saudi-arabia": 14,
+    "israel": 25
+   },
+   "tags": [
+    "Gaza",
+    "Egypt",
+    "Board of Peace",
+    "Security"
+   ],
+   "tags_ar": [
+    "غزة",
+    "مصر",
+    "مجلس السلام",
+    "الأمن"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912060/1200/630/1-1912060.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912061-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9"
+   }
+  },
+  {
    "id": "a27d5b202adb",
-   "headline_ar": "مقتل جنود من قوة أندوف بقصف مدفعي إسرائيلي على موقع أممي في جنوب سوريا",
-   "headline_en": "UNDOF peacekeepers killed by Israeli artillery fire on UN site in southern Syria",
-   "summary_ar": "أصابت قذيفة مدفعية إسرائيلية موقعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) قرب جبل الشيخ جنوبي سوريا، فقُتل عدد من جنود حفظ السلام النيباليين وأصيب آخرون. وقال الجيش الإسرائيلي إن القصف وقع خطأً وفتح تحقيقاً، فيما رفضت دمشق هذه الرواية وطالبت بتحقيق دولي، وتوالت ردود الفعل الإقليمية والدولية.",
-   "summary_en": "An Israeli artillery shell hit a UN Disengagement Observer Force (UNDOF) site near Mount Hermon in southern Syria, killing several Nepalese peacekeepers and wounding others. The Israeli army said the shelling was a mistake and opened an investigation, while Damascus rejected that account and demanded an international inquiry, amid regional and international reactions.",
+   "headline_ar": "قذيفة إسرائيلية تقتل جنوداً من «أندوف» جنوبي سوريا: خطأ عرضي أم اعتداء؟",
+   "headline_en": "Israeli shell kills UNDOF peacekeepers in southern Syria: accident or aggression?",
+   "summary_ar": "سقطت قذيفة مدفعية إسرائيلية على موقع تابع لقوة الأمم المتحدة لمراقبة فض الاشتباك قرب جبل الشيخ جنوبي سوريا، فقتلت جنوداً نيباليين وأصابت آخرين. أقرّ الجيش الإسرائيلي بإطلاق القذيفة ووصف الحادث بالخطأ وفتح تحقيقاً، بينما أدانته دمشق ورفضت الرواية الإسرائيلية وطالبت بتحقيق دولي.",
+   "summary_en": "An Israeli artillery shell hit a UN Disengagement Observer Force post near Mount Hermon in southern Syria, killing Nepalese peacekeepers and wounding others. The Israeli army acknowledged firing it, called it an error and opened an investigation; Damascus condemned the strike, rejected Israel's account and demanded an international probe.",
    "first_seen": "2026-12-16T15:54:35Z",
-   "last_updated": "2026-12-17T21:55:18Z",
+   "last_updated": "2026-12-17T22:59:24Z",
    "article_count": 13,
    "outlet_count": 8,
    "coverage": {
+    "iran-allies": 3,
     "saudi-arabia": 1,
     "united-states": 3,
     "uae": 2,
-    "iran-allies": 3,
     "israel": 4
    },
    "missing_camps": [
@@ -139,12 +196,12 @@
     "note_en": "Widely covered, but not by Qatari-backed outlets and European public broadcasters.",
     "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر وهيئات البث العامة الأوروبية."
    },
-   "emotion_avg": 25,
+   "emotion_avg": 24,
    "emotion_by_camp": {
-    "saudi-arabia": 25,
-    "united-states": 13,
-    "uae": 38,
     "iran-allies": 43,
+    "saudi-arabia": 25,
+    "united-states": 15,
+    "uae": 32,
     "israel": 12
    },
    "tags": [
@@ -156,61 +213,13 @@
    "tags_ar": [
     "سوريا",
     "إسرائيل",
-    "قوات حفظ السلام",
+    "حفظ السلام الأممي",
     "الجولان"
    ],
    "image": {
     "url": "https://www.skynewsarabia.com/images/v1/2026/11/09/1903647/1200/630/1-1903647.jpg",
     "outlet_id": "sky-news-arabia",
     "article_url": "https://www.skynewsarabia.com/middle-east/1911945-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9"
-   }
-  },
-  {
-   "id": "b914a877df62",
-   "headline_ar": "انسحاب عناصر كتائب حزب الله من جرف الصخر والقائم وعكاشات بعد قرار الزيدي حل ثلاثة ألوية",
-   "headline_en": "Kataib Hezbollah fighters withdraw from Jurf al-Sakhar, Al-Qaim and Akashat after Zaidi dissolves three brigades",
-   "summary_ar": "أمر رئيس الوزراء العراقي علي الزيدي بإلغاء الألوية 45 و46 و47 المرتبطة بكتائب حزب الله ضمن الحشد الشعبي ونقل عناصرها إلى معسكرات أخرى خلال مهلة تنتهي الجمعة. وأفادت التغطية بانسحاب عناصر من جرف الصخر (جرف النصر) والقائم وعكاشات وتسلم القوات الأمنية المسؤولية دون صدام مسلح. وتختلف المنافذ في حجم الانسحاب ودلالة القرار.",
-   "summary_en": "Iraqi PM Ali al-Zaidi ordered the dissolution of PMF Brigades 45, 46 and 47, linked to Kataib Hezbollah, and the transfer of their members to other camps before a Friday deadline. Coverage reports fighters leaving Jurf al-Sakhar (Jurf al-Nasr), Al-Qaim and Akashat and security forces taking over without armed clashes. Outlets differ on the scale of the withdrawal and the meaning of the decision.",
-   "first_seen": "2026-12-16T19:38:32Z",
-   "last_updated": "2026-12-17T20:31:16Z",
-   "article_count": 14,
-   "outlet_count": 8,
-   "coverage": {
-    "united-states": 3,
-    "european": 4,
-    "uae": 3,
-    "iran-allies": 4
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 23,
-   "emotion_by_camp": {
-    "united-states": 20,
-    "european": 11,
-    "uae": 30,
-    "iran-allies": 32
-   },
-   "tags": [
-    "Iraq",
-    "Kataib Hezbollah",
-    "Popular Mobilization Forces",
-    "Weapons control"
-   ],
-   "tags_ar": [
-    "العراق",
-    "كتائب حزب الله",
-    "الحشد الشعبي",
-    "حصر السلاح"
-   ],
-   "image": {
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/67ed/live/9b57bfc0-fa21-11f1-b462-6bbda1ac84cb.jpg",
-    "outlet_id": "bbc-news-arabic",
-    "article_url": "https://www.bbc.com/arabic/watch/cry499d43p7ko?at_medium=RSS&at_campaign=rss"
    }
   },
   {
@@ -261,55 +270,151 @@
    }
   },
   {
-   "id": "7ae123c38ca1",
-   "headline_ar": "مجلس الشيوخ الأميركي يستجوب وزير التجارة لوتنيك بشأن تسرّب رقائق إنفيديا إلى الصين",
-   "headline_en": "US Senate questions Commerce Secretary Lutnick over Nvidia chips reaching China",
-   "summary_ar": "مثل وزير التجارة الأميركي هوارد لوتنيك أمام اللجنة المصرفية في مجلس الشيوخ وسط اتهامات بالتراخي في تطبيق قيود التصدير، ما سمح بوصول رقائق إنفيديا المتقدمة إلى الصين عبر شركة ميغاسبيد. دافع لوتنيك عن وزارته وتوقع توجيه اتهام إلى سيدة الأعمال أليس هوانغ قريباً، فيما أفادت تقارير بأن إنفيديا علّقت شحنات رقائق إلى الصين.",
-   "summary_en": "Commerce Secretary Howard Lutnick appeared before the Senate Banking Committee amid accusations that lax export-control enforcement let advanced Nvidia chips reach China via Megaspeed. Lutnick defended his department and said he expects businesswoman Alice Huang to be charged soon, while reports said Nvidia suspended some chip shipments to China.",
-   "first_seen": "2026-12-17T10:35:45Z",
-   "last_updated": "2026-12-17T19:49:22Z",
-   "article_count": 8,
+   "id": "a4217212f212",
+   "headline_ar": "انسحاب ألوية كتائب حزب الله من جرف الصخر وتسلّم القوات العراقية الملف الأمني",
+   "headline_en": "Kataib Hezbollah brigades withdraw from Jurf al-Sakhar as Iraqi forces take over security",
+   "summary_ar": "أمر رئيس الوزراء العراقي علي الزيدي بإلغاء الألوية 45 و46 و47 المرتبطة بكتائب حزب الله ونقل منتسبيها إلى تشكيلات أخرى في الحشد الشعبي خلال مهلة تنتهي الجمعة. وبدأ المقاتلون مغادرة جرف الصخر وعكاشات والقائم، وأعلنت السلطات تسلّم الشرطة الاتحادية الملف الأمني، مع زيارة مرتقبة للزيدي إلى الناحية.",
+   "summary_en": "Iraqi PM Ali al-Zaidi ordered the abolition of Brigades 45, 46 and 47, linked to Kataib Hezbollah, and the transfer of their members to other PMF units before a Friday deadline. Fighters began leaving Jurf al-Sakhar, Akashat and al-Qaim, and authorities said federal police took over security, with a visit by al-Zaidi expected.",
+   "first_seen": "2026-12-17T09:32:48Z",
+   "last_updated": "2026-12-18T04:46:02Z",
+   "article_count": 12,
    "outlet_count": 7,
    "coverage": {
-    "united-states": 1,
-    "saudi-arabia": 3,
-    "qatar": 2,
-    "uae": 1,
-    "israel": 1
+    "saudi-arabia": 1,
+    "united-states": 3,
+    "european": 2,
+    "uae": 2,
+    "iran-allies": 4
    },
    "missing_camps": [
-    "iran-allies",
-    "european",
+    "qatar",
+    "israel",
     "independent"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
-     "iran-allies",
-     "european"
+     "qatar",
+     "israel"
     ],
-    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and European public broadcasters.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها وهيئات البث العامة الأوروبية."
+    "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
    },
-   "emotion_avg": 30,
+   "emotion_avg": 22,
    "emotion_by_camp": {
-    "united-states": 30,
-    "saudi-arabia": 25,
-    "qatar": 32,
-    "uae": 30,
-    "israel": 40
+    "saudi-arabia": 20,
+    "united-states": 23,
+    "european": 8,
+    "uae": 20,
+    "iran-allies": 31
+   },
+   "tags": [
+    "Iraq",
+    "Kataib Hezbollah",
+    "Popular Mobilization Forces",
+    "Disarmament"
+   ],
+   "tags_ar": [
+    "العراق",
+    "كتائب حزب الله",
+    "الحشد الشعبي",
+    "حصر السلاح"
+   ],
+   "image": {
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-12-17T081828Z_972064297_RC2K9PAO3V41_RTRMADP_3_IRAQ-SECURITY-JURF-AL-SAKHAR-1.jpg?fit=1200%2C800&ssl=1",
+    "outlet_id": "alhurra",
+    "article_url": "https://alhurra.com/62558"
+   }
+  },
+  {
+   "id": "6466dcd796ea",
+   "headline_ar": "معارك جبل صبر في تعز: روايات متضاربة حول السيطرة والحصار",
+   "headline_en": "Jabal Sabir battles in Taiz: conflicting accounts of control and siege",
+   "summary_ar": "تشهد جبهات الشقب وكحلان والأقروض في جبل صبر جنوب تعز معارك عنيفة بين الحوثيين والقوات الحكومية، وسط إغلاق طرق ومعاناة إنسانية للسكان. وتختلف الروايات حول من يسيطر على الجبهات ومن يتحمل مسؤولية إغلاق الطرق.",
+   "summary_en": "Heavy fighting is under way on the al-Shaqab, Kahlan and al-Aqrud fronts of Jabal Sabir, south of Taiz, between the Houthis and government forces, amid road closures and humanitarian hardship. Accounts differ on who controls these fronts and who is responsible for closing the roads.",
+   "first_seen": "2026-12-16T07:35:18Z",
+   "last_updated": "2026-12-18T04:36:16Z",
+   "article_count": 7,
+   "outlet_count": 6,
+   "coverage": {
+    "saudi-arabia": 2,
+    "uae": 1,
+    "qatar": 2,
+    "iran-allies": 2
+   },
+   "missing_camps": [
+    "israel",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 47,
+   "emotion_by_camp": {
+    "saudi-arabia": 32,
+    "uae": 75,
+    "qatar": 45,
+    "iran-allies": 50
+   },
+   "tags": [
+    "Yemen",
+    "Taiz",
+    "Houthis",
+    "Humanitarian"
+   ],
+   "tags_ar": [
+    "اليمن",
+    "تعز",
+    "الحوثيون",
+    "الوضع الإنساني"
+   ],
+   "image": {
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/11/20-1795763273.jpg?resize=1920%2C1280&quality=80",
+    "outlet_id": "al-jazeera-arabic",
+    "article_url": "https://www.aljazeera.net/politics/2026/12/18/%d8%b7%d8%b1%d9%82-%d9%85%d8%ba%d9%84%d9%82%d8%a9-%d9%88%d9%84%d8%a7-%d8%a5%d8%b3%d8%b9%d8%a7%d9%81%d8%a7%d8%aa-%d9%85%d8%af%d9%86%d9%8a%d9%88%d9%86-%d9%8a%d9%85%d9%88%d8%aa%d9%88%d9%86?traffic_source=rss"
+   }
+  },
+  {
+   "id": "453d14536e77",
+   "headline_ar": "وزير التجارة الأميركي لوتنيك يواجه استجواباً في مجلس الشيوخ بشأن وصول رقائق إنفيديا إلى الصين",
+   "headline_en": "US Commerce Secretary Lutnick faces Senate questioning over Nvidia chips reaching China",
+   "summary_ar": "مثل وزير التجارة الأميركي هوارد لوتنيك أمام اللجنة المصرفية في مجلس الشيوخ بشأن اتهامات بأن رقائق إنفيديا المتقدمة وصلت إلى الصين بسبب ضعف إنفاذ قيود التصدير. دافع لوتنيك عن وزارته وتوقع توجيه اتهامات قريباً إلى سيدة الأعمال الصينية أليس هوانغ المرتبطة بشركة ميغاسبيد، فيما انتقده أعضاء من الحزبين.",
+   "summary_en": "US Commerce Secretary Howard Lutnick appeared before the Senate Banking Committee over accusations that advanced Nvidia chips reached China due to weak export-control enforcement. Lutnick defended his department and said he expects charges soon against Chinese businesswoman Alice Huang, linked to Megaspeed, while senators from both parties criticised him.",
+   "first_seen": "2026-12-17T12:57:17Z",
+   "last_updated": "2026-12-17T20:19:24Z",
+   "article_count": 8,
+   "outlet_count": 6,
+   "coverage": {
+    "uae": 2,
+    "united-states": 2,
+    "saudi-arabia": 3,
+    "israel": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "iran-allies",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 29,
+   "emotion_by_camp": {
+    "uae": 32,
+    "united-states": 40,
+    "saudi-arabia": 18,
+    "israel": 35
    },
    "tags": [
     "United States",
     "China",
     "Nvidia",
-    "Export Controls"
+    "Tech"
    ],
    "tags_ar": [
     "الولايات المتحدة",
     "الصين",
     "إنفيديا",
-    "قيود التصدير"
+    "التكنولوجيا"
    ],
    "image": {
     "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916514.jpeg.webp?VersionId=QI2P3PaLDpX1f1Nn264h6vHdShArV6_o",
@@ -318,334 +423,82 @@
    }
   },
   {
-   "id": "a88eaf633454",
-   "headline_ar": "حريق في ناقلة نفط إثر اصطدامها بلغم شرقي مضيق هرمز وسط تصاعد الهجمات على الناقلات",
-   "headline_en": "Oil tanker catches fire after hitting mine east of Strait of Hormuz amid rising attacks on tankers",
-   "summary_ar": "أعلنت القوات الإيرانية اشتعال النيران في ناقلة نفط بعد اصطدامها بلغم بحري شرقي مضيق هرمز، وسط تقارير عن هجمات متعددة على ناقلات في الخليج. وارتفعت أسعار النفط مع تجدد المخاوف بشأن أمن الملاحة، في ظل الحصار البحري الأمريكي على الموانئ الإيرانية.",
-   "summary_en": "Iranian forces announced that an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz, amid reports of several attacks on tankers in the Gulf. Oil prices rose on renewed fears over shipping security, against the backdrop of a US naval blockade of Iranian ports.",
-   "first_seen": "2026-12-16T08:16:36Z",
-   "last_updated": "2026-12-17T20:43:29Z",
-   "article_count": 8,
-   "outlet_count": 6,
-   "coverage": {
-    "iran-allies": 4,
-    "qatar": 1,
-    "uae": 1,
-    "united-states": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 24,
-   "emotion_by_camp": {
-    "iran-allies": 32,
-    "qatar": 10,
-    "uae": 10,
-    "united-states": 20
-   },
-   "tags": [
-    "Iran",
-    "Strait of Hormuz",
-    "Oil",
-    "Shipping"
-   ],
-   "tags_ar": [
-    "إيران",
-    "مضيق هرمز",
-    "النفط",
-    "الملاحة"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2019/06/13/1259045/1200/630/1-1259045.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1911947-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D8%A5%D8%AB%D8%B1-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85%D9%87%D8%A7-%D8%A8%D9%84%D8%BA%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A-%D8%B4%D8%B1%D9%82%D9%8A-%D9%87%D8%B1%D9%85%D8%B2"
-   }
-  },
-  {
-   "id": "ed05ddb4964f",
-   "headline_ar": "وزير الخارجية الإسرائيلي لبيد يزور الإمارات ويلتقي عبدالله بن زايد",
-   "headline_en": "Israeli FM Lapid visits UAE, meets Abdullah bin Zayed",
-   "summary_ar": "استقبل وزير الخارجية الإماراتي عبدالله بن زايد نظيره الإسرائيلي يائير لبيد في أبوظبي، وبحثا العلاقات الثنائية وسبل تعزيزها. ركزت التغطية الإماراتية على غزة وخطة ترامب، بينما أبرزت الجزيرة الاتفاق على إحياء منتدى النقب ومنتدى I2U2.",
-   "summary_en": "UAE Foreign Minister Abdullah bin Zayed received Israeli Foreign Minister Yair Lapid in Abu Dhabi, where they discussed strengthening bilateral ties. UAE coverage stressed Gaza and the Trump plan, while Al Jazeera highlighted an agreement to revive the Negev Forum and I2U2.",
-   "first_seen": "2026-12-17T16:30:01Z",
-   "last_updated": "2026-12-17T20:11:39Z",
+   "id": "407bf85de008",
+   "headline_ar": "ليبرمان يرحب بإقرار أكثر من 3 آلاف وحدة استيطانية في الضفة الغربية",
+   "headline_en": "Lieberman welcomes approval of over 3,000 settlement units in the West Bank",
+   "summary_ar": "أقر مجلس التخطيط الأعلى الإسرائيلي الأربعاء الدفع بخطط لبناء أكثر من 3 آلاف وحدة في مستوطنات الضفة الغربية، في أول خطوة من نوعها في عهد حكومة غادي آيزنكوت. ورحب وزير الدفاع أفيغدور ليبرمان بالقرار، مؤكداً الالتزام بتعزيز الاستيطان. وتزامن ذلك وفق بعض التغطيات مع محاولة مستوطنين إحراق مسجد قرب طولكرم.",
+   "summary_en": "Israel's Higher Planning Council on Wednesday advanced plans for more than 3,000 housing units in West Bank settlements, the first such step under Gadi Eisenkot's government. Defence Minister Avigdor Lieberman welcomed the move, saying he is committed to strengthening settlement. Some coverage linked it to a settler attempt to burn a mosque near Tulkarm.",
+   "first_seen": "2026-12-17T10:39:36Z",
+   "last_updated": "2026-12-18T04:42:44Z",
    "article_count": 5,
    "outlet_count": 5,
    "coverage": {
+    "saudi-arabia": 1,
+    "european": 2,
     "united-states": 1,
-    "uae": 1,
-    "israel": 2,
-    "qatar": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "iran-allies",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 10,
-   "emotion_by_camp": {
-    "united-states": 5,
-    "uae": 15,
-    "israel": 6,
-    "qatar": 15
-   },
-   "tags": [
-    "UAE",
-    "Israel",
-    "Diplomacy",
-    "Abraham Accords"
-   ],
-   "tags_ar": [
-    "الإمارات",
-    "إسرائيل",
-    "دبلوماسية",
-    "اتفاقيات أبراهام"
-   ],
-   "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/65465-1797529010.png?resize=1920%2C1280&quality=80",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/news/2026/12/17/%d9%8a%d8%a7%d8%a6%d9%8a%d8%b1-%d9%84%d8%a8%d9%8a%d8%af-%d9%81%d9%8a-%d8%a3%d8%a8%d9%88-%d8%b8%d8%a8%d9%8a-%d9%85%d8%b3%d8%a7%d8%b9-%d9%84%d8%a5%d8%ad%d9%8a%d8%a7%d8%a1?traffic_source=rss"
-   }
-  },
-  {
-   "id": "41339d08cdec",
-   "headline_ar": "إسرائيل توقّع صفقة صواريخ بنحو 5 مليارات دولار لتسليح الجيش الألماني",
-   "headline_en": "Israel signs a roughly $5 billion missile deal to arm the German army",
-   "summary_ar": "وقّعت إسرائيل وألمانيا صفقة بقيمة نحو 5 مليارات دولار لتزويد الجيش الألماني بصواريخ أرض-أرض دقيقة يصل مداها إلى 150 كيلومترا، إضافة إلى صواريخ تدريب. وتصف التغطية الصفقة بأنها من أكبر صفقات التصدير العسكري الإسرائيلية، وتشمل لاحقا إنشاء خط إنتاج في ألمانيا بحسب بعض المنافذ.",
-   "summary_en": "Israel and Germany signed a deal worth about $5 billion to supply the German army with precision surface-to-surface missiles with a range of up to 150 km, plus training missiles. Coverage describes it as one of Israel's largest arms export deals, and some outlets say it later includes a production line in Germany.",
-   "first_seen": "2026-12-17T14:20:39Z",
-   "last_updated": "2026-12-17T17:05:00Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "european": 1,
-    "uae": 1,
-    "united-states": 1,
-    "qatar": 1,
-    "israel": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "iran-allies",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "saudi-arabia",
-     "iran-allies"
-    ],
-    "note_en": "Widely covered, but not by Saudi-backed outlets and outlets aligned with Iran and its allies.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
-   },
-   "emotion_avg": 16,
-   "emotion_by_camp": {
-    "european": 15,
-    "uae": 25,
-    "united-states": 5,
-    "qatar": 15,
-    "israel": 20
-   },
-   "tags": [
-    "Israel",
-    "Germany",
-    "Arms Trade",
-    "Defense"
-   ],
-   "tags_ar": [
-    "إسرائيل",
-    "ألمانيا",
-    "تجارة السلاح",
-    "الدفاع"
-   ],
-   "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b24257327-1797530995.jpg?resize=1200%2C675",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/news/2026/12/17/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%af%d9%81%d8%a7%d8%b9%d9%8a%d8%a9-%d8%a8%d9%80-5-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%af%d9%88%d9%84%d8%a7%d8%b1?traffic_source=rss"
-   }
-  },
-  {
-   "id": "915df713d365",
-   "headline_ar": "آيزنكوت يلتقي ترامب الثلاثاء المقبل في أول لقاء منذ توليه رئاسة الحكومة الإسرائيلية",
-   "headline_en": "Eisenkot to meet Trump next Tuesday in first meeting since becoming Israeli PM",
-   "summary_ar": "أعلن مكتب رئيس الوزراء الإسرائيلي غادي آيزنكوت أنه سيلتقي الرئيس الأميركي دونالد ترامب في الولايات المتحدة الثلاثاء المقبل، في أول لقاء بينهما منذ خلافته نتنياهو. ووُصفت الزيارة بأنها زيارة عمل قصيرة يعود بعدها مباشرة إلى إسرائيل. وتختلف التغطيات في مكان اللقاء وفي مدى التعمق في ملفاته.",
-   "summary_en": "Israeli PM Gadi Eisenkot's office announced he will meet US President Donald Trump in the United States next Tuesday, their first meeting since he succeeded Netanyahu. The trip was described as a short working visit after which he returns straight to Israel. Coverage differs on the venue and on how deeply it explores the agenda.",
-   "first_seen": "2026-12-17T09:53:52Z",
-   "last_updated": "2026-12-17T13:04:11Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "israel": 2,
-    "uae": 2,
-    "iran-allies": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 10,
-   "emotion_by_camp": {
-    "israel": 8,
-    "uae": 15,
-    "iran-allies": 5
-   },
-   "tags": [
-    "Israel",
-    "United States",
-    "Diplomacy",
-    "Gaza"
-   ],
-   "tags_ar": [
-    "إسرائيل",
-    "الولايات المتحدة",
-    "دبلوماسية",
-    "غزة"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/11/1910650/1200/630/1-1910650.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1911946-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%88%D9%84%D9%8A%D9%87-%D9%85%D9%86%D8%B5%D8%A8%D9%87"
-   }
-  },
-  {
-   "id": "07ce6b35a083",
-   "headline_ar": "مجلس السلام ولجنة إدارة غزة يوقعان اتفاقاً مع مصر لتدريب قوة شرطة فلسطينية جديدة",
-   "headline_en": "Board of Peace and Gaza committee sign deal with Egypt to train new Palestinian police force",
-   "summary_ar": "وقّع مجلس السلام واللجنة الوطنية لإدارة غزة اتفاقاً مع مصر في القاهرة لتدريب عناصر قوة شرطة فلسطينية جديدة في القطاع على أيدي خبراء أمنيين مصريين، ضمن خطة الرئيس الأميركي ترامب. وتقول التغطية إن القوة ستعمل تحت إشراف اللجنة وبدعم من قوة الاستقرار الدولية، دون تحديد موعد لنشرها.",
-   "summary_en": "The Board of Peace and Gaza's National Committee signed an agreement in Cairo with Egypt to train a new Palestinian police force for the Strip, delivered by Egyptian security experts, under US President Trump's plan. Coverage says the force will work under the committee with support from the International Stabilization Force; no deployment date was set.",
-   "first_seen": "2026-12-17T14:37:29Z",
-   "last_updated": "2026-12-17T21:26:59Z",
-   "article_count": 5,
-   "outlet_count": 4,
-   "coverage": {
-    "uae": 2,
-    "saudi-arabia": 2,
-    "israel": 1
+    "uae": 1
    },
    "missing_camps": [
     "qatar",
     "iran-allies",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 12,
-   "emotion_by_camp": {
-    "uae": 12,
-    "saudi-arabia": 12,
-    "israel": 15
-   },
-   "tags": [
-    "Gaza",
-    "Egypt",
-    "Board of Peace",
-    "Security"
-   ],
-   "tags_ar": [
-    "غزة",
-    "مصر",
-    "مجلس السلام",
-    "الأمن"
-   ],
-   "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916518.jpeg.webp?VersionId=_889Por0TiO.n1BiyaadntIdKikFB.ep",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5353954"
-   }
-  },
-  {
-   "id": "15b827379f5c",
-   "headline_ar": "عراقجي: لا مفاوضات جادة مع واشنطن ودعم حزب الله مستمر",
-   "headline_en": "Araghchi: no serious negotiations with Washington, support for Hezbollah continues",
-   "summary_ar": "قال وزير الخارجية الإيراني عباس عراقجي، الخميس، في مقابلة مع التلفزيون الإيراني، إن الرسائل تُتبادل مع الولايات المتحدة لكن لا توجد عملية تفاوض جادة، وإن إنهاء الحرب مشروط بتلبية شروط طهران في ظل حصار بحري أميركي. وأبرزت بعض المنافذ تأكيده استمرار دعم حزب الله، فيما ركزت أخرى على احتمال تشديد الشروط الإيرانية.",
-   "summary_en": "Iranian Foreign Minister Abbas Araghchi said on Thursday, in an interview with Iranian TV, that messages are being exchanged with the US but there is no serious negotiation, and that ending the war depends on meeting Tehran's conditions amid a US naval blockade. Some outlets highlighted his pledge of continued support for Hezbollah, while others focused on the possibility of tougher Iranian conditions.",
-   "first_seen": "2026-12-17T17:35:39Z",
-   "last_updated": "2026-12-17T20:43:13Z",
-   "article_count": 5,
-   "outlet_count": 4,
-   "coverage": {
-    "uae": 1,
-    "saudi-arabia": 2,
-    "qatar": 2
-   },
-   "missing_camps": [
-    "iran-allies",
     "israel",
-    "european",
-    "united-states",
     "independent"
    ],
    "blindspot": null,
    "emotion_avg": 26,
    "emotion_by_camp": {
-    "uae": 20,
-    "saudi-arabia": 20,
-    "qatar": 35
+    "saudi-arabia": 55,
+    "european": 25,
+    "united-states": 10,
+    "uae": 15
    },
    "tags": [
-    "Iran",
-    "United States",
-    "Hezbollah",
-    "Diplomacy"
+    "Israel",
+    "West Bank",
+    "Settlements",
+    "Palestine"
    ],
    "tags_ar": [
-    "إيران",
-    "الولايات المتحدة",
-    "حزب الله",
-    "الدبلوماسية"
+    "إسرائيل",
+    "الضفة الغربية",
+    "الاستيطان",
+    "فلسطين"
    ],
    "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b2192bb35c2f-1797362363.jpg?resize=1920%2C1440",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/news/2026/12/17/%d8%b9%d8%b1%d8%a7%d9%82%d8%ac%d9%8a-%d9%84%d9%86-%d9%86%d8%b1%d8%b6%d8%ae-%d9%84%d9%84%d8%ad%d8%b5%d8%a7%d8%b1-%d9%88%d8%b3%d9%86%d9%88%d8%a7%d8%b5%d9%84-%d8%af%d8%b9%d9%85-%d8%ad%d8%b2%d8%a8?traffic_source=rss"
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/8cc7/live/c830a6b0-fa08-11f1-857b-116d6e26972c.jpg",
+    "outlet_id": "bbc-news-arabic",
+    "article_url": "https://www.bbc.com/arabic/articles/crq8ll59vn5vo?at_medium=RSS&at_campaign=rss"
    }
   },
   {
-   "id": "4029a90d1cc0",
-   "headline_ar": "احتجاجات مناصري حزب الله في لبنان تدخل أسبوعها الثالث",
-   "headline_en": "Hezbollah supporters' protests in Lebanon enter their third week",
-   "summary_ar": "تتواصل احتجاجات مناصري حزب الله في لبنان لأكثر من أسبوعين رفضاً لقرارات حكومية. تركز قناة الحرة على قطع الطرق وأثره على موسم الأعياد والاقتصاد، بينما تقدمها وسائل إعلام حليفة لإيران كتحركات شعبية داعمة للمقاومة.",
-   "summary_en": "Protests by Hezbollah supporters in Lebanon have continued for more than two weeks against government decisions. Alhurra focuses on road closures and their toll on the holiday season and economy, while Iran-allied outlets present them as popular action in support of the resistance.",
-   "first_seen": "2026-12-16T09:05:54Z",
-   "last_updated": "2026-12-17T20:14:35Z",
-   "article_count": 4,
-   "outlet_count": 4,
+   "id": "61eb42c51b49",
+   "headline_ar": "احتجاجات حزب الله تدخل أسبوعها الثالث وسلام يتعهد بعدم التراجع",
+   "headline_en": "Hezbollah protests enter third week as Salam vows not to back down",
+   "summary_ar": "يواصل أنصار حزب الله احتجاجاتهم في بيروت ومناطق لبنانية أخرى منذ أكثر من أسبوعين رفضاً لقرارات حكومية. ويؤكد رئيس الحكومة نواف سلام أن الحكومة لن تتراجع، فيما تتحدث تغطيات عن خسائر اقتصادية وتكدس النفايات، وتصف وسائل أخرى الاحتجاجات بأنها دفاع عن خيار المقاومة.",
+   "summary_en": "Hezbollah supporters have been protesting in Beirut and other parts of Lebanon for over two weeks against government decisions. Prime Minister Nawaf Salam says the government will not back down, while some coverage highlights economic losses and piled-up garbage and other outlets present the protests as defending the resistance option.",
+   "first_seen": "2026-12-16T15:35:21Z",
+   "last_updated": "2026-12-18T04:33:39Z",
+   "article_count": 5,
+   "outlet_count": 5,
    "coverage": {
+    "saudi-arabia": 1,
     "united-states": 1,
-    "iran-allies": 3
+    "uae": 1,
+    "iran-allies": 2
    },
    "missing_camps": [
-    "saudi-arabia",
     "qatar",
-    "uae",
     "israel",
     "european",
     "independent"
    ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "iran-allies",
-     "united-states"
-    ],
-    "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 35,
+   "blindspot": null,
+   "emotion_avg": 33,
    "emotion_by_camp": {
+    "saudi-arabia": 45,
     "united-states": 30,
-    "iran-allies": 37
+    "uae": 25,
+    "iran-allies": 32
    },
    "tags": [
     "Lebanon",
@@ -660,99 +513,61 @@
     "اقتصاد"
    ],
    "image": {
-    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/AFP__20261211__E29893X__v1__MidRes__LebanonAdventChristmas.jpg?fit=1200%2C800&ssl=1",
-    "outlet_id": "alhurra",
-    "article_url": "https://alhurra.com/62602"
-   }
-  },
-  {
-   "id": "da29deaa3d35",
-   "headline_ar": "البنك المركزي المصري يثبت أسعار الفائدة في آخر اجتماعات 2026",
-   "headline_en": "Egypt's central bank holds interest rates in final 2026 meeting",
-   "summary_ar": "أبقى البنك المركزي المصري أسعار الفائدة دون تغيير في آخر اجتماعاته لعام 2026، مع سعر إيداع 20% وسعر إقراض 21%. ركزت بعض التغطيات على ارتفاع التضخم، فيما أبرزت أخرى توقعات البنك بشأن موعد تراجعه.",
-   "summary_en": "Egypt's central bank kept interest rates unchanged at its last meeting of 2026, with the deposit rate at 20% and the lending rate at 21%. Some coverage stressed rising inflation, while other coverage highlighted the bank's expectations of when inflation would ease.",
-   "first_seen": "2026-12-17T14:24:00Z",
-   "last_updated": "2026-12-17T16:51:14Z",
-   "article_count": 4,
-   "outlet_count": 4,
-   "coverage": {
-    "qatar": 1,
-    "uae": 2,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "iran-allies",
-    "israel",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 6,
-   "emotion_by_camp": {
-    "qatar": 3,
-    "uae": 8,
-    "saudi-arabia": 5
-   },
-   "tags": [
-    "Egypt",
-    "Economy",
-    "Interest Rates",
-    "Inflation"
-   ],
-   "tags_ar": [
-    "مصر",
-    "اقتصاد",
-    "أسعار الفائدة",
-    "التضخم"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2024/03/06/1697962/1200/630/1-1697962.jpg",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/17/1912010/1200/630/1-1912010.jpg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/business/1912004-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%A8%D9%82%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1"
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912011-%D8%B3%D9%84%D8%A7%D9%85-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B3%D9%84%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D9%84%D8%A7-%D9%85%D9%83%D8%A7%D9%86-%D9%84%D8%AC%D9%8A%D8%B4%D9%8A%D9%86"
    }
   },
   {
-   "id": "d29b67aea03e",
-   "headline_ar": "الاتحاد الأوروبي يغرّم تيك توك نحو ملياري دولار بسبب التصميم الإدماني",
-   "headline_en": "EU fines TikTok about $2 billion over addictive design",
-   "summary_ar": "فرض الاتحاد الأوروبي غرامة بنحو ملياري دولار على منصة تيك توك بسبب تصميمها الإدماني. وتشير سكاي نيوز عربية إلى أن الغرامة تبلغ 1.91 مليار يورو وفُرضت بموجب قانون الخدمات الرقمية. وتقول المنصة إنها ستطعن في القرار.",
-   "summary_en": "The European Union fined TikTok about $2 billion over its addictive design. Sky News Arabia reports the fine is €1.91 billion and was imposed under the Digital Services Act. TikTok says it will appeal.",
-   "first_seen": "2026-12-17T11:29:00Z",
-   "last_updated": "2026-12-17T12:57:52Z",
-   "article_count": 5,
-   "outlet_count": 4,
+   "id": "1c4fc61f8f82",
+   "headline_ar": "الاتحاد الأوروبي يغرّم تيك توك نحو 1.9 مليار يورو بسبب التصميم الإدماني",
+   "headline_en": "EU fines TikTok about €1.9 billion over addictive design",
+   "summary_ar": "فرضت المفوضية الأوروبية غرامة على تيك توك تقارب 1.9 مليار يورو (نحو ملياري دولار) بموجب قانون الخدمات الرقمية، بسبب تصميم تقول إنه يسبب الإدمان ويضر المستخدمين ولا سيما القاصرين. وقالت تيك توك إنها ستطعن في القرار أمام القضاء الأوروبي.",
+   "summary_en": "The European Commission fined TikTok about €1.9 billion (around $2 billion) under the Digital Services Act over design it says is addictive and harms users, especially minors. TikTok said it will challenge the decision in European courts.",
+   "first_seen": "2026-12-17T11:51:09Z",
+   "last_updated": "2026-12-18T02:51:56Z",
+   "article_count": 6,
+   "outlet_count": 5,
    "coverage": {
-    "qatar": 1,
+    "european": 1,
+    "qatar": 2,
     "united-states": 1,
-    "saudi-arabia": 2,
+    "saudi-arabia": 1,
     "uae": 1
    },
    "missing_camps": [
     "iran-allies",
     "israel",
-    "european",
     "independent"
    ],
-   "blindspot": null,
-   "emotion_avg": 17,
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "iran-allies",
+     "israel"
+    ],
+    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 27,
    "emotion_by_camp": {
-    "qatar": 10,
-    "united-states": 30,
-    "saudi-arabia": 15,
-    "uae": 15
+    "european": 25,
+    "qatar": 20,
+    "united-states": 45,
+    "saudi-arabia": 25,
+    "uae": 25
    },
    "tags": [
     "EU",
     "TikTok",
-    "Tech regulation",
-    "Digital Services Act"
+    "Tech Regulation",
+    "Child Safety"
    ],
    "tags_ar": [
     "الاتحاد الأوروبي",
     "تيك توك",
     "تنظيم التكنولوجيا",
-    "قانون الخدمات الرقمية"
+    "حماية الأطفال"
    ],
    "image": {
     "url": "https://www.skynewsarabia.com/images/v1/2026/08/22/1887667/1200/630/1-1887667.jpeg",
@@ -761,21 +576,218 @@
    }
   },
   {
-   "id": "8a7632b2f2a0",
-   "headline_ar": "غوغل تدفع مليار دولار وتتيح للمدارس تعطيل ميزات الذكاء الاصطناعي",
-   "headline_en": "Google pays $1 billion and lets schools switch off AI features",
-   "summary_ar": "وافقت غوغل على دفع مليار دولار في تسوية مع الجهات التنظيمية الفيدرالية الأمريكية، وعلى إتاحة نسخة من محرك البحث دون ميزات الذكاء الاصطناعي للمدارس. تربط الجزيرة القرار بموجة غضب من أولياء الأمور والمعلمين والسياسيين، فيما تركز سكاي نيوز عربية على اتهامات لجنة التجارة الاتحادية بانتهاك قانون خصوصية الأطفال.",
-   "summary_en": "Google agreed to pay $1 billion in a settlement with US federal regulators and to offer schools a version of its search engine without AI features. Al Jazeera ties the move to backlash from parents, teachers and politicians, while Sky News Arabia focuses on Federal Trade Commission charges under a children's privacy law.",
-   "first_seen": "2026-12-17T08:01:00Z",
-   "last_updated": "2026-12-17T17:47:32Z",
-   "article_count": 3,
-   "outlet_count": 3,
+   "id": "eb72274d52c1",
+   "headline_ar": "تقارير عن تخطيط عسكري أميركي لعملية محتملة ضد القيادة الكوبية",
+   "headline_en": "Reports of US military planning for a possible operation against Cuba's leadership",
+   "summary_ar": "نقلت تقارير إعلامية أميركية عن مسؤولين أن واشنطن تجري تخطيطا عسكريا رفيع المستوى لعملية محتملة في كوبا تركز على القوات الخاصة. وقال مسؤول أميركي إن أعضاء في الحكومة الكوبية طلبوا مساعدة واشنطن لمغادرة البلاد، وسط تصاعد الضغوط الأميركية وتحذيرات هافانا.",
+   "summary_en": "US media reports, citing officials, say Washington is carrying out high-level military planning for a possible operation in Cuba focused on special forces. A US official said members of Cuba's government asked Washington for help leaving the country, amid mounting US pressure and warnings from Havana.",
+   "first_seen": "2026-12-16T21:57:00Z",
+   "last_updated": "2026-12-18T02:27:44Z",
+   "article_count": 5,
+   "outlet_count": 5,
    "coverage": {
-    "qatar": 2,
-    "uae": 1
+    "uae": 1,
+    "european": 2,
+    "united-states": 1,
+    "qatar": 1
    },
    "missing_camps": [
     "saudi-arabia",
+    "iran-allies",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 32,
+   "emotion_by_camp": {
+    "uae": 15,
+    "european": 38,
+    "united-states": 25,
+    "qatar": 45
+   },
+   "tags": [
+    "Cuba",
+    "United States",
+    "Regime change",
+    "Military"
+   ],
+   "tags_ar": [
+    "كوبا",
+    "الولايات المتحدة",
+    "تغيير النظام",
+    "الشؤون العسكرية"
+   ],
+   "image": {
+    "url": "https://static.dw.com/image/80227008_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/بعد-فنزويلا-هل-يستعد-ترامب-لتغيير-النظام-في-كوبا؟-وما-علاقة-تركيا؟/a-80239253?maca=ara-rss-ar-all-1125-xml-mrss"
+   }
+  },
+  {
+   "id": "5f7bbf378ff9",
+   "headline_ar": "وزير الخارجية الإسرائيلي يائير لابيد يزور أبوظبي ويلتقي عبدالله بن زايد",
+   "headline_en": "Israeli FM Yair Lapid visits Abu Dhabi and meets Abdullah bin Zayed",
+   "summary_ar": "زار وزير الخارجية الإسرائيلي يائير لابيد أبوظبي يوم الخميس والتقى نظيره الإماراتي الشيخ عبدالله بن زايد آل نهيان، وبحث الجانبان تعزيز العلاقات الثنائية. وأشارت بعض التغطيات إلى أنها أول زيارة خارجية رسمية للابيد منذ توليه منصبه، فيما ركزت تغطيات أخرى على الوضع الإنساني في غزة وخطة ترامب.",
+   "summary_en": "Israeli Foreign Minister Yair Lapid visited Abu Dhabi on Thursday and met his Emirati counterpart Sheikh Abdullah bin Zayed Al Nahyan; the two discussed strengthening bilateral ties. Some coverage noted it was Lapid's first official trip abroad since taking office, while other coverage highlighted Gaza's humanitarian situation and the Trump plan.",
+   "first_seen": "2026-12-17T17:33:45Z",
+   "last_updated": "2026-12-17T22:24:00Z",
+   "article_count": 5,
+   "outlet_count": 5,
+   "coverage": {
+    "european": 1,
+    "united-states": 1,
+    "uae": 1,
+    "israel": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 8,
+   "emotion_by_camp": {
+    "european": 8,
+    "united-states": 5,
+    "uae": 15,
+    "israel": 6
+   },
+   "tags": [
+    "Israel",
+    "UAE",
+    "Diplomacy",
+    "Abraham Accords"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "الإمارات",
+    "دبلوماسية",
+    "الاتفاقات الإبراهيمية"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/17/1912037/1200/630/1-1912037.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912038-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D9%86-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A"
+   }
+  },
+  {
+   "id": "d84cf09377f7",
+   "headline_ar": "انفجار ناقلات نفط بألغام بحرية في مضيق هرمز",
+   "headline_en": "Oil tankers hit by mines and explode in the Strait of Hormuz",
+   "summary_ar": "أعلنت بحرية الحرس الثوري الإيراني أن ناقلات نفط اصطدمت بألغام بحرية واشتعلت فيها النيران شرق مضيق هرمز أثناء عبورها مسارات غير مصرح بها. وتباينت الأرقام المنشورة بين ناقلة واحدة وأربع ناقلات. وصوّرت وسائل الإعلام الموالية لإيران الناقلات بأنها \"مخالفة\"، بينما قدّم الإعلام السعودي الحادث كتصعيد للهجمات الإيرانية.",
+   "summary_en": "Iran's Revolutionary Guard navy announced that oil tankers struck sea mines and caught fire east of the Strait of Hormuz while using unauthorised routes. Reported numbers range from one to four tankers. Iran-allied outlets called the tankers \"violating\", while Saudi media presented the incident as an escalation of Iranian attacks.",
+   "first_seen": "2026-12-17T10:42:36Z",
+   "last_updated": "2026-12-18T05:07:07Z",
+   "article_count": 7,
+   "outlet_count": 4,
+   "coverage": {
+    "iran-allies": 4,
+    "saudi-arabia": 2,
+    "uae": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "israel",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 29,
+   "emotion_by_camp": {
+    "iran-allies": 32,
+    "saudi-arabia": 30,
+    "uae": 10
+   },
+   "tags": [
+    "Strait of Hormuz",
+    "Iran",
+    "Oil",
+    "Shipping"
+   ],
+   "tags_ar": [
+    "مضيق هرمز",
+    "إيران",
+    "النفط",
+    "الملاحة"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916629.jpeg.webp?VersionId=ZZyOZ_72XSvjqsxNs2JwV.7debPxXX0C",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5354012"
+   }
+  },
+  {
+   "id": "a7be28bb00a4",
+   "headline_ar": "احتجاجات عنيفة ضد حكومة آيزنكوت واعتداءات على مواطنين عرب في إسرائيل",
+   "headline_en": "Violent protests against Eisenkot's government and attacks on Arab citizens in Israel",
+   "summary_ar": "شهدت إسرائيل احتجاجات ضد الحكومة الجديدة تخللتها مواجهات مع الشرطة واعتداءات على مواطنين عرب، بينهم سائق حافلة عربي. وأفادت التغطية باعتقال نحو 10 أشخاص، مع توقعات باستئناف الاحتجاجات في عشرات المواقع.",
+   "summary_en": "Protests against Israel's new government saw clashes with police and attacks on Arab citizens, including an Arab bus driver. Coverage reports about 10 people detained, with protests expected to resume at dozens of sites.",
+   "first_seen": "2026-12-16T23:48:38Z",
+   "last_updated": "2026-12-18T02:49:35Z",
+   "article_count": 5,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 1,
+    "israel": 4
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "israel"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 25,
+   "emotion_by_camp": {
+    "uae": 30,
+    "israel": 24
+   },
+   "tags": [
+    "Israel",
+    "Protests",
+    "Arab citizens of Israel",
+    "Israeli politics"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "احتجاجات",
+    "المواطنون العرب في إسرائيل",
+    "السياسة الإسرائيلية"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912074/1200/630/1-1912074.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1912075-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-10-%D9%85%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%8A%D9%86-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9"
+   }
+  },
+  {
+   "id": "1736d9d51802",
+   "headline_ar": "كوبا تندد بالطلعات الاستطلاعية الأميركية وتعزز استعداداتها العسكرية",
+   "headline_en": "Cuba condemns US reconnaissance flights and boosts military readiness",
+   "summary_ar": "أعلن مسؤول عسكري كوبي رفيع أمام البرلمان أن الولايات المتحدة كثفت طلعاتها الاستطلاعية حول الجزيرة منذ فبراير. وقال إن كوبا حدثت خططها الدفاعية تحسبا لضربات جوية محتملة وأجرت أكثر من 1700 تمرين دفاعي، في ظل تشديد العقوبات الأميركية والقيود على الوقود.",
+   "summary_en": "A senior Cuban military official told parliament that the US had stepped up reconnaissance flights around the island since February. He said Cuba updated its defence plans for possible air strikes and held over 1,700 defence drills, amid tightened US sanctions and fuel restrictions.",
+   "first_seen": "2026-12-17T21:43:41Z",
+   "last_updated": "2026-12-18T00:07:03Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 2,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
     "iran-allies",
     "israel",
     "european",
@@ -785,53 +797,53 @@
    "blindspot": {
     "kind": "only",
     "camps": [
-     "qatar",
+     "saudi-arabia",
      "uae"
     ],
-    "note_en": "Covered almost only by Qatari-backed outlets and Emirati-backed outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من الإمارات."
+    "note_en": "Covered almost only by Saudi-backed outlets and Emirati-backed outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من الإمارات."
    },
-   "emotion_avg": 27,
+   "emotion_avg": 26,
    "emotion_by_camp": {
-    "qatar": 30,
-    "uae": 20
+    "uae": 26,
+    "saudi-arabia": 25
    },
    "tags": [
-    "Technology",
-    "Artificial Intelligence",
-    "Education",
-    "United States"
+    "Cuba",
+    "United States",
+    "Military",
+    "Sanctions"
    ],
    "tags_ar": [
-    "التكنولوجيا",
-    "الذكاء الاصطناعي",
-    "التعليم",
-    "الولايات المتحدة"
+    "كوبا",
+    "الولايات المتحدة",
+    "الشؤون العسكرية",
+    "العقوبات"
    ],
    "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/11/epa_6aec6c6fb20a-1793879151.jpg?resize=1920%2C1440",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/tech/2026/12/17/%d8%a3%d9%85%d8%a7%d9%85-%d8%ba%d8%b6%d8%a8-%d8%a3%d9%88%d9%84%d9%8a%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d9%85%d9%88%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%85%d9%8a%d9%86-%d8%ba%d9%88%d8%ba%d9%84?traffic_source=rss"
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912066/1200/630/1-1912066.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1912067-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B3%D8%A8%D8%A7-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9"
    }
   },
   {
-   "id": "a7be28bb00a4",
-   "headline_ar": "اعتداءات متظاهرين يمينيين على مواطنين عرب في إسرائيل وسط احتجاجات ضد حكومة آيزنكوت",
-   "headline_en": "Right-wing protesters attack Arab citizens in Israel amid protests against Eisenkot's government",
-   "summary_ar": "شهدت إسرائيل احتجاجات لأنصار اليمين ضد حكومة آيزنكوت الجديدة، رافقتها اعتداءات وهتافات عنصرية ضد مواطنين عرب، بينها الاعتداء على سائق حافلة عربي. واعتقلت الشرطة عددا من المتظاهرين والمشتبهين، وسط مطالبات بوقف التحريض والاعتداءات.",
-   "summary_en": "Right-wing supporters in Israel protested against Eisenkot's new government, with the protests accompanied by attacks and racist chants against Arab citizens, including an assault on an Arab bus driver. Police arrested a number of protesters and suspects amid calls to stop the incitement and attacks.",
-   "first_seen": "2026-12-16T23:48:38Z",
-   "last_updated": "2026-12-17T17:27:35Z",
-   "article_count": 4,
+   "id": "dc2c20698a14",
+   "headline_ar": "البنك المركزي الأوروبي يرفع الفائدة 0.25 نقطة لمواجهة التضخم الناتج عن صدمة الطاقة",
+   "headline_en": "ECB raises interest rates by 0.25 points to counter inflation from an energy shock",
+   "summary_ar": "رفع البنك المركزي الأوروبي سعر الفائدة على الودائع من 2.5% إلى 2.75%، في ثالث زيادة هذا العام، ورفع توقعاته للتضخم بسبب ارتفاع أسعار الطاقة المرتبط بالحرب. وأشار البنك إلى استمرار النمو بوتيرة أبطأ. وتربط إحدى الوسائل التضخم صراحة بالحرب ضد إيران.",
+   "summary_en": "The ECB raised its deposit rate from 2.5% to 2.75%, its third hike this year, and lifted its inflation forecasts because of war-related energy costs. The bank said growth continues at a slower pace. One outlet explicitly ties the inflation to the war against Iran.",
+   "first_seen": "2026-12-17T10:19:12Z",
+   "last_updated": "2026-12-17T20:32:49Z",
+   "article_count": 3,
    "outlet_count": 3,
    "coverage": {
-    "qatar": 1,
-    "israel": 3
+    "uae": 2,
+    "iran-allies": 1
    },
    "missing_camps": [
     "saudi-arabia",
-    "uae",
-    "iran-allies",
+    "qatar",
+    "israel",
     "european",
     "united-states",
     "independent"
@@ -839,82 +851,80 @@
    "blindspot": {
     "kind": "only",
     "camps": [
-     "qatar",
-     "israel"
+     "uae",
+     "iran-allies"
     ],
-    "note_en": "Covered almost only by Qatari-backed outlets and Israeli outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+    "note_en": "Covered almost only by Emirati-backed outlets and outlets aligned with Iran and its allies.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام المحسوبة على إيران وحلفائها."
    },
-   "emotion_avg": 28,
+   "emotion_avg": 16,
    "emotion_by_camp": {
-    "qatar": 35,
-    "israel": 25
+    "uae": 9,
+    "iran-allies": 30
    },
    "tags": [
-    "Israel",
-    "Arab citizens of Israel",
-    "Protests",
-    "Netanyahu"
+    "Economy",
+    "Europe",
+    "Interest Rates",
+    "Inflation"
    ],
    "tags_ar": [
-    "إسرائيل",
-    "المواطنون العرب في إسرائيل",
-    "احتجاجات",
-    "نتنياهو"
+    "اقتصاد",
+    "أوروبا",
+    "أسعار الفائدة",
+    "التضخم"
    ],
    "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b243368-1797534568.jpg?resize=1920%2C1440",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/news/2026/12/17/%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a7%d8%aa-%d9%88%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%81%d9%8a-%d8%aa%d9%84-%d8%a3%d8%a8%d9%8a%d8%a8-%d9%88%d8%a7%d9%84%d9%82%d8%af%d8%b3?traffic_source=rss"
+    "url": "https://www.skynewsarabia.com/images/v1/2026/05/29/1872082/1200/630/1-1872082.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/business/1911997-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%88%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85"
    }
   },
   {
-   "id": "a58dedaf9d70",
-   "headline_ar": "مجلس الأمن يفشل للمرة الحادية عشرة في التوافق على خليفة غوتيريش",
-   "headline_en": "Security Council fails for an 11th time to agree on Guterres's successor",
-   "summary_ar": "أجرى مجلس الأمن جولة جديدة من الاقتراع غير الرسمي لاختيار الأمين العام المقبل للأمم المتحدة دون أن يحظى أي مرشح بدعم كافٍ يخلو من اعتراض الأعضاء الدائمين. وتبقى ريبيكا غرينسبان ولانا نسيبة في الصدارة، وسط توقعات بفراغ أو تعيين قائم بالأعمال مع انتهاء ولاية غوتيريش.",
-   "summary_en": "The Security Council held another informal straw poll to pick the next UN Secretary-General, but no candidate won enough support free of a permanent-member objection. Rebeca Grynspan and Lana Nusseibeh remain in front, amid expectations of a vacuum or an acting chief as Guterres's term ends.",
-   "first_seen": "2026-12-16T20:33:18Z",
-   "last_updated": "2026-12-16T23:15:00Z",
+   "id": "2fc24228d529",
+   "headline_ar": "تعيين أييلت شاكيد مديرة عامة لوزارة الدفاع الإسرائيلية",
+   "headline_en": "Ayelet Shaked appointed director-general of Israeli Defense Ministry",
+   "summary_ar": "أفادت وسائل إعلام إسرائيلية ناطقة بالعربية بتعيين أييلت شاكيد في منصب المدير العام لوزارة الدفاع الإسرائيلية. وتصف التغطية الخطوة بأنها سابقة، إذ تكون أول امرأة تتولى المنصب. وتنسب إحدى الوسائل التعيين إلى ليبرمان.",
+   "summary_en": "Israeli-owned Arabic-language outlets reported that Ayelet Shaked was appointed director-general of the Israeli Defense Ministry. Coverage presents it as a precedent, making her the first woman in the post. One outlet attributes the appointment to Liberman.",
+   "first_seen": "2026-12-17T07:07:58Z",
+   "last_updated": "2026-12-17T11:16:46Z",
    "article_count": 3,
-   "outlet_count": 3,
+   "outlet_count": 2,
    "coverage": {
-    "iran-allies": 2,
-    "united-states": 1
+    "israel": 3
    },
    "missing_camps": [
     "saudi-arabia",
     "qatar",
     "uae",
-    "israel",
+    "iran-allies",
     "european",
+    "united-states",
     "independent"
    ],
    "blindspot": {
     "kind": "only",
     "camps": [
-     "iran-allies",
-     "united-states"
+     "israel"
     ],
-    "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
+    "note_en": "Covered almost only by Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام الإسرائيلية."
    },
-   "emotion_avg": 15,
+   "emotion_avg": 12,
    "emotion_by_camp": {
-    "iran-allies": 12,
-    "united-states": 20
+    "israel": 12
    },
    "tags": [
-    "United Nations",
-    "Security Council",
-    "UAE",
-    "Diplomacy"
+    "Israel",
+    "Defense Ministry",
+    "Israeli Politics",
+    "Women in Leadership"
    ],
    "tags_ar": [
-    "الأمم المتحدة",
-    "مجلس الأمن",
-    "الإمارات",
-    "دبلوماسية"
+    "إسرائيل",
+    "وزارة الدفاع",
+    "السياسة الإسرائيلية",
+    "المرأة في القيادة"
    ],
    "image": null
   }

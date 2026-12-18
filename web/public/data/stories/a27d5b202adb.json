@@ -1,18 +1,18 @@
 {
  "id": "a27d5b202adb",
- "headline_ar": "مقتل جنود من قوة أندوف بقصف مدفعي إسرائيلي على موقع أممي في جنوب سوريا",
- "headline_en": "UNDOF peacekeepers killed by Israeli artillery fire on UN site in southern Syria",
- "summary_ar": "أصابت قذيفة مدفعية إسرائيلية موقعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) قرب جبل الشيخ جنوبي سوريا، فقُتل عدد من جنود حفظ السلام النيباليين وأصيب آخرون. وقال الجيش الإسرائيلي إن القصف وقع خطأً وفتح تحقيقاً، فيما رفضت دمشق هذه الرواية وطالبت بتحقيق دولي، وتوالت ردود الفعل الإقليمية والدولية.",
- "summary_en": "An Israeli artillery shell hit a UN Disengagement Observer Force (UNDOF) site near Mount Hermon in southern Syria, killing several Nepalese peacekeepers and wounding others. The Israeli army said the shelling was a mistake and opened an investigation, while Damascus rejected that account and demanded an international inquiry, amid regional and international reactions.",
+ "headline_ar": "قذيفة إسرائيلية تقتل جنوداً من «أندوف» جنوبي سوريا: خطأ عرضي أم اعتداء؟",
+ "headline_en": "Israeli shell kills UNDOF peacekeepers in southern Syria: accident or aggression?",
+ "summary_ar": "سقطت قذيفة مدفعية إسرائيلية على موقع تابع لقوة الأمم المتحدة لمراقبة فض الاشتباك قرب جبل الشيخ جنوبي سوريا، فقتلت جنوداً نيباليين وأصابت آخرين. أقرّ الجيش الإسرائيلي بإطلاق القذيفة ووصف الحادث بالخطأ وفتح تحقيقاً، بينما أدانته دمشق ورفضت الرواية الإسرائيلية وطالبت بتحقيق دولي.",
+ "summary_en": "An Israeli artillery shell hit a UN Disengagement Observer Force post near Mount Hermon in southern Syria, killing Nepalese peacekeepers and wounding others. The Israeli army acknowledged firing it, called it an error and opened an investigation; Damascus condemned the strike, rejected Israel's account and demanded an international probe.",
  "first_seen": "2026-12-16T15:54:35Z",
- "last_updated": "2026-12-17T21:55:18Z",
+ "last_updated": "2026-12-17T22:59:24Z",
  "article_count": 13,
  "outlet_count": 8,
  "coverage": {
+  "iran-allies": 3,
   "saudi-arabia": 1,
   "united-states": 3,
   "uae": 2,
-  "iran-allies": 3,
   "israel": 4
  },
  "missing_camps": [
@@ -29,12 +29,12 @@
   "note_en": "Widely covered, but not by Qatari-backed outlets and European public broadcasters.",
   "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر وهيئات البث العامة الأوروبية."
  },
- "emotion_avg": 25,
+ "emotion_avg": 24,
  "emotion_by_camp": {
-  "saudi-arabia": 25,
-  "united-states": 13,
-  "uae": 38,
   "iran-allies": 43,
+  "saudi-arabia": 25,
+  "united-states": 15,
+  "uae": 32,
   "israel": 12
  },
  "tags": [
@@ -46,7 +46,7 @@
  "tags_ar": [
   "سوريا",
   "إسرائيل",
-  "قوات حفظ السلام",
+  "حفظ السلام الأممي",
   "الجولان"
  ],
  "image": {
@@ -56,10 +56,58 @@
  },
  "articles": [
   {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxPeTItNEFMZWhpdjJhdDdDSWN4MnBOYzE5aVc4TEhhUkM2RXZSZGp0eTR4VFg0NGV6YnVPQXRXSlhUc3hJQzJXNHFPNHdTQ01NMERvMWNqekxJZER5VktRTWtNeDNoMFVGX0FuSDhwZDJab3NTQzlZZnZWN0thY1NaU1BWc3VMc0JMSWZhUTRpRThoY05oZlRWZnN3cGN3TkRubVRTQnNmdmlPNVhBamM2NHloUjNEczRSSUZ0aklkaFUwY0U2MjlUMXdHZndyNkYyYldWcHF2U0lDdGhzWFh4ejBIeEU0U1VJcWxDUmxEZXA2MDBueThjZkxQUHQ4N3ZWNFJ5UExzZVVQcHZ5bnlwZDZUUVBNZzBaemtuUTJJUWVDS3MyNFFva01oNHRwc0N2ZzZpbmJHVmVjR1l4aHgtMmVQcUhCTDNNNkpIdjg0YW1jOFJMZmtCVTFHRGZub3FhaDV4RkpjX1ZERmxIUzNTeGpkRjk5d21LamE4bkhQQU5SZWQtdnhENWdjWmZGckdCWlNQclE1SGJpNGpoQ0FMa1VjcU9wYVBabVJ2aHZER0tHLVB0QnN3V0tVTzVnQWZIWUJ5bmdVX1o4eXhLbFZDWFA2cjgtZ1NuLWlGNTBHOGducjZvQ05NalBxa3c?oc=5",
+   "title": "قذيفة إسرائيلية تقتل جنوداً من الأندوف في سوريا وتفتح أزمة دولية",
+   "title_en": "Israeli shell kills UNDOF soldiers in Syria and opens an international crisis",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/tv-reports/%D9%82%D8%B0%D9%8A%D9%81%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D9%82%D8%AA%D9%84-%D8%AC%D9%86%D9%88%D8%AF%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%AA%D9%81%D8%AA%D8%AD-%D8%A3%D8%B2%D9%85%D8%A9-%D8%AF%D9%88",
+   "published_at": "2026-12-17T22:59:24Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تفتح أزمة دولية",
+     "text_en": "opens an international crisis",
+     "why_ar": "تضخيم للتداعيات",
+     "why_en": "Amplifies the consequences"
+    }
+   ],
+   "framing_ar": "حدث إسرائيلي متعمد الأثر يفجّر أزمة دولية.",
+   "framing_en": "An Israeli act that triggers an international crisis.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOZzkxSWhjTDJMLXVWYlJMUzRUZ1paN3dmMzM2MTk1T0I3bUtYdlB4dGN1X1EtcE5ESXJQbXlhbk1hZ0FjeWdSSVVFWGNkakw4N3N1bHotS0FKbElHQ3BXdmZQN0dOc21PQWZlcUFXa2R5NnRhazNXcUl3ZldSSy1Gd09fd2hhaUpUSE5IUmM0dnlMZ09oZTFZOThlSkt0VmpMSzlmRlljZF9HRjNYVlE2ZFpheXpSTVk5RnJKQ0NTenplbnRmcEpOMFgzaHhKM0FxeDhMNEpiazFNbE02UFRGYy1OajJJaXhPWjFycnFkQUd6WjRVS0NUMVA3al9GRnl0cFFqbXBvRHZuRUhwX09CNGJqdHU1NUwzX0VPalBCVTJBa253Rjg2ZEdGM2tzR3RqeVRHNERRRlZmbks1eW9xa1hMM0s4YU9hWnRoNS1JUmtwY1dna3plSUl4ZmVZUHlncjM5cUh1LUFockdrNE5CZHpHa25Gb2xhdndMNk42dW9uQ0ZxWHNfRkh0d3dfM1Z2MHZkWlB5UmdrLWlwNjhhVUVkR3o2R0t6dGsya081Ti0tOUYxNE5YOE5fMGhuQWVnd1Nfd1RtNElDQjJSSjZXZFY1Zng4ZHQzdnYtZXVSRHZVOHlndEEyclkxRVdDVXBKWGo4QktCM2tHNTlhQ2c?oc=5",
+   "title": "الشيباني غداة مقتل عناصر من \"أندوف\": الاعتداءات الإسرائيلية تهديد مباشر للاستقرار الإقليمي",
+   "title_en": "Shaibani after killing of UNDOF members: Israeli aggressions a direct threat to regional stability",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A7%D9%84%D8%B4%D9%8A%D8%A8%D8%A7%D9%86%D9%8A-%D8%BA%D8%AF%D8%A7%D8%A9-%D9%85%D9%82%D8%AA%D9%84-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D9%85%D9%86-%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D9%87%D8%AF",
+   "published_at": "2026-12-17T11:54:28Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الاعتداءات الإسرائيلية",
+     "text_en": "Israeli aggressions",
+     "why_ar": "توصيف عدائي مقتبس",
+     "why_en": "Hostile characterization, quoted"
+    }
+   ],
+   "framing_ar": "الحادث جزء من اعتداءات إسرائيلية تهدد المنطقة.",
+   "framing_en": "Part of Israeli aggressions threatening the region.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
    "outlet_id": "asharq-al-awsat",
    "url": "https://aawsat.com/node/5353987",
    "title": "إسرائيل: إطلاق نار «وقائي» استهدف مسارات تسلل مسلحين تسبب في هجوم سوريا",
-   "title_en": "Israel: \"Preventive\" fire targeting militant infiltration routes caused the attack in Syria",
+   "title_en": "Israel: 'preventive' fire targeting militant infiltration routes caused Syria attack",
    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916595.jpeg.webp?VersionId=mdzJMKbT_nAREOxMn7uiV_SzdOscIjGA",
    "published_at": "2026-12-17T21:55:18Z",
    "via": "rss",
@@ -68,40 +116,34 @@
    "loaded_phrases": [
     {
      "text": "إطلاق نار «وقائي»",
-     "text_en": "\"preventive\" fire",
-     "why_ar": "مصطلح عسكري إسرائيلي يبرر القصف",
-     "why_en": "Israeli military term that justifies the fire"
+     "text_en": "'preventive' fire",
+     "why_ar": "تبنٍّ لمصطلح التبرير الإسرائيلي بين مزدوجين",
+     "why_en": "Adopts Israel's justifying term in quotes"
     },
     {
      "text": "قوات الاحتلال الإسرائيلي",
      "text_en": "Israeli occupation forces",
-     "why_ar": "وصف سياسي ضمن بيان الإدانة السعودي",
-     "why_en": "Political label within the Saudi condemnation"
-    },
-    {
-     "text": "هجوم شنيع",
-     "text_en": "heinous attack",
-     "why_ar": "وصف نيبالي حاد منقول",
-     "why_en": "Strong Nepalese wording quoted"
+     "why_ar": "من البيان السعودي، توصيف إدانة",
+     "why_en": "From Saudi statement, condemnatory label"
     }
    ],
-   "framing_ar": "يقدم الرواية الإسرائيلية التقنية للخطأ أولاً ثم ردود الفعل السورية والسعودية والنيبالية.",
-   "framing_en": "Leads with Israel's technical error account, then Syrian, Saudi and Nepalese reactions."
+   "framing_ar": "يتصدر التفسير الإسرائيلي التقني ثم الإدانات السورية والسعودية.",
+   "framing_en": "Leads with Israel's technical explanation, then Syrian and Saudi condemnation."
   },
   {
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnd0VVlvLUQ2alFPSndQNXE4QWZ4Mm5haS1iWTREWjR3ak9wZ1A2Vkpja01lZDJHYlFFNkFYcVlRODBYc1d1UUZwQWg3WHB4U2FNY28xSHFweHVCVmJQRjR1ZnYwak5KUjc0dDk1MGhpOHRfQ2JhdkVEdDFjVFBNUlpYdF9rYWhOeGJLSklnMEZQQ1BCYUtsSnMxd2puYnZVRFgxTjZoQkFmU1Q0MS13Z3NB?oc=5",
    "title": "\"نشيد بسوريا\".. أمريكا تعلق على مقتل عناصر من قوات حفظ السلام بنيران إسرائيلية",
-   "title_en": "\"We praise Syria\".. US comments on killing of peacekeepers by Israeli fire",
+   "title_en": "'We commend Syria'.. America comments on killing of peacekeepers by Israeli fire",
    "image": "",
    "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/17/israeli-artillery-fire-kills-four-un-peacekeepers-in-syria",
    "published_at": "2026-12-17T17:36:11Z",
    "via": "google_news",
-   "emotion": 15,
+   "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يركز على الموقف الأمريكي وإشادته بسوريا.",
-   "framing_en": "Focuses on the US reaction and its praise for Syria.",
+   "framing_ar": "يبرز الموقف الأمريكي المشيد بسوريا.",
+   "framing_en": "Highlights the US reaction praising Syria.",
    "photo": "",
    "photo_tries": 1
   },
@@ -109,7 +151,7 @@
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUl0TDhBSEwwWTlFRVlBaTUtdm1oZ3JNNkttSEphdkJPVmFKaU9ETmpkbEc1d05tVGRlRlc3Z2o1aWNzRU1SaWNZYk9oQU5ZaERCczJsYndROGtpMnFXOHE5YTk1N1U5ckI5SnlLWVE3QXVDaWNZR1I0R0RSek1adGE3WjFsbWhyZXJ2WDdIaUF1dFpwQlFSeWNVcFRsWDRMVi1oVA?oc=5",
    "title": "سوريا.. الخارجية الإسرائيلية تعقّب على سقوط قتلى بقوات حفظ السلام الدولية جراء قصف مدفعي",
-   "title_en": "Syria.. Israeli Foreign Ministry responds to deaths among international peacekeepers from artillery shelling",
+   "title_en": "Syria.. Israeli foreign ministry comments on deaths among international peacekeepers from artillery shelling",
    "image": "",
    "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/17/israel-fm-statement-south-syria-un-peace-mession",
    "published_at": "2026-12-17T06:07:17Z",
@@ -117,8 +159,8 @@
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يبرز رد الخارجية الإسرائيلية على الحادث.",
-   "framing_en": "Highlights the Israeli Foreign Ministry's response.",
+   "framing_ar": "يركز على التعليق الإسرائيلي الرسمي.",
+   "framing_en": "Focuses on Israel's official response.",
    "photo": "",
    "photo_tries": 1
   },
@@ -130,105 +172,45 @@
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/17/1912013/1200/630/1-1912013.jpeg",
    "published_at": "2026-12-17T16:16:50Z",
    "via": "rss",
-   "emotion": 40,
+   "emotion": 35,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "رواية غير مقنعة",
-     "text_en": "unconvincing narrative",
-     "why_ar": "يشكك صراحة في التبرير الإسرائيلي",
-     "why_en": "Openly dismisses Israel's justification"
+     "text_en": "unconvincing account",
+     "why_ar": "تشكيك مباشر في الرواية الإسرائيلية",
+     "why_en": "Directly casts doubt on Israel's version"
     },
     {
-     "text": "التحقيق أحادي الجانب مرفوض حكما",
-     "text_en": "a unilateral investigation is rejected outright",
-     "why_ar": "رفض قاطع للتحقيق الإسرائيلي",
-     "why_en": "Categorical rejection of Israel's probe"
-    },
-    {
-     "text": "الانتهاكات الإسرائيلية",
-     "text_en": "Israeli violations",
-     "why_ar": "يضع الحادث ضمن نمط انتهاكات",
-     "why_en": "Places the incident in a pattern of violations"
+     "text": "مُنعت من الوصول",
+     "text_en": "were prevented from reaching",
+     "why_ar": "يحمّل إسرائيل زيادة الخسائر",
+     "why_en": "Implies Israel worsened the toll"
     }
    ],
-   "framing_ar": "يقدم الحادث من منظور دمشق كانتهاك متعمد يستوجب تحقيقاً دولياً.",
-   "framing_en": "Frames the incident through Damascus's view as a violation requiring international inquiry."
+   "framing_ar": "منبر للرواية السورية الرافضة لفرضية الخطأ.",
+   "framing_en": "A platform for Syria's rejection of the accident claim."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1911945-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9",
    "title": "سوريا تحذر من تداعيات خطيرة للتصعيد الإسرائيلي على المنطقة",
-   "title_en": "Syria warns of dangerous repercussions of Israeli escalation on the region",
+   "title_en": "Syria warns of grave repercussions of Israeli escalation for the region",
    "image": "https://www.skynewsarabia.com/images/v1/2026/11/09/1903647/1200/630/1-1903647.jpg",
    "published_at": "2026-12-17T10:44:20Z",
    "via": "rss",
-   "emotion": 35,
-   "emotion_label": "charged",
+   "emotion": 30,
+   "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "الاعتداءات الإسرائيلية",
      "text_en": "Israeli aggressions",
-     "why_ar": "وصف عدائي للعمليات الإسرائيلية",
-     "why_en": "Hostile characterisation of Israeli operations"
-    },
-    {
-     "text": "التصعيد الإسرائيلي",
-     "text_en": "Israeli escalation",
-     "why_ar": "يحمّل إسرائيل مسؤولية التوتر",
-     "why_en": "Assigns Israel responsibility for tensions"
+     "why_ar": "توصيف عدائي مقتبس",
+     "why_en": "Hostile characterization, quoted"
     }
    ],
-   "framing_ar": "يضع الحادث ضمن تصعيد إسرائيلي يهدد المنطقة ومصداقية الأمم المتحدة.",
-   "framing_en": "Places the incident within an Israeli escalation threatening the region and UN credibility."
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOZzkxSWhjTDJMLXVWYlJMUzRUZ1paN3dmMzM2MTk1T0I3bUtYdlB4dGN1X1EtcE5ESXJQbXlhbk1hZ0FjeWdSSVVFWGNkakw4N3N1bHotS0FKbElHQ3BXdmZQN0dOc21PQWZlcUFXa2R5NnRhazNXcUl3ZldSSy1Gd09fd2hhaUpUSE5IUmM0dnlMZ09oZTFZOThlSkt0VmpMSzlmRlljZF9HRjNYVlE2ZFpheXpSTVk5RnJKQ0NTenplbnRmcEpOMFgzaHhKM0FxeDhMNEpiazFNbE02UFRGYy1OajJJaXhPWjFycnFkQUd6WjRVS0NUMVA3al9GRnl0cFFqbXBvRHZuRUhwX09CNGJqdHU1NUwzX0VPalBCVTJBa253Rjg2ZEdGM2tzR3RqeVRHNERRRlZmbks1eW9xa1hMM0s4YU9hWnRoNS1JUmtwY1dna3plSUl4ZmVZUHlncjM5cUh1LUFockdrNE5CZHpHa25Gb2xhdndMNk42dW9uQ0ZxWHNfRkh0d3dfM1Z2MHZkWlB5UmdrLWlwNjhhVUVkR3o2R0t6dGsya081Ti0tOUYxNE5YOE5fMGhuQWVnd1Nfd1RtNElDQjJSSjZXZFY1Zng4ZHQzdnYtZXVSRHZVOHlndEEyclkxRVdDVXBKWGo4QktCM2tHNTlhQ2c?oc=5",
-   "title": "الشيباني غداة مقتل عناصر من \"أندوف\": الاعتداءات الإسرائيلية تهديد مباشر للاستقرار الإقليمي",
-   "title_en": "Al-Shaibani after killing of UNDOF members: Israeli aggressions a direct threat to regional stability",
-   "image": "",
-   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A7%D9%84%D8%B4%D9%8A%D8%A8%D8%A7%D9%86%D9%8A-%D8%BA%D8%AF%D8%A7%D8%A9-%D9%85%D9%82%D8%AA%D9%84-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D9%85%D9%86-%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D9%87%D8%AF",
-   "published_at": "2026-12-17T11:54:28Z",
-   "via": "google_news",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "الاعتداءات الإسرائيلية",
-     "text_en": "Israeli aggressions",
-     "why_ar": "وصف عدائي للعمليات",
-     "why_en": "Hostile label for the operations"
-    }
-   ],
-   "framing_ar": "يبرز التحذير السوري من تهديد إسرائيل للاستقرار الإقليمي.",
-   "framing_en": "Highlights the Syrian warning of an Israeli threat to regional stability.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQRnRQVndMY0dEZ3hJc0l4NDF4SVJrc0NNb3lYcG9WVWs0SVhVVDJZVlV5MzlKYVN3VXZ0UXlaOTBBLUQtZlRBbjRaY3pJanFfZkswZGVYSEdiOUNQVDNTSEk1bmtkRF9CUHVDU3BfbjdfOVF2emY0dGVLMzFNRV9RR3dTWG9PZ1lhc00zejJIY2FLMFM4amNRR1dmZWNIZGMtVkNReWFWZWYtN094dVFHOEtVemludVFKb2xOS3hpRTVsZ1c5NUNKTXRpZ2I0TXlpZ1ZoZll2ZHpRX2FoRG4tM18zRmoxVHVWTDZFODRZSXYyRXRUYVBYSlN2UXdYSUtkWF9hLWhNekthV25lMnQzV3JRdENRX01FRGhncVRRa0xCMkVrbVFrSHJibUdhUDE1Nl9JcmM5dVBfTlRvb1pkcjZJYUZOcEIxajFQTklqRUFydXhISlBLS3IzT2JBRjl0UlhNZ1pqMnBTd2tPb25vYUYwMm1WVlUyYjktX3piOThWdDMxU1ZFeDBuaUhmeXVfV1BvX3NhcmhzSUlJRVVIWWlvQTRRRlpzbklDMHU1UjFlSFg3T3VrTWtJT1lyN0pTM3I2b05CWnFDNDlBbDlneGRPdWFJVXVpVUlpSVlVdXJFd1I5SElZTGZrX1dHUjVDVVBBY3ZZNA?oc=5",
-   "title": "تركيا تدعو المجتمع الدولي إلى الرد على استهداف الاحتلال قوات حفظ السلام جنوبي سوريا",
-   "title_en": "Turkey calls on the international community to respond to the occupation's targeting of peacekeepers in southern Syria",
-   "image": "",
-   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%82%D9%88%D8%A7%D8%AA",
-   "published_at": "2026-12-17T11:14:56Z",
-   "via": "google_news",
-   "emotion": 45,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "استهداف الاحتلال",
-     "text_en": "the occupation's targeting",
-     "why_ar": "يسمي إسرائيل «الاحتلال» ويوحي بالتعمد",
-     "why_en": "Calls Israel \"the occupation\" and implies intent"
-    }
-   ],
-   "framing_ar": "يقدم القصف كاستهداف متعمد يستدعي رداً دولياً.",
-   "framing_en": "Presents the shelling as deliberate targeting requiring an international response.",
-   "photo": "",
-   "photo_tries": 1
+   "framing_ar": "الحادث ضمن تصعيد إسرائيلي يهدد مصداقية الأمم المتحدة.",
+   "framing_en": "Part of Israeli escalation threatening UN credibility."
   },
   {
    "outlet_id": "al-alam",
@@ -240,30 +222,30 @@
    "photo": "https://media.alalam.ir/uploads/855x495/2026/12/17/179748428273716000.jpg",
    "published_at": "2026-12-17T05:20:49Z",
    "via": "google_news",
-   "emotion": 45,
+   "emotion": 55,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "قوات الاحتلال الاسرائيلي",
      "text_en": "Israeli occupation forces",
-     "why_ar": "تسمية سياسية لإسرائيل",
-     "why_en": "Political label for Israel"
+     "why_ar": "تسمية عدائية",
+     "why_en": "Hostile naming"
     },
     {
      "text": "وزعم جيش الاحتلال",
-     "text_en": "and the occupation army claimed",
-     "why_ar": "يشكك في رواية الخطأ",
-     "why_en": "Casts doubt on the error account"
+     "text_en": "the occupation army claimed",
+     "why_ar": "تشكيك في رواية الخطأ",
+     "why_en": "Casts doubt on accident claim"
     }
    ],
-   "framing_ar": "يعرض الحادث كاعتداء لقوات الاحتلال ويشكك في ادعاء الخطأ.",
-   "framing_en": "Presents it as an occupation forces' attack and doubts the error claim."
+   "framing_ar": "قصف احتلالي لمنشأة أممية مع التشكيك في ادعاء الخطأ.",
+   "framing_en": "Occupation shelling of a UN site, with the error claim doubted."
   },
   {
    "outlet_id": "makan-33",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SZG1BUzhDdkVVWGNuVkZrYWlfOHM1Y3lraHlvRnI5dkVaS0NtTnRXU285NklNTTUzbmhxWEE1M0ZScGJpWHdYeVJnaGNzVFNWMGh0M2h3Q3RrQy1DR0VlTW4zYTRrS0FvXzVXVjFGY2l0R0k?oc=5",
    "title": "مقتل أربعة جنود أمميين بقصف إسرائيلي عن طريق الخطأ ورئيس الأركان يأمر بالتحقيق",
-   "title_en": "Four UN soldiers killed by mistaken Israeli shelling; Chief of Staff orders investigation",
+   "title_en": "Four UN soldiers killed in mistaken Israeli shelling; chief of staff orders investigation",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1131125/",
    "published_at": "2026-12-17T05:18:39Z",
@@ -274,12 +256,12 @@
     {
      "text": "عن طريق الخطأ",
      "text_en": "by mistake",
-     "why_ar": "يقدم رواية الخطأ كحقيقة",
-     "why_en": "States the error account as fact"
+     "why_ar": "يتبنى الرواية العسكرية كحقيقة",
+     "why_en": "Presents the army's account as fact"
     }
    ],
-   "framing_ar": "يقدم الحادث كخطأ مع تحرك القيادة العسكرية للتحقيق.",
-   "framing_en": "Presents it as an error with military leadership ordering a probe.",
+   "framing_ar": "خطأ عرضي تتبعه مساءلة داخلية.",
+   "framing_en": "An accidental error followed by internal accountability.",
    "photo": "",
    "photo_tries": 1
   },
@@ -296,14 +278,14 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "بنيران عرضية",
-     "text_en": "by accidental fire",
-     "why_ar": "يؤكد الطابع غير المقصود في العنوان",
-     "why_en": "Asserts unintentionality in the headline"
+     "text": "نيران عرضية",
+     "text_en": "accidental fire",
+     "why_ar": "يحسم طابع الحادث",
+     "why_en": "Settles the nature of the incident"
     }
    ],
-   "framing_ar": "يصف القتل بأنه نتيجة نيران عرضية.",
-   "framing_en": "Describes the deaths as the result of accidental fire.",
+   "framing_ar": "حادث عرضي بنيران الجيش.",
+   "framing_en": "An accidental army-fire incident.",
    "photo": "",
    "photo_tries": 1
   },
@@ -311,23 +293,16 @@
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONjRnQ0NWSlh0RlB3UkdXc2g3c3h4TkhzaVQ0WHR0SFRJLUwxQ2MtQTNpR3J3WWxkSkh4c3l0ZE9xXzI1bnp2cUNHaVBDOGh3WTRlSEdiWS00Um9DMTY3aEZZSFhfMHJGSmprRDIyRThzWUhLTUZBVjA2X3h0bVJHRFM3XzdlRUZkVlE?oc=5",
    "title": "تحقيق عسكري يكشف ملابسات إصابة مبنى أممي بقذيفة إسرائيلية في سوريا",
-   "title_en": "Military investigation reveals circumstances of Israeli shell hitting a UN building in Syria",
+   "title_en": "Military investigation reveals circumstances of Israeli shell hitting UN building in Syria",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-9e4c5ba7",
    "published_at": "2026-12-16T19:48:43Z",
    "via": "google_news",
    "emotion": 10,
    "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "إصابة مبنى أممي",
-     "text_en": "hitting a UN building",
-     "why_ar": "يركز على المبنى ويغفل القتلى",
-     "why_en": "Focuses on the building, omitting the dead"
-    }
-   ],
-   "framing_ar": "يركز على نتائج التحقيق العسكري الإسرائيلي.",
-   "framing_en": "Focuses on the Israeli military investigation's findings.",
+   "loaded_phrases": [],
+   "framing_ar": "التركيز على التحقيق العسكري الإسرائيلي.",
+   "framing_en": "Centers Israel's military investigation.",
    "photo": "",
    "photo_tries": 1
   },
@@ -338,21 +313,33 @@
    "title_en": "Serious incident in southern Syria.. three UN soldiers killed by Israeli shell on Mount Hermon",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-2e815a6b",
+   "photo": "https://cdn.i24news.tv/uploads/8c/57/27/2e/85/fc/f0/5c/85/19/b7/3a/ab/9a/ac/df/8c57272e85fcf05c8519b73aab9aacdf.jpg",
    "published_at": "2026-12-16T16:25:51Z",
    "via": "google_news",
    "emotion": 20,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يصف الحادث بالخطير دون تحديد مسؤولية مباشرة.",
-   "framing_en": "Calls the incident serious without assigning direct blame.",
-   "photo": "",
-   "photo_tries": 1
+   "loaded_phrases": [
+    {
+     "text": "منطقة الحماية",
+     "text_en": "protection zone",
+     "why_ar": "تسمية إسرائيلية للمنطقة العازلة",
+     "why_en": "Israeli label for the buffer zone"
+    },
+    {
+     "text": "إظهار الوجود العسكري لأغراض دفاعية",
+     "text_en": "showing military presence for defensive purposes",
+     "why_ar": "تبرير دفاعي لإطلاق النار",
+     "why_en": "Defensive justification for the fire"
+    }
+   ],
+   "framing_ar": "حادث مؤسف تعامل معه المسؤولون الإسرائيليون بأسف ومساعدة.",
+   "framing_en": "A regrettable accident met with Israeli regret and aid."
   },
   {
    "outlet_id": "al-monitor",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLUROSHZ5dzRLR2pNcHpqd2ZTSjFPQ29MeVV1VjZtcUk2MjJEV19zcS1fVFBWaGkwTFhZMkVDZGl0UG40RVJpYVdhMnFJUEZYNjVBQS1oVnNEbXc4cU5XMXF3STMtS2V6Zk9HOTk5XzRiNGRSbjhod3hua3ZHZHl5STFJTHJURkVIcUhqaG10bzFaam5iUFBucjhwWmUxckRuMkNZOXJuUDV5SHlDUlRxbVcyVGFNUGFXYm1LdDVFeExnclZSNWJn?oc=5",
    "title": "قصف إسرائيلي يسفر عن مقتل جنديين من قوات حفظ السلام التابعة للأمم المتحدة في سوريا وإصابة 15 آخرين.",
-   "title_en": "Israeli shelling kills two UN peacekeepers in Syria and wounds 15 others",
+   "title_en": "Israeli shelling kills two UN peacekeepers in Syria and wounds 15",
    "image": "",
    "publisher_url": "https://www.al-monitor.com/ar/originals/2026/12/qsf-asrayyly-ysfr-n-mqtl-jndyyn-mn-qwat-hfz-alslam-altabt-llamm-almthdt-fy-swrya",
    "published_at": "2026-12-16T19:17:02Z",
@@ -361,104 +348,70 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "الأضرار غير المقصودة",
-     "text_en": "unintended damage",
-     "why_ar": "صياغة إسرائيلية تخفف وقع الحادث",
-     "why_en": "Israeli wording that softens the incident"
-    },
-    {
      "text": "مسلحين مدججين بالسلاح",
      "text_en": "heavily armed militants",
-     "why_ar": "يبرز التهديد الأمني كسياق",
-     "why_en": "Emphasises the security threat as context"
+     "why_ar": "يبرز التهديد الأمني لتفسير السياق",
+     "why_en": "Stresses security threat as context"
     }
    ],
-   "framing_ar": "ينقل اعتذار إسرائيل ويضع الحادث في سياق التوترات الحدودية والتهديدات المسلحة.",
-   "framing_en": "Reports Israel's apology and sets the incident amid border tensions and armed threats.",
+   "framing_ar": "خطأ إسرائيلي معترف به في سياق توترات أمنية على الحدود.",
+   "framing_en": "An admitted Israeli error set against border security tensions.",
    "photo": "",
    "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "أصابت قذيفة مدفعية إسرائيلية موقعاً أممياً تابعاً لقوة أندوف في جنوب سوريا.",
-   "text_en": "An Israeli artillery shell struck a UN site belonging to UNDOF in southern Syria.",
+   "text_ar": "سقطت قذيفة مدفعية إسرائيلية على موقع تابع لقوة أندوف جنوبي سوريا.",
+   "text_en": "An Israeli artillery shell hit a UNDOF post in southern Syria.",
    "highlights_ar": [
     "قذيفة مدفعية إسرائيلية",
-    "موقعاً أممياً",
-    "جنوب سوريا"
+    "موقع تابع لقوة أندوف"
    ],
    "highlights_en": [
     "Israeli artillery shell",
-    "UN site",
-    "southern Syria"
+    "UNDOF post"
    ]
   },
   {
-   "text_ar": "أسفر القصف عن مقتل جنود من قوات حفظ السلام وإصابة آخرين.",
-   "text_en": "The shelling killed UN peacekeepers and wounded others.",
+   "text_ar": "قُتل جنود من قوات حفظ السلام وأصيب آخرون، والضحايا نيباليون وفق من حدد جنسيتهم.",
+   "text_en": "UN peacekeepers were killed and others wounded; outlets naming them say they were Nepalese.",
    "highlights_ar": [
-    "مقتل جنود من قوات حفظ السلام"
+    "جنود من قوات حفظ السلام",
+    "نيباليون"
    ],
    "highlights_en": [
-    "killed UN peacekeepers"
+    "UN peacekeepers",
+    "Nepalese"
    ]
   },
   {
-   "text_ar": "الضحايا من الكتيبة النيبالية في قوة أندوف.",
-   "text_en": "The victims belonged to the Nepalese contingent of UNDOF.",
+   "text_ar": "الجيش الإسرائيلي أقرّ بإطلاق القذيفة وأعلن فتح تحقيق.",
+   "text_en": "The Israeli army acknowledged firing the shell and opened an investigation.",
    "highlights_ar": [
-    "الكتيبة النيبالية",
-    "أندوف"
-   ],
-   "highlights_en": [
-    "Nepalese contingent",
-    "UNDOF"
-   ]
-  },
-  {
-   "text_ar": "قال الجيش الإسرائيلي إن القصف وقع عن طريق الخطأ وأعلن فتح تحقيق.",
-   "text_en": "The Israeli army said the shelling was a mistake and announced an investigation.",
-   "highlights_ar": [
-    "الجيش الإسرائيلي",
-    "عن طريق الخطأ",
+    "الجيش الإسرائيلي أقرّ",
     "فتح تحقيق"
    ],
    "highlights_en": [
-    "Israeli army",
-    "a mistake",
-    "an investigation"
+    "Israeli army acknowledged",
+    "opened an investigation"
+   ]
+  },
+  {
+   "text_ar": "الخارجية السورية أدانت الحادث ووصفته بالتصعيد أو الانتهاك.",
+   "text_en": "Syria's foreign ministry condemned the incident as escalation or a violation.",
+   "highlights_ar": [
+    "الخارجية السورية"
+   ],
+   "highlights_en": [
+    "Syria's foreign ministry"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "عدد القتلى أربعة جنود أمميين",
-   "claim_en": "Four UN peacekeepers were killed",
-   "asserted_by": [
-    "iran-allies",
-    "israel",
-    "saudi-arabia",
-    "uae"
-   ],
-   "disputed_by": [
-    "israel",
-    "united-states"
-   ],
-   "asserted_by_outlets": [
-    "al-alam",
-    "asharq-al-awsat",
-    "makan-33",
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-monitor",
-    "i24news-arabic"
-   ]
-  },
-  {
-   "claim_ar": "القصف كان خطأً ناجماً عن خطأ في إدخال البيانات وظروف جوية",
-   "claim_en": "The strike was an error caused by a data-entry mistake and weather conditions",
+   "claim_ar": "القصف وقع عن طريق الخطأ.",
+   "claim_en": "The shelling was accidental.",
    "asserted_by": [
     "israel",
     "saudi-arabia",
@@ -480,9 +433,73 @@
    ]
   },
   {
-   "claim_ar": "إطلاق النار كان «وقائياً» لتعطيل مسارات تسلل مسلحين",
-   "claim_en": "The fire was \"preventive\", aimed at disrupting militant infiltration routes",
+   "claim_ar": "عدد القتلى أربعة.",
+   "claim_en": "Four peacekeepers were killed.",
    "asserted_by": [
+    "iran-allies",
+    "israel",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "asharq-al-awsat",
+    "i24news-arabic",
+    "makan-33",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-monitor"
+   ]
+  },
+  {
+   "claim_ar": "عدد المصابين 15.",
+   "claim_en": "Fifteen were wounded.",
+   "asserted_by": [
+    "united-states"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "israel",
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-monitor"
+   ],
+   "disputed_by_outlets": [
+    "al-alam",
+    "asharq-al-awsat",
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "النيران كانت «وقائية» لتعطيل مسارات تسلل مسلحين.",
+   "claim_en": "The fire was 'preventive', aimed at disrupting militant infiltration routes.",
+   "asserted_by": [
+    "saudi-arabia",
+    "united-states"
+   ],
+   "disputed_by": [
+    "israel",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-monitor",
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "i24news-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "إسرائيل قدمت المساعدة الطبية وأجلت المصابين فوراً.",
+   "claim_en": "Israel immediately provided medical aid and evacuated the wounded.",
+   "asserted_by": [
+    "israel",
     "saudi-arabia",
     "united-states"
    ],
@@ -491,26 +508,27 @@
    ],
    "asserted_by_outlets": [
     "al-monitor",
-    "asharq-al-awsat"
+    "asharq-al-awsat",
+    "i24news-arabic"
    ],
    "disputed_by_outlets": [
     "sky-news-arabia"
    ]
   },
   {
-   "claim_ar": "منع سيارات الإسعاف السورية من الوصول إلى الموقع ربما زاد الخسائر",
-   "claim_en": "Syrian ambulances were blocked from the site, possibly raising the toll",
+   "claim_ar": "ولاية أندوف واتفاق 1974 لم يعودا ساريين.",
+   "claim_en": "UNDOF's mandate and the 1974 agreement are no longer valid.",
    "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
     "united-states"
    ],
+   "disputed_by": [
+    "uae"
+   ],
    "asserted_by_outlets": [
-    "sky-news-arabia"
+    "al-monitor"
    ],
    "disputed_by_outlets": [
-    "al-monitor"
+    "sky-news-arabia"
    ]
   }
  ],
@@ -520,8 +538,8 @@
    "concept_en": "Israeli forces",
    "terms": [
     {
-     "term": "قوات الاحتلال الإسرائيلي",
-     "term_en": "Israeli occupation forces",
+     "term": "قوات الاحتلال / جيش الاحتلال",
+     "term_en": "occupation forces / occupation army",
      "camps": [
       "iran-allies",
       "saudi-arabia"
@@ -532,74 +550,29 @@
      ]
     },
     {
-     "term": "الاحتلال",
-     "term_en": "the occupation",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen"
-     ]
-    },
-    {
      "term": "الجيش الإسرائيلي",
      "term_en": "the Israeli army",
      "camps": [
       "israel",
       "saudi-arabia",
-      "uae",
       "united-states"
      ],
      "outlets": [
       "al-monitor",
       "asharq-al-awsat",
-      "makan-33",
-      "sky-news-arabia"
+      "i24news-arabic",
+      "makan-33"
      ]
     }
    ]
   },
   {
-   "concept_ar": "وصف القصف",
-   "concept_en": "Describing the shelling",
+   "concept_ar": "الحادثة",
+   "concept_en": "The incident",
    "terms": [
-    {
-     "term": "نيران عرضية",
-     "term_en": "accidental fire",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
-      "makan-33"
-     ]
-    },
-    {
-     "term": "عن طريق الخطأ",
-     "term_en": "by mistake",
-     "camps": [
-      "israel",
-      "united-states"
-     ],
-     "outlets": [
-      "al-monitor",
-      "makan-33"
-     ]
-    },
     {
      "term": "الاعتداءات الإسرائيلية",
      "term_en": "Israeli aggressions",
-     "camps": [
-      "iran-allies",
-      "uae"
-     ],
-     "outlets": [
-      "al-mayadeen",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "استهداف",
-     "term_en": "targeting",
      "camps": [
       "iran-allies",
       "uae"
@@ -618,41 +591,53 @@
      "outlets": [
       "i24news-arabic"
      ]
+    },
+    {
+     "term": "نيران عرضية",
+     "term_en": "accidental fire",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
     }
    ]
   },
   {
-   "concept_ar": "الرواية الإسرائيلية عن الخطأ",
-   "concept_en": "Israel's error account",
+   "concept_ar": "المنطقة الحدودية",
+   "concept_en": "The border zone",
    "terms": [
     {
-     "term": "زعم",
-     "term_en": "claimed",
+     "term": "منطقة الحماية",
+     "term_en": "protection zone",
      "camps": [
-      "iran-allies"
+      "israel"
      ],
      "outlets": [
-      "al-alam"
+      "i24news-arabic"
      ]
     },
     {
-     "term": "رواية غير مقنعة",
-     "term_en": "unconvincing narrative",
+     "term": "المنطقة العازلة",
+     "term_en": "buffer zone",
+     "camps": [
+      "saudi-arabia",
+      "united-states"
+     ],
+     "outlets": [
+      "al-monitor",
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "منطقة فصل القوات",
+     "term_en": "separation-of-forces zone",
      "camps": [
       "uae"
      ],
      "outlets": [
       "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "أقرت",
-     "term_en": "acknowledged",
-     "camps": [
-      "united-states"
-     ],
-     "outlets": [
-      "al-monitor"
      ]
     }
    ]
@@ -660,90 +645,95 @@
  ],
  "blame_map": [
   {
+   "camp": "iran-allies",
+   "villain_ar": "الاحتلال الإسرائيلي",
+   "villain_en": "The Israeli occupation",
+   "victim_ar": "قوات حفظ السلام وسوريا",
+   "victim_en": "Peacekeepers and Syria",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
    "camp": "saudi-arabia",
-   "villain_ar": "الجيش الإسرائيلي (خطأ في إطلاق النار)",
-   "villain_en": "Israeli army (firing error)",
+   "villain_ar": "خطأ في نيران الجيش الإسرائيلي",
+   "villain_en": "An Israeli army firing error",
    "victim_ar": "جنود حفظ السلام النيباليون",
    "victim_en": "Nepalese peacekeepers",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
-   "camp": "united-states",
-   "villain_ar": "النيران الإسرائيلية",
-   "villain_en": "Israeli fire",
-   "victim_ar": "جنود حفظ السلام",
-   "victim_en": "UN peacekeepers",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
    "camp": "uae",
-   "villain_ar": "إسرائيل وتصعيدها",
-   "villain_en": "Israel and its escalation",
-   "victim_ar": "جنود حفظ السلام وسوريا",
-   "victim_en": "Peacekeepers and Syria",
-   "hero_ar": "الحكومة السورية وضبط النفس",
-   "hero_en": "Syrian government and its restraint"
+   "villain_ar": "التصعيد الإسرائيلي",
+   "villain_en": "Israeli escalation",
+   "victim_ar": "قوات أندوف والسيادة السورية",
+   "victim_en": "UNDOF troops and Syrian sovereignty",
+   "hero_ar": "الدبلوماسية السورية",
+   "hero_en": "Syrian diplomacy"
   },
   {
-   "camp": "iran-allies",
-   "villain_ar": "الاحتلال الإسرائيلي",
-   "villain_en": "Israeli occupation",
-   "victim_ar": "قوات حفظ السلام",
-   "victim_en": "UN peacekeepers",
+   "camp": "united-states",
+   "villain_ar": "نيران المدفعية الإسرائيلية",
+   "villain_en": "Israeli artillery fire",
+   "victim_ar": "جنود حفظ السلام النيباليون",
+   "victim_en": "Nepalese peacekeepers",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "israel",
-   "villain_ar": "لا أحد (خطأ عرضي)",
-   "villain_en": "none (accidental error)",
+   "villain_ar": "لا أحد (حادث عرضي)",
+   "villain_en": "none (accident)",
    "victim_ar": "الجنود الأمميون",
    "victim_en": "UN soldiers",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
+   "hero_ar": "الجيش الإسرائيلي في الإخلاء والتحقيق",
+   "hero_en": "Israeli army, for evacuation and investigation"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (The Israeli army fired the shell that hit the UN site).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الجيش الإسرائيلي أطلق القذيفة التي أصابت الموقع الأممي)."
+   "reason_en": "Backed by the Israeli state, a party to this story (The Israeli army fired the shell).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الجيش الإسرائيلي أطلق القذيفة)."
   },
   {
    "outlet_id": "makan-33",
-   "reason_en": "Backed by the Israeli state, a party to this story (The Israeli army fired the shell that hit the UN site).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الجيش الإسرائيلي أطلق القذيفة التي أصابت الموقع الأممي)."
+   "reason_en": "Backed by the Israeli state, a party to this story (The Israeli army fired the shell).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الجيش الإسرائيلي أطلق القذيفة)."
   }
  ],
  "quiz": {
-  "article_index": 6,
-  "outlet_id": "al-mayadeen",
-  "camp": "iran-allies",
-  "headline": "تركيا تدعو المجتمع الدولي إلى الرد على استهداف الاحتلال قوات حفظ السلام جنوبي سوريا",
-  "headline_en": "Turkey calls on the international community to respond to the occupation's targeting of peacekeepers in southern Syria",
-  "why_en": "The headline uses the term \"الاحتلال\" (the occupation) to refer to Israel instead of naming it.",
-  "why_ar": "يستخدم العنوان كلمة «الاحتلال» للإشارة إلى إسرائيل بدلاً من ذكر اسمها."
+  "article_index": 8,
+  "outlet_id": "makan-33",
+  "camp": "israel",
+  "headline": "مقتل أربعة جنود أمميين بقصف إسرائيلي عن طريق الخطأ ورئيس الأركان يأمر بالتحقيق",
+  "headline_en": "Four UN soldiers killed in mistaken Israeli shelling; chief of staff orders investigation",
+  "why_en": "The headline states the shelling happened \"by mistake\" as settled fact and pairs it with the chief of staff ordering an investigation, adopting the Israeli army's own account of the incident.",
+  "why_ar": "يقدّم العنوان القصف على أنه وقع «عن طريق الخطأ» كحقيقة ثابتة، ويقرنه بأمر رئيس الأركان بالتحقيق، متبنياً بذلك رواية الجيش الإسرائيلي للحادثة."
  },
  "visuals": {
-  "summary_en": "Asharq Al-Awsat showed a wounded UN peacekeeper being wheeled on a stretcher outside an Israeli hospital, putting the casualties and their evacuation in focus, while Sky News Arabia's two photos show Syrian officials speaking, putting Damascus's response at the centre.",
-  "summary_ar": "عرضت الشرق الأوسط جنديًا أمميًا مصابًا يُنقل على نقالة أمام مستشفى إسرائيلي، فوضعت الإصابات وعملية الإخلاء في الواجهة، بينما أظهرت صورتا سكاي نيوز عربية مسؤولَين سوريَّين يتحدثان، فوضعتا الموقف الرسمي لدمشق في المركز.",
+  "summary_en": "Asharq Al-Awsat showed a wounded person in a UN helmet being wheeled into a hospital at night, putting the human cost to peacekeepers in front of the reader; Sky News Arabia showed Syrian officials speaking, foregrounding Damascus's response; i24NEWS Arabic used a calm landscape of snow-capped Mount Hermon, showing the location rather than the incident.",
+  "summary_ar": "عرضت الشرق الأوسط مصاباً يحمل خوذة أممية يُنقل ليلاً إلى مستشفى، فوضعت الكلفة البشرية على جنود حفظ السلام أمام القارئ؛ وعرضت سكاي نيوز عربية مسؤولين سوريين يتحدثون، مبرزةً موقف دمشق؛ واستخدمت i24NEWS العربية مشهداً هادئاً لجبل الشيخ المكسو بالثلوج، فأظهرت المكان لا الحادث.",
   "by_camp": [
    {
     "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed a wounded peacekeeper on a stretcher with an Israeli soldier and medic at a hospital.",
-    "line_ar": "أظهرت الشرق الأوسط جنديًا أمميًا مصابًا على نقالة برفقة جندي ومسعف إسرائيليين عند مستشفى."
+    "line_en": "Asharq Al-Awsat showed a casualty with a UN helmet on a stretcher outside a hospital, centring the injured peacekeepers.",
+    "line_ar": "عرضت الشرق الأوسط مصاباً على نقالة بجانبه خوذة أممية أمام مستشفى، مركّزةً على جنود حفظ السلام المصابين."
    },
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed Syrian officials, one in a TV interview and one at a press podium, foregrounding Damascus's position.",
-    "line_ar": "أظهرت سكاي نيوز عربية مسؤولَين سوريَّين، أحدهما في مقابلة تلفزيونية والآخر في مؤتمر صحفي، مبرزةً موقف دمشق."
+    "line_en": "Sky News Arabia showed two Syrian officials speaking, foregrounding Damascus's political reaction rather than the scene.",
+    "line_ar": "عرضت سكاي نيوز عربية مسؤولَين سوريين يتحدثان، مبرزةً الرد السياسي لدمشق بدلاً من موقع الحادث."
+   },
+   {
+    "camp": "israel",
+    "line_en": "i24NEWS Arabic showed a peaceful view of Mount Hermon with no people or damage, a scenic location shot.",
+    "line_ar": "عرضت i24NEWS العربية منظراً هادئاً لجبل الشيخ بلا أشخاص أو أضرار، صورة للموقع الجغرافي فقط."
    }
   ],
   "images": [
    {
-    "article_index": 0,
+    "article_index": 2,
     "outlet_id": "asharq-al-awsat",
     "camp": "saudi-arabia",
     "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916595.jpeg.webp?VersionId=mdzJMKbT_nAREOxMn7uiV_SzdOscIjGA",
@@ -752,10 +742,10 @@
      "casualties",
      "security_forces"
     ],
-    "description_en": "At night, an Israeli soldier and a paramedic wheel a wounded person on a stretcher, with a blue UN helmet on it, outside an Israeli medical centre.",
-    "description_ar": "ليلًا، يدفع جندي إسرائيلي ومسعف نقالة عليها شخص مصاب وخوذة زرقاء تابعة للأمم المتحدة أمام مركز طبي إسرائيلي.",
-    "emphasis_en": "Puts the injured peacekeepers at the centre, shown being treated by Israeli personnel.",
-    "emphasis_ar": "يضع المصابين من قوات حفظ السلام في الواجهة وهم يتلقون العلاج على يد طواقم إسرائيلية.",
+    "description_en": "At night, medics and a soldier wheel a wounded person on a stretcher, with a blue UN helmet on it, into an Israeli medical centre.",
+    "description_ar": "ليلاً، ينقل مسعفون وجندي مصاباً على نقالة عليها خوذة أممية زرقاء إلى مركز طبي إسرائيلي.",
+    "emphasis_en": "Puts a wounded peacekeeper and the emergency response at the centre.",
+    "emphasis_ar": "يضع جندي حفظ سلام مصاباً والاستجابة الطارئة في الواجهة.",
     "intensity": 2,
     "graphic": true,
     "children_harmed": false,
@@ -763,7 +753,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 3,
+    "article_index": 5,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2026/12/17/1912013/1200/630/1-1912013.jpeg",
@@ -771,10 +761,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "A Syrian official in a suit and glasses speaks in a TV interview against a Damascus city backdrop.",
-    "description_ar": "مسؤول سوري ببدلة ونظارة يتحدث في مقابلة تلفزيونية وخلفه مشهد لمدينة دمشق.",
-    "emphasis_en": "Centres the Syrian official rejecting Israel's account.",
-    "emphasis_ar": "يضع المسؤول السوري الرافض للرواية الإسرائيلية في المركز.",
+    "description_en": "A man in a suit and glasses speaks to camera in a TV screen grab with a city skyline behind him.",
+    "description_ar": "رجل ببدلة ونظارة يتحدث إلى الكاميرا في لقطة تلفزيونية وخلفه مشهد لمدينة.",
+    "emphasis_en": "Shows the Syrian official who rejects Israel's account, focusing on the dispute over the narrative.",
+    "emphasis_ar": "يُظهر المسؤول السوري الرافض للرواية الإسرائيلية، مركّزاً على الخلاف حول الرواية.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -782,7 +772,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 4,
+    "article_index": 6,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2026/11/09/1903647/1200/630/1-1903647.jpg",
@@ -790,15 +780,34 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "A Syrian official speaks at a podium beside the Syrian flag with three red stars.",
-    "description_ar": "مسؤول سوري يتحدث على منصة بجانب العلم السوري ذي النجوم الحمراء الثلاث.",
-    "emphasis_en": "Puts Syria's official warning about escalation in front of the reader.",
-    "emphasis_ar": "يضع التحذير الرسمي السوري من التصعيد أمام القارئ.",
+    "description_en": "A Syrian official speaks at a press podium beside the new Syrian flag.",
+    "description_ar": "مسؤول سوري يتحدث في مؤتمر صحفي بجانب العلم السوري الجديد.",
+    "emphasis_en": "Presents Syria's official warning about escalation through a formal state setting.",
+    "emphasis_ar": "يقدّم تحذير سوريا الرسمي من التصعيد في إطار رسمي للدولة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
     "matches_story": "yes"
+   },
+   {
+    "article_index": 11,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/8c/57/27/2e/85/fc/f0/5c/85/19/b7/3a/ab/9a/ac/df/8c57272e85fcf05c8519b73aab9aacdf.jpg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-2e815a6b",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "A car drives along a winding dirt road through green hills toward snow-covered Mount Hermon.",
+    "description_ar": "سيارة تسير على طريق ترابي متعرج بين تلال خضراء باتجاه جبل الشيخ المغطى بالثلوج.",
+    "emphasis_en": "Shows the geography of the area with no sign of the strike or its victims; likely a file photo.",
+    "emphasis_ar": "يُظهر جغرافيا المنطقة دون أي أثر للقصف أو ضحاياه؛ ويبدو صورة أرشيفية.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
    }
   ]
  }
