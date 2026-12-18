@@ -1,0 +1,354 @@
+{
+ "id": "45449d82741f",
+ "headline_ar": "تصاعد التحريض والاعتداءات ضد المواطنين العرب في إسرائيل",
+ "headline_en": "Rising incitement and attacks against Arab citizens in Israel",
+ "summary_ar": "تتحدث التغطية عن تصاعد التحريض والاعتداءات العنصرية ضد العرب في إسرائيل، وسط تحذيرات ومطالبات بوقفها. وتربط الجزيرة ذلك بخطاب نتنياهو واحتجاجات اليمين ضد حكومة آيزنكوت الجديدة، التي شجب أقطابها العنف وتعهدوا بملاحقة المعتدين.",
+ "summary_en": "Coverage reports rising incitement and racist attacks against Arabs in Israel, amid warnings and calls to stop them. Al Jazeera links this to Netanyahu's rhetoric and right-wing protests against the new Eisenkot government, whose leaders condemned the violence and pledged to pursue attackers.",
+ "first_seen": "2026-12-17T13:41:00Z",
+ "last_updated": "2026-12-18T12:43:47Z",
+ "article_count": 3,
+ "outlet_count": 3,
+ "coverage": {
+  "israel": 2,
+  "qatar": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "uae",
+  "iran-allies",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "qatar",
+   "israel"
+  ],
+  "note_en": "Covered almost only by Qatari-backed outlets and Israeli outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 42,
+ "emotion_by_camp": {
+  "israel": 35,
+  "qatar": 55
+ },
+ "tags": [
+  "Israel",
+  "Arab citizens of Israel",
+  "Racism",
+  "Israeli politics"
+ ],
+ "tags_ar": [
+  "إسرائيل",
+  "المواطنون العرب في إسرائيل",
+  "العنصرية",
+  "السياسة الإسرائيلية"
+ ],
+ "image": {
+  "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797587227.jpg?resize=1920%2C1080&quality=80",
+  "outlet_id": "al-jazeera-arabic",
+  "article_url": "https://www.aljazeera.net/video/2026/12/18/%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d8%aa-%d8%a7%d9%84%d9%8a%d9%85%d9%8a%d9%86-%d8%b6%d8%af-%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d8%aa%d8%ab%d9%8a%d8%b1?traffic_source=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkdSNVUyeFAxbXNnVFhsLWp3d0xJQ0lmY09pQU9SQmZ1azhaVnpPZWtjbURpdUllZTdnQW9EMEVrYUFnNWlROWlXMkNiUE1qQjFqUVowc3dNS0hON0JFS0NvRkFZNjVyS1hLOFJ6dVB2M2h0aGp1SUQ1Tkd0cHRTR050aVFGRkcwY1E?oc=5",
+   "title": "90 حادثة عنصرية وارتفاع التحريض 400%.. تحذيرات من استهداف العرب في إسرائيل",
+   "title_en": "90 racist incidents and a 400% rise in incitement.. warnings of targeting Arabs in Israel",
+   "image": "",
+   "published_at": "2026-12-18T12:43:47Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "استهداف العرب في إسرائيل",
+     "text_en": "targeting of Arabs in Israel",
+     "why_ar": "يصور العرب كهدف مقصود",
+     "why_en": "Frames Arabs as deliberate targets"
+    }
+   ],
+   "framing_ar": "يقدم الخبر كظاهرة مقلقة مدعومة بالأرقام دون تحديد المسؤول.",
+   "framing_en": "Presents a worrying trend backed by figures without naming who is responsible."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/video/2026/12/18/%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d8%aa-%d8%a7%d9%84%d9%8a%d9%85%d9%8a%d9%86-%d8%b6%d8%af-%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d8%aa%d8%ab%d9%8a%d8%b1?traffic_source=rss",
+   "title": "احتجاجات اليمين ضد حكومة آيزنكوت تثير مخاوف استهداف العرب",
+   "title_en": "Right-wing protests against the Eisenkot government raise fears of targeting Arabs",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797587227.jpg?resize=1920%2C1080&quality=80",
+   "published_at": "2026-12-18T07:37:44Z",
+   "via": "rss",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "سفك دماء في الشوارع",
+     "text_en": "bloodshed in the streets",
+     "why_ar": "صورة عنيفة تضخم المخاوف",
+     "why_en": "Violent imagery that heightens fear"
+    },
+    {
+     "text": "التحريض بدأه بنيامين نتنياهو",
+     "text_en": "the incitement was started by Benjamin Netanyahu",
+     "why_ar": "ينسب المسؤولية مباشرة لشخص محدد",
+     "why_en": "Directly assigns responsibility to one person"
+    },
+    {
+     "text": "نزع الشرعية",
+     "text_en": "delegitimize",
+     "why_ar": "يتهم نتنياهو بتقويض إنجاز العرب الانتخابي",
+     "why_en": "Accuses Netanyahu of undermining Arabs' electoral gain"
+    }
+   ],
+   "framing_ar": "يربط العنف ضد العرب بتحريض نتنياهو واليمين بعد إنجاز الأحزاب العربية الانتخابي.",
+   "framing_en": "Links violence against Arabs to incitement by Netanyahu and the right after Arab parties' electoral success."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHc3hRbzQ5VFA5N1hVbkRzUWJxdWh5WmE1UXVjZzhHSE5yeFByMTNVa0xtbUJLQ2VLUVpmREp1NzBCMHY0bVQ5Ym12SFVTTVBXc1FscFBMNGlvY0p2RzRTbXhuNmNBLTNMa2lHSTlONEEybDA?oc=5",
+   "title": "مطالبات بوقف الاعتداءات العنصرية والتحريض ضد المواطنين العرب",
+   "title_en": "Calls to stop racist assaults and incitement against Arab citizens",
+   "image": "",
+   "published_at": "2026-12-17T13:41:00Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الاعتداءات العنصرية",
+     "text_en": "racist assaults",
+     "why_ar": "يصف الاعتداءات بالعنصرية صراحة",
+     "why_en": "Explicitly labels the attacks as racist"
+    }
+   ],
+   "framing_ar": "يركز على المطالبات بوقف الاعتداءات ويصف العرب بالمواطنين.",
+   "framing_en": "Focuses on calls to halt the attacks and describes Arabs as citizens."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "يتصاعد التحريض ضد العرب في إسرائيل.",
+   "text_en": "Incitement against Arabs in Israel is rising.",
+   "highlights_ar": [
+    "التحريض",
+    "العرب في إسرائيل"
+   ],
+   "highlights_en": [
+    "Incitement",
+    "Arabs in Israel"
+   ]
+  },
+  {
+   "text_ar": "وقعت اعتداءات تستهدف مواطنين عربا.",
+   "text_en": "Attacks have targeted Arab citizens.",
+   "highlights_ar": [
+    "اعتداءات",
+    "مواطنين عربا"
+   ],
+   "highlights_en": [
+    "Attacks",
+    "Arab citizens"
+   ]
+  },
+  {
+   "text_ar": "هناك تحذيرات ومطالبات بوقف استهداف العرب.",
+   "text_en": "There are warnings and calls to stop the targeting of Arabs.",
+   "highlights_ar": [
+    "تحذيرات ومطالبات",
+    "استهداف العرب"
+   ],
+   "highlights_en": [
+    "warnings and calls",
+    "targeting of Arabs"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "سُجلت 90 حادثة عنصرية وارتفع التحريض بنسبة 400%.",
+   "claim_en": "90 racist incidents were recorded and incitement rose by 400%.",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "بدأ نتنياهو التحريض بوصف النواب العرب بداعمي الإرهاب بعد الانتخابات.",
+   "claim_en": "Netanyahu started the incitement by calling Arab MKs terror supporters after the elections.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "احتجاجات اليمين ضد حكومة آيزنكوت هي مصدر المخاوف من استهداف العرب.",
+   "claim_en": "Right-wing protests against the Eisenkot government are the source of fears of targeting Arabs.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الفئة المستهدفة",
+   "concept_en": "The targeted population",
+   "terms": [
+    {
+     "term": "العرب في إسرائيل",
+     "term_en": "Arabs in Israel",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "المواطنين العرب",
+     "term_en": "Arab citizens",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
+    {
+     "term": "عابري سبيل عربا",
+     "term_en": "Arab passers-by",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الاعتداءات",
+   "concept_en": "The attacks",
+   "terms": [
+    {
+     "term": "حادثة عنصرية",
+     "term_en": "racist incident",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "الاعتداءات العنصرية",
+     "term_en": "racist assaults",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
+    {
+     "term": "سفك دماء في الشوارع",
+     "term_en": "bloodshed in the streets",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "israel",
+   "villain_ar": "المحرضون ومرتكبو الاعتداءات العنصرية (دون تسمية)",
+   "villain_en": "Inciters and perpetrators of racist attacks (unnamed)",
+   "victim_ar": "المواطنون العرب",
+   "victim_en": "Arab citizens",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "نتنياهو واليمين الإسرائيلي",
+   "villain_en": "Netanyahu and the Israeli right",
+   "victim_ar": "العرب ونوابهم في الكنيست",
+   "victim_en": "Arabs and their Knesset members",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "i24news-arabic",
+   "reason_en": "Backed by the Israeli state, a party to this story (The state where events occur; its government and politicians are parties to the incitement and the response).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الدولة التي تجري فيها الأحداث، وحكومتها وسياسيوها أطراف في التحريض والرد عليه)."
+  },
+  {
+   "outlet_id": "makan-33",
+   "reason_en": "Backed by the Israeli state, a party to this story (The state where events occur; its government and politicians are parties to the incitement and the response).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الدولة التي تجري فيها الأحداث، وحكومتها وسياسيوها أطراف في التحريض والرد عليه)."
+  }
+ ],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-jazeera-arabic",
+  "camp": "qatar",
+  "headline": "احتجاجات اليمين ضد حكومة آيزنكوت تثير مخاوف استهداف العرب",
+  "headline_en": "Right-wing protests against the Eisenkot government raise fears of targeting Arabs",
+  "why_en": "The headline ties the threat to Arabs directly to right-wing protests against the Eisenkot government, framing the story through Israeli political conflict rather than only reporting the incidents.",
+  "why_ar": "يربط العنوان الخطر على العرب مباشرة باحتجاجات اليمين ضد حكومة آيزنكوت، فيقدّم القصة من خلال الصراع السياسي الإسرائيلي بدلاً من الاكتفاء بنقل الحوادث."
+ },
+ "visuals": {
+  "summary_en": "Only Al Jazeera Arabic's photo is available: a large night-time right-wing street protest with Israeli flags, smoke and a small fire among cars, putting the protesting crowd, rather than any attack victims, at the centre.",
+  "summary_ar": "تتوفر صورة الجزيرة وحدها، وتُظهر احتجاجاً يمينياً ليلياً حاشداً بأعلام إسرائيلية ودخان ونار صغيرة بين السيارات، فتضع الحشد المحتج في الواجهة لا ضحايا الاعتداءات.",
+  "by_camp": [
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera Arabic showed a dense nighttime right-wing protest with Israeli flags and a small fire, highlighting the protest movement it links to the attacks.",
+    "line_ar": "عرضت الجزيرة احتجاجاً يمينياً ليلياً كثيفاً بأعلام إسرائيلية ونار صغيرة، مبرزةً حراك الاحتجاج الذي تربطه بالاعتداءات."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 1,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797587227.jpg?resize=1920%2C1080&quality=80",
+    "article_url": "https://www.aljazeera.net/video/2026/12/18/%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d8%aa-%d8%a7%d9%84%d9%8a%d9%85%d9%8a%d9%86-%d8%b6%d8%af-%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d8%aa%d8%ab%d9%8a%d8%b1?traffic_source=rss",
+    "depicts": [
+     "crowds_protest"
+    ],
+    "description_en": "A packed nighttime street protest, many men in kippahs waving Israeli flags among stalled cars, with smoke rising from a small fire.",
+    "description_ar": "احتجاج ليلي مكتظ في شارع، يرفع فيه كثيرون يعتمرون القلنسوات أعلاماً إسرائيلية بين سيارات متوقفة، مع دخان يتصاعد من نار صغيرة.",
+    "emphasis_en": "Puts the scale and heated mood of the right-wing protests in front of the reader, rather than the Arab citizens reported as targets.",
+    "emphasis_ar": "تضع حجم الاحتجاجات اليمينية وأجواءها المتوترة أمام القارئ، بدلاً من المواطنين العرب المذكورين كمستهدفين.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

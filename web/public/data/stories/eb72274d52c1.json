@@ -1,44 +1,44 @@
 {
  "id": "eb72274d52c1",
- "headline_ar": "تقارير عن تخطيط عسكري أميركي لعملية محتملة ضد القيادة الكوبية",
- "headline_en": "Reports of US military planning for a possible operation against Cuba's leadership",
- "summary_ar": "نقلت تقارير إعلامية أميركية عن مسؤولين أن واشنطن تجري تخطيطا عسكريا رفيع المستوى لعملية محتملة في كوبا تركز على القوات الخاصة. وقال مسؤول أميركي إن أعضاء في الحكومة الكوبية طلبوا مساعدة واشنطن لمغادرة البلاد، وسط تصاعد الضغوط الأميركية وتحذيرات هافانا.",
- "summary_en": "US media reports, citing officials, say Washington is carrying out high-level military planning for a possible operation in Cuba focused on special forces. A US official said members of Cuba's government asked Washington for help leaving the country, amid mounting US pressure and warnings from Havana.",
+ "headline_ar": "تقارير عن تخطيط عسكري أميركي ضد القيادة الكوبية وهافانا تكثف استعداداتها الدفاعية",
+ "headline_en": "Reports of US military planning against Cuba's leadership as Havana steps up defense preparations",
+ "summary_ar": "نقلت وسائل إعلام عن مصادر أميركية أن واشنطن تجري تخطيطاً عسكرياً لعملية محتملة في كوبا قد تستهدف قيادتها، وسط تشديد العقوبات والضغوط. وأعلنت كوبا تحديث خططها الدفاعية وتكثيف استعداداتها العسكرية، فيما أفاد مسؤول أميركي بأن أعضاء في الحكومة الكوبية طلبوا المساعدة لمغادرة البلاد.",
+ "summary_en": "Outlets cite US sources saying Washington is conducting military planning for a possible operation in Cuba, possibly aimed at its leadership, amid tightening sanctions and pressure. Cuba said it updated its defense plans and intensified military preparations, while a US official said members of the Cuban government sought help to leave the country.",
  "first_seen": "2026-12-16T21:57:00Z",
- "last_updated": "2026-12-18T02:27:44Z",
- "article_count": 5,
+ "last_updated": "2026-12-18T05:42:26Z",
+ "article_count": 6,
  "outlet_count": 5,
  "coverage": {
-  "uae": 1,
+  "iran-allies": 1,
+  "uae": 2,
   "european": 2,
-  "united-states": 1,
-  "qatar": 1
+  "united-states": 1
  },
  "missing_camps": [
   "saudi-arabia",
-  "iran-allies",
+  "qatar",
   "israel",
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 32,
+ "emotion_avg": 21,
  "emotion_by_camp": {
+  "iran-allies": 20,
   "uae": 15,
-  "european": 38,
-  "united-states": 25,
-  "qatar": 45
+  "european": 30,
+  "united-states": 15
  },
  "tags": [
   "Cuba",
   "United States",
-  "Regime change",
-  "Military"
+  "Military",
+  "Sanctions"
  ],
  "tags_ar": [
   "كوبا",
   "الولايات المتحدة",
-  "تغيير النظام",
-  "الشؤون العسكرية"
+  "عسكري",
+  "العقوبات"
  ],
  "image": {
   "url": "https://static.dw.com/image/80227008_6.jpg",
@@ -47,247 +47,229 @@
  },
  "articles": [
   {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxOelZaNFAtcDFHY1k5aXRXWi03S3BWTzVoUlBsRmFvRTZPME1ZZFRJa2RMRUVUaEhPMFBzWmlqSmt4YnhHVFE1QlVPa2NWdEV5UWdHclByazlqYWNleHRidFQwN20xdWhyUjBnc05JVVNKeUhiNWxIdmlUUm9DTWNxX0tCM1FBX3Z5U2FmWWtDbF9sNFFNT3czT2FKZldReGtyekNWZE16aTJoSHVpN0s3TjU5MFBibE9XRDM1LW0wc1F0QjNRUTFabFhvazJLOV9HdGROU1RJeUVBenB1OEpNYzFhbnN4cV9pRXRpYndLS3lpWF9YY1RONXBuclhKOGhvY1RGd3ZIYXNYR05GaUZTUXdnSHJQZW1zRkpRLXNCX3M3cHRnYW5fVTdoRldIaC05OHBJcEFtNXFxT2lkZTk0RmdrZnM5NG5KYnZsYURhLTBXdW11cy1COW40b0JWZ2NJT0MxOEdROVY2MHEta1c3SlgxdFpZNXRhMHVvMkM5TWN3ZlgxMEYyNEk1YzdQOHFwMzVJRXVEV3U0cEMxSF9sNEVvcDF5eUhUMzg0dXFSQnhJcmRvdnZjN0dzQWdwMm94cXJHd0NIVE5OU19JSnhjemUxc0FSQ0lyd0FSNHJqOVEtQzI4LWd4N0pSUGVKdVN0OHpGWjF0NA?oc=5",
+   "title": "تحسّباً لهجمات أميركية محتملة.. كوبا تحدّث خططها الدفاعية وتكثّف استعداداتها العسكرية",
+   "title_en": "Bracing for possible American attacks.. Cuba updates its defense plans and intensifies its military preparations",
+   "image": "",
+   "published_at": "2026-12-18T05:42:26Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقدم الخبر من زاوية كوبا التي تستعد لصد هجمات أميركية محتملة.",
+   "framing_en": "Frames the story from Cuba's side, preparing to repel possible US attacks."
+  },
+  {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/world/1912069-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9-%D8%B6%D8%AF-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D8%A8%D9%8A%D8%A9",
    "title": "تقرير: تخطيط عسكري أميركي لعملية محتملة ضد القيادة الكوبية",
-   "title_en": "Report: US military planning for possible operation against Cuban leadership",
+   "title_en": "Report: US military planning for a possible operation against the Cuban leadership",
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912068/1200/630/1-1912068.jpg",
    "published_at": "2026-12-18T02:27:44Z",
    "via": "rss",
    "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تقرير إخباري هادئ يركز على تفاصيل التخطيط العسكري والقنوات الدبلوماسية السرية.",
-   "framing_en": "A calm report focused on military planning details and secret diplomatic channels."
+   "framing_ar": "تنقل تفاصيل تقرير CNN عن التخطيط الأميركي والقنوات السرية مع مسؤولين كوبيين بأسلوب إخباري.",
+   "framing_en": "Relays CNN's report on US planning and secret channels with Cuban officials in a factual tone."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1912067-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B3%D8%A8%D8%A7-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9",
+   "title": "كوبا تعزز استعداداتها العسكرية تحسبا لهجمات أميركية محتملة",
+   "title_en": "Cuba boosts its military preparations in anticipation of possible American attacks",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912066/1200/630/1-1912066.jpg",
+   "published_at": "2026-12-18T00:07:03Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الجزيرة التي يحكمها نظام شيوعي",
+     "text_en": "the island ruled by a communist regime",
+     "why_ar": "وصف يبرز الطابع الأيديولوجي للحكم الكوبي.",
+     "why_en": "Highlights the ideological nature of Cuba's rule."
+    }
+   ],
+   "framing_ar": "تعرض الاستعدادات الكوبية كرد على تصعيد أميركي مع الإشارة إلى أزمة كوبا الاقتصادية.",
+   "framing_en": "Presents Cuba's preparations as a response to US escalation, noting Cuba's economic crisis."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261218-%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D8%A8%D9%8A%D8%A9-%D9%8A%D8%B7%D9%84%D8%A8%D9%88%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%84%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF",
-   "title": "كوبا: قياديون في النظام الشيوعي طلبوا مساعدة واشنطن للفرار من البلاد",
-   "title_en": "Cuba: Communist regime leaders asked Washington's help to flee the country",
+   "title": "كوبا: مسؤول أمريكي يكشف أن قياديين في النظام الشيوعي طلبوا مساعدة واشنطن للفرار من البلاد",
+   "title_en": "Cuba: US official reveals that leaders of the communist regime asked Washington's help to flee the country",
    "image": "https://s.france24.com/media/display/9ca83e9a-fa7b-11f1-b5d6-93f4f5b28d02/w:1024/p:16x9/Cuba-18.jpeg",
    "published_at": "2026-12-18T00:41:19Z",
    "via": "rss",
-   "emotion": 35,
-   "emotion_label": "charged",
+   "emotion": 30,
+   "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "النظام الشيوعي",
      "text_en": "the communist regime",
-     "why_ar": "وصف أيديولوجي سلبي للحكومة",
-     "why_en": "Ideologically negative label for the government"
+     "why_ar": "تسمية سلبية للحكومة الكوبية.",
+     "why_en": "A pejorative label for the Cuban government."
     },
     {
      "text": "للفرار من البلاد",
      "text_en": "to flee the country",
-     "why_ar": "يوحي بهروب القادة وانهيارهم",
-     "why_en": "Implies leaders escaping and collapsing"
+     "why_ar": "توحي بانهيار وهروب القيادة.",
+     "why_en": "Suggests a collapsing leadership on the run."
     }
    ],
-   "framing_ar": "يقدم الحدث كتصدع داخل القيادة الكوبية تحت الضغط الأميركي.",
-   "framing_en": "Frames the event as cracks in Cuba's leadership under US pressure."
+   "framing_ar": "تركز على تصدع القيادة الكوبية وسعي بعض أعضائها للفرار تحت الضغط الأميركي.",
+   "framing_en": "Focuses on cracks in Cuba's leadership, with some members seeking to flee under US pressure."
   },
   {
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd010MTBMdnRQVmU5OHQtbm9pLTcxcWo4ckhvbEZLZURsMUw2cE8wQTJETGN6SzhwVU9jR1B5NG9aSUluQkhzS05OWWg1OTJvU3VkRFRrS2dlX0lXc3VTWGhuVERESFV3QUVrZm91clBGVWZ5ZmVVN1RfVUxLYmZ6MWxiaGFRX1k3bjktbjhLQ2pSVFZMZ0lYRDRFTzZOaWltWXhIdENIWmFaWHBlbEFWVnIyMjBvOUNBTFFBdC1HZGI5eHc?oc=5",
    "title": "\"أمريكا تخطط لعملية عسكرية محتملة في كوبا\".. مصادر تكشف لـCNN التفاصيل",
-   "title_en": "\"America is planning a possible military operation in Cuba\".. Sources reveal details to CNN",
+   "title_en": "\"America plans a possible military operation in Cuba\".. Sources reveal the details to CNN",
    "image": "",
-   "published_at": "2026-12-18T00:05:46Z",
+   "published_at": "2026-12-18T00:03:24Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يقدم الخبر كسبق صحفي مستند إلى مصادر خاصة.",
-   "framing_en": "Presents the story as an exclusive based on its own sources."
-  },
-  {
-   "outlet_id": "al-jazeera-arabic",
-   "url": "https://www.aljazeera.net/news/2026/12/18/%d8%b9%d8%a7%d8%ac%d9%84-%d8%b3%d9%8a-%d8%a5%d9%86-%d8%a5%d9%86-%d8%b9%d9%86-%d9%85%d8%b3%d8%a4%d9%88%d9%84%d9%8a%d9%86-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d9%8a%d9%86?traffic_source=rss",
-   "title": "هل اقتربت ساعة الصفر؟.. كوبا تحدّث دفاعاتها تأهبا لعمل عسكري أمريكي",
-   "title_en": "Has zero hour approached?.. Cuba updates its defenses bracing for US military action",
-   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b221d1ee3-1797397790.jpg?resize=1920%2C1440",
-   "published_at": "2026-12-17T20:22:49Z",
-   "via": "rss",
-   "emotion": 45,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "هل اقتربت ساعة الصفر؟",
-     "text_en": "Has zero hour approached?",
-     "why_ar": "عنوان درامي يوحي بهجوم وشيك",
-     "why_en": "Dramatic headline suggesting an imminent attack"
-    },
-    {
-     "text": "\"النظام الكوبي\"",
-     "text_en": "\"the Cuban regime\"",
-     "why_ar": "وضع المصطلح بين علامتي تنصيص ينأى عن التسمية الأميركية",
-     "why_en": "Quotation marks distance the outlet from the US label"
-    },
-    {
-     "text": "تهديدا استثنائيا",
-     "text_en": "an extraordinary threat",
-     "why_ar": "اقتباس لخطاب ترامب التصعيدي",
-     "why_en": "Quotes Trump's escalatory rhetoric"
-    }
-   ],
-   "framing_ar": "يبرز التهديد الأميركي واستعداد كوبا الدفاعي وتنديدها بالطلعات الاستطلاعية.",
-   "framing_en": "Highlights the US threat, Cuba's defensive preparations and its condemnation of surveillance flights."
+   "framing_ar": "تقدم الخبر كسبق صحفي يستند إلى مصادر أميركية.",
+   "framing_en": "Presents the story as an exclusive based on US sources."
   },
   {
    "outlet_id": "dw-arabic",
    "url": "https://www.dw.com/ar/بعد-فنزويلا-هل-يستعد-ترامب-لتغيير-النظام-في-كوبا؟-وما-علاقة-تركيا؟/a-80239253?maca=ara-rss-ar-all-1125-xml-mrss",
    "title": "بعد فنزويلا.. هل يستعد ترامب لتغيير النظام في كوبا؟ وما علاقة تركيا؟",
-   "title_en": "After Venezuela.. Is Trump preparing for regime change in Cuba? And what does Turkey have to do with it?",
+   "title_en": "After Venezuela.. Is Trump preparing regime change in Cuba? And what does Turkey have to do with it?",
    "image": "https://static.dw.com/image/80227008_6.jpg",
    "published_at": "2026-12-16T21:57:00Z",
    "via": "rss",
-   "emotion": 40,
-   "emotion_label": "charged",
+   "emotion": 30,
+   "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "ديكتاتور فنزويلا",
-     "text_en": "Venezuela's dictator",
-     "why_ar": "وصف سلبي صريح لمادورو",
-     "why_en": "Explicitly negative label for Maduro"
+     "text": "ديكتاتور فنزويلا نيكولاس مادورو",
+     "text_en": "Venezuela's dictator Nicolás Maduro",
+     "why_ar": "وصف حكمي لمادورو.",
+     "why_en": "A judgmental label for Maduro."
     },
     {
-     "text": "تغيير النظام",
-     "text_en": "regime change",
-     "why_ar": "مصطلح سياسي مشحون",
-     "why_en": "Politically loaded term"
+     "text": "قد يحدث لكم ما حدث للرئيس الفنزويلي",
+     "text_en": "what happened to the Venezuelan president may happen to you",
+     "why_ar": "صياغة تهديدية تفسيرية للرسالة الأميركية.",
+     "why_en": "An interpretive, threatening rendering of the US message."
     },
     {
      "text": "الهزيمة الساحقة",
      "text_en": "the crushing defeat",
-     "why_ar": "وصف قوي لخسارة ترامب الانتخابية لتفسير دوافعه",
-     "why_en": "Strong wording of Trump's election loss to explain his motives"
+     "why_ar": "وصف قوي لخسارة ترامب الانتخابية.",
+     "why_en": "Strong wording for Trump's electoral loss."
     }
    ],
-   "framing_ar": "تحليل يربط الخطط بسابقة فنزويلا ودوافع ترامب الداخلية وخيار المنفى في تركيا.",
-   "framing_en": "An analysis linking the plans to the Venezuela precedent, Trump's domestic motives and the Turkey exile option."
+   "framing_ar": "تحلل الخطط كمسعى لتغيير النظام بدوافع سياسية داخلية لترامب، مع عروض نفي للقادة عبر تركيا.",
+   "framing_en": "Analyzes the plans as a regime-change push driven partly by Trump's domestic politics, with exile offers via Turkey."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "تفيد تقارير بأن الولايات المتحدة تخطط لـعملية عسكرية محتملة في كوبا.",
-   "text_en": "Reports say the United States is planning a possible military operation in Cuba.",
+   "text_ar": "كوبا أعلنت تحديث خططها الدفاعية وتكثيف استعداداتها العسكرية تحسباً لهجمات أميركية محتملة.",
+   "text_en": "Cuba announced it had updated its defense plans and intensified military preparations against possible US attacks.",
    "highlights_ar": [
-    "الولايات المتحدة",
-    "عملية عسكرية محتملة في كوبا"
+    "كوبا",
+    "تحديث خططها الدفاعية"
    ],
    "highlights_en": [
-    "United States",
-    "possible military operation in Cuba"
+    "Cuba",
+    "updated its defense plans"
    ]
   },
   {
-   "text_ar": "قال مسؤول أميركي إن أعضاء في الحكومة الكوبية طلبوا المساعدة لمغادرة البلاد.",
-   "text_en": "A US official said members of Cuba's government sought help to leave the country.",
+   "text_ar": "تقارير تفيد بأن الولايات المتحدة تخطط لـعملية عسكرية محتملة في كوبا.",
+   "text_en": "Reports say the United States is planning a possible military operation in Cuba.",
+   "highlights_ar": [
+    "الولايات المتحدة",
+    "عملية عسكرية محتملة"
+   ],
+   "highlights_en": [
+    "United States",
+    "possible military operation"
+   ]
+  },
+  {
+   "text_ar": "إدارة ترامب كثفت الضغوط والعقوبات على القيادة الكوبية.",
+   "text_en": "The Trump administration has intensified pressure and sanctions on Cuba's leadership.",
+   "highlights_ar": [
+    "إدارة ترامب",
+    "الضغوط والعقوبات"
+   ],
+   "highlights_en": [
+    "Trump administration",
+    "pressure and sanctions"
+   ]
+  },
+  {
+   "text_ar": "مسؤول أميركي قال إن أعضاء في الحكومة الكوبية طلبوا مساعدة واشنطن لمغادرة البلاد.",
+   "text_en": "A US official said members of the Cuban government asked Washington for help leaving the country.",
    "highlights_ar": [
     "مسؤول أميركي",
     "أعضاء في الحكومة الكوبية"
    ],
    "highlights_en": [
     "US official",
-    "members of Cuba's government"
-   ]
-  },
-  {
-   "text_ar": "إدارة ترامب تكثف الضغوط على قادة كوبا.",
-   "text_en": "The Trump administration is stepping up pressure on Cuba's leaders.",
-   "highlights_ar": [
-    "إدارة ترامب",
-    "الضغوط"
-   ],
-   "highlights_en": [
-    "Trump administration",
-    "pressure"
+    "members of the Cuban government"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "عرضت واشنطن على قادة كوبيين المنفى في تركيا.",
-   "claim_en": "Washington offered Cuban leaders exile in Turkey.",
+   "claim_ar": "خطط الإطاحة بالقيادة الكوبية معروضة على ترامب وروبيو للموافقة وقد تُنفذ قبل نهاية العام.",
+   "claim_en": "Plans to topple Cuba's leadership are before Trump and Rubio for approval and could be carried out before year-end.",
    "asserted_by": [
-    "european",
-    "qatar"
+    "european"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "uae"
+   ],
    "asserted_by_outlets": [
-    "al-jazeera-arabic",
     "dw-arabic"
    ],
-   "disputed_by_outlets": []
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
   },
   {
-   "claim_ar": "رفض الجانب الكوبي عرض النقل إلى بلد ثالث.",
-   "claim_en": "The Cuban side rejected the offer of relocation to a third country.",
+   "claim_ar": "أهداف العملية وتوقيتها لا يزالان غير واضحين، وإزاحة القيادة هدف محتمل فقط.",
+   "claim_en": "The operation's goals and timing remain unclear; removing the leadership is only a possible aim.",
    "asserted_by": [
-    "qatar"
+    "uae"
    ],
    "disputed_by": [
     "european"
    ],
    "asserted_by_outlets": [
-    "al-jazeera-arabic"
+    "sky-news-arabia"
    ],
    "disputed_by_outlets": [
     "dw-arabic"
    ]
   },
   {
-   "claim_ar": "قد يحدث توغل عسكري في كوبا قبل نهاية العام.",
-   "claim_en": "A military incursion into Cuba could happen before year's end.",
-   "asserted_by": [
-    "european",
-    "qatar"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-jazeera-arabic",
-    "dw-arabic"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "قال ترامب إن حكومته لا تفكر حاليا في تدخل عسكري وشيك في كوبا.",
+   "claim_ar": "ترامب قال إن حكومته لا تفكر حالياً في تدخل عسكري وشيك في كوبا.",
    "claim_en": "Trump said his government is not currently considering imminent military intervention in Cuba.",
    "asserted_by": [
     "european"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "uae",
+    "united-states"
+   ],
    "asserted_by_outlets": [
     "dw-arabic"
    ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "المحادثات السرية مع حفيد راؤول كاسترو أحرزت بعض التقدم لكنه لا يملك قدرة قيادة التحول.",
-   "claim_en": "Secret talks with Raúl Castro's grandson made some progress, but he lacks the capacity to lead a transition.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
+   "disputed_by_outlets": [
+    "cnn-arabic",
     "sky-news-arabia"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "تحذر هافانا من عدوان عسكري وتندد بطلعات استطلاع أميركية حول الجزيرة.",
-   "claim_en": "Havana warns of military aggression and condemns US reconnaissance flights around the island.",
-   "asserted_by": [
-    "european",
-    "qatar"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-jazeera-arabic",
-    "france-24-arabic"
-   ],
-   "disputed_by_outlets": []
+   ]
   }
  ],
  "word_choices": [
@@ -295,6 +277,18 @@
    "concept_ar": "الحكومة الكوبية",
    "concept_en": "Cuba's government",
    "terms": [
+    {
+     "term": "النظام الشيوعي",
+     "term_en": "the communist regime",
+     "camps": [
+      "european",
+      "uae"
+     ],
+     "outlets": [
+      "france-24-arabic",
+      "sky-news-arabia"
+     ]
+    },
     {
      "term": "القيادة الكوبية",
      "term_en": "the Cuban leadership",
@@ -308,71 +302,47 @@
      ]
     },
     {
-     "term": "النظام الشيوعي",
-     "term_en": "the communist regime",
+     "term": "الحكومة الكوبية",
+     "term_en": "the Cuban government",
      "camps": [
-      "european"
+      "european",
+      "uae"
      ],
      "outlets": [
-      "france-24-arabic"
-     ]
-    },
-    {
-     "term": "\"النظام الكوبي\"",
-     "term_en": "\"the Cuban regime\" (in quotes)",
-     "camps": [
-      "qatar"
-     ],
-     "outlets": [
-      "al-jazeera-arabic"
-     ]
-    },
-    {
-     "term": "القيادة الشيوعية",
-     "term_en": "the communist leadership",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "dw-arabic"
+      "france-24-arabic",
+      "sky-news-arabia"
      ]
     }
    ]
   },
   {
-   "concept_ar": "الخطوة العسكرية الأميركية",
-   "concept_en": "The US military move",
+   "concept_ar": "الإجراء الأميركي المحتمل",
+   "concept_en": "Possible US action",
    "terms": [
+    {
+     "term": "هجمات أميركية محتملة",
+     "term_en": "possible American attacks",
+     "camps": [
+      "iran-allies",
+      "uae"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "sky-news-arabia"
+     ]
+    },
     {
      "term": "عملية عسكرية محتملة",
      "term_en": "possible military operation",
      "camps": [
+      "european",
       "uae",
       "united-states"
      ],
      "outlets": [
       "cnn-arabic",
+      "dw-arabic",
       "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "عدوان عسكري",
-     "term_en": "military aggression",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "france-24-arabic"
-     ]
-    },
-    {
-     "term": "توغل عسكري",
-     "term_en": "military incursion",
-     "camps": [
-      "qatar"
-     ],
-     "outlets": [
-      "al-jazeera-arabic"
      ]
     },
     {
@@ -384,28 +354,10 @@
      "outlets": [
       "dw-arabic"
      ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "مغادرة المسؤولين الكوبيين",
-   "concept_en": "Cuban officials leaving",
-   "terms": [
-    {
-     "term": "مغادرة البلاد",
-     "term_en": "leaving the country",
-     "camps": [
-      "qatar",
-      "uae"
-     ],
-     "outlets": [
-      "al-jazeera-arabic",
-      "sky-news-arabia"
-     ]
     },
     {
-     "term": "الفرار من البلاد",
-     "term_en": "fleeing the country",
+     "term": "عدوان عسكري",
+     "term_en": "military aggression",
      "camps": [
       "european"
      ],
@@ -416,19 +368,9 @@
    ]
   },
   {
-   "concept_ar": "مادورو",
-   "concept_en": "Maduro",
+   "concept_ar": "نيكولاس مادورو",
+   "concept_en": "Nicolás Maduro",
    "terms": [
-    {
-     "term": "الرئيس الفنزويلي السابق",
-     "term_en": "former Venezuelan president",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    },
     {
      "term": "ديكتاتور فنزويلا",
      "term_en": "Venezuela's dictator",
@@ -438,81 +380,86 @@
      "outlets": [
       "dw-arabic"
      ]
+    },
+    {
+     "term": "الرئيس الفنزويلي السابق",
+     "term_en": "the former Venezuelan president",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
     }
    ]
   }
  ],
  "blame_map": [
   {
+   "camp": "iran-allies",
+   "villain_ar": "الولايات المتحدة (هجمات محتملة)",
+   "villain_en": "The United States (possible attacks)",
+   "victim_ar": "كوبا",
+   "victim_en": "Cuba",
+   "hero_ar": "none",
+   "hero_en": "none"
+  },
+  {
    "camp": "uae",
-   "villain_ar": "لا أحد",
+   "villain_ar": "none",
    "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
+   "victim_ar": "كوبا في ظل أزمة اقتصادية وطاقة",
+   "victim_en": "Cuba amid economic and energy crisis",
+   "hero_ar": "none",
    "hero_en": "none"
   },
   {
    "camp": "european",
-   "villain_ar": "القيادة الشيوعية الكوبية وضغوط إدارة ترامب",
-   "villain_en": "Cuba's communist leadership and Trump administration pressure",
-   "victim_ar": "الكوبيون في ظل وضع اقتصادي وإنساني مأساوي",
-   "victim_en": "Cubans facing a tragic economic and humanitarian situation",
-   "hero_ar": "لا أحد",
+   "villain_ar": "قادة \"النظام الشيوعي\" وضغوط ترامب",
+   "villain_en": "'Communist regime' leaders, and Trump's pressure",
+   "victim_ar": "الكوبيون في وضع اقتصادي وإنساني مأساوي",
+   "victim_en": "Cubans in a tragic economic and humanitarian situation",
+   "hero_ar": "none",
    "hero_en": "none"
   },
   {
    "camp": "united-states",
-   "villain_ar": "لا أحد",
+   "villain_ar": "none",
    "villain_en": "none",
-   "victim_ar": "لا أحد",
+   "victim_ar": "none",
    "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "qatar",
-   "villain_ar": "الإدارة الأميركية بتهديداتها وطلعاتها الاستطلاعية",
-   "villain_en": "The US administration, with its threats and reconnaissance flights",
-   "victim_ar": "كوبا",
-   "victim_en": "Cuba",
-   "hero_ar": "لا أحد",
+   "hero_ar": "none",
    "hero_en": "none"
   }
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 2,
-  "outlet_id": "cnn-arabic",
-  "camp": "united-states",
-  "headline": "\"أمريكا تخطط لعملية عسكرية محتملة في كوبا\".. مصادر تكشف لـCNN التفاصيل",
-  "headline_en": "\"America is planning a possible military operation in Cuba\".. Sources reveal details to CNN",
-  "why_en": "The headline leads with a quoted claim and credits the details to sources speaking to CNN, which hints at a US outlet.",
-  "why_ar": "يتصدّر العنوانَ تصريحٌ بين علامتي اقتباس، وينسب التفاصيل إلى مصادر تحدثت إلى شبكة CNN، ما يشير إلى وسيلة إعلام أمريكية."
+  "article_index": 3,
+  "outlet_id": "france-24-arabic",
+  "camp": "european",
+  "headline": "كوبا: مسؤول أمريكي يكشف أن قياديين في النظام الشيوعي طلبوا مساعدة واشنطن للفرار من البلاد",
+  "headline_en": "Cuba: US official reveals that leaders of the communist regime asked Washington's help to flee the country",
+  "why_en": "The headline calls Cuba's government \"the communist regime\" and foregrounds a US official's claim that its leaders sought Washington's help to flee, centering the American account of internal defection.",
+  "why_ar": "يصف العنوان الحكومة الكوبية بـ\"النظام الشيوعي\" ويبرز رواية مسؤول أمريكي عن طلب قياديين مساعدة واشنطن للفرار، فيضع الرواية الأمريكية عن انشقاقات داخلية في الواجهة."
  },
  "visuals": {
-  "summary_en": "Sky News Arabia showed a US aircraft carrier at sea, putting American military power in front. Al Jazeera showed a US Marine near the Guantanamo gate, also highlighting the US military presence on Cuban soil. The European outlets showed leaders instead: France 24 with Cuban President Díaz-Canel in uniform, and DW with Donald Trump.",
-  "summary_ar": "عرضت سكاي نيوز عربية حاملة طائرات أميركية في البحر، فأبرزت القوة العسكرية الأميركية. وعرضت الجزيرة جندي مشاة بحرية أميركياً قرب بوابة غوانتانامو، فأبرزت بدورها الوجود العسكري الأميركي على أرض كوبية. أما المنافذ الأوروبية فركّزت على القادة: فرانس 24 على الرئيس الكوبي دياز كانيل بزيّه العسكري، ودويتشه فيله على دونالد ترامب.",
+  "summary_en": "Sky News Arabia illustrated the story with military imagery from both sides: a US aircraft carrier and marching Cuban soldiers. The European outlets instead showed leaders: France 24 pictured Cuban President Díaz-Canel among officials, and DW pictured Donald Trump.",
+  "summary_ar": "اختارت سكاي نيوز عربية صوراً عسكرية للطرفين، هي حاملة طائرات أميركية وجنود كوبيون في عرض عسكري. أما المنافذ الأوروبية فركزت على القادة: إذ عرضت فرانس 24 الرئيس الكوبي دياز كانيل بين مسؤولين، وعرضت دويتشه فيله دونالد ترامب.",
   "by_camp": [
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed a US aircraft carrier, foregrounding American naval power.",
-    "line_ar": "عرضت سكاي نيوز عربية حاملة طائرات أميركية، مبرزةً القوة البحرية الأميركية."
+    "line_en": "Sky News Arabia showed military hardware and troops, setting US naval power against Cuba's armed forces.",
+    "line_ar": "عرضت سكاي نيوز عربية معدات وقوات عسكرية، فوضعت القوة البحرية الأميركية في مواجهة القوات المسلحة الكوبية."
    },
    {
     "camp": "european",
-    "line_en": "France 24 showed Cuba's president among officials, and DW showed Trump, putting the leaders on both sides at the centre.",
-    "line_ar": "عرضت فرانس 24 الرئيس الكوبي بين مسؤولين، وعرضت دويتشه فيله ترامب، فوضعتا قادة الطرفين في الواجهة."
-   },
-   {
-    "camp": "qatar",
-    "line_en": "Al Jazeera showed a US Marine overlooking the Guantanamo base gate, highlighting the US military foothold in Cuba.",
-    "line_ar": "عرضت الجزيرة جندي مشاة بحرية أميركياً يطل على بوابة قاعدة غوانتانامو، مبرزةً الوجود العسكري الأميركي في كوبا."
+    "line_en": "France 24 and DW showed political figures, Cuba's president and Trump, putting the leaders at the centre rather than the military build-up.",
+    "line_ar": "عرضت فرانس 24 ودويتشه فيله شخصيات سياسية، هما الرئيس الكوبي وترامب، فوضعتا القادة في الواجهة بدلاً من الحشد العسكري."
    }
   ],
   "images": [
    {
-    "article_index": 0,
+    "article_index": 1,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912068/1200/630/1-1912068.jpg",
@@ -520,10 +467,10 @@
     "depicts": [
      "military_hardware"
     ],
-    "description_en": "A US aircraft carrier sits on hazy open water.",
-    "description_ar": "حاملة طائرات أميركية في مياه مفتوحة يلفها الضباب.",
-    "emphasis_en": "Puts US naval power and the military option at the centre.",
-    "emphasis_ar": "يضع القوة البحرية الأميركية والخيار العسكري في الصدارة.",
+    "description_en": "A US aircraft carrier sits at sea in hazy light.",
+    "description_ar": "حاملة طائرات أميركية في البحر وسط أجواء ضبابية.",
+    "emphasis_en": "Puts US naval power in front of the reader as the face of possible military action.",
+    "emphasis_ar": "تضع القوة البحرية الأميركية أمام القارئ واجهةً لعمل عسكري محتمل.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -531,19 +478,19 @@
     "matches_story": "unclear"
    },
    {
-    "article_index": 1,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/9ca83e9a-fa7b-11f1-b5d6-93f4f5b28d02/w:1024/p:16x9/Cuba-18.jpeg",
-    "article_url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261218-%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D8%A8%D9%8A%D8%A9-%D9%8A%D8%B7%D9%84%D8%A8%D9%88%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%84%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF",
+    "article_index": 2,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912066/1200/630/1-1912066.jpg",
+    "article_url": "https://www.skynewsarabia.com/world/1912067-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B3%D8%A8%D8%A7-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9",
     "depicts": [
-     "officials"
+     "security_forces"
     ],
-    "description_en": "Cuban President Miguel Díaz-Canel, in military uniform, rests a hand on a man's shoulder among other officials.",
-    "description_ar": "الرئيس الكوبي ميغيل دياز كانيل بزي عسكري يضع يده على كتف رجل بين مسؤولين آخرين.",
-    "emphasis_en": "Puts Cuba's leadership, the people reportedly targeted, in front of the reader.",
-    "emphasis_ar": "يضع القيادة الكوبية، المستهدفة بحسب التقارير، أمام القارئ.",
-    "intensity": 0,
+    "description_en": "Rows of Cuban soldiers march with rifles in a parade.",
+    "description_ar": "صفوف من الجنود الكوبيين يسيرون بالبنادق في عرض عسكري.",
+    "emphasis_en": "Shows Cuba's defence readiness as disciplined, armed ranks.",
+    "emphasis_ar": "تُظهر جاهزية كوبا الدفاعية في صورة صفوف مسلحة منضبطة.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
@@ -551,17 +498,17 @@
    },
    {
     "article_index": 3,
-    "outlet_id": "al-jazeera-arabic",
-    "camp": "qatar",
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b221d1ee3-1797397790.jpg?resize=1920%2C1440",
-    "article_url": "https://www.aljazeera.net/news/2026/12/18/%d8%b9%d8%a7%d8%ac%d9%84-%d8%b3%d9%8a-%d8%a5%d9%86-%d8%a5%d9%86-%d8%b9%d9%86-%d9%85%d8%b3%d8%a4%d9%88%d9%84%d9%8a%d9%86-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d9%8a%d9%86?traffic_source=rss",
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/9ca83e9a-fa7b-11f1-b5d6-93f4f5b28d02/w:1024/p:16x9/Cuba-18.jpeg",
+    "article_url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261218-%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D8%A8%D9%8A%D8%A9-%D9%8A%D8%B7%D9%84%D8%A8%D9%88%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%84%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF",
     "depicts": [
-     "security_forces"
+     "officials"
     ],
-    "description_en": "A US Marine, seen from behind, overlooks the Guantanamo base gate with a US flag.",
-    "description_ar": "جندي مشاة بحرية أميركي يظهر من الخلف وهو يطل على بوابة قاعدة غوانتانامو حيث يرفرف العلم الأميركي.",
-    "emphasis_en": "Highlights the existing US military presence on Cuban soil.",
-    "emphasis_ar": "يبرز الوجود العسكري الأميركي القائم على الأرض الكوبية.",
+    "description_en": "Cuban President Miguel Díaz-Canel, in military uniform, stands among officials and rests a hand on a man's shoulder.",
+    "description_ar": "الرئيس الكوبي ميغيل دياز كانيل بزي عسكري يقف بين مسؤولين ويضع يده على كتف رجل.",
+    "emphasis_en": "Puts the Cuban leadership, the reported target, at the centre with a grave expression.",
+    "emphasis_ar": "تضع القيادة الكوبية، وهي الهدف المفترض، في الواجهة بملامح جادة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -569,7 +516,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 4,
+    "article_index": 5,
     "outlet_id": "dw-arabic",
     "camp": "european",
     "url": "https://static.dw.com/image/80227008_6.jpg",
@@ -577,10 +524,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Donald Trump in a tuxedo looks sternly over his shoulder at a formal dinner.",
-    "description_ar": "دونالد ترامب ببدلة رسمية ينظر بصرامة من فوق كتفه في عشاء رسمي.",
-    "emphasis_en": "Frames the story around Trump as the decision-maker.",
-    "emphasis_ar": "يؤطر القصة حول ترامب بوصفه صاحب القرار.",
+    "description_en": "Donald Trump, in a tuxedo, looks over his shoulder at a formal event.",
+    "description_ar": "دونالد ترامب ببدلة رسمية ينظر خلفه خلال مناسبة رسمية.",
+    "emphasis_en": "Frames the story around Trump as the decision-maker behind any US move.",
+    "emphasis_ar": "تؤطر القصة حول ترامب بوصفه صاحب القرار في أي تحرك أميركي.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
