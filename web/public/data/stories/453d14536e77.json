@@ -1,44 +1,44 @@
 {
  "id": "453d14536e77",
- "headline_ar": "مجلس الشيوخ يستجوب وزير التجارة الأميركي لوتنيك بشأن وصول رقائق إنفيديا إلى الصين",
- "headline_en": "Senate questions US Commerce Secretary Lutnick over Nvidia chips reaching China",
- "summary_ar": "مثل وزير التجارة الأميركي هوارد لوتنيك أمام اللجنة المصرفية في مجلس الشيوخ وسط اتهامات بالتراخي في تطبيق قيود تصدير رقائق إنفيديا المتقدمة إلى الصين. ودافع لوتنيك عن وزارته ووصف الاتهامات بأنها معلومات زائفة، فيما تناولت التغطية شبكات التهريب عبر جنوب شرق آسيا وتداعيات الجلسة سياسياً وفي السوق.",
- "summary_en": "US Commerce Secretary Howard Lutnick appeared before the Senate Banking Committee amid accusations of lax enforcement of export curbs on advanced Nvidia chips to China. Lutnick defended his department and called the accusations false information, while coverage also covered smuggling networks via Southeast Asia and the political and market fallout.",
+ "headline_ar": "فضيحة تهريب رقائق إنفيديا إلى الصين واستجواب وزير التجارة الأميركي",
+ "headline_en": "Nvidia chip smuggling scandal and the questioning of the US Commerce Secretary",
+ "summary_ar": "تتناول التغطية وصول رقائق إنفيديا المتقدمة إلى الصين رغم القيود الأميركية على التصدير. وتركز على استجواب وزير التجارة هوارد لوتنيك أمام مجلس الشيوخ وسط اتهامات بالتقصير، وعلى شخصيات مرتبطة بالقضية مثل أليس هوانغ.",
+ "summary_en": "Coverage deals with advanced Nvidia chips reaching China despite US export controls. It focuses on Commerce Secretary Howard Lutnick's Senate questioning amid accusations of negligence, and on figures linked to the case such as Alice Huang.",
  "first_seen": "2026-12-17T12:57:17Z",
- "last_updated": "2026-12-18T11:20:07Z",
- "article_count": 7,
+ "last_updated": "2026-12-18T18:21:08Z",
+ "article_count": 6,
  "outlet_count": 5,
  "coverage": {
-  "uae": 2,
   "united-states": 2,
-  "saudi-arabia": 2,
+  "qatar": 1,
+  "uae": 2,
   "israel": 1
  },
  "missing_camps": [
-  "qatar",
+  "saudi-arabia",
   "iran-allies",
   "european",
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 31,
+ "emotion_avg": 33,
  "emotion_by_camp": {
-  "uae": 32,
-  "united-states": 42,
-  "saudi-arabia": 15,
-  "israel": 35
+  "united-states": 35,
+  "qatar": 45,
+  "uae": 28,
+  "israel": 30
  },
  "tags": [
   "United States",
   "China",
-  "Nvidia",
-  "Export Controls"
+  "Technology",
+  "Nvidia"
  ],
  "tags_ar": [
   "الولايات المتحدة",
   "الصين",
-  "إنفيديا",
-  "قيود التصدير"
+  "التكنولوجيا",
+  "إنفيديا"
  ],
  "image": {
   "url": "https://www.skynewsarabia.com/images/v1/2023/03/24/1607626/1200/630/1-1607626.jpg",
@@ -46,6 +46,77 @@
   "article_url": "https://www.skynewsarabia.com/business/1912190-%D8%AA%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D9%83%D9%8A%D9%86"
  },
  "articles": [
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWWRfUWxyZ2lMbTRJS2ppNHoyRm9FRU1HRHQ0Rjdib2JXVVVVdnJiQjNhTEhIamQzWGdZYUFTVlc1REFJdE96OGlhZ1VXTXJMSGRTRG53RldMZTBLdE1yUHFZWVBOY19JQkNKVEVVZ2U0b2dwbS1DMFpCRGVlTWNZdWhhSkl3WXBybHdKdXYxUGVHSk0?oc=5",
+   "title": "من أليس هوانغ إلى ملياردير صيني فار.. ماذا نعرف عن الشخصيات الغامضة في فضيحة \"إنفيديا\"؟",
+   "title_en": "From Alice Huang to a fugitive Chinese billionaire.. what do we know about the mysterious figures in the \"Nvidia\" scandal?",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/18/who-key-figures-implicated-nvidia-scandal",
+   "published_at": "2026-12-18T18:21:08Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الشخصيات الغامضة",
+     "text_en": "the mysterious figures",
+     "why_ar": "يضفي طابعاً مثيراً وغامضاً",
+     "why_en": "Adds intrigue and suspense"
+    },
+    {
+     "text": "ملياردير صيني فار",
+     "text_en": "a fugitive Chinese billionaire",
+     "why_ar": "يوحي بالذنب والهروب",
+     "why_en": "Implies guilt and flight"
+    }
+   ],
+   "framing_ar": "يقدم القضية كقصة شخصيات غامضة مرتبطة بالصين.",
+   "framing_en": "Frames the case as a story of mysterious China-linked figures.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSk9PZjFKbjRLckVOR1hFTW9aVHc5QUJaR1YxUFE0UWp2RDRyOHFSQTBmNWtfVFFYekJGcG9udlM2ZWVzcXVMb2M3dU00NFgySTBsbGNaUWNKOVVwUzRzZWZuWXFZSm1xWGI1eE5ySlF2c0RHVWhFdElpaHlZZE5hYnJrN2xqMnN1alR6b1RxWXZrWnJmYWN5QXc5RzNRRHNQaGw4bDFWNThxU2JV?oc=5",
+   "title": "هل يعتزم ترامب إصدار عفو عن وزير التجارة على خلفية فضيحة \"إنفيديا\"؟ شاهد رده",
+   "title_en": "Does Trump intend to pardon the Commerce Secretary over the \"Nvidia\" scandal? Watch his reply",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/video/2026/12/18/v207309-trump-praises-lutnicks-combative-testimony-digvid-vrtc",
+   "published_at": "2026-12-18T17:45:45Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على احتمال عفو رئاسي عن الوزير.",
+   "framing_en": "Focuses on a possible presidential pardon for the secretary.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPc3RlNWF5VEVzMnBaY0N2WVVNdGZENWc5d2tTd1JfVTNpZzRMN25scU51QlVLUjVaVzZWRmlJcGc2bkpGSzQ3UG5oWUdCSVloY1hNUjhBNWxpMk0zTHc2bUVDOWJSZ3dJRllmaFBvLXY4YzMtX3BzcWo5ZlNYN1U5UW1KYjFhSkRUNUlRTUNHR3ZadzYxOGlURGZLX1I0ME1JVENkTmxTMVV5VkZ1WXRQV1ZNMFQ4Q1B4enBXMXV4Z25KXzJQWjFfOWY5Z1Z0VW5iYl8xVnZ1bFRiYVJUTFZPbFMtcHNaS3o4dWl3ZHg4UFIzTVRhTU84QWdSdDZyLUlHRWIxTG5CQTltNjU3M3dhZUdvVzBWUk1lMlZRM2JEc3hlaF9kT0ZTbEdqWG94c2E2QVAyWlJySjlQelc4elY2Nm9DTUVvM2l0dHZuUjBTUkpBTWc1bWZES2FOZDdVRGVDakxLZzdVamJUV1lBRE9EV25zdlg5Umo4NlBaanctRkwwUmhjV2Jza2ZtZzVMMkZNWTlzdW52NGFMVUJERUVWWUtrUUpZNm5PNGpSbkQ5ZHZnUlY5Mk54NWdDZzBBV1RGajg2NDBjMTYwT2xuVmF6ckFOUEvSAdoDQVVfeXFMTUZvWk5OTmwzU2VxWVVSOENKS2JSRTR5MDZwNmhlVXFuWktmZ1NBUkRTS1R3ekN0d0U5VUxBNkN3SjZMamJCQ2cwd0JzTDA4VE5KT0ZjSW9yMXJLcHhmQXpXVDFyUk0zSF9ZTUUwNTRpTGd1MHBBN3pSWXVvdHpsYUlabE5WOGNBMU45YnhUOGh0Z0ozeE5YR3FreEduc3ppN0xwSjZNaGlacUVCaFY3bXF5Z2gwajBYMXRKYWVpakwyQ1RwdGJYNUNkWnFCSVJ2Qzh6ZUF4MDFhdl9fTUVyQU5ZcWRxV1UyZWVheVBpaHFHODBmSi1Sd3h0WEl1WWxSVkJwVV9DQzhwUTNZd0RjSWt3aUIyeFFpZjFabGFQcDJCU0ZweFphYzZIemtaVjhlejJnV2N1VGoxeTVqOHFvS0U4OHh2aVB1NzdteTZjc1JWbVB4Si1iRVIzYnR2eDlSTHRVdC1mV09hMXc3aWRWMEl4SHVWTS1kN1dFR2hCNFNPckU1Vzl3RHZ5Q3lmRzBfelRRbG1sOHZSaXdyZmZmbUgwajIwY3V1YVhXRjF6dDVhTVd1OHJabGZWVEM2OEE1NXRIa1ZHTE8tSUdINkcxekRPRE5KUDhWM09B?oc=5",
+   "title": "فضيحة \"إنفيديا\": لوتنيك يتنصل من المسؤولية أمام مجلس الشيوخ",
+   "title_en": "\"Nvidia\" scandal: Lutnick disowns responsibility before the Senate",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/economy/%D9%81%D8%B6%D9%8A%D8%AD%D8%A9-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D9%84%D9%88%D8%AA%D9%86%D9%8A%D9%83-%D9%8A%D8%AA%D9%86%D8%B5%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE",
+   "published_at": "2026-12-18T13:12:00Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "يتنصل من المسؤولية",
+     "text_en": "disowns responsibility",
+     "why_ar": "يفترض مسؤوليته ويصور دفاعه تهرباً",
+     "why_en": "Presumes responsibility and casts his defence as evasion"
+    }
+   ],
+   "framing_ar": "يصور الوزير متهرباً من المسؤولية أمام المشرعين.",
+   "framing_en": "Portrays the secretary as dodging responsibility before lawmakers.",
+   "photo": "",
+   "photo_tries": 1
+  },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/business/1912190-%D8%AA%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D9%83%D9%8A%D9%86",
@@ -57,8 +128,8 @@
    "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تقدم القضية كتحقيق تفسيري في شبكات تهريب معقدة عبر جنوب شرق آسيا دون التركيز على لوتنيك.",
-   "framing_en": "Frames the story as an explainer on complex smuggling networks via Southeast Asia, without focusing on Lutnick."
+   "framing_ar": "يعالج القضية كمشكلة بنيوية لشبكات تهريب عبر جنوب شرق آسيا دون التركيز على الوزير.",
+   "framing_en": "Treats the issue as a structural problem of smuggling networks via Southeast Asia, without focusing on the secretary."
   },
   {
    "outlet_id": "al-ain-news",
@@ -70,267 +141,174 @@
    "photo": "https://cdn.al-ain.com/images/2026/12/18/140-001921-questioning-us-commerce-secretary-nvidia_700x400.jpg",
    "published_at": "2026-12-17T20:19:24Z",
    "via": "google_news",
-   "emotion": 50,
+   "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
-    {
-     "text": "فضيحة إنفيديا",
-     "text_en": "the Nvidia scandal",
-     "why_ar": "توصيف يضفي طابع الإثارة والإدانة",
-     "why_en": "Sensational, condemnatory label"
-    },
     {
      "text": "يفتح جبهة جديدة",
      "text_en": "opens a new front",
-     "why_ar": "استعارة حربية تصعّد الصراع السياسي",
-     "why_en": "War metaphor that escalates the political fight"
+     "why_ar": "لغة عسكرية تضخم الصراع السياسي",
+     "why_en": "Military language that amplifies the political fight"
     },
     {
      "text": "علاقة حميمة",
-     "text_en": "intimate relationship",
-     "why_ar": "تبرز الجانب الشخصي المثير للقضية",
-     "why_en": "Highlights the salacious personal angle"
+     "text_en": "an intimate relationship",
+     "why_ar": "يبرز البعد الشخصي المثير",
+     "why_en": "Highlights the sensational personal angle"
     }
    ],
-   "framing_ar": "تصوّر الجلسة مواجهة سياسية حادة يدافع فيها لوتنيك بتحدٍّ أمام اتهامات بالتقصير مع إبراز قضية التجسس.",
-   "framing_en": "Portrays the hearing as a sharp political confrontation with a defiant Lutnick facing negligence charges, highlighting the espionage angle."
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaHVzMEJiN0FnNm1scnFtbFB1VWJQQUlLRmQ2Sjk1czZxTkxoT0ctSV9xTXVoVjRwYy1qMU1NaGVGbjNSYkNmeGVwMmpHd2tsQVJ0aFRiMEl3NWhZSXY4Q3l4SVJVbGJMVWFyaldMLV8xMlg4NVpUT1dTSzFmaGU2VVkzRTNiS0xULS04aTRnY0gtOXR5TEtrRmtQV0Z6UGYyWm5rZA?oc=5",
-   "title": "تحليل: أراد البيت الأبيض احتواء أزمة \"إنفيديا\".. فكيف وسّع وزير التجارة الأمريكي نطاقها؟",
-   "title_en": "Analysis: The White House wanted to contain the 'Nvidia' crisis.. so how did the Commerce Secretary widen it?",
-   "image": "",
-   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/17/white-house-hoped-lutnick-would-contain-nvidia-fallout",
-   "published_at": "2026-12-17T19:49:22Z",
-   "via": "google_news",
-   "emotion": 35,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "وسّع وزير التجارة الأمريكي نطاقها",
-     "text_en": "the Commerce Secretary widened it",
-     "why_ar": "يحمّل الوزير مسؤولية تفاقم الأزمة",
-     "why_en": "Blames the minister for escalating the crisis"
-    }
-   ],
-   "framing_ar": "تحليل يصوّر لوتنيك عاملاً في توسيع أزمة أراد البيت الأبيض احتواءها.",
-   "framing_en": "Analysis casting Lutnick as having widened a crisis the White House sought to contain.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVkQ5c1kyQWZxY3kyYXJmcENZTEswbDdFSXNob1NsbUtMWUF5TDFibkRBZ0dOOEVIT3NrdDJZTGh4NUl1YzRRSDZMLWtkaTUzMU5ndlphUGNiVWw3Ym9tY1RFdXJTT1E1TzljWGhtZS1Ya3FVMlZhM01HVkhfR2EyZVZxZDcxaWpWYnNUQXFFcEpqV2FBaEd5S2hlS056Vy1CWEJZZHpWdFRldTlCMWNJYWZDaXAxT2ZJVFNj?oc=5",
-   "title": "\"دعني أتحدث\".. سيناتور ديمقراطي يطالب وزير التجارة الأمريكي بالاستقالة خلال سجال حاد",
-   "title_en": "'Let me speak'.. Democratic senator demands US Commerce Secretary resign during heated clash",
-   "image": "",
-   "publisher_url": "https://arabic.cnn.com/world/video/2026/12/17/v207250-senator-calls-for-lutnick-to-resign-in-fiery-exchange-digvid-vrtc",
-   "published_at": "2026-12-17T18:35:04Z",
-   "via": "google_news",
-   "emotion": 50,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "سجال حاد",
-     "text_en": "heated clash",
-     "why_ar": "يبرز حدة المواجهة",
-     "why_en": "Emphasises the confrontation's intensity"
-    },
-    {
-     "text": "يطالب ... بالاستقالة",
-     "text_en": "demands ... resign",
-     "why_ar": "يركز على أشد أشكال المساءلة",
-     "why_en": "Focuses on the harshest form of accountability"
-    }
-   ],
-   "framing_ar": "تركز على المواجهة الشخصية الحادة ومطالبة ديمقراطية باستقالة الوزير.",
-   "framing_en": "Focuses on a personal heated clash and a Democratic call for the minister's resignation.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxPM2NOZXE2UzRXakM5dkhTLXgxZnVSckFYTVlrLVltYmFjcUFnRnpVRWEtalZISGhGQkl5MzQ4LVR6UmM0VTBfVFcyM0dBcU4tS29sZFgxWkRsc0NueDMwQ2o3eWU1SjBydWVtNmVWOGNHOFJwb0FXUjU3M090X084Y0ZEbXZxbkY5eVZCaFBhUGRNb291R2c1QUxQcFh5RzhPTFZqREtla2wxeUVXUmcyaHFEWm1hYU9jX04tTk1uc3VvbFhYY0R0YjNyVE9kZk9jNjFIYmZNM3ctbTc1anBoaGRjSDNMU18zWGJqSWt6MERZX1BuOWFTRU9RRUlKSnpuUUUydFF6N0J5X3o2d0lnVDhmNFU2QXVBa2ZVOUNYWjNQSjNxRDYyc2pCdElZenhISkZFdzhfeTdnSnlORUV3dFluOVR2d2puQUh2Rl9tNk5CZ05scE9wb28wNjcwdXFOeFNTX1Z6VVBLcnJiVV80WDk3UWNHMkZmajQtdGhKNllhUXpxYnJ4RV94MHAzM2R0cExhZnNuQnd3alFJZkZLM25IT3JXSkRObXpvdzZvc3RNTkp2OHd0VFpZZ0FLSDNyaFpuenQzbGp1RkVoYU1iazl0WkowOU81WVkzdEk1N3p4OWh4bU4ydVpsc0JzS1h4ZmZJNW1SN19iVDjSAYAEQVVfeXFMT2M0X0xXb2dFNmZiSlR4c2w2cXRFX0pETms4YWF3S0lRekNSWTJ4VzVxdzJvVHI3QklqeGwtRUJlT0lLRlNYaGlDV3JTQXFTWDMyWUg4QXZhenNzWHFzbHFTN1MybmRnZ3hYZG1aSHFtcEgya1NwUlBZa3V3UkpLd0dVcFJqaEhzZlVRVHduUmRzdkZRTFlwNlUzekMtb09GT1RRR3J4NTE5eFFUMDYtZEdlc3FmTlRaVG4zNWdqRE9nMDNOMzNKeU9uSW5kYngtd0hFUnUyWGNvcEFTTU9sMnRNNzB5WDl3MFYzN25kdUtRM0V4SFB6bzdPaGowVm5ZSThEMTFLTU4xbUViWXo3RnZ3UktndHE1bzRXTjZTUWt1YjhxemFjbVB4Z0J4NmFkaFNXVEdWSk94LUxaSFJ1czBMRi1PYklrOE9YdzVlSHYxbVBCMGhzUzd1bldaalBzc05nNmYxc0JlNDBJcGUwZTlnWGR4SklfSUJhR2dDREVLbzgzZU1jVVFjUzJFb3Y5R3c0UnlNX2lCUVpIejJJT1pTTThMd0xWM003R1dCVG0xMm5ISTFNdUFwUUZmOFFzUDdlbG9FUkxRbTJkdGJud1RUWWNPeWdWcWV5aVlvRXpGSzFVdFN6MjNSNDZjSDRqSHRWNEdta3I2VlFWS1pLZWc?oc=5",
-   "title": "\"الشيوخ الأميركي\" سيطلب روبيو وبيسنت للشهادة في قضية \"إنفيديا\"",
-   "title_en": "US Senate will call Rubio and Bessent to testify in the 'Nvidia' case",
-   "image": "",
-   "publisher_url": "https://www.alarabiya.net/aswaq/economy/2026/12/17/%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D8%A7%D9%84%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%B3%D9%8A%D8%B7%D9%84%D8%A8-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%88%D8%A8%D9%8A%D8%B3%D9%86%D8%AA-%D9%84%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7",
-   "published_at": "2026-12-17T18:32:00Z",
-   "via": "google_news",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تقدم الخبر إجرائياً بوصفه توسعاً في الشهادات أمام مجلس الشيوخ.",
-   "framing_en": "Presents the news procedurally as an expansion of Senate testimony.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxORFpscXhkM1NER1lVaU5tSVYwMU1OMEFGakhoa1VaRVZrX0pINXF5T094eGpoeTNhbmV2dFpVdHJUYm1qVXo4c3k4WnphRmdFSTVCSmZJNGlBODBBa1Z0c0JnZGZ6blpOWEY4Vlhwc2R2c284Q08xWjNKNFp6MzROTDZuV21SbXV1NHRCaVdacG16Ym56UkpjdTJ6djFXYkN1SXJvSHE4WFppYUVKU01qS005eVJzaUFmRWNGdHRyM2J5LVJMTWRDQ3FwRUpqbzB5RHluNkZtclZwcFlibFU0Y3lBNU9pdzBHZDJvNDJLQmZjXzQ4MG9CU1dtQzNFZERLczlIdTNYY2t0dEQtSlVuLVBMcl9qX0NOWjdESXR4eEhNNUR2dy1VOWpRc2MtOHRlQUFnQm1pendQTUltdGlVVlN1UVZHbDdPM0k5alFBSWZleUw0c3lLTzY4TVdYa1Iyd2w2TEFsNEtfWGRSbDBCT0tzbGI0d3Jkb0pUWGZfMGhKRTd1cXFkRFNyLUpiOUNHdkVXejlMZXZWQ0RKdm5Jd1kzeFc1TkxoNHFwSy1OTXU3ZExmanJFVGE1ck4taVBJTnRMdjlJQmtfV09lSDBaYklwZ3BoUUZSTzkzbWZoUzBkYmhfTW5LRW1kSzJ0WFhfS3hyamNYX3Bua21YWFBaVXYycFVCQ0NidzdIaWxRYTBTRTk4eUJsckNTRVB0cmVHb1d0Q2t3dUtOanFvVVhjWE5fdmRnTmdhSDdrRHZnNkd1aXFxMDJIdUE4TUNUSGMxN2hWdXluWdIB3ARBVV95cUxNUkp2QnpwcGhIRTlJd3NyVFpmdjJGd1cxcnkyMUdoMU5JSVYxV3pqR3JUSElpZFpYQmtuZnMzWFUtb3ZEb0tfRFNFRWx0d3cwV1JjanVWUGtrTEVnQkZFLV9pUXMtMVJ3MzcxajF5a25zZ2Vsajd2WlM2UFV2NkxIMGR0UU5KQmp0cGRuSFlVVXNkczNRelo0R0M5VExyeTgxODNQMklYTG1INXNvQ0tfS3MxbkhFS1VvdktUeHU3M2YxR0xZbEpVOEYybjVIbC1zZ3F4eHBuYkJ4WHQ1ck1NZjduWV82eTI4UlJIbnpValhnMF90T1RwZU9sLTExRUJpVjhkQXJBZFptbGpNX3p0Tmx2dmNrakJwMFV6SkR6elljZGtvaktPS1FuNlJGNmNMZm5IckRLVmVwSVJSSVJ4ZF9mRVhNbGVoT0oxbndhT0FHQnpOT1N5Y2xSaW51dlFFVlZxNzdjc3ducVdJdWZiRXN2aFVmNGZsYzI4T0hOaGdTSnZNYVZncDlvSl82X2VucmZHZTU4ZFlVbGJ3UFdmYmZ5ZHZxc1hCd09iWEs2dGN5c2o0YTFwYW4tZWNhUjR1WUNDNlJpekVFSERweV9DeW5CMmViN1pVd3pyd1h5V1FfZGlVWHpTdTk2eHliVlphTG95ZU52aUtubGF2c1dzQkpHa2tQcExndy1kSEhrYWVRa0dIRE4wdDhTVU5LWG13VFNQalk3ZzR5RmVTR2F2dklmTmpWelZVTGg2TUtjRmhmSWdTUmxKbWpHaUN2MFNUVHhVQW1TQmFxdWZZ?oc=5",
-   "title": "سهم \"إنفيديا\" يقفز بنحو 8% تزامنا مع شهادة لوتنيك أمام مجلس الشيوخ الأميركي",
-   "title_en": "Nvidia shares jump about 8% as Lutnick testifies before US Senate",
-   "image": "",
-   "published_at": "2026-12-17T14:50:00Z",
-   "via": "google_news",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تؤطر القضية من زاوية السوق وأداء سهم إنفيديا.",
-   "framing_en": "Frames the story through the market angle and Nvidia's share performance."
+   "framing_ar": "يقدم القضية كمواجهة سياسية في واشنطن بين الوزير ومنتقديه من الحزبين.",
+   "framing_en": "Presents the case as a political showdown in Washington between the secretary and bipartisan critics."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYzA3U2p4ZVZxc3piZFhrOXhOclVheVNkSmxFUEozeUJUZmxudDFUTDJpRS04WE84QzdSYTBGM3VnckhnVEdSY19BakM2VkE5NGhqQ3hQVGpCYlZjLUlaYzN0SkpHZHJ5dFR6VXpkZHB1MVphZE9UdlA2TWwyc2xOdVpZSmROTmFOTUhDeEJfT0hOeTRkU0VEeU1OalV5TzJ5VEJIc2tkdHZvT25ndFVta09oWVRSaUVkR2V2eVZ6R2tnSVdBbERMMEtWSmw?oc=5",
    "title": "اتهامات لوزير التجارة الأميركي بالتقاعس عن وقف تهريب رقائق إنفيديا للصين",
-   "title_en": "US Commerce Secretary accused of negligence in stopping Nvidia chip smuggling to China",
+   "title_en": "Accusations against US Commerce Secretary of failing to stop Nvidia chip smuggling to China",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7/artc-5fa45fa4",
    "published_at": "2026-12-17T12:57:17Z",
    "via": "google_news",
-   "emotion": 35,
-   "emotion_label": "charged",
+   "emotion": 30,
+   "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "بالتقاعس",
-     "text_en": "of negligence",
-     "why_ar": "لفظ يحمل إدانة لأداء الوزير",
-     "why_en": "Word carrying condemnation of the minister's performance"
+     "text": "التقاعس",
+     "text_en": "failing / dereliction",
+     "why_ar": "يوحي بالإهمال المتعمد",
+     "why_en": "Suggests willful neglect"
     }
    ],
-   "framing_ar": "تركز على الاتهامات الموجهة للوزير بالتقصير في وقف التهريب.",
-   "framing_en": "Centres on accusations that the minister failed to stop the smuggling.",
-   "photo": "",
+   "framing_ar": "يركز على الاتهامات الموجهة للوزير بالتقاعس.",
+   "framing_en": "Focuses on accusations that the secretary failed to act.",
+   "photo": "https://cdn.i24news.tv/uploads/a8/e3/4d/46/b2/f4/48/56/3f/1c/68/1a/d9/c3/a3/d2/a8e34d46b2f448563f1c681ad9c3a3d2.jpg",
    "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "رقائق إنفيديا المتقدمة وصلت إلى الصين رغم القيود الأميركية على التصدير.",
-   "text_en": "Advanced Nvidia chips reached China despite US export restrictions.",
+   "text_ar": "وصلت رقائق إنفيديا المتقدمة إلى الصين رغم القيود الأميركية.",
+   "text_en": "Advanced Nvidia chips reached China despite US restrictions.",
    "highlights_ar": [
-    "رقائق إنفيديا المتقدمة",
-    "الصين",
-    "القيود الأميركية على التصدير"
+    "رقائق إنفيديا",
+    "الصين"
    ],
    "highlights_en": [
-    "Advanced Nvidia chips",
-    "China",
-    "US export restrictions"
+    "Nvidia chips",
+    "China"
    ]
   },
   {
-   "text_ar": "مشرعون أميركيون يحققون في القضية، ووزير التجارة لوتنيك يواجه المساءلة أمام مجلس الشيوخ.",
-   "text_en": "US lawmakers are investigating the affair, and Commerce Secretary Lutnick faces questioning before the Senate.",
+   "text_ar": "يواجه وزير التجارة الأميركي تدقيقاً واتهامات على خلفية القضية.",
+   "text_en": "The US Commerce Secretary faces scrutiny and accusations over the case.",
    "highlights_ar": [
-    "مشرعون أميركيون",
-    "وزير التجارة لوتنيك",
+    "وزير التجارة الأميركي"
+   ],
+   "highlights_en": [
+    "US Commerce Secretary"
+   ]
+  },
+  {
+   "text_ar": "خضع هوارد لوتنيك للاستجواب أمام مجلس الشيوخ.",
+   "text_en": "Howard Lutnick was questioned before the Senate.",
+   "highlights_ar": [
+    "هوارد لوتنيك",
     "مجلس الشيوخ"
    ],
    "highlights_en": [
-    "US lawmakers",
-    "Commerce Secretary Lutnick",
+    "Howard Lutnick",
     "Senate"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "وزارة التجارة بقيادة لوتنيك تراخت أو تقاعست عن وقف تهريب الرقائق إلى الصين.",
-   "claim_en": "Lutnick's Commerce Department was lax or negligent in stopping chip smuggling to China.",
+   "claim_ar": "تراخت وزارة التجارة أو تقاعست عن وقف تهريب الرقائق إلى الصين.",
+   "claim_en": "The Commerce Department was lax or failed to stop chip smuggling to China.",
    "asserted_by": [
     "israel",
-    "uae",
-    "united-states"
-   ],
-   "disputed_by": [
     "uae"
    ],
+   "disputed_by": [],
    "asserted_by_outlets": [
     "al-ain-news",
-    "cnn-arabic",
     "i24news-arabic"
    ],
-   "disputed_by_outlets": [
-    "al-ain-news"
-   ]
+   "disputed_by_outlets": []
   },
   {
-   "claim_ar": "المسؤولية تعود إلى إدارة بايدن السابقة لا إلى الوزارة الحالية.",
-   "claim_en": "Responsibility lies with the previous Biden administration, not the current department.",
+   "claim_ar": "لوتنيك ينفي المسؤولية ويصف الاتهامات بأنها معلومات زائفة ويلوم إدارة بايدن.",
+   "claim_en": "Lutnick denies responsibility, calls the accusations false information and blames the Biden administration.",
+   "asserted_by": [
+    "qatar",
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "al-araby-tv-al-araby-al-jadeed"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "خلصت الاستخبارات الأميركية إلى أن أليس هوانغ كانت تتجسس لصالح الحكومة الصينية.",
+   "claim_en": "US intelligence concluded Alice Huang was spying for the Chinese government.",
    "asserted_by": [
     "uae"
    ],
-   "disputed_by": [
-    "uae"
-   ],
+   "disputed_by": [],
    "asserted_by_outlets": [
     "al-ain-news"
    ],
-   "disputed_by_outlets": [
-    "al-ain-news"
-   ]
+   "disputed_by_outlets": []
   },
   {
-   "claim_ar": "جوهر القضية شبكات وسطاء معقدة في جنوب شرق آسيا لا تقصير وزير بعينه.",
-   "claim_en": "The core of the issue is complex intermediary networks in Southeast Asia rather than one minister's failure.",
+   "claim_ar": "المشكلة أساساً شبكات وسطاء معقدة عبر جنوب شرق آسيا، لا أداء الوزير.",
+   "claim_en": "The core problem is complex intermediary networks via Southeast Asia, not the secretary's performance.",
    "asserted_by": [
     "uae"
    ],
-   "disputed_by": [
-    "israel",
-    "uae",
-    "united-states"
-   ],
+   "disputed_by": [],
    "asserted_by_outlets": [
     "sky-news-arabia"
    ],
-   "disputed_by_outlets": [
-    "al-ain-news",
-    "cnn-arabic",
-    "i24news-arabic"
-   ]
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "وصف القضية",
+   "concept_ar": "تسمية القضية",
    "concept_en": "Naming the affair",
    "terms": [
     {
-     "term": "فضيحة",
-     "term_en": "scandal",
+     "term": "فضيحة إنفيديا",
+     "term_en": "the Nvidia scandal",
      "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
-     ]
-    },
-    {
-     "term": "أزمة",
-     "term_en": "crisis",
-     "camps": [
+      "qatar",
+      "uae",
       "united-states"
      ],
      "outlets": [
+      "al-ain-news",
+      "al-araby-tv-al-araby-al-jadeed",
       "cnn-arabic"
      ]
     },
     {
-     "term": "قضية",
-     "term_en": "case",
+     "term": "تهريب رقائق إنفيديا",
+     "term_en": "smuggling of Nvidia chips",
      "camps": [
-      "saudi-arabia"
+      "israel",
+      "uae"
      ],
      "outlets": [
-      "al-arabiya"
+      "i24news-arabic",
+      "sky-news-arabia"
      ]
     },
     {
-     "term": "مشكلة معقدة",
-     "term_en": "complex problem",
+     "term": "كيف تصل التكنولوجيا الأميركية إلى بكين",
+     "term_en": "how American technology reaches Beijing",
      "camps": [
       "uae"
      ],
@@ -341,48 +319,22 @@
    ]
   },
   {
-   "concept_ar": "مثول الوزير أمام مجلس الشيوخ",
-   "concept_en": "The minister's Senate appearance",
+   "concept_ar": "وصف موقف الوزير",
+   "concept_en": "Describing the secretary's conduct",
    "terms": [
     {
-     "term": "استجواب",
-     "term_en": "interrogation",
+     "term": "يتنصل من المسؤولية",
+     "term_en": "evades responsibility",
      "camps": [
-      "uae"
+      "qatar"
      ],
      "outlets": [
-      "al-ain-news"
+      "al-araby-tv-al-araby-al-jadeed"
      ]
     },
-    {
-     "term": "شهادة",
-     "term_en": "testimony",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "al-arabiya"
-     ]
-    },
-    {
-     "term": "سجال حاد",
-     "term_en": "heated clash",
-     "camps": [
-      "united-states"
-     ],
-     "outlets": [
-      "cnn-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "تقصير الوزارة",
-   "concept_en": "The department's failure",
-   "terms": [
     {
      "term": "التقاعس",
-     "term_en": "negligence",
+     "term_en": "dereliction / failure to act",
      "camps": [
       "israel"
      ],
@@ -405,36 +357,36 @@
  ],
  "blame_map": [
   {
-   "camp": "uae",
-   "villain_ar": "شبكات التهريب والسيدة الصينية المتهمة بالتجسس، ولوتنيك بحسب منتقديه",
-   "villain_en": "Smuggling networks and the Chinese businesswoman accused of spying; Lutnick per his critics",
-   "victim_ar": "الأمن القومي الأميركي وفعالية قيود التصدير",
-   "victim_en": "US national security and export-control effectiveness",
-   "hero_ar": "المحققون والمشرعون الأميركيون",
-   "hero_en": "US investigators and lawmakers"
-  },
-  {
    "camp": "united-states",
-   "villain_ar": "وزير التجارة لوتنيك",
-   "villain_en": "Commerce Secretary Lutnick",
-   "victim_ar": "جهود البيت الأبيض لاحتواء الأزمة",
-   "victim_en": "White House efforts to contain the crisis",
-   "hero_ar": "السيناتور الديمقراطي المطالب بالاستقالة",
-   "hero_en": "The Democratic senator demanding resignation"
-  },
-  {
-   "camp": "saudi-arabia",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
+   "villain_ar": "شخصيات غامضة مثل أليس هوانغ وملياردير صيني فار",
+   "villain_en": "Mysterious figures such as Alice Huang and a fugitive Chinese billionaire",
    "victim_ar": "لا أحد",
    "victim_en": "none",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
+   "camp": "qatar",
+   "villain_ar": "الوزير لوتنيك المتنصل من المسؤولية",
+   "villain_en": "Secretary Lutnick, evading responsibility",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "شبكات التهريب، وأليس هوانغ، وتراخي وزارة التجارة",
+   "villain_en": "Smuggling networks, Alice Huang, and Commerce Department laxity",
+   "victim_ar": "الأمن القومي الأميركي",
+   "victim_en": "US national security",
+   "hero_ar": "المحققون والمشرعون الأميركيون",
+   "hero_en": "US investigators and lawmakers"
+  },
+  {
    "camp": "israel",
-   "villain_ar": "وزير التجارة الأميركي",
-   "villain_en": "The US Commerce Secretary",
+   "villain_ar": "وزير التجارة الأميركي المتهم بالتقاعس",
+   "villain_en": "The US Commerce Secretary, accused of failing to act",
    "victim_ar": "لا أحد",
    "victim_en": "none",
    "hero_ar": "لا أحد",
@@ -443,27 +395,32 @@
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 1,
-  "outlet_id": "al-ain-news",
-  "camp": "uae",
-  "headline": "استجواب وزير التجارة الأمريكي يفتح جبهة جديدة في فضيحة إنفيديا",
-  "headline_en": "Questioning of US Commerce Secretary opens a new front in the Nvidia scandal",
-  "why_en": "The headline calls the matter a \"scandal\" (فضيحة) and describes the hearing as opening a \"new front,\" which frames the story as an escalating controversy rather than a routine hearing.",
-  "why_ar": "يصف العنوان القضية بأنها \"فضيحة\" ويقول إن الاستجواب \"يفتح جبهة جديدة\"، فيقدّم الحدث بوصفه أزمة متصاعدة لا جلسة استماع عادية."
+  "article_index": 2,
+  "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+  "camp": "qatar",
+  "headline": "فضيحة \"إنفيديا\": لوتنيك يتنصل من المسؤولية أمام مجلس الشيوخ",
+  "headline_en": "\"Nvidia\" scandal: Lutnick disowns responsibility before the Senate",
+  "why_en": "The headline says Lutnick \"disowns responsibility\" before the Senate, which attributes evasion to the US official directly instead of reporting the questioning neutrally.",
+  "why_ar": "يقول العنوان إن لوتنيك \"يتنصل من المسؤولية\" أمام مجلس الشيوخ، فينسب التهرب إلى المسؤول الأميركي مباشرة بدل الاكتفاء بنقل خبر الاستجواب بصيغة محايدة."
  },
  "visuals": {
-  "summary_en": "Both photos come from UAE-backed outlets: Sky News Arabia used a stock illustration of US and Chinese flags on a computer chip, framing the story as a US-China tech rivalry, while Al-Ain News showed Lutnick taking the oath, putting the official and the hearing at the centre.",
-  "summary_ar": "الصورتان من وسيلتين مدعومتين إماراتياً: استخدمت سكاي نيوز عربية صورة توضيحية أرشيفية لعلمي الولايات المتحدة والصين على رقاقة إلكترونية، مؤطرةً القصة كتنافس تقني بين البلدين، بينما عرضت العين الإخبارية لوتنيك وهو يؤدي القسم، واضعةً المسؤول وجلسة الاستجواب في الواجهة.",
+  "summary_en": "Sky News Arabia used a stock illustration of US-China tech rivalry, Al-Ain showed a man taking the oath at a hearing, and i24NEWS Arabic paired a smiling man with another taking an oath. Neither photo is graphic.",
+  "summary_ar": "استخدمت سكاي نيوز عربية رسماً توضيحياً من مخزون الصور عن التنافس التقني الأميركي الصيني، وعرضت العين رجلاً يؤدي القسم في جلسة استماع، فيما جمعت i24NEWS بين صورة رجل مبتسم وآخر يؤدي القسم. لا توجد صور صادمة.",
   "by_camp": [
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia chose a generic chip illustration of US-China rivalry, while Al-Ain News showed Lutnick being sworn in before the hearing.",
-    "line_ar": "اختارت سكاي نيوز عربية صورة توضيحية عامة لرقاقة تجسد التنافس الأميركي الصيني، بينما عرضت العين الإخبارية لوتنيك وهو يؤدي القسم قبل الجلسة."
+    "line_en": "Sky News Arabia showed a generic chip-and-flags stock image, while Al-Ain showed a sworn Senate-style hearing scene.",
+    "line_ar": "عرضت سكاي نيوز عربية صورة نمطية لرقاقة وأعلام، بينما عرضت العين مشهد أداء القسم في جلسة استماع."
+   },
+   {
+    "camp": "israel",
+    "line_en": "i24NEWS Arabic set a smiling man beside a man taking an oath at a hearing, contrasting ease with formal scrutiny.",
+    "line_ar": "وضعت i24NEWS عربي صورة رجل مبتسم إلى جانب رجل يؤدي القسم في جلسة استماع، في مقابلة بين الارتياح والمساءلة الرسمية."
    }
   ],
   "images": [
    {
-    "article_index": 0,
+    "article_index": 3,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2023/03/24/1607626/1200/630/1-1607626.jpg",
@@ -472,10 +429,10 @@
      "map_graphic",
      "other"
     ],
-    "description_en": "A Shutterstock illustration of a circuit board with a chip printed with merged US and Chinese flags and banknote portraits.",
-    "description_ar": "صورة توضيحية من شترستوك للوحة إلكترونية عليها رقاقة مطبوع عليها علما الولايات المتحدة والصين وصور من أوراق نقدية.",
-    "emphasis_en": "Frames the story as a broad US-China technology and trade contest rather than the hearing itself.",
-    "emphasis_ar": "تؤطر القصة كتنافس تقني وتجاري واسع بين أميركا والصين بدلاً من جلسة الاستجواب نفسها.",
+    "description_en": "A stock illustration of a circuit board with a chip printed with US and Chinese flags and banknote faces.",
+    "description_ar": "رسم توضيحي من مخزون الصور للوحة إلكترونية عليها رقاقة مطبوع عليها العلمان الأميركي والصيني ووجوه من عملات ورقية.",
+    "emphasis_en": "Frames the story as a broad US-China technology rivalry rather than the specific scandal or people.",
+    "emphasis_ar": "تقدم القصة كتنافس تقني عام بين أميركا والصين لا كفضيحة محددة أو أشخاص بعينهم.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -485,7 +442,7 @@
     "matches_story": "no"
    },
    {
-    "article_index": 1,
+    "article_index": 4,
     "outlet_id": "al-ain-news",
     "camp": "uae",
     "url": "https://cdn.al-ain.com/images/2026/12/18/140-001921-questioning-us-commerce-secretary-nvidia_700x400.jpg",
@@ -493,10 +450,29 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Commerce Secretary Howard Lutnick raises his right hand to take the oath in a hearing room.",
-    "description_ar": "وزير التجارة هوارد لوتنيك يرفع يده اليمنى لأداء القسم في قاعة جلسة استماع.",
-    "emphasis_en": "Puts the official under questioning at the centre, presenting the story as one of accountability.",
-    "emphasis_ar": "تضع المسؤول الخاضع للاستجواب في المركز، مقدمةً القصة كقضية مساءلة.",
+    "description_en": "A bald, bearded man in a dark suit raises his right hand to take an oath in a hearing room.",
+    "description_ar": "رجل أصلع ملتحٍ ببدلة داكنة يرفع يده اليمنى لأداء القسم في قاعة جلسة استماع.",
+    "emphasis_en": "Puts the official's formal questioning and accountability at the centre.",
+    "emphasis_ar": "تضع الاستجواب الرسمي للمسؤول ومساءلته في الواجهة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/a8/e3/4d/46/b2/f4/48/56/3f/1c/68/1a/d9/c3/a3/d2/a8e34d46b2f448563f1c681ad9c3a3d2.jpg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7/artc-5fa45fa4",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A split image: on the left a smiling bearded man in a suit, on the right a man with glasses raising his hand to take an oath at a hearing.",
+    "description_ar": "صورة مقسومة: على اليسار رجل ملتحٍ مبتسم ببدلة، وعلى اليمين رجل بنظارة يرفع يده لأداء القسم في جلسة استماع.",
+    "emphasis_en": "Juxtaposes a relaxed public figure with a sworn hearing, highlighting the officials and people tied to the case.",
+    "emphasis_ar": "تقابل بين شخصية عامة مرتاحة ومشهد قسم في جلسة استماع، مبرزةً المسؤولين والأشخاص المرتبطين بالقضية.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

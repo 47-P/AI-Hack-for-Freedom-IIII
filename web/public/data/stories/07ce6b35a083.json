@@ -1,88 +1,166 @@
 {
  "id": "07ce6b35a083",
- "headline_ar": "مجلس السلام ومصر يتفقان على تدريب شرطة غزة الجديدة",
- "headline_en": "Board of Peace and Egypt agree to train new Gaza police force",
- "summary_ar": "وقّع مجلس السلام الذي أسسه ترامب واللجنة الوطنية لإدارة غزة مذكرة تفاهم مع مصر في القاهرة لتدريب عناصر قوة شرطة فلسطينية جديدة في القطاع. ويأتي الاتفاق ضمن خطة ترامب للسلام وبعد تولي غادي آيزنكوت رئاسة الحكومة الإسرائيلية. وتختلف التغطيات في أعداد المتدربين وتوقيت التنفيذ وأولويات المرحلة.",
- "summary_en": "Trump's Board of Peace and the National Committee for the Administration of Gaza signed a memorandum with Egypt in Cairo to train members of a new Palestinian police force for Gaza. The deal is part of Trump's peace plan and follows Gadi Eisenkot taking office as Israel's prime minister. Coverage differs on trainee numbers, timing and priorities.",
+ "headline_ar": "مصر ومجلس السلام يوقّعان مذكرة لتدريب شرطة فلسطينية لقطاع غزة",
+ "headline_en": "Egypt and the Board of Peace sign deal to train Palestinian police for Gaza",
+ "summary_ar": "وُقّعت في القاهرة يوم الخميس مذكرة تفاهم بين مصر ومجلس السلام الذي أسسه ترامب واللجنة الوطنية لإدارة غزة لتدريب عناصر شرطة فلسطينية لقطاع غزة. وتختلف التغطيات في أعداد المتدربين، وفي دور إسرائيل، وفي الجهة التي يُفترض أن تخضع لها الشرطة.",
+ "summary_en": "On Thursday in Cairo, Egypt, the Trump-founded Board of Peace and the National Committee for the Administration of Gaza signed a memorandum to train Palestinian police for Gaza. Coverage differs on trainee numbers, on Israel's role, and on which authority the police should answer to.",
  "first_seen": "2026-12-17T14:37:29Z",
- "last_updated": "2026-12-18T11:31:25Z",
- "article_count": 11,
- "outlet_count": 8,
+ "last_updated": "2026-12-18T17:00:32Z",
+ "article_count": 9,
+ "outlet_count": 7,
  "coverage": {
+  "saudi-arabia": 1,
+  "european": 1,
+  "uae": 1,
   "united-states": 3,
   "israel": 2,
-  "european": 2,
-  "uae": 3,
-  "saudi-arabia": 1
+  "iran-allies": 1
  },
  "missing_camps": [
   "qatar",
-  "iran-allies",
   "independent"
  ],
  "blindspot": {
   "kind": "ignored",
   "camps": [
-   "qatar",
-   "iran-allies"
+   "qatar"
   ],
-  "note_en": "Widely covered, but not by Qatari-backed outlets and outlets aligned with Iran and its allies.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
+  "note_en": "Widely covered, but not by Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
  },
- "emotion_avg": 16,
+ "emotion_avg": 14,
  "emotion_by_camp": {
-  "united-states": 20,
-  "israel": 12,
-  "european": 8,
-  "uae": 23,
-  "saudi-arabia": 10
+  "saudi-arabia": 25,
+  "european": 10,
+  "uae": 20,
+  "united-states": 15,
+  "israel": 10,
+  "iran-allies": 5
  },
  "tags": [
   "Gaza",
   "Egypt",
-  "Board of Peace",
-  "Security"
+  "Palestinian Police",
+  "Board of Peace"
  ],
  "tags_ar": [
   "غزة",
   "مصر",
-  "مجلس السلام",
-  "الأمن"
+  "الشرطة الفلسطينية",
+  "مجلس السلام"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912060/1200/630/1-1912060.jpg",
-  "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/middle-east/1912061-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9"
+  "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/08/2026-08-05T163617Z_33073691_RC2ESMADLLIQ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg?fit=1200%2C808&ssl=1",
+  "outlet_id": "alhurra",
+  "article_url": "https://alhurra.com/62815"
  },
  "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5354261",
+   "title": "تحركات لوسطاء غزة تعزز دفع «اتفاق السلام» المتعثر",
+   "title_en": "Gaza mediators' moves boost push for stalled 'peace agreement'",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917333.jpeg.webp?VersionId=zjGUZwC5N50WvkQuRkzfADREOUUYR5O5",
+   "published_at": "2026-12-18T17:00:32Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "خروقات أو تعقيدات إسرائيلية",
+     "text_en": "Israeli violations or complications",
+     "why_ar": "يحمّل إسرائيل مسبقاً مسؤولية التعطيل",
+     "why_en": "Pre-assigns blame for delays to Israel"
+    },
+    {
+     "text": "منع إسرائيل من وضع أي عراقيل جديدة",
+     "text_en": "preventing Israel from placing any new obstacles",
+     "why_ar": "يصوّر إسرائيل معرقلاً",
+     "why_en": "Casts Israel as an obstructer"
+    }
+   ],
+   "framing_ar": "تقدم الخطوة دفعة لجهود الوسطاء في مواجهة عراقيل إسرائيلية.",
+   "framing_en": "Frames the step as boosting mediators' efforts against Israeli obstacles."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c8y5xx1339lqo?at_medium=RSS&at_campaign=rss",
+   "title": "مجلس ترامب للسلام يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة",
+   "title_en": "Trump's Board of Peace announces deal with Egypt to form new Gaza police force",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/80f4/live/a003b7d0-fa72-11f1-80d1-aff1091ed7ff.jpg",
+   "published_at": "2026-12-18T16:40:44Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "إنهاء حكم حركة المقاومة الفلسطينية (حماس)",
+     "text_en": "ending the rule of the Palestinian Resistance Movement (Hamas)",
+     "why_ar": "يربط الخطوة صراحة بإنهاء حكم حماس",
+     "why_en": "Explicitly ties the step to ending Hamas rule"
+    }
+   ],
+   "framing_ar": "خطوة أمنية لإنهاء حكم حماس تحيط بها تساؤلات وتعقيدات.",
+   "framing_en": "A security step to end Hamas rule, surrounded by questions and complications."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1912212-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86-%D8%AA%D8%B1%D8%AD%D8%A8-%D8%A8%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%BA%D8%B2%D8%A9-%D9%88%D8%AA%D8%B4%D8%AF%D8%AF-%D8%B4%D8%B1%D8%B7-%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A",
+   "title": "فلسطين ترحب بتدريب شرطة غزة.. وتشدد على شرط أساسي",
+   "title_en": "Palestine welcomes Gaza police training.. and insists on a key condition",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/15/1911252/1200/630/1-1911252.JPG",
+   "published_at": "2026-12-18T14:08:58Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "إنهاء الاحتلال",
+     "text_en": "ending the occupation",
+     "why_ar": "مصطلح سياسي يصف الوجود الإسرائيلي",
+     "why_en": "Political term for Israeli presence"
+    },
+    {
+     "text": "سلطة واحدة وقانون واحد وسلاح شرعي واحد",
+     "text_en": "one authority, one law, one legitimate weapon",
+     "why_ar": "شعار يستبعد ضمنياً سلاح الفصائل",
+     "why_en": "Slogan implicitly excluding faction weapons"
+    }
+   ],
+   "framing_ar": "تقدم الحدث عبر ترحيب فلسطيني مشروط بمرجعية الحكومة الفلسطينية.",
+   "framing_en": "Presents the event through a Palestinian welcome conditioned on Palestinian government authority."
+  },
   {
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVlpc3U3Smt6NGQwdHhYaVF6ZHBHOWVsWUx4MzZHU0xYYzFFZkE1ZU1yUTVKTldLaDNDZDZuWjYwSzl2bUxyN2drZGpuLUJJVHVGaTJhaWllQWdKOE9QWnR5T3VaNklsMndrSWFpb0VabkpWUmZLUHRPb1JpTVp3QWhvbHdBSUFEMER6UEMzdFM4T1UtWkljRkl1VXZBXy1nVmYzNzYxaTJsY2M1RmVLUWdqQmtxbUV1N2s4cU9fWQ?oc=5",
    "title": "بعد توقيع اتفاق مع مصر لتدريب شرطة في غزة.. كوشنر: هذا عدد الفلسطينيين الراغبين بالتطوع",
-   "title_en": "After signing a deal with Egypt to train police in Gaza.. Kushner: this is the number of Palestinians wanting to volunteer",
+   "title_en": "After signing deal with Egypt to train Gaza police.. Kushner: this is how many Palestinians want to volunteer",
    "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/18/trumps-board-of-peace-signs-deal-with-egypt-to-train-new-gaza-police",
    "published_at": "2026-12-18T11:31:25Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يركز على تصريح كوشنر وحجم الإقبال الفلسطيني.",
-   "framing_en": "Centres Kushner's claim of strong Palestinian interest."
+   "framing_ar": "تبرز الإقبال الفلسطيني على التطوع عبر تصريح كوشنر.",
+   "framing_en": "Highlights Palestinian interest in volunteering via Kushner's remarks.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNamY3M291ZXB3XzZMMmJVWjVCZk9wRnVmX29tX1NGM2szVy1nV1VQblJzNXNmZ1NFLU0wQ1daSmVoYUtzeGlydmdmNENIMnRrMUtUd3d2b3QwOGI3ekQxc0w3UFhodG1zWlVCVkNPQThxTm9mY0M1YXRuR3N1M0RSdkFFOXVpNjhCdzlkc2F6WG5NbkhGdklVZUxRTQ?oc=5",
    "title": "مجلس السلام في غزة يكشف الدولة العربية التي ستدرب قوات الشرطة في القطاع",
-   "title_en": "Gaza Board of Peace reveals the Arab state that will train police forces in the Strip",
+   "title_en": "Gaza Board of Peace reveals the Arab state that will train the Strip's police forces",
    "image": "",
    "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/18/gaza-police-egypt-training-board-of-peace",
    "published_at": "2026-12-18T02:49:27Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان تشويقي يقدم مجلس السلام مصدراً للخبر.",
-   "framing_en": "A teaser headline presenting the Board of Peace as the source.",
+   "framing_ar": "عنوان تشويقي يركز على إعلان مجلس السلام.",
+   "framing_en": "Teaser headline focused on the Board of Peace announcement.",
    "photo": "",
    "photo_tries": 1
   },
@@ -90,296 +168,205 @@
    "outlet_id": "alhurra",
    "url": "https://alhurra.com/62815",
    "title": "شرطة غزة إلى القاهرة.. مسؤول مصري يكشف لـ “الحرة” مسارات الاتفاق",
-   "title_en": "Gaza police to Cairo.. Egyptian official reveals to Alhurra the tracks of the agreement",
+   "title_en": "Gaza police to Cairo.. Egyptian official reveals to 'Alhurra' the deal's tracks",
    "image": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/08/2026-08-05T163617Z_33073691_RC2ESMADLLIQ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg?fit=1200%2C808&ssl=1",
    "published_at": "2026-12-18T11:18:08Z",
    "via": "rss",
-   "emotion": 20,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "حكومة إيزنكوت تفتح بابا أغلقه نتانياهو",
-     "text_en": "Eisenkot's government opens a door Netanyahu had shut",
-     "why_ar": "يقابل بين الحكومتين ويحمّل نتنياهو التعطيل",
-     "why_en": "Contrasts the governments and blames Netanyahu for delay"
+     "text_en": "Eisenkot government opens a door Netanyahu had closed",
+     "why_ar": "يقابل بين الحكومتين لصالح الجديدة",
+     "why_en": "Contrasts the governments in favour of the new one"
     }
    ],
-   "framing_ar": "يقدم الاتفاق من منظور مصري يربط الأمن بالإغاثة ويشير إلى بطء إسرائيل.",
-   "framing_en": "Frames the deal through Egypt's view linking security to aid, noting Israeli slowness."
+   "framing_ar": "خطوة لبناء مؤسسات ما بعد الحرب أتاحها تغير الحكومة الإسرائيلية مع أولوية إنسانية مصرية.",
+   "framing_en": "An institution-building step enabled by Israel's government change, with Egypt stressing humanitarian priorities."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbnNWYW00d3BfVF9WTEd5MVNiX2ZsMkdiNTgwWVVJWEx0ODhseUtleEhPZFlZSWYwb3VBZF83ZlBlMjhBOFpvMXN2V0d3OHNIT3I5cGUyMHpxYkFVR3ROb1pyUXAwQnFHNS03SkdvdkttN1E3UXJMajZKNklYcThzYVdEdE8xWTNTTmc?oc=5",
    "title": "مصر تبدأ تدريب أول 400 عنصر من الشرطة الفلسطينية الجديدة في غزة",
-   "title_en": "Egypt begins training the first 400 members of the new Palestinian police in Gaza",
+   "title_en": "Egypt begins training first 400 members of Gaza's new Palestinian police",
    "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-8fad54f5",
    "published_at": "2026-12-18T07:34:52Z",
    "via": "google_news",
-   "emotion": 10,
+   "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يقدم التدريب كأمر بدأ فعلاً بعدد محدد.",
-   "framing_en": "Presents training as already under way with a set number."
+   "framing_ar": "خبر إجرائي عن بدء التدريب وعدد المتدربين.",
+   "framing_en": "Procedural report on training start and numbers.",
+   "photo": "https://cdn.i24news.tv/uploads/8b/d9/df/52/9e/8e/c4/17/1c/bd/12/d7/2c/d9/50/0c/8bd9df529e8ec4171cbd12d72cd9500c.jpg",
+   "photo_tries": 1
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUTFPSWx3bDJzVUgtYWhodHN0VndKbGhVa2NRQTVfalZzWnJuX1l0aGdTN01vcU9PdlR1aVNzSVJqQ3RuU1d1dzV0WFM2MW5XWDd6TDFjbmdQSWtueTZzZzBtTEZKbWo5MkNNLTNoLXZCeEd2clpib0Jxcy01ZWlsYXVueGNGMjFNbnc?oc=5",
    "title": "شرطة جديدة في غزة بدعم مصري ودولي.. المشاركون خضعوا لتدقيق الشاباك",
-   "title_en": "New police in Gaza with Egyptian and international support.. participants underwent Shin Bet vetting",
+   "title_en": "New police in Gaza with Egyptian and international support.. participants vetted by Shin Bet",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-e41449fd",
    "published_at": "2026-12-17T14:37:29Z",
    "via": "google_news",
    "emotion": 15,
    "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "خضعوا لتدقيق الشاباك",
-     "text_en": "underwent Shin Bet vetting",
-     "why_ar": "يبرز الرقابة الأمنية الإسرائيلية على القوة",
-     "why_en": "Highlights Israeli security control over the force"
-    }
-   ],
-   "framing_ar": "يطمئن إلى أن القوة خاضعة لتدقيق أمني إسرائيلي.",
-   "framing_en": "Reassures that the force is screened by Israeli security.",
+   "loaded_phrases": [],
+   "framing_ar": "يبرز الدور الأمني الإسرائيلي في تدقيق المشاركين.",
+   "framing_en": "Highlights Israel's security role in vetting participants.",
    "photo": "",
    "photo_tries": 1
   },
   {
-   "outlet_id": "bbc-news-arabic",
-   "url": "https://www.bbc.com/arabic/articles/c8y5xx1339lqo?at_medium=RSS&at_campaign=rss",
-   "title": "مجلس السلام الذي أسسه ترامب يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة",
-   "title_en": "Trump-founded Board of Peace announces deal with Egypt to form new police force in Gaza",
-   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/80f4/live/a003b7d0-fa72-11f1-80d1-aff1091ed7ff.jpg",
-   "published_at": "2026-12-18T04:55:01Z",
-   "via": "rss",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "حركة المقاومة الفلسطينية (حماس)",
-     "text_en": "the Palestinian Resistance Movement (Hamas)",
-     "why_ar": "يستخدم الاسم الكامل الذي يتضمن كلمة المقاومة",
-     "why_en": "Uses the full name containing 'resistance'"
-    }
-   ],
-   "framing_ar": "يعرض الاتفاق ضمن خطة إنهاء حكم حماس مع إبراز التعقيدات وغياب موعد التنفيذ.",
-   "framing_en": "Places the deal in a plan to end Hamas rule, stressing complications and no timeline."
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261218-%D8%BA%D8%B2%D8%A9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%82%D9%88%D8%A9-%D8%B4%D8%B1%D8%B7%D8%A9-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D9%84%D8%AC%D9%86%D8%A9-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3",
-   "title": "مجلس السلام ومصر يتفقان على تدريب شرطة جديدة في غزة",
-   "title_en": "Board of Peace and Egypt agree to train new police in Gaza",
-   "image": "https://s.france24.com/media/display/b2aba7d4-d953-11f1-a1f6-695cb59fade5/w:1024/p:16x9/000-34M43JR.jpg",
-   "published_at": "2026-12-18T00:50:34Z",
-   "via": "rss",
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPUHZ5Wl9nbklsdGdCZ1hrZy1pTkp1YjZLQ3k5LVQ4U1Q4dVRTRktsbnl3dldLOVN1TjBMRTcwLWlDeW5iODJGTjE5WEF1MFhLamxQTVBOSlVDbWtpQkh1cnA3UWcyMFplVExKZnZUVExnLXdCNlpyRnZ2QWl1TnRyZFVqR09iUjEyd3lXUlE3dWsyS0xub1diTW5WMUNUNlZLMUdrV3RDYzR2SHBRQ0RLeHBCQllKbjdMTzA5U3JLSjJCMi1IYy1YVXRQb0EzZmE4Sk1DMl9uYk16aTBZa3JhSXVzQ3NCcjJSQUI5RkI3ajRPZDc1d2FQVnVlS1VHXzhmT3p6blo1VmFxM1ByOHQxWFQ2MGNPNlVYRkNDR2NKd1E5LWJJd2Y5TW1ELUJHc3paczVZeWkxMm5McG1pQjNaVWhKUzZnejJ2WE9oWVNtTG5ReFdmWGU1Y0RwMnZ6VjFoRjYwM0J2eF9xRlNsVzVzLTBNQ0JYdmZyRlVyeWppc0NkSGJIdEdocDR4TlNEUXJnM0hnbGg1TTFTci11YkFVRVMzQVJSX0o5dk9vV1BqcGVRYW8xNlc0RkpVQ3pmS0hnYUlzWGhqWkU3MmJwOEtnQ2M4VkQ5eFlxNFlQQ0o2RVBKRXBFeEFTN29XNFpJX2l1RnJB?oc=5",
+   "title": "اتفاق بين مجلس السلام ومصر لتدريب قوة شرطة جديدة في قطاع غزة",
+   "title_en": "Agreement between Board of Peace and Egypt to train new police force in Gaza",
+   "image": "",
+   "publisher_url": "https://staging-ar.almayadeen.net/news/politics/%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A8%D9%8A%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D9%85%D8%B5%D8%B1-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%82%D9%88%D8%A9-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+   "photo": "https://media-front.almayadeen.net/media/image/2026/12/16/8645cc04-4af5-45d4-b03b-7ea194bd9f4b.jpg?v=2&width=1000",
+   "published_at": "2026-12-17T20:52:21Z",
+   "via": "google_news",
    "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر موجز يربط الاتفاق بإنهاء حكم حماس.",
-   "framing_en": "Brief report linking the deal to ending Hamas rule."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1912065-%D9%83%D9%88%D8%B4%D9%86%D8%B1-%D8%B3%D9%83%D8%A7%D9%86-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D8%A3%D9%83%D8%AB%D8%B1-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D8%A9-%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3",
-   "title": "كوشنر: سكان غزة الأكثر استفادة من نزع سلاح حماس",
-   "title_en": "Kushner: Gaza residents benefit most from disarming Hamas",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912064/1200/630/1-1912064.jpg",
-   "published_at": "2026-12-17T22:39:33Z",
-   "via": "rss",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "عايشوا الدمار الناجم عن عقود من تطرف الحركة وقمعها",
-     "text_en": "lived through the destruction caused by decades of the movement's extremism and repression",
-     "why_ar": "ينقل اتهاماً حاداً لحماس دون رد",
-     "why_en": "Relays a harsh charge against Hamas without response"
-    },
-    {
-     "text": "مستقبل مزدهر",
-     "text_en": "a prosperous future",
-     "why_ar": "لغة ترويجية للخطة",
-     "why_en": "Promotional language for the plan"
-    }
-   ],
-   "framing_ar": "يتبنى رواية كوشنر بأن نزع سلاح حماس يخدم سكان غزة.",
-   "framing_en": "Adopts Kushner's view that disarming Hamas serves Gazans."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1912061-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9",
-   "title": "القاهرة تستضيف توقيع مذكرة لتدريب الشرطة الفلسطينية في غزة",
-   "title_en": "Cairo hosts signing of memorandum to train Palestinian police in Gaza",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912060/1200/630/1-1912060.jpg",
-   "published_at": "2026-12-17T21:26:59Z",
-   "via": "rss",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يبرز الدور المصري والطابع المهني للتدريب.",
-   "framing_en": "Highlights Egypt's role and the professional training."
-  },
-  {
-   "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQLWQ5bkFLTk9ua0NheGVuOXZXUUdHbkRhT09HcmYyemRzbVlDMGJZNHhadnNzZ2pyWlRudkRIM2puYlVMRE5lSmV0WWRDODNEWUg0NUVGQjhGY0pnYlpHT3lpNGpQS3ZLRVNhWDFPVkZRT2lYc3R6ZEdHOEF5QnhnZmFPZi1RazQ3QlUtTmtGOGw2ZWFCQ0haZGltNG9tcWtIMlRodjlDYTNXeGd5YlZUSFkxWGw0SGk1YkpURUNFLV82OU5BX1VtQ3RRbWhaSjNfWGx2MVBEd0NiNmNtcEF6ZlZ2ZktnbWYxMzJoQXExT0JNZTNTeVpLM3JPSUVPOXFzdm4tX2MyczhQTzNxVjNQN19JODhYT0prZjhweV82eXBkMGR0SEs3c0NSNlFHQmJaM2xCYWhjVFRGSUx3eENMS0dPYkhQTkw2Yms3aXFldVIxV1o5R1luWXZiYTdpM0oxcmptSlJwLW1ydE5TM2RuZk5rNWlGYl9QbDRhTGNXeTIxaGxxWXfSAYsDQVVfeXFMTklfeTEtSGM1MVVGajlTTU5zbF9qOUFiMVptN2FOdkduOXJ6VTJCdlZlTjBFQnl0SVFZdDJmaU5pMzVnaDk3X20yTUgtTHJCWjg1SXF5QjBRcEJ1ZUc2YmlCSzJHRENxVDItZnNSbjVWNUE2LXVuUUI2Y2FKSFlvei1CMFlfXzhSNkgxcjJhVG1vTzR3dzZKVkNoaWhDWGFZYTlIMl9QN01tSXZRTjB3Mm9vQ3pLNVdEbU05NnZyUm8yN0VXUjA0b2FEU25LZlh5LTJSNS1YeEZiaGl0NEVtYTRENTQ5dVFNTElvUzdiVVcxbnNaeS0xX3lkdlBNeUwzaW1kWTRGZjBZTl9oTy1oSjloSGRrZk1EcnlnNDdVS09rS0IxVzZnbndzb21Oa2J4X2M1TG1ESFZ1aHd6UG1YbDdfZ0tMNGJMSnh1YUZfWU9VWmpEaGJmYlgyZjFjUk5kdG9RNlFmTmlsRVdaNkZJLTBiNXctelBMNjhrLW1EeVctVE1FcnctR1ZSelk?oc=5",
-   "title": "مصر تدرب \"شرطة غزة\".. باتفاق مع مجلس السلام",
-   "title_en": "Egypt trains \"Gaza police\".. under a deal with the Board of Peace",
-   "image": "",
-   "publisher_url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/17/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D8%B1%D8%A8-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B6%D9%85%D9%86-%D8%AE%D8%B7%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A80",
-   "published_at": "2026-12-17T19:39:00Z",
-   "via": "google_news",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يقدم مصر فاعلاً رئيسياً في الاتفاق.",
-   "framing_en": "Presents Egypt as the main actor.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "al-ain-news",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzcWFjNFZlQ2NJaDNtdEd3TUtsTlpYd1Zta1VkR3BHSjhOZWpheXRNaGdETGN0WGNGVlk1TFRSa0ktRU8zMzdHeXZGNTBjRHg0MzlvRVpKd0x0Y3k5MFFMVGZBc0lMRlRCX1ZWRFZSc2JUdDRZVkt4dHRLczQ?oc=5",
-   "title": "تدريب قوة شرطية فلسطينية بمصر.. خطوة نحو دخول اللجنة الوطنية لغزة (خاص)",
-   "title_en": "Training a Palestinian police force in Egypt.. a step toward the National Committee's entry into Gaza (exclusive)",
-   "image": "",
-   "publisher_url": "https://al-ain.com/article/palestinian-police-gaza-israel-egypt-training",
-   "photo": "https://cdn.al-ain.com/images/2026/12/17/194-232225-palestinian-police-gaza-israel-egypt-training_700x400.jpg",
-   "published_at": "2026-12-17T19:22:25Z",
-   "via": "google_news",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "يفتح الطريق أمام عهد جديد في القطاع",
-     "text_en": "opens the way to a new era in the Strip",
-     "why_ar": "تفاؤل يصوّر الاتفاق تحولاً كبيراً",
-     "why_en": "Optimism casting the deal as a turning point"
-    }
-   ],
-   "framing_ar": "يقدم الاتفاق خطوة لتمكين اللجنة الوطنية بعد موافقة إسرائيلية جديدة.",
-   "framing_en": "Frames the deal as enabling the National Committee after new Israeli approval."
+   "framing_ar": "تقرير إخباري مباشر مع التذكير بانضمام مصر إلى مجلس ترامب.",
+   "framing_en": "Straight report, noting Egypt's joining of Trump's board."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "وقّع مجلس السلام اتفاقاً مع مصر لتدريب شرطة غزة الجديدة.",
-   "text_en": "The Board of Peace signed an agreement with Egypt to train Gaza's new police force.",
+   "text_ar": "وُقّعت مذكرة تفاهم لتدريب عناصر شرطة فلسطينية للعمل في قطاع غزة.",
+   "text_en": "A memorandum of understanding was signed to train Palestinian police officers to work in Gaza.",
    "highlights_ar": [
-    "مجلس السلام",
+    "مذكرة تفاهم",
+    "عناصر شرطة فلسطينية"
+   ],
+   "highlights_en": [
+    "memorandum of understanding",
+    "Palestinian police officers"
+   ]
+  },
+  {
+   "text_ar": "أطراف الاتفاق هم مصر ومجلس السلام المرتبط بالرئيس الأميركي ترامب.",
+   "text_en": "The parties are Egypt and the Board of Peace linked to US President Trump.",
+   "highlights_ar": [
     "مصر",
-    "شرطة غزة الجديدة"
+    "مجلس السلام"
    ],
    "highlights_en": [
-    "Board of Peace",
     "Egypt",
-    "Gaza's new police force"
+    "Board of Peace"
    ]
   },
   {
-   "text_ar": "يجري التدريب في مصر لعناصر فلسطينية من القطاع.",
-   "text_en": "Palestinian recruits from Gaza are to be trained in Egypt.",
+   "text_ar": "يجري التدريب في مصر، وتشارك فيه اللجنة الوطنية لإدارة غزة.",
+   "text_en": "Training takes place in Egypt, with the National Committee for the Administration of Gaza involved.",
    "highlights_ar": [
-    "التدريب في مصر",
-    "فلسطينية"
-   ],
-   "highlights_en": [
-    "Palestinian",
-    "trained in Egypt"
-   ]
-  },
-  {
-   "text_ar": "الاتفاق جزء من خطة ترامب للسلام بشأن غزة.",
-   "text_en": "The deal is part of Trump's peace plan for Gaza.",
-   "highlights_ar": [
-    "خطة ترامب للسلام"
-   ],
-   "highlights_en": [
-    "Trump's peace plan"
-   ]
-  },
-  {
-   "text_ar": "شارك في التوقيع حسن رشاد رئيس المخابرات المصرية واللجنة الوطنية لإدارة غزة.",
-   "text_en": "Egyptian intelligence chief Hassan Rashad and the National Committee for the Administration of Gaza took part in the signing.",
-   "highlights_ar": [
-    "حسن رشاد",
+    "في مصر",
     "اللجنة الوطنية لإدارة غزة"
    ],
    "highlights_en": [
-    "Hassan Rashad",
+    "in Egypt",
     "National Committee for the Administration of Gaza"
+   ]
+  },
+  {
+   "text_ar": "الخطوة جزء من تنفيذ خطة ترامب ووقف إطلاق النار في غزة.",
+   "text_en": "The step is part of implementing the Trump plan and the Gaza ceasefire.",
+   "highlights_ar": [
+    "خطة ترامب"
+   ],
+   "highlights_en": [
+    "Trump plan",
+    "ceasefire"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "عدد المتدربين في الدفعة الأولى نحو 400 عنصر",
-   "claim_en": "The first trainee batch is about 400 recruits",
+   "claim_ar": "عدد المتدربين نحو 400 في الدفعة الأولى",
+   "claim_en": "About 400 trainees in the first batch",
    "asserted_by": [
     "israel",
-    "uae"
+    "saudi-arabia"
    ],
    "disputed_by": [
     "european"
    ],
    "asserted_by_outlets": [
-    "al-ain-news",
+    "asharq-al-awsat",
     "i24news-arabic"
-   ],
-   "disputed_by_outlets": [
-    "bbc-news-arabic",
-    "france-24-arabic"
-   ]
-  },
-  {
-   "claim_ar": "تقدّم نحو 300 ألف فلسطيني بطلبات للانضمام إلى الشرطة",
-   "claim_en": "About 300,000 Palestinians applied to join the police",
-   "asserted_by": [
-    "uae",
-    "united-states"
-   ],
-   "disputed_by": [
-    "european"
-   ],
-   "asserted_by_outlets": [
-    "cnn-arabic",
-    "sky-news-arabia"
    ],
    "disputed_by_outlets": [
     "bbc-news-arabic"
    ]
   },
   {
-   "claim_ar": "بدأ التدريب أو سيبدأ خلال أيام",
-   "claim_en": "Training has begun or will start within days",
+   "claim_ar": "الدفعة الأولى تضم 4500 عنصر، منهم 500 في مصر",
+   "claim_en": "The first batch comprises 4,500 members, 500 of them in Egypt",
    "asserted_by": [
-    "israel",
-    "uae"
+    "saudi-arabia"
    ],
    "disputed_by": [
-    "european"
+    "european",
+    "israel"
    ],
    "asserted_by_outlets": [
-    "al-ain-news",
-    "i24news-arabic"
+    "asharq-al-awsat"
    ],
    "disputed_by_outlets": [
     "bbc-news-arabic",
-    "france-24-arabic"
+    "i24news-arabic"
    ]
   },
   {
-   "claim_ar": "حكومة نتنياهو السابقة منعت خروج المتدربين إلى مصر",
-   "claim_en": "Netanyahu's previous government blocked trainees from leaving for Egypt",
+   "claim_ar": "مصر ستدرب نحو 3000 فلسطيني",
+   "claim_en": "Egypt will train about 3,000 Palestinians",
    "asserted_by": [
-    "uae",
+    "european"
+   ],
+   "disputed_by": [
+    "israel",
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat",
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "إسرائيل تضع عراقيل وقد تعطل الاتفاق",
+   "claim_en": "Israel is placing obstacles and may derail the deal",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "alhurra"
+   ]
+  },
+  {
+   "claim_ar": "الحكومة الإسرائيلية الجديدة برئاسة آيزنكوت سمحت بالتدريب بعد رفض نتنياهو",
+   "claim_en": "Eisenkot's new Israeli government allowed the training after Netanyahu refused",
+   "asserted_by": [
+    "european",
     "united-states"
    ],
    "disputed_by": [],
    "asserted_by_outlets": [
-    "al-ain-news",
-    "alhurra"
+    "alhurra",
+    "bbc-news-arabic"
    ],
    "disputed_by_outlets": []
   },
@@ -396,18 +383,15 @@
    "disputed_by_outlets": []
   },
   {
-   "claim_ar": "الهدف الأساسي إنهاء حكم حماس ونزع سلاحها",
-   "claim_en": "The main goal is ending Hamas rule and disarming it",
+   "claim_ar": "الشرطة يجب أن تعمل تحت مرجعية الحكومة الفلسطينية",
+   "claim_en": "The police must operate under the Palestinian government's authority",
    "asserted_by": [
-    "european",
     "uae"
    ],
    "disputed_by": [
     "united-states"
    ],
    "asserted_by_outlets": [
-    "bbc-news-arabic",
-    "france-24-arabic",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": [
@@ -417,12 +401,12 @@
  ],
  "word_choices": [
   {
-   "concept_ar": "حركة حماس",
+   "concept_ar": "حماس",
    "concept_en": "Hamas",
    "terms": [
     {
      "term": "حركة المقاومة الفلسطينية (حماس)",
-     "term_en": "Palestinian Resistance Movement (Hamas)",
+     "term_en": "the Palestinian Resistance Movement (Hamas)",
      "camps": [
       "european"
      ],
@@ -431,103 +415,113 @@
      ]
     },
     {
-     "term": "تطرف الحركة وقمعها",
-     "term_en": "the movement's extremism and repression",
+     "term": "حركة المقاومة الإسلامية \"حماس\"",
+     "term_en": "the Islamic Resistance Movement \"Hamas\"",
      "camps": [
-      "uae"
+      "iran-allies"
      ],
      "outlets": [
-      "sky-news-arabia"
+      "al-mayadeen"
      ]
     },
     {
      "term": "حركة حماس",
-     "term_en": "Hamas movement",
+     "term_en": "the Hamas movement",
      "camps": [
-      "european",
       "united-states"
      ],
      "outlets": [
-      "alhurra",
-      "france-24-arabic"
+      "alhurra"
      ]
     }
    ]
   },
   {
-   "concept_ar": "القوة الأمنية الجديدة",
-   "concept_en": "The new security force",
+   "concept_ar": "الهيئة الفلسطينية الانتقالية",
+   "concept_en": "The Palestinian transitional body",
    "terms": [
     {
-     "term": "قوة شرطة مدنية جديدة",
-     "term_en": "new civilian police force",
-     "camps": [
-      "european",
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "bbc-news-arabic",
-      "france-24-arabic",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "الشرطة الفلسطينية الجديدة",
-     "term_en": "the new Palestinian police",
-     "camps": [
-      "israel",
-      "uae",
-      "united-states"
-     ],
-     "outlets": [
-      "alhurra",
-      "i24news-arabic",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "\"شرطة غزة\"",
-     "term_en": "\"Gaza police\" (in quotes)",
+     "term": "لجنة التكنوقراط الفلسطينية",
+     "term_en": "Palestinian technocrats committee",
      "camps": [
       "saudi-arabia"
      ],
      "outlets": [
-      "al-arabiya"
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "اللجنة الوطنية لإدارة غزة",
+     "term_en": "National Committee for the Administration of Gaza",
+     "camps": [
+      "european",
+      "iran-allies",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "alhurra",
+      "bbc-news-arabic",
+      "sky-news-arabia"
      ]
     }
    ]
   },
   {
-   "concept_ar": "الوثيقة الموقعة",
-   "concept_en": "The signed document",
+   "concept_ar": "مجلس السلام",
+   "concept_en": "Board of Peace",
    "terms": [
     {
-     "term": "اتفاق",
-     "term_en": "agreement",
+     "term": "مجلس ترامب للسلام",
+     "term_en": "Trump's Board of Peace",
      "camps": [
-      "european",
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "مجلس السلام",
+     "term_en": "Board of Peace",
+     "camps": [
+      "iran-allies",
       "saudi-arabia",
       "united-states"
      ],
      "outlets": [
-      "al-arabiya",
+      "al-mayadeen",
       "alhurra",
-      "bbc-news-arabic",
-      "cnn-arabic",
-      "france-24-arabic"
+      "asharq-al-awsat",
+      "cnn-arabic"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "concept_ar": "الوجود الإسرائيلي",
+   "concept_en": "Israeli presence",
+   "terms": [
     {
-     "term": "مذكرة تفاهم",
-     "term_en": "memorandum of understanding",
+     "term": "الاحتلال",
+     "term_en": "the occupation",
      "camps": [
-      "european",
       "uae"
      ],
      "outlets": [
-      "al-ain-news",
-      "bbc-news-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "الانسحاب الإسرائيلي",
+     "term_en": "Israeli withdrawal",
+     "camps": [
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
       "sky-news-arabia"
      ]
     }
@@ -536,13 +530,40 @@
  ],
  "blame_map": [
   {
+   "camp": "saudi-arabia",
+   "villain_ar": "إسرائيل وعراقيلها",
+   "villain_en": "Israel and its obstacles",
+   "victim_ar": "اتفاق غزة المتعثر",
+   "victim_en": "The stalled Gaza agreement",
+   "hero_ar": "الوسطاء ومصر",
+   "hero_en": "The mediators and Egypt"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "الاحتلال ضمنياً",
+   "villain_en": "The occupation, implicitly",
+   "victim_ar": "الفلسطينيون",
+   "victim_en": "Palestinians",
+   "hero_ar": "مصر والأردن",
+   "hero_en": "Egypt and Jordan"
+  },
+  {
    "camp": "united-states",
-   "villain_ar": "بطء الاستجابة الإسرائيلية وحكومة نتنياهو السابقة",
-   "villain_en": "Slow Israeli response and Netanyahu's former government",
+   "villain_ar": "حكومة نتنياهو السابقة وبطء الاستجابة الإسرائيلية",
+   "villain_en": "Netanyahu's former government and slow Israeli response",
    "victim_ar": "سكان غزة",
    "victim_en": "Gaza's residents",
-   "hero_ar": "مصر ومجلس السلام",
-   "hero_en": "Egypt and the Board of Peace"
+   "hero_ar": "مصر ومجلس السلام وحكومة آيزنكوت",
+   "hero_en": "Egypt, the Board of Peace and Eisenkot's government"
   },
   {
    "camp": "israel",
@@ -554,94 +575,94 @@
    "hero_en": "Egypt and international backers"
   },
   {
-   "camp": "european",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "الفلسطينيون الذين قُتلوا في الحرب",
-   "victim_en": "Palestinians killed in the war",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "حماس",
-   "villain_en": "Hamas",
-   "victim_ar": "سكان غزة",
-   "victim_en": "Gaza's residents",
-   "hero_ar": "مصر وكوشنر وخطة ترامب",
-   "hero_en": "Egypt, Kushner and Trump's plan"
-  },
-  {
-   "camp": "saudi-arabia",
+   "camp": "iran-allies",
    "villain_ar": "لا أحد",
    "villain_en": "none",
    "victim_ar": "لا أحد",
    "victim_en": "none",
-   "hero_ar": "مصر",
-   "hero_en": "Egypt"
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel approved trainees' exit and vetted them).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (وافقت إسرائيل على خروج المتدربين ودققت في هوياتهم)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel approved the training; Shin Bet vetted participants).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (وافقت إسرائيل على التدريب وأجرى الشاباك التدقيق)."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "reason_en": "Backed by the UAE, a party to this story (Hosted meetings preceding the signing).",
+   "reason_ar": "مدعومة من الإمارات، وهي طرف في هذه القصة (استضافت اجتماعات سبقت التوقيع)."
   }
  ],
  "quiz": {
-  "article_index": 4,
+  "article_index": 7,
   "outlet_id": "i24news-arabic",
   "camp": "israel",
   "headline": "شرطة جديدة في غزة بدعم مصري ودولي.. المشاركون خضعوا لتدقيق الشاباك",
-  "headline_en": "New police in Gaza with Egyptian and international support.. participants underwent Shin Bet vetting",
-  "why_en": "The headline highlights that participants were vetted by the Shin Bet, foregrounding Israeli security screening as the key detail of the agreement.",
-  "why_ar": "يبرز العنوان أن المشاركين خضعوا لتدقيق جهاز الشاباك، مقدّماً الفحص الأمني الإسرائيلي بوصفه التفصيل الأهم في الاتفاق."
+  "headline_en": "New police in Gaza with Egyptian and international support.. participants vetted by Shin Bet",
+  "why_en": "The headline highlights that participants were vetted by the Shin Bet, foregrounding Israeli security screening as the key detail of the new police force.",
+  "why_ar": "يبرز العنوان أن المشاركين خضعوا لتدقيق الشاباك، مقدّماً الفحص الأمني الإسرائيلي بوصفه التفصيل الأبرز في قوة الشرطة الجديدة."
  },
  "visuals": {
-  "summary_en": "Alhurra and BBC Arabic show Gaza's scale of destruction, BBC framing it with soldiers in the foreground; France 24 shows soldiers and an armoured vehicle in open terrain; Sky News Arabia and Al-Ain show officials signing the deal and uniformed police among Gaza residents.",
-  "summary_ar": "تعرض الحرة وبي بي سي عربي حجم الدمار في غزة، مع جنود في مقدمة صورة بي بي سي؛ وتعرض فرانس 24 جنوداً ومدرعة في أرض مفتوحة؛ بينما تعرض سكاي نيوز عربية والعين مسؤولين يوقعون الاتفاق وعناصر شرطة بزي رسمي بين سكان غزة.",
+  "summary_en": "No outlet showed police, officials or the signing itself. Most photos show Gaza's destruction and displacement camps. Asharq Al-Awsat shows a family walking through a camp, and i24NEWS shows crowds of men carrying sacks. BBC Arabic alone puts uniformed soldiers in the foreground, looking at the ruins.",
+  "summary_ar": "لم تُظهر أي وسيلة عناصر شرطة أو مسؤولين أو مراسم التوقيع نفسها. تُظهر معظم الصور دمار غزة ومخيمات النزوح. تعرض الشرق الأوسط عائلة تسير في مخيم، وتعرض i24NEWS حشوداً من الرجال يحملون أكياساً. وتنفرد بي بي سي عربي بإبراز جنود بزيّ عسكري في المقدمة يطلّون على الأنقاض.",
   "by_camp": [
    {
-    "camp": "united-states",
-    "line_en": "Alhurra showed a vast tent camp amid ruined buildings in Gaza.",
-    "line_ar": "عرضت الحرة مخيماً واسعاً من الخيام بين مبانٍ مدمرة في غزة."
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed a mother and two children walking through a tent camp.",
+    "line_ar": "عرضت الشرق الأوسط أمّاً وطفلين يسيرون في مخيم خيام."
    },
    {
     "camp": "european",
-    "line_en": "BBC Arabic and France 24 showed soldiers, one with Gaza's ruins in the background and one with an armoured vehicle.",
-    "line_ar": "عرضت بي بي سي عربي وفرانس 24 جنوداً، أحدهما مع أنقاض غزة في الخلفية والآخر مع مدرعة."
+    "line_en": "BBC Arabic showed armed soldiers in the foreground looking out over flattened Gaza.",
+    "line_ar": "عرضت بي بي سي عربي جنوداً مسلحين في المقدمة يطلّون على غزة المدمّرة."
    },
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia and Al-Ain showed officials, a signing ceremony, and uniformed police among Gaza residents.",
-    "line_ar": "عرضت سكاي نيوز عربية والعين مسؤولين ومراسم توقيع وعناصر شرطة بزي رسمي بين سكان غزة."
+    "line_en": "Sky News Arabia showed bulldozers and crowds among collapsed buildings.",
+    "line_ar": "عرضت سكاي نيوز عربية جرافات وحشوداً بين مبانٍ منهارة."
+   },
+   {
+    "camp": "united-states",
+    "line_en": "Alhurra showed a wide view of a dense tent camp among ruins.",
+    "line_ar": "عرضت الحرة مشهداً واسعاً لمخيم خيام مكتظ بين الأنقاض."
+   },
+   {
+    "camp": "israel",
+    "line_en": "i24NEWS showed a crowd of men carrying sacks, apparently aid.",
+    "line_ar": "عرضت i24NEWS حشداً من الرجال يحملون أكياساً، يبدو أنها مساعدات."
+   },
+   {
+    "camp": "iran-allies",
+    "line_en": "Al-Mayadeen showed a ruined street lined with displacement tents.",
+    "line_ar": "عرضت الميادين شارعاً مدمّراً تحفّه خيام النازحين."
    }
   ],
   "images": [
    {
-    "article_index": 2,
-    "outlet_id": "alhurra",
-    "camp": "united-states",
-    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/08/2026-08-05T163617Z_33073691_RC2ESMADLLIQ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg?fit=1200%2C808&ssl=1",
-    "article_url": "https://alhurra.com/62815",
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917333.jpeg.webp?VersionId=zjGUZwC5N50WvkQuRkzfADREOUUYR5O5",
+    "article_url": "https://aawsat.com/node/5354261",
     "depicts": [
-     "destruction",
+     "children",
      "everyday_life"
     ],
-    "description_en": "A dense tent camp spreads among destroyed buildings, with a few people walking on a dirt road.",
-    "description_ar": "مخيم خيام كثيف يمتد بين مبانٍ مدمرة، وبعض الناس يسيرون على طريق ترابي.",
-    "emphasis_en": "Puts displacement and the destruction of Gaza at the centre.",
-    "emphasis_ar": "يضع النزوح ودمار غزة في الصدارة.",
+    "description_en": "A woman and two children walk along a muddy road between tents.",
+    "description_ar": "امرأة وطفلان يسيرون على طريق موحل بين الخيام.",
+    "emphasis_en": "Puts the daily life of displaced families at the centre.",
+    "emphasis_ar": "تضع الحياة اليومية للعائلات النازحة في الواجهة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
-    "older_photo": {
-     "month": "2026-08"
-    },
-    "matches_story": "yes"
+    "older_photo": null,
+    "matches_story": "unclear"
    },
    {
-    "article_index": 5,
+    "article_index": 1,
     "outlet_id": "bbc-news-arabic",
     "camp": "european",
     "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/80f4/live/a003b7d0-fa72-11f1-80d1-aff1091ed7ff.jpg",
@@ -650,30 +671,10 @@
      "security_forces",
      "destruction"
     ],
-    "description_en": "Armed soldiers seen from behind look out over a wide landscape of ruined buildings.",
-    "description_ar": "جنود مسلحون يظهرون من الخلف وهم ينظرون إلى مساحة واسعة من المباني المدمرة.",
-    "emphasis_en": "Pairs a military presence with the scale of Gaza's destruction.",
-    "emphasis_ar": "يجمع بين الحضور العسكري وحجم الدمار في غزة.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 6,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/b2aba7d4-d953-11f1-a1f6-695cb59fade5/w:1024/p:16x9/000-34M43JR.jpg",
-    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261218-%D8%BA%D8%B2%D8%A9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%82%D9%88%D8%A9-%D8%B4%D8%B1%D8%B7%D8%A9-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D9%84%D8%AC%D9%86%D8%A9-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3",
-    "depicts": [
-     "security_forces",
-     "military_hardware"
-    ],
-    "description_en": "Soldiers stand near an armoured vehicle in an open grassy area.",
-    "description_ar": "جنود يقفون قرب مركبة مدرعة في منطقة عشبية مفتوحة.",
-    "emphasis_en": "Shows the security dimension through troops and armour, not the police deal itself.",
-    "emphasis_ar": "يبرز البعد الأمني عبر الجنود والمدرعات، لا اتفاق الشرطة نفسه.",
+    "description_en": "Armed soldiers stand in the foreground, looking at a vast area of rubble.",
+    "description_ar": "جنود مسلحون يقفون في المقدمة ناظرين إلى مساحة واسعة من الركام.",
+    "emphasis_en": "Pairs a military presence with the scale of destruction.",
+    "emphasis_ar": "تقرن الحضور العسكري بحجم الدمار.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -681,63 +682,85 @@
     "matches_story": "unclear"
    },
    {
-    "article_index": 7,
+    "article_index": 2,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912064/1200/630/1-1912064.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1912065-%D9%83%D9%88%D8%B4%D9%86%D8%B1-%D8%B3%D9%83%D8%A7%D9%86-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D8%A3%D9%83%D8%AB%D8%B1-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D8%A9-%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/15/1911252/1200/630/1-1911252.JPG",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912212-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86-%D8%AA%D8%B1%D8%AD%D8%A8-%D8%A8%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%BA%D8%B2%D8%A9-%D9%88%D8%AA%D8%B4%D8%AF%D8%AF-%D8%B4%D8%B1%D8%B7-%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A",
     "depicts": [
-     "officials"
+     "destruction",
+     "crowds_protest"
     ],
-    "description_en": "Jared Kushner speaks to people outdoors.",
-    "description_ar": "جاريد كوشنر يتحدث إلى أشخاص في الهواء الطلق.",
-    "emphasis_en": "Centres a US figure behind the peace plan.",
-    "emphasis_ar": "يضع شخصية أمريكية وراء خطة السلام في المركز.",
-    "intensity": 0,
+    "description_en": "Bulldozers work among collapsed buildings as people gather.",
+    "description_ar": "جرافات تعمل بين مبانٍ منهارة بينما يتجمّع الناس.",
+    "emphasis_en": "Shows the scale of ruin and clearance work on the ground.",
+    "emphasis_ar": "تُبرز حجم الدمار وأعمال إزالة الركام على الأرض.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "yes"
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "alhurra",
+    "camp": "united-states",
+    "url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/08/2026-08-05T163617Z_33073691_RC2ESMADLLIQ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.jpg?fit=1200%2C808&ssl=1",
+    "article_url": "https://alhurra.com/62815",
+    "depicts": [
+     "destruction",
+     "everyday_life"
+    ],
+    "description_en": "An aerial view of a crowded tent camp among damaged buildings.",
+    "description_ar": "منظر علوي لمخيم خيام مكتظ بين مبانٍ متضررة.",
+    "emphasis_en": "Highlights mass displacement across Gaza.",
+    "emphasis_ar": "تُبرز النزوح الواسع في غزة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": {
+     "month": "2026-08"
+    },
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/8b/d9/df/52/9e/8e/c4/17/1c/bd/12/d7/2c/d9/50/0c/8bd9df529e8ec4171cbd12d72cd9500c.jpg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-8fad54f5",
+    "depicts": [
+     "crowds_protest"
+    ],
+    "description_en": "A crowd of men carry white sacks on their shoulders and heads.",
+    "description_ar": "حشد من الرجال يحملون أكياساً بيضاء على أكتافهم ورؤوسهم.",
+    "emphasis_en": "Puts crowding and aid scarcity in front of the reader.",
+    "emphasis_ar": "تضع الازدحام وشحّ المساعدات أمام القارئ.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
    },
    {
     "article_index": 8,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912060/1200/630/1-1912060.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1912061-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9",
+    "outlet_id": "al-mayadeen",
+    "camp": "iran-allies",
+    "url": "https://media-front.almayadeen.net/media/image/2026/12/16/8645cc04-4af5-45d4-b03b-7ea194bd9f4b.jpg?v=2&width=1000",
+    "article_url": "https://staging-ar.almayadeen.net/news/politics/%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A8%D9%8A%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D9%85%D8%B5%D8%B1-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%82%D9%88%D8%A9-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
     "depicts": [
-     "officials"
-    ],
-    "description_en": "Officials sit and stand at a formal table with Egyptian flags during a signing ceremony.",
-    "description_ar": "مسؤولون جالسون وواقفون حول طاولة رسمية مع أعلام مصرية خلال مراسم توقيع.",
-    "emphasis_en": "Puts the diplomatic signing and Egypt's role in front of the reader.",
-    "emphasis_ar": "يضع التوقيع الدبلوماسي ودور مصر أمام القارئ.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 10,
-    "outlet_id": "al-ain-news",
-    "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/17/194-232225-palestinian-police-gaza-israel-egypt-training_700x400.jpg",
-    "article_url": "https://al-ain.com/article/palestinian-police-gaza-israel-egypt-training",
-    "depicts": [
-     "security_forces",
-     "crowds_protest",
+     "destruction",
      "everyday_life"
     ],
-    "description_en": "Uniformed police stand among a crowd of residents on a city street.",
-    "description_ar": "عناصر شرطة بزي رسمي يقفون بين حشد من السكان في شارع بالمدينة.",
-    "emphasis_en": "Shows Palestinian police on the ground interacting with civilians.",
-    "emphasis_ar": "يُظهر الشرطة الفلسطينية على الأرض وهي تتعامل مع المدنيين.",
-    "intensity": 0,
+    "description_en": "A street lined with destroyed buildings and rows of tents, with people walking.",
+    "description_ar": "شارع تحفّه مبانٍ مدمّرة وصفوف من الخيام ويسير فيه أشخاص.",
+    "emphasis_en": "Shows destruction and displacement side by side.",
+    "emphasis_ar": "تُظهر الدمار والنزوح جنباً إلى جنب.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "yes"
+    "matches_story": "unclear"
    }
   ]
  }

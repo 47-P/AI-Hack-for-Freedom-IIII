@@ -1,0 +1,352 @@
+{
+ "id": "fc2ae4dfa903",
+ "headline_ar": "وفاة رضيعة في غزة بسبب البرد",
+ "headline_en": "Infant girl dies from cold in Gaza",
+ "summary_ar": "أفادت التغطية بوفاة رضيعة في غزة بسبب البرد الشديد، وقالت بعض المنافذ إنها ثالث حالة وفاة لطفل بسبب البرد. ونقلت منافذ أخرى بيانًا لحماس يحمّل المجتمع الدولي والمنظومة الأممية المسؤولية.",
+ "summary_en": "Coverage reports that an infant girl died from severe cold in Gaza, with some outlets calling it the third child death from cold. Other outlets carried a Hamas statement blaming the international community and the UN system.",
+ "first_seen": "2026-12-18T09:35:00Z",
+ "last_updated": "2026-12-18T17:28:33Z",
+ "article_count": 6,
+ "outlet_count": 4,
+ "coverage": {
+  "iran-allies": 5,
+  "saudi-arabia": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "uae",
+  "israel",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "saudi-arabia",
+   "iran-allies"
+  ],
+  "note_en": "Covered almost only by Saudi-backed outlets and outlets aligned with Iran and its allies.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
+ },
+ "emotion_avg": 46,
+ "emotion_by_camp": {
+  "iran-allies": 47,
+  "saudi-arabia": 40
+ },
+ "tags": [
+  "Gaza",
+  "Humanitarian crisis",
+  "Children",
+  "Winter"
+ ],
+ "tags_ar": [
+  "غزة",
+  "الأزمة الإنسانية",
+  "الأطفال",
+  "الشتاء"
+ ],
+ "image": null,
+ "articles": [
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOUnItVldxREtVMUtLZzR6RVZKbmdTZWczN2Jxc1IxNkdJMWhFbHBqUHpSNmhyYTJwVkVYNE40cFUzQUphUXBTeFJjX2hJcDNiVFB1aGIyUXlJeTQ4aFBWVzZmNTJBWFc3Nzh2dGFBbXZwZVZPSzl3QnBUbVFVRnpEWWlhbk81dFpnSWZzTnNqZ2xpelJzbU9vbVh0MHFhRV84ZXNtMFEzNmpUeFdWbHdvZ19yOF85ZHcxLVNpRGdXcFFuQ1g5X3EzOFlvNnNHQkU0SjNrLUJ1RzlwWUFTUUtXQWJ5NlY2VjdhbmdFQnBDeXNVOXgxZklLQm1IVkJSNjNZcVp3cVh0eUtBNEJHTHIwaEY4bXAtLWJ2UzVfdzZLUWQxY1JpRDM1UUlVVzR5NlE3SzdaTHp2SXduNHpGUmdzYWxWWjNfMVV5ckRhU1VhZmZoTzZJeXdTN01PTXAzSnUyWlZUYUhKMDNoRkJ6ZDJNVnhIWHprREdsVTNsaW9FZEotN3ZXaVV2bFoySFNDMnIxdGdkSV9VT0xfN3dWTWM3U2stb2FJa2lI?oc=5",
+   "title": "غزة تحت وطأة القصف والغرق.. وفاة ثالث طفلة بسبب البرد",
+   "title_en": "Gaza under the weight of bombardment and flooding.. third girl dies from cold",
+   "image": "",
+   "published_at": "2026-12-18T17:28:33Z",
+   "via": "google_news",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تحت وطأة القصف والغرق",
+     "text_en": "under the weight of bombardment and flooding",
+     "why_ar": "يربط الوفاة بالقصف ويضخم المعاناة",
+     "why_en": "Ties the death to bombardment and amplifies suffering"
+    }
+   ],
+   "framing_ar": "يضع الوفاة ضمن معاناة أوسع سببها القصف والفيضانات.",
+   "framing_en": "Places the death within wider suffering caused by bombardment and flooding."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQUnU1VW5OXzZncXc3bm5YbTJNMklpbVlFaGhoa3E0YVVuN1pjRHNIeUtxUmRsc1gydDVJejJvSzFSbjdpS3NZdDlleTA0QmktZTFvMVMyNmIwZE5ydUhnUVpwTFlKa0hOdUVVbVBOWnhRdTNyV0dON2lBWGRPdWFWT2paNWk3ZGxUbjJ5c0JNZFdWNVJXVlNMTXNpMTJlYTBXd0VlRVpjMDMtV05CSndzOXRxWTlQdzVvcnZhdF9sYV9QVU9lQnFNMVc3ajQ2Y0tFN19QREt3X1ZmcDZmRUFYRW9mTVhtQnBGQzFMMGRsaWtPdkFaVWFoQjRPVlVHSzhUa3c5eXNRc0tOSmRWQ3ZscWwydkhYelVkVHBJdUd6WXYzOF9zdkpSZVFlclM1ZjVkRU02X0p1ME5paC1lYnRCdXE1X3VIYzFDdTJmM1ZUeDNCUk1GTDYyUXd0ZWNYZzdVZGZVU0liZGtYVFhkZU9pNHMxQWFUeVNVSTdGR2VsaWxUbFNVQWRjZ0d4UVVrZS1HODZTMnhHX0F3RlNYdDY1OXA0UV9RNGtSbG5kMjBxS2NySS1JUWUyeHR4RWpFQzJnZ0tYczVQeFpOVlFVdWdJZktJb0FJTjljTE0wUTYzZzZGQVVCVld3?oc=5",
+   "title": "وفاة رضيعة في غزة بسبب البرد، وجيش الاحتلال يواصل اعتداءاته",
+   "title_en": "Infant girl dies in Gaza from cold, and the occupation army continues its attacks",
+   "image": "",
+   "published_at": "2026-12-18T12:11:41Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "جيش الاحتلال يواصل اعتداءاته",
+     "text_en": "the occupation army continues its attacks",
+     "why_ar": "يستخدم وصف الاحتلال ويقرن الوفاة بالاعتداءات",
+     "why_en": "Uses 'occupation' label and pairs the death with attacks"
+    }
+   ],
+   "framing_ar": "يربط وفاة الرضيعة باستمرار الاعتداءات الإسرائيلية.",
+   "framing_en": "Links the infant's death to continuing Israeli attacks."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hZkFxV1YxVTRhZDlYbjBJMmoxSzZRcVVaVVdpZ3V5X0Y2WU9jZks5alZsOTNXeHA0alpiYUw4ZWI5ZHFaekFiNw?oc=5",
+   "title": "حماس: وفيات أطفال غزة تكشف عجز المجتمع الدولي عن حمايتهم",
+   "title_en": "Hamas: Gaza child deaths expose the international community's inability to protect them",
+   "image": "",
+   "published_at": "2026-12-18T15:31:03Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "عجز المجتمع الدولي",
+     "text_en": "the impotence of the international community",
+     "why_ar": "ينقل اتهامًا للمجتمع الدولي بالتقصير",
+     "why_en": "Conveys an accusation of international failure"
+    }
+   ],
+   "framing_ar": "يقدّم الحدث عبر بيان حماس الذي يحمّل المجتمع الدولي المسؤولية.",
+   "framing_en": "Frames the event through Hamas's statement blaming the international community."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DUlhPTDZ2MklJcjVLRU5wT0xhRVU1MVZCZEpuaGM3UHRadktsQm1iWFR4RGZIbXFnMnZSNDU5cUVEZ1NzQVhrNg?oc=5",
+   "title": "في أيام عمرها الأولى.. وفاة رضيعة جراء البرد الشديد في غزة",
+   "title_en": "In the first days of her life.. infant girl dies from severe cold in Gaza",
+   "image": "",
+   "published_at": "2026-12-18T14:10:21Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "في أيام عمرها الأولى",
+     "text_en": "in the first days of her life",
+     "why_ar": "يبرز صغر سن الضحية لإثارة التعاطف",
+     "why_en": "Highlights the victim's young age to evoke sympathy"
+    }
+   ],
+   "framing_ar": "يركز على الطابع الإنساني للضحية دون تحديد مسؤول.",
+   "framing_en": "Focuses on the victim's humanity without naming a culprit."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQUzVtMjAzcFppUUdYQ3h0TTFSZU1ibWNnVlg1UmZ6OHoya3FBaF9SWEItQkE4NkdTOFBXUGdEeldhdWV6X0NDcHhwZHRfN1MzX2ZKYWhLaWhwQjlRc3pBVUNyZWZYSmZlSWdQcTVIdnVheXdHSmFaWW9DYm40dnlnNGtOZ19mQl83akxhR0QtNnM0WDBUejAxU1pKVXExa2FTOFhBdUU0NUVqMXdwQm1tTFdwLXE3cVYtbUpBVTY4RnRfUnkzREpMVEszb0tvYTljSHk2Ry1NRlVoS1NMa1hGRHB6bEdvZG5FM29uU3ZWWkxkdlFLTzQ1T2d4RVFWODZNd0FUaVdscHJ6eGJhWDRSOHA5eXJwOXBCeXM0UjhLUVpkTmxGbFBhX2ctWkZ3bC11QzJ0TkVMMDZwZ0JxeTYzRTlMQ0JJV1hmMTdOM3BPd1JueDZVQW9WaDZ1QVlBZ05odUJMUDI5WXRTdjROOVAtNnJTekRXaUhmMWMyd21tY1R1YmFVUjdjZmxtOU8ydU11RlVhdFpvYnhZbXdzb0JCb2c4eTdUSWNhQkZqZm5XRXFwWDZlX0FkWWxpR29nbjhONVhhTTdhZTRaZWtQRDBNa05hZXhKZlRLVVNiQWZyRnlQNDQ?oc=5",
+   "title": "حماس: وفاة رضيعة في غزة من جراء البرد يشكل وصمة عار وإخفاقاً للمنظومة الأممية",
+   "title_en": "Hamas: Infant's death from cold in Gaza is a stain of shame and a failure of the UN system",
+   "image": "",
+   "published_at": "2026-12-18T12:35:05Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "وصمة عار",
+     "text_en": "a stain of shame",
+     "why_ar": "تعبير إدانة أخلاقية حاد",
+     "why_en": "Strong moral condemnation"
+    },
+    {
+     "text": "إخفاقاً للمنظومة الأممية",
+     "text_en": "a failure of the UN system",
+     "why_ar": "يحمّل الأمم المتحدة المسؤولية",
+     "why_en": "Assigns blame to the UN"
+    }
+   ],
+   "framing_ar": "يقدّم الوفاة كإدانة للأمم المتحدة عبر بيان حماس.",
+   "framing_en": "Presents the death as an indictment of the UN via Hamas's statement."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNU3NXcjkxaVNjX1FfdmRsYWN5N2lmUFVYNkdCODFocW90aXRHWmlfSUR3cS1heXJFblZTQ1ZaMkx6cTJhS08tZDd1Y2NscG0tbkZtaU1QZEFrWWhoNEhzWUh2QlRlLWxQUEZ4MzNVNVM4S3huX3VPYnpjMmh3dFR2UVR4UVlFc2dXaDF0SmNOb1JPZDY4TVlRZkhTV3dEQ0FsbjkxN1IwR0IyZUNZYnl5Ri10al9YcGV6dWVyLXZ5dzRIU09ETjRERkdtQ2VhQ0hIQkhmb1hZdkhIWldBemxvQjJXbWh3RUswQ0gwQmdpMWlvZXZGUGdHU2ZyajF3ZUNpUWZJcm05WkNTM28zSFdTcWRSenVnN2F1WlJLNVlha1ZnQlRicTJiQ3RsSU5YY1RwUXRxcmJfRnFJdVM2T0lpQXJtYk9tNUJEcV9hUGRhc05qTGo2UHBpcUJFaFV1UUNnYUFHQVkwQ1JHTE16dm9YVUZxaUZLdHJjMDc0TlBXcURHX0Q0ak5QaURzUi1QSWJidTBlcXh2ZnhfYTE0WDE0dXlPSUpaZUlZY1JQc9IBsgNBVV95cUxPZmhwdGFoclc5RW1Fd0ZWY2wwTjRTY2VSbEt4WS0zMktpUDl0Q3NFUjN2aW0zenFvMVZXc0pqOWNuay1PLVQ3TC1NRUxLYS01SmExT3JuZk1iSWJjcDY1dUZWT3BsdTgwQjVkc2JNSUREcjN6VnRGSUdZSlgtODN2Yk5zQ09idTlsdXVwcHFqQ2FGU0NhM3QwUUdlYlVJcnBtbnhJUHpBWHgyMVItdDlCRDlpTTVKMkZFMUZnd1VrSXlnaGtCR0ZXcXFwcWFvcjVjSDlCMExsTlNzanFoOTVTUXRhbU5XRDJtak1jUWREX2tpVXhZUlMwTE9yR3lIQ3FzV2N2VUFxU2JpUXVTUnNLY3dERGM1NUFsTGVqaDZVdFhoZWlwc0g1bng3QXlmZTNfc1Voa002N0I2MVFIVXk1OW1qN0pMYkgwMFM2ay1CWHlrOUFxVUo2Yk5fODItWE1zbkI4aXd4NUVkX0Z6eUxNTk5kNkdhZXFHMXRNNGdoeVJCOG5PQ2dXNGtTTWs1a3YycFEyenZFeFVQdlFzd1h3Qm9YaGQwczktOEtRWWI3LU5pdw?oc=5",
+   "title": "ثالث رضيع يموت في غزة جراء البرد.. والمأساة تتفاقم",
+   "title_en": "Third infant dies in Gaza from cold.. and the tragedy worsens",
+   "image": "",
+   "published_at": "2026-12-18T09:35:00Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "المأساة تتفاقم",
+     "text_en": "the tragedy is worsening",
+     "why_ar": "يؤكد تدهور الوضع الإنساني دون تحديد مسؤول",
+     "why_en": "Stresses humanitarian deterioration without naming a culprit"
+    }
+   ],
+   "framing_ar": "يقدّم الوفاة كجزء من مأساة إنسانية متفاقمة دون إسناد اللوم.",
+   "framing_en": "Presents the death as part of a worsening humanitarian tragedy without assigning blame."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "توفيت رضيعة في غزة بسبب البرد.",
+   "text_en": "An infant girl died in Gaza from the cold.",
+   "highlights_ar": [
+    "رضيعة",
+    "غزة",
+    "البرد"
+   ],
+   "highlights_en": [
+    "infant girl",
+    "Gaza",
+    "cold"
+   ]
+  },
+  {
+   "text_ar": "وُصفت الحالة بأنها ثالث وفاة لطفل بسبب البرد، ولم تعترض أي منفذ على ذلك.",
+   "text_en": "The case was described as the third child death from cold, and no outlet contested this.",
+   "highlights_ar": [
+    "ثالث وفاة لطفل"
+   ],
+   "highlights_en": [
+    "third child death"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الوفاة تأتي في سياق القصف والاعتداءات المستمرة لجيش الاحتلال",
+   "claim_en": "The death comes amid ongoing bombardment and attacks by the occupation army",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-alam"
+   ],
+   "disputed_by_outlets": [
+    "al-arabiya"
+   ]
+  },
+  {
+   "claim_ar": "المجتمع الدولي والمنظومة الأممية عاجزان ومسؤولان عن وفيات الأطفال (بحسب حماس)",
+   "claim_en": "The international community and UN system are failing and responsible for the child deaths (per Hamas)",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "al-arabiya"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "توصيف الوضع في غزة",
+   "concept_en": "Characterising the situation in Gaza",
+   "terms": [
+    {
+     "term": "تحت وطأة القصف والغرق",
+     "term_en": "under the weight of bombardment and flooding",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "وصمة عار وإخفاق للمنظومة الأممية",
+     "term_en": "a stain of shame and failure of the UN system",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "عجز المجتمع الدولي",
+     "term_en": "the impotence of the international community",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "المأساة تتفاقم",
+     "term_en": "the tragedy is worsening",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الجيش الإسرائيلي",
+   "concept_en": "The Israeli army",
+   "terms": [
+    {
+     "term": "جيش الاحتلال",
+     "term_en": "the occupation army",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "(لا ذكر)",
+     "term_en": "(not mentioned)",
+     "camps": [
+      "iran-allies",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "iran-allies",
+   "villain_ar": "جيش الاحتلال والمجتمع الدولي العاجز",
+   "villain_en": "The occupation army and a failing international community",
+   "victim_ar": "أطفال غزة",
+   "victim_en": "Gaza's children",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "أطفال غزة",
+   "victim_en": "Gaza's children",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-alam",
+  "camp": "iran-allies",
+  "headline": "وفاة رضيعة في غزة بسبب البرد، وجيش الاحتلال يواصل اعتداءاته",
+  "headline_en": "Infant girl dies in Gaza from cold, and the occupation army continues its attacks",
+  "why_en": "The headline pairs the infant's death with the phrase \"جيش الاحتلال\" (occupation army) and notes its continuing \"attacks,\" linking the cold death to Israeli military action.",
+  "why_ar": "يربط العنوان وفاة الرضيعة بعبارة \"جيش الاحتلال\" ومواصلته \"اعتداءاته\"، فيضع الوفاة بسبب البرد في سياق العمليات العسكرية الإسرائيلية."
+ }
+}
