@@ -1,58 +1,49 @@
 {
  "id": "0ba05f4f5f12",
- "headline_ar": "آيزنكوت: القوات الإسرائيلية ستبقى في غزة لفترة طويلة",
- "headline_en": "Eisenkot says Israeli forces will remain in Gaza for a long period",
- "summary_ar": "قال رئيس الوزراء الإسرائيلي غادي آيزنكوت إن القوات الإسرائيلية لن تنسحب من غزة في المستقبل القريب، وإن أهداف الحرب لم تتحقق بعد. وأبدى خلال زيارة لمنطقة غلاف غزة تشكيكاً في قدرة الشرطة الفلسطينية أو قوة دولية على نزع سلاح حماس.",
- "summary_en": "Israeli Prime Minister Gadi Eisenkot said Israeli forces will not withdraw from Gaza in the near future, and that the war's goals have not yet been achieved. During a visit to communities near Gaza, he doubted that Palestinian police or an international force could disarm Hamas.",
+ "headline_ar": "آيزنكوت: القوات الإسرائيلية باقية في غزة لفترة طويلة وتهديد بعمل عسكري لنزع سلاح حماس",
+ "headline_en": "Eisenkot: Israeli forces to stay in Gaza long-term, force threatened to disarm Hamas",
+ "summary_ar": "أعلن رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت أن القوات الإسرائيلية لن تنسحب من غزة في المستقبل المنظور، وأكد التزامه بنزع سلاح حماس. وأفادت تقارير نقلاً عن القناة 12 بمهلة لحماس وخطط عسكرية قد تشمل إعادة احتلال مدينة غزة إذا رفضت الحركة تسليم سلاحها.",
+ "summary_en": "New Israeli Prime Minister Gadi Eisenkot said Israeli forces will not leave Gaza in the foreseeable future and pledged to disarm Hamas. Reports citing Channel 12 describe a deadline for Hamas and military plans that could include reoccupying Gaza City if it refuses to disarm.",
  "first_seen": "2026-12-18T12:14:26Z",
  "last_updated": "2026-12-19T10:35:52Z",
- "article_count": 7,
- "outlet_count": 7,
+ "article_count": 6,
+ "outlet_count": 6,
  "coverage": {
   "european": 1,
-  "saudi-arabia": 2,
   "qatar": 1,
-  "israel": 2,
-  "iran-allies": 1
+  "uae": 2,
+  "israel": 2
  },
  "missing_camps": [
-  "uae",
+  "saudi-arabia",
+  "iran-allies",
   "united-states",
   "independent"
  ],
- "blindspot": {
-  "kind": "ignored",
-  "camps": [
-   "uae",
-   "united-states"
-  ],
-  "note_en": "Widely covered, but not by Emirati-backed outlets and US-based outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
- },
- "emotion_avg": 24,
+ "blindspot": null,
+ "emotion_avg": 32,
  "emotion_by_camp": {
   "european": 15,
-  "saudi-arabia": 22,
   "qatar": 55,
-  "israel": 18,
-  "iran-allies": 15
+  "uae": 38,
+  "israel": 22
  },
  "tags": [
   "Gaza",
   "Israel",
   "Hamas",
-  "Israeli Politics"
+  "Disarmament"
  ],
  "tags_ar": [
   "غزة",
   "إسرائيل",
   "حماس",
-  "السياسة الإسرائيلية"
+  "نزع السلاح"
  ],
  "image": {
-  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917712_0.jpeg.webp?VersionId=6rVuIRdh5bIqrDtg_CioKycd7sPwrmZK",
-  "outlet_id": "asharq-al-awsat",
-  "article_url": "https://aawsat.com/node/5354414"
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912289/1200/630/1-1912289.JPG",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1912290-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%85%D8%B3%D8%B1%D8%A8-%D9%84%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%87%D9%84%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D8%B3-%D9%88%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A8-%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%BA%D8%B2%D8%A9"
  },
  "articles": [
   {
@@ -69,39 +60,12 @@
     {
      "text": "الدولة العبرية",
      "text_en": "the Hebrew state",
-     "why_ar": "تسمية بديلة تبرز الهوية الدينية لإسرائيل",
-     "why_en": "Alternative name stressing Israel's religious identity"
+     "why_ar": "تسمية بديلة لإسرائيل تحمل دلالة هوياتية",
+     "why_en": "Alternative name for Israel with an identity connotation"
     }
    ],
-   "framing_ar": "تصريح سياسي لحكومة جديدة يربط البقاء بعدم تحقيق أهداف الحرب.",
-   "framing_en": "A new government's policy statement tying the stay to unmet war goals."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5354414",
-   "title": "آيزنكوت: سنبقى في قطاع غزة طويلاً",
-   "title_en": "Eisenkot: We will stay in the Gaza Strip for a long time",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917712_0.jpeg.webp?VersionId=6rVuIRdh5bIqrDtg_CioKycd7sPwrmZK",
-   "published_at": "2026-12-19T02:24:52Z",
-   "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "فوضى عارمة",
-     "text_en": "sweeping chaos",
-     "why_ar": "وصف سلبي حاد لتحركات نتنياهو",
-     "why_en": "Sharp negative description of Netanyahu's actions"
-    },
-    {
-     "text": "إشعال الدولة حتى سقوط الحكومة",
-     "text_en": "setting the state ablaze until the government falls",
-     "why_ar": "عبارة مقتبسة تصور نتنياهو محرضاً",
-     "why_en": "Quoted phrase casting Netanyahu as an agitator"
-    }
-   ],
-   "framing_ar": "بقاء عسكري طويل مع تشكيك في الشرطة الفلسطينية، ضمن مشهد إسرائيلي داخلي مضطرب.",
-   "framing_en": "A long military stay with doubts about Palestinian police, set against Israeli domestic turmoil."
+   "framing_ar": "خبر موجز يقدم التصريح كاستمرار للوجود الإسرائيلي لعدم تحقيق الأهداف.",
+   "framing_en": "Brief report presenting the statement as continued presence because goals are unmet."
   },
   {
    "outlet_id": "al-araby-tv-al-araby-al-jadeed",
@@ -116,192 +80,226 @@
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "يتوعّد باحتالل طويل",
-     "text_en": "threatens a long occupation",
-     "why_ar": "يصف البقاء احتلالاً ويصوره تهديداً",
-     "why_en": "Labels the stay an occupation and frames it as a threat"
+     "text": "يتوعّد باحتالل طويل لغزّة",
+     "text_en": "threatens a long occupation of Gaza",
+     "why_ar": "يصف البقاء بالاحتلال ويستخدم فعل الوعيد",
+     "why_en": "Labels the presence occupation and uses a menacing verb"
     }
    ],
-   "framing_ar": "البقاء الإسرائيلي احتلال وتهديد لغزة.",
-   "framing_en": "The Israeli stay as an occupation and a threat to Gaza.",
+   "framing_ar": "يؤطر التصريح كتهديد باحتلال طويل الأمد.",
+   "framing_en": "Frames the statement as a threat of prolonged occupation.",
    "photo": "",
    "photo_tries": 1
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1912290-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%85%D8%B3%D8%B1%D8%A8-%D9%84%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%87%D9%84%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D8%B3-%D9%88%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A8-%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%BA%D8%B2%D8%A9",
+   "title": "تسجيل مسرب لآيزنكوت.. مهلة لحماس وتهديد بـ\"احتلال غزة\"",
+   "title_en": "Leaked Eisenkot recording.. deadline for Hamas and threat of 'occupying Gaza'",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912289/1200/630/1-1912289.JPG",
+   "published_at": "2026-12-18T23:06:09Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تهديد بـ\"احتلال غزة\"",
+     "text_en": "threat of 'occupying Gaza'",
+     "why_ar": "يبرز الاحتلال في العنوان",
+     "why_en": "Highlights occupation in the headline"
+    },
+    {
+     "text": "يوبخ",
+     "text_en": "rebukes",
+     "why_ar": "يضفي دراما على التسريب",
+     "why_en": "Dramatises the leak"
+    }
+   ],
+   "framing_ar": "يقدم الخبر عبر تسريب مفصل ويضعه في سياق خطة مجلس السلام وإخفاقات نتنياهو.",
+   "framing_en": "Presents it via a detailed leak, set against the Board of Peace plan and Netanyahu's failures."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53UkZnZkc4QnAxLUFxeEZxMWJWSEQza29VVUxZZ0ttWFRwaFpXcENkVmdhOGkxTXB0VHpwZVZsbU4xQ2FuT3gwWGtwMTdZWkNabzVlU213YkZ6Nzlf?oc=5",
+   "title": "مهلة 4 أشهر قبل الاجتياح.. إسرائيل تلوح باحتلال غزة لنزع سلاح \"حماس\"",
+   "title_en": "4-month deadline before the invasion.. Israel brandishes occupation of Gaza to disarm 'Hamas'",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/arab-world/66m6dq0",
+   "photo": "https://cdn.eremnews.com/media/d47d6574-69b2-41cd-b1c4-db2005d531fa_v3",
+   "published_at": "2026-12-18T20:38:42Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "قبل الاجتياح",
+     "text_en": "before the invasion",
+     "why_ar": "يفترض حتمية الاجتياح",
+     "why_en": "Presumes an invasion is coming"
+    },
+    {
+     "text": "تلوح باحتلال غزة",
+     "text_en": "brandishes occupation of Gaza",
+     "why_ar": "يصور الموقف كتهديد",
+     "why_en": "Casts the stance as a threat"
+    },
+    {
+     "text": "مستوطنات غلاف غزة",
+     "text_en": "Gaza envelope settlements",
+     "why_ar": "يسمي البلدات الإسرائيلية مستوطنات",
+     "why_en": "Calls Israeli towns settlements"
+    }
+   ],
+   "framing_ar": "يؤطر الخبر كعد تنازلي نحو اجتياح ما لم تُنزع أسلحة حماس.",
+   "framing_en": "Frames it as a countdown to invasion unless Hamas disarms."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZDAwUmZsMXJaZXVHcEtoWjVMdktTZW5jNkMzV1hQNHpKb1ZvUS1OVmxyTUh0VVl3cGszXzBUdlhYTWFHcTZYcjA2bk9vd0dSMkl0cWZfNVhUY0JVbVhaWjZZTVBMbnViM1NuVEU2UmwyV1VERHBEWFZtUWJ5SG9xc0F1TUIzd295V2c?oc=5",
    "title": "آيزنكوت: \"الجيش الإسرائيلي سيبقى في غزة ’لفترة طويلة جدا’، ويحذر من أن القوة قد تكون ضرورية لنزع سلاح حماس",
-   "title_en": "Eisenkot: 'Israeli army will stay in Gaza for a very long time,' warns force may be needed to disarm Hamas",
+   "title_en": "Eisenkot: Israeli army will stay in Gaza 'for a very long time', warns force may be needed to disarm Hamas",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-f2ad807a",
-   "photo": "https://cdn.i24news.tv/uploads/4d/53/bf/8e/03/d1/d1/91/e8/49/b8/e8/fe/06/11/e9/4d53bf8e03d1d191e849b8e8fe0611e9.jpg",
    "published_at": "2026-12-18T14:58:46Z",
    "via": "google_news",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "يجب أن تزول حركة حماس وجميع الفصائل المسلحة",
-     "text_en": "Hamas and all armed factions must disappear",
-     "why_ar": "اقتباس حاسم يدعو لإزالة حماس",
-     "why_en": "Uncompromising quote calling for Hamas's elimination"
-    }
-   ],
-   "framing_ar": "انتشار أمني ضروري لنزع سلاح حماس مع التزام بخطة ترامب.",
-   "framing_en": "A necessary security deployment to disarm Hamas, within Trump's plan."
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPY1Z3SWtYTWRJV1pIMnd5dDhuVWpvOEJfVG4xOEtvdDJodzJoVmNUYk81YmxoUmRNR2x6dEU2alRBdnRkNHlObFhHaUhTUFpjeUk2cWlXcDc4SG55WHZVR2FwZ0NXYlRucUx3UnpQY3h0QVY3WjYwRkhIVnY1SXBDdGVGa1lueU9OaW9tZGtxRzhDUklLcW1UN2FKX2RXai1yTWZobnM1VFFLelh1WDF0Sm1BVkw3d2FvaUxHQUxXX195YlJkeHY4RFRxSl9TT19kS1NkcmNrdDZ1VVh6SnEzVkhuTFpVM3lzbFRzOC1hWXV1dnZLbWp0MzZGN1NvOGlBSURGUUttbGpYQmNkWmRmWWdNaXhlU013WE5GZTJ6WEY1alBjbVZHQmhuMDYzWFhVYzhWcDhSbEN3YlZMRDNlVU1ScjZQVlZtbzZFYjE1UUJWRkZuUUFCVTFnVU5uQ1U1VkFYZnFNWlFOMjIyLW9Kc3JneTB6VUtROThMRk1ZdjdyUFMxWVFYNnhKZ1d1bkQ0ZlR6Mmkya0Y1YlBsWmE4ZzM4YjFvTmhZTjU0eEJRdEJaRlNqTG9XSlg2QnE1Ny1rM2lPdV9vUjNmRTdqQzZOdHNabDJmN2U3WVJyR1p6MTFRLUdEbHNnZDJXcnd2Z196?oc=5",
-   "title": "آيزنكوت: لن نسحب قواتنا من غزة في المستقبل المنظور وأهداف الحرب لم تتحقق بعد",
-   "title_en": "Eisenkot: We will not withdraw our forces from Gaza in the foreseeable future and the war's goals have not yet been achieved",
-   "image": "",
-   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D9%86-%D9%86%D8%B3%D8%AD%D8%A8-%D9%82%D9%88%D8%A7%D8%AA%D9%86%D8%A7-%D9%85%D9%86-%D8%BA%D8%B2%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%88%D8%B1-%D9%88%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AD",
-   "published_at": "2026-12-18T14:39:35Z",
-   "via": "google_news",
-   "emotion": 15,
+   "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تصريح إسرائيلي يبرز إخفاق تحقيق أهداف الحرب.",
-   "framing_en": "An Israeli statement highlighting unmet war goals.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxORXZGbi0tc3BUSHdaU29lc005UU9rTG5la0hkajhaTVJGdXppY0lPRWk3dC1EcF95blByQWFlQ3Z1WENaV2otaEhhWTZpdGhCRl9LMlFaSmlXR2hRZk9lU1MtZXI0SUx4QjhiMmI4OGQzLXlFb3MyTjV3NDhhVDFFM0hKRy1zbmcyTlRMNG80QzNWejlZOVp6T1BRZE5vU3p2WVNNc3pfUjVlSmVaRDNPWnQzZDhxWUJrY3pEc0loZnE1aElya29EM0NuNUl5SzJBZ2VKSjU4V0kta09ORi1iSXluWng3QjhwMTVONmJWYndoT0YzYUZaaFRRNW5Nd2JnNEg5bWVKS2YxUDFBNWlyckRJbDgxTWZpeVJ0aDF3dVF6OFYzQUpJQUZEWkJIWVdmYVdWYjdiX3cydDdLRndxWFJ5Qm55ekhQaXNsT1pUaHZpMzRmXy1kaUpKN0VocVpxeDZ5aFdSWGVfVXI1RWVlcUFrdTljNjlnY1N1NWRVMFF2SDFPNUJ6WDhaMNIBkANBVV95cUxPaGxrQVZZR0FVLWFHb2tlN2xTRE90VUgxU09RWFdKQlpQeXRiWk1zclBad2RaZ1B2MmdYTkpXV0FvTjJMLTNzaFhXcThjcGRxOWp2anh6MmRoSEViMG9xbmN0amZMMUJlRTNfSWxVN0FoLVNjcm5TelpqbmZXbGg2ZzJveXI0eEthc3JicHVZOXhQc2pJS1pkZHFjc05hd2tfbWtzZER0R1g2SkFiX1MyOEFEcUEwZjVSQWJ1WFRMSzEyMWNNQzVqdWR1ZkE3R25TSVI3RWhqZDNielUxVmlsM1NXQnZqanp0c1FucEp5YzRDN0tRQTQzT0YtUURTamtPX2lzMFh2RzFyN1lmbWpwb0xmMWd6d2VXNWlhV2dQOGpmaVlUWFllN3lSYWl1UkhrUkZ4WXBTX1ppdUVsQ3pLN2ZtRWltUU0xY2xyU0dOOXF2azBseWNCbGYyVTAwN3VlLTU5X1JxXzZqanJJaEQwc3A4dEhwN21wc0t2RW9sQkpwNy1BV1lqRkNSZ1pOa0dm?oc=5",
-   "title": "آيزنكوت: لن ننسحب قريباً من غزة وسننزع سلاح حماس",
-   "title_en": "Eisenkot: We won't withdraw from Gaza soon and we will disarm Hamas",
-   "image": "",
-   "publisher_url": "https://www.alarabiya.net/arab-and-world/2026/12/18/%D8%A7%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%B9%D9%87%D8%AF%D8%AA-%D8%A8%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3-%D9%88%D9%87%D8%B0%D8%A7-%D9%85%D8%A7-%D8%B3%D8%A7%D9%81%D8%B9%D9%84%D9%87",
-   "published_at": "2026-12-18T12:21:00Z",
-   "via": "google_news",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "البقاء مرتبط بهدف نزع سلاح حماس.",
-   "framing_en": "The stay linked to the goal of disarming Hamas.",
-   "photo": "",
+   "framing_ar": "ينقل التصريح بلغة رسمية كبقاء أمني وتحذير.",
+   "framing_en": "Relays the statement in official terms as a security presence and warning.",
+   "photo": "https://cdn.i24news.tv/uploads/4d/53/bf/8e/03/d1/d1/91/e8/49/b8/e8/fe/06/11/e9/4d53bf8e03d1d191e849b8e8fe0611e9.jpg",
    "photo_tries": 1
   },
   {
    "outlet_id": "makan-33",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqQjM3b0dybTFMZ0NENWp1VkVhR1RXcnhGdDNzQ2NRMUtXdnlydEtURDRJeFVBdzU1WDhCWDlYTGRGc21FaUZkMnJmTENfdUkySkpMVmYxa2FMSksySGVzWUpXdjJpazBYQU44ak56d2tIX28?oc=5",
    "title": "آيزنكوت خلال لقائه رؤساء مجالس غلاف غزة: لن ننسحب من الخط الأصفر",
-   "title_en": "Eisenkot, meeting Gaza-envelope council heads: We will not withdraw from the Yellow Line",
+   "title_en": "Eisenkot meeting Gaza envelope council heads: We will not withdraw from the Yellow Line",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11693/1131590/",
+   "photo": "https://www.kan.org.il/media/35hga4jd/%d9%84%d9%82%d8%a7%d8%a1-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%85%d8%b9-%d8%b1%d8%a4%d8%b3%d8%a7%d8%a1-%d9%85%d8%ac%d8%a7%d9%84%d8%b3-%d8%ba%d9%84%d8%a7%d9%81-%d8%ba%d8%b2%d8%a9.jpg?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-18T12:14:26Z",
    "via": "google_news",
-   "emotion": 10,
+   "emotion": 25,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "طمأنة لسكان البلدات المحاذية لغزة بعدم الانسحاب.",
-   "framing_en": "Reassurance to border communities that there will be no withdrawal.",
-   "photo": "",
-   "photo_tries": 1
+   "loaded_phrases": [
+    {
+     "text": "جيش الدفاع",
+     "text_en": "the Defence Forces",
+     "why_ar": "التسمية الرسمية الإسرائيلية للجيش",
+     "why_en": "Israel's official name for its army"
+    },
+    {
+     "text": "الضمانة الوحيدة لأمن الدولة",
+     "text_en": "the only guarantee of the state's security",
+     "why_ar": "ثناء على الجيش",
+     "why_en": "Praise for the army"
+    }
+   ],
+   "framing_ar": "يقدم التصريح كالتزام أمني تجاه سكان الغلاف ونزع سلاح حماس.",
+   "framing_en": "Presents it as a security commitment to border residents and Hamas disarmament."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت أعلن أن القوات الإسرائيلية ستبقى في غزة ولن تنسحب قريباً.",
-   "text_en": "Israeli Prime Minister Gadi Eisenkot said Israeli forces will remain in Gaza and will not withdraw soon.",
+   "text_ar": "غادي آيزنكوت هو رئيس الحكومة الإسرائيلية الجديد.",
+   "text_en": "Gadi Eisenkot is Israel's new prime minister.",
    "highlights_ar": [
-    "غادي آيزنكوت",
-    "ستبقى في غزة",
-    "قريباً"
+    "غادي آيزنكوت"
    ],
    "highlights_en": [
-    "Gadi Eisenkot",
-    "remain in Gaza",
-    "soon"
+    "Gadi Eisenkot"
    ]
   },
   {
-   "text_ar": "آيزنكوت يتولى منصب رئيس الوزراء في حكومة إسرائيلية جديدة.",
-   "text_en": "Eisenkot holds the post of prime minister in a new Israeli government.",
+   "text_ar": "أكد آيزنكوت أن القوات الإسرائيلية لن تنسحب من غزة في المستقبل المنظور.",
+   "text_en": "Eisenkot said Israeli forces will not withdraw from Gaza in the foreseeable future.",
    "highlights_ar": [
-    "رئيس الوزراء",
-    "حكومة إسرائيلية جديدة"
+    "القوات الإسرائيلية",
+    "غزة"
    ],
    "highlights_en": [
-    "prime minister",
-    "new Israeli government"
+    "Israeli forces",
+    "Gaza"
+   ]
+  },
+  {
+   "text_ar": "ربط آيزنكوت البقاء بـنزع سلاح حماس وأهداف إسرائيل في القطاع، مع إمكانية استخدام القوة.",
+   "text_en": "Eisenkot tied the presence to disarming Hamas and Israel's goals in the Strip, with force possible.",
+   "highlights_ar": [
+    "نزع سلاح حماس",
+    "القوة"
+   ],
+   "highlights_en": [
+    "disarming Hamas",
+    "force"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "إسرائيل لم تحقق بعد أهدافها المعلنة في الحرب على غزة",
-   "claim_en": "Israel has not yet achieved its declared war goals in Gaza",
+   "claim_ar": "تمنح الحكومة حماس مهلة 4 أشهر لنزع سلاحها.",
+   "claim_en": "The government is giving Hamas a 4-month deadline to disarm.",
    "asserted_by": [
-    "european",
-    "iran-allies",
-    "israel"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-mayadeen",
-    "france-24-arabic",
-    "i24news-arabic"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "الجيش الإسرائيلي وحده قادر على نزع سلاح حماس وقد يلجأ إلى القوة",
-   "claim_en": "Only the Israeli army can disarm Hamas and force may be needed",
-   "asserted_by": [
-    "israel",
-    "saudi-arabia"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-arabiya",
-    "asharq-al-awsat",
-    "i24news-arabic"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "آيزنكوت وافق على تدريب شرطة فلسطينية في مصر لكنه يشكك في نجاحها",
-   "claim_en": "Eisenkot approved training Palestinian police in Egypt but doubts their success",
-   "asserted_by": [
-    "israel",
-    "saudi-arabia"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "asharq-al-awsat",
-    "i24news-arabic"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "آيزنكوت ملتزم بخطة ترامب المكونة من 20 بنداً لغزة",
-   "claim_en": "Eisenkot is committed to Trump's 20-point Gaza plan",
-   "asserted_by": [
-    "israel"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "i24news-arabic"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "البقاء الإسرائيلي في غزة احتلال طويل",
-   "claim_en": "The Israeli stay in Gaza is a prolonged occupation",
-   "asserted_by": [
-    "qatar"
+    "uae"
    ],
    "disputed_by": [
     "israel"
    ],
    "asserted_by_outlets": [
-    "al-araby-tv-al-araby-al-jadeed"
+    "erem-news",
+    "sky-news-arabia"
    ],
    "disputed_by_outlets": [
-    "i24news-arabic",
+    "makan-33"
+   ]
+  },
+  {
+   "claim_ar": "الخطط العسكرية قد تشمل إعادة احتلال مدينة غزة.",
+   "claim_en": "Military plans may include reoccupying Gaza City.",
+   "asserted_by": [
+    "qatar",
+    "uae"
+   ],
+   "disputed_by": [
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "al-araby-tv-al-araby-al-jadeed",
+    "erem-news",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "makan-33"
+   ]
+  },
+  {
+   "claim_ar": "رفض نتنياهو التعاون مع مجلس السلام أوجد فترة انتقالية خدمت حماس.",
+   "claim_en": "Netanyahu's refusal to cooperate with the Board of Peace created a transition period that served Hamas.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "تصريحات آيزنكوت جاءت في تسجيل مسرب وُبّخ فيه من رئيس بلدية سديروت.",
+   "claim_en": "Eisenkot's remarks came in a leaked recording in which Sderot's mayor rebuked him.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "israel",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "erem-news",
     "makan-33"
    ]
   }
@@ -312,7 +310,7 @@
    "concept_en": "Israeli military presence in Gaza",
    "terms": [
     {
-     "term": "احتالل طويل",
+     "term": "احتلال طويل",
      "term_en": "long occupation",
      "camps": [
       "qatar"
@@ -322,8 +320,29 @@
      ]
     },
     {
-     "term": "تواجدنا",
-     "term_en": "our presence",
+     "term": "الاجتياح",
+     "term_en": "the invasion",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "احتلال غزة",
+     "term_en": "occupation of Gaza",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "تواجدنا في غزة",
+     "term_en": "our presence in Gaza",
      "camps": [
       "european"
      ],
@@ -332,8 +351,8 @@
      ]
     },
     {
-     "term": "انتشار القوات العسكرية",
-     "term_en": "deployment of military forces",
+     "term": "سيبقى في غزة",
+     "term_en": "will stay in Gaza",
      "camps": [
       "israel"
      ],
@@ -342,14 +361,12 @@
      ]
     },
     {
-     "term": "الخط الأصفر",
-     "term_en": "the Yellow Line",
+     "term": "لن ننسحب من الخط الأصفر",
+     "term_en": "we will not withdraw from the Yellow Line",
      "camps": [
-      "israel",
-      "saudi-arabia"
+      "israel"
      ],
      "outlets": [
-      "asharq-al-awsat",
       "makan-33"
      ]
     }
@@ -360,53 +377,62 @@
    "concept_en": "Israeli communities bordering Gaza",
    "terms": [
     {
-     "term": "غلاف غزة",
-     "term_en": "Gaza envelope",
+     "term": "مستوطنات غلاف غزة",
+     "term_en": "Gaza envelope settlements",
      "camps": [
-      "israel",
-      "saudi-arabia"
+      "uae"
      ],
      "outlets": [
-      "asharq-al-awsat",
-      "makan-33"
+      "erem-news"
      ]
     },
     {
-     "term": "التجمعات الإسرائيلية المتاخمة لقطاع غزة",
-     "term_en": "Israeli communities adjacent to the Gaza Strip",
+     "term": "البلدات المحيطة بقطاع غزة",
+     "term_en": "towns surrounding the Gaza Strip",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "بلدات غلاف غزة",
+     "term_en": "Gaza envelope towns",
      "camps": [
       "israel"
      ],
      "outlets": [
-      "i24news-arabic"
+      "makan-33"
      ]
     }
    ]
   },
   {
-   "concept_ar": "إسرائيل",
-   "concept_en": "Israel",
+   "concept_ar": "الجيش الإسرائيلي",
+   "concept_en": "The Israeli army",
    "terms": [
     {
-     "term": "الدولة العبرية",
-     "term_en": "the Hebrew state",
+     "term": "جيش الدفاع",
+     "term_en": "the Defence Forces",
      "camps": [
-      "european"
+      "israel"
      ],
      "outlets": [
-      "france-24-arabic"
+      "makan-33"
      ]
     },
     {
-     "term": "إسرائيل",
-     "term_en": "Israel",
+     "term": "الجيش الإسرائيلي",
+     "term_en": "the Israeli army",
      "camps": [
       "israel",
-      "saudi-arabia"
+      "uae"
      ],
      "outlets": [
-      "asharq-al-awsat",
-      "i24news-arabic"
+      "erem-news",
+      "i24news-arabic",
+      "sky-news-arabia"
      ]
     }
    ]
@@ -423,18 +449,18 @@
    "hero_en": "none"
   },
   {
-   "camp": "saudi-arabia",
-   "villain_ar": "لا أحد (نتنياهو في خبر جانبي بوصفه مثيراً للفوضى)",
-   "villain_en": "none (Netanyahu in a side item as sowing chaos)",
-   "victim_ar": "النازحون الفلسطينيون (في تعليق الصورة)",
-   "victim_en": "displaced Palestinians (photo caption)",
+   "camp": "qatar",
+   "villain_ar": "آيزنكوت/إسرائيل",
+   "villain_en": "Eisenkot/Israel",
+   "victim_ar": "غزة",
+   "victim_en": "Gaza",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
-   "camp": "qatar",
-   "villain_ar": "آيزنكوت وإسرائيل",
-   "villain_en": "Eisenkot and Israel",
+   "camp": "uae",
+   "villain_ar": "الحكومة الإسرائيلية بتهديدها باحتلال غزة؛ وعرقلة نتنياهو",
+   "villain_en": "Israeli government threatening to occupy Gaza; Netanyahu's obstruction",
    "victim_ar": "غزة",
    "victim_en": "Gaza",
    "hero_ar": "لا أحد",
@@ -442,80 +468,53 @@
   },
   {
    "camp": "israel",
-   "villain_ar": "حماس والفصائل المسلحة",
-   "villain_en": "Hamas and armed factions",
-   "victim_ar": "لا أحد صراحة",
-   "victim_en": "none explicitly",
-   "hero_ar": "الجيش الإسرائيلي",
-   "hero_en": "the Israeli army"
-  },
-  {
-   "camp": "iran-allies",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
+   "villain_ar": "حماس",
+   "villain_en": "Hamas",
+   "victim_ar": "بلدات غلاف غزة",
+   "victim_en": "Gaza border communities",
+   "hero_ar": "آيزنكوت والجيش الإسرائيلي",
+   "hero_en": "Eisenkot and the Israeli army"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel's government and army are the actors deciding to stay in Gaza).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة والجيش الإسرائيليان هما صاحبا القرار بالبقاء في غزة)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's government and army are the actors deciding to stay in Gaza and threatening force).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة والجيش الإسرائيليان صاحبا القرار بالبقاء في غزة والتهديد بالقوة)."
   },
   {
    "outlet_id": "makan-33",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel's government and army are the actors deciding to stay in Gaza).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة والجيش الإسرائيليان هما صاحبا القرار بالبقاء في غزة)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's government and army are the actors deciding to stay in Gaza and threatening force).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة والجيش الإسرائيليان صاحبا القرار بالبقاء في غزة والتهديد بالقوة)."
   }
  ],
  "quiz": {
-  "article_index": 2,
+  "article_index": 1,
   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
   "camp": "qatar",
   "headline": "أيزنكوت يتوعّد باحتالل طويل لغزّة",
   "headline_en": "Eisenkot threatens a long occupation of Gaza",
-  "why_en": "The headline uses the verb \"threatens\" (يتوعّد) and calls the presence a \"long occupation\" (احتلال طويل), adding its own characterization instead of quoting the speaker's wording.",
-  "why_ar": "يستخدم العنوان فعل \"يتوعّد\" ويصف الوجود العسكري بأنه \"احتلال طويل\"، فيضيف توصيفاً خاصاً به بدلاً من نقل عبارة المتحدث كما قالها."
- },
- "blindspot_check": {
-  "checked": true,
-  "found": [],
-  "blindspot": {
-   "kind": "ignored",
-   "camps": [
-    "uae",
-    "united-states"
-   ],
-   "note_en": "Widely covered, but our search of Emirati-backed outlets and US-based outlets we track found no report.",
-   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية التي نتابعها لم يعثر على أي تقرير عنها."
-  },
-  "missing_camps": [
-   "uae",
-   "united-states",
-   "independent"
-  ]
+  "why_en": "The headline uses the verb \"vows/threatens\" (يتوعّد) and labels the presence a \"long occupation\" (احتلال طويل) as its own description, without quotation marks, rather than attributing the wording to Eisenkot.",
+  "why_ar": "يستخدم العنوان فعل \"يتوعّد\" ويصف الوجود بأنه \"احتلال طويل\" بصيغته الخاصة ودون علامات اقتباس، بدلاً من نسب هذه الصياغة إلى آيزنكوت."
  },
  "visuals": {
-  "summary_en": "France 24 Arabic paired its correspondent with a backdrop of destroyed Gaza buildings, Asharq Al-Awsat showed hungry Gazans, many of them children, crowding a food distribution, and i24NEWS Arabic showed Eisenkot at an official meeting in front of Israeli flags.",
-  "summary_ar": "قرنت فرانس 24 عربي مراسلتها بخلفية من مبانٍ مدمرة في غزة، وعرضت الشرق الأوسط سكاناً جائعين في غزة، كثير منهم أطفال، يتزاحمون عند توزيع طعام، بينما عرضت i24NEWS عربي آيزنكوت في اجتماع رسمي أمام أعلام إسرائيلية.",
+  "summary_en": "France 24 Arabic set its correspondent beside a field of destroyed buildings in Gaza, putting the physical toll of the war in view. The UAE outlets split between a close-up of Eisenkot (Sky News Arabia) and masked armed Hamas fighters (Erem News), while the Israeli outlets showed Eisenkot in formal meetings with officials under Israeli flags.",
+  "summary_ar": "وضعت فرانس 24 عربي مراسلتها إلى جانب مشهد مبانٍ مدمرة في غزة، فأبرزت الكلفة المادية للحرب. وتوزعت المنافذ الإماراتية بين صورة مقرّبة لآيزنكوت (سكاي نيوز عربية) ومقاتلين ملثمين مسلحين من حماس (إرم نيوز)، فيما عرضت المنافذ الإسرائيلية آيزنكوت في اجتماعات رسمية مع مسؤولين تحت الأعلام الإسرائيلية.",
   "by_camp": [
    {
     "camp": "european",
-    "line_en": "France 24 Arabic showed its correspondent beside footage of large-scale destruction in Gaza.",
-    "line_ar": "عرضت فرانس 24 عربي مراسلتها إلى جانب لقطات لدمار واسع في غزة."
+    "line_en": "France 24 Arabic showed its correspondent alongside rubble and ruined buildings in Gaza.",
+    "line_ar": "عرضت فرانس 24 عربي مراسلتها إلى جانب ركام ومبانٍ مدمرة في غزة."
    },
    {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat put the humanitarian situation of Gaza's civilians, including children waiting for food, at the centre.",
-    "line_ar": "وضعت الشرق الأوسط الوضع الإنساني لمدنيي غزة، ومنهم أطفال ينتظرون الطعام، في الصدارة."
+    "camp": "uae",
+    "line_en": "Sky News Arabia used a close-up of Eisenkot, while Erem News showed armed Hamas fighters.",
+    "line_ar": "استخدمت سكاي نيوز عربية صورة مقرّبة لآيزنكوت، فيما عرضت إرم نيوز مقاتلين مسلحين من حماس."
    },
    {
     "camp": "israel",
-    "line_en": "i24NEWS Arabic showed Eisenkot and local officials at a formal meeting under Israeli flags.",
-    "line_ar": "عرضت i24NEWS عربي آيزنكوت ومسؤولين محليين في اجتماع رسمي تحت الأعلام الإسرائيلية."
+    "line_en": "i24NEWS and Makan 33 showed Eisenkot at formal meetings with local officials.",
+    "line_ar": "عرضت i24NEWS ومكان 33 آيزنكوت في اجتماعات رسمية مع مسؤولين محليين."
    }
   ],
   "images": [
@@ -529,10 +528,10 @@
      "destruction",
      "other"
     ],
-    "description_en": "A TV frame shows France 24's Jerusalem correspondent next to footage of flattened buildings and a tent in Gaza, with a caption quoting Eisenkot.",
-    "description_ar": "لقطة تلفزيونية تظهر مراسلة فرانس 24 في القدس بجانب مشاهد لمبانٍ مدمرة وخيمة في غزة، مع شريط يقتبس آيزنكوت.",
-    "emphasis_en": "Places the statement against the scale of destruction in Gaza.",
-    "emphasis_ar": "يضع التصريح في سياق حجم الدمار في غزة.",
+    "description_en": "A TV split screen: a Jerusalem-based correspondent beside footage of destroyed buildings and a tent in Gaza, with a caption quoting Eisenkot.",
+    "description_ar": "شاشة تلفزيونية مقسومة: مراسلة في القدس إلى جانب لقطات لمبانٍ مدمرة وخيمة في غزة، مع شريط يقتبس آيزنكوت.",
+    "emphasis_en": "Places the scale of destruction in Gaza next to Eisenkot's pledge to stay.",
+    "emphasis_ar": "يضع حجم الدمار في غزة بجانب تعهد آيزنكوت بالبقاء.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -540,28 +539,45 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 1,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917712_0.jpeg.webp?VersionId=6rVuIRdh5bIqrDtg_CioKycd7sPwrmZK",
-    "article_url": "https://aawsat.com/node/5354414",
+    "article_index": 2,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912289/1200/630/1-1912289.JPG",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912290-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%85%D8%B3%D8%B1%D8%A8-%D9%84%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%87%D9%84%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D8%B3-%D9%88%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A8-%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%BA%D8%B2%D8%A9",
     "depicts": [
-     "children",
-     "crowds_protest",
-     "everyday_life"
+     "officials"
     ],
-    "description_en": "Children and adults in Gaza crowd around large cooking pots, holding out containers for food.",
-    "description_ar": "أطفال وبالغون في غزة يتزاحمون حول قدور طهي كبيرة ويمدون أوعيتهم للحصول على الطعام.",
-    "emphasis_en": "Puts civilian hunger and need, especially among children, in front of the reader.",
-    "emphasis_ar": "يضع جوع المدنيين وحاجتهم، لا سيما الأطفال، أمام القارئ.",
-    "intensity": 2,
-    "graphic": true,
-    "children_harmed": true,
+    "description_en": "A close-up of Gadi Eisenkot seated, hand on chin, looking pensive.",
+    "description_ar": "صورة مقرّبة لغادي آيزنكوت جالساً ويده على ذقنه بنظرة متأملة.",
+    "emphasis_en": "Centres the story on the Israeli leader personally.",
+    "emphasis_ar": "تجعل الزعيم الإسرائيلي شخصياً محور القصة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/d47d6574-69b2-41cd-b1c4-db2005d531fa_v3",
+    "article_url": "https://www.eremnews.com/news/arab-world/66m6dq0",
+    "depicts": [
+     "fighters_weapons"
+    ],
+    "description_en": "Masked fighters wearing green Hamas headbands, holding rifles and a rocket launcher.",
+    "description_ar": "مقاتلون ملثمون يعتصبون بعصابات حماس الخضراء ويحملون بنادق وقاذفة صواريخ.",
+    "emphasis_en": "Shows Hamas as an armed force, the target of the disarmament demand.",
+    "emphasis_ar": "تُظهر حماس قوة مسلحة، وهي المستهدفة بمطلب نزع السلاح.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
     "older_photo": null,
     "matches_story": "unclear"
    },
    {
-    "article_index": 3,
+    "article_index": 4,
     "outlet_id": "i24news-arabic",
     "camp": "israel",
     "url": "https://cdn.i24news.tv/uploads/4d/53/bf/8e/03/d1/d1/91/e8/49/b8/e8/fe/06/11/e9/4d53bf8e03d1d191e849b8e8fe0611e9.jpg",
@@ -569,10 +585,29 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Eisenkot sits at a table with three local officials in front of Israeli and regional council flags.",
-    "description_ar": "آيزنكوت يجلس إلى طاولة مع ثلاثة مسؤولين محليين أمام أعلام إسرائيلية وأعلام مجلس إقليمي.",
-    "emphasis_en": "Presents the story as an official statement made during his visit to communities near Gaza.",
-    "emphasis_ar": "يقدم الخبر بوصفه تصريحاً رسمياً خلال زيارته لبلدات محاذية لغزة.",
+    "description_en": "Eisenkot speaks at a table with three officials in front of Israeli and regional council flags.",
+    "description_ar": "آيزنكوت يتحدث إلى طاولة مع ثلاثة مسؤولين أمام أعلام إسرائيلية وأعلام مجلس إقليمي.",
+    "emphasis_en": "Presents the statement as formal government business with local leaders.",
+    "emphasis_ar": "تقدم التصريح كعمل حكومي رسمي مع قادة محليين.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/35hga4jd/%d9%84%d9%82%d8%a7%d8%a1-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%85%d8%b9-%d8%b1%d8%a4%d8%b3%d8%a7%d8%a1-%d9%85%d8%ac%d8%a7%d9%84%d8%b3-%d8%ba%d9%84%d8%a7%d9%81-%d8%ba%d8%b2%d8%a9.jpg?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11693/1131590/",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A meeting room where Eisenkot sits with Gaza-border council heads as press and staff look on.",
+    "description_ar": "قاعة اجتماعات يجلس فيها آيزنكوت مع رؤساء مجالس غلاف غزة بحضور صحفيين وموظفين.",
+    "emphasis_en": "Frames the news as a consultation with Israeli border communities.",
+    "emphasis_ar": "تؤطر الخبر كتشاور مع التجمعات الإسرائيلية الحدودية.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
