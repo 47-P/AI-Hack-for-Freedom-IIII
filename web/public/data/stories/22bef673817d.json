@@ -1,112 +1,105 @@
 {
  "id": "22bef673817d",
- "headline_ar": "وزراء خارجية دول أوروبية وإقليمية يجتمعون في برلين بشأن الملاحة وإيران والحوثيين",
- "headline_en": "European and regional foreign ministers meet in Berlin on shipping, Iran and the Houthis",
- "summary_ar": "اجتمع في برلين وزراء خارجية ألمانيا وفرنسا وبريطانيا وإيطاليا مع وزراء مجموعة الدول الإقليمية الأربع (السعودية ومصر وتركيا وباكستان). وبحثوا أمن الملاحة في مضيق هرمز وباب المندب والجمود في المفاوضات الأمريكية الإيرانية. وبحسب التغطية السعودية، صدر بيان يدين هجمات الحوثيين، بينما ركزت DW أيضاً على البحر الأسود وأوكرانيا.",
- "summary_en": "Foreign ministers of Germany, France, Britain and Italy met in Berlin with the Regional Four group (Saudi Arabia, Egypt, Turkey, Pakistan). They discussed shipping security in the Strait of Hormuz and Bab al-Mandab and the stalled US-Iran talks. Saudi outlets report a statement condemning Houthi attacks, while DW also stressed the Black Sea and Ukraine.",
+ "headline_ar": "اجتماع برلين لثماني دول يدعو لوقف استهداف السفن وطهران تحمّل «العدوان» الأمريكي الإسرائيلي المسؤولية",
+ "headline_en": "Eight-state Berlin meeting urges end to attacks on shipping; Tehran blames US-Israeli 'aggression'",
+ "summary_ar": "اجتمع وزراء خارجية ألمانيا وفرنسا وإيطاليا وبريطانيا ومصر والسعودية وتركيا وباكستان في برلين يوم الجمعة، وأصدروا بياناً مشتركاً بشأن أمن الملاحة في هرمز وباب المندب والتطورات الإقليمية. وردّ المتحدث باسم الخارجية الإيرانية إسماعيل بقائي على البيان، معتبراً أن سبب انعدام الأمن في الخليج هو الهجوم الأمريكي الإسرائيلي على إيران.",
+ "summary_en": "The foreign ministers of Germany, France, Italy, the UK, Egypt, Saudi Arabia, Turkey and Pakistan met in Berlin on Friday and issued a joint statement on shipping security in Hormuz and Bab al-Mandab and on regional developments. Iran's foreign ministry spokesman Esmaeil Baghaei responded, saying the insecurity in the Gulf stems from the US-Israeli attack on Iran.",
  "first_seen": "2026-12-18T09:53:00Z",
- "last_updated": "2026-12-18T18:34:06Z",
- "article_count": 7,
- "outlet_count": 4,
+ "last_updated": "2026-12-19T04:44:08Z",
+ "article_count": 9,
+ "outlet_count": 6,
  "coverage": {
   "united-states": 2,
   "saudi-arabia": 4,
+  "iran-allies": 2,
   "european": 1
  },
  "missing_camps": [
   "qatar",
   "uae",
-  "iran-allies",
   "israel",
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 17,
+ "emotion_avg": 24,
  "emotion_by_camp": {
   "united-states": 9,
-  "saudi-arabia": 19,
+  "saudi-arabia": 16,
+  "iran-allies": 54,
   "european": 25
  },
  "tags": [
-  "Maritime Security",
   "Iran",
-  "Houthis",
+  "Maritime Security",
+  "Yemen",
   "Diplomacy"
  ],
  "tags_ar": [
-  "الأمن البحري",
   "إيران",
-  "الحوثيون",
+  "أمن الملاحة",
+  "اليمن",
   "الدبلوماسية"
  ],
  "image": {
-  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917464.jpeg.webp?VersionId=nigx0kkwMrbNEe2Rfyych9rD35XteiR9",
+  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917407.png.webp?VersionId=W0uYpGsTtbTpL8T014pRa6ASM4kW9ieT",
   "outlet_id": "asharq-al-awsat",
-  "article_url": "https://aawsat.com/node/5354276"
+  "article_url": "https://aawsat.com/node/5354279"
  },
  "articles": [
   {
    "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSWVtTWFPUzloRHd1cE9rTmxYMjdRZ2JlU3RsdkNTMnNmQy1qZURjYzFZQ2hNYkg4VnExSVA1dUNicENyc01xMm5STFZ6SUxPV011b3hiSDM2YVVKcUd4NzJzYnVQbXVhRW11TzZIVlNoU2toMkMzdVQ4VE5xeW04OFhBdWRUWkZaUnRBV013ZzZTMHJNSjNRUThielU4TGtzRFlpSjltNTFPWFFu?oc=5",
+   "title": "إيران ترد على بيان 8 دول منها مصر والسعودية وتركيا | CNN Arabic | CNN",
+   "title_en": "Iran responds to statement of 8 countries including Egypt, Saudi Arabia and Turkey",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/19/iran-response-statement-8-countries-regional-situation",
+   "published_at": "2026-12-19T04:44:08Z",
+   "via": "google_news",
+   "emotion": 8,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب يركز على الرد الإيراني والدول العربية المشاركة.",
+   "framing_en": "Brief item focusing on Iran's response and the participating Arab states.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTm52TnpON0E4UlVIQXBJTGRnWlZWaHJGQlNCZ3lTcGRPbVZ3dHp5d013cTM3VjZIVmRNU2pXWmNTaTZvbmQ1dGFZWnJySHZrZnBsYXZPTXhuT1JmeUdzRmxuTm90ZktfbXNNZGV4VVMyMlp0blFWVU95R1NKX0hBR004alVVYUU4aWFNRFk3MDRfVlliYVRILWtualFiUQ?oc=5",
    "title": "بينها السعودية ومصر.. ماذا تضمن بيان 8 دول من برلين بشأن إيران وغزة وهجمات الحوثيين؟",
-   "title_en": "Including Saudi Arabia and Egypt.. What did the statement of 8 countries from Berlin say about Iran, Gaza and Houthi attacks?",
+   "title_en": "Including Saudi Arabia and Egypt.. What did the 8-country Berlin statement say on Iran, Gaza and Houthi attacks?",
    "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/18/statement-berlin-concerning-iran-gaza-yemen",
    "published_at": "2026-12-18T18:34:06Z",
    "via": "google_news",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يقدم الخبر كبيان جماعي لثماني دول يغطي إيران وغزة والحوثيين.",
-   "framing_en": "Presents the story as an eight-nation statement covering Iran, Gaza and the Houthis."
+   "framing_ar": "تقديم تفسيري لمحتوى البيان وقضاياه الرئيسية.",
+   "framing_en": "Explanatory framing of the statement's content and main issues.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGliRXVSZkUwY05zR24yMTJXN2RGQi1XS2h5SGU1OTd1a1RMdGg3UVA4c1JOZlNBOGJCY3RCb0xWMERNNWpIVHNJbU5sWEk1NUNGeklKT1J2dXpXUHlZR1NoNGE3cUNUVnlBYUJwM1ctTGVTQ0k0dTIyWXZYT1BoRjhSTFpGbzBNN2VSc3l0LWJpWWE5RWkxeTJ4QVZTS192RlFKZHkzclRoYUFVeWcxMTFoanhGRXNOY1E2QQ?oc=5",
-   "title": "إيران وهرمز وباب المندب على طاولة \"الرباعية الإقليمية\" في برلين",
-   "title_en": "Iran, Hormuz and Bab al-Mandab on the table of the 'Regional Quartet' in Berlin",
-   "image": "",
-   "published_at": "2026-12-18T17:54:42Z",
-   "via": "google_news",
-   "emotion": 8,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يركز على إيران والممرات البحرية كمحاور للمجموعة الرباعية.",
-   "framing_en": "Focuses on Iran and the sea lanes as the Quartet's agenda."
-  },
-  {
-   "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxPMGhUaVk4VVdMcXozOGJHS2h5VlNZRFloTy1Ya2lFemp1ZWZpMDI2eXRja3RYUVlsemZqN3VlRTdXS2hxdUdWZzlsY0g1Qy1Ic1o1ZEtiX0hQMzV1WnZMLWdFaVQ3XzVuMUpoTFVsY3BYd3VPZWQxZnRMZFdTbXlnZTZ5ZkF2eXg4a0dwWjFBZFVudF9VYm5jb3lWSDJ4cktzelRrQkNrOXdPUVRuRWRPRWJEb1h6b05XV1JHVW10WXUwU2pRMTRPLUhxQlZWd3MtVWs2c1pMbE5oOWk2a2JzSmxNcWlQc19xbE9kWGR5d0t3bmpVdnBlSzl1dE51OHkxRU1JbzluODZYNVAzWjVQNnF2SXBSWng1dVJaWHlVSXZpamR1YnVFMzY0UExSTjRQTm5LazFFTDZZNFBpUS1VaUpPOWdYUXp0RWJ4dFFNWjhkR1Y0X1ZPRTNGSGVCX1RnSEh2SnIyN2pDY0tKZ2c3TkhsWXRQZXdOWGZzd2RkVHJ6dnFTNy1sQnhVV0lqS1paLWN0b3ZINWlsT055ZE04ZzcwV3I1OXhnTGMyaXdqTmE2cHdnQWVkTzFYU25oSGpLem53UllqdlFqLTR3Y1NzNGROckNiam51aktING5wY3pPVEV3Z1dHT2hfbGZMTm5tcVpxZnhkdjhHMVFpTl91VTVOWXd6WWRYTXNfclFhczJTWGRacGtFdUVfaXlvRzFXSDkzRzBuTnQtX18tdGlrc3RVRS1jWGdJdWNhUUZZR25leHkwbTBXNGFQcFRVY2VkVUpMTUhFd2lXdnBQRHdOb0pJeVZ6WkhRRGI4SkJaWTJKd200Nm5IV3Qxd1lkaVk3ZVA5OVRzdXgwUkVIS3pWNU1JMGJ0Y2lnT3RxTmRfVdIBpAVBVV95cUxNMGJWS2ZzYm91RGUwS0NNdDFJbTlUSmhPVHVyb0VSYUV6TG5CSDNZR004VERNMl9wX2lBQ0hvTVVKc0JVd0xGR2ZEang0czIydFpLSlp3ZF9CLUtlRGhEOFFGYUJUMTJudlRJU1o5cnJwOWVCbTJnWklCSURjb1ZiQmt6VlUyYWVYZjRFNFozd0VkZjN6UTZ3bG1ESU5XaXFwU0tCSlpzNWJqeVFUX0lTYnphdDBGeFMxWmdFYjM1S1BSUFVrd0xDai1MdVBnREpNZUtJMXF0aXRydlZVeVhTY3J3aUpqTndLT3ZvNU44OG1BbW9LdUkxa240MklEQUx5MkpKS0NmUHVXT2NOSzg1SzJJb2VnaUZ6bmh5ODJ0SWprNFExZFMxVUlZZE5IcUlkNDlZcnFxMXUzUDlPODdXYldkSUpFRXpzUFZVUFBYMEdHcndObW1lcm8xRk96VzNGYzYxdmtvU2J2dXpJYVQ4RDJOX2EtalFwTnBuYno1WnMtNlRZaG1EM1pBU1F6R1otT3ktdHdUQ1l5SVFwU05WWEdmV0NQSmJpTXVrSkoyaThhS1BKUlhEOTJKQjlNVWhKamRJWHU0ZzIyd3B3a0Y3YUhpMHRocTJlWE9obzJTUHZwU1QzSDh3WUtSZnFOcVhyb3NQdk03UGlBY09UTGJNeFJGN0dlM3czZUhZal80MHRtX2c5aTFCZEhuZjZ4SEVsMHV1aVlGU09KcXlkOFNZd29lTUpTYlFSVVdPdXhWMGlVNjFGNTY3RFJvaUdNeHB2NEQ2TlpFS0ZuZWRHY3QtVGFLRks2NFQ5R3NpdG45d0Z3MFdDRG5pS2xNMW9wX0g2M1cyZUgtdTYtRHp6RFgtRzBxeV8yYmRaME95TEZON1BSdjRv?oc=5",
-   "title": "بيان إقليمي - أوروبي: ندين هجمات الحوثي ضد السعودية .. وتعطيل الممرات البحرية يهدد الأمن",
-   "title_en": "Regional-European statement: We condemn Houthi attacks against Saudi Arabia .. and disrupting sea lanes threatens security",
-   "image": "",
-   "published_at": "2026-12-18T18:12:00Z",
-   "via": "google_news",
-   "emotion": 30,
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5354412",
+   "title": "تحرك أوروبي ــ إقليمي لاحتواء الحرب",
+   "title_en": "A European-regional move to contain the war",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917714.jpeg.webp?VersionId=.pdxAXsILQ6CKfdHTpyyzsmzeIdUSp25",
+   "published_at": "2026-12-19T02:13:17Z",
+   "via": "rss",
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "ندين هجمات الحوثي ضد السعودية",
-     "text_en": "We condemn the Houthi attacks against Saudi Arabia",
-     "why_ar": "يبرز إدانة الحوثيين وكون السعودية ضحية في العنوان.",
-     "why_en": "Foregrounds condemnation of the Houthis and Saudi Arabia as victim."
+     "text": "وكلاء وبلطجية للقيام بعملهما القذر",
+     "text_en": "proxies and thugs to do their dirty work",
+     "why_ar": "اقتباس لوزيرة بريطانية يصف إيران وروسيا بلغة مهينة",
+     "why_en": "Quoted British minister describing Iran and Russia in derogatory terms"
     }
    ],
-   "framing_ar": "يقدم الاجتماع كإدانة دولية لهجمات الحوثيين على السعودية.",
-   "framing_en": "Frames the meeting as international condemnation of Houthi attacks on Saudi Arabia."
-  },
-  {
-   "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxOM0tIdDVieGxieWd1OEw2WVZwckJzUkU0bXV2UzlqcVhYVjAwa0FBTV9OR2VCNlhNOTMwZS1MZjRGUVp0QkYzRVBOeTd5SUhSOF9aWjFFeFBNSFVYRnZMV0VEY09od2gyTWk2d2hlRjNOZXpQbkc0X3k5UjZHZHJxUTdvZVFJU3VpSnBGWmtITWVib2ZtZTlJMDFoeG1UTXRKbXcyWTlpSEtzVENhUHpmbnMtM1ZPTzg1dXBtamdEVVNFTXF5U3FhQmdwZnB6UUNJM1FBeE9jelRzNTd2QkRiRzJXS044NHowbGRSOHduUlYzWThBeC1GbHVQdlE4VkhBa1BJeXZXRmI4MkhUSzFXMW9CTURLenhYOUVjc1ljNHcwUHUwa0ZJRHdrQzBNNU81OEJwYTRqN1lyYm1SODVlU1BzLVdRNlNWQU5hUG1pWE9tQVpPT09mdFlPcVlPcEF6VzdLUlJBX2w4LUQ5VGtVRzBIS2ptWm9HWTh1YWpwd2NUcGxoS1pHTTlWamZTb09qazJUZWwyeWhDVEdpY2NHcjJXUDFUTkJEOHJzM2wwM3FFUHY5WHpXWEM3eFNWSzRqWXI0NUpVUzYxenowM3g1aXRweXpiWEZTNU5uM0xua01XSlBFLWJOVWo2Z0Y3MVZtZmVlatIB-gNBVV95cUxPby1IRjJrMHFDcDZvRG91SlZOaThuRmt6LWxIOFB3bE9IZEM0SUdHamhGdUZkUzA2VUUwd29BbVF5TWhNaExpdnh0OXI4MnIzTTZiNC15SlRkOG54b1ZjZXRQaXlSOWpkTTN5NG1HbTgwMUJKT3FXUjR5QlNFZ1JjQmhtSVJta2pPWVBLSHpyNnkyZUdQME1JbFdNdkM1dE0xLWw1YWFpbl9oQmdGNnVYeldiUktTaHMzTDAxcXRjU194TmRkRGJVZTlBcmJucWxEYl9zVml1M2ctaExVQ1R6aEg1YTZCcjZJdzV0SlpCLXZ6VElpV28zdTZVczN1UmZ3STFOcWE3VEotelllSWRFZFhROERzaXE3d2NxalBfMlFsSnVJaVh4Q1VhZGE5bkktSnkzTFZmV0p4UUhfZEpMNm12V05SeU9KZkxaV0ZHaHZJU28ycThyREg3N0JQZldxSjFwUFZQM1JGMUdudDAtVVhiWmUtNktpdjh1OFZMZ1NZdkxEUDZSa0twaHd3ZVZZTXliNzhQYng5OTAxamt6anRMTm9ENFRZbVFsMFRpSUxUZWQ0akF1MGdzRzhrMjRfWlB6eEFVWUx5MjBjeHpmOXlqWmd3ZVdNZU1Tc2hMcnhLSzlRY1ROR2VuRjZXQ0c5bzZHRVRPSmloQQ?oc=5",
-   "title": "السعودية ومصر وتركيا وباكستان تبحث أزمات المنطقة في برلين",
-   "title_en": "Saudi Arabia, Egypt, Turkey and Pakistan discuss the region's crises in Berlin",
-   "image": "",
-   "published_at": "2026-12-18T11:38:00Z",
-   "via": "google_news",
-   "emotion": 5,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يقدم السعودية في مقدمة الدول الإقليمية التي تبحث أزمات المنطقة.",
-   "framing_en": "Places Saudi Arabia first among regional states discussing the region's crises."
+   "framing_ar": "يصوّر الاجتماع جهداً لاحتواء الحرب مع إيران، ويبرز شروط طهران وأنشطتها المتهمة بها.",
+   "framing_en": "Frames the meeting as an effort to contain the war with Iran, highlighting Tehran's conditions and alleged activities."
   },
   {
    "outlet_id": "asharq-al-awsat",
@@ -116,57 +109,117 @@
    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917407.png.webp?VersionId=W0uYpGsTtbTpL8T014pRa6ASM4kW9ieT",
    "published_at": "2026-12-18T17:34:48Z",
    "via": "rss",
-   "emotion": 15,
+   "emotion": 12,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "إنهاء الاحتلال",
      "text_en": "ending the occupation",
-     "why_ar": "منقول عن الوزير المصري ويصف الوضع الفلسطيني بالاحتلال.",
-     "why_en": "Quoted from Egypt's minister, labels the Palestinian situation an occupation."
-    },
-    {
-     "text": "الممارسات الإسرائيلية التي تقوض فرص تحقيق حلّ الدولتين",
-     "text_en": "Israeli practices that undermine the chances of a two-state solution",
-     "why_ar": "يحمّل إسرائيل مسؤولية تقويض حل الدولتين.",
-     "why_en": "Blames Israel for undermining the two-state solution."
+     "why_ar": "اقتباس من وزير مصري يصف الوجود الإسرائيلي بالاحتلال",
+     "why_en": "Quote from Egypt's minister characterising Israel's presence as occupation"
     }
    ],
-   "framing_ar": "يقدم الاجتماع كمسار دبلوماسي إقليمي للحوار والوساطة مع إبراز الموقف المصري من فلسطين.",
-   "framing_en": "Frames the meeting as a regional diplomatic track for dialogue and mediation, highlighting Egypt's stance on Palestine."
+   "framing_ar": "يركز على دور الرباعية الإقليمية في الوساطة بين واشنطن وطهران والحل الدبلوماسي.",
+   "framing_en": "Focuses on the R4 group's mediation between Washington and Tehran and diplomatic solutions."
   },
   {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5354276",
-   "title": "تحرك أوروبي ـ إقليمي لحماية الملاحة وخفض التصعيد",
-   "title_en": "European-regional move to protect navigation and de-escalate",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917464.jpeg.webp?VersionId=nigx0kkwMrbNEe2Rfyych9rD35XteiR9",
-   "published_at": "2026-12-18T17:29:42Z",
-   "via": "rss",
-   "emotion": 25,
-   "emotion_label": "calm",
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOYTEtZWNKdC1Ha0JHWHpiM0ctaVRGWlB6TmdUMzU0b0JkRlZqMDdtT1AzenlmeFRyc1Q3dUY2NDBSbTZZZDBubjNjUEdKTVE0cVdiNkhrSGZqVWk5blUzQ2RxbDE2R1g1dDNWelNsYXZITER4ODdjMjdGQmRGVEwzMEZJNnBqNzB6OGFFMlU0d2ptZHpOZUpZbmVRRkhBYk5pVm5VVW5nR3o0cjBQWmpNSHVOR0pUUWVrMVJkMkc4Nk5NRy1wUjNyc1JfWUZyM19xZmlWd0IwSERITngwMWgwV1J0Y2h6amRzWlJ1ZzRyT1RISzlINjRaQ1hsbVJhWnlKLTNHSnpGMG5VX3hvLVlnRnpndW10d3NCYmNCMUxnenA3WkVMSnZiR0dFOVlrc2VSOVJnYXFVRm82dlRsLUR0TXdUVWxKRlBRLUlOYjVxdFFMa19RbVpqOXNON2xqZ3Jzb3BreDBrRkFKSzVQcEZsb0U0N1RTUmp6cFhjdG1JbVR5UmdGVUlzT0dKVU5UeUpJaVlURHFhMFdURzBUMERVd195Qzl0UXZXcnAwN2pUTzRzNjBjUDF2dVNMSENmeVdIVXNHR2d4bVZ5eThnZWVHYzgtNnJyeFpZcnF1R2lKdTY3cXdiUHZwY3JlbUpuZDEwSXlZUWdpNXdHV0pyMTN0Z0JNZVlBd2s?oc=5",
+   "title": "بقائي: البيانات الأحادية بشأن التطورات الإقليمية لا تحل أي مشكلة",
+   "title_en": "Baghaei: Unilateral statements on regional developments solve no problem",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7722353/%D8%A8%D9%82%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%84%D8%A7-%D8%AA%D8%AD%D9%84-%D8%A3%D9%8A-%D9%85%D8%B4%D9%83%D9%84%D8%A9",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/19/179763119869785800.jpg",
+   "published_at": "2026-12-18T22:04:00Z",
+   "via": "google_news",
+   "emotion": 62,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "اعتداءاتها على المنطقة",
-     "text_en": "its aggressions against the region",
-     "why_ar": "يصف أفعال إيران بالاعتداءات.",
-     "why_en": "Describes Iran's actions as aggressions."
+     "text": "الكيان الصهيوني",
+     "text_en": "the Zionist entity",
+     "why_ar": "تسمية تنزع الشرعية عن إسرائيل",
+     "why_en": "A label that delegitimises Israel"
     },
     {
-     "text": "أطراف تخريبية تهدد حرية الملاحة",
-     "text_en": "saboteur parties threatening freedom of navigation",
-     "why_ar": "وصف سلبي لروسيا وإيران والحوثيين منقول عن فاديفول.",
-     "why_en": "Negative label for Russia, Iran and the Houthis, quoted from Wadephul."
+     "text": "جرائمه الإبادية",
+     "text_en": "its genocidal crimes",
+     "why_ar": "وصف قانوني وأخلاقي حاد دون إسناد مستقل",
+     "why_en": "Severe legal-moral charge stated as fact"
     },
     {
-     "text": "المحتجزين تعسفياً",
-     "text_en": "arbitrarily detained",
-     "why_ar": "يصف احتجاز الحوثيين لموظفي الأمم المتحدة بالتعسفي.",
-     "why_en": "Labels Houthi detention of UN staff as arbitrary."
+     "text": "الإرهاب الاقتصادي",
+     "text_en": "economic terrorism",
+     "why_ar": "يصف العقوبات الأمريكية بالإرهاب",
+     "why_en": "Labels US sanctions as terrorism"
     }
    ],
-   "framing_ar": "يقدم الاجتماع كتحرك لحماية الملاحة مع إبراز إدانة الحوثيين والتحالف البحري بقيادة السعودية.",
-   "framing_en": "Frames the meeting as action to protect shipping, highlighting condemnation of the Houthis and the Saudi-led naval coalition."
+   "framing_ar": "يقدّم البيان على أنه أحادي ومتجاهل للعدوان الأمريكي الإسرائيلي وجرائم إسرائيل في غزة.",
+   "framing_en": "Presents the statement as one-sided, ignoring US-Israeli aggression and Israel's crimes in Gaza."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxPRVN3dGxTX3BDc0FsODg4QnBWN2hEdjczb3RLU1VFRGJCbWRmQ2VnN2hUQkZ1X05UTlRCTkd2ZHR4ckgwZ0ZYVjBGMzhoVzF4NWt5MHduWTA3Y3pPaVVFc1BsZ1FIX0JLbERDSkVaemlhbzBRWTB3TFFJVDRmYWJjdXloaWRmb2NJaGltOG5yN1BHWGFrVkpGendLLXlNUUc1V0pWVU52cmlPalgzbXFtbDRkTjlkdnBReVZ0VlZCMlNWTlF5YmJzZ1lHOEV4RGVEWmszMV9TTk53R1BKVGpVcjRMOEhRTDQ3WXA2bmd2NlB6MXJHZWl4WEFJbFk3ZXZ5SGl0NmlIdzdPWXI0SjJhV3lHQVRUWkQ4S2FUWEd2UGNBODY1VmduaVZVX1VPMlJFNGo1RG96Q0lFZ0tPb215WEFfTmRvREpXZVVuLU9uQW9aWDJEaTh2Y3UtZ2REeTVoTnZleFVLZ0dCcFNtVlBXckN5THczTDBkSmJmcm1jQ0l4TVAtaXhmZ3JqaTZUWnB3YnE5R0FSenF6ZWVybFJCU1QtQWV5bjBpaGF6NzVEWnV0MF9vS0tEUVBUNmxYT0lBNlduYU1JTGtJRE14Y1ZTNFI5d2xUVUNYU2ZyMUY1MWswNnc?oc=5",
+   "title": "إيران تردّ على بيان الدول الـ8: انعدام الأمن في الخليج سببه العدوان والدول المتواطئة معه",
+   "title_en": "Iran responds to the 8 states' statement: insecurity in the Gulf is caused by the aggression and the states complicit in it",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D9%808-%D8%A7%D9%86%D8%B9%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%B3%D8%A8%D8%A8%D9%87-%D8%A7%D9%84",
+   "published_at": "2026-12-18T22:00:52Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "العدوان",
+     "text_en": "the aggression",
+     "why_ar": "يصف العمل العسكري ضد إيران بالعدوان",
+     "why_en": "Characterises military action against Iran as aggression"
+    },
+    {
+     "text": "الدول المتواطئة معه",
+     "text_en": "the states complicit in it",
+     "why_ar": "يتهم دولاً بالتواطؤ ضمناً بينها الموقعة على البيان",
+     "why_en": "Implicitly accuses states, including signatories, of complicity"
+    }
+   ],
+   "framing_ar": "يتبنى الرواية الإيرانية بأن مصدر انعدام الأمن هو العدوان على إيران.",
+   "framing_en": "Adopts Iran's narrative that insecurity stems from aggression against Iran.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxPMGhUaVk4VVdMcXozOGJHS2h5VlNZRFloTy1Ya2lFemp1ZWZpMDI2eXRja3RYUVlsemZqN3VlRTdXS2hxdUdWZzlsY0g1Qy1Ic1o1ZEtiX0hQMzV1WnZMLWdFaVQ3XzVuMUpoTFVsY3BYd3VPZWQxZnRMZFdTbXlnZTZ5ZkF2eXg4a0dwWjFBZFVudF9VYm5jb3lWSDJ4cktzelRrQkNrOXdPUVRuRWRPRWJEb1h6b05XV1JHVW10WXUwU2pRMTRPLUhxQlZWd3MtVWs2c1pMbE5oOWk2a2JzSmxNcWlQc19xbE9kWGR5d0t3bmpVdnBlSzl1dE51OHkxRU1JbzluODZYNVAzWjVQNnF2SXBSWng1dVJaWHlVSXZpamR1YnVFMzY0UExSTjRQTm5LazFFTDZZNFBpUS1VaUpPOWdYUXp0RWJ4dFFNWjhkR1Y0X1ZPRTNGSGVCX1RnSEh2SnIyN2pDY0tKZ2c3TkhsWXRQZXdOWGZzd2RkVHJ6dnFTNy1sQnhVV0lqS1paLWN0b3ZINWlsT055ZE04ZzcwV3I1OXhnTGMyaXdqTmE2cHdnQWVkTzFYU25oSGpLem53UllqdlFqLTR3Y1NzNGROckNiam51aktING5wY3pPVEV3Z1dHT2hfbGZMTm5tcVpxZnhkdjhHMVFpTl91VTVOWXd6WWRYTXNfclFhczJTWGRacGtFdUVfaXlvRzFXSDkzRzBuTnQtX18tdGlrc3RVRS1jWGdJdWNhUUZZR25leHkwbTBXNGFQcFRVY2VkVUpMTUhFd2lXdnBQRHdOb0pJeVZ6WkhRRGI4SkJaWTJKd200Nm5IV3Qxd1lkaVk3ZVA5OVRzdXgwUkVIS3pWNU1JMGJ0Y2lnT3RxTmRfVdIBpAVBVV95cUxNMGJWS2ZzYm91RGUwS0NNdDFJbTlUSmhPVHVyb0VSYUV6TG5CSDNZR004VERNMl9wX2lBQ0hvTVVKc0JVd0xGR2ZEang0czIydFpLSlp3ZF9CLUtlRGhEOFFGYUJUMTJudlRJU1o5cnJwOWVCbTJnWklCSURjb1ZiQmt6VlUyYWVYZjRFNFozd0VkZjN6UTZ3bG1ESU5XaXFwU0tCSlpzNWJqeVFUX0lTYnphdDBGeFMxWmdFYjM1S1BSUFVrd0xDai1MdVBnREpNZUtJMXF0aXRydlZVeVhTY3J3aUpqTndLT3ZvNU44OG1BbW9LdUkxa240MklEQUx5MkpKS0NmUHVXT2NOSzg1SzJJb2VnaUZ6bmh5ODJ0SWprNFExZFMxVUlZZE5IcUlkNDlZcnFxMXUzUDlPODdXYldkSUpFRXpzUFZVUFBYMEdHcndObW1lcm8xRk96VzNGYzYxdmtvU2J2dXpJYVQ4RDJOX2EtalFwTnBuYno1WnMtNlRZaG1EM1pBU1F6R1otT3ktdHdUQ1l5SVFwU05WWEdmV0NQSmJpTXVrSkoyaThhS1BKUlhEOTJKQjlNVWhKamRJWHU0ZzIyd3B3a0Y3YUhpMHRocTJlWE9obzJTUHZwU1QzSDh3WUtSZnFOcVhyb3NQdk03UGlBY09UTGJNeFJGN0dlM3czZUhZal80MHRtX2c5aTFCZEhuZjZ4SEVsMHV1aVlGU09KcXlkOFNZd29lTUpTYlFSVVdPdXhWMGlVNjFGNTY3RFJvaUdNeHB2NEQ2TlpFS0ZuZWRHY3QtVGFLRks2NFQ5R3NpdG45d0Z3MFdDRG5pS2xNMW9wX0g2M1cyZUgtdTYtRHp6RFgtRzBxeV8yYmRaME95TEZON1BSdjRv?oc=5",
+   "title": "بيان إقليمي - أوروبي: ندين هجمات الحوثي ضد السعودية .. وتعطيل الممرات البحرية يهدد الأمن",
+   "title_en": "Regional-European statement: We condemn Houthi attacks against Saudi Arabia.. disrupting sea lanes threatens security",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/saudi-today/2026/12/18/%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%82%D9%84%D9%8A%D9%85%D9%8A-%D8%A7%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%86%D8%AF%D9%8A%D9%86-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D8%A7%D9%85%D9%86-",
+   "published_at": "2026-12-18T18:12:00Z",
+   "via": "google_news",
+   "emotion": 22,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يبرز إدانة هجمات الحوثيين على السعودية وتهديد الممرات البحرية.",
+   "framing_en": "Highlights condemnation of Houthi attacks on Saudi Arabia and threats to sea lanes.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxOM0tIdDVieGxieWd1OEw2WVZwckJzUkU0bXV2UzlqcVhYVjAwa0FBTV9OR2VCNlhNOTMwZS1MZjRGUVp0QkYzRVBOeTd5SUhSOF9aWjFFeFBNSFVYRnZMV0VEY09od2gyTWk2d2hlRjNOZXpQbkc0X3k5UjZHZHJxUTdvZVFJU3VpSnBGWmtITWVib2ZtZTlJMDFoeG1UTXRKbXcyWTlpSEtzVENhUHpmbnMtM1ZPTzg1dXBtamdEVVNFTXF5U3FhQmdwZnB6UUNJM1FBeE9jelRzNTd2QkRiRzJXS044NHowbGRSOHduUlYzWThBeC1GbHVQdlE4VkhBa1BJeXZXRmI4MkhUSzFXMW9CTURLenhYOUVjc1ljNHcwUHUwa0ZJRHdrQzBNNU81OEJwYTRqN1lyYm1SODVlU1BzLVdRNlNWQU5hUG1pWE9tQVpPT09mdFlPcVlPcEF6VzdLUlJBX2w4LUQ5VGtVRzBIS2ptWm9HWTh1YWpwd2NUcGxoS1pHTTlWamZTb09qazJUZWwyeWhDVEdpY2NHcjJXUDFUTkJEOHJzM2wwM3FFUHY5WHpXWEM3eFNWSzRqWXI0NUpVUzYxenowM3g1aXRweXpiWEZTNU5uM0xua01XSlBFLWJOVWo2Z0Y3MVZtZmVlatIB-gNBVV95cUxPby1IRjJrMHFDcDZvRG91SlZOaThuRmt6LWxIOFB3bE9IZEM0SUdHamhGdUZkUzA2VUUwd29BbVF5TWhNaExpdnh0OXI4MnIzTTZiNC15SlRkOG54b1ZjZXRQaXlSOWpkTTN5NG1HbTgwMUJKT3FXUjR5QlNFZ1JjQmhtSVJta2pPWVBLSHpyNnkyZUdQME1JbFdNdkM1dE0xLWw1YWFpbl9oQmdGNnVYeldiUktTaHMzTDAxcXRjU194TmRkRGJVZTlBcmJucWxEYl9zVml1M2ctaExVQ1R6aEg1YTZCcjZJdzV0SlpCLXZ6VElpV28zdTZVczN1UmZ3STFOcWE3VEotelllSWRFZFhROERzaXE3d2NxalBfMlFsSnVJaVh4Q1VhZGE5bkktSnkzTFZmV0p4UUhfZEpMNm12V05SeU9KZkxaV0ZHaHZJU28ycThyREg3N0JQZldxSjFwUFZQM1JGMUdudDAtVVhiWmUtNktpdjh1OFZMZ1NZdkxEUDZSa0twaHd3ZVZZTXliNzhQYng5OTAxamt6anRMTm9ENFRZbVFsMFRpSUxUZWQ0akF1MGdzRzhrMjRfWlB6eEFVWUx5MjBjeHpmOXlqWmd3ZVdNZU1Tc2hMcnhLSzlRY1ROR2VuRjZXQ0c5bzZHRVRPSmloQQ?oc=5",
+   "title": "السعودية ومصر وتركيا وباكستان تبحث أزمات المنطقة في برلين",
+   "title_en": "Saudi Arabia, Egypt, Turkey and Pakistan discuss the region's crises in Berlin",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/arab-and-world/2026/12/18/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D9%85%D8%B5%D8%B1-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%88%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%A7%D8%B2%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%81%D9%8A-%D8%A8%D8%B1%D9%84%D9%8A%D9%86",
+   "published_at": "2026-12-18T11:38:00Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدّم السعودية وشركاءها الإقليميين طرفاً فاعلاً في معالجة أزمات المنطقة.",
+   "framing_en": "Presents Saudi Arabia and regional partners as active in addressing regional crises.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "dw-arabic",
@@ -180,163 +233,172 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "جهات تخريبية تهدد حرية الملاحة البحرية وتضع التجارة العالمية رهينة",
-     "text_en": "saboteur actors threatening freedom of navigation and holding global trade hostage",
-     "why_ar": "وصف حاد لروسيا وإيران والحوثيين منقول عن الوزير الألماني.",
-     "why_en": "Sharp label for Russia, Iran and the Houthis, quoted from the German minister."
+     "text": "جهات تخريبية",
+     "text_en": "subversive actors",
+     "why_ar": "اقتباس للوزير الألماني يصف روسيا وإيران والحوثيين",
+     "why_en": "German minister's quote labelling Russia, Iran and the Houthis"
     },
     {
-     "text": "إنقاذ الملاحة البحرية",
-     "text_en": "rescuing maritime navigation",
-     "why_ar": "يصور الملاحة كأنها في خطر يستدعي الإنقاذ.",
-     "why_en": "Portrays shipping as in danger needing rescue."
+     "text": "تضع التجارة العالمية رهينة",
+     "text_en": "holding global trade hostage",
+     "why_ar": "استعارة تصوّر هذه الأطراف كخاطفين",
+     "why_en": "Metaphor casting these actors as hostage-takers"
     }
    ],
-   "framing_ar": "يقدم الاجتماع كمبادرة ألمانية تربط أزمات الخليج بحرب أوكرانيا ومصالح أوروبا الاقتصادية.",
-   "framing_en": "Frames the meeting as a German initiative linking Gulf crises to the Ukraine war and Europe's economic interests."
+   "framing_ar": "يربط أزمة هرمز بحرب أوكرانيا ويقدم الاجتماع جهداً ألمانياً لحماية التجارة العالمية.",
+   "framing_en": "Links the Hormuz crisis to the Ukraine war and presents the meeting as a German effort to protect global trade."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "عُقد الاجتماع الوزاري في برلين بمشاركة السعودية ومصر وتركيا وباكستان.",
-   "text_en": "The ministerial meeting was held in Berlin with Saudi Arabia, Egypt, Turkey and Pakistan taking part.",
+   "text_ar": "عقد وزراء خارجية ثماني دول أوروبية وإقليمية اجتماعاً في برلين يوم الجمعة.",
+   "text_en": "The foreign ministers of eight European and regional states met in Berlin on Friday.",
    "highlights_ar": [
-    "برلين",
-    "السعودية ومصر وتركيا وباكستان"
+    "وزراء خارجية ثماني دول",
+    "برلين"
    ],
    "highlights_en": [
-    "Berlin",
-    "Saudi Arabia, Egypt, Turkey and Pakistan"
+    "foreign ministers of eight",
+    "Berlin"
    ]
   },
   {
-   "text_ar": "تناول الاجتماع أمن الملاحة في مضيق هرمز وباب المندب أو البحر الأحمر.",
-   "text_en": "The meeting addressed shipping security in the Strait of Hormuz and Bab al-Mandab or the Red Sea.",
+   "text_ar": "شملت الدول ألمانيا وفرنسا وإيطاليا وبريطانيا إلى جانب مصر والسعودية وتركيا وباكستان.",
+   "text_en": "The states were Germany, France, Italy and the UK alongside Egypt, Saudi Arabia, Turkey and Pakistan.",
    "highlights_ar": [
-    "مضيق هرمز",
-    "باب المندب"
+    "ألمانيا وفرنسا وإيطاليا وبريطانيا",
+    "مصر والسعودية وتركيا وباكستان"
    ],
    "highlights_en": [
-    "Strait of Hormuz",
-    "Bab al-Mandab"
+    "Germany, France, Italy and the UK",
+    "Egypt, Saudi Arabia, Turkey and Pakistan"
    ]
   },
   {
-   "text_ar": "كانت إيران وهجمات الحوثيين على جدول الأعمال.",
-   "text_en": "Iran and Houthi attacks were on the agenda.",
+   "text_ar": "تناول الاجتماع أمن الملاحة في مضيق هرمز والممرات البحرية في المنطقة.",
+   "text_en": "The meeting addressed shipping security in the Strait of Hormuz and the region's sea lanes.",
+   "highlights_ar": [
+    "أمن الملاحة",
+    "مضيق هرمز"
+   ],
+   "highlights_en": [
+    "shipping security",
+    "Strait of Hormuz"
+   ]
+  },
+  {
+   "text_ar": "إيران ردّت على البيان المشترك للدول الثماني.",
+   "text_en": "Iran responded to the eight states' joint statement.",
    "highlights_ar": [
     "إيران",
-    "هجمات الحوثيين"
+    "البيان المشترك"
    ],
    "highlights_en": [
     "Iran",
-    "Houthi attacks"
-   ]
-  },
-  {
-   "text_ar": "شارك وزراء دول أوروبية إلى جانب المجموعة الرباعية الإقليمية.",
-   "text_en": "European ministers took part alongside the Regional Four group.",
-   "highlights_ar": [
-    "أوروبية",
-    "المجموعة الرباعية الإقليمية"
-   ],
-   "highlights_en": [
-    "European",
-    "Regional Four group"
+    "joint statement"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "أدان البيان المشترك هجمات الحوثيين ضد السعودية وحصارهم تعز.",
-   "claim_en": "The joint statement condemned Houthi attacks on Saudi Arabia and their siege of Taiz.",
+   "claim_ar": "تهديد الملاحة مصدره هجمات الحوثيين وإيران (وروسيا).",
+   "claim_en": "The threat to shipping comes from the Houthis and Iran (and Russia).",
    "asserted_by": [
+    "european",
     "saudi-arabia"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-arabiya",
-    "asharq-al-awsat"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "شمل محور الاجتماع البحر الأسود والحرب في أوكرانيا والهجمات الروسية.",
-   "claim_en": "The meeting's focus included the Black Sea, the Ukraine war and Russian attacks.",
-   "asserted_by": [
-    "european"
    ],
    "disputed_by": [
-    "saudi-arabia"
+    "iran-allies"
    ],
    "asserted_by_outlets": [
+    "al-arabiya",
+    "asharq-al-awsat",
     "dw-arabic"
    ],
    "disputed_by_outlets": [
-    "al-arabiya",
-    "asharq-al-awsat"
+    "al-alam",
+    "al-mayadeen"
    ]
   },
   {
-   "claim_ar": "القضية الفلسطينية وغزة كانت من محاور الاجتماع.",
-   "claim_en": "The Palestinian issue and Gaza were among the meeting's topics.",
+   "claim_ar": "سبب انعدام الأمن في الخليج وهرمز هو العدوان الأمريكي الإسرائيلي على إيران بتواطؤ دول أوروبية.",
+   "claim_en": "Insecurity in the Gulf and Hormuz is caused by US-Israeli aggression on Iran with European complicity.",
    "asserted_by": [
-    "saudi-arabia",
-    "united-states"
+    "iran-allies"
    ],
    "disputed_by": [
-    "european"
+    "european",
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat",
+    "dw-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الحل يكمن في عودة إيران إلى الدبلوماسية والحوار.",
+   "claim_en": "The solution lies in Iran returning to diplomacy and dialogue.",
+   "asserted_by": [
+    "european",
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "iran-allies"
    ],
    "asserted_by_outlets": [
     "asharq-al-awsat",
-    "cnn-arabic"
+    "dw-arabic"
    ],
    "disputed_by_outlets": [
-    "dw-arabic"
+    "al-alam"
    ]
   },
   {
-   "claim_ar": "إيران تعتدي على المنطقة وتستهدف الملاحة، بينما لم يسمِّ البيان إيران.",
-   "claim_en": "Iran is attacking the region and targeting shipping, though the statement did not name Iran.",
+   "claim_ar": "موقف البيان من غزة متساهل مع إسرائيل ويتجاهل جرائمها.",
+   "claim_en": "The statement's position on Gaza is lenient toward Israel and ignores its crimes.",
    "asserted_by": [
-    "saudi-arabia"
+    "iran-allies"
    ],
    "disputed_by": [
-    "european"
+    "saudi-arabia"
    ],
    "asserted_by_outlets": [
-    "asharq-al-awsat"
+    "al-alam"
    ],
    "disputed_by_outlets": [
-    "dw-arabic"
+    "asharq-al-awsat"
    ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "اسم المجموعة الإقليمية",
-   "concept_en": "Name of the regional group",
+   "concept_ar": "الخليج",
+   "concept_en": "The Gulf",
    "terms": [
     {
-     "term": "الرباعية الإقليمية",
-     "term_en": "the Regional Quartet",
+     "term": "الخليج الفارسي",
+     "term_en": "the Persian Gulf",
      "camps": [
-      "saudi-arabia",
-      "united-states"
+      "iran-allies"
      ],
      "outlets": [
-      "asharq-al-awsat",
-      "cnn-arabic"
+      "al-alam"
      ]
     },
     {
-     "term": "آر 4",
-     "term_en": "R4",
+     "term": "الخليج",
+     "term_en": "the Gulf",
      "camps": [
       "european",
+      "iran-allies",
       "saudi-arabia"
      ],
      "outlets": [
+      "al-mayadeen",
       "asharq-al-awsat",
       "dw-arabic"
      ]
@@ -344,34 +406,59 @@
    ]
   },
   {
-   "concept_ar": "الحوثيون",
-   "concept_en": "The Houthis",
+   "concept_ar": "إسرائيل",
+   "concept_en": "Israel",
    "terms": [
     {
-     "term": "الحوثي",
-     "term_en": "the Houthi",
+     "term": "الكيان الصهيوني",
+     "term_en": "the Zionist entity",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "إسرائيل / الحكومة الإسرائيلية",
+     "term_en": "Israel / the Israeli government",
      "camps": [
       "saudi-arabia"
      ],
      "outlets": [
-      "al-arabiya"
+      "asharq-al-awsat"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "concept_ar": "الحرب على إيران",
+   "concept_en": "The war involving Iran",
+   "terms": [
     {
-     "term": "الحوثيين",
-     "term_en": "the Houthis",
+     "term": "العدوان",
+     "term_en": "the aggression",
      "camps": [
-      "saudi-arabia",
-      "united-states"
+      "iran-allies"
      ],
      "outlets": [
-      "asharq-al-awsat",
-      "cnn-arabic"
+      "al-alam",
+      "al-mayadeen"
      ]
     },
     {
-     "term": "جماعة الحوثيين المتحالفة مع طهران",
-     "term_en": "the Tehran-allied Houthi group",
+     "term": "الحرب مع إيران",
+     "term_en": "the war with Iran",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "حرب إيران",
+     "term_en": "the Iran war",
      "camps": [
       "european"
      ],
@@ -382,22 +469,22 @@
    ]
   },
   {
-   "concept_ar": "تصرفات إيران في الممرات البحرية",
-   "concept_en": "Iran's actions in the sea lanes",
+   "concept_ar": "المنطقة",
+   "concept_en": "The region",
    "terms": [
     {
-     "term": "اعتداءاتها على المنطقة واستهداف الملاحة",
-     "term_en": "its aggressions on the region and targeting of shipping",
+     "term": "غرب آسيا",
+     "term_en": "West Asia",
      "camps": [
-      "saudi-arabia"
+      "iran-allies"
      ],
      "outlets": [
-      "asharq-al-awsat"
+      "al-alam"
      ]
     },
     {
-     "term": "تفرض إيران قيوداً جزئية على حركة الملاحة",
-     "term_en": "Iran imposes partial restrictions on shipping",
+     "term": "الشرق الأوسط",
+     "term_en": "the Middle East",
      "camps": [
       "european"
      ],
@@ -411,8 +498,8 @@
  "blame_map": [
   {
    "camp": "united-states",
-   "villain_ar": "الحوثيون",
-   "villain_en": "The Houthis",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
    "victim_ar": "لا أحد",
    "victim_en": "none",
    "hero_ar": "لا أحد",
@@ -420,12 +507,21 @@
   },
   {
    "camp": "saudi-arabia",
-   "villain_ar": "الحوثيون، وإيران عبر تصريحات فاديفول",
-   "villain_en": "The Houthis, and Iran via Wadephul's remarks",
-   "victim_ar": "السعودية والمدنيون في اليمن والملاحة",
-   "victim_en": "Saudi Arabia, Yemeni civilians and shipping",
-   "hero_ar": "الوزراء الأوروبيون والإقليميون والتحالف البحري بقيادة السعودية",
-   "hero_en": "European and regional ministers and the Saudi-led naval coalition"
+   "villain_ar": "الحوثيون وإيران",
+   "villain_en": "The Houthis and Iran",
+   "victim_ar": "السعودية والملاحة التجارية",
+   "victim_en": "Saudi Arabia and commercial shipping",
+   "hero_ar": "الدول الثماني ومجموعة الرباعية الإقليمية",
+   "hero_en": "The eight states and the R4 regional group"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "أمريكا والكيان الصهيوني والدول المتواطئة",
+   "villain_en": "The US, the 'Zionist entity' and complicit states",
+   "victim_ar": "إيران والفلسطينيون",
+   "victim_en": "Iran and the Palestinians",
+   "hero_ar": "تعاون دول المنطقة",
+   "hero_en": "Cooperation among regional states"
   },
   {
    "camp": "european",
@@ -433,79 +529,70 @@
    "villain_en": "Russia, Iran and the Houthis",
    "victim_ar": "التجارة العالمية والدول الفقيرة المستوردة للقمح",
    "victim_en": "Global trade and poorer wheat-importing countries",
-   "hero_ar": "الدبلوماسية الألمانية بقيادة فاديفول",
-   "hero_en": "German diplomacy led by Wadephul"
+   "hero_ar": "ألمانيا والدبلوماسية الأوروبية الإقليمية",
+   "hero_en": "Germany and European-regional diplomacy"
   }
  ],
  "conflict_flags": [
   {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is the statement's subject and responded to it).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران موضوع البيان والطرف الذي ردّ عليه)."
+  },
+  {
    "outlet_id": "al-arabiya",
-   "reason_en": "Backed by Saudi Arabia, a party to this story (Meeting participant, target of Houthi attacks and leader of a naval coalition).",
-   "reason_ar": "مدعومة من السعودية، وهي طرف في هذه القصة (عضو في الاجتماع وهدف لهجمات الحوثيين وقائد تحالف بحري)."
+   "reason_en": "Backed by Saudi Arabia, a party to this story (Saudi Arabia took part in the meeting and statement and was a target of Houthi attacks).",
+   "reason_ar": "مدعومة من السعودية، وهي طرف في هذه القصة (السعودية مشاركة في الاجتماع والبيان، وهدف لهجمات الحوثيين)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is the statement's subject and responded to it).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران موضوع البيان والطرف الذي ردّ عليه)."
   },
   {
    "outlet_id": "asharq-al-awsat",
-   "reason_en": "Backed by Saudi Arabia, a party to this story (Meeting participant, target of Houthi attacks and leader of a naval coalition).",
-   "reason_ar": "مدعومة من السعودية، وهي طرف في هذه القصة (عضو في الاجتماع وهدف لهجمات الحوثيين وقائد تحالف بحري)."
+   "reason_en": "Backed by Saudi Arabia, a party to this story (Saudi Arabia took part in the meeting and statement and was a target of Houthi attacks).",
+   "reason_ar": "مدعومة من السعودية، وهي طرف في هذه القصة (السعودية مشاركة في الاجتماع والبيان، وهدف لهجمات الحوثيين)."
   }
  ],
  "quiz": {
-  "article_index": 2,
-  "outlet_id": "al-arabiya",
-  "camp": "saudi-arabia",
-  "headline": "بيان إقليمي - أوروبي: ندين هجمات الحوثي ضد السعودية .. وتعطيل الممرات البحرية يهدد الأمن",
-  "headline_en": "Regional-European statement: We condemn Houthi attacks against Saudi Arabia .. and disrupting sea lanes threatens security",
-  "why_en": "The headline foregrounds condemnation of \"Houthi attacks against Saudi Arabia\" in the first person (\"we condemn\"), centering the Saudi angle of the joint statement.",
-  "why_ar": "يُبرز العنوان إدانة \"هجمات الحوثي ضد السعودية\" بصيغة المتكلم \"ندين\"، مما يجعل الزاوية السعودية محور البيان المشترك."
+  "article_index": 5,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "إيران تردّ على بيان الدول الـ8: انعدام الأمن في الخليج سببه العدوان والدول المتواطئة معه",
+  "headline_en": "Iran responds to the 8 states' statement: insecurity in the Gulf is caused by the aggression and the states complicit in it",
+  "why_en": "The headline adopts Tehran's own terms, calling the attacks on Iran \"the aggression\" and describing other states as \"complicit\" without attributing these words to a quoted speaker.",
+  "why_ar": "يتبنى العنوان مصطلحات طهران نفسها، فيصف الهجمات على إيران بـ«العدوان» ويصف دولاً أخرى بـ«المتواطئة»، من دون نسبة هذه الكلمات إلى متحدث بعينه."
  },
  "visuals": {
-  "summary_en": "Asharq Al-Awsat showed formal group line-ups of ministers, one with only the four regional states and one with European and regional ministers together, while DW used a close-up of a single European official at a conference table. All three photos are calm diplomatic images with no conflict scenes.",
-  "summary_ar": "عرضت الشرق الأوسط صوراً جماعية رسمية للوزراء، إحداها للدول الإقليمية الأربع وحدها والأخرى للوزراء الأوروبيين والإقليميين معاً، بينما استخدمت دويتشه فيله لقطة مقرّبة لمسؤول أوروبي واحد على طاولة مؤتمر. والصور الثلاث دبلوماسية هادئة بلا مشاهد صراع.",
+  "summary_en": "Both camps with photos chose diplomatic imagery: Asharq Al-Awsat showed the assembled foreign ministers in formal group and four-way poses, while DW Arabic focused on a single European official at the meeting table. None of these photos show violence, ships or Iran's side.",
+  "summary_ar": "اختار المعسكران اللذان توفرت لهما صور مشاهد دبلوماسية: عرضت الشرق الأوسط وزراء الخارجية في صور جماعية ورباعية رسمية، بينما ركزت دويتشه فيله العربية على مسؤول أوروبي واحد إلى طاولة الاجتماع. لا تُظهر أي من هذه الصور عنفاً أو سفناً أو الجانب الإيراني.",
   "by_camp": [
    {
     "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed ministers in formal group settings, highlighting the regional quartet including Saudi Arabia's foreign minister and its joint stance with European partners.",
-    "line_ar": "عرضت الشرق الأوسط الوزراء في لقطات جماعية رسمية، مبرزةً الرباعية الإقليمية ومنها وزير الخارجية السعودي وموقفها المشترك مع الشركاء الأوروبيين."
+    "line_en": "Asharq Al-Awsat showed formal line-ups of the ministers, with the Saudi foreign minister among them, framing the story as coordinated regional and European diplomacy.",
+    "line_ar": "عرضت الشرق الأوسط صوراً رسمية للوزراء ومن بينهم وزير الخارجية السعودي، مقدّمة القصة كتحرك دبلوماسي إقليمي وأوروبي منسق."
    },
    {
     "camp": "european",
-    "line_en": "DW showed a single European official seated at a conference, putting the European side of the talks in focus.",
-    "line_ar": "عرضت دويتشه فيله مسؤولاً أوروبياً واحداً جالساً في مؤتمر، مسلّطةً الضوء على الجانب الأوروبي من المحادثات."
+    "line_en": "DW Arabic showed a close-up of a single European official seated at the meeting, centring the host-side diplomatic role.",
+    "line_ar": "عرضت دويتشه فيله العربية لقطة مقرّبة لمسؤول أوروبي جالس في الاجتماع، مبرزة الدور الدبلوماسي للجانب المضيف."
    }
   ],
   "images": [
    {
-    "article_index": 4,
+    "article_index": 2,
     "outlet_id": "asharq-al-awsat",
     "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917407.png.webp?VersionId=W0uYpGsTtbTpL8T014pRa6ASM4kW9ieT",
-    "article_url": "https://aawsat.com/node/5354279",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917714.jpeg.webp?VersionId=.pdxAXsILQ6CKfdHTpyyzsmzeIdUSp25",
+    "article_url": "https://aawsat.com/node/5354412",
     "depicts": [
      "officials"
     ],
-    "description_en": "Four ministers sit in a row before Egyptian, Pakistani, Turkish and Saudi flags and an R4 backdrop dated 18 December 2026.",
-    "description_ar": "أربعة وزراء يجلسون في صف أمام أعلام مصر وباكستان وتركيا والسعودية وخلفية تحمل شعار R4 وتاريخ 18 ديسمبر 2026.",
-    "emphasis_en": "Puts the four-state regional group at the centre as a distinct bloc, without the European ministers.",
-    "emphasis_ar": "تضع المجموعة الإقليمية الرباعية في الواجهة ككتلة مستقلة دون الوزراء الأوروبيين.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 5,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917464.jpeg.webp?VersionId=nigx0kkwMrbNEe2Rfyych9rD35XteiR9",
-    "article_url": "https://aawsat.com/node/5354276",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Nine ministers stand in a line for a group photo in front of European and regional national flags.",
-    "description_ar": "تسعة وزراء يقفون في صف لالتقاط صورة جماعية أمام أعلام دول أوروبية وإقليمية.",
-    "emphasis_en": "Shows the meeting as a united European-regional front.",
-    "emphasis_ar": "تُظهر الاجتماع كجبهة أوروبية إقليمية موحدة.",
+    "description_en": "Nine officials, including a minister in Saudi dress, pose in a row before national flags.",
+    "description_ar": "تسعة مسؤولين، بينهم وزير بالزي السعودي، يقفون في صف أمام أعلام وطنية.",
+    "emphasis_en": "Puts the breadth of the multinational diplomatic gathering in front of the reader.",
+    "emphasis_ar": "يضع أمام القارئ اتساع التجمع الدبلوماسي متعدد الجنسيات.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -513,7 +600,26 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 6,
+    "article_index": 3,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917407.png.webp?VersionId=W0uYpGsTtbTpL8T014pRa6ASM4kW9ieT",
+    "article_url": "https://aawsat.com/node/5354279",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Four ministers from Egypt, Pakistan, Turkey and Saudi Arabia sit before an 'R4' backdrop dated 18 December 2026.",
+    "description_ar": "أربعة وزراء من مصر وباكستان وتركيا والسعودية يجلسون أمام خلفية «R4» مؤرخة في 18 ديسمبر 2026.",
+    "emphasis_en": "Highlights the regional quartet as a distinct bloc; the backdrop suggests a separate quartet session rather than the full eight-state meeting.",
+    "emphasis_ar": "يبرز الرباعية الإقليمية ككتلة مستقلة؛ وتوحي الخلفية بجلسة رباعية منفصلة لا الاجتماع الثماني الكامل.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 8,
     "outlet_id": "dw-arabic",
     "camp": "european",
     "url": "https://static.dw.com/image/79746692_6.jpg",
@@ -521,10 +627,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "A bespectacled European official sits at a conference table with a microphone; the backdrop reads Istanbul.",
-    "description_ar": "مسؤول أوروبي يرتدي نظارة يجلس إلى طاولة مؤتمر أمام ميكروفون، وتظهر في الخلفية كلمة إسطنبول.",
-    "emphasis_en": "Focuses on one European official rather than the group; the Istanbul backdrop suggests it may be from a different meeting.",
-    "emphasis_ar": "تركّز على مسؤول أوروبي واحد بدلاً من المجموعة، وتوحي خلفية إسطنبول بأنها قد تكون من اجتماع آخر.",
+    "description_en": "A bespectacled European official sits at a conference table with flags and an 'Istanbul' backdrop behind him.",
+    "description_ar": "مسؤول أوروبي يرتدي نظارة يجلس إلى طاولة مؤتمر وخلفه أعلام ولافتة تحمل كلمة «إسطنبول».",
+    "emphasis_en": "Centres one European diplomat, though the Istanbul backdrop indicates an earlier meeting rather than Berlin.",
+    "emphasis_ar": "يركز على دبلوماسي أوروبي واحد، وإن كانت خلفية إسطنبول تشير إلى اجتماع سابق لا اجتماع برلين.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

@@ -1,0 +1,524 @@
+{
+ "id": "6a04b9bdf96a",
+ "headline_ar": "معارك جبل صبر في تعز: سيطرة حوثية على الشقب وكحلان بين رواية «المجازر» ورواية «التأمين»",
+ "headline_en": "Jabal Sabir battles in Taiz: Houthi control of al-Shaqab and Kahlan, told as 'massacres' or as 'securing'",
+ "summary_ar": "شهدت جبهتا الشقب وكحلان في جبل صبر بتعز معارك انتهت بسيطرة الحوثيين عليهما وتراجع القوات الحكومية. وتركز وسائل إعلام إماراتية على سقوط ضحايا مدنيين وحصار المدينة، بينما تصف وسائل إعلام حليفة لإيران ما جرى بأنه تأمين للجبهتين وتطهير من تحشيدات العدو.",
+ "summary_en": "Fighting on the al-Shaqab and Kahlan fronts of Jabal Sabir in Taiz ended with the Houthis taking control and government forces pulling back. UAE-linked outlets focus on civilian casualties and the city's siege, while Iran-allied outlets describe it as securing the fronts and clearing them of enemy build-ups.",
+ "first_seen": "2026-12-18T00:31:33Z",
+ "last_updated": "2026-12-18T22:47:21Z",
+ "article_count": 5,
+ "outlet_count": 4,
+ "coverage": {
+  "uae": 3,
+  "iran-allies": 2
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "israel",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "uae",
+   "iran-allies"
+  ],
+  "note_en": "Covered almost only by Emirati-backed outlets and outlets aligned with Iran and its allies.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام المحسوبة على إيران وحلفائها."
+ },
+ "emotion_avg": 45,
+ "emotion_by_camp": {
+  "uae": 53,
+  "iran-allies": 32
+ },
+ "tags": [
+  "Yemen",
+  "Taiz",
+  "Houthis",
+  "Humanitarian"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "تعز",
+  "الحوثيون",
+  "الوضع الإنساني"
+ ],
+ "image": null,
+ "articles": [
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JZGVUcV9uYkk5dGNNX191QlBPTWVncjVwRFBGOERNQ1cxdkRMMEJEalRQUEYzZzNIbjZaWmt6S3oxR2FISFl0Z09Pck1MUjhRcXVXZUlJTFktX0hrZ0Q4ZkxSeFF2ald3M2V5Y3hkbXNnYTg?oc=5",
+   "title": "مدنيو تعز تحت الحصار والقذائف.. 7 قتلى 14 مصابا بهجمات حوثية جديدة",
+   "title_en": "Taiz civilians under siege and shells.. 7 dead, 14 wounded in new Houthi attacks",
+   "image": "",
+   "publisher_url": "https://al-ain.com/article/civilians-taiz-under-siege-bombardment",
+   "photo": "https://cdn.al-ain.com/images/2026/12/19/113-024720-civilians-taiz-under-siege-bombardment_700x400.jpg",
+   "published_at": "2026-12-18T22:47:21Z",
+   "via": "google_news",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تحت الحصار والقذائف",
+     "text_en": "under siege and shells",
+     "why_ar": "صياغة درامية تبرز المعاناة",
+     "why_en": "Dramatic phrasing stressing suffering"
+    },
+    {
+     "text": "شريان تعز الوحيد",
+     "text_en": "Taiz's only artery",
+     "why_ar": "استعارة تصوّر خنق المدينة",
+     "why_en": "Metaphor depicting the city being choked"
+    },
+    {
+     "text": "كارثة إنسانية متصاعدة",
+     "text_en": "escalating humanitarian catastrophe",
+     "why_ar": "لغة تحذيرية مكثفة",
+     "why_en": "Intense alarm language"
+    }
+   ],
+   "framing_ar": "يقدّم الحدث كاعتداء حوثي على المدنيين ضمن حصار خانق للمدينة.",
+   "framing_en": "Frames events as Houthi attacks on civilians within a choking siege of the city."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUYk9rWDlGZ0pEVTdpcEVXN000a3hCSXh4aExpQjlQSlUwQ2gzVUFaY1lsYkpkUzV6U0FyX2VZZHF5RWN4ZG5lVjV2S19iQWhvMHBZXzU4RjFfY19jSENKNkFoZ3BBYW9zX0g0cTFSWDQ5UQ?oc=5",
+   "title": "«بعد مجازر بحق المدنيين».. مليشيات الحوثي تسيطر على قرى جبلية بتعز",
+   "title_en": "'After massacres against civilians'.. Houthi militias seize mountain villages in Taiz",
+   "image": "",
+   "publisher_url": "https://al-ain.com/article/houthi-control-mountain-villages-taiz",
+   "photo": "https://cdn.al-ain.com/images/2026/12/18/113-060403-houthi-control-mountain-villages-taiz_700x400.jpg",
+   "published_at": "2026-12-18T02:04:04Z",
+   "via": "google_news",
+   "emotion": 75,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "مجازر بحق المدنيين",
+     "text_en": "massacres against civilians",
+     "why_ar": "اتهام بالغ الحدة من مصادر غير مسماة",
+     "why_en": "Severe accusation from unnamed sources"
+    },
+    {
+     "text": "مليشيات الحوثي",
+     "text_en": "Houthi militias",
+     "why_ar": "تسمية تنزع الشرعية",
+     "why_en": "Delegitimising label"
+    },
+    {
+     "text": "مجازر جماعية",
+     "text_en": "mass massacres",
+     "why_ar": "تصعيد لغوي للاتهام",
+     "why_en": "Escalated accusatory wording"
+    }
+   ],
+   "framing_ar": "يصوّر السيطرة الحوثية على القرى كنتيجة لمجازر وحصار ضد السكان.",
+   "framing_en": "Portrays the Houthi takeover of villages as the product of massacres and siege."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxQMUFfYXNOT2Q2dnczb0JuZ0RibVZuWUE1SXowZzZhRW5TVFQzQUdOYzNsWXRyNjBqbTRqaXhiUkFQeDFzX2FCY0FvN2QyR1RVMlNHVUduUE00MVZvU1dXOWFJS2xaVnhsZUNFSUw4Z05WMGNnQmI4QW1tcWp0SUMxdTB6QWxoQnFMR2M0Sk1yZHZBclQ4bWNVbS1BeFEtdEl3QWtOR3JPUkVoM18wN2dxYjRJdHkxMEFHYm0zLVYxTjNMOHEtVXJjSk5DOE03X2dfQUYzZEtiZ3BySUtlNTVXdWZhekJaLUxySHQwRFZla0JaZlJDLWRBbWFTUmJjaWVsNFBsZGZWa1Buby1zQW1qSjBVLUlFbTdZT01nR0w5ZFM2bExTR2U4UmZ0ZVcxRlN0eVBFZ3hfSlFIdVVaVTMtdzRyUXptb0VnaVBjd01NSFo1T0RBUk5ubE94TmtaUTJ6TWtwOFVvdEgxejlXMEwxcm94bXV6Z0hWNzExMF9fSlZqZUNzZUxOQmtFQjRLN0F1LTJSOVlLN2ZrQ0s5ZlV3aVUyNGFGbUtBSGtfazR6eDNrekNINWFMTl9EcGtRS3ZycHpOYU9qZ0dZTlU1c3o5TXNQdHYwY0syLXlJM1l6cktudjR3Nzh2N2F3?oc=5",
+   "title": "مصدر عسكري يمني لـ\"سبأ\": تأمين كامل جبهة الشقب وكحلان شرقي تعز",
+   "title_en": "Yemeni military source to 'Saba': full securing of al-Shaqab and Kahlan front east of Taiz",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D9%85%D8%B5%D8%AF%D8%B1-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%8A%D9%85%D9%86%D9%8A-%D9%84%D9%80-%D8%B3%D8%A8%D8%A3-%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D9%83%D8%A7%D9%85%D9%84-%D8%AC%D8%A8%D9%87%D8%A9-%D8%A7%D9%84%D8%B4%D9%82%D8%A8-%D9%88%D9%83%D8%AD%D9%84%D8%A7%D9%86-%D8%B4%D8%B1%D9%82%D9%8A-%D8%AA%D8%B9%D8%B2",
+   "published_at": "2026-12-18T07:17:45Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "مصدر عسكري يمني",
+     "text_en": "Yemeni military source",
+     "why_ar": "يقدّم مصدراً حوثياً بوصفه يمنياً رسمياً",
+     "why_en": "Presents a Houthi source as officially Yemeni"
+    }
+   ],
+   "framing_ar": "ينقل الرواية الحوثية بوصف ما جرى تأميناً للجبهة.",
+   "framing_en": "Relays the Houthi account, describing events as securing the front.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sZGZVQUVFR0dXeWFIT1EyRnFJMDZWRUVRSUcxX0hEZXFRbERqN2tpWFh2UkE5U0hkNmJnVmJyamsySzdTaHBnZVZSYzJLZU42Yy0zVTlDbm9ZaFZQ?oc=5",
+   "title": "مصادر عسكرية لـ\"إرم نيوز\": الحوثيون يعزلون جبهتين بجبل صبر ويهاجمون \"العروس\"",
+   "title_en": "Military sources to 'Erem News': Houthis isolate two fronts in Jabal Sabir and attack 'al-Arous'",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/arab-world/ix998zs",
+   "photo": "https://cdn.eremnews.com/media/dceb5b75-35ff-487e-b391-cb3be44ceecd_v3",
+   "published_at": "2026-12-18T05:30:43Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ميليشيا الحوثي",
+     "text_en": "the Houthi militia",
+     "why_ar": "تسمية تنزع الشرعية",
+     "why_en": "Delegitimising label"
+    }
+   ],
+   "framing_ar": "يعرض الحدث كتقدّم عسكري حوثي وتراجع حكومي مع إبراز ردّ محور تعز.",
+   "framing_en": "Presents events as a Houthi military advance and government retreat, highlighting the Taiz axis response."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16Ql9hNmlVNDFtVDhlS3FZVkdXcUZkdEJpRDRiMXNqeFZadTFXejdVN0F3T01HOUV1Y1ljcDNqQnJqdFItaXJjZQ?oc=5",
+   "title": "مصدر عسكري: تأمين كامل جبهتي الشقب وكحلان بتعز وتطهيرهما من تحشيدات العدو",
+   "title_en": "Military source: full securing of al-Shaqab and Kahlan fronts in Taiz and purging them of enemy build-ups",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/316588",
+   "published_at": "2026-12-18T00:31:33Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تطهيرهما",
+     "text_en": "purging them",
+     "why_ar": "مفردة تصوّر الخصم كشيء يجب إزالته",
+     "why_en": "Depicts the opponent as something to be cleansed"
+    },
+    {
+     "text": "تحشيدات العدو",
+     "text_en": "enemy build-ups",
+     "why_ar": "تصف القوات الحكومية بالعدو",
+     "why_en": "Labels government forces as the enemy"
+    }
+   ],
+   "framing_ar": "يقدّم السيطرة كعملية دفاعية ناجحة ضد عدو يحشد.",
+   "framing_en": "Presents the takeover as a successful defensive operation against a massing enemy.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "دارت معارك على جبهتي الشقب وكحلان في تعز.",
+   "text_en": "Fighting took place on the al-Shaqab and Kahlan fronts in Taiz.",
+   "highlights_ar": [
+    "الشقب وكحلان",
+    "تعز"
+   ],
+   "highlights_en": [
+    "al-Shaqab and Kahlan",
+    "Taiz"
+   ]
+  },
+  {
+   "text_ar": "باتت الجبهتان تحت سيطرة الحوثيين بعد المعارك.",
+   "text_en": "After the fighting, both fronts came under Houthi control.",
+   "highlights_ar": [
+    "سيطرة الحوثيين"
+   ],
+   "highlights_en": [
+    "Houthi control"
+   ]
+  },
+  {
+   "text_ar": "تقع الجبهتان في محيط جبل صبر جنوب وشرق مدينة تعز.",
+   "text_en": "The fronts lie around Jabal Sabir, south and east of Taiz city.",
+   "highlights_ar": [
+    "جبل صبر"
+   ],
+   "highlights_en": [
+    "Jabal Sabir"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "ارتكب الحوثيون مجازر بحق المدنيين والجنود المحاصرين في قرى صبر.",
+   "claim_en": "The Houthis committed massacres against civilians and trapped soldiers in Sabir villages.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah"
+   ]
+  },
+  {
+   "claim_ar": "العملية استهدفت تحشيدات للعدو وطهّرت الجبهتين منها.",
+   "claim_en": "The operation targeted enemy build-ups and cleared the fronts of them.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news"
+   ]
+  },
+  {
+   "claim_ar": "الحوثيون يحاصرون تعز ويقصفون المدنيين، ما أوقع 195 قتيلاً مدنياً منذ أغسطس.",
+   "claim_en": "The Houthis are besieging Taiz and shelling civilians, killing 195 civilians since August.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-ain-news"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "محور تعز أحبط تسللاً حوثياً ونفّذ غارات وضربات مسيّرة على مواقع الحوثيين.",
+   "claim_en": "The Taiz military axis foiled a Houthi infiltration and carried out air and drone strikes on Houthi positions.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الاستيلاء على الجبهتين",
+   "concept_en": "Taking the two fronts",
+   "terms": [
+    {
+     "term": "سيطرت عسكرياً",
+     "term_en": "took military control",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "أجبرت ... على التراجع",
+     "term_en": "forced to retreat",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "تأمين كامل",
+     "term_en": "full securing",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "تطهيرهما",
+     "term_en": "purging them",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الحوثيون",
+   "concept_en": "The Houthis",
+   "terms": [
+    {
+     "term": "مليشيات الحوثي",
+     "term_en": "Houthi militias",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "ميليشيا الحوثي",
+     "term_en": "the Houthi militia",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "مصدر عسكري يمني",
+     "term_en": "Yemeni military source",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "القوات الحكومية",
+   "concept_en": "Government forces",
+   "terms": [
+    {
+     "term": "الجيش اليمني",
+     "term_en": "the Yemeni army",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "القوات الحكومية",
+     "term_en": "government forces",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "تحشيدات العدو",
+     "term_en": "enemy build-ups",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "uae",
+   "villain_ar": "مليشيات الحوثي",
+   "villain_en": "Houthi militias",
+   "victim_ar": "مدنيو تعز والجنود المحاصرون",
+   "victim_en": "Taiz civilians and trapped soldiers",
+   "hero_ar": "محور تعز العسكري",
+   "hero_en": "Taiz military axis"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "العدو (القوات المقابلة)",
+   "villain_en": "The enemy (opposing forces)",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "القوات اليمنية التابعة لصنعاء",
+   "hero_en": "Sanaa-aligned Yemeni forces"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Al-Masirah is owned by the Houthi movement, a combatant in the fighting).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (قناة المسيرة مملوكة لجماعة الحوثي، الطرف المقاتل في المعارك)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Al-Masirah is owned by the Houthi movement, a combatant in the fighting).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (قناة المسيرة مملوكة لجماعة الحوثي، الطرف المقاتل في المعارك)."
+  }
+ ],
+ "quiz": {
+  "article_index": 4,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "مصدر عسكري: تأمين كامل جبهتي الشقب وكحلان بتعز وتطهيرهما من تحشيدات العدو",
+  "headline_en": "Military source: full securing of al-Shaqab and Kahlan fronts in Taiz and purging them of enemy build-ups",
+  "why_en": "The headline uses the terms \"securing\" the fronts and \"cleansing them of enemy build-ups,\" presenting the takeover as a defensive military operation from the Houthi side's perspective.",
+  "why_ar": "يستخدم العنوان عبارتي «تأمين كامل الجبهتين» و«تطهيرهما من تحشيدات العدو»، فيقدّم السيطرة عملية عسكرية دفاعية من منظور الطرف الحوثي."
+ },
+ "visuals": {
+  "summary_en": "Only UAE-camp photos are available: Al-Ain News shows a wounded man on a hospital bed and a lone armed fighter overlooking mountains, while Erem News shows armed men and gun-mounted vehicles on a desert track, putting both civilian injury and armed forces in front of the reader.",
+  "summary_ar": "الصور المتاحة كلها من معسكر الإمارات: تعرض العين الإخبارية رجلاً مصاباً على سرير مستشفى ومقاتلاً مسلحاً يطل على الجبال، بينما تعرض إرم نيوز مسلحين وآليات مزودة برشاشات على طريق صحراوي، فتضع أمام القارئ الإصابات المدنية والقوات المسلحة معاً.",
+  "by_camp": [
+   {
+    "camp": "uae",
+    "line_en": "UAE-linked outlets paired a wounded civilian in hospital with images of armed fighters and military vehicles in mountainous terrain.",
+    "line_ar": "جمعت المنافذ المرتبطة بالإمارات بين صورة مدني مصاب في المستشفى وصور لمقاتلين مسلحين وآليات عسكرية في تضاريس جبلية."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/19/113-024720-civilians-taiz-under-siege-bombardment_700x400.jpg",
+    "article_url": "https://al-ain.com/article/civilians-taiz-under-siege-bombardment",
+    "depicts": [
+     "casualties"
+    ],
+    "description_en": "A young man with a bandaged face and a cannula in his hand lies on a hospital bed, bearing the logo of Taiz's siege affairs office.",
+    "description_ar": "شاب بوجه مضمّد وقُنية في يده مستلقٍ على سرير مستشفى، مع شعار مكتب شؤون الحصار في محافظة تعز.",
+    "emphasis_en": "Puts civilian injury from the attacks at the centre.",
+    "emphasis_ar": "يضع إصابة المدنيين جراء الهجمات في الواجهة.",
+    "intensity": 2,
+    "graphic": true,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/18/113-060403-houthi-control-mountain-villages-taiz_700x400.jpg",
+    "article_url": "https://al-ain.com/article/houthi-control-mountain-villages-taiz",
+    "depicts": [
+     "fighters_weapons"
+    ],
+    "description_en": "An armed man with an ammunition belt crouches on rocks looking out over hazy mountains.",
+    "description_ar": "رجل مسلح يحمل حزام ذخيرة يجثو على صخور مطلاً على جبال يلفها الضباب.",
+    "emphasis_en": "Shows the fighting as armed men holding high mountain ground.",
+    "emphasis_ar": "يقدّم القتال من خلال مسلحين يتمركزون في مرتفعات جبلية.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/dceb5b75-35ff-487e-b391-cb3be44ceecd_v3",
+    "article_url": "https://www.eremnews.com/news/arab-world/ix998zs",
+    "depicts": [
+     "fighters_weapons",
+     "military_hardware"
+    ],
+    "description_en": "Armed men walk along a dirt track behind pickup trucks carrying a mounted heavy gun in arid hills.",
+    "description_ar": "مسلحون يسيرون على طريق ترابي خلف شاحنات تحمل رشاشاً ثقيلاً في تلال قاحلة.",
+    "emphasis_en": "Puts military mobilisation and armed forces at the front.",
+    "emphasis_ar": "يضع التحشيد العسكري والقوات المسلحة في الواجهة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}

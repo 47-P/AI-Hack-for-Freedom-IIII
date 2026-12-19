@@ -1,0 +1,853 @@
+{
+ "id": "55e05b0f1a4d",
+ "headline_ar": "انسحاب كتائب حزب الله من جرف الصخر وزيارة الزيدي للمنطقة",
+ "headline_en": "Kataib Hezbollah withdraws from Jurf al-Sakhar as Iraqi PM Zaidi visits",
+ "summary_ar": "زار رئيس الوزراء العراقي علي الزيدي يوم الجمعة منطقة جرف الصخر (جرف النصر) في بابل بعد انسحاب مقاتلي كتائب حزب الله وتسلم القوات الحكومية مواقعهم، إثر قرار بإلغاء الألوية 45 و46 و47 ومهلة 72 ساعة. وأعلن الزيدي أن لا مكان للفصائل بعد اليوم وأن الجميع تحت مظلة هيئة الحشد الشعبي الخاضعة للقائد العام، فيما تتحدث السلطات عن تمهيد لعودة النازحين.",
+ "summary_en": "Iraqi PM Ali al-Zaidi visited Jurf al-Sakhar (Jurf al-Nasr) in Babil on Friday after Kataib Hezbollah fighters withdrew and government forces took over, following a decision to dissolve Brigades 45, 46 and 47 under a 72-hour deadline. Zaidi declared there is no place for factions from now on and that all fighters fall under the PMF, which answers to the commander-in-chief, while officials describe preparations for displaced residents to return.",
+ "first_seen": "2026-12-17T14:48:18Z",
+ "last_updated": "2026-12-19T02:28:43Z",
+ "article_count": 14,
+ "outlet_count": 9,
+ "coverage": {
+  "saudi-arabia": 3,
+  "european": 4,
+  "iran-allies": 4,
+  "uae": 3
+ },
+ "missing_camps": [
+  "qatar",
+  "israel",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 20,
+ "emotion_by_camp": {
+  "saudi-arabia": 23,
+  "european": 14,
+  "iran-allies": 26,
+  "uae": 17
+ },
+ "tags": [
+  "Iraq",
+  "Kataib Hezbollah",
+  "Popular Mobilization Forces",
+  "Displacement"
+ ],
+ "tags_ar": [
+  "العراق",
+  "كتائب حزب الله",
+  "الحشد الشعبي",
+  "النزوح"
+ ],
+ "image": {
+  "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/67ed/live/9b57bfc0-fa21-11f1-b462-6bbda1ac84cb.jpg",
+  "outlet_id": "bbc-news-arabic",
+  "article_url": "https://www.bbc.com/arabic/watch/cry499d43p7ko?at_medium=RSS&at_campaign=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5354415",
+   "title": "العراق: الزيدي يفكك معقل «الكتائب»",
+   "title_en": "Iraq: Zaidi dismantles the 'Kataib' stronghold",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917707_0.jpeg.webp?VersionId=QNNX2VFyJdNm0x.80be2ua.LZy_km.Ld",
+   "published_at": "2026-12-19T02:28:43Z",
+   "via": "rss",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "يفكك معقل «الكتائب»",
+     "text_en": "dismantles the 'Kataib' stronghold",
+     "why_ar": "يصور الحدث كانتصار حاسم على الفصيل",
+     "why_en": "Frames the event as a decisive defeat of the faction"
+    },
+    {
+     "text": "في حالة يرثى لها",
+     "text_en": "in a pitiful state",
+     "why_ar": "وصف مهين لعناصر الفصيل المنسحبين",
+     "why_en": "Demeaning description of withdrawing members"
+    },
+    {
+     "text": "ظل منيعاً على حكومات سابقة",
+     "text_en": "remained impregnable to previous governments",
+     "why_ar": "يضخم إنجاز الزيدي مقارنة بسابقيه",
+     "why_en": "Magnifies Zaidi's achievement over predecessors"
+    }
+   ],
+   "framing_ar": "تقدم الزيارة كتفكيك لمعقل فصيل موالٍ لإيران وهزيمة له.",
+   "framing_en": "Presents the visit as dismantling and defeating an Iran-loyal faction's stronghold."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cmj4rry9ww7zo?at_medium=RSS&at_campaign=rss",
+   "title": "كتائب حزب الله العراقية تحذر الحكومة بعد مداهمة مقار لها، والزيدي في جرف النصر",
+   "title_en": "Iraq's Kataib Hezbollah warns government after raids on its offices, as Zaidi visits Jurf al-Nasr",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/ada2/live/51a947d0-fb2b-11f1-8cff-032d5705a4e0.jpg",
+   "published_at": "2026-12-18T21:40:26Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "قدس الأقداس",
+     "text_en": "the Holy of Holies",
+     "why_ar": "اقتباس من الحميداوي يضفي قداسة على المنطقة",
+     "why_en": "Quoted from Hamidawi, sacralising the area"
+    }
+   ],
+   "framing_ar": "تعرض الانسحاب الرسمي إلى جانب تحذيرات الكتائب واتهاماتها بمداهمات.",
+   "framing_en": "Pairs the official handover with Kataib's warnings and raid allegations."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/watch/cry499d43p7ko?at_medium=RSS&at_campaign=rss",
+   "title": "ماذا نعرف عن كتائب حزب الله العراقية؟",
+   "title_en": "What do we know about Iraq's Kataib Hezbollah?",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/67ed/live/9b57bfc0-fa21-11f1-b462-6bbda1ac84cb.jpg",
+   "published_at": "2026-12-17T14:48:18Z",
+   "via": "rss",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خلفية تعريفية محايدة عن الكتائب وقرار حل ألويتها.",
+   "framing_en": "Neutral explainer on the group and the brigade dissolution."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQVUlwelA0VHhqOW5SZG1Id0FHNTNDMHNZRDE1VmFBRnVnN0VVaDQtU28yZzFKZ1FtX3p6eGs5TnBIdjU0RUw2ZGlKbzc4NEN4OWU4UnotTzFETDUwNFF2NWJjRnZSMkNYQnBPT0twWHFJYWNUWkxCeWc4aWJwYUxEZzQ4ZlJvR1F3TXVQU3FiUWlBU0lJNTVwTjJjVUh3bUU3M0Z6a0hnamEwNHlIaUZUbE1NVWRncERrQVQwdGFPZ1JFblY4SGpXSFJkcFYtclF2ZFk0cTFFdWVRRFFROGhmOWVTVVExanpNOUtBa3RlVG12dXc1bUNMVFlGaEhLTnNJQ0RVUmZ1czExa0wwOVpqcDR4LXJvUFAxNGV2UDF6WDAwS2VCQ0lRTk9VVU1femhLZXFTWnhUWUZhb3hoY3llYkIzalh0ZXJPNHFlZThxZG1Kd0hPZzJFQndmQ3ZXVjhzOWFOUTM3QWh0dHBUMGZjM2JkcmdYbFIyd0cyTGlXN09Sb0tjQ1Y5ZmQ0enpUdFdpMUVESEVxOFlmOWtGV1p6Sm9Ta0s5b3hqNXJRTWtlY3FFS2JidVJVZy1nVWx3S1N6MlV0ZWRZQmdtTklCVlMwOEp5Z19KU3R3cWdDU2xWNlIyTnVST2xhNERzNHU5Y0Fnb0xMSHZsVdIB_ANBVV95cUxQLUlJbXJiRUxRdDFhYmlNRy1Qb0ExLVEzczVQTEtUeElmbU1XREF0MDlXSGdSb2FCbHViVUZDNmNfaTlxVjlkTFhySl95UGJ3WUZWLVJySHBfQ0FVMm5sV2xVODJWTXpDM1BGWURMX0E3eHRqMGdTZFNRUTZTSDFPXzlva2xfdnZlc1VkR3ZUNGdBR2M3ZzJfelM4Z3loNEZwTVJLbEhrbjU0TGZxY25DeE52dk42NGFxRVpVY1NiZkVMOWE5dkw1d01nTXp2Uk1qMHVUUkR4YXB0cGloTDdvMHhJYXM4ZEFzTXFqclVXcmZXUGpaaEJWYnlnTEtCbHVLSjJnd2hvbG9YODA3eXZOUXZ2MGZfZ2t4dGJ4NFc3Q19HeDh5YW5GMXdLajJMWDB5TkhPMTNsaDhZS2tPQmY2NDhXZUR3SjcxQ3drYi1iMFlEc0JRdVlzbjhnWm9OcDRZS0t0R3g5Y0QyNlcxS3k2aThGWHJ0d2o1TDczMnUwRmZwVnBYak54bGF4a251RWxiZTU2Zjd6cmVqQXJKM2pkaUcwemRabHBQckZmMjlyOVRDckxqTFJpcnRjN3RPT3BOZElzUG9kVTJIdFdnTnJfeVFYYTRXMzRtaHE4YThPWVJTd3ZXUEVGNVAwVlY2amI5aVd5RmsyN2RYeDdH?oc=5",
+   "title": "جرف الصخر تتأهب لاستقبال أهلها.. 3 آلاف عائلة تترقب طي النزوح",
+   "title_en": "Jurf al-Sakhar prepares to welcome its people.. 3,000 families await the end of displacement",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/19/%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%AA%D8%AA%D8%A7%D9%87%D8%A8-%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%A7%D9%87%D9%84%D9%87%D8%A7-3-%D8%A7%D9%84%D8%A7%D9%81-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%AA%D8%AA%D8%B1%D9%82%D8%A8-%D8%B7%D9%8A-%D8%A7%D9%84%D9%86%D8%B2%D9%88%D8%AD",
+   "published_at": "2026-12-18T21:19:00Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تركز على عودة النازحين كنتيجة إيجابية للانسحاب.",
+   "framing_en": "Focuses on displaced residents' return as a positive outcome.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNR3pmVXp5NkhrM1JELTdITE5YbTM4YVhOOVhTRjh0dnhrSEdJVU55aklYTDJVYkRUXzlwSUlmVnNSR0pBakFYMkIxM3l0cWVFY1lKbnZTUzgtTUdjeWhNZVdyR21rWk5rZnNOUUVrVkxTdEFLWWMwdTFTakxWVHVqT0FrVUFaUnRRZVp1VEJFZVJzOG42V1o3UjdHRFg5SWdfYTVnSzdBa2VnVFVkenNzZ2p5ZzkzcUlYVEJxZ0lzVHhPUldsX2ttejZTeUF3NHhxZUVXVmh5bkEyOWFUZ1kxSlZvS19zN3FaZFRNMEMxMG1ZT0ppX3FmRWtYblJzbHQ2dlZsU1dBYWM1VFFaZEtVZ1hPeVU1V2FCSnljVWlGVmNQZFJMQVo5X0l6WHdqckdnU0JMazJjQm1wNHJCcGpUamVRNk9uUDNWV01vc0hQUHJaUExjXzVpTmFsRHdWektLODFTNGlGdmk5bjN0c0ZYc1NKRXVpWGV0eTVVbDYyQ09KZ3FwejVEcWdKclpJeC1vWEpPQkhCazBFa2V5SHRiN1FKMktnVUJweXBmWlp5S2RHY2EydUU0Mi12YVNPSFdlRm5GdXNHSnllLU1MY2J0U3ZjY9IB2ANBVV95cUxPUEJrQjdWdk5sdzBfR3pBcmVJQ0NLd3RnTjNLWUh0WFFjQmtvS1UzdEZjV0tjVjBlMVoyTjBrY0hzQWJ4Z2JUM3lSYmtZZEo1QlRtYlU3YkdjQmd0Q1R0aGZOS293am9MaG9uYXZTZkRWLVRyQzJVaXpKeXFVMFNwTHluRXNxeDZqS04wc2tjSkJYdC1oVF9rSGVLVVMycFJjeTRIQkRoOGwwM3hMd2FReVRCSFVHUHpaRDluUFpfMFlVMHpCUmJ1QzZHRDk2WWF5Zm9xaXhUaW9DRWZmbG9jWmFLd1MtQmoyWUxweEFHVkphS3A5X1M4TWNQSG9zSm5uM1pCencxTGs2US1UdEpKYk9OdnhmdWZRdWtsaEdqQldnNGpnNExYaFdLbFdIMFBibW1aSmZiUFpLXzJDX1hnRmVXSTc1RHFCZGRTVUU4ZUozdWxySmlqVHFsZ2RzT3J2cGltUzB2aDQ5Q0dLSldXSDdOeldMN3dEeDItaEhSZmwyX3VCQzA3d1BQQkFyN1dXejgweXFKSmZsWkkyMDBaQ3FFS0ZGcUxWb0c3dU12RDBxX1ZWYjl2Y093ZlpzMXJGbndUTUxOeldqNjdYTzZZaW0wanhTVjhB?oc=5",
+   "title": "الأمن الوطني العراقي يتولى الملف الأمني في جرف الصخر",
+   "title_en": "Iraqi National Security takes over the security file in Jurf al-Sakhar",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/18/%D8%A7%D9%84%D8%A7%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%8A%D8%AA%D9%88%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%A7%D9%85%D9%86%D9%8A-%D9%81%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1",
+   "published_at": "2026-12-18T18:29:00Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر إجرائي عن تسلم جهة حكومية للأمن.",
+   "framing_en": "Procedural report of a state body taking over security.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxQQ29ISUQyN285YnNvekl3VW5fWThHeUg0MWMzTUd6THpRcVNneGdZOGc5cWhzUk9taVQ0MjNEdUZOREQ2aWV2cXZ5QlBfR2tVQkNmemRvNXNxUU9ySWlyZERLQUZUTEJiUmZYdkE5S0FpaTdtWF9uWEFLTkhUT2pYNDVGZS1oVkVmYUZ2X1RsZnhpV0llWlNVQjlydFg3SUF0ek1ReDBXWjlMNThtYXRkVUZIN3RzWFNFV0F5ZTdPSEpWdFNlSUpQM25TalRWTEJwbFlfdURJam43aFlRZS1FWHRVNDdZd0U3dVJiNjktVTljdnRsLS00WFA1N1VnWk5NRVZxSk1LcmJqeVBPazEtajJzeGxMLUZRc0VQUEFuRE5KaEsxc05tT0VscHZWcEV3N2dmSzV2VGxxQ0NnWjZlT2RrRnFYMnlCVWp4RjZGMzQ2ei1jcHRiM1VERlQwblZLWUJDMm8zS0VJUkVsUE5qYUVtRS1MS3UwU2hrYTlSUHpDeUdzNUtCTmsxRzFxVV9jSXA1emJWWW5DRFM2dkszQ1FZb1lhaWQ4MWdxM2NRZ3otaWRfYnlya0VoVUdhenNqSHQ3LXoxaS05VDNXZDFMZFFubEtCbm9pYWZoVlJqYkJ5b3lqSGF1bmNONnVqdlVoSmZ3ZUxMeXZ5b3FJOFE?oc=5",
+   "title": "العراق: الحميداوي يحذّر من المساس بكرامة المجاهدين.. وقوى سياسية ترحّب بجولة الزيدي في جرف النصر",
+   "title_en": "Iraq: Hamidawi warns against violating the dignity of the mujahideen.. and political forces welcome Zaidi's tour of Jurf al-Nasr",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%D8%A7%D9%88%D9%8A-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B3-%D8%A8%D9%83%D8%B1%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%87%D8%AF%D9%8A%D9%86-%D9%88%D9%82%D9%88%D9%89-%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9",
+   "published_at": "2026-12-18T21:10:20Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "المساس بكرامة المجاهدين",
+     "text_en": "violating the dignity of the mujahideen",
+     "why_ar": "يصور المقاتلين كمجاهدين مهددين في كرامتهم",
+     "why_en": "Casts fighters as holy warriors whose dignity is under threat"
+    }
+   ],
+   "framing_ar": "تبرز موقف الكتائب ومقاتليها كمجاهدين مع ترحيب سياسي بالزيارة.",
+   "framing_en": "Foregrounds Kataib's stance and its fighters as mujahideen alongside political welcome for the visit.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxORlRIQnNuOTBwOTlseGk2UjRsc0ZwUERoMTdjc3FaT2FmR212ZGFvTExaOE9oU05rVS1EUnZGOXkzYkpSYTVQSDJfWUxPa3AwV3Mxa3BpckJ5V054Q2o4cmRmYlRqN21vQURRbG1pdVBKcHNpQ1pwWjh3WndwY3Zzak44VnJBLTlPQVo0ZllNSjM3aVJ3a3RMeWhlbHBDN1hiRDgzZnZEMlRnSEZ5VlZNRWxUZXlneXJTdk1xRVdPRTdyYnBDOTRheWRhbmYzYVpJdDU1aWhLOGdTanhNMy1LaFRXdHg3dkJzUTlCenFKeWZGMUZUYzM1YVExc0VKb0MyVFBWUVpuRU1HR2pOdXU1NDJhV3FmUzJRQWo1ODdHNmVJOF9yRm03RjBJVVVCV0FMSlF2QmNwVE1WWTd0T0hRR3NrT0dYZjJkRVZrVWtwRnV5eWtYS2hrNFNxbERzeW9DcTRCLWZRSmpodGl2WTc5NXFGRWx1RDljcEw0WDlHUU5wU3RVOHpMbUdKWG5zb3N5Vzg5TGlaX2E4dmo0VzMzRHdSSHNiUlhwR2Q4UXhzcFhYbEVDN0d3ZUMzNXR1M2Y5NTUweWRKUDR5UEI3OExiNDVFMUNuV09NdDZVSUVyNEFzMFY5czZOQU9R?oc=5",
+   "title": "الزيدي في جرف النصر: الجميع تحت خيمة الحشد الشعبي.. ولن نسمح بلغة طائفية أو قومية",
+   "title_en": "Zaidi in Jurf al-Nasr: Everyone under the PMF tent.. and we will not allow sectarian or ethnic language",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%81%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D8%B9-%D8%AA%D8%AD%D8%AA-%D8%AE%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%88%D9%84%D9%86-%D9%86%D8%B3%D9%85%D8%AD-%D8%A8%D9%84",
+   "published_at": "2026-12-18T14:34:42Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تؤطر الحدث كتوحيد تحت الحشد لا كإنهاء للفصائل.",
+   "framing_en": "Frames the event as unification under the PMF rather than ending factions.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/من-معقل-كتائب-حزب-الله-الزيدي-يعلن-نهاية-عهد-الفصائل-المسلحة/a-80263610?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "من معقل كتائب حزب الله.. الزيدي يعلن نهاية عهد الفصائل المسلحة",
+   "title_en": "From Kataib Hezbollah's stronghold.. Zaidi declares the end of the era of armed factions",
+   "image": "https://static.dw.com/image/77770985_6.jpg",
+   "published_at": "2026-12-18T16:33:00Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "نهاية عهد الفصائل المسلحة",
+     "text_en": "the end of the era of armed factions",
+     "why_ar": "صياغة حاسمة لتصريح الزيدي",
+     "why_en": "Definitive framing of Zaidi's statement"
+    }
+   ],
+   "framing_ar": "تضع الخطوة في سياق الضغوط الأمريكية والتوتر مع إيران وتشكك في نهاية الجماعة.",
+   "framing_en": "Places the move within US pressure and tension with Iran, noting doubts the group is finished."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261218-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D8%A7-%D9%85%D9%83%D8%A7%D9%86-%D9%84%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%8A%D9%88%D9%85",
+   "title": "رئيس وزراء العراق: لا مكان للفصائل بعد اليوم",
+   "title_en": "Iraq's PM: No place for factions after today",
+   "image": "https://s.france24.com/media/display/b89ac4a2-faf7-11f1-bd48-dda51d11c6f2/w:1024/p:16x9/AR-20261218-143217-143404-CS-01.jpg",
+   "published_at": "2026-12-18T16:13:57Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "نقل مقتضب لتصريح رئيس الوزراء.",
+   "framing_en": "Brief relay of the PM's statement."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1912241-%D8%B3%D8%B9%D8%AF-%D9%85%D8%B9%D9%86-%D9%86%D9%82%D8%AF%D9%85-%D8%AA%D9%86%D8%A7%D8%B2%D9%84%D8%A7%D8%AA-%D9%84%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D9%88%D9%86%D8%B3%D9%8A%D8%B7%D8%B1-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1",
+   "title": "سعد معن: لم نقدم تنازلات للفصائل ونسيطر على جرف الصخر",
+   "title_en": "Saad Maan: We made no concessions to the factions and we control Jurf al-Sakhar",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912240/1200/630/1-1912240.jpeg",
+   "published_at": "2026-12-18T15:57:24Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقدم رواية حكومية عن سيطرة كاملة دون تنازلات واستقلال القرار العراقي.",
+   "framing_en": "Presents the government's account of full control, no concessions and independent decision-making."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1912233-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%88%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D8%B9-%D9%85%D8%B8%D9%84%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9",
+   "title": "الزيدي: لا فصائل بعد اليوم والجميع تحت مظلة الدولة",
+   "title_en": "Zaidi: No factions after today, everyone under the umbrella of the state",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912232/1200/630/1-1912232.jpeg",
+   "published_at": "2026-12-18T15:07:24Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تبرز إعلان نهاية الفصائل وشكر الزيدي للمقاتلين المستجيبين.",
+   "framing_en": "Highlights the end-of-factions declaration and Zaidi's thanks to compliant fighters."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOdm5jTTNnRWlRRnAzbE1DZzlNTlRKT05PeldYdVF6cmh1TDVCT3JRTWJpMl9MVDZKNXk3S3VkdWhtenNhaUJOaFlPa015Z2tJUjBFWWlaVDVqb3lsMHViYk5ON2d4VzJlMWt6aE1MREZOOVlpSS1tbERXNjBLc3FQVmw0VWpJU2VRLU5fQmlFbEpqNzhoUzN6Ym04MWdUcUNtemFTaEZWcGpCOXNjYkZ3NTR1emZDWF9HdU1LWFJqamFnekRmNkVaelFCY01GU1Nza3FCVDVZcEJyOTJIc0ZZenJLREVuY2RUcV9ra3dERFVVZi1YY2xNV3BBTXE0c3B3bGtQVS1lRVZsWkcteWtKR3RLNjByQklYMUU0SjViS21WT1Z5b1pNN1pNWHJkOGZnbndEU3N2b3ROYnR3Y3VkZjFFbHFWNngzZWdZYWlkM0tZV2lRLUpIZ05ESzFyVTVOU3pJdm9pSjItWE0zeUdfYmNPTXZXcFdIY0MzWWI1dnVlVXVIYXhTUjNObGR1TmpPMEJwNUN0Um1UemkwTGo1cHZpMlBhTVRyTWJYeXA5eC1rY1RQZ25WNTlTazh6S3lNQUtJVGRSS1RwY3J2Sl9pUzdwUkswN0k?oc=5",
+   "title": "الزيدي يجري جولة ميدانية ويعقد اجتماعا أمنيا في جرف النصر",
+   "title_en": "Zaidi conducts a field tour and holds a security meeting in Jurf al-Nasr",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7721978/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D8%AC%D8%B1%D9%8A-%D8%AC%D9%88%D9%84%D8%A9-%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D9%8A%D8%B9%D9%82%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D8%A7-%D8%A3%D9%85%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D9%86%D8%B5%D8%B1",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/18/179760038340395600.jpg",
+   "published_at": "2026-12-18T13:30:00Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ضحوا لتحرير جرف النصر",
+     "text_en": "sacrificed to liberate Jurf al-Nasr",
+     "why_ar": "يركز على تضحيات المقاتلين بدل انسحابهم",
+     "why_en": "Stresses fighters' sacrifices rather than their withdrawal"
+    }
+   ],
+   "framing_ar": "تصور الزيارة كجولة تفقدية روتينية وتكريم للمقاتلين دون ذكر الكتائب.",
+   "framing_en": "Portrays the visit as a routine inspection honouring fighters, without naming Kataib."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQVy1USGN2OUJiVVE3ZlJyYUl4WlFJekRRa3dyUTlPdGtOd0Y4ZURZUUNGRldHWUhpakdfSGxmcW1EYXRmaXc5MjJSOTh6SG9jSzI5cVNqSllPekhVTkFGTnZvUkFwRXkyeUkwblBDcWZ1bXF1WjhsdHh0VVpfb2JvQ2N3S3JWZi1ETzJnTGowMDZLU1RxQldodXcxTTZIa3JZcUQzVW45QngxWEUxTVBsNHd1R3VITlV5d3NvOGRSbjVGX1AtMF9UNzdFdmJzMzItVFljNUR4dElxN0hqVWRLS0pUTndTMXlKVnU1cTc3S2wzZmRTRUVBUm1NVmR2eGJxUEpWanFvN3otc1pFN2xaTlgxSlp2U1ZjNnNPa1Y3Y0tlMno0VWF5dmpISENYWVUzdkRaVDloLVZFNVB5dWJSQ2xacGJOUHEySDlmT2pwVGlkYkhibzVkTkRudFF2eU95NG9zZ1llS1BlU3NpbzM1enpmRzRBN3pGbkx2QXI0Q1ZXaXF6dnFkVVpyX0piUHloRFRJNDJxSlQ2UEFEdmg1dUxMUDh6S3VpWlpnYjlYU3VyZ29nQ1BCZEMtY3ZQWEFVdEVWcDhENlpXY2o5NDZGeGFEWlZlZVZzOVJWeHM4Mkx5aHI0anZ5N0JudFlIbDZJRk9XTG52RnNvSG1EZWNBLUk4dkRvZV92cGNtcUk5c0lRV1huUHdJ?oc=5",
+   "title": "دخول الشرطة الاتحادية لجرف النصر وانسحاب مقاتلي الألوية يجري بانسيابية عالية",
+   "title_en": "Federal police enter Jurf al-Nasr and brigade fighters' withdrawal proceeds with great smoothness",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7721783/%D8%AF%D8%AE%D9%88%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D9%8A-%D8%A7%D9%84%D8%A3%D9%84%D9%88%D9%8A%D8%A9-%D9%8A%D8%AC%D8%B1%D9%8A-%D8%A8%D8%A7%D9%86%D8%B3",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/18/179758490563852100.jpg",
+   "published_at": "2026-12-18T09:25:17Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "سقوط رهانات الاقتتال الداخلي",
+     "text_en": "the collapse of bets on internal fighting",
+     "why_ar": "يلمح إلى أطراف تراهن على الفتنة",
+     "why_en": "Implies parties were betting on strife"
+    },
+    {
+     "text": "تضحيات المجاهدين",
+     "text_en": "the sacrifices of the mujahideen",
+     "why_ar": "يضفي صفة دينية بطولية على المقاتلين",
+     "why_en": "Gives fighters a heroic religious status"
+    }
+   ],
+   "framing_ar": "تقدم الانسحاب كعملية سلسة تثبت حكمة المقاومة وتجنب الاقتتال.",
+   "framing_en": "Presents the withdrawal as smooth, vindicating the resistance in averting infighting."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBna2JJWlA0VXRDZ21jZFJOajJBS3NLQkNoYWdhbDR1NmdUTExIcHR6N1JQcGxVd3l3TG5WVDFMUDN5dTdSVDh2Q0lkbjlNa3pTVWNIRk1jdzM3U0hM?oc=5",
+   "title": "بعد انسحاب كتائب حزب الله.. الداخلية العراقية تتسلم ملف جرف النصر",
+   "title_en": "After Kataib Hezbollah's withdrawal.. Iraqi Interior Ministry takes over the Jurf al-Nasr file",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/arab-world/z5zyl2x",
+   "photo": "https://cdn.eremnews.com/media/8db4cc73-ac97-4060-901e-5a3371f74318_v3",
+   "published_at": "2026-12-18T02:47:48Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ميليشيا \"كتائب حزب الله\"",
+     "text_en": "the 'Kataib Hezbollah' militia",
+     "why_ar": "وصف سلبي للفصيل",
+     "why_en": "Pejorative label for the group"
+    }
+   ],
+   "framing_ar": "تنقل البيانات الرسمية عن تسلم الأمن بسلاسة مع وصف الكتائب بالميليشيا.",
+   "framing_en": "Relays official statements on a smooth handover while labelling Kataib a militia."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "زار رئيس الوزراء علي الزيدي منطقة جرف الصخر/جرف النصر في محافظة بابل يوم الجمعة.",
+   "text_en": "PM Ali al-Zaidi visited Jurf al-Sakhar/Jurf al-Nasr in Babil province on Friday.",
+   "highlights_ar": [
+    "علي الزيدي",
+    "جرف الصخر/جرف النصر",
+    "الجمعة"
+   ],
+   "highlights_en": [
+    "Ali al-Zaidi",
+    "Jurf al-Sakhar/Jurf al-Nasr",
+    "Friday"
+   ]
+  },
+  {
+   "text_ar": "أكد الزيدي أن الجميع تحت خيمة هيئة الحشد الشعبي التي تمتثل لأوامر القائد العام للقوات المسلحة.",
+   "text_en": "Zaidi stressed that everyone falls under the PMF umbrella, which obeys the commander-in-chief of the armed forces.",
+   "highlights_ar": [
+    "الجميع تحت خيمة هيئة الحشد الشعبي",
+    "القائد العام للقوات المسلحة"
+   ],
+   "highlights_en": [
+    "everyone falls under the PMF umbrella",
+    "commander-in-chief of the armed forces"
+   ]
+  },
+  {
+   "text_ar": "انسحب مقاتلو الألوية المرتبطة بكتائب حزب الله وتسلمت القوات الأمنية الحكومية المنطقة.",
+   "text_en": "Fighters of the Kataib Hezbollah-linked brigades withdrew and government security forces took over the area.",
+   "highlights_ar": [
+    "مقاتلو الألوية المرتبطة بكتائب حزب الله",
+    "القوات الأمنية الحكومية"
+   ],
+   "highlights_en": [
+    "Fighters of the Kataib Hezbollah-linked brigades",
+    "government security forces"
+   ]
+  },
+  {
+   "text_ar": "شمل القرار الحكومي إلغاء الألوية 45 و46 و47 وإعادة توزيع مقاتليها على تشكيلات أخرى في الحشد.",
+   "text_en": "The government decision dissolved Brigades 45, 46 and 47 and redistributed their fighters to other PMF formations.",
+   "highlights_ar": [
+    "الألوية 45 و46 و47"
+   ],
+   "highlights_en": [
+    "Brigades 45, 46 and 47"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "زيارة الزيدي تمثل تفكيك معقل الكتائب ونهاية عهد الفصائل المسلحة",
+   "claim_en": "Zaidi's visit marks the dismantling of Kataib Hezbollah's stronghold and the end of the era of armed factions",
+   "asserted_by": [
+    "european",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat",
+    "dw-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-alam",
+    "al-mayadeen"
+   ]
+  },
+  {
+   "claim_ar": "عناصر الكتائب غادروا معقلهم من دون سلاح وفي حالة يرثى لها",
+   "claim_en": "Kataib members left their stronghold unarmed and in a pitiful state",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "european",
+    "iran-allies",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "al-alam",
+    "bbc-news-arabic",
+    "erem-news"
+   ]
+  },
+  {
+   "claim_ar": "الحكومة لم تقدم أي تنازلات مقابل انسحاب الكتائب",
+   "claim_en": "The government made no concessions in exchange for the withdrawal",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "مداهمات طالت مساجد ومنازل عائلات مقاتلي الكتائب، ومصادرة الأسلحة تخرق اتفاق السيادة",
+   "claim_en": "Raids hit mosques and homes of fighters' families, and weapons seizures breach a 'sovereignty agreement'",
+   "asserted_by": [
+    "european",
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-mayadeen",
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "عدد العائلات النازحة المنتظرة للعودة نحو 3 آلاف عائلة",
+   "claim_en": "About 3,000 displaced families await return",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-arabiya"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الأمن الوطني العراقي يتولى الملف الأمني في المنطقة",
+   "claim_en": "Iraq's National Security service holds the security file in the area",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "european",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-arabiya"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic",
+    "erem-news",
+    "sky-news-arabia"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "اسم المنطقة",
+   "concept_en": "Name of the area",
+   "terms": [
+    {
+     "term": "جرف الصخر",
+     "term_en": "Jurf al-Sakhar (original name)",
+     "camps": [
+      "european",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "asharq-al-awsat",
+      "dw-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "جرف النصر",
+     "term_en": "Jurf al-Nasr ('Bank of Victory')",
+     "camps": [
+      "european",
+      "iran-allies",
+      "uae"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-mayadeen",
+      "bbc-news-arabic",
+      "erem-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "مقاتلو كتائب حزب الله",
+   "concept_en": "Kataib Hezbollah fighters",
+   "terms": [
+    {
+     "term": "ميليشيا",
+     "term_en": "militia",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "مسلحو الفصيل",
+     "term_en": "the faction's gunmen",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "المجاهدين",
+     "term_en": "the mujahideen (holy warriors)",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "المقاومة الإسلامية",
+     "term_en": "the Islamic Resistance",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "مقاتلي",
+     "term_en": "fighters",
+     "camps": [
+      "european",
+      "iran-allies",
+      "uae"
+     ],
+     "outlets": [
+      "al-alam",
+      "bbc-news-arabic",
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "علاقة الكتائب بإيران",
+   "concept_en": "Kataib Hezbollah's relation to Iran",
+   "terms": [
+    {
+     "term": "الموالية لإيران",
+     "term_en": "loyal to Iran",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "المدعومة من إيران",
+     "term_en": "Iran-backed",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "كتائب حزب الله الموالية لإيران",
+   "villain_en": "Iran-loyal Kataib Hezbollah",
+   "victim_ar": "العائلات النازحة",
+   "victim_en": "Displaced families",
+   "hero_ar": "رئيس الوزراء الزيدي",
+   "hero_en": "PM Zaidi"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "النازحون من المنطقة",
+   "victim_en": "Residents displaced from the area",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "المراهنون على الاقتتال الداخلي والتدخلات الخارجية",
+   "villain_en": "Those betting on internal fighting and foreign interference",
+   "victim_ar": "المجاهدون وكرامتهم",
+   "victim_en": "The mujahideen and their dignity",
+   "hero_ar": "المقاتلون الذين ضحوا والحشد الشعبي",
+   "hero_en": "The fighters who sacrificed and the PMF"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "ميليشيا كتائب حزب الله",
+   "villain_en": "Kataib Hezbollah militia",
+   "victim_ar": "النازحون",
+   "victim_en": "The displaced",
+   "hero_ar": "الحكومة العراقية وقواتها الأمنية",
+   "hero_en": "Iraqi government and its security forces"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Kataib Hezbollah is part of the Iran-backed axis; reports of tension between Zaidi and Tehran).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (كتائب حزب الله جزء من المحور المدعوم من إيران، وتقارير عن توتر بين الزيدي وطهران)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Kataib Hezbollah is part of the Iran-backed axis; reports of tension between Zaidi and Tehran).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (كتائب حزب الله جزء من المحور المدعوم من إيران، وتقارير عن توتر بين الزيدي وطهران)."
+  }
+ ],
+ "quiz": {
+  "article_index": 5,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "العراق: الحميداوي يحذّر من المساس بكرامة المجاهدين.. وقوى سياسية ترحّب بجولة الزيدي في جرف النصر",
+  "headline_en": "Iraq: Hamidawi warns against violating the dignity of the mujahideen.. and political forces welcome Zaidi's tour of Jurf al-Nasr",
+  "why_en": "The headline calls the fighters \"mujahideen\" whose \"dignity\" must not be harmed and uses the name \"Jurf al-Nasr,\" wording associated with the factions' own vocabulary.",
+  "why_ar": "يصف العنوان المقاتلين بـ«المجاهدين» ويحذّر من «المساس بكرامتهم» ويستخدم اسم «جرف النصر»، وهي مفردات مرتبطة بخطاب الفصائل نفسها."
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat and Sky News Arabia centred the prime minister, in a crowd or behind a desk with the Iraqi flag, while Erem News showed senior security commanders on site. The European outlets mixed government forces and armoured vehicles with a masked Kataib Hezbollah fighter and a podium portrait. None of the photos shows casualties.",
+  "summary_ar": "ركزت الشرق الأوسط وسكاي نيوز عربية على رئيس الوزراء وسط حشد أو خلف مكتب مع العلم العراقي، فيما أظهرت إرم نيوز قادة أمنيين كباراً في الموقع. ومزجت المنافذ الأوروبية بين القوات الحكومية والمدرعات وصورة مقاتل ملثم من كتائب حزب الله وصورة لرئيس الوزراء على المنصة. ولا تُظهر أي من الصور ضحايا.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed the prime minister waving amid a large crowd and security escort.",
+    "line_ar": "أظهرت الشرق الأوسط رئيس الوزراء يلوّح وسط حشد كبير وحراسة أمنية."
+   },
+   {
+    "camp": "european",
+    "line_en": "BBC, DW and France 24 showed government forces and armoured vehicles, a masked Kataib Hezbollah fighter, and the prime minister at a podium.",
+    "line_ar": "أظهرت بي بي سي ودويتشه فيله وفرانس 24 قوات حكومية ومدرعات ومقاتلاً ملثماً من كتائب حزب الله ورئيس الوزراء على المنصة."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia and Erem News showed officials: the prime minister at his desk, an interview guest, and security commanders on site.",
+    "line_ar": "أظهرت سكاي نيوز عربية وإرم نيوز مسؤولين: رئيس الوزراء في مكتبه وضيفاً في مقابلة وقادة أمنيين في الموقع."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917707_0.jpeg.webp?VersionId=QNNX2VFyJdNm0x.80be2ua.LZy_km.Ld",
+    "article_url": "https://aawsat.com/node/5354415",
+    "depicts": [
+     "officials",
+     "crowds_protest",
+     "security_forces"
+    ],
+    "description_en": "The prime minister walks through a dense crowd with a raised hand, surrounded by guards and an officer.",
+    "description_ar": "رئيس الوزراء يسير وسط حشد كثيف رافعاً يده، يحيط به حراس وضابط.",
+    "emphasis_en": "Presents the visit as a popular, high-profile appearance by the prime minister.",
+    "emphasis_ar": "تقدّم الزيارة ظهوراً شعبياً بارزاً لرئيس الوزراء.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/ada2/live/51a947d0-fb2b-11f1-8cff-032d5705a4e0.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cmj4rry9ww7zo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "security_forces",
+     "military_hardware"
+    ],
+    "description_en": "Armed federal police stand beside an armoured vehicle near a bridge.",
+    "description_ar": "عناصر مسلحة من الشرطة الاتحادية يقفون قرب مدرعة بجانب جسر.",
+    "emphasis_en": "Puts the government security deployment at the centre.",
+    "emphasis_ar": "تضع الانتشار الأمني الحكومي في الواجهة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/67ed/live/9b57bfc0-fa21-11f1-b462-6bbda1ac84cb.jpg",
+    "article_url": "https://www.bbc.com/arabic/watch/cry499d43p7ko?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "fighters_weapons"
+    ],
+    "description_en": "A masked, armed fighter stands before yellow Kataib Hezbollah flags, with the group's name overlaid.",
+    "description_ar": "مقاتل ملثم مسلح أمام رايات كتائب حزب الله الصفراء مع اسم الفصيل مكتوباً على الصورة.",
+    "emphasis_en": "Shows the faction as an armed, masked force.",
+    "emphasis_ar": "تُظهر الفصيل قوةً مسلحة ملثمة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 7,
+    "outlet_id": "dw-arabic",
+    "camp": "european",
+    "url": "https://static.dw.com/image/77770985_6.jpg",
+    "article_url": "https://www.dw.com/ar/من-معقل-كتائب-حزب-الله-الزيدي-يعلن-نهاية-عهد-الفصائل-المسلحة/a-80263610?maca=ara-rss-ar-all-1125-xml-mrss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "The prime minister speaks at a podium beside the Iraqi flag in an indoor hall.",
+    "description_ar": "رئيس الوزراء يتحدث من منصة بجانب العلم العراقي في قاعة.",
+    "emphasis_en": "Puts the prime minister and state authority in front of the reader.",
+    "emphasis_ar": "تضع رئيس الوزراء وسلطة الدولة أمام القارئ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 8,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/b89ac4a2-faf7-11f1-bd48-dda51d11c6f2/w:1024/p:16x9/AR-20261218-143217-143404-CS-01.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261218-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D8%A7-%D9%85%D9%83%D8%A7%D9%86-%D9%84%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%8A%D9%88%D9%85",
+    "depicts": [
+     "military_hardware",
+     "security_forces"
+    ],
+    "description_en": "An armoured counter-terrorism vehicle with a gunner stands by concrete blast walls.",
+    "description_ar": "مدرعة لقوات مكافحة الإرهاب مع رامٍ قرب جدران خرسانية.",
+    "emphasis_en": "Emphasises the military takeover of the area.",
+    "emphasis_ar": "تبرز السيطرة العسكرية على المنطقة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 9,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912240/1200/630/1-1912240.jpeg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912241-%D8%B3%D8%B9%D8%AF-%D9%85%D8%B9%D9%86-%D9%86%D9%82%D8%AF%D9%85-%D8%AA%D9%86%D8%A7%D8%B2%D9%84%D8%A7%D8%AA-%D9%84%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D9%88%D9%86%D8%B3%D9%8A%D8%B7%D8%B1-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A man in a jacket speaks to camera in front of bookshelves, in a TV screen grab.",
+    "description_ar": "رجل يتحدث إلى الكاميرا أمام رفوف كتب في لقطة تلفزيونية.",
+    "emphasis_en": "Centres an official's spoken account rather than the scene.",
+    "emphasis_ar": "تركز على رواية مسؤول بدلاً من الموقع.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 10,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/18/1912232/1200/630/1-1912232.jpeg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912233-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%88%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D8%B9-%D9%85%D8%B8%D9%84%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "The prime minister sits at an office desk beside the Iraqi flag.",
+    "description_ar": "رئيس الوزراء جالس خلف مكتب بجانب العلم العراقي.",
+    "emphasis_en": "Frames the story through the prime minister's state authority.",
+    "emphasis_ar": "تؤطر القصة عبر سلطة رئيس الوزراء والدولة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 13,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/8db4cc73-ac97-4060-901e-5a3371f74318_v3",
+    "article_url": "https://www.eremnews.com/news/arab-world/z5zyl2x",
+    "depicts": [
+     "security_forces",
+     "officials"
+    ],
+    "description_en": "Senior interior ministry and army officers gather in a group outdoors.",
+    "description_ar": "ضباط كبار من وزارة الداخلية والجيش مجتمعون في الهواء الطلق.",
+    "emphasis_en": "Shows the handover as an orderly security operation by the state.",
+    "emphasis_ar": "تُظهر التسلّم عملية أمنية منظمة تقودها الدولة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}
