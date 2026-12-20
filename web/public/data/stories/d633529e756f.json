@@ -1,0 +1,586 @@
+{
+ "id": "d633529e756f",
+ "headline_ar": "انفجار سيارتين قرب طهران يقتل خبيراً تقنياً وسائقه وسط شبهات اغتيال",
+ "headline_en": "Car blast near Tehran kills tech expert and driver amid assassination suspicions",
+ "summary_ar": "قُتل شخصان، هما مدير أو خبير في شركة تقنية خاصة وسائقه، في انفجار سيارة بمنطقة صفادشت غربي طهران يوم الأحد. ووصفت وسائل إعلام إيرانية الحادث بأنه عملية اغتيال، فيما أمرت السلطات القضائية بفتح تحقيق. ولم يُكشف عن هوية القتيلين ولا عن الجهة المسؤولة.",
+ "summary_en": "Two people, a manager or expert at a private tech company and his driver, were killed in a car blast in Safadasht, west of Tehran, on Sunday. Iranian media described it as an assassination, and judicial authorities ordered an investigation. The victims' identities and those responsible were not disclosed.",
+ "first_seen": "2026-12-20T11:42:00Z",
+ "last_updated": "2026-12-20T18:01:00Z",
+ "article_count": 7,
+ "outlet_count": 7,
+ "coverage": {
+  "qatar": 1,
+  "united-states": 1,
+  "european": 1,
+  "uae": 2,
+  "israel": 1,
+  "saudi-arabia": 1
+ },
+ "missing_camps": [
+  "iran-allies",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "iran-allies"
+  ],
+  "note_en": "Widely covered, but not by outlets aligned with Iran and its allies.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها."
+ },
+ "emotion_avg": 19,
+ "emotion_by_camp": {
+  "qatar": 25,
+  "united-states": 20,
+  "european": 10,
+  "uae": 25,
+  "israel": 15,
+  "saudi-arabia": 10
+ },
+ "tags": [
+  "Iran",
+  "Tehran",
+  "Assassination",
+  "Security"
+ ],
+ "tags_ar": [
+  "إيران",
+  "طهران",
+  "اغتيال",
+  "أمن"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912468/1200/630/1-1912468.jpeg",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/world/1912470-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D8%AE%D8%A8%D9%8A%D8%B1-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A8%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9"
+ },
+ "articles": [
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/liveblog/2026/12/21/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%86%d8%a7%d9%82%d9%84%d8%aa%d9%8a-%d9%86%d9%81%d8%b7-%d9%81%d9%8a-%d9%87%d8%b1%d9%85%d8%b2?traffic_source=rss",
+   "title": "إيران مباشر.. انفجار ناقلتي نفط في هرمز وطهران تحقق بعملية اغتيال مفترضة",
+   "title_en": "Iran live.. Two oil tankers explode in Hormuz and Tehran investigates presumed assassination",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b111713-1796282131.jpg?resize=1920%2C1440",
+   "published_at": "2026-12-20T18:01:00Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "شخصية علمية بارزة",
+     "text_en": "prominent scientific figure",
+     "why_ar": "يرفع مكانة الضحية نقلاً عن إعلام إيراني",
+     "why_en": "Elevates the victim's status, quoting Iranian media"
+    },
+    {
+     "text": "ناقلتي نفط مخالفتين",
+     "text_en": "two violating oil tankers",
+     "why_ar": "يتبنى وصف الحرس الثوري للسفن",
+     "why_en": "Adopts the IRGC's framing of the ships"
+    }
+   ],
+   "framing_ar": "يدرج الحادث ضمن تغطية مباشرة لتصعيد أوسع بين إيران والولايات المتحدة.",
+   "framing_en": "Places the blast within live coverage of a wider Iran-US escalation."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjdHTjBOVjdBZ2JjODBZaG1DdW5mUW8ySUhGMk9hM2R6ZU5jSW1jZ3NRSU5qRGN1c3lHczNrSmZLRmpMQjVBUVc2VGRVQlltdmVrLTJWT2N5YUxGMEE1OVhXY1VWX0k0WmdReHA0dV90SzZtcmUwMTVfZFdSQWRKTExpQTNSZTlIdXpnQk91dW0xTC1XYzdNZmZYYXdNNTk3b3p0bURiWV90WDRE?oc=5",
+   "title": "إعلام إيراني يتحدث عن \"اغتيال\" خبير بارز في انفجار سيارة قرب طهران.. ماذا نعرف؟",
+   "title_en": "Iranian media speak of 'assassination' of prominent expert in car blast near Tehran.. What do we know?",
+   "image": "",
+   "published_at": "2026-12-20T15:35:33Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينسب وصف الاغتيال إلى الإعلام الإيراني بحذر.",
+   "framing_en": "Cautiously attributes the assassination label to Iranian media."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cxr55n3e289do?at_medium=RSS&at_campaign=rss",
+   "title": "مقتل شخصين في انفجار بطهران، ووسائل إعلام إيرانية تصف الحادث بـ \"عملية اغتيال\"",
+   "title_en": "Two killed in Tehran blast, and Iranian media describe incident as 'assassination'",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/14e7/live/6f69ee30-fc81-11f1-a601-dfcf3c550564.jpg",
+   "published_at": "2026-12-20T15:08:01Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير متحفظ يشير لغياب تأكيد رسمي ويذكر اتهامات إيران السابقة لإسرائيل.",
+   "framing_en": "Cautious report noting no official confirmation and recalling Iran's past accusations against Israel."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oZW85ZXAyaFpwV1Q0UTJRUW9mTDNERGw0MEYzNnUtQWRXVHloYmZYVXhWYWdwV0FQSkdyRlJIMjdMZDFtVl9hNDcyMUVvdDJpZjhVeFZWb0JJeVox?oc=5",
+   "title": "انفجار غامض في طهران يثير اهتمامًا بالغًا في إسرائيل.. من الهدف؟",
+   "title_en": "Mysterious explosion in Tehran draws intense interest in Israel.. Who was the target?",
+   "image": "",
+   "published_at": "2026-12-20T14:48:51Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "انفجار غامض",
+     "text_en": "mysterious explosion",
+     "why_ar": "يضفي طابع الغموض والإثارة",
+     "why_en": "Adds intrigue and suspense"
+    },
+    {
+     "text": "يثير اهتمامًا بالغًا في إسرائيل",
+     "text_en": "draws intense interest in Israel",
+     "why_ar": "يلمح إلى صلة إسرائيلية دون تصريح",
+     "why_en": "Hints at an Israeli link without stating it"
+    }
+   ],
+   "framing_ar": "يقدم الحادث كلغز مرتبط باهتمام إسرائيلي.",
+   "framing_en": "Presents the blast as a mystery tied to Israeli interest."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzVNTVA0b05HaW9hODktZkVRR3RxUkxpNEljeDY0WUtFX01qd05paU9CajFzU3dOYmptOGxOSXpTSmZHN2ZWSndsZzlUMXdDdE9KeU5UZ2tFZXdWLTdVdnFwUkNpSy0wbE9BRDlXYnNIMjQ0VnpOaWdMTHpMTVpHMnZVbFUyRlpXU2c?oc=5",
+   "title": "تقرير إيراني: مقتل عالمين في انفجار سيارة قرب طهران",
+   "title_en": "Iranian report: Two scientists killed in car blast near Tehran",
+   "image": "",
+   "published_at": "2026-12-20T13:41:44Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "عالمين",
+     "text_en": "two scientists",
+     "why_ar": "يصف القتيلين بالعلماء خلافاً لروايات أخرى",
+     "why_en": "Labels both dead as scientists, unlike other accounts"
+    }
+   ],
+   "framing_ar": "ينسب الخبر لتقرير إيراني ويصف القتيلين بالعالمين.",
+   "framing_en": "Attributes to an Iranian report and casts both dead as scientists."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1912470-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D8%AE%D8%A8%D9%8A%D8%B1-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A8%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9",
+   "title": "إيران.. تقديرات ترجح اغتيال مسؤول بشركة تقنية بتفجير سيارتين",
+   "title_en": "Iran.. Estimates suggest assassination of tech company official by blowing up two cars",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912468/1200/630/1-1912468.jpeg",
+   "published_at": "2026-12-20T13:21:41Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "عملية اغتيال غير مألوفة وقعت في وضح النهار",
+     "text_en": "an unusual assassination carried out in broad daylight",
+     "why_ar": "اقتباس من القناة 12 الإسرائيلية يضفي إثارة",
+     "why_en": "Quote from Israel's Channel 12 that adds drama"
+    }
+   ],
+   "framing_ar": "تقرير تفصيلي يجمع روايات إيرانية وإسرائيلية مع إبقاء الاغتيال احتمالاً.",
+   "framing_en": "Detailed report combining Iranian and Israeli accounts, keeping assassination as a possibility."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNQWZmZ0pjOGdqVzVmZ0JEWUwtdjZpQkNvYk1wS0xrVzJ0SXFjQVhlcGw3eEFTVmZvLUdHS0hRWjd5SzV0SURTQ29IeWZTblg5a0VpYUJtZXFSWmMtYmluYnhRdHlkdkZkbUxnOGtiU2l2VTRLSXFjWVp4ZHIteUFSWUd1TVhwRDc0dXRKc2lVa0c0OGJXOVhoWkdNWlIwbTdHeVFPbUc4SFBCMU8xel9ES2ppUnhsUHZLOXA2VkNmZGFGcGlXODVlZjl2WjFPV3pTUkRQZEl5MXVvMk41OUdQOXFJbjRaMmZ0eW9lMjQ2ZVJuSWRFQjRRZTVaYmlqajNKUUpWS3JmUHRlRl8zalFfbGdib1V6TzJDcGlDRlNhRl9WZXU0SnpyTGd1ZWh4QzhYaktJdXhxeHhJdmw0QnB6ZTBiTWdaQWt3WTdyQlAzd3N3QWtWT2MyZXZCOFlqWGE3QXVFZXd3ZWtjdG5TSTNIVkp5Y0FqSzFUQUMwNm1UQzN6TnUxUVg1RUZCS1Q0d3FkQkpxMnVWNk9LTE9DMVk0NkV4dEZSa0E5UWc3M0RhWFI2VFFzdnFIQzdJRFBKalloc0RVX3I1S2xVRlUwMkHSAdMDQVVfeXFMTkFkUXNjdXNJWTlLUUtSOEtNRnktQy1vRzJ0emFVQVEwaUZIRmI3cFBSTkxSYXMxOGM0VjFVMldkQzFfblJtYk1EaHhPQUlMRzBoLWtxbzNnWHZqcDhWUjhoRDBwb29ORUhpT2g5ZW9mcDRxZTBOSFdFWEJWUWREbWVQczFuVW1RRk1WT0JyOHZxaUh4V3VfdFplRE9CQkMyUFhDQjFpdWxBN0RfT1A5aTZYeFNPVFpQaEItc2VEdFZNVXR5X244ZHlvdWY1eVIyU3hxZHVnMjRaS2N3aU0yc3RFOFBwT3dacVNELVZXaWowc2tGMW5ETFc0cndIVWVKcWV6a3RzN2JXSWpjWFBOZV9YMExqNWhLX2s3eUxJM2c3UmVjNkkzdTVrLXlLNUZTb0dXTGh3ZGkyb3RxTHJNRExiS0txaFl2VXBqMlh3ZkgtbUtRUHRFa1VBcFhlUUtUWHBfb1VNb3F4bU4wODl3bUM5aW1UYXBVekVfb3RtRWZEWEc2TElaWnozU2d3Mk1jSnhCSl9VRERLcHM3Nmx4NS16X3lDczZaS0Vac2JXYUM2dDk0ZVBhM2tXVUV6MkRtM3RtbVBSbEVaMmZMYUF2TklLbDA?oc=5",
+   "title": "مقتل خبير اتصالات وسائقه في انفجار سيارتين في طهران",
+   "title_en": "Communications expert and his driver killed in two-car blast in Tehran",
+   "image": "",
+   "published_at": "2026-12-20T11:42:00Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان إخباري مباشر دون ذكر الاغتيال.",
+   "framing_en": "Straight news headline with no mention of assassination."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "وقع انفجار سيارة قرب طهران يوم الأحد.",
+   "text_en": "A car blast occurred near Tehran on Sunday.",
+   "highlights_ar": [
+    "انفجار سيارة",
+    "طهران"
+   ],
+   "highlights_en": [
+    "car blast",
+    "Tehran"
+   ]
+  },
+  {
+   "text_ar": "أسفر الانفجار عن مقتل شخصين، أحدهما مرتبط بـشركة تقنية.",
+   "text_en": "The blast killed two people, one linked to a tech company.",
+   "highlights_ar": [
+    "شخصين",
+    "شركة تقنية"
+   ],
+   "highlights_en": [
+    "two people",
+    "tech company"
+   ]
+  },
+  {
+   "text_ar": "وصفت وسائل إعلام إيرانية الحادث بأنه عملية اغتيال.",
+   "text_en": "Iranian media described the incident as an assassination.",
+   "highlights_ar": [
+    "وسائل إعلام إيرانية",
+    "عملية اغتيال"
+   ],
+   "highlights_en": [
+    "Iranian media",
+    "assassination"
+   ]
+  },
+  {
+   "text_ar": "أمرت السلطات القضائية الإيرانية بـفتح تحقيق في الحادث.",
+   "text_en": "Iranian judicial authorities ordered an investigation into the incident.",
+   "highlights_ar": [
+    "السلطات القضائية",
+    "فتح تحقيق"
+   ],
+   "highlights_en": [
+    "judicial authorities",
+    "investigation"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الحادث عملية اغتيال مؤكدة بسيارة مفخخة",
+   "claim_en": "The incident was a confirmed assassination by car bomb",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "european",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "القتيلان عالمان",
+   "claim_en": "The two dead were scientists",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [
+    "european",
+    "qatar",
+    "saudi-arabia",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-arabiya",
+    "al-jazeera-arabic",
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "الضحية خبير اتصالات",
+   "claim_en": "The victim was a communications expert",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "european",
+    "qatar",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-arabiya"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic",
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "انفجرت شاحنة صغيرة وامتدت النيران إلى سيارة متوقفة",
+   "claim_en": "A small pickup exploded and fire spread to a parked car",
+   "asserted_by": [
+    "european",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "al-arabiya",
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف الضحية",
+   "concept_en": "Description of the victim",
+   "terms": [
+    {
+     "term": "شخصية علمية بارزة",
+     "term_en": "prominent scientific figure",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "خبير بارز",
+     "term_en": "prominent expert",
+     "camps": [
+      "european",
+      "united-states"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "عالمين",
+     "term_en": "two scientists",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "مسؤول بشركة تقنية",
+     "term_en": "official at a tech company",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "خبير اتصالات",
+     "term_en": "communications expert",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "طبيعة الحادث",
+   "concept_en": "Nature of the incident",
+   "terms": [
+    {
+     "term": "عملية اغتيال مفترضة",
+     "term_en": "presumed assassination",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "\"اغتيال\"",
+     "term_en": "\"assassination\" (in quotes)",
+     "camps": [
+      "european",
+      "united-states"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "انفجار غامض",
+     "term_en": "mysterious explosion",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "تقديرات ترجح اغتيال",
+     "term_en": "estimates suggest assassination",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "qatar",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "شخصية علمية بارزة وسائقه",
+   "victim_en": "a prominent scientific figure and his driver",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "خبير بارز",
+   "victim_en": "a prominent expert",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "خبير في شركة خاصة وسائقه",
+   "victim_en": "a private-company expert and his driver",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "مسؤول بشركة تقنية وسائقه",
+   "victim_en": "a tech-company official and his driver",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "عالمان",
+   "victim_en": "two scientists",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "خبير اتصالات وسائقه",
+   "victim_en": "a communications expert and his driver",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 3,
+  "outlet_id": "al-ain-news",
+  "camp": "uae",
+  "headline": "انفجار غامض في طهران يثير اهتمامًا بالغًا في إسرائيل.. من الهدف؟",
+  "headline_en": "Mysterious explosion in Tehran draws intense interest in Israel.. Who was the target?",
+  "why_en": "The headline links the blast to Israel by calling it 'mysterious' and saying it drew 'great interest in Israel', then asks 'who was the target?', which ties the event to Israel rather than describing the victims.",
+  "why_ar": "يربط العنوان الانفجار بإسرائيل، إذ يصفه بـ\"الغامض\" ويقول إنه \"يثير اهتمامًا بالغًا في إسرائيل\" ثم يسأل \"من الهدف؟\"، فيربط الحدث بإسرائيل بدلًا من وصف الضحايا."
+ },
+ "visuals": {
+  "summary_en": "Sky News Arabia showed a burning wreck being hosed by firefighters, putting the blast scene itself in front of the reader. Al Jazeera led with a smoking tanker in the Strait of Hormuz, tied to the other story in its live headline. BBC Arabic used a generic satellite map of Iran.",
+  "summary_ar": "عرضت سكاي نيوز عربية حطاماً مشتعلاً يرشّه رجال الإطفاء، فوضعت موقع الانفجار نفسه أمام القارئ. وتصدّرت صورة الجزيرة ناقلة تتصاعد منها الدخان في مضيق هرمز، مرتبطة بالخبر الآخر في عنوانها المباشر. أما بي بي سي عربي فاستخدمت خريطة فضائية عامة لإيران.",
+  "by_camp": [
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera showed a tanker burning in the Strait of Hormuz, foregrounding the maritime incident rather than the Tehran car blast.",
+    "line_ar": "عرضت الجزيرة ناقلة تحترق في مضيق هرمز، فأبرزت الحادث البحري بدلاً من انفجار السيارة قرب طهران."
+   },
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic used a generic satellite map of Iran, showing no scene from the event.",
+    "line_ar": "استخدمت بي بي سي عربي خريطة فضائية عامة لإيران دون أي مشهد من الحدث."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed firefighters dousing a burning, wrecked vehicle at the blast site.",
+    "line_ar": "عرضت سكاي نيوز عربية رجال إطفاء يخمدون مركبة محطمة مشتعلة في موقع الانفجار."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b111713-1796282131.jpg?resize=1920%2C1440",
+    "article_url": "https://www.aljazeera.net/news/liveblog/2026/12/21/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%86%d8%a7%d9%82%d9%84%d8%aa%d9%8a-%d9%86%d9%81%d8%b7-%d9%81%d9%8a-%d9%87%d8%b1%d9%85%d8%b2?traffic_source=rss",
+    "depicts": [
+     "destruction",
+     "other"
+    ],
+    "description_en": "A tanker emits thick black smoke on the horizon at sea while wooden boats sit in the foreground.",
+    "description_ar": "ناقلة يتصاعد منها دخان أسود كثيف في الأفق البحري، وقوارب خشبية في المقدمة.",
+    "emphasis_en": "Puts the Hormuz shipping incident at the centre rather than the Tehran car blast.",
+    "emphasis_ar": "يضع حادث الملاحة في هرمز في الواجهة بدلاً من انفجار السيارة قرب طهران.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "no"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/14e7/live/6f69ee30-fc81-11f1-a601-dfcf3c550564.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cxr55n3e289do?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "map_graphic"
+    ],
+    "description_en": "A satellite-style map of Iran highlighted against neighbouring land and seas, with the BBC News Arabic logo.",
+    "description_ar": "خريطة فضائية لإيران مظللة وسط اليابسة والبحار المجاورة، مع شعار بي بي سي عربي.",
+    "emphasis_en": "Places the story geographically without showing the incident or anyone involved.",
+    "emphasis_ar": "يحدد موقع الخبر جغرافياً دون إظهار الحادث أو أي من أطرافه.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "no"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912468/1200/630/1-1912468.jpeg",
+    "article_url": "https://www.skynewsarabia.com/world/1912470-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D8%AE%D8%A8%D9%8A%D8%B1-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A8%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9",
+    "depicts": [
+     "destruction",
+     "security_forces"
+    ],
+    "description_en": "A firefighter sprays water on a smoking, burnt-out vehicle beside a block wall as people watch.",
+    "description_ar": "رجل إطفاء يرش الماء على مركبة محترقة يتصاعد منها الدخان بجوار جدار، وأشخاص يراقبون.",
+    "emphasis_en": "Shows the immediate aftermath and violence of the blast at the scene.",
+    "emphasis_ar": "يُظهر الآثار المباشرة للانفجار وعنفه في الموقع.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}
