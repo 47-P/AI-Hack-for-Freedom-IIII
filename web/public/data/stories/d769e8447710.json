@@ -1,74 +1,169 @@
 {
  "id": "d769e8447710",
- "headline_ar": "روبيو يمهد لترحيل آلاف اللاجئين الصوماليين غير الحاصلين على الإقامة الدائمة في الولايات المتحدة",
- "headline_en": "Rubio paves the way for deporting thousands of Somali refugees without permanent residency in the US",
- "summary_ar": "أصدر وزير الخارجية الأمريكي ماركو روبيو قراراً يتيح لوزارة الأمن الداخلي بدء ترحيل لاجئين صوماليين لم يحصلوا على البطاقة الخضراء، مستنداً إلى عواقب سلبية على السياسة الخارجية وتهديد إرهابي من الصومال. وتقدّر التغطية عدد المشمولين بنحو 4400 شخص، فيما انتقدت منظمة معنية باللاجئين القرار.",
- "summary_en": "US Secretary of State Marco Rubio issued a decision allowing the Department of Homeland Security to begin deporting Somali refugees who have not obtained green cards, citing serious foreign-policy consequences and a terrorist threat from Somalia. Coverage puts the number affected at about 4,400, while a refugee organisation criticised the move.",
+ "headline_ar": "الإدارة الأميركية تمهد لترحيل آلاف اللاجئين الصوماليين",
+ "headline_en": "US administration moves to deport thousands of Somali refugees",
+ "summary_ar": "أصدر وزير الخارجية الأميركي ماركو روبيو قراراً يمهد لترحيل نحو 4400 لاجئ صومالي لم يحصلوا على الإقامة الدائمة، مستنداً إلى اعتبارات السياسة الخارجية والأمن القومي. وأفادت تقارير بأن إدارة الهجرة والجمارك بدأت الاستعداد لاعتقالهم، فيما انتقدت النائبة إلهان عمر ومنظمات اللاجئين الخطوة.",
+ "summary_en": "US Secretary of State Marco Rubio issued a decision paving the way to deport about 4,400 Somali refugees who lack permanent residency, citing foreign policy and national security. Reports say ICE began preparing arrests, while Rep. Ilhan Omar and refugee groups criticised the move.",
  "first_seen": "2026-12-19T02:05:02Z",
- "last_updated": "2026-12-19T14:47:16Z",
- "article_count": 6,
- "outlet_count": 5,
+ "last_updated": "2026-12-20T02:44:39Z",
+ "article_count": 8,
+ "outlet_count": 7,
  "coverage": {
+  "iran-allies": 1,
+  "uae": 1,
+  "qatar": 2,
   "israel": 2,
   "european": 1,
-  "qatar": 1,
-  "uae": 1,
   "united-states": 1
  },
  "missing_camps": [
   "saudi-arabia",
-  "iran-allies",
   "independent"
  ],
  "blindspot": {
   "kind": "ignored",
   "camps": [
-   "saudi-arabia",
-   "iran-allies"
+   "saudi-arabia"
   ],
-  "note_en": "Widely covered, but not by Saudi-backed outlets and outlets aligned with Iran and its allies.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
+  "note_en": "Widely covered, but not by Saudi-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية."
  },
- "emotion_avg": 27,
+ "emotion_avg": 30,
  "emotion_by_camp": {
-  "israel": 15,
+  "iran-allies": 55,
+  "uae": 45,
+  "qatar": 22,
+  "israel": 10,
   "european": 25,
-  "qatar": 15,
-  "uae": 35,
-  "united-states": 55
+  "united-states": 50
  },
  "tags": [
-  "United States",
   "Somalia",
+  "US Immigration",
   "Refugees",
-  "Immigration"
+  "Trump Administration"
  ],
  "tags_ar": [
-  "الولايات المتحدة",
   "الصومال",
+  "الهجرة الأميركية",
   "اللاجئون",
-  "الهجرة"
+  "إدارة ترامب"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912297/1200/630/1-1912297.JPG",
-  "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/world/1912298-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-%D8%AC%D9%86%D8%B3%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%A3%D9%85%D9%86%D9%8A%D8%A9"
+  "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b274256c0540-1797734998.jpg?resize=1920%2C1440",
+  "outlet_id": "al-jazeera-arabic",
+  "article_url": "https://www.aljazeera.net/news/2026/12/20/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%87%d8%ac%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%aa%d8%b1%d8%ad%d9%8a%d9%84?traffic_source=rss"
  },
  "articles": [
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNaWU1RnZFMWdGNVZvc3J4LTVQdDlxSGpxYXlpWWE5R2RnRE9NNzFTMVhIMjQ0YVZKM0dUamNUU3RrbXBPME9jcXA5YjZib2tad2txeldCb0pmb29DcUtLXzBCR09lZm81TGxSY0VESVMxZjB3cjdrNUwxS25GbFhQalJBWEJoeUlNRk5kOXFTZzl2M0ZJWmRqVHNIaHlwNjhYUE9HVzU3RUQ5TjQ2eWZPeC02cFM0ZEdyRDlXRzl6VXI1eG1YTFdnSHdVOEVLcUJLaUtpWFRvRDdWTE5WUzRpcjViXzNRV3hlcHp4dVF6RVV0X3htQ2pTQUFhOV9qOWVaQ3hjNmJFRFozSUMwVTNUT3pSZ09tODdPbnBmTXBoMTNCc0EwbDlxNjRHaXNyWTgzU0QyMjR6U1AwTHNzQm1VV3huT3Rfck1IQVFaZDVoVm9TSlNmOTByMVkzVHFXeGtOM05uZUFMaF9qRkp4UGdsckRPdkg1QndGMWF3dWRQRWhHTFdsYWxtN250eEtKeHFSMzNpbHp0QmwwZjNuNWJqMXc4bkFfdw?oc=5",
+   "title": "إلهان عمر تتهم ترامب بشن حملة عنصرية ضد الصوماليين",
+   "title_en": "Ilhan Omar accuses Trump of waging a racist campaign against Somalis",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7723043/%D8%A5%D9%84%D9%87%D8%A7%D9%86-%D8%B9%D9%85%D8%B1-%D8%AA%D8%AA%D9%87%D9%85-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A8%D8%B4%D9%86-%D8%AD%D9%85%D9%84%D8%A9-%D8%B9%D9%86%D8%B5%D8%B1%D9%8A%D8%A9-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D9%8A%D9%86",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/20/179773425439066300.jpg",
+   "published_at": "2026-12-20T02:44:39Z",
+   "via": "google_news",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "حملة عنصرية",
+     "text_en": "racist campaign",
+     "why_ar": "يتبنى في العنوان وصفاً اتهامياً",
+     "why_en": "Headline adopts an accusatory label"
+    },
+    {
+     "text": "استغلال فاحش للسلطة",
+     "text_en": "obscene abuse of power",
+     "why_ar": "اقتباس حاد يتصدر التغطية",
+     "why_en": "Harsh quote dominates the coverage"
+    },
+    {
+     "text": "تجريد العائلات من كرامتها",
+     "text_en": "stripping families of their dignity",
+     "why_ar": "لغة عاطفية تركز على الضحايا",
+     "why_en": "Emotive victim-centred language"
+    }
+   ],
+   "framing_ar": "يقدم القرار من خلال اتهامات إلهان عمر لترامب بالعنصرية.",
+   "framing_en": "Frames the decision through Ilhan Omar's accusations of racism against Trump."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1912409-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D8%B7%D8%B1%D8%AF-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D9%8A%D9%86",
+   "title": "إدارة ترامب تبدأ الاستعدادات لطرد آلاف الصوماليين",
+   "title_en": "Trump administration begins preparations to expel thousands of Somalis",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912410/1200/630/1-1912410.jpg",
+   "published_at": "2026-12-20T01:30:16Z",
+   "via": "rss",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "لطرد آلاف الصوماليين",
+     "text_en": "to expel thousands of Somalis",
+     "why_ar": "\"طرد\" أشد من \"ترحيل\"",
+     "why_en": "\"Expel\" is harsher than \"deport\""
+    },
+    {
+     "text": "بلدهم كريه الرائحة",
+     "text_en": "their country stinks",
+     "why_ar": "إبراز تصريح مهين لترامب",
+     "why_en": "Highlights a demeaning Trump remark"
+    },
+    {
+     "text": "وزعمت وزارة الخارجية",
+     "text_en": "the State Department claimed",
+     "why_ar": "يشكك في تبرير الحكومة",
+     "why_en": "Casts doubt on the government's rationale"
+    }
+   ],
+   "framing_ar": "يصور الخطوة حملة غير مسبوقة مرتبطة بخطاب ترامب المهين وقضية محمود خليل.",
+   "framing_en": "Portrays the move as an unprecedented campaign tied to Trump's insults and the Mahmoud Khalil case."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2026/12/20/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%87%d8%ac%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%aa%d8%b1%d8%ad%d9%8a%d9%84?traffic_source=rss",
+   "title": "آلاف الصوماليين في الولايات المتحدة يواجهون الاعتقال والترحيل",
+   "title_en": "Thousands of Somalis in the United States face arrest and deportation",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b274256c0540-1797734998.jpg?resize=1920%2C1440",
+   "published_at": "2026-12-20T01:04:59Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "دخلوا الولايات المتحدة بصورة قانونية",
+     "text_en": "entered the United States legally",
+     "why_ar": "يبرز شرعية وجود اللاجئين",
+     "why_en": "Stresses the refugees' lawful status"
+    },
+    {
+     "text": "الناشط الفلسطيني محمود خليل",
+     "text_en": "Palestinian activist Mahmoud Khalil",
+     "why_ar": "يربط القضية بالقضية الفلسطينية",
+     "why_en": "Links the case to the Palestinian cause"
+    }
+   ],
+   "framing_ar": "يركز على اللاجئين بوصفهم مستهدفين ضمن ملاحقة أوسع للجالية الصومالية.",
+   "framing_en": "Focuses on refugees as targets of a broader pursuit of the Somali community."
+  },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWlNSb2ktV0pwNi1sOHM5RzBPZy1TZThFWVNQN3JuOTN5d21NVHRpTVFiazNoby1SUDBGdjFrYkw5Y3RKTnpxRlJrV2d4eFI3cmJWeVptSFpEYjdLM1h6UnAyWjBMN1VBaEZXbThMb245RlpobGlPY2FlWlg5MTlicW8tY1pMZUNMYU1GcE92Z1ZVMzU2MHZrdGlwd09qY0lzRGN4VWwzS3M0VzJEVTFuSzZDclZvQUE?oc=5",
    "title": "لاجئين صوماليين والأخبار والعناوين الرئيسية الأخيرة",
-   "title_en": "Somali refugees and the latest news and headlines",
+   "title_en": "Somali refugees: latest news and headlines",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/tags/%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D9%8A%D9%86",
    "published_at": "2026-12-19T14:47:16Z",
    "via": "google_news",
-   "emotion": 0,
+   "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "صفحة تجميع أخبار عن اللاجئين الصوماليين دون تأطير.",
-   "framing_en": "A news index page on Somali refugees with no framing.",
+   "framing_ar": "عنوان تجميعي بلا تأطير.",
+   "framing_en": "An aggregator headline with no framing.",
    "photo": "",
    "photo_tries": 1
   },
@@ -76,42 +171,31 @@
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdHRROHVxa2JTQk9xZU5uOThUQXNPYUVtZlZmNHU1RHFOQzlTY2NXVFpGS0NmWWM1WURneFNXYmdVSU1lbUo4OFMzWW51aWJWdHBiWElsTG1oLUdER3RwN0xpMTBER2ZTYjAyMEpvTVdHaUJWLXhtd0Nrc3dwV081OWdEd3YzeE5KWTRUWEQ3NmQ2b2dybVdXX21mVDNNTDZwazczRVFxV0cwSWd2MjJSNTNfT213WUZTMXVvY3hzamdoLXc0eVE5WjZwZ1I?oc=5",
    "title": "روبيو يمهد الطريق لترحيل لاجئين صوماليين لم يتقدموا بطلب للحصول على الإقامة في الولايات المتحدة",
-   "title_en": "Rubio paves the way for deporting Somali refugees who did not apply for residency in the United States",
+   "title_en": "Rubio paves the way to deport Somali refugees who did not apply for residency in the United States",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7/artc-bada75fe",
-   "photo": "https://cdn.i24news.tv/uploads/40/e7/89/bc/3c/d3/f3/9f/01/9b/d2/78/63/fe/15/f8/40e789bc3cd3f39f019bd27863fe15f8.jpg",
    "published_at": "2026-12-19T14:15:34Z",
    "via": "google_news",
-   "emotion": 30,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "النفايات",
-     "text_en": "garbage",
-     "why_ar": "اقتباس لوصف ترامب المهين للصوماليين.",
-     "why_en": "Quotes Trump's degrading label for Somalis."
-    },
-    {
-     "text": "انتزاعهم من منازلهم",
-     "text_en": "tear them from their homes",
-     "why_ar": "اقتباس يصوّر الترحيل كاقتلاع قسري.",
-     "why_en": "Quote depicting deportation as forcible uprooting."
-    },
-    {
-     "text": "مزقته الحروب",
-     "text_en": "torn apart by wars",
-     "why_ar": "وصف عاطفي لحال الصومال.",
-     "why_en": "Emotive description of Somalia."
+     "text": "لم يتقدموا بطلب للحصول على الإقامة",
+     "text_en": "did not apply for residency",
+     "why_ar": "يحمّل اللاجئين مسؤولية وضعهم",
+     "why_en": "Places responsibility on the refugees"
     }
    ],
-   "framing_ar": "يعرض مبررات الإدارة ثم يمنح مساحة واسعة لانتقاد منظمة اللاجئين وخطاب ترامب المعادي.",
-   "framing_en": "Presents the administration's rationale, then gives ample space to the refugee group's criticism and Trump's hostile rhetoric."
+   "framing_ar": "يقدم القرار إجراءً قانونياً يخص لاجئين لم يستكملوا طلب الإقامة.",
+   "framing_en": "Presents the decision as a legal step concerning refugees who did not seek residency.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "bbc-news-arabic",
    "url": "https://www.bbc.com/arabic/articles/c920x0kenndeo?at_medium=RSS&at_campaign=rss",
    "title": "الخارجية الأمريكية تمهد لترحيل آلاف اللاجئين الصوماليين من الولايات المتحدة",
-   "title_en": "US State Department paves the way for deporting thousands of Somali refugees from the United States",
+   "title_en": "US State Department paves the way to deport thousands of Somali refugees from the United States",
    "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2170/live/269b5810-fba0-11f1-884f-fddda5f6509e.jpg",
    "published_at": "2026-12-19T13:12:07Z",
    "via": "rss",
@@ -119,32 +203,26 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "زعم",
-     "text_en": "claimed",
-     "why_ar": "ينأى بنفسه عن ادعاءات الإدارة بشأن الاحتيال.",
-     "why_en": "Distances itself from the administration's fraud allegations."
-    },
-    {
-     "text": "تشديد حملتها ضد المهاجرين الصوماليين",
-     "text_en": "tighten its campaign against Somali migrants",
-     "why_ar": "يضع القرار ضمن حملة ممنهجة.",
-     "why_en": "Places the decision within a systematic crackdown."
+     "text": "تهديداً إرهابياً مستمراً",
+     "text_en": "an ongoing terrorist threat",
+     "why_ar": "اقتباس رسمي يربط الصوماليين بالإرهاب",
+     "why_en": "Official quote linking Somalis to terrorism"
     },
     {
      "text": "قاسية",
      "text_en": "cruel",
-     "why_ar": "اقتباس لوصف المنظمة للقرار.",
-     "why_en": "Quotes the NGO's verdict on the move."
+     "why_ar": "وصف منظمة اللاجئين للخطوة",
+     "why_en": "Refugee group's characterisation of the move"
     }
    ],
-   "framing_ar": "يقدم القرار كأحدث خطوة في حملة إدارة ترامب ضد الصوماليين مع عرض الانتقادات.",
-   "framing_en": "Frames the decision as the latest step in the Trump administration's campaign against Somalis, with criticism included."
+   "framing_ar": "يعرض تبريرات الحكومة وردود منظمات اللاجئين ضمن حملة أوسع ضد المهاجرين الصوماليين.",
+   "framing_en": "Sets government justifications against refugee groups' rebuttals within a wider crackdown."
   },
   {
    "outlet_id": "al-araby-tv-al-araby-al-jadeed",
    "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxObHp1aGp4QUhiZFUzdWU2UU9wbmFFaGR2TWdSa29JNWZFVmI5cVJuWWxzRWdRM0w0OUQ3QTZpQ1dEN3liNW14LWhIYUZucVl4T3hoZHlUVHNnbFp6UmFqdlJyWFFVaGlsWjg5TXhJdVdteTdKTUoybmVVYjBzbnlkX1BtQmZybExOWV9McXBBZ3VVYzZ3OUdCenpkRXFNNjBTVldFLW1mdlZXc1hjemVKMEZDX0tvbWdHYm5kUE5kVzJPWkZrUGZMNkF4ajU2NGNpbzRNTmFKQ1YycVpyMWdxOHZTMWdIZGUtTVhVOXQyVFdsUjJVWWhiZGNXbTZ2WFZqQ3pZOXNIcVQ0cVREU0IxM1Z4cFgtTHB1RW5yTnJsTHNjN0pxMjRtcThTWlRHaGw1WU1rdXdia25mUVMzQzdlQ0ppT1JFSGRlVmM3c1ZSbElPdmxuVUhZQ0tONVRyOXZjTXZjMDg0dERLd1BxRUx5VW5fSVg5RTh0a0hiLUd1Rmh4Y20xSDNVU0RFYmxsVGRNczJEZ2k5MnZtUW14alhrYlRueG92OU00U1dLdE8zZ1ZsUlY4MnF3UEhyLWVLcXdOQzY1djJoM2tiaDTSAdADQVVfeXFMT0NTa0ZXV25tdkZscVBuVDMya0dUdzMzVDR0RXJKSTg0QzFmVUc4d1d6YlZ5alZ3WVV1LTVnRTJadjFJSFV2Y0NONGVoN2dQZXNkSmN6NUppd1pjWWdUQk5hRUhSTF9pdnJrRnNuRlFjajh2LXJLSE9vc2JsY0dkTzlJYjZXSjl1S1JPZ29vZHJSbmtnZUFQMUpodW0yZWp2S3BGZTZBVkFGOEJmTDMzOHNhZDJBSnR6SE9pdWZnTHQ0MzJINHFLODFMX1lhX1lpa1dDRW5zZ3RxRko2azBxWnJqMkphUzJOWGUxRDRtTzdJNm1ndHVNVUtvQWFqTXdranVMc3Y1YThOcTMxQTE0cHh1dGJIU2d0ajRyUVFiSHZxZ1hGMzh3eVBEZGJ5N1FQZUxHSXBwclA1aTVLVFZEZUhsX1N4Tk9Xd3RSb2V5MGVvOVdTSXNnbkVTeC00eG9lTDFDM3U2MXppMGdpM0lCWUpIa1FqRFJiX19zN3dHd0ozWFZJRjZPb2VOMmdKY0xEeDVlaHRDc01iNXo4VWNZS3oyNDhIakRwamxueGZqWlhoV0lLMktIeWw4TDFkYTh2c0FYUmRaellJbm1kMU5UV1k?oc=5",
    "title": "روبيو يمهد الطريق لترحيل اللاجئين الصوماليين من أميركا",
-   "title_en": "Rubio paves the way for deporting Somali refugees from America",
+   "title_en": "Rubio paves the way to deport Somali refugees from America",
    "image": "",
    "publisher_url": "https://www.alaraby.co.uk/society/%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%8A%D9%85%D9%87%D8%AF-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D9%84%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D9%8A%D9%86-%D9%85%D9%86-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
    "published_at": "2026-12-19T09:43:21Z",
@@ -152,43 +230,10 @@
    "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان إخباري مباشر يحمّل روبيو المسؤولية.",
-   "framing_en": "A straight headline attributing the move to Rubio.",
+   "framing_ar": "عنوان إخباري يركز على دور روبيو.",
+   "framing_en": "A news headline focused on Rubio's role.",
    "photo": "",
    "photo_tries": 1
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/world/1912298-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-%D8%AC%D9%86%D8%B3%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%A3%D9%85%D9%86%D9%8A%D8%A9",
-   "title": "روبيو يهدد بترحيل آلاف اللاجئين من جنسية عربية لأسباب أمنية",
-   "title_en": "Rubio threatens to deport thousands of refugees of Arab nationality for security reasons",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912297/1200/630/1-1912297.JPG",
-   "published_at": "2026-12-19T02:19:55Z",
-   "via": "rss",
-   "emotion": 35,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "يهدد بترحيل",
-     "text_en": "threatens to deport",
-     "why_ar": "يصوّر القرار كتهديد لا كإجراء إداري.",
-     "why_en": "Casts the decision as a threat rather than an administrative step."
-    },
-    {
-     "text": "من جنسية عربية",
-     "text_en": "of Arab nationality",
-     "why_ar": "يبرز الهوية العربية للمستهدفين.",
-     "why_en": "Highlights the Arab identity of those targeted."
-    },
-    {
-     "text": "خطر ممنهج لا يمكن التخفيف من حدته",
-     "text_en": "a systemic risk that cannot be mitigated",
-     "why_ar": "اقتباس أمني حاد من البيان دون رد مقابل.",
-     "why_en": "Stark security quote from the statement with no counter-voice."
-    }
-   ],
-   "framing_ar": "يركز على المبررات الأمنية الأمريكية بتفصيل دون أصوات معارضة، مع إبراز عروبة اللاجئين.",
-   "framing_en": "Details the US security rationale without opposing voices, while stressing the refugees' Arab identity."
   },
   {
    "outlet_id": "cnn-arabic",
@@ -199,124 +244,98 @@
    "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/19/trump-administration-clears-way-to-begin-deporting-thousands-of-somali-refugees",
    "published_at": "2026-12-19T02:05:02Z",
    "via": "google_news",
-   "emotion": 55,
+   "emotion": 50,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "الحثالة",
-     "text_en": "scum",
-     "why_ar": "يتصدر العنوان بإهانة ترامب لربط القرار بها.",
-     "why_en": "Leads with Trump's insult to tie the decision to it."
+     "text": "بعدما وصفهم بـ\"الحثالة\"",
+     "text_en": "after calling them \"scum\"",
+     "why_ar": "يربط القرار بإهانة ترامب للصوماليين",
+     "why_en": "Ties the decision to Trump's insult of Somalis"
     }
    ],
-   "framing_ar": "يربط القرار بخطاب ترامب المهين تجاه اللاجئين.",
-   "framing_en": "Links the decision to Trump's insulting rhetoric about the refugees.",
+   "framing_ar": "يربط القرار بخطاب ترامب المهين تجاه الصوماليين.",
+   "framing_en": "Links the decision to Trump's derogatory rhetoric about Somalis.",
    "photo": "",
    "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "قرار ماركو روبيو يمهد لترحيل لاجئين صوماليين من الولايات المتحدة.",
-   "text_en": "A decision by Marco Rubio paves the way for deporting Somali refugees from the United States.",
+   "text_ar": "أصدر ماركو روبيو قراراً يمهد لـترحيل لاجئين صوماليين من الولايات المتحدة.",
+   "text_en": "Marco Rubio issued a decision paving the way to deport Somali refugees from the US.",
    "highlights_ar": [
     "ماركو روبيو",
-    "لاجئين صوماليين"
+    "ترحيل لاجئين صوماليين"
    ],
    "highlights_en": [
     "Marco Rubio",
-    "Somali refugees"
+    "deport Somali refugees"
    ]
   },
   {
-   "text_ar": "يشمل القرار اللاجئين الذين لم يحصلوا على البطاقة الخضراء، ويقدَّر عددهم بنحو 4400 شخص.",
-   "text_en": "The decision covers refugees who have not obtained a green card, estimated at about 4,400 people.",
+   "text_ar": "يشمل القرار نحو 4400 لاجئ صومالي لم يحصلوا على الإقامة الدائمة (البطاقة الخضراء).",
+   "text_en": "The decision covers about 4,400 Somali refugees without permanent residency (green cards).",
    "highlights_ar": [
-    "البطاقة الخضراء",
-    "4400"
+    "4400 لاجئ صومالي",
+    "الإقامة الدائمة (البطاقة الخضراء)"
    ],
    "highlights_en": [
-    "green card",
-    "4,400"
+    "4,400 Somali refugees",
+    "permanent residency (green cards)"
    ]
   },
   {
-   "text_ar": "يحق للاجئين التقدم بطلب الإقامة الدائمة بعد عام من وجودهم في البلاد.",
-   "text_en": "Refugees may apply for permanent residency after one year in the country.",
+   "text_ar": "بُرر القرار باعتبارات الأمن القومي والسياسة الخارجية.",
+   "text_en": "The decision was justified on national security and foreign policy grounds.",
    "highlights_ar": [
-    "بعد عام"
+    "الأمن القومي",
+    "السياسة الخارجية"
    ],
    "highlights_en": [
-    "after one year"
+    "national security",
+    "foreign policy"
    ]
   },
   {
-   "text_ar": "بررت الإدارة القرار بـتهديد إرهابي مستمر ينبع من الصومال وبـعواقب سلبية على السياسة الخارجية.",
-   "text_en": "The administration justified the decision by an ongoing terrorist threat from Somalia and negative foreign-policy consequences.",
+   "text_ar": "يحق للاجئين التقدم للبطاقة الخضراء بعد عام واحد من دخولهم.",
+   "text_en": "Refugees may apply for a green card after one year in the country.",
    "highlights_ar": [
-    "تهديد إرهابي مستمر",
-    "عواقب سلبية على السياسة الخارجية"
+    "عام واحد"
    ],
    "highlights_en": [
-    "ongoing terrorist threat",
-    "negative foreign-policy consequences"
-   ]
-  },
-  {
-   "text_ar": "وجّه ترامب انتقادات متكررة للصوماليين واتهمهم بـالاحتيال في المساعدات الاجتماعية، خاصة في مينيسوتا.",
-   "text_en": "Trump has repeatedly criticised Somalis and accused them of fraud in social benefits, especially in Minnesota.",
-   "highlights_ar": [
-    "ترامب",
-    "الاحتيال",
-    "مينيسوتا"
-   ],
-   "highlights_en": [
-    "Trump",
-    "fraud",
-    "Minnesota"
+    "one year"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "اللاجئون المشمولون اجتازوا أشمل عمليات التدقيق الأمني الفيدرالية، وتأخر بطاقاتهم سببه تجميد الحكومة للبت في الطلبات.",
-   "claim_en": "The affected refugees passed the most thorough federal security vetting, and their green-card delay was caused by the government freezing applications.",
+   "claim_ar": "اللاجئون الصوماليون يشكلون تهديداً أمنياً وإرهابياً للولايات المتحدة",
+   "claim_en": "Somali refugees pose a security and terrorism threat to the US",
    "asserted_by": [
     "european",
-    "israel"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "bbc-news-arabic",
-    "i24news-arabic"
-   ],
-   "disputed_by_outlets": [
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "يستحيل فحص اللاجئين الصوماليين أمنياً بشكل مناسب بسبب أوضاع الصومال، وهو خطر ممنهج.",
-   "claim_en": "Somali refugees cannot be properly vetted due to conditions in Somalia, a systemic risk.",
-   "asserted_by": [
+    "iran-allies",
+    "qatar",
     "uae"
    ],
    "disputed_by": [
     "european",
-    "israel"
+    "iran-allies"
    ],
    "asserted_by_outlets": [
+    "al-alam",
+    "al-jazeera-arabic",
+    "bbc-news-arabic",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": [
-    "bbc-news-arabic",
-    "i24news-arabic"
+    "al-alam",
+    "bbc-news-arabic"
    ]
   },
   {
-   "claim_ar": "عدد الصوماليين في مينيسوتا نحو 76 ألفاً.",
-   "claim_en": "Minnesota has about 76,000 Somalis.",
+   "claim_ar": "اللاجئون المستهدفون لم يتقدموا بطلب للحصول على الإقامة",
+   "claim_en": "The targeted refugees failed to apply for residency",
    "asserted_by": [
     "israel"
    ],
@@ -331,107 +350,94 @@
    ]
   },
   {
-   "claim_ar": "اللاجئون الصوماليون يحصلون على مساعدات اتحادية بنسب غير متناسبة وتُرسل عائدات احتيال إلى الصومال.",
-   "claim_en": "Somali refugees receive federal aid at disproportionate rates and fraud proceeds are sent to Somalia.",
+   "claim_ar": "القرار سياسة عنصرية تستهدف الصوماليين",
+   "claim_en": "The decision is a racist policy targeting Somalis",
    "asserted_by": [
-    "uae"
+    "iran-allies",
+    "uae",
+    "united-states"
    ],
-   "disputed_by": [
-    "european"
-   ],
+   "disputed_by": [],
    "asserted_by_outlets": [
+    "al-alam",
+    "cnn-arabic",
     "sky-news-arabia"
    ],
-   "disputed_by_outlets": [
-    "bbc-news-arabic"
-   ]
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "إدارة الهجرة والجمارك بدأت فعلاً الاستعداد لاعتقال اللاجئين",
+   "claim_en": "ICE has already begun preparing to arrest the refugees",
+   "asserted_by": [
+    "qatar",
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "طبيعة الإجراء",
-   "concept_en": "Nature of the action",
+   "concept_ar": "إخراج اللاجئين من البلاد",
+   "concept_en": "Removing the refugees from the country",
    "terms": [
     {
-     "term": "يمهد الطريق لترحيل",
-     "term_en": "paves the way for deporting",
+     "term": "ترحيل",
+     "term_en": "deportation",
      "camps": [
       "european",
+      "iran-allies",
       "israel",
       "qatar",
       "united-states"
      ],
      "outlets": [
+      "al-alam",
       "al-araby-tv-al-araby-al-jadeed",
+      "al-jazeera-arabic",
       "bbc-news-arabic",
       "cnn-arabic",
       "i24news-arabic"
      ]
     },
     {
-     "term": "يهدد بترحيل",
-     "term_en": "threatens to deport",
+     "term": "طرد",
+     "term_en": "expulsion",
      "camps": [
       "uae"
      ],
      "outlets": [
       "sky-news-arabia"
      ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "وصف المستهدفين",
-   "concept_en": "Describing those targeted",
-   "terms": [
+    },
     {
-     "term": "لاجئين صوماليين",
-     "term_en": "Somali refugees",
+     "term": "إبعاد",
+     "term_en": "removal",
      "camps": [
-      "european",
-      "israel",
       "qatar"
      ],
      "outlets": [
-      "al-araby-tv-al-araby-al-jadeed",
-      "bbc-news-arabic",
-      "i24news-arabic"
-     ]
-    },
-    {
-     "term": "لاجئين من جنسية عربية",
-     "term_en": "refugees of Arab nationality",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "لاجئين من دولة إفريقية",
-     "term_en": "refugees from an African country",
-     "camps": [
-      "united-states"
-     ],
-     "outlets": [
-      "cnn-arabic"
+      "al-jazeera-arabic"
      ]
     }
    ]
   },
   {
-   "concept_ar": "إهانة ترامب للصوماليين",
-   "concept_en": "Trump's insult of Somalis",
+   "concept_ar": "وصف ترامب للصوماليين",
+   "concept_en": "Trump's description of Somalis",
    "terms": [
     {
-     "term": "النفايات",
+     "term": "قمامة",
      "term_en": "garbage",
      "camps": [
-      "israel"
+      "uae"
      ],
      "outlets": [
-      "i24news-arabic"
+      "sky-news-arabia"
      ]
     },
     {
@@ -447,41 +453,79 @@
    ]
   },
   {
-   "concept_ar": "الجهة صاحبة القرار",
-   "concept_en": "Decision-maker",
+   "concept_ar": "إجراء روبيو",
+   "concept_en": "Rubio's measure",
    "terms": [
     {
-     "term": "روبيو",
-     "term_en": "Rubio",
+     "term": "قرار",
+     "term_en": "decision",
      "camps": [
-      "israel",
-      "qatar",
-      "uae"
+      "european",
+      "iran-allies",
+      "qatar"
      ],
      "outlets": [
-      "al-araby-tv-al-araby-al-jadeed",
-      "i24news-arabic",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "الخارجية الأمريكية",
-     "term_en": "US State Department",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
+      "al-alam",
+      "al-jazeera-arabic",
       "bbc-news-arabic"
      ]
     },
     {
-     "term": "إدارة ترامب",
-     "term_en": "Trump administration",
+     "term": "مرسوم",
+     "term_en": "decree",
      "camps": [
-      "united-states"
+      "uae"
      ],
      "outlets": [
-      "cnn-arabic"
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "حملة ترحيل واسعة",
+     "term_en": "broad deportation campaign",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "نقل تبريرات الإدارة",
+   "concept_en": "Reporting the administration's justifications",
+   "terms": [
+    {
+     "term": "زعمت / زعم",
+     "term_en": "claimed / alleged",
+     "camps": [
+      "european",
+      "uae"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "برر",
+     "term_en": "justified",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "ذكر",
+     "term_en": "stated",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
      ]
     }
    ]
@@ -489,38 +533,47 @@
  ],
  "blame_map": [
   {
-   "camp": "israel",
-   "villain_ar": "إدارة ترامب وروبيو (عبر انتقادات المنظمة)",
-   "villain_en": "Trump administration and Rubio (via the NGO's criticism)",
+   "camp": "iran-allies",
+   "villain_ar": "ترامب وإدارته",
+   "villain_en": "Trump and his administration",
    "victim_ar": "اللاجئون الصوماليون",
    "victim_en": "Somali refugees",
-   "hero_ar": "منظمة غلوبال ريفيوج",
-   "hero_en": "Global Refuge"
+   "hero_ar": "النائبة إلهان عمر",
+   "hero_en": "Rep. Ilhan Omar"
   },
   {
-   "camp": "european",
-   "villain_ar": "إدارة ترامب وحملتها ضد المهاجرين الصوماليين",
-   "villain_en": "Trump administration and its crackdown on Somali migrants",
-   "victim_ar": "اللاجئون الصوماليون",
-   "victim_en": "Somali refugees",
-   "hero_ar": "منظمة غلوبال ريفيوج",
-   "hero_en": "Global Refuge"
-  },
-  {
-   "camp": "qatar",
-   "villain_ar": "روبيو",
-   "villain_en": "Rubio",
+   "camp": "uae",
+   "villain_ar": "إدارة ترامب وروبيو",
+   "villain_en": "Trump administration and Rubio",
    "victim_ar": "اللاجئون الصوماليون",
    "victim_en": "Somali refugees",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
-   "camp": "uae",
-   "villain_ar": "روبيو المهدِّد بالترحيل؛ والإرهابيون في الصومال وفق البيان الأمريكي",
-   "villain_en": "Rubio, threatening deportation; terrorists in Somalia per the US statement",
-   "victim_ar": "لاجئون من جنسية عربية",
-   "victim_en": "Refugees of Arab nationality",
+   "camp": "qatar",
+   "villain_ar": "إدارة ترامب",
+   "villain_en": "Trump administration",
+   "victim_ar": "اللاجئون الصوماليون وإلهان عمر",
+   "victim_en": "Somali refugees and Ilhan Omar",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "إدارة ترامب ضمنياً",
+   "villain_en": "Trump administration, implicitly",
+   "victim_ar": "اللاجئون الصوماليون",
+   "victim_en": "Somali refugees",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -528,56 +581,77 @@
    "camp": "united-states",
    "villain_ar": "إدارة ترامب",
    "villain_en": "Trump administration",
-   "victim_ar": "لاجئون من دولة إفريقية",
-   "victim_en": "Refugees from an African country",
+   "victim_ar": "اللاجئون الصوماليون",
+   "victim_en": "Somali refugees",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 5,
-  "outlet_id": "cnn-arabic",
-  "camp": "united-states",
-  "headline": "بعدما وصفهم بـ\"الحثالة\".. إدارة ترامب تمهد الطريق لبدء ترحيل آلاف اللاجئين من دولة إفريقية",
-  "headline_en": "After calling them \"scum\".. Trump administration paves the way to begin deporting thousands of refugees from an African country",
-  "why_en": "The headline opens with a quoted insult, \"scum\", attributed to Trump and names the Trump administration rather than Rubio or the State Department, which foregrounds a personal, critical angle on the president.",
-  "why_ar": "يبدأ العنوان باقتباس وصف \"الحثالة\" المنسوب إلى ترامب، ويُسند القرار إلى \"إدارة ترامب\" بدلاً من روبيو أو وزارة الخارجية، ما يُبرز زاوية شخصية ناقدة للرئيس."
+  "article_index": 4,
+  "outlet_id": "i24news-arabic",
+  "camp": "israel",
+  "headline": "روبيو يمهد الطريق لترحيل لاجئين صوماليين لم يتقدموا بطلب للحصول على الإقامة في الولايات المتحدة",
+  "headline_en": "Rubio paves the way to deport Somali refugees who did not apply for residency in the United States",
+  "why_en": "The headline specifies that the refugees \"did not apply for residency,\" a detail that puts the refugees' own status at the centre and presents the deportation as tied to an administrative lapse.",
+  "why_ar": "يحدد العنوان أن اللاجئين \"لم يتقدموا بطلب للحصول على الإقامة\"، وهي تفصيلة تضع وضع اللاجئين أنفسهم في الواجهة وتقدّم الترحيل مرتبطاً بتقصير إداري."
  },
  "visuals": {
-  "summary_en": "All three photos show Marco Rubio alone, with no refugees pictured. i24NEWS Arabic shows him giving a thumbs-up on aircraft steps. BBC News Arabic and Sky News Arabia use the same Reuters shot of him gesturing at a State Department briefing.",
-  "summary_ar": "تُظهر الصور الثلاث ماركو روبيو وحده دون أي لاجئين. اختارت i24NEWS صورته رافعاً إبهامه على سلم طائرة، بينما استخدمت بي بي سي عربي وسكاي نيوز عربية صورة رويترز نفسها له وهو يشير بيده في مؤتمر صحفي بوزارة الخارجية.",
+  "summary_en": "Sky News Arabia showed an anti-ICE protest facing police, Al Jazeera Arabic showed Somali men praying together, and BBC News Arabic showed Secretary of State Marco Rubio speaking at a podium.",
+  "summary_ar": "عرضت سكاي نيوز عربية احتجاجاً ضد وكالة الهجرة أمام الشرطة، وعرضت الجزيرة رجالاً صوماليين يصلّون جماعةً، بينما عرضت بي بي سي عربي وزير الخارجية ماركو روبيو متحدثاً على المنصة.",
   "by_camp": [
    {
-    "camp": "israel",
-    "line_en": "i24NEWS Arabic shows Rubio smiling and giving a thumbs-up as he steps off a plane.",
-    "line_ar": "أظهرت i24NEWS روبيو مبتسماً يرفع إبهامه وهو ينزل من طائرة."
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed a protester holding an anti-ICE sign in front of police lines.",
+    "line_ar": "عرضت سكاي نيوز عربية محتجّة ترفع لافتة مناهضة لوكالة الهجرة أمام صفوف الشرطة."
+   },
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera Arabic showed a large congregation of Somali men at prayer, putting the community itself at the centre.",
+    "line_ar": "عرضت الجزيرة جمعاً كبيراً من الرجال الصوماليين يصلّون، واضعةً الجالية نفسها في الصدارة."
    },
    {
     "camp": "european",
-    "line_en": "BBC News Arabic shows Rubio gesturing firmly at a State Department briefing.",
-    "line_ar": "أظهرت بي بي سي عربي روبيو يشير بحزم خلال إحاطة في وزارة الخارجية."
-   },
-   {
-    "camp": "uae",
-    "line_en": "Sky News Arabia uses the same Reuters briefing photo of Rubio gesturing.",
-    "line_ar": "استخدمت سكاي نيوز عربية صورة رويترز نفسها لروبيو وهو يشير بيده في الإحاطة."
+    "line_en": "BBC News Arabic showed Marco Rubio gesturing at a State Department briefing, focusing on the official behind the decision.",
+    "line_ar": "عرضت بي بي سي عربي ماركو روبيو يشير بيده في مؤتمر صحفي للخارجية، مركّزةً على المسؤول صاحب القرار."
    }
   ],
   "images": [
    {
     "article_index": 1,
-    "outlet_id": "i24news-arabic",
-    "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/40/e7/89/bc/3c/d3/f3/9f/01/9b/d2/78/63/fe/15/f8/40e789bc3cd3f39f019bd27863fe15f8.jpg",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7/artc-bada75fe",
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912410/1200/630/1-1912410.jpg",
+    "article_url": "https://www.skynewsarabia.com/world/1912409-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D8%B7%D8%B1%D8%AF-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D9%8A%D9%86",
     "depicts": [
-     "officials"
+     "crowds_protest",
+     "security_forces"
     ],
-    "description_en": "Marco Rubio in a suit gives a thumbs-up on the steps of an aircraft.",
-    "description_ar": "ماركو روبيو ببدلة رسمية يرفع إبهامه على سلم طائرة.",
-    "emphasis_en": "Puts a relaxed, upbeat image of the official behind the decision at the centre.",
-    "emphasis_ar": "تضع صورة مريحة ومتفائلة للمسؤول صاحب القرار في الواجهة.",
+    "description_en": "A protester holds a crossed-out 'ICE' sign at night facing a line of police behind tape.",
+    "description_ar": "محتجّة ترفع ليلاً لافتة كُتب عليها «ICE» مشطوبة أمام صف من الشرطة خلف شريط عازل.",
+    "emphasis_en": "Puts public opposition to immigration enforcement and the police presence in front of the reader.",
+    "emphasis_ar": "تضع المعارضة الشعبية لإجراءات الهجرة وحضور الشرطة أمام القارئ.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b274256c0540-1797734998.jpg?resize=1920%2C1440",
+    "article_url": "https://www.aljazeera.net/news/2026/12/20/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%87%d8%ac%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%aa%d8%b1%d8%ad%d9%8a%d9%84?traffic_source=rss",
+    "depicts": [
+     "everyday_life",
+     "crowds_protest"
+    ],
+    "description_en": "Rows of Somali men stand in congregational prayer in a large hall, shoes on the floor in front of them.",
+    "description_ar": "صفوف من الرجال الصوماليين يقفون في صلاة جماعية داخل قاعة كبيرة وأحذيتهم أمامهم.",
+    "emphasis_en": "Shows the affected community as ordinary worshippers, giving the deportation story a human face.",
+    "emphasis_ar": "تُظهر الجالية المتأثرة مصلّين عاديين، مانحةً قصة الترحيل وجهاً إنسانياً.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -585,7 +659,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 2,
+    "article_index": 5,
     "outlet_id": "bbc-news-arabic",
     "camp": "european",
     "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2170/live/269b5810-fba0-11f1-884f-fddda5f6509e.jpg",
@@ -593,29 +667,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Rubio speaks and gestures with an outstretched hand at a podium before a world-map backdrop.",
-    "description_ar": "روبيو يتحدث ويشير بيده الممدودة على منصة أمام خلفية لخريطة العالم.",
-    "emphasis_en": "Presents the decision through an assertive official at a formal briefing.",
-    "emphasis_ar": "تقدم القرار من خلال مسؤول حازم في إحاطة رسمية.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 4,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912297/1200/630/1-1912297.JPG",
-    "article_url": "https://www.skynewsarabia.com/world/1912298-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-%D8%AC%D9%86%D8%B3%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%A3%D9%85%D9%86%D9%8A%D8%A9",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "The same Reuters photo of Rubio gesturing at a State Department podium.",
-    "description_ar": "صورة رويترز نفسها لروبيو وهو يشير بيده على منصة وزارة الخارجية.",
-    "emphasis_en": "Shows the decision through a firm-looking official, matching a headline that says he threatens deportation.",
-    "emphasis_ar": "تُظهر القرار عبر مسؤول يبدو حازماً، بما يتوافق مع عنوان يقول إنه يهدد بالترحيل.",
+    "description_en": "Secretary of State Marco Rubio gestures while speaking at a podium before a world-map backdrop.",
+    "description_ar": "وزير الخارجية ماركو روبيو يشير بيده متحدثاً على منصة أمام خلفية لخريطة العالم.",
+    "emphasis_en": "Centres the US official who issued the decision rather than those affected.",
+    "emphasis_ar": "تركّز على المسؤول الأميركي الذي أصدر القرار بدلاً من المتأثرين به.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

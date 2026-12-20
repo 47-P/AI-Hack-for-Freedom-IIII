@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:32:09Z",
+ "generated_at": "2026-12-20T05:15:02Z",
  "window_hours": 48,
  "stories": [
   {
@@ -52,6 +52,63 @@
    }
   },
   {
+   "id": "bf060908563d",
+   "headline_ar": "احتجاجات يمينية في تل أبيب بتشجيع من نتنياهو ضد حكومة آيزنكوت",
+   "headline_en": "Right-wing protests in Tel Aviv, encouraged by Netanyahu, against the Eisenkot government",
+   "summary_ar": "تظاهر الآلاف من أنصار رئيس الوزراء السابق بنيامين نتنياهو في تل أبيب يوم السبت ضد حكومة غادي آيزنكوت الجديدة، وخاطبهم نتنياهو عبر الفيديو متعهداً بمواصلة الاحتجاج حتى إسقاطها. وحاصر محتجون رئيس الكنيست متان كاهانا، ووقعت مواجهات مع الشرطة واعتقالات، فيما اتهم وزير الأمن الداخلي يائير غولان نتنياهو بالتحريض على العنف.",
+   "summary_en": "Thousands of supporters of former PM Benjamin Netanyahu protested in Tel Aviv on Saturday against Gadi Eisenkot's new government; Netanyahu addressed them by video, vowing to keep protesting until it falls. Protesters besieged Knesset Speaker Matan Kahana, clashes with police led to arrests, and Internal Security Minister Yair Golan accused Netanyahu of inciting violence.",
+   "first_seen": "2026-12-18T07:29:29Z",
+   "last_updated": "2026-12-20T02:16:21Z",
+   "article_count": 13,
+   "outlet_count": 9,
+   "coverage": {
+    "iran-allies": 2,
+    "saudi-arabia": 2,
+    "european": 2,
+    "uae": 3,
+    "israel": 4
+   },
+   "missing_camps": [
+    "qatar",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar",
+     "united-states"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets and US-based outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الأمريكية."
+   },
+   "emotion_avg": 32,
+   "emotion_by_camp": {
+    "iran-allies": 45,
+    "saudi-arabia": 45,
+    "european": 25,
+    "uae": 43,
+    "israel": 12
+   },
+   "tags": [
+    "Israel",
+    "Netanyahu",
+    "Protests",
+    "Israeli Politics"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "نتنياهو",
+    "احتجاجات",
+    "السياسة الإسرائيلية"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912389/1200/630/1-1912389.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912390-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D8%AA%D9%87%D9%85%D9%87-%D8%A8%D8%AC%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D8%AD%D8%B1%D8%A8-%D8%A3%D9%87%D9%84%D9%8A%D8%A9"
+   }
+  },
+  {
    "id": "cb504c163e25",
    "headline_ar": "أنصار حزب الله يحتجون على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
    "headline_en": "Hezbollah supporters protest referral of Dahr al-Baidar explosives case to the Judicial Council",
@@ -99,81 +156,195 @@
    }
   },
   {
-   "id": "423a651e1812",
-   "headline_ar": "الحوثيون يعلنون ضرب محطات كهرباء ومنشآت طاقة في جازان والرياض",
-   "headline_en": "Houthis claim strikes on power stations and energy facilities in Jazan and Riyadh",
-   "summary_ar": "أعلن الحوثيون استهداف ثلاث محطات كهرباء في جازان، بعد إعلانهم يوم الجمعة ضرب منشآت طاقة في الرياض وجازان، وقالوا إن ذلك رد على قصف سعودي لمنشآت يمنية. وأفاد إعلام حوثي بمقتل 7 وإصابة 20 في غارات سعودية على صنعاء. ونقلت بعض الوسائل عن متحدث وزارة الدفاع السعودية أن الحوثيين هاجموا محطة كهرباء في جازان، فيما أدانت الإمارات الهجوم.",
-   "summary_en": "The Houthis said they struck three power stations in Jazan, after announcing on Friday strikes on energy facilities in Riyadh and Jazan, calling it a response to Saudi strikes on Yemeni facilities. Houthi media reported 7 killed and 20 injured in Saudi strikes on Sanaa. Some outlets cite a Saudi defence ministry spokesman confirming a Houthi attack on a Jazan power station, and the UAE condemned it.",
-   "first_seen": "2026-12-18T13:22:47Z",
-   "last_updated": "2026-12-19T16:35:00Z",
-   "article_count": 9,
+   "id": "d769e8447710",
+   "headline_ar": "الإدارة الأميركية تمهد لترحيل آلاف اللاجئين الصوماليين",
+   "headline_en": "US administration moves to deport thousands of Somali refugees",
+   "summary_ar": "أصدر وزير الخارجية الأميركي ماركو روبيو قراراً يمهد لترحيل نحو 4400 لاجئ صومالي لم يحصلوا على الإقامة الدائمة، مستنداً إلى اعتبارات السياسة الخارجية والأمن القومي. وأفادت تقارير بأن إدارة الهجرة والجمارك بدأت الاستعداد لاعتقالهم، فيما انتقدت النائبة إلهان عمر ومنظمات اللاجئين الخطوة.",
+   "summary_en": "US Secretary of State Marco Rubio issued a decision paving the way to deport about 4,400 Somali refugees who lack permanent residency, citing foreign policy and national security. Reports say ICE began preparing arrests, while Rep. Ilhan Omar and refugee groups criticised the move.",
+   "first_seen": "2026-12-19T02:05:02Z",
+   "last_updated": "2026-12-20T02:44:39Z",
+   "article_count": 8,
    "outlet_count": 7,
    "coverage": {
-    "european": 3,
-    "iran-allies": 3,
-    "united-states": 2,
-    "uae": 1
+    "iran-allies": 1,
+    "uae": 1,
+    "qatar": 2,
+    "israel": 2,
+    "european": 1,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "saudi-arabia"
+    ],
+    "note_en": "Widely covered, but not by Saudi-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية."
+   },
+   "emotion_avg": 30,
+   "emotion_by_camp": {
+    "iran-allies": 55,
+    "uae": 45,
+    "qatar": 22,
+    "israel": 10,
+    "european": 25,
+    "united-states": 50
+   },
+   "tags": [
+    "Somalia",
+    "US Immigration",
+    "Refugees",
+    "Trump Administration"
+   ],
+   "tags_ar": [
+    "الصومال",
+    "الهجرة الأميركية",
+    "اللاجئون",
+    "إدارة ترامب"
+   ],
+   "image": {
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b274256c0540-1797734998.jpg?resize=1920%2C1440",
+    "outlet_id": "al-jazeera-arabic",
+    "article_url": "https://www.aljazeera.net/news/2026/12/20/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%87%d8%ac%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%aa%d8%b1%d8%ad%d9%8a%d9%84?traffic_source=rss"
+   }
+  },
+  {
+   "id": "9e93fd6d2da7",
+   "headline_ar": "إدارة ترامب تمضي في صفقة أسلحة لإسرائيل بمليارات الدولارات رغم اعتراضات في الكونغرس",
+   "headline_en": "Trump administration advances multibillion-dollar arms sale to Israel despite congressional objections",
+   "summary_ar": "أخطرت إدارة ترامب الكونغرس رسمياً بصفقات أسلحة تشمل قنابل ثقيلة لإسرائيل بمليارات الدولارات، رغم تعليق مشرعين ديمقراطيين بارزين موافقتهم عليها. وتقول وزارة الخارجية إن الأسلحة لتجديد مخزونات إسرائيل وإن الكونغرس استُشير، بينما يرى المعترضون أن الإدارة تجاوزت مراجعة الكونغرس قبيل تسلم الديمقراطيين الأغلبية.",
+   "summary_en": "The Trump administration formally notified Congress of arms sales, including heavy bombs, worth billions of dollars to Israel, despite holds placed by senior Democratic lawmakers. The State Department says the weapons replenish Israeli stocks and that Congress was consulted; critics say the administration bypassed congressional review before Democrats take control.",
+   "first_seen": "2026-12-19T04:22:59Z",
+   "last_updated": "2026-12-19T23:38:16Z",
+   "article_count": 7,
+   "outlet_count": 7,
+   "coverage": {
+    "iran-allies": 2,
+    "european": 2,
+    "uae": 2,
+    "israel": 1
    },
    "missing_camps": [
     "saudi-arabia",
     "qatar",
-    "israel",
+    "united-states",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 29,
+   "emotion_avg": 26,
    "emotion_by_camp": {
-    "european": 13,
-    "iran-allies": 52,
-    "united-states": 12,
-    "uae": 40
+    "iran-allies": 32,
+    "european": 22,
+    "uae": 30,
+    "israel": 10
    },
    "tags": [
-    "Yemen",
-    "Saudi Arabia",
-    "Houthis",
-    "Energy"
+    "US Politics",
+    "Israel",
+    "Arms Sales",
+    "Gaza"
    ],
    "tags_ar": [
-    "اليمن",
-    "السعودية",
-    "الحوثيون",
-    "الطاقة"
+    "السياسة الأمريكية",
+    "إسرائيل",
+    "صفقات الأسلحة",
+    "غزة"
    ],
    "image": {
-    "url": "https://s.france24.com/media/display/914d86ca-fb90-11f1-81a2-216aed18483f/w:1024/p:16x9/AR-20261219-082303-082430-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D9%88%D9%86-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D9%86%D9%81%D8%B7-%D9%88%D8%BA%D8%A7%D8%B2-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912376/1200/630/1-1912376.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1912377-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86-%D8%A8%D8%B5%D9%81%D9%82%D8%A7%D8%AA-%D8%AA%D8%B3%D9%84%D9%8A%D8%AD-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA"
+   }
+  },
+  {
+   "id": "1dd5542af4fc",
+   "headline_ar": "الأردن يعدم تسعة مدانين بقضايا إرهاب بينهم منفذو هجوم كنيسة حمود في الكرك",
+   "headline_en": "Jordan executes nine convicted in terrorism cases, including the Karak church attackers",
+   "summary_ar": "نفذت السلطات الأردنية فجر الأحد أحكام الإعدام شنقاً بحق تسعة مدانين في خمس قضايا وصفتها بالإرهابية، بينهم ثلاثة نفذوا هجوم كنيسة حمود بالكرك. وأعلن الناطق باسم الحكومة محمد المومني التنفيذ بعد اكتساب الأحكام الدرجة القطعية، وبحضور عدد من أهالي الضحايا.",
+   "summary_en": "Jordanian authorities hanged nine people on Sunday, convicted in five cases the government called terrorism, including three who attacked a church in Hmoud, Karak. Government spokesman Mohammad Momani announced the executions after the rulings became final, with some victims' relatives attending.",
+   "first_seen": "2026-12-19T14:38:00Z",
+   "last_updated": "2026-12-20T04:44:48Z",
+   "article_count": 9,
+   "outlet_count": 6,
+   "coverage": {
+    "united-states": 2,
+    "european": 1,
+    "saudi-arabia": 3,
+    "uae": 2,
+    "israel": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "iran-allies",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar",
+     "iran-allies"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets and outlets aligned with Iran and its allies.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
+   },
+   "emotion_avg": 26,
+   "emotion_by_camp": {
+    "united-states": 12,
+    "european": 10,
+    "saudi-arabia": 35,
+    "uae": 40,
+    "israel": 15
+   },
+   "tags": [
+    "Jordan",
+    "Terrorism",
+    "Death penalty",
+    "Karak"
+   ],
+   "tags_ar": [
+    "الأردن",
+    "الإرهاب",
+    "عقوبة الإعدام",
+    "الكرك"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918659.jpeg.webp?VersionId=nxUMY9Hap2X.LCUwgWv_5hDdiGJI8s2y",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5354690"
    }
   },
   {
    "id": "1d6a916ce50a",
-   "headline_ar": "إسرائيل تعلن إنذاراً أمنياً استثنائياً في الضفة الغربية ثم تقلّصه",
-   "headline_en": "Israel declares, then scales back, an exceptional security alert in the West Bank",
-   "summary_ar": "رفع الجيش الإسرائيلي مستوى التأهب في الضفة الغربية ليلاً إثر تحذير استخباراتي وُصف بالاستثنائي من هجوم واسع محتمل، فأغلق حواجز وطرقاً ومداخل مدن فلسطينية وطلب من سكان مستوطنات البقاء فيها. وصباح السبت قرر وزير الدفاع ليبرمان مع رئيس الأركان ورئيس الشاباك تقليص الإنذار إلى منطقة محددة لم يُكشف عنها، وأُعيد فتح بعض الحواجز.",
-   "summary_en": "The Israeli army raised its alert level in the West Bank overnight after what was described as an exceptional intelligence warning of a possible large-scale attack. It closed checkpoints, roads and entrances to Palestinian towns and told residents of some settlements to stay inside. On Saturday morning Defence Minister Lieberman, with the army chief and Shin Bet head, decided to narrow the alert to an undisclosed area, and some checkpoints reopened.",
+   "headline_ar": "إسرائيل ترفع التأهب في الضفة الغربية إثر تحذير استخباراتي ثم تقلصه أو تنهيه",
+   "headline_en": "Israel raises West Bank alert after intelligence warning, then narrows or ends it",
+   "summary_ar": "رفع الجيش الإسرائيلي مستوى التأهب في الضفة الغربية ليلاً إثر تحذير استخباراتي من هجوم محتمل، وفرض إغلاقات على مدن وقرى شمال الضفة وطلب من المستوطنين البقاء داخل مستوطناتهم. وبعد تقييم للوضع يوم السبت، قُلّص نطاق الإنذار أو أُنهي وأُعيدت المستوطنات إلى وضعها الاعتيادي.",
+   "summary_en": "The Israeli army raised its alert level in the West Bank overnight after an intelligence warning of a possible attack, closing off northern West Bank towns and villages and telling settlers to stay inside their settlements. After a Saturday situation assessment, the alert was narrowed or ended and settlements returned to routine.",
    "first_seen": "2026-12-19T07:27:30Z",
-   "last_updated": "2026-12-19T16:11:20Z",
+   "last_updated": "2026-12-19T23:40:49Z",
    "article_count": 9,
    "outlet_count": 6,
    "coverage": {
+    "iran-allies": 1,
     "uae": 3,
-    "european": 1,
     "israel": 4,
     "saudi-arabia": 1
    },
    "missing_camps": [
     "qatar",
-    "iran-allies",
+    "european",
     "united-states",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 23,
+   "emotion_avg": 27,
    "emotion_by_camp": {
+    "iran-allies": 55,
     "uae": 25,
-    "european": 15,
-    "israel": 26,
+    "israel": 25,
     "saudi-arabia": 10
    },
    "tags": [
@@ -195,218 +366,17 @@
    }
   },
   {
-   "id": "0ba05f4f5f12",
-   "headline_ar": "آيزنكوت: القوات الإسرائيلية باقية في غزة لفترة طويلة وتهديد بعمل عسكري لنزع سلاح حماس",
-   "headline_en": "Eisenkot: Israeli forces to stay in Gaza long-term, force threatened to disarm Hamas",
-   "summary_ar": "أعلن رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت أن القوات الإسرائيلية لن تنسحب من غزة في المستقبل المنظور، وأكد التزامه بنزع سلاح حماس. وأفادت تقارير نقلاً عن القناة 12 بمهلة لحماس وخطط عسكرية قد تشمل إعادة احتلال مدينة غزة إذا رفضت الحركة تسليم سلاحها.",
-   "summary_en": "New Israeli Prime Minister Gadi Eisenkot said Israeli forces will not leave Gaza in the foreseeable future and pledged to disarm Hamas. Reports citing Channel 12 describe a deadline for Hamas and military plans that could include reoccupying Gaza City if it refuses to disarm.",
-   "first_seen": "2026-12-18T12:14:26Z",
-   "last_updated": "2026-12-19T10:35:52Z",
-   "article_count": 6,
+   "id": "478178fa9214",
+   "headline_ar": "ملفات اللقاء المرتقب بين ترامب وآيزنكوت في مارالاغو",
+   "headline_en": "Agenda of the upcoming Trump-Eisenkot meeting at Mar-a-Lago",
+   "summary_ar": "يلتقي الرئيس الأميركي دونالد ترامب رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت يوم الثلاثاء في أول لقاء بينهما. وتنقل معظم التغطيات عن موقع أكسيوس أن إيران تتصدر جدول الأعمال، إلى جانب خطة غزة والمفاوضات مع لبنان وسوريا. ويقدم الإعلام الإيراني اللقاء بوصفه زيارة بروتوكولية في أجواء احتمالات حرب.",
+   "summary_en": "US President Donald Trump meets Israel's new Prime Minister Gadi Eisenkot on Tuesday for their first meeting. Most coverage, citing Axios, says Iran tops the agenda, alongside the Gaza plan and talks with Lebanon and Syria. Iranian state media frames it as a protocol visit set against renewed prospects of war.",
+   "first_seen": "2026-12-18T14:08:02Z",
+   "last_updated": "2026-12-19T22:52:25Z",
+   "article_count": 7,
    "outlet_count": 6,
    "coverage": {
-    "european": 1,
-    "qatar": 1,
-    "uae": 2,
-    "israel": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "iran-allies",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 32,
-   "emotion_by_camp": {
-    "european": 15,
-    "qatar": 55,
-    "uae": 38,
-    "israel": 22
-   },
-   "tags": [
-    "Gaza",
-    "Israel",
-    "Hamas",
-    "Disarmament"
-   ],
-   "tags_ar": [
-    "غزة",
-    "إسرائيل",
-    "حماس",
-    "نزع السلاح"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912289/1200/630/1-1912289.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1912290-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%85%D8%B3%D8%B1%D8%A8-%D9%84%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%87%D9%84%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D8%B3-%D9%88%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A8-%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%BA%D8%B2%D8%A9"
-   }
-  },
-  {
-   "id": "e99589153bf0",
-   "headline_ar": "الأردن ينفذ أحكام إعدام بحق مدانين بالهجوم على كنيسة الكرك وقضايا إرهابية أخرى",
-   "headline_en": "Jordan executes men convicted over Karak church attack and other terrorism cases",
-   "summary_ar": "أعلنت الحكومة الأردنية، عبر الناطق باسمها محمد المومني، تنفيذ أحكام إعدام مساء السبت بحق مدانين في قضايا إرهابية. ومن بينهم منفذو الهجوم على كنيسة للروم الأرثوذكس في بلدة حمود بمحافظة الكرك خلال جنازة في أكتوبر. وتذكر معظم التغطيات أن الأحكام تشمل أيضاً قضية مقتل العريف جواد السلايطة وقضايا تعود إلى عام 2016.",
-   "summary_en": "Jordan's government, through spokesman Mohammad Momani, announced that death sentences would be carried out on Saturday night against people convicted in terrorism cases. They include the attackers of a Greek Orthodox church in Humud, Karak governorate, during a funeral in October. Most coverage says the executions also cover the killing of Corporal Jawad al-Salaita and cases dating to 2016.",
-   "first_seen": "2026-12-19T17:03:46Z",
-   "last_updated": "2026-12-19T21:08:29Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "european": 1,
-    "israel": 1,
-    "saudi-arabia": 1,
-    "uae": 1,
-    "qatar": 1
-   },
-   "missing_camps": [
-    "iran-allies",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "iran-allies",
-     "united-states"
-    ],
-    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and US-based outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 32,
-   "emotion_by_camp": {
-    "european": 30,
-    "israel": 40,
-    "saudi-arabia": 20,
-    "uae": 50,
-    "qatar": 20
-   },
-   "tags": [
-    "Jordan",
-    "Executions",
-    "Terrorism",
-    "Christians"
-   ],
-   "tags_ar": [
-    "الأردن",
-    "الإعدام",
-    "الإرهاب",
-    "المسيحيون"
-   ],
-   "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/11/2321-1795594117.jpg?resize=1920%2C1440",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/news/2026/12/19/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86%d9%8a%d8%a9-%d8%aa%d9%86%d9%81%d9%8a%d8%b0-%d8%ad%d9%83%d9%85?traffic_source=rss"
-   }
-  },
-  {
-   "id": "5bd236e33506",
-   "headline_ar": "إدارة ترامب تمضي في صفقة أسلحة لإسرائيل بنحو 7 مليارات دولار رغم اعتراضات ديمقراطية",
-   "headline_en": "Trump administration advances roughly $7bn arms sale to Israel despite Democratic objections",
-   "summary_ar": "أخطرت إدارة ترامب الكونغرس بصفقات أسلحة لإسرائيل بقيمة تقارب 7 مليارات دولار تشمل عشرات آلاف القنابل الثقيلة ومعدات الضربات الجوية. وانتقد مشرعون ديمقراطيون بارزون، أبرزهم السيناتورة جين شاهين، الخطوة وتوقيتها، فيما تأتي قبيل لقاء ترامب برئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت.",
-   "summary_en": "The Trump administration notified Congress of arms sales to Israel worth about $7bn, including tens of thousands of heavy bombs and air-strike equipment. Senior Democrats, led by Senator Jeanne Shaheen, criticised the move and its timing, which comes shortly before Trump meets new Israeli Prime Minister Gadi Eisenkot.",
-   "first_seen": "2026-12-19T04:01:07Z",
-   "last_updated": "2026-12-19T19:50:00Z",
-   "article_count": 7,
-   "outlet_count": 5,
-   "coverage": {
-    "european": 1,
     "uae": 3,
-    "qatar": 2,
-    "israel": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "iran-allies",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 24,
-   "emotion_by_camp": {
-    "european": 15,
-    "uae": 25,
-    "qatar": 35,
-    "israel": 10
-   },
-   "tags": [
-    "Israel",
-    "United States",
-    "Arms Sales",
-    "US Congress"
-   ],
-   "tags_ar": [
-    "إسرائيل",
-    "الولايات المتحدة",
-    "صفقات الأسلحة",
-    "الكونغرس الأمريكي"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2024/05/17/1714733/1200/630/1-1714733.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1912303-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%85%D8%B6%D9%8A-%D8%A8%D8%A5%D8%B1%D8%B3%D8%A7%D9%84-%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-7-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84"
-   }
-  },
-  {
-   "id": "476bdb8b3428",
-   "headline_ar": "التحالف يستهدف «مصادر حيوية» للحوثيين في ميناء رأس عيسى ويعلن التعامل مع ثلاث سفن",
-   "headline_en": "Coalition strikes Houthi 'vital resources' at Ras Isa port and says it dealt with three ships",
-   "summary_ar": "أعلن المتحدث باسم التحالف اللواء تركي المالكي استهداف مصادر حيوية للحوثيين مخزنة في خزانات ووسائل بحرية عائمة بميناء رأس عيسى في الحديدة، والتعامل مع ثلاث سفن قال إنها دخلت دون تصريح. كما أعلن اعتراض صاروخ كروز ومسيّرة أُطلقا باتجاه الرياض. ونقلت الجزيرة تهديد الحوثيين باستهداف الموانئ السعودية وإعلانهم سقوط ضحايا مدنيين.",
-   "summary_en": "Coalition spokesman Maj. Gen. Turki al-Maliki said the coalition struck Houthi 'vital resources' stored in tanks and floating vessels at Ras Isa port in Hodeidah, and dealt with three ships he said entered without permits. He also announced the interception of a cruise missile and a drone launched toward Riyadh. Al Jazeera added a Houthi threat against Saudi ports and Houthi claims of civilian casualties.",
-   "first_seen": "2026-12-19T18:01:00Z",
-   "last_updated": "2026-12-19T19:26:28Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "saudi-arabia": 2,
-    "united-states": 1,
-    "uae": 1,
-    "qatar": 1
-   },
-   "missing_camps": [
-    "iran-allies",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 27,
-   "emotion_by_camp": {
-    "saudi-arabia": 30,
-    "united-states": 10,
-    "uae": 45,
-    "qatar": 20
-   },
-   "tags": [
-    "Yemen",
-    "Houthis",
-    "Saudi-led Coalition",
-    "Red Sea"
-   ],
-   "tags_ar": [
-    "اليمن",
-    "الحوثيون",
-    "التحالف",
-    "البحر الأحمر"
-   ],
-   "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918610_1.jpeg.webp?VersionId=p3MW3Pxf7oZn2GmwSGxHUW9YEWZFRmX.",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5354652"
-   }
-  },
-  {
-   "id": "478178fa9214",
-   "headline_ar": "ملفات إيران وغزة ولبنان على جدول لقاء ترامب وآيزنكوت",
-   "headline_en": "Iran, Gaza and Lebanon on agenda of Trump-Eisenkot meeting",
-   "summary_ar": "يستعد رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت للقاء الرئيس الأمريكي دونالد ترامب في منتجع مارالاغو، في أول اجتماع بينهما بعد خلافته لنتنياهو. وتتصدر إيران جدول الأعمال إلى جانب غزة ولبنان وسوريا. وتختلف التغطيات في تقدير أهمية اللقاء ومدى اختلاف موقف آيزنكوت عن سلفه.",
-   "summary_en": "New Israeli Prime Minister Gadi Eisenkot is preparing to meet US President Donald Trump at Mar-a-Lago, their first meeting since he succeeded Netanyahu. Iran tops the agenda alongside Gaza, Lebanon and Syria. Coverage differs on the meeting's significance and how far Eisenkot departs from his predecessor.",
-   "first_seen": "2026-12-18T14:08:02Z",
-   "last_updated": "2026-12-19T18:59:59Z",
-   "article_count": 6,
-   "outlet_count": 5,
-   "coverage": {
-    "uae": 2,
     "israel": 2,
     "iran-allies": 1,
     "united-states": 1
@@ -418,145 +388,187 @@
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 25,
+   "emotion_avg": 21,
    "emotion_by_camp": {
-    "uae": 22,
-    "israel": 18,
+    "uae": 20,
+    "israel": 10,
     "iran-allies": 55,
-    "united-states": 15
+    "united-states": 10
    },
    "tags": [
-    "Iran",
     "Israel",
     "United States",
+    "Iran",
     "Gaza"
    ],
    "tags_ar": [
-    "إيران",
     "إسرائيل",
     "الولايات المتحدة",
+    "إيران",
     "غزة"
    ],
-   "image": null
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v2/2026/12/10/1910198/1200/630/1-1910198.png",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912397-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D8%B3%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA"
+   }
   },
   {
-   "id": "83d73d6c71cc",
-   "headline_ar": "احتجاجات جديدة في فرنسا بمشاركة محدودة وسط انتشار أمني كثيف",
-   "headline_en": "New protests in France draw limited turnout amid heavy security deployment",
-   "summary_ar": "شهدت فرنسا يوم السبت احتجاجات جديدة، فيما نشرت الحكومة 70 ألف شرطي وحظرت التجمعات في مناطق واسعة، وغطّت متاجر واجهاتها بألواح خشبية قبيل عيد الميلاد. وأحصت وزارة الداخلية 3600 متظاهر بينهم 600 في باريس قبل الظهر، بحسب فرانس 24، وتحدثت عدة وسائل عن ضعف المشاركة.",
-   "summary_en": "France saw new protests on Saturday as the government deployed 70,000 police and banned gatherings in large areas, while shops boarded up windows ahead of Christmas. The interior ministry counted 3,600 protesters, 600 of them in Paris, by early afternoon, per France 24, and several outlets reported weak turnout.",
-   "first_seen": "2026-12-18T22:19:40Z",
-   "last_updated": "2026-12-19T18:59:21Z",
+   "id": "c5c8dfe57d4a",
+   "headline_ar": "الرئيس الكوبي يتوعد أي معتدٍ بـ\"الجحيم على الأرض\" ردا على تهديدات ترامب",
+   "headline_en": "Cuban president vows 'hell on earth' for any aggressor after Trump threats",
+   "summary_ar": "توعد الرئيس الكوبي ميغيل دياز كانيل أي جهة تعتدي على بلاده بـ\"الجحيم على الأرض\"، مؤكدا في الوقت نفسه أن كوبا لا تسعى إلى مواجهة مع الولايات المتحدة وأنها مستعدة للحوار. وجاءت تصريحاته أمام النواب غداة قول ترامب إن أمرا \"بالغ الأهمية وإيجابيا\" سيحدث في كوبا، وسط تكهنات بعمل عسكري أمريكي وعقوبات وحصار نفطي مشدد منذ يناير.",
+   "summary_en": "Cuban President Miguel Díaz-Canel vowed 'hell on earth' for any aggressor, while stressing Cuba does not seek confrontation with the US and remains open to dialogue. He spoke to lawmakers a day after Trump said something 'very significant and positive' would happen in Cuba, amid speculation about US military action and tightened sanctions and an oil blockade since January.",
+   "first_seen": "2026-12-19T17:46:22Z",
+   "last_updated": "2026-12-20T04:43:34Z",
    "article_count": 6,
    "outlet_count": 5,
    "coverage": {
     "united-states": 1,
-    "european": 2,
-    "saudi-arabia": 1,
-    "uae": 1,
-    "iran-allies": 1
+    "saudi-arabia": 2,
+    "qatar": 2,
+    "uae": 1
    },
    "missing_camps": [
-    "qatar",
+    "iran-allies",
     "israel",
+    "european",
     "independent"
    ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "qatar",
-     "israel"
-    ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
-   },
-   "emotion_avg": 25,
+   "blindspot": null,
+   "emotion_avg": 29,
    "emotion_by_camp": {
-    "united-states": 15,
-    "european": 12,
-    "saudi-arabia": 55,
-    "uae": 30,
-    "iran-allies": 25
+    "united-states": 25,
+    "saudi-arabia": 28,
+    "qatar": 38,
+    "uae": 20
    },
    "tags": [
-    "France",
-    "Protests",
-    "Security",
-    "Economy"
+    "Cuba",
+    "United States",
+    "Trump",
+    "Military threats"
    ],
    "tags_ar": [
-    "فرنسا",
-    "احتجاجات",
-    "الأمن",
-    "الاقتصاد"
+    "كوبا",
+    "الولايات المتحدة",
+    "ترامب",
+    "تهديدات عسكرية"
    ],
    "image": {
-    "url": "https://s.france24.com/media/display/af5db17c-fbb2-11f1-9367-216aed18483f/w:1024/p:16x9/AR-20261219-140811-140933-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%AC%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D9%88%D8%B3%D8%B7-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A3%D9%85%D9%86%D9%8A-%D9%85%D9%83%D8%AB%D9%81"
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/ccc-1797709257.jpg?resize=1920%2C1280&quality=80",
+    "outlet_id": "al-jazeera-arabic",
+    "article_url": "https://www.aljazeera.net/news/2026/12/19/%d8%a7%d9%84%d8%ac%d8%ad%d9%8a%d9%85-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d8%b1%d8%b6-%d8%a8%d8%a7%d9%86%d8%aa%d8%b8%d8%a7%d8%b1-%d8%a3%d9%8a-%d9%85%d8%b9%d8%aa%d8%af?traffic_source=rss"
    }
   },
   {
-   "id": "0208ccec578b",
-   "headline_ar": "قتلى في غارات وإطلاق نار إسرائيلي على مناطق متفرقة من قطاع غزة",
-   "headline_en": "Palestinians killed in Israeli strikes and gunfire across the Gaza Strip",
-   "summary_ar": "أفادت التغطية بمقتل فلسطينيين في غارات وقصف وإطلاق نار إسرائيلي على مناطق عدة في قطاع غزة، منها خان يونس والمغازي ودير البلح. وتباينت الحصائل المنقولة بين المنافذ، واستندت جميعها إلى مصادر طبية وفلسطينية.",
-   "summary_en": "Coverage reported Palestinians killed by Israeli strikes, shelling and gunfire across Gaza, including Khan Younis, Maghazi and Deir al-Balah. Reported tolls differed between outlets, all citing Palestinian and medical sources.",
-   "first_seen": "2026-12-19T02:10:00Z",
-   "last_updated": "2026-12-19T18:44:14Z",
+   "id": "62df8e23e27d",
+   "headline_ar": "محمد بن زايد وآيزنكوت يبحثان هاتفيا العلاقات الثنائية",
+   "headline_en": "UAE President Mohamed bin Zayed and Israeli PM Eisenkot discuss bilateral ties by phone",
+   "summary_ar": "أجرى رئيس الإمارات محمد بن زايد يوم السبت اتصالا هاتفيا مع رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت، هنأه فيه بتولي منصبه وبحثا العلاقات الثنائية وسبل تطويرها. وأعرب آيزنكوت عن شكره وحرصه على تعزيز العلاقات. وجاء الاتصال بعد زيارة وزير الخارجية الإسرائيلي يائير لابيد إلى أبوظبي.",
+   "summary_en": "On Saturday, UAE President Mohamed bin Zayed phoned new Israeli Prime Minister Gadi Eisenkot, congratulating him on taking office; they discussed bilateral relations and ways to develop them. Eisenkot thanked him and stressed his commitment to strengthening ties. The call followed Israeli Foreign Minister Yair Lapid's visit to Abu Dhabi.",
+   "first_seen": "2026-12-19T20:01:58Z",
+   "last_updated": "2026-12-20T02:16:21Z",
+   "article_count": 5,
+   "outlet_count": 5,
+   "coverage": {
+    "iran-allies": 1,
+    "european": 1,
+    "uae": 2,
+    "qatar": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 10,
+   "emotion_by_camp": {
+    "iran-allies": 30,
+    "european": 5,
+    "uae": 5,
+    "qatar": 5
+   },
+   "tags": [
+    "UAE",
+    "Israel",
+    "Normalization",
+    "Diplomacy"
+   ],
+   "tags_ar": [
+    "الإمارات",
+    "إسرائيل",
+    "التطبيع",
+    "دبلوماسية"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912391/1200/630/1-1912391.jpeg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912392-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9"
+   }
+  },
+  {
+   "id": "ef21e3953a75",
+   "headline_ar": "الزيدي يزور جرف الصخر بعد خروج كتائب حزب الله: تغطية تنقسم بين الأمن والتحرير",
+   "headline_en": "Zaidi visits Jurf al-Sakhr after Kataib Hezbollah exit: coverage split between security and liberation",
+   "summary_ar": "زار رئيس الوزراء العراقي علي الزيدي منطقة جرف الصخر (جرف النصر) في محافظة بابل وعقد اجتماعاً أمنياً، بعد خروج كتائب حزب الله منها بحسب بعض التغطيات. ركزت وسائل إعلام إماراتية على جهاز تشويش مضاد للمسيّرات ظهر مع حمايته، فيما ركزت وسائل إعلام حليفة لإيران على وضع الألوية تحت مظلة الحشد الشعبي وحقوق المقاتلين.",
+   "summary_en": "Iraqi PM Ali al-Zaidi visited Jurf al-Sakhr (Jurf al-Nasr) in Babil province and held a security meeting, after Kataib Hezbollah's exit according to some coverage. UAE-backed outlets focused on an anti-drone jammer carried by his guards, while Iran-allied outlets stressed bringing brigades under the Popular Mobilization umbrella and fighters' rights.",
+   "first_seen": "2026-12-18T13:30:00Z",
+   "last_updated": "2026-12-19T20:00:00Z",
    "article_count": 6,
    "outlet_count": 5,
    "coverage": {
     "iran-allies": 3,
-    "israel": 1,
-    "uae": 1,
+    "uae": 2,
     "saudi-arabia": 1
    },
    "missing_camps": [
     "qatar",
+    "israel",
     "european",
     "united-states",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 44,
+   "emotion_avg": 28,
    "emotion_by_camp": {
-    "iran-allies": 70,
-    "israel": 10,
-    "uae": 20,
-    "saudi-arabia": 25
+    "iran-allies": 28,
+    "uae": 28,
+    "saudi-arabia": 30
    },
    "tags": [
-    "Gaza",
-    "Israel",
-    "Casualties",
-    "Humanitarian"
+    "Iraq",
+    "Kataib Hezbollah",
+    "Popular Mobilization Forces",
+    "Security"
    ],
    "tags_ar": [
-    "غزة",
-    "إسرائيل",
-    "ضحايا",
-    "الوضع الإنساني"
+    "العراق",
+    "كتائب حزب الله",
+    "الحشد الشعبي",
+    "الأمن"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/16/1911778/1200/630/1-1911778.JPG",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912331/1200/630/1-1912331.jpeg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1912307-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9-4-%D9%82%D8%AA%D9%84%D9%89-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84%D8%A7%D9%86-%D9%88%D9%88%D9%81%D8%A7%D8%A9-%D8%B1%D8%B6%D9%8A%D8%B9%D8%A9-%D8%A8%D9%81%D8%B9%D9%84-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF"
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912333-%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%BA%D8%B1%D9%8A%D8%A8-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1"
    }
   },
   {
    "id": "8ac0444a4d5c",
-   "headline_ar": "مجلس الأمن يتبنى القرار الفرنسي بشأن الانسحاب التدريجي لليونيفيل من لبنان",
-   "headline_en": "UN Security Council adopts French resolution on gradual UNIFIL withdrawal from Lebanon",
-   "summary_ar": "تبنى مجلس الأمن يوم الجمعة قراراً صاغته فرنسا يسمح لقوة اليونيفيل بمواصلة مهام محدودة حتى انسحابها النهائي من جنوب لبنان بنهاية 2027. وتختلف التغطيات بين من يصف القرار بأنه إبقاء أو تمديد للقوة، ومن يؤكد أنه إنهاء نهائي لولايتها.",
-   "summary_en": "On Friday the Security Council adopted a French-drafted resolution letting UNIFIL continue limited tasks until its final withdrawal from south Lebanon by the end of 2027. Coverage differs on whether this keeps or extends the force, or definitively ends its mandate.",
+   "headline_ar": "مجلس الأمن يقر قرارا ينظم انسحاب اليونيفيل من لبنان حتى نهاية 2027",
+   "headline_en": "UN Security Council adopts resolution organising UNIFIL's withdrawal from Lebanon by end of 2027",
+   "summary_ar": "تبنى مجلس الأمن الدولي يوم الجمعة قرارا صاغته فرنسا يحدد جدولا لانسحاب قوة اليونيفيل من جنوب لبنان على أن يكتمل بحلول نهاية 2027، مع مواصلة مهام محدودة خلال الفترة الانتقالية. واختلفت التغطيات بين من قدمه كتمديد يمنع الفراغ الأمني ومن قدمه كإنهاء نهائي للتفويض.",
+   "summary_en": "On Friday the UN Security Council adopted a French-drafted resolution setting a timetable for UNIFIL's withdrawal from south Lebanon, to be completed by end-2027, with limited tasks continuing in the meantime. Coverage split between presenting it as an extension that averts a security vacuum and as a final end to the mandate.",
    "first_seen": "2026-12-18T16:36:14Z",
-   "last_updated": "2026-12-19T15:23:29Z",
-   "article_count": 6,
+   "last_updated": "2026-12-19T16:59:06Z",
+   "article_count": 7,
    "outlet_count": 5,
    "coverage": {
+    "european": 2,
     "uae": 1,
-    "european": 1,
     "iran-allies": 1,
     "israel": 2,
     "united-states": 1
@@ -575,12 +587,12 @@
     "note_en": "Widely covered, but not by Saudi-backed outlets and Qatari-backed outlets.",
     "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
    },
-   "emotion_avg": 22,
+   "emotion_avg": 21,
    "emotion_by_camp": {
-    "uae": 45,
-    "european": 15,
+    "european": 18,
+    "uae": 40,
     "iran-allies": 5,
-    "israel": 28,
+    "israel": 30,
     "united-states": 10
    },
    "tags": [
@@ -602,68 +614,11 @@
    }
   },
   {
-   "id": "d769e8447710",
-   "headline_ar": "روبيو يمهد لترحيل آلاف اللاجئين الصوماليين غير الحاصلين على الإقامة الدائمة في الولايات المتحدة",
-   "headline_en": "Rubio paves the way for deporting thousands of Somali refugees without permanent residency in the US",
-   "summary_ar": "أصدر وزير الخارجية الأمريكي ماركو روبيو قراراً يتيح لوزارة الأمن الداخلي بدء ترحيل لاجئين صوماليين لم يحصلوا على البطاقة الخضراء، مستنداً إلى عواقب سلبية على السياسة الخارجية وتهديد إرهابي من الصومال. وتقدّر التغطية عدد المشمولين بنحو 4400 شخص، فيما انتقدت منظمة معنية باللاجئين القرار.",
-   "summary_en": "US Secretary of State Marco Rubio issued a decision allowing the Department of Homeland Security to begin deporting Somali refugees who have not obtained green cards, citing serious foreign-policy consequences and a terrorist threat from Somalia. Coverage puts the number affected at about 4,400, while a refugee organisation criticised the move.",
-   "first_seen": "2026-12-19T02:05:02Z",
-   "last_updated": "2026-12-19T14:47:16Z",
-   "article_count": 6,
-   "outlet_count": 5,
-   "coverage": {
-    "israel": 2,
-    "european": 1,
-    "qatar": 1,
-    "uae": 1,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "iran-allies",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "saudi-arabia",
-     "iran-allies"
-    ],
-    "note_en": "Widely covered, but not by Saudi-backed outlets and outlets aligned with Iran and its allies.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
-   },
-   "emotion_avg": 27,
-   "emotion_by_camp": {
-    "israel": 15,
-    "european": 25,
-    "qatar": 15,
-    "uae": 35,
-    "united-states": 55
-   },
-   "tags": [
-    "United States",
-    "Somalia",
-    "Refugees",
-    "Immigration"
-   ],
-   "tags_ar": [
-    "الولايات المتحدة",
-    "الصومال",
-    "اللاجئون",
-    "الهجرة"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912297/1200/630/1-1912297.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1912298-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-%D8%AC%D9%86%D8%B3%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%A3%D9%85%D9%86%D9%8A%D8%A9"
-   }
-  },
-  {
    "id": "50f163ef0565",
-   "headline_ar": "مطالبات بتحقيق دولي في القصف الإسرائيلي على موقع لقوة «أندوف» في سوريا أودى بأربعة جنود نيباليين",
-   "headline_en": "Calls for an international probe into the Israeli shelling of an UNDOF post in Syria that killed four Nepali peacekeepers",
-   "summary_ar": "أصابت قذيفة مدفعية إسرائيلية موقعاً لقوة الأمم المتحدة لمراقبة فض الاشتباك (أندوف) قرب جبل الشيخ جنوبي سوريا، فقُتل أربعة جنود نيباليين وأصيب آخرون. أقر الجيش الإسرائيلي بأنه خطأ، فيما طالبت سوريا ونيبال بتحقيق دولي ومحاسبة، وأدان مجلس الأمن الهجوم.",
-   "summary_en": "An Israeli artillery shell hit a UN Disengagement Observer Force (UNDOF) post near Mount Hermon in southern Syria, killing four Nepali peacekeepers and wounding others. The Israeli army said it was an error, while Syria and Nepal demanded an international probe and accountability, and the UN Security Council condemned the attack.",
+   "headline_ar": "مقتل 4 جنود نيباليين من قوة الأندوف بقذيفة إسرائيلية في جنوب سوريا",
+   "headline_en": "Four Nepali UNDOF peacekeepers killed by Israeli shell in southern Syria",
+   "summary_ar": "قُتل أربعة جنود نيباليين من قوة الأمم المتحدة لمراقبة فض الاشتباك (الأندوف) وأصيب آخرون بقذيفة مدفعية إسرائيلية أصابت موقعاً أممياً قرب جبل الشيخ جنوبي سوريا. قال الجيش الإسرائيلي إن الأمر خطأ في إطلاق النار، فيما طالبت سوريا ونيبال بتحقيق دولي ومحاسبة، وأدان مجلس الأمن الهجوم.",
+   "summary_en": "Four Nepali peacekeepers from the UN Disengagement Observer Force (UNDOF) were killed and others wounded when an Israeli artillery shell hit a UN position near Mount Hermon in southern Syria. The Israeli army called it a firing error, while Syria and Nepal demanded an international investigation and accountability, and the UN Security Council condemned the attack.",
    "first_seen": "2026-12-18T19:11:36Z",
    "last_updated": "2026-12-19T13:01:26Z",
    "article_count": 7,
@@ -689,13 +644,13 @@
     "note_en": "Widely covered, but not by Qatari-backed outlets and European public broadcasters.",
     "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر وهيئات البث العامة الأوروبية."
    },
-   "emotion_avg": 31,
+   "emotion_avg": 34,
    "emotion_by_camp": {
-    "israel": 25,
-    "uae": 20,
-    "saudi-arabia": 30,
-    "united-states": 20,
-    "iran-allies": 80
+    "israel": 20,
+    "uae": 25,
+    "saudi-arabia": 35,
+    "united-states": 25,
+    "iran-allies": 85
    },
    "tags": [
     "Syria",
@@ -706,7 +661,7 @@
    "tags_ar": [
     "سوريا",
     "إسرائيل",
-    "قوات حفظ السلام",
+    "حفظ السلام الأممي",
     "نيبال"
    ],
    "image": {
@@ -716,73 +671,21 @@
    }
   },
   {
-   "id": "9f4c938c954b",
-   "headline_ar": "غارة إسرائيلية بمسيّرة تقتل شخصين في جنوب لبنان بعد أسابيع بلا قتلى",
-   "headline_en": "Israeli drone strike kills two in southern Lebanon after weeks without fatalities",
-   "summary_ar": "قُتل شخصان في غارة لمسيّرة إسرائيلية على طريق الجرمق–العيشية في جنوب لبنان، وفق الوكالة الوطنية للإعلام. وتقول الوكالة إن الغارة استهدفت سيارة، فيما نقلت سكاي نيوز عربية عن الجيش الإسرائيلي أنه استهدف عنصرين من حزب الله على دراجة نارية. وتأتي الغارة وسط تعثر تنفيذ اتفاق الإطار اللبناني-الإسرائيلي الموقع في يونيو.",
-   "summary_en": "Two people were killed in an Israeli drone strike on the Jarmaq–Aishiyeh road in southern Lebanon, according to Lebanon's National News Agency. The agency says a car was hit, while Sky News Arabia cites the Israeli army saying it targeted two Hezbollah members on a motorcycle. The strike comes as the June Lebanon-Israel framework agreement stalls.",
-   "first_seen": "2026-12-19T09:37:07Z",
-   "last_updated": "2026-12-19T15:04:39Z",
-   "article_count": 3,
-   "outlet_count": 3,
+   "id": "35c0efc1adbc",
+   "headline_ar": "ميلانيا ترامب تطالب النائب توماس ماسي بالاعتذار بعد تلميحاته بشأن ملفات إبستين",
+   "headline_en": "Melania Trump demands apology from Rep. Thomas Massie over his Epstein files insinuations",
+   "summary_ar": "طالبت السيدة الأميركية الأولى ميلانيا ترامب عبر منصة إكس النائب الجمهوري توماس ماسي بالاعتذار، واصفة تلميحاته بأنها أكاذيب. وكان ماسي قد ألمح إلى أن ترامب استخدم الفيتو ضد قانون الكشف عن ملفات إبستين لاحتوائها على معلومات محرجة لميلانيا، بعدما تجاوز الكونغرس الفيتو بغالبية ساحقة.",
+   "summary_en": "US First Lady Melania Trump used X to demand an apology from Republican Rep. Thomas Massie, calling his insinuations lies. Massie had suggested Trump vetoed a bill to release more Epstein files because they hold embarrassing information about Melania, after Congress overrode the veto by a large majority.",
+   "first_seen": "2026-12-19T23:28:21Z",
+   "last_updated": "2026-12-20T01:26:00Z",
+   "article_count": 4,
+   "outlet_count": 4,
    "coverage": {
-    "uae": 2,
-    "iran-allies": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "israel",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "uae",
-     "iran-allies"
-    ],
-    "note_en": "Covered almost only by Emirati-backed outlets and outlets aligned with Iran and its allies.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام المحسوبة على إيران وحلفائها."
-   },
-   "emotion_avg": 50,
-   "emotion_by_camp": {
-    "uae": 38,
-    "iran-allies": 75
-   },
-   "tags": [
-    "Lebanon",
-    "Israel",
-    "Hezbollah"
-   ],
-   "tags_ar": [
-    "لبنان",
-    "إسرائيل",
-    "حزب الله"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912360/1200/630/1-1912360.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1912361-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AF%D8%A7%D9%85%D9%8A%D8%A9-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86"
-   }
-  },
-  {
-   "id": "92251200d117",
-   "headline_ar": "اليابان تحذر من زلزال كبير بعد هزة قوية قبالة هوكايدو",
-   "headline_en": "Japan warns of major quake after strong tremor off Hokkaido",
-   "summary_ar": "ضرب زلزال بقوة 7.4 درجة قبالة جزيرة هوكايدو شمال اليابان دون خطر تسونامي، وفق وكالة الأرصاد الجوية اليابانية. أصدرت الوكالة لاحقاً تحذيراً من احتمال وقوع زلزال هائل يشمل هوكايدو و6 محافظات أخرى، داعية السكان إلى الحذر نحو أسبوع، مع التأكيد أن التحذير ليس تنبؤاً ولا يتضمن إخلاء.",
-   "summary_en": "A magnitude 7.4 earthquake struck off Hokkaido in northern Japan with no tsunami risk, according to the Japan Meteorological Agency. The agency later issued a warning of a possible huge quake covering Hokkaido and 6 other prefectures, urging caution for about a week, while stressing the warning is not a prediction and involves no evacuation.",
-   "first_seen": "2026-12-19T04:37:41Z",
-   "last_updated": "2026-12-19T09:27:23Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "qatar": 1,
+    "saudi-arabia": 2,
     "uae": 2
    },
    "missing_camps": [
-    "saudi-arabia",
+    "qatar",
     "iran-allies",
     "israel",
     "european",
@@ -792,41 +695,91 @@
    "blindspot": {
     "kind": "only",
     "camps": [
-     "qatar",
+     "saudi-arabia",
      "uae"
     ],
-    "note_en": "Covered almost only by Qatari-backed outlets and Emirati-backed outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من الإمارات."
+    "note_en": "Covered almost only by Saudi-backed outlets and Emirati-backed outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من الإمارات."
    },
-   "emotion_avg": 22,
+   "emotion_avg": 31,
    "emotion_by_camp": {
-    "qatar": 20,
-    "uae": 22
+    "saudi-arabia": 30,
+    "uae": 32
    },
    "tags": [
-    "Japan",
-    "Earthquake",
-    "Natural Disasters"
+    "US Politics",
+    "Epstein Files",
+    "Trump",
+    "Congress"
    ],
    "tags_ar": [
-    "اليابان",
-    "زلزال",
-    "كوارث طبيعية"
+    "السياسة الأميركية",
+    "ملفات إبستين",
+    "ترامب",
+    "الكونغرس"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v6/2023/03/16/1605499/1200/630/1-1605499.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1912304-%D8%B7%D9%88%D9%83%D9%8A%D9%88-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%B2%D9%84%D8%B2%D8%A7%D9%84-%D9%83%D8%A8%D9%8A%D8%B1-%D8%B9%D9%82%D8%A8-%D9%87%D8%B2%D8%A9-%D8%A8%D9%82%D9%88%D8%A9-7-4-%D8%AF%D8%B1%D8%AC%D8%A9-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D9%87%D9%88%D9%83%D8%A7%D9%8A%D8%AF%D9%88"
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918703.png.webp?VersionId=cFIm6kSSEwRS8Vstb8geViOI4n9PcYQj",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5354728"
    }
   },
   {
-   "id": "801e2ab9a99c",
-   "headline_ar": "ترامب يلوّح بسحب القوات الأميركية من كوريا الجنوبية",
-   "headline_en": "Trump threatens to withdraw US troops from South Korea",
-   "summary_ar": "لوّح الرئيس الأميركي دونالد ترامب بسحب القوات الأميركية من كوريا الجنوبية ما لم تدفع سيول المزيد وتعالج الفائض التجاري، وذلك قبيل لقائه الرئيس الكوري الجنوبي لي جيه ميونغ في فلوريدا. وتحدث ترامب أيضاً عن علاقته الجيدة بكيم جونغ أون واحتمال لقائه العام المقبل.",
-   "summary_en": "US President Donald Trump threatened to pull US troops out of South Korea unless Seoul pays more and addresses its trade surplus, around his meeting with South Korean President Lee Jae-myung in Florida. Trump also cited his good relationship with Kim Jong Un and a possible meeting next year.",
-   "first_seen": "2026-12-18T22:19:55Z",
-   "last_updated": "2026-12-19T05:41:54Z",
+   "id": "8f98620e76f8",
+   "headline_ar": "احتجاجات غلاء المعيشة في فرنسا: مشاركة محدودة وانتشار أمني كثيف",
+   "headline_en": "France cost-of-living protests: limited turnout and heavy security deployment",
+   "summary_ar": "شهدت فرنسا يوم السبت احتجاجات جديدة على غلاء المعيشة في عدة مدن، وسط انتشار أمني واسع وحظر لمسيرة في باريس مع السماح بتجمع ثابت شرقي العاصمة. وأفادت التغطية بتوقيف مئات الأشخاص واستخدام الغاز المسيل للدموع، فيما وصفت بعض المنافذ المشاركة بالضعيفة.",
+   "summary_en": "France saw new Saturday protests over the cost of living in several cities, amid a large security deployment and a ban on a Paris march, with a static rally allowed in the east of the capital. Coverage reported hundreds of arrests and tear gas use, while some outlets described turnout as weak.",
+   "first_seen": "2026-12-19T12:00:51Z",
+   "last_updated": "2026-12-19T21:26:35Z",
+   "article_count": 6,
+   "outlet_count": 4,
+   "coverage": {
+    "european": 2,
+    "saudi-arabia": 2,
+    "united-states": 1,
+    "uae": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "iran-allies",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 30,
+   "emotion_by_camp": {
+    "european": 18,
+    "saudi-arabia": 45,
+    "united-states": 15,
+    "uae": 40
+   },
+   "tags": [
+    "France",
+    "Protests",
+    "Cost of Living",
+    "Security"
+   ],
+   "tags_ar": [
+    "فرنسا",
+    "احتجاجات",
+    "غلاء المعيشة",
+    "الأمن"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/b2b921d4-fbbd-11f1-8d24-93f4f5b28d02/w:1024/p:16x9/AR-20261219-150258-150537-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%B9%D8%A8%D8%A6%D8%A9-%D8%B6%D8%B9%D9%8A%D9%81%D8%A9-%D9%88%D8%AA%D8%A3%D9%87%D8%A8-%D8%A3%D9%85%D9%86%D9%8A-%D9%85%D9%83%D8%AB%D9%81"
+   }
+  },
+  {
+   "id": "b2eaa2d779f4",
+   "headline_ar": "زرع أول جهاز لتنظيم ضربات القلب لشمبانزي في فلوريدا",
+   "headline_en": "First pacemaker implanted in a chimpanzee in Florida",
+   "summary_ar": "خضع الشمبانزي \"روجر\" البالغ 35 عاما، الذي يعيش في محمية \"أنقذوا الشمبانزي\" بفلوريدا، لعملية زرع جهاز لتنظيم ضربات القلب، في سابقة هي الأولى لشمبانزي. وكشف فحص روتيني تباطؤا في نبضه، فزرع فريق من أطباء القلب البشريين والبيطريين جهازا من شركة \"ميدترونيك\" داخل البطين الأيمن مباشرة.",
+   "summary_en": "Roger, a 35-year-old chimpanzee at the Save the Chimps sanctuary in Florida, became the first chimpanzee to receive a pacemaker. A routine check revealed a slowed heart rate, and a team of human and veterinary cardiologists implanted a Medtronic device directly into his right ventricle.",
+   "first_seen": "2026-12-19T12:26:38Z",
+   "last_updated": "2026-12-20T03:06:18Z",
    "article_count": 4,
    "outlet_count": 3,
    "coverage": {
@@ -850,78 +803,134 @@
     "note_en": "Covered almost only by Emirati-backed outlets and US-based outlets.",
     "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
    },
-   "emotion_avg": 26,
+   "emotion_avg": 15,
    "emotion_by_camp": {
-    "uae": 28,
-    "united-states": 20
+    "uae": 15,
+    "united-states": 15
    },
    "tags": [
-    "South Korea",
-    "United States",
-    "North Korea",
-    "Military"
+    "Science",
+    "Animals",
+    "Health",
+    "United States"
    ],
    "tags_ar": [
-    "كوريا الجنوبية",
-    "الولايات المتحدة",
-    "كوريا الشمالية",
-    "عسكري"
+    "علوم",
+    "حيوانات",
+    "صحة",
+    "الولايات المتحدة"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912287/1200/630/1-1912287.jpg",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912346/1200/630/1-1912346.jpeg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1912288-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%B9-%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA"
+    "article_url": "https://www.skynewsarabia.com/technology/1912347-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%AC%D9%87%D8%A7%D8%B2-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%82%D9%84%D8%A8-%D8%B4%D9%85%D8%A8%D8%A7%D9%86%D8%B2%D9%8A"
    }
   },
   {
-   "id": "0d63acbd87b5",
-   "headline_ar": "رضائي يعلق على تصريحات عسكريين أميركيين بشأن حرب إيران",
-   "headline_en": "Iran's Rezaei comments on US servicemembers' remarks about the Iran war",
-   "summary_ar": "علّق محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني بحسب قناة العالم، على تصريحات عسكريين أميركيين بشأن الحرب على إيران. وتنقل وسائل إعلام حليفة لإيران أنه قال في منشور على منصة إكس إن بعض الجنود الأميركيين لم يعودوا يتحملون جرائم الحرب التي ترتكبها بلادهم، وإن المسؤولين عنها سيدفعون الثمن. أما CNN بالعربية فاكتفت بعنوان يشير إلى تعليقه على تصريحات ضابط في القوات الجوية الأميركية.",
-   "summary_en": "Mohsen Rezaei, described by Al-Alam as secretary of Iran's Supreme National Security Council, commented on remarks by US military personnel about the war on Iran. Iran-allied outlets report he wrote on X that some US troops can no longer bear the war crimes their country commits, and that those responsible will pay. CNN Arabic ran only a headline saying he commented on a US Air Force officer's remarks.",
-   "first_seen": "2026-12-18T21:08:56Z",
-   "last_updated": "2026-12-19T05:12:29Z",
-   "article_count": 4,
+   "id": "d291aac2f6ca",
+   "headline_ar": "غارات سعودية على صنعاء توقع قتلى وجرحى وردّ حوثي على منشآت سعودية",
+   "headline_en": "Saudi strikes on Sanaa cause casualties as Houthis hit Saudi facilities",
+   "summary_ar": "شنّ الطيران السعودي غارات على صنعاء استهدفت محطة غاز وطريقاً، وأسفرت عن قتلى وجرحى بحسب وسائل إعلام حوثية. وأعلن الحوثيون استهداف محطات كهرباء ومنشآت في جنوب السعودية رداً على ذلك، دون تأكيد سعودي فوري.",
+   "summary_en": "Saudi aircraft struck Sanaa, hitting a gas station and a road and causing deaths and injuries, according to Houthi media. The Houthis said they hit power stations and facilities in southern Saudi Arabia in response, with no immediate Saudi confirmation.",
+   "first_seen": "2026-12-19T14:47:12Z",
+   "last_updated": "2026-12-19T23:31:25Z",
+   "article_count": 5,
    "outlet_count": 3,
    "coverage": {
-    "united-states": 1,
-    "iran-allies": 3
+    "iran-allies": 4,
+    "european": 1
    },
    "missing_camps": [
     "saudi-arabia",
     "qatar",
     "uae",
     "israel",
-    "european",
+    "united-states",
     "independent"
    ],
    "blindspot": {
     "kind": "only",
     "camps": [
      "iran-allies",
-     "united-states"
+     "european"
     ],
-    "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
+    "note_en": "Covered almost only by outlets aligned with Iran and its allies and European public broadcasters.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها وهيئات البث العامة الأوروبية."
    },
-   "emotion_avg": 46,
+   "emotion_avg": 35,
    "emotion_by_camp": {
-    "united-states": 8,
-    "iran-allies": 59
+    "iran-allies": 40,
+    "european": 15
    },
    "tags": [
-    "Iran",
-    "United States",
-    "Iran war",
-    "Military dissent"
+    "Yemen",
+    "Saudi Arabia",
+    "Houthis",
+    "Airstrikes"
    ],
    "tags_ar": [
-    "إيران",
-    "الولايات المتحدة",
-    "حرب إيران",
-    "معارضة عسكرية"
+    "اليمن",
+    "السعودية",
+    "الحوثيون",
+    "غارات جوية"
    ],
-   "image": null
+   "image": {
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2d86/live/1c4df640-fbc0-11f1-9370-d5018922a27d.jpg",
+    "outlet_id": "bbc-news-arabic",
+    "article_url": "https://www.bbc.com/arabic/articles/c639g9wpjkv4o?at_medium=RSS&at_campaign=rss"
+   }
+  },
+  {
+   "id": "8a32ebf2b980",
+   "headline_ar": "تقارير عن دراسة أميركا إسناد مهام في المراقبة الجوية إلى الذكاء الاصطناعي وإدارة الطيران تنفي خطط الاستبدال",
+   "headline_en": "Reports say US is weighing AI for air traffic control tasks; FAA denies plans to replace controllers",
+   "summary_ar": "نقلت وسائل إعلام عن صحيفة نيويورك تايمز أن إدارة الطيران الفيدرالية الأميركية تدرس إسناد بعض مهام المراقبة الجوية إلى الذكاء الاصطناعي. وفي تغطية لاحقة، نقلت سكاي نيوز عربية نفي الإدارة وجود خطط لاستبدال المراقبين البشريين، بينما ركز عنوان العربية على فكرة الاستبدال.",
+   "summary_en": "Outlets relayed a New York Times report that the US Federal Aviation Administration is studying handing some air traffic control tasks to AI. In later coverage, Sky News Arabia carried the FAA's denial of any plan to replace human controllers, while Al Arabiya's headline focused on replacement.",
+   "first_seen": "2026-12-19T13:30:45Z",
+   "last_updated": "2026-12-19T18:18:44Z",
+   "article_count": 4,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 3,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "iran-allies",
+    "israel",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "saudi-arabia",
+     "uae"
+    ],
+    "note_en": "Covered almost only by Saudi-backed outlets and Emirati-backed outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من الإمارات."
+   },
+   "emotion_avg": 16,
+   "emotion_by_camp": {
+    "uae": 17,
+    "saudi-arabia": 15
+   },
+   "tags": [
+    "United States",
+    "Artificial Intelligence",
+    "Aviation"
+   ],
+   "tags_ar": [
+    "الولايات المتحدة",
+    "الذكاء الاصطناعي",
+    "الطيران"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912351/1200/630/1-1912351.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/technology/1912352-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%85%D9%87%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9"
+   }
   }
  ],
  "merged": {

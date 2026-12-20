@@ -1,16 +1,16 @@
 {
  "id": "8ac0444a4d5c",
- "headline_ar": "مجلس الأمن يتبنى القرار الفرنسي بشأن الانسحاب التدريجي لليونيفيل من لبنان",
- "headline_en": "UN Security Council adopts French resolution on gradual UNIFIL withdrawal from Lebanon",
- "summary_ar": "تبنى مجلس الأمن يوم الجمعة قراراً صاغته فرنسا يسمح لقوة اليونيفيل بمواصلة مهام محدودة حتى انسحابها النهائي من جنوب لبنان بنهاية 2027. وتختلف التغطيات بين من يصف القرار بأنه إبقاء أو تمديد للقوة، ومن يؤكد أنه إنهاء نهائي لولايتها.",
- "summary_en": "On Friday the Security Council adopted a French-drafted resolution letting UNIFIL continue limited tasks until its final withdrawal from south Lebanon by the end of 2027. Coverage differs on whether this keeps or extends the force, or definitively ends its mandate.",
+ "headline_ar": "مجلس الأمن يقر قرارا ينظم انسحاب اليونيفيل من لبنان حتى نهاية 2027",
+ "headline_en": "UN Security Council adopts resolution organising UNIFIL's withdrawal from Lebanon by end of 2027",
+ "summary_ar": "تبنى مجلس الأمن الدولي يوم الجمعة قرارا صاغته فرنسا يحدد جدولا لانسحاب قوة اليونيفيل من جنوب لبنان على أن يكتمل بحلول نهاية 2027، مع مواصلة مهام محدودة خلال الفترة الانتقالية. واختلفت التغطيات بين من قدمه كتمديد يمنع الفراغ الأمني ومن قدمه كإنهاء نهائي للتفويض.",
+ "summary_en": "On Friday the UN Security Council adopted a French-drafted resolution setting a timetable for UNIFIL's withdrawal from south Lebanon, to be completed by end-2027, with limited tasks continuing in the meantime. Coverage split between presenting it as an extension that averts a security vacuum and as a final end to the mandate.",
  "first_seen": "2026-12-18T16:36:14Z",
- "last_updated": "2026-12-19T15:23:29Z",
- "article_count": 6,
+ "last_updated": "2026-12-19T16:59:06Z",
+ "article_count": 7,
  "outlet_count": 5,
  "coverage": {
+  "european": 2,
   "uae": 1,
-  "european": 1,
   "iran-allies": 1,
   "israel": 2,
   "united-states": 1
@@ -29,12 +29,12 @@
   "note_en": "Widely covered, but not by Saudi-backed outlets and Qatari-backed outlets.",
   "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
  },
- "emotion_avg": 22,
+ "emotion_avg": 21,
  "emotion_by_camp": {
-  "uae": 45,
-  "european": 15,
+  "european": 18,
+  "uae": 40,
   "iran-allies": 5,
-  "israel": 28,
+  "israel": 30,
   "united-states": 10
  },
  "tags": [
@@ -56,45 +56,31 @@
  },
  "articles": [
   {
-   "outlet_id": "erem-news",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13OHFnN0ZNZTBQZVQ3NTVpQUhOa0JFNWE3cWUwdlBkbG8zekFSUGx3cUtIMmVSdWVYWGh2MEYzVThBTGYyVmFod01hbFpEWVBUMXIxNkNB?oc=5",
-   "title": "انتزعته فرنسا.. توافق دولي على بقاء اليونيفيل يؤجل \"الفراغ\" في جنوب لبنان",
-   "title_en": "Wrested by France.. International consensus on keeping UNIFIL postpones the \"vacuum\" in south Lebanon",
-   "image": "",
-   "publisher_url": "https://www.eremnews.com/news/world/i4sgabx",
-   "photo": "https://cdn.eremnews.com/media/6e8b1a02-e146-4d13-9add-7546c19a640c_v3",
-   "published_at": "2026-12-19T15:23:29Z",
-   "via": "google_news",
-   "emotion": 45,
-   "emotion_label": "charged",
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D9%85%D8%A7%D8%B0%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%82%D9%88%D8%A7%D8%AA-%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D9%85%D9%86-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+   "title": "ماذا بعد انسحاب قوات يونيفيل من لبنان؟",
+   "title_en": "What comes after UNIFIL's withdrawal from Lebanon?",
+   "image": "https://s.france24.com/media/display/f6574d2a-fbc8-11f1-9e02-216aed18483f/w:1024/p:16x9/AR-20261219-171340-171803-CS.jpg",
+   "published_at": "2026-12-19T16:59:06Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "انتزعته فرنسا",
-     "text_en": "Wrested by France",
-     "why_ar": "يصوّر القرار انتصاراً فرنسياً في مواجهة الخصوم",
-     "why_en": "Casts the resolution as a French victory over opponents"
-    },
-    {
-     "text": "يدفعه إلى مزيد من التهور في الداخل اللبناني",
-     "text_en": "pushes it to more recklessness inside Lebanon",
-     "why_ar": "وصف سلبي لسلوك حزب الله",
-     "why_en": "Negative characterisation of Hezbollah's behaviour"
-    },
-    {
-     "text": "ازدواجية السلطة وحمل السلاح",
-     "text_en": "dual authority and bearing arms",
-     "why_ar": "يؤطر سلاح حزب الله كتحدٍ لسيادة الدولة",
-     "why_en": "Frames Hezbollah's arms as a challenge to state sovereignty"
+     "text": "الفراغ الأمني",
+     "text_en": "the security vacuum",
+     "why_ar": "يؤطر الانسحاب كمصدر خطر",
+     "why_en": "Frames the withdrawal as a source of risk"
     }
    ],
-   "framing_ar": "يقدم القرار نجاحاً فرنسياً يمنع الفراغ ويدعم الدولة اللبنانية ضد حزب الله رغم اعتراض إسرائيل.",
-   "framing_en": "Presents the resolution as a French success preventing a vacuum and backing the Lebanese state against Hezbollah despite Israeli objections."
+   "framing_ar": "يطرح الانسحاب كنهاية حقبة تثير أسئلة حول ملء الفراغ الأمني.",
+   "framing_en": "Presents the withdrawal as the end of an era raising questions about filling a security vacuum."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%8A%D9%85%D8%AF%D8%AF-%D8%A8%D8%B9%D8%B6-%D9%85%D9%87%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-2027",
    "title": "مجلس الأمن الدولي يمدد بعض مهمات \"اليونيفيل\" في لبنان لنهاية العام 2027",
-   "title_en": "UN Security Council extends some UNIFIL missions in Lebanon until end of 2027",
+   "title_en": "UN Security Council extends some UNIFIL missions in Lebanon to end of 2027",
    "image": "https://s.france24.com/media/display/1379c060-fb90-11f1-a066-b345180e84f4/w:1024/p:16x9/AR-20261219-082107-082247-CS.jpg",
    "published_at": "2026-12-19T10:41:10Z",
    "via": "rss",
@@ -102,29 +88,64 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "تواصل إسرائيل احتلال مساحات واسعة من المنطقة",
-     "text_en": "Israel continues to occupy wide areas of the region",
-     "why_ar": "يضع القرار في سياق الاحتلال الإسرائيلي",
-     "why_en": "Places the decision in the context of Israeli occupation"
+     "text": "تواصل إسرائيل احتلال مساحات واسعة",
+     "text_en": "Israel continues to occupy wide areas",
+     "why_ar": "يصف الوجود الإسرائيلي بالاحتلال",
+     "why_en": "Labels Israel's presence an occupation"
     }
    ],
-   "framing_ar": "خبر موجز يقدم القرار كتمديد لمهام محددة مع إبراز مطلب لبنان واستمرار الاحتلال الإسرائيلي.",
-   "framing_en": "Brief report framing the resolution as extending specific tasks, highlighting Lebanon's request and continued Israeli occupation."
+   "framing_ar": "يقدم القرار كتمديد جزئي مع إبراز طلب لبنان قوة بديلة والاحتلال الإسرائيلي.",
+   "framing_en": "Frames the resolution as a partial extension, highlighting Lebanon's call for a replacement force and Israeli occupation."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13OHFnN0ZNZTBQZVQ3NTVpQUhOa0JFNWE3cWUwdlBkbG8zekFSUGx3cUtIMmVSdWVYWGh2MEYzVThBTGYyVmFod01hbFpEWVBUMXIxNkNB?oc=5",
+   "title": "انتزعته فرنسا.. توافق دولي على بقاء اليونيفيل يؤجل \"الفراغ\" في جنوب لبنان",
+   "title_en": "Wrested by France.. international consensus on keeping UNIFIL postpones the 'vacuum' in south Lebanon",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/world/i4sgabx",
+   "photo": "https://cdn.eremnews.com/media/6e8b1a02-e146-4d13-9add-7546c19a640c_v3",
+   "published_at": "2026-12-19T15:23:29Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "انتزعته فرنسا",
+     "text_en": "wrested by France",
+     "why_ar": "يصور القرار كانتصار فرنسي",
+     "why_en": "Casts the resolution as a French victory"
+    },
+    {
+     "text": "مزيد من التهور في الداخل اللبناني",
+     "text_en": "more recklessness inside Lebanon",
+     "why_ar": "وصف سلبي لسلوك حزب الله",
+     "why_en": "Negative characterisation of Hezbollah"
+    },
+    {
+     "text": "ازدواجية السلطة وحمل السلاح",
+     "text_en": "dual authority and bearing arms",
+     "why_ar": "يؤطر سلاح حزب الله كتحد للدولة",
+     "why_en": "Frames Hezbollah's arms as a challenge to the state"
+    }
+   ],
+   "framing_ar": "يقدم القرار كنجاح فرنسي يدعم الدولة اللبنانية ضد حزب الله رغم اعتراض إسرائيل.",
+   "framing_en": "Frames the resolution as a French success backing the Lebanese state against Hezbollah despite Israeli objections."
   },
   {
    "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPS2lqeHV5eE5QaklPMVVhb0hOUWV5ZE5hSDZBYkd1WW1PR0lMRXhLLWJqVXEzQTEwQ0dqQWUwRUducnJVZUFKcFphdEI5VkRGaXU4RnMxQ0VYckxHcExVZXRXZmRTT3pNUmlpS3liSjNVQlFja19ib05sU2hHTnRVeWpqNzhIQVlHS3N0UmRGbTNEeVN6Z2hzZWRyQkVLNmxzMVpRQXdFenpaUWFrNVFqdE85SF8xZDFSYzgtNGRaTWtFM3lFeDI2UE9jMGNkN2tZMERKYl9PdmRKdFVkYVJCd3NxMWJYR2p4S0ZNYk5feUJPQ2haWF9ERG5KUnkxaXhPa0Y0U2ZCbmxuTnM3YjZTcEZ4QkE3WklQLWh5bEZyQ1ZNOXc3ZHBxN0NKYWlnVmxhN1JvYXItMFYxS0ZaUHBURHQ2dGw5eF9xZWRoNFBNS0NhdGEyaDg5SzV3SC1XdnhydW96U1BITWo4OVF4eUVfTFVCeHlFR01CMjZsTHNnZ3B6UjFNWndiQnpMd2RzY1piLS1KUGVQdnF6WHpOaU1tRldvczhWUHZyZ1NjanlfT2ZGMm5JTHl3Z1BweGM3cVRNYVgtV2ZYcU0wRV9kT3VBSHRWOWgzTjdSbXVzb1UtSklGMnlEcG1td2J2VTdDQkhVTWd4N0Rn?oc=5",
-   "title": "مجلس الأمن يتبنى مشروع القرار الفرنسي بشأن انسحاب \"اليونيفيل\" من لبنان",
-   "title_en": "Security Council adopts French draft resolution on UNIFIL withdrawal from Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNZ1RRdlZ3Mk1WVlRWd3pLZWNJalpNSGdYeWlpcFJXNE80VGxPU2plVTBhUFVySkRCakR4NlE5WnJBbDF6RG5nTXZ5aG9aUmpJend5cGRiNDNEcXZxdkdVTFdNOXAyOUVONlJDN1V3VFNLbG94YmhZcUgydm9qMnR5YmVGODJ2LVF0eHVmUmIwdmd4ZEJTdTFqbjM2UlNldml2b0tHWVlhdzZwZjU3SGhUbktzVlNaX05XN0RpbG54N0tqb2pDS0RWUTQ0eGFPLTBveUhIejlXb2JFcVNfU1ZCdS1pNTM0d01kUzlWY1NSc094LW1NREtFeDREamQxSUVDVTZjY0lNZ281WlBuWmptdVU2S1hrVC1UQUJzbUpCanBxYTM4M3JoT3YzY1lZYzVSaFUybHlDUHgyNzNCc2lOZmg5M3dVcEZLQ0VoWV9GcWV4NkRfYkxEejFZV3NDNWpNWWJ4TmU4dUIzWUQxcHpVTTZ5YTZfMi1RaURNcEZxaU9FZF9PSXJ6dUhPemlfN1cxUFE4Snd2SDRPZ0tIVkZnYjlJdWRXY2dqX09TWDg2dVBScVNBaDZaVkhCRGdrbFF3YVdWX05NeXR6VmNNU3JYSGY5djdseGRLcVctMC1jMUx5SUk4bmlmRWlRQnpZOTJVQlRyeGk0VDAyenU3N3BoTDBCa1ZuVFotTlpodl93aEVZaFl3cVpPZEZEYUZIc3B6V2xQakhZaEFqd0haYm9zNUZuOTNOSG9fTHVuWWpxc3ZyU0psVWh0TldmNmNuUQ?oc=5",
+   "title": "مجلس الأمن يتبنّى قراراً لتنظيم انسحاب قوات اليونيفيل من لبنان",
+   "title_en": "Security Council adopts resolution to organise UNIFIL's withdrawal from Lebanon",
    "image": "",
-   "publisher_url": "https://www.almayadeen.net/news/politics/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%8A%D8%AA%D8%A8%D9%86%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84",
-   "published_at": "2026-12-18T18:22:14Z",
+   "publisher_url": "https://www.almayadeen.net/episodes-tv/2026/12/19/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%8A%D8%AA%D8%A8%D9%86%D9%89-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D9%85%D9%86-%D9%84%D8%A8%D9%86%D8%A7%D9%86/%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9",
+   "published_at": "2026-12-19T14:43:28Z",
    "via": "google_news",
    "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان إخباري مقتضب يركز على الانسحاب دون تعليق.",
-   "framing_en": "Terse headline focusing on withdrawal without comment.",
+   "framing_ar": "عنوان إخباري محايد يركز على تنظيم الانسحاب.",
+   "framing_en": "Neutral headline focused on organising the withdrawal.",
    "photo": "",
    "photo_tries": 1
   },
@@ -132,52 +153,53 @@
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONUJkbzFDNnlEUjZ2cjB3WXRBZ1Z2U212dVRZVFkxczFiczdQU1hTVXQ3aG5jXzhGTWtZRWVIVkt4dGtQZnNGbmRyb3pkU2xoQUNHSkR5OHk4VzJnOE80QmVTOVhwYWFTQTVXc09SMC1LSHRwTnRubjQ5UFlCYm4yTjBvMG5zNDBOSGc?oc=5",
    "title": "مندوب إسرائيل لدى الأمم المتحدة يرحب بقرار مجلس الأمن: \"يجب نزع سلاح حزب الله، وإزالة التهديد الموجه ضد إسرائيل\"",
-   "title_en": "Israel's UN envoy welcomes Security Council resolution: \"Hezbollah must be disarmed and the threat against Israel removed\"",
+   "title_en": "Israel's UN envoy welcomes Security Council resolution: 'Hezbollah must be disarmed and the threat against Israel removed'",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-1219873e",
    "photo": "https://cdn.i24news.tv/uploads/2d/da/7c/5c/4f/97/32/a8/e5/57/cc/c1/93/7c/0e/20/2dda7c5c4f9732a8e557ccc1937c0e20.jpeg",
    "published_at": "2026-12-18T18:21:08Z",
    "via": "google_news",
-   "emotion": 40,
+   "emotion": 55,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "قدراته الإرهابية",
      "text_en": "its terrorist capabilities",
-     "why_ar": "وصم حزب الله بالإرهاب",
-     "why_en": "Labels Hezbollah as terrorist"
+     "why_ar": "يصف قدرات حزب الله بالإرهابية",
+     "why_en": "Labels Hezbollah's capabilities terrorist"
     },
     {
      "text": "فشلت اليونيفيل في أداء دورها",
      "text_en": "UNIFIL failed to perform its role",
-     "why_ar": "حكم قاطع على أداء القوة الأممية",
-     "why_en": "Sweeping verdict on the UN force's record"
+     "why_ar": "حكم سلبي على القوة الأممية",
+     "why_en": "Negative verdict on the UN force"
     },
     {
-     "text": "التهديد الموجه ضد إسرائيل",
-     "text_en": "the threat directed against Israel",
-     "why_ar": "يقدم إسرائيل كطرف مهدَّد",
-     "why_en": "Presents Israel as the threatened party"
+     "text": "سينتهي الآن بشكل نهائي ودائم",
+     "text_en": "will now end finally and permanently",
+     "why_ar": "يشدد على الإنهاء لا التمديد",
+     "why_en": "Stresses termination rather than extension"
     }
    ],
-   "framing_ar": "يقدم القرار عبر الموقف الإسرائيلي كإنهاء نهائي لليونيفيل ومدخل لنزع سلاح حزب الله والمحادثات المباشرة.",
-   "framing_en": "Frames the resolution through Israel's view as a final end to UNIFIL and a path to Hezbollah's disarmament and direct talks."
+   "framing_ar": "يقدم القرار كإنهاء نهائي لبعثة فاشلة ويركز على نزع سلاح حزب الله.",
+   "framing_en": "Frames the resolution as the final end of a failed mission, focusing on disarming Hezbollah."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQajNSdXo1bXYwa3ZHQjYzT3JWYXQ1c2YzUHcyekZzWVhmdmZLNEtxcTM3U20xS2ZmWC1pSVNfblNGZExNa3FoUW5yLTZPX01ZZ0FrVTVlZm44WkdjV2puRW5Kd3dkWVVoZVdVQTdPVk1DM1hWQlQ3YmQwYTdFYV9fRDVUQ1Nud3YwaXc?oc=5",
    "title": "فرنسا تقدم مشروع قرار للأمم المتحدة يهدف إلى تمديد وجود \"اليونيفيل\" في لبنان لمدة أربعة أشهر",
-   "title_en": "France submits UN draft resolution aiming to extend UNIFIL's presence in Lebanon by four months",
+   "title_en": "France submits UN draft resolution aiming to extend UNIFIL's presence in Lebanon for four months",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-66b96e58",
-   "photo": "https://cdn.i24news.tv/uploads/d6/b2/11/b3/a8/29/9c/33/0f/e3/27/f6/5f/f9/26/7c/d6b211b3a8299c330fe327f65ff9267c.jpg",
    "published_at": "2026-12-18T16:36:14Z",
    "via": "google_news",
-   "emotion": 15,
+   "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يعرض المسودة الفرنسية تقنياً كحل توفيقي لإبطاء الانسحاب في ظل معارضة إسرائيل وأمريكا.",
-   "framing_en": "Technically presents the French draft as a compromise to slow withdrawal amid Israeli and US opposition."
+   "framing_ar": "عنوان إخباري عن مسودة فرنسية سابقة بتمديد قصير.",
+   "framing_en": "Factual headline on an earlier French draft for a short extension.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "al-monitor",
@@ -191,54 +213,62 @@
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "شرح محايد للقرار ونتيجة التصويت كحل وسط يمنح لبنان وقتاً.",
-   "framing_en": "Neutral explainer of the resolution and vote as a compromise giving Lebanon time.",
+   "framing_ar": "يقدم القرار كحل وسط فرنسي بين مطلب لبنان ومعارضة واشنطن وإسرائيل مع تفاصيل التصويت.",
+   "framing_en": "Frames the resolution as a French compromise between Lebanon's request and US-Israeli opposition, with vote details.",
    "photo": "",
    "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "تبنى مجلس الأمن الدولي قراراً صاغته فرنسا بشأن قوة اليونيفيل في لبنان.",
-   "text_en": "The UN Security Council adopted a French-drafted resolution on the UNIFIL force in Lebanon.",
+   "text_ar": "تبنى مجلس الأمن الدولي يوم الجمعة قرارا بشأن قوة اليونيفيل في لبنان.",
+   "text_en": "The UN Security Council adopted a resolution on UNIFIL in Lebanon on Friday.",
    "highlights_ar": [
     "مجلس الأمن الدولي",
-    "صاغته فرنسا"
+    "الجمعة"
    ],
    "highlights_en": [
     "UN Security Council",
-    "French-drafted"
+    "Friday"
    ]
   },
   {
-   "text_ar": "ينظم القرار انسحاب اليونيفيل من جنوب لبنان على أن يكتمل بحلول نهاية عام 2027.",
-   "text_en": "The resolution sets UNIFIL's withdrawal from south Lebanon, to be completed by the end of 2027.",
+   "text_ar": "تغادر اليونيفيل لبنان نهائيا بحلول نهاية عام 2027.",
+   "text_en": "UNIFIL is to leave Lebanon definitively by the end of 2027.",
    "highlights_ar": [
-    "انسحاب اليونيفيل",
     "نهاية عام 2027"
    ],
    "highlights_en": [
-    "withdrawal",
-    "end of 2027"
+    "the end of 2027"
    ]
   },
   {
-   "text_ar": "تواصل اليونيفيل خلال فترة الانسحاب مهاماً محددة ومحدودة مثل إزالة الألغام.",
-   "text_en": "During the withdrawal UNIFIL keeps specific, limited tasks such as demining.",
+   "text_ar": "تقتصر أنشطة القوة خلال فترة الانسحاب على مهام محدودة مثل إزالة الألغام.",
+   "text_en": "During the withdrawal the force's activities are limited to specific tasks such as demining.",
    "highlights_ar": [
-    "مهاماً محددة ومحدودة",
+    "مهام محدودة",
     "إزالة الألغام"
    ],
    "highlights_en": [
-    "specific, limited tasks",
+    "specific tasks",
     "demining"
+   ]
+  },
+  {
+   "text_ar": "فرنسا هي من صاغت مشروع القرار.",
+   "text_en": "France drafted the resolution.",
+   "highlights_ar": [
+    "فرنسا"
+   ],
+   "highlights_en": [
+    "France"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "القرار يُبقي اليونيفيل أو يمدد وجودها ومهامها.",
-   "claim_en": "The resolution keeps UNIFIL or extends its presence and tasks.",
+   "claim_ar": "القرار يمدد وجود اليونيفيل وبعض مهامها حتى 2027",
+   "claim_en": "The resolution extends UNIFIL's presence and some of its tasks until 2027",
    "asserted_by": [
     "european",
     "uae"
@@ -255,40 +285,44 @@
    ]
   },
   {
-   "claim_ar": "إسرائيل رحبت بالقرار لأنه ينهي ولاية اليونيفيل نهائياً.",
-   "claim_en": "Israel welcomed the resolution because it ends UNIFIL's mandate permanently.",
+   "claim_ar": "تفويض اليونيفيل ينتهي نهائيا ودائما ولا تعد فترة الانسحاب تمديدا",
+   "claim_en": "UNIFIL's mandate ends permanently and the withdrawal period is not an extension",
    "asserted_by": [
     "israel"
    ],
    "disputed_by": [
+    "european",
     "uae"
    ],
    "asserted_by_outlets": [
     "i24news-arabic"
    ],
    "disputed_by_outlets": [
-    "erem-news"
+    "erem-news",
+    "france-24-arabic"
    ]
   },
   {
-   "claim_ar": "إسرائيل والولايات المتحدة عارضتا بقاء القوة، وجاء القرار حلاً وسطاً.",
-   "claim_en": "Israel and the US opposed keeping the force, and the resolution was a compromise.",
+   "claim_ar": "إسرائيل تواصل احتلال أراض لبنانية",
+   "claim_en": "Israel continues to occupy Lebanese territory",
    "asserted_by": [
-    "israel",
-    "uae",
-    "united-states"
+    "european",
+    "uae"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "israel"
+   ],
    "asserted_by_outlets": [
-    "al-monitor",
     "erem-news",
-    "i24news-arabic"
+    "france-24-arabic"
    ],
-   "disputed_by_outlets": []
+   "disputed_by_outlets": [
+    "i24news-arabic"
+   ]
   },
   {
-   "claim_ar": "فشلت اليونيفيل في دورها بينما بنى حزب الله قدراته تحت أنظارها.",
-   "claim_en": "UNIFIL failed in its role while Hezbollah built its capabilities under its watch.",
+   "claim_ar": "اليونيفيل فشلت بينما بنى حزب الله قدراته تحت أنظارها",
+   "claim_en": "UNIFIL failed while Hezbollah built its capabilities under its eyes",
    "asserted_by": [
     "israel"
    ],
@@ -305,19 +339,9 @@
  ],
  "word_choices": [
   {
-   "concept_ar": "وصف مضمون القرار",
-   "concept_en": "Describing what the resolution does",
+   "concept_ar": "طبيعة القرار",
+   "concept_en": "Nature of the resolution",
    "terms": [
-    {
-     "term": "بقاء اليونيفيل",
-     "term_en": "UNIFIL remaining",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "erem-news"
-     ]
-    },
     {
      "term": "يمدد بعض مهمات اليونيفيل",
      "term_en": "extends some UNIFIL missions",
@@ -326,6 +350,16 @@
      ],
      "outlets": [
       "france-24-arabic"
+     ]
+    },
+    {
+     "term": "بقاء اليونيفيل",
+     "term_en": "UNIFIL remaining",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
      ]
     },
     {
@@ -339,6 +373,16 @@
      ]
     },
     {
+     "term": "تنظيم انسحاب",
+     "term_en": "organising the withdrawal",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
      "term": "الانسحاب التدريجي",
      "term_en": "gradual withdrawal",
      "camps": [
@@ -347,22 +391,40 @@
      "outlets": [
       "al-monitor"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "concept_ar": "الوجود الإسرائيلي في جنوب لبنان",
+   "concept_en": "Israeli presence in south Lebanon",
+   "terms": [
     {
-     "term": "انسحاب اليونيفيل",
-     "term_en": "UNIFIL withdrawal",
+     "term": "احتلال",
+     "term_en": "occupation",
      "camps": [
-      "iran-allies"
+      "european",
+      "uae"
      ],
      "outlets": [
-      "al-mayadeen"
+      "erem-news",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "التهديد الموجه ضد إسرائيل",
+     "term_en": "the threat directed against Israel",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
      ]
     }
    ]
   },
   {
    "concept_ar": "سلاح حزب الله",
-   "concept_en": "Hezbollah's weapons",
+   "concept_en": "Hezbollah's arms",
    "terms": [
     {
      "term": "قدراته الإرهابية",
@@ -375,8 +437,8 @@
      ]
     },
     {
-     "term": "ازدواجية السلطة وحمل السلاح",
-     "term_en": "dual authority and bearing arms",
+     "term": "حصر السلاح بيد المؤسسات الشرعية",
+     "term_en": "confining arms to legitimate institutions",
      "camps": [
       "uae"
      ],
@@ -389,22 +451,22 @@
  ],
  "blame_map": [
   {
-   "camp": "uae",
-   "villain_ar": "مساعي إسرائيل لعرقلة المبادرة، ورفض حزب الله",
-   "villain_en": "Israel's efforts to block the initiative, and Hezbollah's rejection",
-   "victim_ar": "جنوب لبنان المهدد بالفراغ الأمني",
-   "victim_en": "South Lebanon threatened by a security vacuum",
-   "hero_ar": "فرنسا والدولة اللبنانية",
-   "hero_en": "France and the Lebanese state"
-  },
-  {
    "camp": "european",
-   "villain_ar": "إسرائيل ضمنياً لاستمرار احتلالها",
-   "villain_en": "Israel, implicitly, for continued occupation",
-   "victim_ar": "لبنان",
-   "victim_en": "Lebanon",
+   "villain_ar": "لا أحد صراحة؛ إشارة إلى الاحتلال الإسرائيلي",
+   "villain_en": "none explicitly; mention of Israeli occupation",
+   "victim_ar": "لبنان أمام فراغ أمني",
+   "victim_en": "Lebanon facing a security vacuum",
    "hero_ar": "لا أحد",
    "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "حزب الله والاعتراضات الإسرائيلية",
+   "villain_en": "Hezbollah and Israeli objections",
+   "victim_ar": "الدولة اللبنانية والجنوب",
+   "victim_en": "The Lebanese state and the south",
+   "hero_ar": "فرنسا والدولة اللبنانية",
+   "hero_en": "France and the Lebanese state"
   },
   {
    "camp": "iran-allies",
@@ -417,8 +479,8 @@
   },
   {
    "camp": "israel",
-   "villain_ar": "حزب الله وفشل اليونيفيل",
-   "villain_en": "Hezbollah and UNIFIL's failure",
+   "villain_ar": "حزب الله واليونيفيل الفاشلة",
+   "villain_en": "Hezbollah and a failed UNIFIL",
    "victim_ar": "إسرائيل",
    "victim_en": "Israel",
    "hero_ar": "الولايات المتحدة",
@@ -430,67 +492,61 @@
    "villain_en": "none",
    "victim_ar": "لبنان الساعي لسد الفجوة",
    "victim_en": "Lebanon seeking to fill the gap",
-   "hero_ar": "فرنسا كصاحبة الحل الوسط",
-   "hero_en": "France as compromise broker"
+   "hero_ar": "فرنسا بحلها الوسط",
+   "hero_en": "France with its compromise"
   }
  ],
  "conflict_flags": [
   {
-   "outlet_id": "al-mayadeen",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah is targeted by disarmament and rejected the resolution).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله معني بنزع السلاح ورفض القرار)."
-  },
-  {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel opposed UNIFIL staying and is negotiating with Lebanon).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (إسرائيل عارضت بقاء اليونيفيل وتفاوض لبنان)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel opposed the force staying and welcomed the end of its mandate).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (إسرائيل عارضت بقاء القوة ورحبت بإنهاء ولايتها)."
   }
  ],
  "quiz": {
-  "article_index": 3,
+  "article_index": 4,
   "outlet_id": "i24news-arabic",
   "camp": "israel",
   "headline": "مندوب إسرائيل لدى الأمم المتحدة يرحب بقرار مجلس الأمن: \"يجب نزع سلاح حزب الله، وإزالة التهديد الموجه ضد إسرائيل\"",
-  "headline_en": "Israel's UN envoy welcomes Security Council resolution: \"Hezbollah must be disarmed and the threat against Israel removed\"",
-  "why_en": "The headline centers the Israeli envoy's reaction and quotes demands to disarm Hezbollah and remove the threat to Israel, framing the resolution through Israeli security concerns.",
-  "why_ar": "يركز العنوان على ردّ مندوب إسرائيل ويقتبس مطالبته بنزع سلاح حزب الله وإزالة التهديد عن إسرائيل، فيقدّم القرار من زاوية الاعتبارات الأمنية الإسرائيلية."
+  "headline_en": "Israel's UN envoy welcomes Security Council resolution: 'Hezbollah must be disarmed and the threat against Israel removed'",
+  "why_en": "The headline foregrounds the Israeli envoy's welcome and his demand to disarm Hezbollah and remove 'the threat against Israel', framing the resolution through Israeli security concerns.",
+  "why_ar": "يبرز العنوان ترحيب المندوب الإسرائيلي ومطالبته بنزع سلاح حزب الله وإزالة \"التهديد الموجه ضد إسرائيل\"، فيقدّم القرار من زاوية الاعتبارات الأمنية الإسرائيلية."
  },
  "visuals": {
-  "summary_en": "Erem News, France 24 Arabic and one i24NEWS photo all show UN peacekeepers and armoured vehicles in south Lebanon, with France 24 framing them against damaged buildings; i24NEWS also used a portrait of an Israeli official, putting Israel's position at the centre.",
-  "summary_ar": "عرضت إرم نيوز وفرانس 24 عربي وإحدى صور i24NEWS قوات حفظ السلام الأممية وآلياتها المدرعة في جنوب لبنان، وأظهرتها فرانس 24 وسط مبانٍ متضررة؛ كما استخدمت i24NEWS صورة لمسؤول إسرائيلي، ما يضع الموقف الإسرائيلي في الواجهة.",
+  "summary_en": "France 24 Arabic paired a studio commentator with a UN armoured vehicle patrolling a damaged village, Erem News showed Lebanese army and UNIFIL troops together at a checkpoint, and i24NEWS Arabic showed an Israeli official in his office.",
+  "summary_ar": "قرنت فرانس 24 عربي بين محللة في الاستوديو ومدرعة أممية تجوب قرية متضررة، وأظهرت إرم نيوز جنودا لبنانيين وجنود اليونيفيل معا عند حاجز، بينما عرضت i24NEWS عربي مسؤولا إسرائيليا في مكتبه.",
   "by_camp": [
    {
-    "camp": "uae",
-    "line_en": "Erem News showed UN peacekeepers alongside Lebanese army soldiers at a wired checkpoint, emphasising joint security presence on the ground.",
-    "line_ar": "عرضت إرم نيوز جنود اليونيفيل إلى جانب جنود الجيش اللبناني عند حاجز بأسلاك شائكة، مبرزةً الحضور الأمني المشترك على الأرض."
+    "camp": "european",
+    "line_en": "France 24 Arabic showed a studio analyst and a UNIFIL vehicle on patrol among damaged buildings.",
+    "line_ar": "عرضت فرانس 24 عربي محللة في الاستوديو ومدرعة لليونيفيل في دورية بين مبان متضررة."
    },
    {
-    "camp": "european",
-    "line_en": "France 24 Arabic showed a UN armoured vehicle patrolling among damaged buildings, linking the mission to war destruction.",
-    "line_ar": "عرضت فرانس 24 عربي مدرعة أممية تجول بين مبانٍ متضررة، رابطةً المهمة بدمار الحرب."
+    "camp": "uae",
+    "line_en": "Erem News showed Lebanese soldiers and UN peacekeepers manning a checkpoint side by side.",
+    "line_ar": "عرضت إرم نيوز جنودا لبنانيين وجنود حفظ سلام أمميين يتولون حاجزا جنبا إلى جنب."
    },
    {
     "camp": "israel",
-    "line_en": "i24NEWS Arabic used a portrait of an Israeli official and a routine UN patrol, foregrounding Israel's stance and the force's field presence.",
-    "line_ar": "استخدمت i24NEWS عربي صورة لمسؤول إسرائيلي ودورية أممية اعتيادية، مبرزةً الموقف الإسرائيلي والحضور الميداني للقوة."
+    "line_en": "i24NEWS Arabic showed an Israeli official speaking in an office beside an Israeli flag.",
+    "line_ar": "عرضت i24NEWS عربي مسؤولا إسرائيليا يتحدث في مكتب بجانب العلم الإسرائيلي."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "erem-news",
-    "camp": "uae",
-    "url": "https://cdn.eremnews.com/media/6e8b1a02-e146-4d13-9add-7546c19a640c_v3",
-    "article_url": "https://www.eremnews.com/news/world/i4sgabx",
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/f6574d2a-fbc8-11f1-9e02-216aed18483f/w:1024/p:16x9/AR-20261219-171340-171803-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D9%85%D8%A7%D8%B0%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%82%D9%88%D8%A7%D8%AA-%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D9%85%D9%86-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
     "depicts": [
-     "security_forces",
-     "military_hardware"
+     "other"
     ],
-    "description_en": "UN peacekeepers in blue helmets and Lebanese soldiers stand by armoured vehicles near razor wire on a road.",
-    "description_ar": "جنود حفظ سلام بخوذ زرقاء وجنود لبنانيون يقفون قرب آليات مدرعة وأسلاك شائكة على طريق.",
-    "emphasis_en": "Puts the joint UN and Lebanese army security presence in the south at the centre.",
-    "emphasis_ar": "يضع الحضور الأمني المشترك لليونيفيل والجيش اللبناني في الجنوب في الصدارة.",
-    "intensity": 1,
+    "description_en": "A woman speaks in a France 24 studio under a caption about the UNIFIL withdrawal mechanism.",
+    "description_ar": "امرأة تتحدث في استوديو فرانس 24 تحت عنوان عن آلية انسحاب اليونيفيل.",
+    "emphasis_en": "Presents the story as a subject of analysis and open questions about what comes next.",
+    "emphasis_ar": "يقدم القصة موضوعا للتحليل والتساؤل حول المرحلة المقبلة.",
+    "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
@@ -507,10 +563,10 @@
      "military_hardware",
      "destruction"
     ],
-    "description_en": "A peacekeeper rides in a white UN armoured vehicle through a street with damaged buildings.",
-    "description_ar": "جندي حفظ سلام على متن مدرعة أممية بيضاء في شارع تحيط به مبانٍ متضررة.",
-    "emphasis_en": "Places the UN mission against a backdrop of war damage in south Lebanon.",
-    "emphasis_ar": "يضع المهمة الأممية في خلفية من دمار الحرب في جنوب لبنان.",
+    "description_en": "A UN peacekeeper rides in a white armoured vehicle through a street with damaged buildings.",
+    "description_ar": "جندي أممي يستقل مدرعة بيضاء في شارع تحيط به مبان متضررة.",
+    "emphasis_en": "Puts the peacekeepers' presence on the ground amid war damage at the centre.",
+    "emphasis_ar": "يضع حضور قوات حفظ السلام ميدانيا وسط دمار الحرب في الواجهة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -518,19 +574,20 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 3,
-    "outlet_id": "i24news-arabic",
-    "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/2d/da/7c/5c/4f/97/32/a8/e5/57/cc/c1/93/7c/0e/20/2dda7c5c4f9732a8e557ccc1937c0e20.jpeg",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-1219873e",
+    "article_index": 2,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/6e8b1a02-e146-4d13-9add-7546c19a640c_v3",
+    "article_url": "https://www.eremnews.com/news/world/i4sgabx",
     "depicts": [
-     "officials"
+     "security_forces",
+     "military_hardware"
     ],
-    "description_en": "Israeli diplomat Danny Danon gestures while speaking in an office beside an Israeli flag.",
-    "description_ar": "الدبلوماسي الإسرائيلي داني دانون يتحدث ملوّحاً بيديه في مكتب بجانب العلم الإسرائيلي.",
-    "emphasis_en": "Centres the Israeli envoy's reaction rather than the force or Lebanon; it appears to be an older file portrait.",
-    "emphasis_ar": "يركز على رد فعل المندوب الإسرائيلي بدل القوة أو لبنان؛ ويبدو أنها صورة أرشيفية قديمة.",
-    "intensity": 0,
+    "description_en": "Lebanese soldiers and blue-helmeted UNIFIL troops stand at a roadside checkpoint with razor wire.",
+    "description_ar": "جنود لبنانيون وجنود اليونيفيل بالخوذ الزرقاء عند حاجز على طريق مع أسلاك شائكة.",
+    "emphasis_en": "Shows UNIFIL working alongside the Lebanese army in securing the south.",
+    "emphasis_ar": "يبرز عمل اليونيفيل إلى جانب الجيش اللبناني في تأمين الجنوب.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
@@ -540,16 +597,15 @@
     "article_index": 4,
     "outlet_id": "i24news-arabic",
     "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/d6/b2/11/b3/a8/29/9c/33/0f/e3/27/f6/5f/f9/26/7c/d6b211b3a8299c330fe327f65ff9267c.jpg",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-66b96e58",
+    "url": "https://cdn.i24news.tv/uploads/2d/da/7c/5c/4f/97/32/a8/e5/57/cc/c1/93/7c/0e/20/2dda7c5c4f9732a8e557ccc1937c0e20.jpeg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-1219873e",
     "depicts": [
-     "security_forces",
-     "military_hardware"
+     "officials"
     ],
-    "description_en": "Three peacekeepers walk on a dirt track ahead of a UN vehicle in hilly terrain.",
-    "description_ar": "ثلاثة جنود حفظ سلام يسيرون على طريق ترابي أمام آلية أممية في منطقة جبلية.",
-    "emphasis_en": "Shows the force as a routine patrol presence on the ground.",
-    "emphasis_ar": "يُظهر القوة كحضور ميداني في دورية اعتيادية.",
+    "description_en": "An Israeli official in a suit gestures while speaking at a desk next to an Israeli flag.",
+    "description_ar": "مسؤول إسرائيلي ببدلة يتحدث ويشير بيديه خلف مكتب بجانب العلم الإسرائيلي.",
+    "emphasis_en": "Centres the Israeli official's reaction to the resolution rather than the scene in Lebanon.",
+    "emphasis_ar": "يركز على موقف المسؤول الإسرائيلي من القرار بدلا من المشهد في لبنان.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

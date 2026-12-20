@@ -1,15 +1,15 @@
 {
  "id": "478178fa9214",
- "headline_ar": "ملفات إيران وغزة ولبنان على جدول لقاء ترامب وآيزنكوت",
- "headline_en": "Iran, Gaza and Lebanon on agenda of Trump-Eisenkot meeting",
- "summary_ar": "يستعد رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت للقاء الرئيس الأمريكي دونالد ترامب في منتجع مارالاغو، في أول اجتماع بينهما بعد خلافته لنتنياهو. وتتصدر إيران جدول الأعمال إلى جانب غزة ولبنان وسوريا. وتختلف التغطيات في تقدير أهمية اللقاء ومدى اختلاف موقف آيزنكوت عن سلفه.",
- "summary_en": "New Israeli Prime Minister Gadi Eisenkot is preparing to meet US President Donald Trump at Mar-a-Lago, their first meeting since he succeeded Netanyahu. Iran tops the agenda alongside Gaza, Lebanon and Syria. Coverage differs on the meeting's significance and how far Eisenkot departs from his predecessor.",
+ "headline_ar": "ملفات اللقاء المرتقب بين ترامب وآيزنكوت في مارالاغو",
+ "headline_en": "Agenda of the upcoming Trump-Eisenkot meeting at Mar-a-Lago",
+ "summary_ar": "يلتقي الرئيس الأميركي دونالد ترامب رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت يوم الثلاثاء في أول لقاء بينهما. وتنقل معظم التغطيات عن موقع أكسيوس أن إيران تتصدر جدول الأعمال، إلى جانب خطة غزة والمفاوضات مع لبنان وسوريا. ويقدم الإعلام الإيراني اللقاء بوصفه زيارة بروتوكولية في أجواء احتمالات حرب.",
+ "summary_en": "US President Donald Trump meets Israel's new Prime Minister Gadi Eisenkot on Tuesday for their first meeting. Most coverage, citing Axios, says Iran tops the agenda, alongside the Gaza plan and talks with Lebanon and Syria. Iranian state media frames it as a protocol visit set against renewed prospects of war.",
  "first_seen": "2026-12-18T14:08:02Z",
- "last_updated": "2026-12-19T18:59:59Z",
- "article_count": 6,
- "outlet_count": 5,
+ "last_updated": "2026-12-19T22:52:25Z",
+ "article_count": 7,
+ "outlet_count": 6,
  "coverage": {
-  "uae": 2,
+  "uae": 3,
   "israel": 2,
   "iran-allies": 1,
   "united-states": 1
@@ -21,66 +21,83 @@
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 25,
+ "emotion_avg": 21,
  "emotion_by_camp": {
-  "uae": 22,
-  "israel": 18,
+  "uae": 20,
+  "israel": 10,
   "iran-allies": 55,
-  "united-states": 15
+  "united-states": 10
  },
  "tags": [
-  "Iran",
   "Israel",
   "United States",
+  "Iran",
   "Gaza"
  ],
  "tags_ar": [
-  "إيران",
   "إسرائيل",
   "الولايات المتحدة",
+  "إيران",
   "غزة"
  ],
- "image": null,
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v2/2026/12/10/1910198/1200/630/1-1910198.png",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1912397-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D8%B3%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA"
+ },
  "articles": [
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1912397-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D8%B3%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+   "title": "تفاصيل عن الاجتماع المرتقب.. ماذا سيناقش ترامب وآيزنكوت؟",
+   "title_en": "Details on the upcoming meeting.. What will Trump and Eisenkot discuss?",
+   "image": "https://www.skynewsarabia.com/images/v2/2026/12/10/1910198/1200/630/1-1910198.png",
+   "published_at": "2026-12-19T22:52:25Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عرض تفصيلي لجدول الأعمال نقلاً عن أكسيوس مع إبراز التباين بين أسلوب آيزنكوت ونتنياهو.",
+   "framing_en": "A detailed agenda rundown citing Axios, highlighting the contrast between Eisenkot's and Netanyahu's styles."
+  },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YSmNVMDZMdFNxdHdIeEpiLU56ZlFJcXdPQ0x5QUt1UFdGNEp2bi1BbXRlcTNoaGFjeDJnMHdwOVdHMkpNX3o2dEM5bXg2LUgyUG5pTTVrM1FvblN3aGJvRkg1QmFrQQ?oc=5",
    "title": "إيران وغزة ولبنان وسوريا.. ملفات ساخنة على طاولة ترامب وآيزنكوت",
-   "title_en": "Iran, Gaza, Lebanon and Syria.. hot files on the table of Trump and Eisenkot",
+   "title_en": "Iran, Gaza, Lebanon and Syria.. Hot files on the Trump-Eisenkot table",
    "image": "",
    "publisher_url": "https://al-ain.com/article/trump-eisenkot-files-meeting",
    "photo": "https://cdn.al-ain.com/images/2026/12/19/204-225958-trump-eisenkot-files-meeting_700x400.jpg",
    "published_at": "2026-12-19T18:59:59Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "ملفات ساخنة",
      "text_en": "hot files",
-     "why_ar": "وصف مثير لجدول الأعمال",
-     "why_en": "Dramatic description of the agenda"
+     "why_ar": "وصف يضفي طابع الإلحاح والتوتر.",
+     "why_en": "Adds a sense of urgency and tension."
     }
    ],
-   "framing_ar": "يقدم اللقاء فرصة لاختراقات بعد إحباط من حقبة نتنياهو، نقلاً عن أكسيوس.",
-   "framing_en": "Frames the meeting as a chance for breakthroughs after frustration with the Netanyahu era, citing Axios."
+   "framing_ar": "اللقاء فرصة لإعادة إطلاق ملفات متعثرة بعد إحباط من حقبة نتنياهو.",
+   "framing_en": "The meeting as a chance to relaunch stalled files after frustration with the Netanyahu era."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMGNKTXdDM2lBZ2R4cmNjYnJQN2xWWUQyWkJxR3VmbnJGZjVjR2RZSERMSU83d253OWkwRmRoT19OUFhRQ25Sc1UxUlk5ODdXMkUwZ2t2QlZJcEh4dm5aZnJsd3hURWFXblBSRjE1SmZZT2V0VEVzUVNPeXFUeG80Y3FqSWN2RGxXbXc?oc=5",
    "title": "تقرير: آيزنكوت سعى في البداية لعقد لقاء مع ترامب في يناير، لكن الرئيس الأمريكي دفع باتجاه موعد أقرب",
-   "title_en": "Report: Eisenkot initially sought a meeting with Trump in January, but the US president pushed for an earlier date",
+   "title_en": "Report: Eisenkot initially sought a January meeting with Trump, but the US president pushed for an earlier date",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-223a77ad",
+   "photo": "https://cdn.i24news.tv/uploads/e1/60/23/3d/fc/ae/35/7d/30/99/d1/8c/eb/56/91/42/e160233dfcae357d3099d18ceb569142.png",
    "published_at": "2026-12-19T14:03:26Z",
    "via": "google_news",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يركز على أن ترامب هو من استعجل موعد اللقاء.",
-   "framing_en": "Focuses on Trump pushing to bring the meeting forward.",
-   "photo": "https://cdn.i24news.tv/uploads/e1/60/23/3d/fc/ae/35/7d/30/99/d1/8c/eb/56/91/42/e160233dfcae357d3099d18ceb569142.png",
-   "photo_tries": 1
+   "framing_ar": "التركيز على توقيت اللقاء واستعجال ترامب، مع إضافة ملف التطبيع مع السعودية.",
+   "framing_en": "Focuses on the timing and Trump's haste, adding Saudi normalisation to the agenda."
   },
   {
    "outlet_id": "i24news-arabic",
@@ -89,27 +106,21 @@
    "title_en": "What is Eisenkot bringing to Trump? Gaza, Lebanon, Iran and military aid files",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-2ec66c0e",
-   "photo": "https://cdn.i24news.tv/uploads/2f/10/84/d5/5d/70/73/e9/25/bf/11/91/dd/e9/8b/88/2f1084d55d7073e925bf1191dde98b88.jpg",
    "published_at": "2026-12-19T08:52:05Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 10,
    "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "كلاهما مقاتل",
-     "text_en": "both are fighters",
-     "why_ar": "اقتباس يمجد الزعيمين",
-     "why_en": "Quote glorifying both leaders"
-    }
-   ],
-   "framing_ar": "يقدم الزيارة من منظور الأهداف الإسرائيلية وتشابه آيزنكوت مع نتنياهو في ملف إيران.",
-   "framing_en": "Frames the visit through Israeli goals and Eisenkot's similarity to Netanyahu on Iran."
+   "loaded_phrases": [],
+   "framing_ar": "عنوان يقدم آيزنكوت حاملاً ملفات بينها المساعدات العسكرية.",
+   "framing_en": "Headline presents Eisenkot as bringing files including military aid.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "al-alam",
    "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPZjlZb01RZnlyalpwd2R2QXFfVGZuVHVVeWVxYVZZaE5sZ2pWcHJwTjFZMmU4ejY2a1NfN29fM3RFXzRtTW1TVnBaR2h1RmltY0lfVHBtOTh1dmF3QzZmSmwzMkFsamRwc1BJT290MWY3SFRfRGlkYnV5SGh4OE5teFlPeENDOGxvdnpWNTZCeDV5cmNHM29fR3k0Sl9wa0RZZUpjSVptVzFWUWd1bktnYWxRd2dCQ291YmlXRG5PS0VrTV9hSGhSS0lNZldQVG5QV3FfcGZIZGw1LS1pWloxT2t3YUhkcWEzczVKd3dmVDBWc3JGNUFEUGFFMnl2UTFvNjU0cm9ZYjFqV3hjekZGOWVrLTZXeHRiLUVPczhqRjdudG1MX0NhSzdYblB3WHVWUmV4UG13eVZZWUctU2QyNVdCVzg4RmxSWEt2Wm5XbDZnTDhOaWVjTzRlc1VYZDBiWFZaMXRLYV9CR1BXTXJic29USEtXdlZwdmVEVU43c3RNdFg0SUhfT1pFOVh4V2k3YldRNE9FSXV3bXVmWG80Q19NVkRKMEpzTVpxSVl0a3czVXNfWEtKajc4Z1lrNEk1YUVMMnVQM2xmd2ZDVy1Id1JteUttbmZIRmdRQk5ONjBTeXoyMEtrTUFsWmpmbDNlWXVZWS1lV1FHR0M5SlE?oc=5",
    "title": "إيران تشعل ملفات الخلاف بين ترامب وأيزنكوت قبيل اللقاء المرتقب",
-   "title_en": "Iran ignites points of disagreement between Trump and Eisenkot ahead of the anticipated meeting",
+   "title_en": "The Israeli Eye.. Iran ignites points of disagreement between Trump and Eisenkot ahead of the upcoming meeting",
    "image": "",
    "publisher_url": "http://www.alalam.ir/news/7722678/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B4%D8%B9%D9%84-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81-%D8%A8%D9%8A%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A3%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%82%D8%A8%D9%8A%D9%84-%D8%A7%D9%84%D9%84%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8",
    "photo": "https://media.alalam.ir/uploads/855x495/2026/12/19/179768481072773700.jpg",
@@ -121,141 +132,119 @@
     {
      "text": "كيان الاحتلال",
      "text_en": "the occupation entity",
-     "why_ar": "تسمية تنزع الشرعية عن إسرائيل",
-     "why_en": "Delegitimising label for Israel"
+     "why_ar": "ينزع الشرعية عن إسرائيل بعدم تسميتها.",
+     "why_en": "Delegitimises Israel by refusing to name it."
     },
     {
-     "text": "تشعل ملفات الخلاف",
-     "text_en": "ignites points of disagreement",
-     "why_ar": "صياغة مثيرة توحي بالتوتر",
-     "why_en": "Inflammatory wording implying tension"
+     "text": "إيران تشعل ملفات الخلاف",
+     "text_en": "Iran ignites points of disagreement",
+     "why_ar": "صورة نارية تصور إيران محركاً للخلاف.",
+     "why_en": "Fiery imagery casting Iran as the driver of discord."
+    },
+    {
+     "text": "لا داعي لهدم حيّ كامل من أجل قتل شخص واحد",
+     "text_en": "no need to demolish an entire neighbourhood to kill one person",
+     "why_ar": "استحضار يبرز قسوة الأساليب الإسرائيلية.",
+     "why_en": "Invokes the harshness of Israeli methods."
     }
    ],
-   "framing_ar": "يصور اللقاء بروتوكولياً مع إبراز احتمالات الحرب وخلافات ترامب السابقة مع نتنياهو.",
-   "framing_en": "Frames the meeting as protocol while stressing war prospects and Trump's past friction with Netanyahu."
+   "framing_ar": "زيارة بروتوكولية تخيم عليها احتمالات الحرب وخلافات سابقة بين ترامب ونتنياهو.",
+   "framing_en": "A protocol visit overshadowed by war prospects and past Trump-Netanyahu friction."
   },
   {
    "outlet_id": "erem-news",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oNlBjekZUaXRNQVVkNVNsVWtMUmlmYi1vQWlHajFtLWR1UmNCd0dVbTVKMUMydzhfc3o4U1JMdXVxX0dwU0JvNV9GU0tSaXFFdTlBT2d3?oc=5",
    "title": "ما بعد نتنياهو.. ترامب يفتح مع آيزنكوت ملفات الحرب والتسويات المؤجلة",
-   "title_en": "After Netanyahu.. Trump opens with Eisenkot the files of war and postponed settlements",
+   "title_en": "After Netanyahu.. Trump opens files of war and deferred settlements with Eisenkot",
    "image": "",
    "publisher_url": "https://www.eremnews.com/news/world/j286iw1",
    "photo": "https://cdn.eremnews.com/media/c8d9e6c2-23a5-4efc-9436-64be99fc324e_v3",
    "published_at": "2026-12-19T12:48:23Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "مماطلة نتنياهو",
-     "text_en": "Netanyahu's stalling",
-     "why_ar": "تحميل نتنياهو مسؤولية التعثر",
-     "why_en": "Blames Netanyahu for the deadlock"
+     "text": "باستياء شديد من مماطلة",
+     "text_en": "strong displeasure at the stalling",
+     "why_ar": "يحمّل نتنياهو مسؤولية جمود خطة غزة.",
+     "why_en": "Blames Netanyahu for stalling the Gaza plan."
+    },
+    {
+     "text": "ما بعد نتنياهو",
+     "text_en": "After Netanyahu",
+     "why_ar": "يؤطر اللقاء كقطيعة مع حقبة سابقة.",
+     "why_en": "Frames the meeting as a break from a previous era."
     }
    ],
-   "framing_ar": "يقدم اللقاء بداية مرحلة جديدة يختلف فيها آيزنكوت عن نتنياهو في ملف إيران.",
-   "framing_en": "Frames the meeting as a new phase with Eisenkot differing from Netanyahu on Iran."
+   "framing_ar": "اللقاء بداية مرحلة جديدة بعد نتنياهو، مع إبراز نهج آيزنكوت الأقل تصعيداً تجاه إيران.",
+   "framing_en": "The meeting as a new post-Netanyahu phase, highlighting Eisenkot's less escalatory Iran approach."
   },
   {
    "outlet_id": "al-monitor",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU3R5Znp1YVFMVkJ1ZDZJcF9JNEJPenczSDdDQlVwR0VtdWEwUFFHVzNZQkRBNkt0TC05dmxpWTE1OTFmaXBDeXR2V2cwazlRdkowa2xaRzBkM2VfbXZQR2VJanlpSkNNMm5EZzdYbGY3X0pJTjNjTi1pZmJpMy1rZHMzRkkzRkVCOVZkV29Zcnh1QmswVzZSOTFKQVI2Zk5VOGthN2ZCOS10QTBuVkxOU2hWaWF4Y2JuV1VqNA?oc=5",
    "title": "قبل اجتماع ترامب، يسعى أيزنكوت إلى تعزيز التنسيق الأمريكي بشأن إيران ولبنان",
-   "title_en": "Ahead of Trump meeting, Eisenkot seeks to strengthen US coordination on Iran and Lebanon",
+   "title_en": "Ahead of Trump meeting, Eisenkot seeks to boost US coordination on Iran and Lebanon",
    "image": "",
    "publisher_url": "https://www.al-monitor.com/ar/originals/2026/12/qbl-ajtma-tramb-ysy-ayznkwt-aly-tzyz-altnsyq-alamryky-bshan-ayran-wlbnan",
    "published_at": "2026-12-18T14:08:02Z",
    "via": "google_news",
-   "emotion": 15,
+   "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "بمثابة فرد من العائلة",
-     "text_en": "like a member of the family",
-     "why_ar": "اقتباس يبرز الدفء في العلاقة الأمنية",
-     "why_en": "Quote stressing warmth of security ties"
+     "text": "بمثابة فرد من العائلة بالنسبة لنا",
+     "text_en": "like a member of the family to us",
+     "why_ar": "اقتباس يبرز حميمية العلاقة الأمنية.",
+     "why_en": "Quote stressing the intimacy of security ties."
     }
    ],
-   "framing_ar": "يركز على تعزيز التنسيق الأمني الأمريكي الإسرائيلي تمهيداً للقاء.",
-   "framing_en": "Focuses on strengthening US-Israeli security coordination ahead of the meeting.",
+   "framing_ar": "اللقاء امتداد لتعزيز التنسيق الأمني الأميركي الإسرائيلي عبر زيارة قائد سنتكوم.",
+   "framing_en": "The meeting as part of strengthening US-Israeli security coordination via the CENTCOM chief's visit.",
    "photo": "",
    "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "من المقرر أن يلتقي ترامب برئيس الحكومة الإسرائيلي الجديد غادي آيزنكوت في لقائهما الأول.",
-   "text_en": "Trump is set to meet the new Israeli prime minister Gadi Eisenkot for their first meeting.",
+   "text_ar": "يلتقي ترامب رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت في أول لقاء بينهما يوم الثلاثاء.",
+   "text_en": "Trump meets Israel's new prime minister Gadi Eisenkot for their first meeting on Tuesday.",
    "highlights_ar": [
     "ترامب",
-    "غادي آيزنكوت"
+    "غادي آيزنكوت",
+    "الثلاثاء"
    ],
    "highlights_en": [
     "Trump",
-    "Gadi Eisenkot"
+    "Gadi Eisenkot",
+    "Tuesday"
    ]
   },
   {
-   "text_ar": "آيزنكوت خلف بنيامين نتنياهو في رئاسة الحكومة.",
-   "text_en": "Eisenkot succeeded Benjamin Netanyahu as prime minister.",
+   "text_ar": "يُعقد اللقاء في منتجع مارالاغو في فلوريدا.",
+   "text_en": "The meeting takes place at Mar-a-Lago in Florida.",
    "highlights_ar": [
-    "بنيامين نتنياهو"
+    "مارالاغو"
    ],
    "highlights_en": [
-    "Benjamin Netanyahu"
+    "Mar-a-Lago"
    ]
   },
   {
-   "text_ar": "ملف إيران حاضر بقوة على جدول اللقاء إلى جانب ملفات أخرى مثل لبنان.",
-   "text_en": "Iran features prominently on the agenda, alongside other files such as Lebanon.",
+   "text_ar": "ملف إيران حاضر بقوة على جدول أعمال اللقاء.",
+   "text_en": "The Iran file features prominently on the meeting's agenda.",
    "highlights_ar": [
-    "إيران",
-    "لبنان"
+    "إيران"
    ],
    "highlights_en": [
-    "Iran",
-    "Lebanon"
+    "Iran"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "آيزنكوت لا يسعى خلافاً لنتنياهو إلى تغيير النظام في إيران، بل إلى منعها من امتلاك قدرات نووية.",
-   "claim_en": "Unlike Netanyahu, Eisenkot does not seek regime change in Iran, only to stop its nuclear capability.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "israel"
-   ],
-   "asserted_by_outlets": [
-    "al-ain-news",
-    "erem-news"
-   ],
-   "disputed_by_outlets": [
-    "i24news-arabic"
-   ]
-  },
-  {
-   "claim_ar": "الزيارة بروتوكولية جرت العادة عليها بعد كل انتخاب.",
-   "claim_en": "The visit is a routine protocol visit customary after every election.",
-   "asserted_by": [
-    "iran-allies"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "al-alam"
-   ],
-   "disputed_by_outlets": [
-    "al-ain-news",
-    "erem-news"
-   ]
-  },
-  {
-   "claim_ar": "إيران تشعل ملفات الخلاف بين ترامب وآيزنكوت.",
-   "claim_en": "Iran is inflaming points of disagreement between Trump and Eisenkot.",
+   "claim_ar": "الزيارة بروتوكولية جرت العادة عليها بعد انتخاب رؤساء الحكومات.",
+   "claim_en": "The visit is a routine protocol visit customary after a new premier takes office.",
    "asserted_by": [
     "iran-allies"
    ],
@@ -268,28 +257,60 @@
    ],
    "disputed_by_outlets": [
     "al-ain-news",
-    "i24news-arabic"
+    "erem-news",
+    "i24news-arabic",
+    "sky-news-arabia"
    ]
+  },
+  {
+   "claim_ar": "ترامب دفع لعقد اللقاء مبكراً بينما أراد آيزنكوت تأجيله إلى يناير لمزيد من التحضير.",
+   "claim_en": "Trump pushed for an early meeting while Eisenkot wanted January for more preparation time.",
+   "asserted_by": [
+    "israel",
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "erem-news",
+    "i24news-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "جهود التطبيع مع السعودية من الملفات المطروحة على اللقاء.",
+   "claim_en": "Normalisation efforts with Saudi Arabia are among the files on the agenda.",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "أبلغ آيزنكوت ترامب أنه سيدعم ضربات أوسع على إيران إذا رآها الرئيس ضرورية.",
+   "claim_en": "Eisenkot told Trump he would back wider strikes on Iran if the president deemed them necessary.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "إسرائيل",
-   "concept_en": "Israel",
+   "concept_ar": "تسمية إسرائيل وحكومتها",
+   "concept_en": "Naming Israel and its government",
    "terms": [
     {
-     "term": "كيان الاحتلال",
-     "term_en": "the occupation entity",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-alam"
-     ]
-    },
-    {
-     "term": "إسرائيل",
-     "term_en": "Israel",
+     "term": "رئيس الوزراء الإسرائيلي",
+     "term_en": "Israeli prime minister",
      "camps": [
       "israel",
       "uae",
@@ -299,38 +320,13 @@
       "al-ain-news",
       "al-monitor",
       "erem-news",
-      "i24news-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "طبيعة اللقاء",
-   "concept_en": "Nature of the meeting",
-   "terms": [
-    {
-     "term": "لقاء القمة الخاطف",
-     "term_en": "lightning summit",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
-      "i24news-arabic"
+      "i24news-arabic",
+      "sky-news-arabia"
      ]
     },
     {
-     "term": "الزيارة الخاطفة",
-     "term_en": "the lightning visit",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "erem-news"
-     ]
-    },
-    {
-     "term": "الزيارة بروتوكولية",
-     "term_en": "the visit is protocol",
+     "term": "رئيس الحكومة الجديد في كيان الاحتلال",
+     "term_en": "the new head of government in the occupation entity",
      "camps": [
       "iran-allies"
      ],
@@ -341,28 +337,39 @@
    ]
   },
   {
-   "concept_ar": "الصراع مع إيران",
-   "concept_en": "Conflict with Iran",
+   "concept_ar": "المواجهة العسكرية مع إيران",
+   "concept_en": "The military conflict with Iran",
    "terms": [
     {
-     "term": "الحرب في إيران",
-     "term_en": "the war in Iran",
+     "term": "حرب إيران",
+     "term_en": "the Iran war",
      "camps": [
       "uae"
      ],
      "outlets": [
       "al-ain-news",
-      "erem-news"
+      "erem-news",
+      "sky-news-arabia"
      ]
     },
     {
-     "term": "مواجهة إيران",
-     "term_en": "confronting Iran",
+     "term": "المواجهة مع إيران",
+     "term_en": "the confrontation with Iran",
      "camps": [
       "israel"
      ],
      "outlets": [
       "i24news-arabic"
+     ]
+    },
+    {
+     "term": "احتمالات الحرب",
+     "term_en": "prospects of war",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
      ]
     }
    ]
@@ -371,8 +378,8 @@
  "blame_map": [
   {
    "camp": "uae",
-   "villain_ar": "مماطلة نتنياهو (ضمنياً)",
-   "villain_en": "Netanyahu's stalling (implied)",
+   "villain_ar": "نتنياهو ضمنياً (مماطلته ودفعه لمهاجمة إيران)",
+   "villain_en": "Netanyahu implicitly (his stalling and push to attack Iran)",
    "victim_ar": "لا أحد",
    "victim_en": "none",
    "hero_ar": "لا أحد",
@@ -380,19 +387,19 @@
   },
   {
    "camp": "israel",
-   "villain_ar": "إيران",
-   "villain_en": "Iran",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
    "victim_ar": "لا أحد",
    "victim_en": "none",
-   "hero_ar": "آيزنكوت وترامب",
-   "hero_en": "Eisenkot and Trump"
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
   },
   {
    "camp": "iran-allies",
-   "villain_ar": "كيان الاحتلال وتصريحات ترامب الحربية",
-   "villain_en": "The occupation entity and Trump's war rhetoric",
-   "victim_ar": "لبنان (ضمنياً)",
-   "victim_en": "Lebanon (implied)",
+   "villain_ar": "كيان الاحتلال وتلويح ترامب بالحرب",
+   "villain_en": "The 'occupation entity' and Trump's war rhetoric",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -408,54 +415,49 @@
  ],
  "conflict_flags": [
   {
-   "outlet_id": "al-alam",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is the main topic and a possible target of strikes).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران محور النقاش وهدف محتمل لضربات)."
-  },
-  {
    "outlet_id": "i24news-arabic",
    "reason_en": "Backed by the Israeli state, a party to this story (Israel's prime minister is a party to the meeting).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (رئيس الحكومة الإسرائيلي طرف في اللقاء)."
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (رئيس الوزراء الإسرائيلي طرف في اللقاء)."
   }
  ],
  "quiz": {
-  "article_index": 3,
+  "article_index": 4,
   "outlet_id": "al-alam",
   "camp": "iran-allies",
   "headline": "إيران تشعل ملفات الخلاف بين ترامب وأيزنكوت قبيل اللقاء المرتقب",
-  "headline_en": "Iran ignites points of disagreement between Trump and Eisenkot ahead of the anticipated meeting",
-  "why_en": "The headline casts Iran as the active force that \"ignites\" disagreements between Trump and Eisenkot, centering Iran and highlighting rifts rather than coordination.",
-  "why_ar": "يصوّر العنوان إيران كطرف فاعل \"يشعل\" ملفات الخلاف بين ترامب وآيزنكوت، فيضعها في المركز ويبرز الخلاف بدل التنسيق."
+  "headline_en": "The Israeli Eye.. Iran ignites points of disagreement between Trump and Eisenkot ahead of the upcoming meeting",
+  "why_en": "The headline makes Iran the active subject that \"ignites\" disputes between Trump and Eisenkot, centering Iran and stressing friction between the two leaders rather than coordination.",
+  "why_ar": "يجعل العنوان إيران الفاعل الذي \"يشعل\" ملفات الخلاف بين ترامب وأيزنكوت، فيضعها في المركز ويبرز الخلاف بدل التنسيق بين الطرفين."
  },
  "visuals": {
-  "summary_en": "All four photos show officials only, with no scenes of conflict. The UAE outlets paired Trump and Eisenkot as equals, and Erem News showed them seated together. i24NEWS Arabic used one pensive close-up of Eisenkot alone and one split portrait of the two leaders.",
-  "summary_ar": "تُظهر الصور الأربع مسؤولين فقط دون أي مشاهد من الصراع. قدّم الإعلام الإماراتي ترامب وآيزنكوت متكافئَين، وأظهرهما موقع إرم نيوز جالسَين معاً. أما i24NEWS عربي فاستخدم لقطة مقرّبة لآيزنكوت وحده متأملاً، وصورة مقسومة للزعيمين.",
+  "summary_en": "The UAE-backed outlets showed Trump and Eisenkot side by side, through composites, split portraits or a staged-looking meeting scene, placing the two leaders on equal footing. Israel's i24NEWS Arabic showed Eisenkot alone in a pensive pose.",
+  "summary_ar": "عرضت المنافذ المدعومة إماراتياً ترامب وآيزنكوت جنباً إلى جنب، عبر صور مركّبة أو صور منفصلة متجاورة أو مشهد لقاء يبدو مصمَّماً، ما يضع الزعيمين في مستوى واحد. أما i24NEWS بالعربية الإسرائيلية فعرضت آيزنكوت وحده في وضعية تأمّل.",
   "by_camp": [
    {
     "camp": "uae",
-    "line_en": "Al-Ain and Erem News showed Trump and Eisenkot side by side with national flags, with Erem picturing them already seated in talks.",
-    "line_ar": "أظهر العين وإرم نيوز ترامب وآيزنكوت جنباً إلى جنب مع الأعلام الوطنية، وصوّرهما إرم جالسَين في محادثات."
+    "line_en": "Sky News Arabia, Al-Ain and Erem News all paired Trump with Eisenkot, framing the story as a meeting between two leaders, often with national flags.",
+    "line_ar": "جمعت سكاي نيوز عربية والعين الإخبارية وإرم نيوز بين ترامب وآيزنكوت، فأطّرت القصة كلقاء بين زعيمين، غالباً مع الأعلام الوطنية."
    },
    {
     "camp": "israel",
-    "line_en": "i24NEWS Arabic focused on Eisenkot himself, showing him once deep in thought and once smiling beside a stern-looking Trump.",
-    "line_ar": "ركّز i24NEWS عربي على آيزنكوت نفسه، فأظهره مرة مستغرقاً في التفكير ومرة مبتسماً إلى جانب ترامب بملامح جادة."
+    "line_en": "i24NEWS Arabic showed only Eisenkot, seated and thoughtful, keeping the focus on the Israeli leader.",
+    "line_ar": "عرضت i24NEWS بالعربية آيزنكوت وحده جالساً متأملاً، مركّزة على الزعيم الإسرائيلي."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "al-ain-news",
+    "outlet_id": "sky-news-arabia",
     "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/19/204-225958-trump-eisenkot-files-meeting_700x400.jpg",
-    "article_url": "https://al-ain.com/article/trump-eisenkot-files-meeting",
+    "url": "https://www.skynewsarabia.com/images/v2/2026/12/10/1910198/1200/630/1-1910198.png",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912397-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D8%B3%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
     "depicts": [
      "officials"
     ],
-    "description_en": "Split portrait of Trump and Eisenkot, each in front of his country's flag.",
-    "description_ar": "صورة مقسومة لترامب وآيزنكوت، كلٌّ أمام علم بلاده.",
-    "emphasis_en": "Presents the two leaders as equal counterparts representing their states.",
-    "emphasis_ar": "تقدّم الزعيمين نظيرَين متكافئَين يمثّل كلٌّ منهما دولته.",
+    "description_en": "A composite screen grab shows Trump and Eisenkot facing each other against a dark curtain.",
+    "description_ar": "لقطة شاشة مركّبة تُظهر ترامب وآيزنكوت متقابلين أمام ستارة داكنة.",
+    "emphasis_en": "Puts the two leaders face to face, anticipating their encounter.",
+    "emphasis_ar": "تضع الزعيمين وجهاً لوجه تمهيداً للقائهما.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -464,17 +466,17 @@
    },
    {
     "article_index": 1,
-    "outlet_id": "i24news-arabic",
-    "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/e1/60/23/3d/fc/ae/35/7d/30/99/d1/8c/eb/56/91/42/e160233dfcae357d3099d18ceb569142.png",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-223a77ad",
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/19/204-225958-trump-eisenkot-files-meeting_700x400.jpg",
+    "article_url": "https://al-ain.com/article/trump-eisenkot-files-meeting",
     "depicts": [
      "officials"
     ],
-    "description_en": "Close-up of Eisenkot alone, resting a finger on his temple with a pensive look.",
-    "description_ar": "لقطة مقرّبة لآيزنكوت وحده، يضع إصبعه على صدغه بنظرة متأملة.",
-    "emphasis_en": "Puts the new prime minister's personal deliberation at the centre.",
-    "emphasis_ar": "تضع تفكير رئيس الوزراء الجديد وتأمّله في الواجهة.",
+    "description_en": "Side-by-side portraits of Trump before US flags and Eisenkot before an Israeli flag.",
+    "description_ar": "صورتان متجاورتان لترامب أمام الأعلام الأمريكية وآيزنكوت أمام العلم الإسرائيلي.",
+    "emphasis_en": "Presents the meeting as one between two states, marked by their flags.",
+    "emphasis_ar": "تقدّم اللقاء كلقاء بين دولتين تميّزهما أعلامهما.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -485,15 +487,15 @@
     "article_index": 2,
     "outlet_id": "i24news-arabic",
     "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/2f/10/84/d5/5d/70/73/e9/25/bf/11/91/dd/e9/8b/88/2f1084d55d7073e925bf1191dde98b88.jpg",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-2ec66c0e",
+    "url": "https://cdn.i24news.tv/uploads/e1/60/23/3d/fc/ae/35/7d/30/99/d1/8c/eb/56/91/42/e160233dfcae357d3099d18ceb569142.png",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-223a77ad",
     "depicts": [
      "officials"
     ],
-    "description_en": "Split image of a smiling Eisenkot at a podium and a stern-faced Trump.",
-    "description_ar": "صورة مقسومة لآيزنكوت مبتسماً أمام منصة وترامب بملامح جادة.",
-    "emphasis_en": "Contrasts a confident, upbeat Eisenkot with a more guarded Trump.",
-    "emphasis_ar": "تقابل بين آيزنكوت واثق ومتفائل وترامب أكثر تحفّظاً.",
+    "description_en": "Eisenkot sits alone, hand at his temple, looking toward the camera in a pensive pose.",
+    "description_ar": "آيزنكوت جالس وحده، يده عند صدغه، ينظر نحو الكاميرا في وضعية تأمّل.",
+    "emphasis_en": "Focuses on Eisenkot personally, suggesting deliberation rather than the meeting itself.",
+    "emphasis_ar": "تركّز على آيزنكوت شخصياً، وتوحي بالتفكير أكثر من اللقاء نفسه.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -501,7 +503,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 4,
+    "article_index": 5,
     "outlet_id": "erem-news",
     "camp": "uae",
     "url": "https://cdn.eremnews.com/media/c8d9e6c2-23a5-4efc-9436-64be99fc324e_v3",
@@ -509,10 +511,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Trump and Eisenkot seated facing each other before US and Israeli flags. The scene depicts a meeting that has not yet taken place and appears to be an illustration.",
-    "description_ar": "ترامب وآيزنكوت جالسان متقابلَين أمام العلمَين الأمريكي والإسرائيلي. يصوّر المشهد لقاءً لم يُعقد بعد ويبدو صورة توضيحية.",
-    "emphasis_en": "Shows the meeting as if already under way, foregrounding a cordial bilateral dialogue.",
-    "emphasis_ar": "تُظهر اللقاء كأنه جارٍ بالفعل، وتبرز حواراً ثنائياً ودياً.",
+    "description_en": "Trump and Eisenkot appear seated in talks before US and Israeli flags; since the meeting had not yet happened, this looks like an illustrative or generated image.",
+    "description_ar": "يظهر ترامب وآيزنكوت جالسين في محادثات أمام العلمين الأمريكي والإسرائيلي؛ وبما أن اللقاء لم يكن قد عُقد بعد، تبدو الصورة توضيحية أو مولَّدة.",
+    "emphasis_en": "Shows the upcoming meeting as if already underway, in a formal diplomatic setting.",
+    "emphasis_ar": "تعرض اللقاء المرتقب كأنه جارٍ بالفعل في أجواء دبلوماسية رسمية.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
