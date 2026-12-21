@@ -2,8 +2,8 @@
  "id": "8be0a61ae2a8",
  "headline_ar": "صيحات استهجان تقاطع كلمة فانس في مؤتمر للمحافظين",
  "headline_en": "JD Vance booed at conservative conference",
- "summary_ar": "قوطعت كلمة نائب الرئيس الأميركي جاي دي فانس بصيحات استهجان واحتجاج خلال مؤتمر للمحافظين. وتربط وسائل إعلام إماراتية الحادثة بتوترات داخل الحزب الجمهوري وطموحات فانس الرئاسية، بينما تقدمها قناة العالم الإيرانية احتجاجا يطالب بوقف الحرب.",
- "summary_en": "US Vice President JD Vance's speech at a conservative conference was interrupted by booing and protest. UAE outlets tie the incident to Republican infighting and Vance's presidential ambitions, while Iran's Al-Alam presents it as a protest demanding an end to the war.",
+ "summary_ar": "واجه نائب الرئيس الأمريكي جي دي فانس احتجاجات وصيحات استهجان خلال كلمته في مؤتمر للمحافظين الشباب في أريزونا. وتربط وسائل إعلام إماراتية الاحتجاج بغضب القواعد بعد هزيمة الجمهوريين في الانتخابات النصفية وبطموحات فانس الرئاسية لعام 2028، بينما تقدّمه قناة العالم الإيرانية احتجاجًا يطالب بوقف الحرب.",
+ "summary_en": "US Vice President JD Vance faced protests and booing during his speech at a young conservatives' conference in Arizona. UAE-based outlets link the protest to grassroots anger after Republican midterm losses and to Vance's 2028 ambitions, while Iran's Al-Alam presents it as a protest demanding an end to the war.",
  "first_seen": "2026-12-20T06:44:01Z",
  "last_updated": "2026-12-20T20:14:47Z",
  "article_count": 4,
@@ -31,8 +31,8 @@
  },
  "emotion_avg": 40,
  "emotion_by_camp": {
-  "uae": 42,
-  "iran-allies": 35
+  "uae": 40,
+  "iran-allies": 40
  },
  "tags": [
   "US Politics",
@@ -41,9 +41,9 @@
   "2028 Election"
  ],
  "tags_ar": [
-  "السياسة الأميركية",
+  "السياسة الأمريكية",
   "الحزب الجمهوري",
-  "جاي دي فانس",
+  "جي دي فانس",
   "انتخابات 2028"
  ],
  "image": {
@@ -56,28 +56,36 @@
    "outlet_id": "erem-news",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBQnpzakg4X09CejFUX0FwRXlYZ1h5cEtJWVZzV3NyU0JaOVJaMG9kU2pwTDAwRFh2NTJOdWNrMURMcllfaGFwM2I1eUR1Wlp6RVhBSVVB?oc=5",
    "title": "أزمة داخلية عاصفة.. إرث ترامب يفجر غضب المحافظين في الحزب الجمهوري على فانس",
-   "title_en": "Stormy internal crisis.. Trump's legacy ignites conservatives' anger at Vance in the Republican Party",
+   "title_en": "A stormy internal crisis.. Trump's legacy ignites conservatives' anger at Vance in the Republican Party",
    "image": "",
+   "publisher_url": "https://www.eremnews.com/news/world/ke4moln",
+   "photo": "https://cdn.eremnews.com/media/9a7543ac-c2a1-4b24-a7db-87e2c20e4dab",
    "published_at": "2026-12-20T20:14:47Z",
    "via": "google_news",
-   "emotion": 60,
+   "emotion": 50,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "أزمة داخلية عاصفة",
      "text_en": "stormy internal crisis",
-     "why_ar": "تهويل للحادثة بوصفها أزمة عاصفة",
-     "why_en": "Dramatizes the incident as a storm-like crisis"
+     "why_ar": "تضخيم درامي للحدث",
+     "why_en": "Dramatic amplification of the event"
     },
     {
-     "text": "يفجر غضب",
-     "text_en": "ignites anger",
-     "why_ar": "لغة انفجارية مثيرة",
-     "why_en": "Explosive, sensational verb"
+     "text": "يفجر غضب المحافظين",
+     "text_en": "ignites conservatives' anger",
+     "why_ar": "صورة انفجارية توحي بتمرد واسع",
+     "why_en": "Explosive imagery implying a broad revolt"
+    },
+    {
+     "text": "أجواء عدائية",
+     "text_en": "hostile atmosphere",
+     "why_ar": "يصوّر الحضور كخصوم",
+     "why_en": "Casts the audience as adversaries"
     }
    ],
-   "framing_ar": "تقدم الحادثة كأزمة داخل الحزب الجمهوري سببها إرث ترامب.",
-   "framing_en": "Frames the incident as a Republican internal crisis driven by Trump's legacy."
+   "framing_ar": "يقدّم الاستهجان دليلًا على أزمة عميقة داخل الحزب الجمهوري بعد الهزيمة النصفية وتهديدًا لخطة تقديم فانس خليفةً لترامب.",
+   "framing_en": "Presents the booing as evidence of a deep Republican crisis after the midterm defeat and a setback to plans to position Vance as Trump's heir."
   },
   {
    "outlet_id": "al-ain-news",
@@ -93,39 +101,39 @@
     {
      "text": "جرس إنذار",
      "text_en": "alarm bell",
-     "why_ar": "يوحي بخطر وشيك على معسكر ترامب",
-     "why_en": "Implies looming danger for Trump's camp"
+     "why_ar": "يضفي طابع الخطر على الحادثة",
+     "why_en": "Frames the incident as a warning of danger"
     }
    ],
-   "framing_ar": "تقدم الاستهجان كإشارة تحذير تهدد طموحات فانس الرئاسية.",
-   "framing_en": "Frames the booing as a warning sign threatening Vance's presidential ambitions."
+   "framing_ar": "يقدّم الاستهجان إنذارًا لمعسكر ترامب وعائقًا أمام طموحات فانس.",
+   "framing_en": "Frames the booing as a warning to Trump's camp and a hurdle to Vance's ambitions."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/world/1912460-%D8%B5%D9%8A%D8%AD%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D9%87%D8%AC%D8%A7%D9%86-%D8%AA%D9%82%D8%A7%D8%B7%D8%B9-%D9%81%D8%A7%D9%86%D8%B3-%D9%88%D8%A7%D9%84%D8%B1%D8%AF-%D8%AA%D8%AD%D8%AF-%D8%B9%D9%84%D9%86%D9%8A",
    "title": "صيحات استهجان تقاطع فانس.. والرد تحد علني",
-   "title_en": "Boos interrupt Vance.. and the response is open defiance",
+   "title_en": "Boos interrupt Vance.. and the response is an open challenge",
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912459/1200/630/1-1912459.JPG",
    "published_at": "2026-12-20T11:27:50Z",
    "via": "rss",
-   "emotion": 25,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "تحد علني",
-     "text_en": "open defiance",
-     "why_ar": "يبرز رد فانس كموقف صدامي",
-     "why_en": "Casts Vance's reply as confrontational"
+     "text_en": "open challenge",
+     "why_ar": "يبرز رد فانس بوصفه جرأة",
+     "why_en": "Highlights Vance's response as boldness"
     },
     {
-     "text": "علق ساخرا",
-     "text_en": "remarked mockingly",
-     "why_ar": "يصف نبرة فانس بالسخرية",
-     "why_en": "Characterizes Vance's tone as mocking"
+     "text": "هزيمة قاسية",
+     "text_en": "harsh defeat",
+     "why_ar": "وصف حاد لنتائج الانتخابات",
+     "why_en": "Sharp description of the election result"
     }
    ],
-   "framing_ar": "تعرض الحادثة بالتفصيل وتربطها بهزيمة الجمهوريين في التجديد النصفي وسباق 2028.",
-   "framing_en": "Reports the incident in detail, linking it to the midterm defeat and the 2028 race."
+   "framing_ar": "يركّز على رد فانس الحازم على المقاطعين ويضع الحادثة في سياق تكهنات سباق 2028.",
+   "framing_en": "Focuses on Vance's firm reply to hecklers and places the incident within 2028 race speculation."
   },
   {
    "outlet_id": "al-alam",
@@ -135,38 +143,50 @@
    "image": "",
    "published_at": "2026-12-20T06:44:01Z",
    "via": "google_news",
-   "emotion": 35,
-   "emotion_label": "calm",
+   "emotion": 40,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "أوقفوا الحرب",
      "text_en": "Stop the war",
-     "why_ar": "يقدم الاحتجاج كرفض شعبي للحرب",
-     "why_en": "Presents the protest as popular opposition to the war"
+     "why_ar": "يربط الاحتجاج بمعارضة الحرب دون غيرها",
+     "why_en": "Ties the protest solely to anti-war opposition"
     }
    ],
-   "framing_ar": "تقدم الحادثة كاحتجاج أميركي مناهض للحرب لا كخلاف حزبي داخلي.",
-   "framing_en": "Frames the incident as an American anti-war protest rather than intra-party dissent."
+   "framing_ar": "يقدّم الحادثة احتجاجًا شعبيًا أمريكيًا ضد الحرب موجّهًا إلى فانس.",
+   "framing_en": "Presents the incident as an American popular anti-war protest aimed at Vance."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "واجهت كلمة جاي دي فانس احتجاجا من الحاضرين.",
-   "text_en": "JD Vance's speech was met with protest from attendees.",
+   "text_ar": "قوبلت كلمة جي دي فانس في مؤتمر للمحافظين باحتجاج من بعض الحاضرين.",
+   "text_en": "JD Vance's speech at a conservative conference was met with protest from some attendees.",
    "highlights_ar": [
-    "جاي دي فانس",
-    "احتجاجا"
+    "كلمة جي دي فانس",
+    "مؤتمر للمحافظين"
    ],
    "highlights_en": [
-    "JD Vance",
-    "protest"
+    "JD Vance's speech",
+    "conservative conference"
+   ]
+  },
+  {
+   "text_ar": "المحتجون كانوا أمريكيين حاضرين في القاعة أثناء الخطاب.",
+   "text_en": "The protesters were Americans present in the hall during the speech.",
+   "highlights_ar": [
+    "أمريكيين",
+    "القاعة"
+   ],
+   "highlights_en": [
+    "Americans",
+    "the hall"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الاستهجان نابع من غضب داخل المعسكر المحافظ وتململ من حصيلة إدارة ترامب.",
-   "claim_en": "The booing stems from anger within the conservative camp and frustration with the Trump administration's record.",
+   "claim_ar": "سبب الاحتجاج هو استياء القواعد المحافظة من أداء إدارة ترامب وإخلافها وعودها وهزيمة الانتخابات النصفية.",
+   "claim_en": "The protest stemmed from conservative grassroots discontent with the Trump administration's performance, broken promises and the midterm defeat.",
    "asserted_by": [
     "uae"
    ],
@@ -183,7 +203,7 @@
    ]
   },
   {
-   "claim_ar": "المحتجون طالبوا بوقف الحرب.",
+   "claim_ar": "طالب المحتجون بوقف الحرب.",
    "claim_en": "The protesters demanded an end to the war.",
    "asserted_by": [
     "iran-allies"
@@ -195,34 +215,74 @@
     "al-alam"
    ],
    "disputed_by_outlets": [
+    "erem-news",
     "sky-news-arabia"
    ]
+  },
+  {
+   "claim_ar": "رُتّب المؤتمر عمدًا لإبراز فانس خليفةً محتملًا لترامب، وفق مصادر جمهورية.",
+   "claim_en": "The conference was deliberately arranged to showcase Vance as Trump's likely successor, according to Republican sources.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "وصف ما جرى خلال الكلمة",
-   "concept_en": "Describing what happened during the speech",
+   "concept_ar": "وفاة تشارلي كيرك",
+   "concept_en": "Charlie Kirk's death",
    "terms": [
     {
-     "term": "صيحات استهجان",
-     "term_en": "boos",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "يفجر غضب المحافظين",
-     "term_en": "ignites conservatives' anger",
+     "term": "مقتل",
+     "term_en": "killing",
      "camps": [
       "uae"
      ],
      "outlets": [
       "erem-news"
+     ]
+    },
+    {
+     "term": "رحيل",
+     "term_en": "passing",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "اغتيل",
+     "term_en": "was assassinated",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف ما واجهه فانس",
+   "concept_en": "Describing what Vance faced",
+   "terms": [
+    {
+     "term": "صيحات الاستهجان",
+     "term_en": "boos / jeers",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "erem-news",
+      "sky-news-arabia"
      ]
     },
     {
@@ -234,13 +294,7 @@
      "outlets": [
       "al-alam"
      ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "وصف الحادثة سياسيا",
-   "concept_en": "Political framing of the incident",
-   "terms": [
+    },
     {
      "term": "أزمة داخلية عاصفة",
      "term_en": "stormy internal crisis",
@@ -260,16 +314,6 @@
      "outlets": [
       "al-ain-news"
      ]
-    },
-    {
-     "term": "أوقفوا الحرب",
-     "term_en": "Stop the war",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-alam"
-     ]
     }
    ]
   }
@@ -277,21 +321,21 @@
  "blame_map": [
   {
    "camp": "uae",
-   "villain_ar": "المحتجون الغاضبون داخل المعسكر المحافظ",
-   "villain_en": "Angry protesters within the conservative camp",
-   "victim_ar": "طموحات فانس الرئاسية",
-   "victim_en": "Vance's presidential ambitions",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
+   "villain_ar": "أداء إدارة ترامب الذي خالف الوعود في نظر القواعد",
+   "villain_en": "Trump administration's performance, seen by the base as breaking promises",
+   "victim_ar": "فانس وطموحاته الرئاسية",
+   "victim_en": "Vance and his presidential ambitions",
+   "hero_ar": "فانس في تحديه العلني للمحتجين",
+   "hero_en": "Vance, in openly challenging the protesters"
   },
   {
    "camp": "iran-allies",
-   "villain_ar": "فانس والحرب",
-   "villain_en": "Vance and the war",
-   "victim_ar": "لا أحد",
+   "villain_ar": "فانس والإدارة الأمريكية بسبب الحرب",
+   "villain_en": "Vance and the US administration over the war",
+   "victim_ar": "none",
    "victim_en": "none",
-   "hero_ar": "المحتجون الأميركيون",
-   "hero_en": "American protesters"
+   "hero_ar": "المحتجون الأمريكيون المطالبون بوقف الحرب",
+   "hero_en": "American protesters demanding an end to the war"
   }
  ],
  "conflict_flags": [],
@@ -305,16 +349,36 @@
   "why_ar": "يصوّر العنوان المقاطعة على أنها احتجاج أمريكيين ويقتبس مطلب \"أوقفوا الحرب\"، فيضع رسالة مناهضة الحرب في الواجهة بدلاً من السياسة الداخلية للحزب الجمهوري."
  },
  "visuals": {
-  "summary_en": "The only photo, used by Sky News Arabia, shows Vance speaking confidently at the Turning Point Action podium; the booing and protest in the headline do not appear in the frame.",
-  "summary_ar": "الصورة الوحيدة، التي استخدمتها سكاي نيوز عربية، تُظهر فانس يتحدث بثقة على منصة مؤتمر تيرنينغ بوينت أكشن، ولا تظهر في الإطار صيحات الاستهجان أو الاحتجاج المذكورة في العنوان.",
+  "summary_en": "Both photos come from the UAE camp. Erem News shows Vance side by side with Trump at a rally, which puts the Trump legacy named in its headline at the centre. Sky News Arabia shows Vance alone at the podium of the Turning Point Action event where the booing took place.",
+  "summary_ar": "تعود الصورتان كلتاهما إلى المعسكر الإماراتي. تُظهر «إرم نيوز» فانس إلى جانب ترامب في تجمّع حاشد، فتضع إرث ترامب الذي يذكره عنوانها في الواجهة. أما «سكاي نيوز عربية» فتُظهر فانس وحده على منصة فعالية «تيرنينغ بوينت أكشن» حيث جرى الاستهجان.",
   "by_camp": [
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed Vance mid-speech at the podium, keeping the focus on the speaker rather than the hecklers.",
-    "line_ar": "عرضت سكاي نيوز عربية فانس أثناء إلقاء كلمته على المنصة، مركّزة على المتحدث لا على المحتجين."
+    "line_en": "Erem News showed Vance alongside Trump at a rally, and Sky News Arabia showed Vance speaking alone at the Turning Point Action podium.",
+    "line_ar": "عرضت «إرم نيوز» فانس إلى جانب ترامب في تجمّع حاشد، بينما عرضت «سكاي نيوز عربية» فانس يلقي كلمته وحده على منصة «تيرنينغ بوينت أكشن»."
    }
   ],
   "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/9a7543ac-c2a1-4b24-a7db-87e2c20e4dab",
+    "article_url": "https://www.eremnews.com/news/world/ke4moln",
+    "depicts": [
+     "officials",
+     "crowds_protest"
+    ],
+    "description_en": "Donald Trump and JD Vance point toward a crowd while standing together at a political rally.",
+    "description_ar": "دونالد ترامب وجي دي فانس يشيران نحو الحشد وهما يقفان معاً في تجمّع سياسي.",
+    "emphasis_en": "It ties Vance visually to Trump, putting the Trump legacy in front of the reader rather than the booing incident itself.",
+    "emphasis_ar": "تربط الصورة فانس بترامب بصرياً، فتضع إرث ترامب أمام القارئ بدلاً من حادثة الاستهجان نفسها.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
    {
     "article_index": 2,
     "outlet_id": "sky-news-arabia",
@@ -324,10 +388,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "JD Vance speaks and gestures at a vice-presidential podium in front of a Turning Point Action backdrop, with blurred audience heads in the foreground.",
-    "description_ar": "جي دي فانس يتحدث ويشير بيده من منصة نائب الرئيس أمام خلفية تيرنينغ بوينت أكشن، ورؤوس الحضور ضبابية في المقدمة.",
-    "emphasis_en": "Puts Vance and his official role at the centre, presenting him as assertive rather than showing the disruption.",
-    "emphasis_ar": "تضع فانس ومنصبه الرسمي في الواجهة وتُظهره حازماً، بدلاً من إظهار المقاطعة.",
+    "description_en": "Vance speaks at a vice-presidential podium in front of a Turning Point Action backdrop, with the audience blurred in the foreground.",
+    "description_ar": "فانس يتحدث من منصة نائب الرئيس أمام خلفية تحمل شعار «تيرنينغ بوينت أكشن»، والجمهور يظهر ضبابياً في المقدمة.",
+    "emphasis_en": "It places the reader at the conference itself and centres Vance as he addresses the audience.",
+    "emphasis_ar": "تضع الصورة القارئ داخل المؤتمر نفسه، وتجعل فانس محور المشهد وهو يخاطب الجمهور.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

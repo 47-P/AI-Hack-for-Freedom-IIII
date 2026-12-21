@@ -1,0 +1,934 @@
+{
+ "id": "8f5aa2f2f73e",
+ "headline_ar": "تظاهرة حاشدة لحزب الله وسط بيروت ونعيم قاسم يطالب بطرد السفير الأميركي",
+ "headline_en": "Hezbollah stages mass rally in central Beirut as Naim Qassem demands expulsion of US ambassador",
+ "summary_ar": "حشد حزب الله أنصاره يوم الأحد في ساحة رياض الصلح وسط بيروت احتجاجاً على قرارات الحكومة بشأن سلاحه وإحالة ملف شحنة متفجرات ضهر البيدر إلى المجلس العدلي. وفي كلمة متلفزة طالب أمينه العام نعيم قاسم بطرد السفير الأميركي ميشال عيسى، وتوعّد بمواصلة الاحتجاجات، وشكر إيران على دعمها. وأفادت بعض التقارير بسقوط قتيل أو أكثر بإطلاق نار في منطقة الكولا بعد التظاهرة.",
+ "summary_en": "On Sunday Hezbollah rallied supporters in Riad al-Solh Square in central Beirut against government decisions on its weapons and the referral of the Dahr al-Baidar explosives case to the Judicial Council. In a televised speech, Secretary-General Naim Qassem demanded the expulsion of US ambassador Michel Issa, vowed to continue protests and thanked Iran for its support. Some reports said one or more people were killed in a shooting in the Cola area after the rally.",
+ "first_seen": "2026-12-20T07:50:44Z",
+ "last_updated": "2026-12-21T03:30:05Z",
+ "article_count": 14,
+ "outlet_count": 9,
+ "coverage": {
+  "uae": 3,
+  "iran-allies": 6,
+  "united-states": 1,
+  "european": 3,
+  "israel": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "saudi-arabia",
+   "qatar"
+  ],
+  "note_en": "Widely covered, but not by Saudi-backed outlets and Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
+ },
+ "emotion_avg": 39,
+ "emotion_by_camp": {
+  "uae": 48,
+  "iran-allies": 56,
+  "united-states": 15,
+  "european": 13,
+  "israel": 15
+ },
+ "tags": [
+  "Lebanon",
+  "Hezbollah",
+  "Protests",
+  "United States"
+ ],
+ "tags_ar": [
+  "لبنان",
+  "حزب الله",
+  "احتجاجات",
+  "الولايات المتحدة"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912431/1200/630/1-1912431.jpg",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1912432-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AD%D8%B4%D8%AF-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9"
+ },
+ "articles": [
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fS1RPODVmR2tPa09uaU9wZGoxal9SZU4yWXh3T2hFeEFjZzVtM3VkSU9kdzVIZ21YOXFidHFxVXFqUE1NTDRKb1dTWUVlVmR2dG5FeGZLcTJxYXVv?oc=5",
+   "title": "وسط حشد الشارع اللبناني.. حزب الله يهدد الحكومة لتعطيل ملف \"ضهر البيدر\"",
+   "title_en": "Amid street mobilisation... Hezbollah threatens the government to block the 'Dahr al-Baidar' file",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/arab-world/nlw891i",
+   "photo": "https://cdn.eremnews.com/media/cf2b100a-6109-4e95-bc62-cc3eccec6bf1_v3",
+   "published_at": "2026-12-21T03:30:05Z",
+   "via": "google_news",
+   "emotion": 70,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الميليشيا",
+     "text_en": "the militia",
+     "why_ar": "وصف حزب الله بالميليشيا بشكل متكرر",
+     "why_en": "Repeatedly labels Hezbollah a militia"
+    },
+    {
+     "text": "حاضرة مباشرة من طهران",
+     "text_en": "coming directly from Tehran",
+     "why_ar": "يقدّم الحزب أداةً إيرانية بناءً على مصادر مجهولة",
+     "why_en": "Casts the party as Iran's tool based on anonymous sources"
+    },
+    {
+     "text": "دويلة داخل الدولة",
+     "text_en": "a mini-state within the state",
+     "why_ar": "تعبير يصوّر الحزب كتهديد للسيادة",
+     "why_en": "Portrays the party as a threat to sovereignty"
+    }
+   ],
+   "framing_ar": "يصوّر الحزب ميليشيا مدعومة من طهران تهدد الدولة وتعتدي على الجيش.",
+   "framing_en": "Frames Hezbollah as a Tehran-directed militia threatening the state and attacking the army."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDMVVUMUxsOUNyZldXQlJLcGNieElhUnQwYWRSQ2xsVGpXUFV5M1JwVF9NMXhPNlI5ZU1TTG42YzZ5TlZ0TDFfMg?oc=5",
+   "title": "النائب حسن فضل الله: الحشود في بيروت كشفت حجم التمسك بالمقاومة وكل محاولة لحرف مسارنا ستفشل",
+   "title_en": "MP Hassan Fadlallah: Beirut crowds revealed the depth of attachment to the resistance, and every attempt to divert our path will fail",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/316739",
+   "published_at": "2026-12-20T22:12:02Z",
+   "via": "google_news",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "التمسك بالمقاومة",
+     "text_en": "attachment to the resistance",
+     "why_ar": "يتبنى وصف الحزب بالمقاومة",
+     "why_en": "Adopts the 'resistance' label for the party"
+    }
+   ],
+   "framing_ar": "يقدّم الحشد استفتاءً شعبياً على دعم المقاومة.",
+   "framing_en": "Presents the rally as a popular endorsement of the resistance.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11Z3Ntamk5V0FXeFFNNWFRT0E1WEc0WkpqcTdvMWduTzVnNGFndnpNakE2ekVaLTAtUHlYWW5xYWxTemphZ0RKVQ?oc=5",
+   "title": "الشيخ نعيم قاسم يطالب بطرد السفير الأمريكي من لبنان ويشكر اليمن لوقوفه إلى جانب المقاومة",
+   "title_en": "Sheikh Naim Qassem demands expulsion of the American ambassador from Lebanon and thanks Yemen for standing with the resistance",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/316715",
+   "published_at": "2026-12-20T12:54:55Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "لوقوفه إلى جانب المقاومة",
+     "text_en": "for standing with the resistance",
+     "why_ar": "يبرز دور اليمن كسند للمقاومة",
+     "why_en": "Highlights Yemen as a backer of the resistance"
+    }
+   ],
+   "framing_ar": "يركّز على مطلب طرد السفير وعلى شكر اليمن.",
+   "framing_en": "Focuses on the expulsion demand and on thanks to Yemen.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMWY1dWdsVktWTXNUQzdVTllER1JDdWxrUDE0cVlTTm5Hdm9IZFF0OEQ4YmlvWWRnakktTUpZME91emxZa2ZiSGVIM0ZzU0x4bkJYMXBHdS0wUGg2NFpmQkpQTmNsSk9MQVJDLVlUSWFxYXJuVWRyMWVKSEc1V2Y4MU5fckNfQUdRWWNYRV9hU3JQZ2ZTNk14S1F1WTdpdDBkRXJtTnlvY21lVmVuRkhBWTRuMF9PbE5RdkF2Nm53?oc=5",
+   "title": "نعيم قاسم يدعو السلطات اللبنانية للتراجع عن قرارات \"ضهر البيدر\" وطرد سفير أمريكا",
+   "title_en": "Naim Qassem urges Lebanese authorities to reverse 'Dahr al-Baidar' decisions and expel America's ambassador",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/20/lebanon-hezbollah-naim-qassem-the-dahr-el-baidar-case-us-ambassador",
+   "published_at": "2026-12-20T17:42:14Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل مطالب قاسم بصيغة إخبارية مباشرة.",
+   "framing_en": "Reports Qassem's demands in straight news form.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261220-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-150-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D8%B4%D8%A7%D8%B1%D9%83%D9%88%D8%A7-%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D9%81%D9%8A-%D9%88%D8%B3%D8%B7-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+   "title": "حزب الله: أكثر من 150 ألف شخص شاركوا في مظاهرة وسط بيروت",
+   "title_en": "Hezbollah: more than 150,000 people took part in central Beirut demonstration",
+   "image": "https://s.france24.com/media/display/c62052b8-fc91-11f1-91ef-c96e65c7c051/w:1024/p:16x9/AR-20261220-170844-171433-CS.jpg",
+   "published_at": "2026-12-20T16:39:19Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركّز على حجم المشاركة وأسباب الاحتجاج دون تقييم.",
+   "framing_en": "Focuses on turnout and the protest's causes without evaluation."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261220-%D9%86%D8%B9%D9%8A%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%B7%D8%B1%D8%AF-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%85%D9%86-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+   "title": "نعيم قاسم يدعو إلى طرد السفير الأمريكي من لبنان",
+   "title_en": "Naim Qassem calls for expelling the American ambassador from Lebanon",
+   "image": "https://s.france24.com/media/display/021aff78-fc80-11f1-9c18-c96e65c7c051/w:1024/p:16x9/AR-20261220-150342-150559-CS.jpg",
+   "published_at": "2026-12-20T14:31:24Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل اتهامات قاسم للسفير بين علامات تنصيص.",
+   "framing_en": "Relays Qassem's accusations against the ambassador in quotation marks."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cmx22en7093lo?at_medium=RSS&at_campaign=rss",
+   "title": "نعيم قاسم يطالب بطرد السفير الأمريكي ويتوعّد بمواصلة احتجاجات حزب الله",
+   "title_en": "Naim Qassem demands US ambassador's expulsion and vows to continue Hezbollah protests",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/53f3/live/20109d20-fc7c-11f1-a601-dfcf3c550564.jpg",
+   "published_at": "2026-12-20T16:15:57Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يعرض الخطاب وردّ الرئيس عون ويذكر سقوط قتيل بنيران مجهولين.",
+   "framing_en": "Covers the speech, Aoun's response and a death from unknown gunmen's fire."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxORWJvVGdwVFVFVzZTSm5sQ0JOLTdjUnIyWlkwNEdjZmJJLTlpUDBmQVRTeFVjUEZiMFJXY1NqWk01MEk4ckZWX05vN2dVc19xaW5ZOGlFTllndHdPcWlrYm4wR2FlSnRmNk4yYWFETThmbklkREF5RDdueTVReTN2ZmJkeFhGcmdkcmpYVVh4TEYtLXJBWjRIYTFPMUZ0bGxvQml3R0YxVF9CYndibmtnalhDYzFrSWZaVWNvZlhJc1pzRzl2YnczTW5mQ3dJb0QweHRJV3RnR2xUaVpYVUFQbmFhZ09Yc2dVTGE1VXl4M05yRTFqSjQ3THJFSTJKaEhwVGNEVWxYYkJvdXJaX01LNXVEa2Ria0pYTFVpNWR5N081MUZtRGdRZFJERmVfUWpNWmFmT19MbzBOX0pfM0JmN0sycWtvSW04aWdjMXQ3RkRVTVFLS3piQnRtRWxKb1N2TDlsU2FoT0dETkR4NnpYVDVVSHB5SWpKdEtPdm0tUjM4RUxSX004TExaZ3A2X0tRcWhwcUhyVkliT2hzcDNHeWtuQWo5VmdENDYxWnJBWC1PN3lOY3J2ekp2MDFCeFQzWkNxRUlLdXNIUmRvMGhocGI2RkpvQ29wc01vdVlnNXFUWWItVGtaVXB0OHY1UXlB?oc=5",
+   "title": "\"مع المقاومة ودفاعاً عن الوجود\".. مئات الآلاف يحتشدون في بيروت اعتراضاً على قرارات السلطة",
+   "title_en": "'With the resistance and in defence of existence'.. hundreds of thousands rally in Beirut against the authority's decisions",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9-%D9%88%D8%AF%D9%81%D8%A7%D8%B9%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D9%88%D8%AC%D9%88%D8%AF-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D9%81-%D9%8A%D8%AD%D8%AA%D8%B4%D8%AF%D9%88%D9%86-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D8%B9",
+   "published_at": "2026-12-20T15:31:06Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "دفاعاً عن الوجود",
+     "text_en": "in defence of existence",
+     "why_ar": "يصوّر الخلاف كتهديد وجودي",
+     "why_en": "Frames the dispute as an existential threat"
+    },
+    {
+     "text": "مئات الآلاف",
+     "text_en": "hundreds of thousands",
+     "why_ar": "رقم أعلى مما أوردته منافذ أخرى",
+     "why_en": "A higher figure than other outlets report"
+    }
+   ],
+   "framing_ar": "يصوّر التظاهرة دفاعاً شعبياً واسعاً عن المقاومة ضد قرارات السلطة.",
+   "framing_en": "Portrays the rally as mass popular defence of the resistance against the authority.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxNeU5SMC0ta1BZZV95elhhTVB5Q0ZxTGJIeU9zQzZudW9aMm9Kdzl0OUM4eG1aejBVQXhoTWNuYTBRWHh2ZDJrMkYxZl9CRzNZSC12TUVubGVZMk12emdsZ0k5clJ2Qlg4STJpRjlveXZwTy1pczRlRkhRR0ZJcTVrRWtjTkdnaUVCczRTMHBib25RYmQ1UVFrbTN0NWxrMm9CRzdyTVlUZFl0aFF2Z2owUWwzX2U0OFNfUmExa3ZtclQtVnBSNUFENU1hMWNld0NoS2o2UkV4U3ZYMDNlNXZEdmFJWUtQZGx2UnozY1UtYUZpRm5vTDRrTll2TGdPaXFxaXBGV09rU0tBdDVycFVZVU9PVzJkZFlqWUhFcWdPMTkzRWVyb1ZrdzRRSDV6SVpOYjktaTlUN1ZwWi1pVDVsbUoxQnAwSE8xbDkzdWlvSEcxZUlxdFhjWXF3ZndMek1yM1g2dnd1em84eVBDejA5ekQwdHFrRU55ZVBrMUdkMHljcjlmeTV3SWtGcEU1TnJ0b01LSl9aMlo5Tl92MmdZeXJKbDB3eHNFaUVLMlNnaEpQZERmcERQaGFmV0VIXzQzZXJ0UEZrTWg0WHJZYy1WbnBFa0RZbWN1Q1F1WFFrOHR4SmM?oc=5",
+   "title": "حزب الله ينجح في الاختبار الشعبي بمئات الآلاف",
+   "title_en": "Hezbollah passes the popular test with hundreds of thousands",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/episodes-tv/2026/12/20/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%86%D8%AC%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A8%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D9%81/%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9",
+   "published_at": "2026-12-20T15:00:00Z",
+   "via": "google_news",
+   "emotion": 50,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "ينجح في الاختبار الشعبي",
+     "text_en": "passes the popular test",
+     "why_ar": "يحكم بنجاح الحزب ويقدّمه انتصاراً",
+     "why_en": "Declares the party's success as a victory"
+    }
+   ],
+   "framing_ar": "يقدّم الحشد دليلاً على شعبية الحزب.",
+   "framing_en": "Presents the turnout as proof of the party's popularity.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOaGZkdGtSclNrTmg3MGRISkc1WGdiek5FaEhpQ3Z1VV81a2NkTnNoRkloYmZNSUUyazJ3bWtnZEJHMVRPaEJ3c256RENweVdZRHpnNDhjRXRYZExQUy1GVkNMUzN4QjZqSkxpMjkyU2RVMmVoN1FhakVIb0trMHlHc3JDaENXZVJtd1pSUHpQQVQ3Qmk0RHljS3REQkl5QW1BdjBvYWJVWnQ3djI0TkJKdG9CSkFBUy1PTHNNVmJlcmQ0QVZZYW1yVC1wQ0NINm1JM1ZUcWpRWWthX3pqSzRGcGJHVUZWaVNnNlQ0YV9hQXFwOW9rNmV2d0JRbExjYkprRkxoOTlnT0EzQVIzM1NIclpBYVNMaFVoUjRCYzB3ZjlBSER4TzlzN3RnR3ktU1RrME9yYS1xTkl5OFU3TmN2blV5VnNleGpuOHJBTzRRcUNLSzdEV1gtQTZobHJYa3ViUW5mbUVlTnRHWVhoSS0wTTY2TjFFS0JFeVo5WUhfLU44NzBCMU02cGVqbGVhNkdEOFJXRVpReTE5VEN6UFo1a29hamI0UF9FUi1zOV81Nk84SG9LNHgzR3lsR2dPdw?oc=5",
+   "title": "الشيخ قاسم: لا سقف لحراكنا ونطالب بطرد السفير الأميركي",
+   "title_en": "Sheikh Qassem: no ceiling to our movement, and we demand expulsion of the American ambassador",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7723418/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%82%D8%A7%D8%B3%D9%85-%D9%84%D8%A7-%D8%B3%D9%82%D9%81-%D9%84%D8%AD%D8%B1%D8%A7%D9%83%D9%86%D8%A7-%D9%88%D9%86%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%B7%D8%B1%D8%AF-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/20/179777339199368700.jpg",
+   "published_at": "2026-12-20T13:36:29Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "العدوان الأميركي \"الإسرائيلي\"",
+     "text_en": "the American-'Israeli' aggression",
+     "why_ar": "يصوّر واشنطن وإسرائيل معتدين",
+     "why_en": "Casts Washington and Israel as aggressors"
+    },
+    {
+     "text": "الطاغية الأميركي",
+     "text_en": "the American tyrant",
+     "why_ar": "وصف عدائي للولايات المتحدة",
+     "why_en": "Hostile label for the United States"
+    },
+    {
+     "text": "محور الخير... محور الشر",
+     "text_en": "axis of good... axis of evil",
+     "why_ar": "ثنائية أخلاقية حادة",
+     "why_en": "Stark moral binary"
+    }
+   ],
+   "framing_ar": "ينقل الخطاب بإسهاب وبتبنٍّ لمفرداته، مع إبراز الشكر لإيران واليمن والعراق.",
+   "framing_en": "Relays the speech at length in its own vocabulary, highlighting thanks to Iran, Yemen and Iraq."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOVUctdzA0VWZDMXl4SmE4Z3JZSWJKZjBkcThLLWMtNHowcUFxdnJMYTRjTVR6ZEFpNHJ6aVMwbnhmSkFTVm5yRnYzTFFZaHU4Vl9nMkVPb3hwQzIwSEhpNUdaZmJWV04xVWM2Z0k0ZGFYMzhjMVNkTUxHWDVxdkczbTY3Z2gxSXVucDNvRTBvUzlRNmlHMEoyWkhXWUhhQjRPYXU5WklIU3YweE9vNzZJVUZ2cHJrZWd3bmxxbmxKSXozMmtzUDhwbzBWME1EN1c3MWdGTHUtVUxuaEIzX2VBN2c4UDY1UEItQ1ZWNHBtdWZZMmpBSzNUOElhOWZnblBDM3B1SDI2N2p5ajNPdzhHbHVZSi1WSEZwdEZ6TUJkUEVkTlhOTHMwa29tb3ZJcl82cUlGX3dvbEMyS1gySW9pdVdxNGN3Mzk3bUFtX0tzTjE2aFZWVE83cDRxY1FNRG1KVjZQVkxqUGE4QlA4T3VHS29zSkxjeE5XZTRUVEFkY3hTSWNHU2lsVlVPcm5vUjQyN3UtWVZBMFY0aHBJR2dxa3RUMnF3XzU0dFFtM2t3X2k5Q1M1S0Qxd1BTUHE0aEktUGhoRk5WY1dyTHo5bVlubVNtNUZUbFJ3MXJ6OGFCNnBnbDVmOWpEcWtqZm1UWXJ1N2dZUlZB?oc=5",
+   "title": "بيروت تنتفض..حشود غفيرة تجتاح الساحات انتظاراً لقرار المقاومة",
+   "title_en": "Beirut rises up.. huge crowds sweep the squares awaiting the resistance's decision",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7723298/%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AA%D9%86%D8%AA%D9%81%D8%B6-%D8%AD%D8%B4%D9%88%D8%AF-%D8%BA%D9%81%D9%8A%D8%B1%D8%A9-%D8%AA%D8%AC%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1%D8%A7%D9%8B-%D9%84%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/20/179775724977383100.jpg",
+   "published_at": "2026-12-20T09:02:10Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "بيروت تنتفض",
+     "text_en": "Beirut rises up",
+     "why_ar": "يصوّر الحدث انتفاضة للمدينة كلها",
+     "why_en": "Portrays the event as a citywide uprising"
+    },
+    {
+     "text": "حشود غفيرة تجتاح الساحات",
+     "text_en": "huge crowds sweep the squares",
+     "why_ar": "لغة مبالغة في وصف الحشد",
+     "why_en": "Hyperbolic description of the crowd"
+    }
+   ],
+   "framing_ar": "يقدّم الحشد رسالة دعم ميدانية لخيارات المقاومة.",
+   "framing_en": "Presents the crowd as a field message of support for the resistance's choices."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNYmpwWmtseFBkcU9kRjBLcERiR1AybnhYUVZmM2dTOGtDaG1CMDc2dG9QNl9NXzEya2htdEh1MkdZc1d6NGdGTVBJXy1Ca1BFeE1LdDBHWkg0a0xrM2FaLWZ1d2ROUVNsekVEc3FheUZMVlE?oc=5",
+   "title": "مظاهرة حاشدة لأنصار حزب الله في بيروت",
+   "title_en": "Mass demonstration of Hezbollah supporters in Beirut",
+   "image": "",
+   "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11371/1132054/",
+   "photo": "https://www.kan.org.il/media/sthjvg5c/%d9%85%d8%b8%d8%a7%d9%87%d8%b1%d8%a9-%d9%84%d8%a3%d9%86%d8%b5%d8%a7%d8%b1-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%84%d9%87.jpg?rmode=pad&width=1200&height=630",
+   "published_at": "2026-12-20T13:17:36Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير وصفي عن الحشد والازدحام ومواجهة الحزب مع الحكومة.",
+   "framing_en": "Descriptive report on the crowd, traffic and the party's standoff with the government."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1912469-%D9%86%D8%B9%D9%8A%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D9%8A%D8%B5%D8%B9%D8%AF-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D9%8A%D9%84%D9%88%D8%AD-%D8%A8%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9",
+   "title": "نعيم قاسم يصعّد ضد السلطات اللبنانية ويلوح باحتجاجات مفتوحة",
+   "title_en": "Naim Qassem escalates against Lebanese authorities and threatens open-ended protests",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912467/1200/630/1-1912467.jpg",
+   "published_at": "2026-12-20T13:11:44Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "يصعّد",
+     "text_en": "escalates",
+     "why_ar": "يقدّم موقف قاسم تصعيداً",
+     "why_en": "Casts Qassem's stance as escalation"
+    }
+   ],
+   "framing_ar": "يضع تصعيد قاسم مقابل تمسك الدولة بقراراتها ويبرز الكلفة الاقتصادية.",
+   "framing_en": "Sets Qassem's escalation against the state's firmness and highlights economic costs."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1912432-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AD%D8%B4%D8%AF-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9",
+   "title": "حزب الله يحشد أنصاره.. والدولة اللبنانية أمام اختبار السيادة",
+   "title_en": "Hezbollah mobilises supporters.. and the Lebanese state faces a sovereignty test",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912431/1200/630/1-1912431.jpg",
+   "published_at": "2026-12-20T07:50:44Z",
+   "via": "rss",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "استعراض للقوة",
+     "text_en": "show of force",
+     "why_ar": "يصوّر التظاهرة استعراضاً لا احتجاجاً",
+     "why_en": "Frames the rally as a show of force rather than protest"
+    },
+    {
+     "text": "أعمال شغب",
+     "text_en": "riots",
+     "why_ar": "يصف الاحتجاجات بالشغب",
+     "why_en": "Labels the protests as riots"
+    },
+    {
+     "text": "اختبار السيادة",
+     "text_en": "sovereignty test",
+     "why_ar": "يصوّر الحزب تحدياً لسيادة الدولة",
+     "why_en": "Casts the party as challenging state sovereignty"
+    }
+   ],
+   "framing_ar": "يصوّر الحشد ضغطاً على الدولة يهدد سيادتها واستقلال القضاء.",
+   "framing_en": "Frames the rally as pressure threatening state sovereignty and judicial independence."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "نظّم حزب الله تظاهرة كبيرة يوم الأحد في وسط بيروت.",
+   "text_en": "Hezbollah held a large rally on Sunday in central Beirut.",
+   "highlights_ar": [
+    "حزب الله",
+    "الأحد",
+    "وسط بيروت"
+   ],
+   "highlights_en": [
+    "Hezbollah",
+    "Sunday",
+    "central Beirut"
+   ]
+  },
+  {
+   "text_ar": "طالب نعيم قاسم بـطرد السفير الأميركي من لبنان.",
+   "text_en": "Naim Qassem demanded the expulsion of the US ambassador from Lebanon.",
+   "highlights_ar": [
+    "نعيم قاسم",
+    "طرد السفير الأميركي"
+   ],
+   "highlights_en": [
+    "Naim Qassem",
+    "expulsion of the US ambassador"
+   ]
+  },
+  {
+   "text_ar": "تأتي الاحتجاجات رفضاً لقرارات الحكومة بشأن سلاح الحزب وإحالة ملف ضهر البيدر إلى المجلس العدلي.",
+   "text_en": "The protests oppose government decisions on the party's weapons and referring the Dahr al-Baidar case to the Judicial Council.",
+   "highlights_ar": [
+    "سلاح الحزب",
+    "ضهر البيدر",
+    "المجلس العدلي"
+   ],
+   "highlights_en": [
+    "the party's weapons",
+    "Dahr al-Baidar",
+    "Judicial Council"
+   ]
+  },
+  {
+   "text_ar": "توعّد قاسم بمواصلة الاحتجاجات دون سقف ووجّه الشكر لإيران على دعمها.",
+   "text_en": "Qassem vowed to continue protests with no ceiling and thanked Iran for its support.",
+   "highlights_ar": [
+    "دون سقف",
+    "الشكر لإيران"
+   ],
+   "highlights_en": [
+    "with no ceiling",
+    "thanked Iran"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "شارك مئات الآلاف في التظاهرة",
+   "claim_en": "Hundreds of thousands took part in the rally",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "european",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic",
+    "france-24-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "قُتل شخصان في إطلاق نار بمنطقة الكولا",
+   "claim_en": "Two people were killed in a shooting in the Cola area",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "تهديدات حزب الله للحكومة تأتي مباشرة من طهران ويلوّح بإشعال الحرب مع إسرائيل",
+   "claim_en": "Hezbollah's threats to the government come directly from Tehran and it is threatening to reignite war with Israel",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "تخللت الاحتجاجات أعمال شغب واعتداءات على الجيش والقوى الأمنية",
+   "claim_en": "The protests involved riots and attacks on the army and security forces",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "erem-news",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-alam"
+   ]
+  },
+  {
+   "claim_ar": "قرارات السلطات ضد الحزب اتُّخذت تحت ضغوط خارجية",
+   "claim_en": "The authorities' decisions against the party were taken under foreign pressure",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "حزب الله",
+   "concept_en": "Hezbollah",
+   "terms": [
+    {
+     "term": "الميليشيا",
+     "term_en": "the militia",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "المقاومة",
+     "term_en": "the resistance",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "حزب الله",
+     "term_en": "Hezbollah",
+     "camps": [
+      "european",
+      "israel",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "cnn-arabic",
+      "france-24-arabic",
+      "makan-33",
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "التظاهرة والاحتجاجات",
+   "concept_en": "The rally and protests",
+   "terms": [
+    {
+     "term": "الحراك الشعبي دفاعاً عن الوجود",
+     "term_en": "popular movement in defence of existence",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "استعراض للقوة",
+     "term_en": "show of force",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "حشد الشارع",
+     "term_en": "mobilising the street",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "مظاهرة",
+     "term_en": "demonstration",
+     "camps": [
+      "european",
+      "israel"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "france-24-arabic",
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الحكومة اللبنانية",
+   "concept_en": "The Lebanese government",
+   "terms": [
+    {
+     "term": "السلطة",
+     "term_en": "the authority/regime",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "الدولة",
+     "term_en": "the state",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "الحكومة اللبنانية",
+     "term_en": "the Lebanese government",
+     "camps": [
+      "european",
+      "israel"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "سياسة السلاح",
+   "concept_en": "Weapons policy",
+   "terms": [
+    {
+     "term": "حصر السلاح بيد الدولة",
+     "term_en": "restricting arms to the state",
+     "camps": [
+      "european",
+      "israel",
+      "uae"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "makan-33",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "نزع السلاح",
+     "term_en": "disarmament",
+     "camps": [
+      "european",
+      "uae"
+     ],
+     "outlets": [
+      "erem-news",
+      "france-24-arabic",
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "uae",
+   "villain_ar": "حزب الله وإيران",
+   "villain_en": "Hezbollah and Iran",
+   "victim_ar": "الدولة اللبنانية والجيش والسلم الأهلي",
+   "victim_en": "The Lebanese state, army and civil peace",
+   "hero_ar": "الدولة اللبنانية والرئيس عون والحكومة",
+   "hero_en": "The Lebanese state, President Aoun and the government"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الولايات المتحدة وسفيرها وقرارات السلطة",
+   "villain_en": "The US, its ambassador and the authorities' decisions",
+   "victim_ar": "شعب المقاومة ولبنان",
+   "victim_en": "The people of the resistance and Lebanon",
+   "hero_ar": "المقاومة وجمهورها وإيران واليمن",
+   "hero_en": "The resistance, its supporters, Iran and Yemen"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "القتيل في إطلاق النار",
+   "victim_en": "The person killed in the shooting",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah organised the rally; Iran and the Houthis were thanked by Qassem for their support).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله منظّم التظاهرة، وإيران والحوثيون تلقّوا شكر قاسم على دعمهم)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah organised the rally; Iran and the Houthis were thanked by Qassem for their support).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله منظّم التظاهرة، وإيران والحوثيون تلقّوا شكر قاسم على دعمهم)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah organised the rally; Iran and the Houthis were thanked by Qassem for their support).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله منظّم التظاهرة، وإيران والحوثيون تلقّوا شكر قاسم على دعمهم)."
+  },
+  {
+   "outlet_id": "makan-33",
+   "reason_en": "Backed by the Israeli state, a party to this story (Declared target of Hezbollah's arms and party to talks on withdrawal from the south).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (خصم معلن لسلاح الحزب وطرف في مفاوضات الانسحاب من الجنوب)."
+  }
+ ],
+ "quiz": {
+  "article_index": 7,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "\"مع المقاومة ودفاعاً عن الوجود\".. مئات الآلاف يحتشدون في بيروت اعتراضاً على قرارات السلطة",
+  "headline_en": "'With the resistance and in defence of existence'.. hundreds of thousands rally in Beirut against the authority's decisions",
+  "why_en": "The headline quotes the slogan \"with the resistance and in defense of existence,\" calls Hezbollah \"the resistance,\" puts the crowd at \"hundreds of thousands,\" and describes the government's measures as \"decisions of the authority.\"",
+  "why_ar": "يقتبس العنوان شعار \"مع المقاومة ودفاعاً عن الوجود\"، ويسمّي حزب الله \"المقاومة\"، ويقدّر الحشد بـ\"مئات الآلاف\"، ويصف إجراءات الحكومة بأنها \"قرارات السلطة\"."
+ },
+ "visuals": {
+  "summary_en": "UAE-backed outlets mixed rally shots of Qassem on the big screen with images of masked men carrying Hezbollah flags beside burning tyres, while the European outlets showed the speech, the crowd and a studio analyst, and Israel's Makan 33 showed a dense flag-waving crowd.",
+  "summary_ar": "مزجت المنابر المدعومة إماراتياً بين صور التجمع ونعيم قاسم على الشاشة الكبيرة وصور ملثمين يحملون أعلام حزب الله قرب إطارات مشتعلة، بينما عرضت المنابر الأوروبية الخطاب والحشد ومحللة في الاستوديو، وعرض مكان 33 الإسرائيلي حشداً كثيفاً يرفع الأعلام.",
+  "by_camp": [
+   {
+    "camp": "uae",
+    "line_en": "Erem News and Sky News Arabia twice showed masked flag-bearers among burning tyres, and Sky News Arabia also showed Qassem on screen above the crowd.",
+    "line_ar": "عرضت إرم نيوز وسكاي نيوز عربية مرتين ملثمين يحملون الأعلام بين إطارات مشتعلة، كما عرضت سكاي نيوز عربية قاسم على الشاشة فوق الحشد."
+   },
+   {
+    "camp": "european",
+    "line_en": "France 24 Arabic and BBC News Arabic showed the speech, the rally crowd and a commentator, without street unrest.",
+    "line_ar": "عرضت فرانس 24 وبي بي سي عربي الخطاب وحشد التجمع ومعلّقة، دون مشاهد اضطرابات في الشارع."
+   },
+   {
+    "camp": "israel",
+    "line_en": "Makan 33 showed a large crowd waving Hezbollah, Lebanese and Iranian flags and a portrait of a fighter.",
+    "line_ar": "عرض مكان 33 حشداً كبيراً يرفع أعلام حزب الله ولبنان وإيران وصورة لمقاتل."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/cf2b100a-6109-4e95-bc62-cc3eccec6bf1_v3",
+    "article_url": "https://www.eremnews.com/news/arab-world/nlw891i",
+    "depicts": [
+     "crowds_protest",
+     "destruction"
+    ],
+    "description_en": "A masked man carries a Hezbollah flag past burning tyres and a bulldozer on a smoky road.",
+    "description_ar": "رجل ملثم يحمل علم حزب الله بجوار إطارات مشتعلة وجرافة على طريق يغطيه الدخان.",
+    "emphasis_en": "Presents the protest as masked street confrontation and road-blocking.",
+    "emphasis_ar": "يقدّم الاحتجاج كمواجهة في الشارع يقودها ملثمون وقطع للطرق.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/c62052b8-fc91-11f1-91ef-c96e65c7c051/w:1024/p:16x9/AR-20261220-170844-171433-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261220-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-150-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D8%B4%D8%A7%D8%B1%D9%83%D9%88%D8%A7-%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D9%81%D9%8A-%D9%88%D8%B3%D8%B7-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "A Beirut journalist speaks to France 24 from a living room beside a Christmas tree.",
+    "description_ar": "صحفية في بيروت تتحدث لفرانس 24 من غرفة جلوس بجانب شجرة ميلاد.",
+    "emphasis_en": "Puts analysis and commentary in front rather than scenes of the rally.",
+    "emphasis_ar": "يقدّم التحليل والتعليق بدلاً من مشاهد التجمع.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/021aff78-fc80-11f1-9c18-c96e65c7c051/w:1024/p:16x9/AR-20261220-150342-150559-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261220-%D9%86%D8%B9%D9%8A%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%B7%D8%B1%D8%AF-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%85%D9%86-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Split screen of Naim Qassem giving his televised speech and a correspondent.",
+    "description_ar": "شاشة مقسومة تُظهر نعيم قاسم في خطابه المتلفز ومراسلاً.",
+    "emphasis_en": "Centres the Hezbollah leader's speech itself.",
+    "emphasis_ar": "يضع خطاب أمين عام حزب الله في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/53f3/live/20109d20-fc7c-11f1-a601-dfcf3c550564.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cmx22en7093lo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "crowds_protest",
+     "officials"
+    ],
+    "description_en": "Crowds raise fists and Hezbollah flags before a giant screen showing Qassem under a 'defending Lebanon's existence' banner.",
+    "description_ar": "حشود ترفع قبضاتها وأعلام حزب الله أمام شاشة عملاقة تعرض قاسم تحت لافتة «دفاعاً عن وجود لبنان».",
+    "emphasis_en": "Shows mass mobilisation around the leader's message and slogan.",
+    "emphasis_ar": "يُبرز التعبئة الجماهيرية حول رسالة الزعيم وشعاره.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 11,
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/sthjvg5c/%d9%85%d8%b8%d8%a7%d9%87%d8%b1%d8%a9-%d9%84%d8%a3%d9%86%d8%b5%d8%a7%d8%b1-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%84%d9%87.jpg?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11371/1132054/",
+    "depicts": [
+     "crowds_protest"
+    ],
+    "description_en": "Aerial view of a dense crowd with Hezbollah, Lebanese and Iranian flags and a fighter's portrait.",
+    "description_ar": "لقطة علوية لحشد كثيف يرفع أعلام حزب الله ولبنان وإيران وصورة مقاتل.",
+    "emphasis_en": "Puts the size of the rally and its Iranian-linked symbols in view.",
+    "emphasis_ar": "يُظهر حجم التظاهرة ورموزها المرتبطة بإيران.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 12,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912467/1200/630/1-1912467.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912469-%D9%86%D8%B9%D9%8A%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D9%8A%D8%B5%D8%B9%D8%AF-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D9%8A%D9%84%D9%88%D8%AD-%D8%A8%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9",
+    "depicts": [
+     "crowds_protest",
+     "officials"
+    ],
+    "description_en": "Supporters wave Lebanese and Hezbollah flags beneath a big screen showing Qassem speaking.",
+    "description_ar": "أنصار يلوّحون بأعلام لبنان وحزب الله تحت شاشة كبيرة تعرض قاسم متحدثاً.",
+    "emphasis_en": "Highlights the leader addressing a flag-waving crowd.",
+    "emphasis_ar": "يُبرز الزعيم مخاطباً حشداً يرفع الأعلام.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 13,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912431/1200/630/1-1912431.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912432-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AD%D8%B4%D8%AF-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9",
+    "depicts": [
+     "crowds_protest",
+     "destruction"
+    ],
+    "description_en": "Masked young men with a Hezbollah flag stand on a road with burning debris behind them.",
+    "description_ar": "شبان ملثمون يحملون علم حزب الله على طريق تشتعل خلفهم أنقاض.",
+    "emphasis_en": "Frames the mobilisation through masked men and street fires.",
+    "emphasis_ar": "يقدّم الحشد عبر ملثمين ونيران في الشارع.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}

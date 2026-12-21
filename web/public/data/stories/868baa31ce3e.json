@@ -1,150 +1,92 @@
 {
  "id": "868baa31ce3e",
- "headline_ar": "إطلاق نار على أنصار حزب الله في الكولا ببيروت بعد تجمع احتجاجي والجيش يوقف مطلق النار",
- "headline_en": "Gunfire on Hezbollah supporters in Beirut's Cola area after a rally; army arrests the shooter",
- "summary_ar": "بعد تجمع احتجاجي نظمه حزب الله في وسط بيروت، أُطلقت النار على مناصرين للحزب أثناء عودتهم، ما أسفر عن قتيل أو قتيلين وجرحى بحسب المصادر. وأعلن الجيش اللبناني توقيف مطلق النار في منطقة الكولا، فيما حذر رئيس الحكومة نواف سلام من الفتنة، وحمّل حزب الله السلطة المسؤولية.",
- "summary_en": "After a Hezbollah-organised rally in central Beirut, shots were fired at party supporters on their way back, leaving one or two dead and several wounded depending on the source. The Lebanese army said it arrested the shooter in the Cola area, PM Nawaf Salam warned against strife, and Hezbollah blamed the authorities.",
+ "headline_ar": "إطلاق نار على أنصار حزب الله في الكولا ببيروت يوقع قتلى وجرحى والجيش يوقف مطلق النار",
+ "headline_en": "Shooting at Hezbollah supporters in Beirut's Kola area leaves dead and wounded; army arrests gunman",
+ "summary_ar": "أُطلق النار يوم الأحد على أنصار لحزب الله أثناء عودتهم من أكبر تجمع للحزب ضد قرارات الحكومة قرب السراي الحكومي في بيروت، ما أسفر عن قتيل أو قتيلين وعدد من الجرحى. وأعلن الجيش اللبناني توقيف مطلق النار في منطقة الكولا. ودعا رئيس الوزراء نواف سلام إلى الوحدة لمنع الفتنة، فيما قال حزب الله إنه لن ينجر إلى الفتنة.",
+ "summary_en": "On Sunday, gunfire hit Hezbollah supporters returning from the group's largest rally against government decisions near the Grand Serail in Beirut, killing one or two people and wounding others. The Lebanese army said it arrested the gunman in the Kola area. PM Nawaf Salam called for unity to prevent strife, while Hezbollah said it would not be drawn into strife.",
  "first_seen": "2026-12-19T22:19:00Z",
- "last_updated": "2026-12-20T20:24:06Z",
- "article_count": 12,
- "outlet_count": 9,
+ "last_updated": "2026-12-21T05:34:25Z",
+ "article_count": 10,
+ "outlet_count": 7,
  "coverage": {
+  "uae": 3,
+  "iran-allies": 2,
   "united-states": 1,
   "israel": 1,
-  "saudi-arabia": 1,
-  "iran-allies": 2,
-  "uae": 4,
   "european": 3
  },
  "missing_camps": [
+  "saudi-arabia",
   "qatar",
   "independent"
  ],
  "blindspot": {
   "kind": "ignored",
   "camps": [
+   "saudi-arabia",
    "qatar"
   ],
-  "note_en": "Widely covered, but not by Qatari-backed outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+  "note_en": "Widely covered, but not by Saudi-backed outlets and Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
  },
- "emotion_avg": 28,
+ "emotion_avg": 30,
  "emotion_by_camp": {
+  "uae": 42,
+  "iran-allies": 48,
   "united-states": 10,
-  "israel": 20,
-  "saudi-arabia": 25,
-  "iran-allies": 40,
-  "uae": 38,
-  "european": 18
+  "israel": 25,
+  "european": 17
  },
  "tags": [
   "Lebanon",
   "Hezbollah",
   "Beirut",
-  "Civil peace"
+  "Sectarian tension"
  ],
  "tags_ar": [
   "لبنان",
   "حزب الله",
   "بيروت",
-  "السلم الأهلي"
+  "التوتر الطائفي"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912483/1200/630/1-1912483.jpg",
-  "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/middle-east/1912484-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%A7%D8%B3%D8%AA%D9%86%D9%81%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9"
+  "url": "https://static.dw.com/image/80268021_6.jpg",
+  "outlet_id": "dw-arabic",
+  "article_url": "https://www.dw.com/ar/مقتل-شخصين-في-إطلاق-نار-دامٍ-ببيروت-والسلم-الأهلي-أمام-اختبار-خطير/live-80235265?maca=ara-rss-ar-all-1125-xml-mrss"
  },
  "articles": [
   {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1FHY0VqUTBFSWp2MFIzUHZLMVgyYWFaMlpSbU1kUXhYa3gzOF9HcTlXSGRuaEo0QXNsSFp1b2NlRV9JM0tueVY5dWZiaTk0RHQtUEpaY0RWZFlNT1JRTk5iUWNzanlVbV9qclNBUFNTLU5MUUVfQjc3LVFpM25LWkhkSFhqeUhqektPY1Mta3BoanZFNWNDVGUxY1dzS0lsdU82WlVKQWh0eFR1V0dCWEpmSklCd0xmQ1E?oc=5",
-   "title": "الجيش اللبناني يعلن توقيف مُطلق النار بمنطقة الكولا بعد تظاهرات حزب الله",
-   "title_en": "Lebanese army announces arrest of the shooter in the Cola area after Hezbollah protests",
-   "image": "",
-   "published_at": "2026-12-20T20:24:06Z",
-   "via": "google_news",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يركز على توقيف الجيش لمطلق النار.",
-   "framing_en": "Focuses on the army arresting the shooter."
-  },
-  {
-   "outlet_id": "i24news-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEo3ajVlalhuMVd2TmhoZzFJT0dlbnNNSWt5a19mS0NtOENiQ0ljM0xHa1N0SEJLMmh1ZUNkZGxIeTJybTR5SWZaN0k5azdEZzFnM3ZLWTVxLTF5WEQ1TGhHalpfLU05WmVma1BTcnFteTFVVlZIekFYeWV2UlliYUVKeWxRMF92TFE?oc=5",
-   "title": "توتر أمني في لبنان.. قتيلان من أنصار حزب الله بعد احتجاج في بيروت",
-   "title_en": "Security tension in Lebanon.. two Hezbollah supporters killed after a protest in Beirut",
-   "image": "",
-   "published_at": "2026-12-20T19:55:47Z",
-   "via": "google_news",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يقدم الحدث كتوتر أمني في لبنان مع حصيلة قتيلين.",
-   "framing_en": "Frames it as security tension in Lebanon with two dead."
-  },
-  {
-   "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQUHVlRkdiXzNVT2xDbzVpajBMeEdudl9YLW1LQnNDQUYzNkdIZEJWc1BKM18wdFFJOVZyZTBCeXlEUkx1N2ZQaFlfSVVRaks3eklibXNrZy1vSGtEV1NIR3paanl5MHNKbVVJZWEtdUxfalhHbXdpSEhSWHRaU290ajIwZU9yNm41emR3VEZjUDFhdVN6Wkx2T1BhaUFZeXR2YnlzZzl1V1JNRVFBZHFIdjBSdjBfYm44eXVhM2ZXRFhPVkJUTWdYQ3FIc01QUHhYSVU2UElCajdmaHV0aTd4eGdFVVUwQ29UTE03Y0RCMUtpS2FtZkI1dHM5ZkViblVVWkJiWkFVLUkzSk54NUtuU2tvZVZpTUt4SEM5bHd4T1FHQnlPdGxRVXBvd2ZUSVBmSGRWSG1NOEhkR2xXRi1OT1BDYzc5aGY0RUZIa2EzS3dONEo5Q0N3NE5wZkVnUzBFeEtPaEdqWWNkU29vTk5KZGZnQUo5WVh4bVBNS2M5SWlWVkJ5bGdIeVBzLWpvbV9HZWpBNUJMNHBrSGFGSllfdERpTHhIQWZqUEtLTk1QMHlZNzl0SnQ5d2lXMU5HaGJkeVFWVkdJTkpjSnk4YndHdVZWT2lXaGlsSkFrV1ZNWkhNMUd5Y3Q4TElHNmtWWE1Zck1OX1FlOXB1c1c1ZjBpSDVhdm9mdlNQalhiNllyOW51U0I3Q253?oc=5",
-   "title": "حزب الله يحمل السلطة مسؤولية إطلاق النار في الكولا ويرفض الفتنة",
-   "title_en": "Hezbollah holds the authorities responsible for the Cola shooting and rejects strife",
-   "image": "",
-   "published_at": "2026-12-20T19:46:00Z",
-   "via": "google_news",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "يرفض الفتنة",
-     "text_en": "rejects strife",
-     "why_ar": "مصطلح ديني سياسي يوحي بخطر صراع طائفي",
-     "why_en": "Religious-political term evoking sectarian conflict"
-    }
-   ],
-   "framing_ar": "يبرز موقف حزب الله الذي يحمّل السلطة المسؤولية.",
-   "framing_en": "Highlights Hezbollah's stance blaming the authorities."
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi6wVBVV95cUxPS3MxSWJoTGxZMGlVNU94ZEthX2huZUd0T0hjc21fLTlQY1FEWEN1X2diTURlLXhKWjVTSFJDZmZ2RC1JLVRhOXNhaHFVVU1od091MXNVNFBqSHBPeHRIY3FKT1JwenNHNENLeXloeWhyTVhRYm5BRU1ybW83NXRyRUYySDY1MFlvdENUanAzcEtlWWtBSjJoVHMtTkdsYW1mY25rMkt0aWhnM2pGV0cxZk1DamtfOXduajV4N2lkQ0kzM05kb2pTWFpOU20yUXBFNElFVGxKTFRjTl9BR2FtbE9PN1VwdWNBNmFzZHQtcTFNOEVUZUlHVGlqQ0VjdEpadVFMdDViNUpNdmMxNi0zOGVCZVdQZWJzRjJ4LUg0SV9fRy1FQ1FNZnZWcG1idnMwQllQeHFwRHlvcVZQU09ScWl3ek1xbE5YeXpwYnBvN0NEdkZxNGZJNkk1bGZ5RkVxakVSN21ZM2hSM2YzUTR6UHpocTlsc19jUHRwTjNRa01ncjFpYjhKdkpxamVyME9rR0FNUktiSlFfUVVzWkU5OEplYm1NdjBZeWZ1Q2pJRjVZZW13djFpa1I2TmE3MXZLY0FUZ1EtQXBUMExUdmRSWXIwc0JZbHQwNmlfb29iY3BxLXpVdW9oa3BDV3c3QUFIMDg5ME94RW1naHBuQmdKV3RyeDBGY3JZM19GQ193R2txeDMwb1dNdzVQOXc1ZjE1dExObWZFS09WUkVmZFZscFdFZXV4c1NXdlFpd0kxWWlMWlNrWDM1cGFYRjM5T0x0SHZyTVpwZmNzc0lEazlpenoyYXNMWnZXVmRfN0N2RDQzM0RYd0R1emdUM2VRSmFxUkdVOHhYamJKWXpvdERWdWkwOF9Xa2xvYUZvUHgwS0FpaGRLdU00V2ZXSmE2T0F6Zk1UYWVDWDBuRUZnM05TUjJaeDhBb3haa2luTzBKV0stelQyQjY0WXJGTU1KbVBRcjBuUzdWZWlWeEE?oc=5",
-   "title": "شهيد و3 جرحى بإطلاق نار على المتظاهرين في بيروت",
-   "title_en": "One martyr and 3 wounded in shooting at protesters in Beirut",
-   "image": "",
-   "published_at": "2026-12-20T19:22:26Z",
-   "via": "google_news",
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1912522-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D9%81%D8%AA%D8%AD-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%B9-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D9%81%D8%AA%D9%86%D8%A9",
+   "title": "سلاح حزب الله.. هل تفتح مواجهة الشارع أبواب الفتنة؟",
+   "title_en": "Hezbollah's weapons.. Will the street confrontation open the doors of strife?",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912521/1200/630/1-1912521.jpg",
+   "published_at": "2026-12-21T05:34:25Z",
+   "via": "rss",
    "emotion": 45,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "شهيد",
-     "text_en": "martyr",
-     "why_ar": "يضفي قداسة على القتيل ويتبنى رواية الحزب",
-     "why_en": "Sanctifies the dead, adopting the party's narrative"
-    }
-   ],
-   "framing_ar": "يقدم الضحايا كمتظاهرين شهداء استُهدفوا.",
-   "framing_en": "Presents the victims as targeted protesters and martyrs."
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxOT1Jwakl1V2xUbGU1eFh3a0lZeFBlNTBtRlEzMHhrem5uQUplbHg1SFNXeGl6SDNwNzRzNHNFLUg1UDA3VXdjQmVVaUZESUhrcmtHUm5FajF6bkE3NjVOUVB2Um1XLTlyc1oyOWNCV0l3cTFHcWZyZndxUnhyTENzNElGeG5za2NzVUV5Y05IUEZyTHNVbzFWQVhyZXhweU12Z2RCa0dmWWVfUXliczBYSHl4RGE1cnJmWllaczlBSzNJS1lFeDJTakdPS1g2ZXJ2NmFXVTAxdVVFUHFVX0NfTjhkY29QSENUTTZMRllVd0ZQOHZDNERQeDdzYUNueXZCcS1wM3F2NFVVTnNaXzZRbkl2TjY3WDN5THlTdEx5VnhOTm4xUERGb2JiZV94ZlpZLWRoMUJCdk5Ka19OUUFxMVBnVG9BYldaTXdrQmFnNERPVDRLQi13dVRjLVRjblNCSFpZbFlNWldRMHdXNUwxVFhtak1qMVFIR2hpNVVBZkhtWEU5czFsWndIdmpsUi1vY1ZMQmdYRHRKY2FsTTFCc2N1Nl9NQTBiRHVRb0FLdS1KeGFHOTV0Vmt3WmdXMHFGc3REY040NUpTaWdpVVNjN0ZwUlZDSExNQ1lGM3hPelNPVm1oSHBNa3F0b3pyTERpZ3hBb3EyNA?oc=5",
-   "title": "فضل الله للميادين: وزير العدل والسلطة يتحمّلون مسؤولية إطلاق النار على المتظاهرين في بيروت",
-   "title_en": "Fadlallah to Al-Mayadeen: the justice minister and the authorities bear responsibility for the shooting at protesters in Beirut",
-   "image": "",
-   "published_at": "2026-12-20T16:53:36Z",
-   "via": "google_news",
-   "emotion": 35,
-   "emotion_label": "charged",
-   "loaded_phrases": [
+     "text": "أبواب الفتنة",
+     "text_en": "the doors of strife",
+     "why_ar": "تستحضر الحرب الأهلية في العنوان",
+     "why_en": "Evokes civil war in the headline"
+    },
     {
-     "text": "يتحمّلون مسؤولية إطلاق النار",
-     "text_en": "bear responsibility for the shooting",
-     "why_ar": "يحمّل الحكومة مسؤولية مباشرة عن العنف",
-     "why_en": "Places direct blame for the violence on the government"
+     "text": "الذي أسسه الحرس الثوري الإيراني عام 1982",
+     "text_en": "which was founded by Iran's Revolutionary Guard in 1982",
+     "why_ar": "تربط الحزب بإيران في سياق الحادثة",
+     "why_en": "Ties Hezbollah to Iran within the incident report"
+    },
+    {
+     "text": "قاسم يرفع سقف التصعيد",
+     "text_en": "Qassem raises the ceiling of escalation",
+     "why_ar": "تصور الحزب طرفاً مصعّداً",
+     "why_en": "Casts Hezbollah as the escalating side"
     }
    ],
-   "framing_ar": "يمنح منبراً لمسؤول في حزب الله لتحميل السلطة المسؤولية.",
-   "framing_en": "Gives a Hezbollah official a platform to blame the authorities."
+   "framing_ar": "تقدم إطلاق النار نتيجةً لتصعيد حزب الله في الشارع ضد قرارات نزع سلاحه ومخاطر الفتنة الطائفية.",
+   "framing_en": "Frames the shooting as an outcome of Hezbollah's street escalation against disarmament and a sectarian-strife risk."
   },
   {
    "outlet_id": "sky-news-arabia",
@@ -154,211 +96,282 @@
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912496/1200/630/1-1912496.jpg",
    "published_at": "2026-12-20T18:55:08Z",
    "via": "rss",
-   "emotion": 35,
+   "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "رفع علم دولة أجنبية على رأس تمثال الشهداء",
-     "text_en": "raising a foreign state's flag atop the Martyrs' Statue",
-     "why_ar": "اقتباس يصوّر الحزب كتابع لدولة أجنبية",
-     "why_en": "Quote casting the party as loyal to a foreign state"
+     "text": "الاعتداءات اليومية التي ارتكبها مناصرو الحزب",
+     "text_en": "the daily attacks committed by the party's supporters",
+     "why_ar": "تبرز اتهامات سلام للحزب",
+     "why_en": "Foregrounds Salam's accusations against Hezbollah"
     },
     {
-     "text": "التخوين مرفوض ومرذول",
-     "text_en": "accusations of treason are rejected and despicable",
-     "why_ar": "لغة حادة في الرد على الحزب",
-     "why_en": "Sharp language rebutting the party"
+     "text": "رفع علم دولة أجنبية على رأس تمثال الشهداء",
+     "text_en": "raising a foreign state's flag atop the Martyrs' Statue",
+     "why_ar": "تلمّح إلى ولاء الحزب لإيران",
+     "why_en": "Implies Hezbollah's loyalty to Iran"
+    },
+    {
+     "text": "مشروع استعادة الدولة",
+     "text_en": "the project of restoring the state",
+     "why_ar": "تصور الحكومة كحامية للدولة",
+     "why_en": "Casts the government as restoring the state"
     }
    ],
-   "framing_ar": "يركز على خطاب سلام الذي ينتقد ممارسات حزب الله ويدافع عن الدولة.",
-   "framing_en": "Centres on Salam's speech criticising Hezbollah and defending the state."
+   "framing_ar": "تركز على خطاب سلام الداعي للوحدة ورده على قاسم، وتجعل إطلاق النار مدخلاً لانتقاد ممارسات الحزب.",
+   "framing_en": "Centres Salam's unity speech and rebuttal of Qassem, using the shooting as an entry to criticise Hezbollah's conduct."
   },
   {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1912484-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%A7%D8%B3%D8%AA%D9%86%D9%81%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9",
-   "title": "لبنان.. تصعيد حزب الله واستنفار الجيش وتحذيرات الرئاسة",
-   "title_en": "Lebanon.. Hezbollah escalation, army on alert and presidency warnings",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912483/1200/630/1-1912483.jpg",
-   "published_at": "2026-12-20T16:10:34Z",
-   "via": "rss",
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWdvU2l6SHk0QUtnbmgyUUtyQTMtcGJnZmFSNGVjMzcwc1FVSEdrQ3R0cDZLVW9YSjdPNVV0WmZkbTZleDg4aTFMblFkNUNPeGltMFg5YmpfRm85dUR1T2hfN21CUUhOYzJxcjRZSDZDQzNRRlc5MV9hbi1VaGh1N2l3SFFHanZ6TDBkMXV2aFRXaC1VbEhsclowTVByWWJRX2xnYzBUcUY?oc=5",
+   "title": "We won't be drawn into strife; blood shed won't go in vain: Hezbollah",
+   "title_en": "We won't be drawn into strife; blood shed won't go in vain: Hezbollah",
+   "image": "",
+   "publisher_url": "https://english.almayadeen.net/news/politics/we-won-t-be-drawn-into-strife-blood-shed-won-t-go-in-vain-he",
+   "published_at": "2026-12-20T21:31:52Z",
+   "via": "google_news",
    "emotion": 45,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "تصعيد حزب الله",
-     "text_en": "Hezbollah's escalation",
-     "why_ar": "ينسب التصعيد إلى الحزب وحده",
-     "why_en": "Attributes the escalation to the party alone"
-    },
-    {
-     "text": "يحملون أعلاما إيرانية",
-     "text_en": "carrying Iranian flags",
-     "why_ar": "يربط المحتجين بإيران ويقدمهم كمستفزين",
-     "why_en": "Links protesters to Iran and casts them as provocateurs"
-    },
-    {
-     "text": "لوح بمواصلة التحركات الاحتجاجية دون سقف",
-     "text_en": "brandished continuing protests without limit",
-     "why_ar": "يصور خطاب قاسم كتهديد",
-     "why_en": "Portrays Qassem's speech as a threat"
+     "text": "blood shed won't go in vain",
+     "text_en": "blood shed won't go in vain",
+     "why_ar": "توحي بالمحاسبة أو الثأر",
+     "why_en": "Suggests accountability or retribution"
     }
    ],
-   "framing_ar": "يصور الحادث كنتيجة لتصعيد حزب الله واستفزازات أنصاره.",
-   "framing_en": "Frames the incident as a result of Hezbollah's escalation and supporters' provocations."
+   "framing_ar": "تقدم موقف حزب الله كطرف ضحية يرفض الفتنة ويطالب بالمحاسبة.",
+   "framing_en": "Presents Hezbollah as a wronged party rejecting strife while demanding accountability.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
-   "outlet_id": "erem-news",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mMGZHSTFaLVp1R1JwbU80ZmtYMVJSQnZCQlQtemktVDFnV19HTjg1djNRVE1xSUpCR0tMcWJCMTE1MGFKRVJXYTlaMkdVQnRLTFBNSEJOWC1tNVV5?oc=5",
-   "title": "سلام يحذر من الفتنة بعد إطلاق نار خلال تجمع لمناصري حزب الله",
-   "title_en": "Salam warns of strife after shooting during a gathering of Hezbollah supporters",
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQTklNY3pyOE5IbHRVQjROemxoVzRiQjQtTVQyeWNnUGYxMHVieDQtbmp5V1MzOGlmbC0tOGZXWG0wdXBaNjZxS0tYZTRNLW9CXzVGc2Q1WEc1dFI4bDU3MXNyNmxwa0F0T1JVRlRTd1Y3YTZWclBhUThqTXVQRHpBR1FXdlNhUzJXd2VvSkx3UmVIRjV1a1BHdXB4SlRrNDNqUGNlUjFGNTV3SDVLdGNQbE1qeHJzTnRWUGE4ZE5BdFdVSG1mOE1CbjVmc2ZDS3U2Zm5tN183ZVBSNUhSamFlMlE5TG52eWE3WlJvbHhMSDRBQUFCUmZ0RzVEWUV4N1lXOEY0WEs4Qzk0TDVtQ0o5cE1pbmU5LTRtazNVRlZkXzg3NzZvYkpGaHlVT0YtNDN6NVE0ZmY1YTNQSVh4U0RvR3ZPVkxKYUpFS0F0MmRUMjMyUjdYYXNOcU4yT3g4YTdwdi1RUi1lSW4xZTc2MUR5Z3F5NTZDU3ZhcFpWSHhNWkJybjdLeldjdXlKNF85R2xQR2Rla3dQb01iZzhBNkl2SFVBZW9GNTdRODFUZUFiNkgxTVVvZ1dDUzVRZ2Q3QzZqQTkxMDB0bGNkZ3RlRU5fc0JVSEpwRTVsamw5VHpfUXpoZUpJbkw4VDc2YW1DMExR?oc=5",
+   "title": "حزب الله يدين الاعتداء على المتظاهرين: لن ننجر إلى الفتنة والدماء لن تذهب هدراً",
+   "title_en": "Hezbollah condemns the attack on the demonstrators: we won't be drawn into strife and the blood will not go in vain",
    "image": "",
-   "published_at": "2026-12-20T18:24:02Z",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%8A%D9%86-%D9%84%D9%86-%D9%86%D9%86%D8%AC%D8%B1-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%81%D8%AA%D9%86%D8%A9-%D9%88%D8%A7%D9%84",
+   "published_at": "2026-12-20T20:10:51Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 50,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الاعتداء على المتظاهرين",
+     "text_en": "the attack on the demonstrators",
+     "why_ar": "تصف الحادثة اعتداءً متعمداً على متظاهرين",
+     "why_en": "Labels the incident a deliberate attack on demonstrators"
+    },
+    {
+     "text": "الدماء لن تذهب هدراً",
+     "text_en": "the blood will not go in vain",
+     "why_ar": "لغة تعبوية توحي بالثأر",
+     "why_en": "Mobilising language hinting at retribution"
+    }
+   ],
+   "framing_ar": "تؤطر الحادثة اعتداءً على متظاهرين سلميين وتبرز ضبط النفس لدى حزب الله.",
+   "framing_en": "Frames the incident as an attack on demonstrators and highlights Hezbollah's restraint.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1FHY0VqUTBFSWp2MFIzUHZLMVgyYWFaMlpSbU1kUXhYa3gzOF9HcTlXSGRuaEo0QXNsSFp1b2NlRV9JM0tueVY5dWZiaTk0RHQtUEpaY0RWZFlNT1JRTk5iUWNzanlVbV9qclNBUFNTLU5MUUVfQjc3LVFpM25LWkhkSFhqeUhqektPY1Mta3BoanZFNWNDVGUxY1dzS0lsdU82WlVKQWh0eFR1V0dCWEpmSklCd0xmQ1E?oc=5",
+   "title": "الجيش اللبناني يعلن توقيف مُطلق النار بمنطقة الكولا بعد تظاهرات حزب الله",
+   "title_en": "Lebanese army announces arrest of the gunman in Kola area after Hezbollah demonstrations",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/21/two-killed-hezbollah-stages-largest-anti-government-rally-beirut",
+   "published_at": "2026-12-20T20:38:51Z",
+   "via": "google_news",
+   "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يركز على تحذير رئيس الحكومة من الفتنة.",
-   "framing_en": "Focuses on the PM's warning against strife."
+   "framing_ar": "تركز على إجراء الجيش بتوقيف مطلق النار.",
+   "framing_en": "Focuses on the army's arrest of the gunman.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEo3ajVlalhuMVd2TmhoZzFJT0dlbnNNSWt5a19mS0NtOENiQ0ljM0xHa1N0SEJLMmh1ZUNkZGxIeTJybTR5SWZaN0k5azdEZzFnM3ZLWTVxLTF5WEQ1TGhHalpfLU05WmVma1BTcnFteTFVVlZIekFYeWV2UlliYUVKeWxRMF92TFE?oc=5",
+   "title": "توتر أمني في لبنان.. قتيلان من أنصار حزب الله بعد احتجاج في بيروت",
+   "title_en": "Security tension in Lebanon.. two Hezbollah supporters killed after a protest in Beirut",
+   "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-1d484bbd",
+   "photo": "https://cdn.i24news.tv/uploads/92/c7/b1/fa/2d/b4/ff/47/77/02/3a/9d/ed/ff/40/75/92c7b1fa2db4ff4777023a9dedff4075.jpg",
+   "published_at": "2026-12-20T19:55:47Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "مخاوف من تجدد التوترات بين السنة والشيعة",
+     "text_en": "fears of renewed Sunni-Shiite tensions",
+     "why_ar": "تضع الحادثة في إطار طائفي",
+     "why_en": "Places the incident in a sectarian frame"
+    },
+    {
+     "text": "أصدر فضل الله وعائلة المقداد إنذارات",
+     "text_en": "Fadlallah and the Miqdad family issued ultimatums",
+     "why_ar": "تبرز طابع التهديد العشائري",
+     "why_en": "Highlights a threatening clan dimension"
+    }
+   ],
+   "framing_ar": "تقدم الحادثة توتراً أمنياً طائفياً مع تفاصيل عن الضحايا وإنذارات الحزب والعشيرة.",
+   "framing_en": "Presents the incident as sectarian security tension, detailing victims and the party's and clan's ultimatums."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261220-%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%8A%D9%88%D9%82%D9%81-%D9%85%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%83%D9%88%D9%84%D8%A7",
    "title": "مظاهرات حزب الله: الجيش اللبناني يوقف مطلق النار في منطقة كولا",
-   "title_en": "Hezbollah protests: Lebanese army arrests the shooter in the Cola area",
+   "title_en": "Hezbollah demonstrations: Lebanese army arrests the gunman in Kola area",
    "image": "https://s.france24.com/media/display/71db8624-fc90-11f1-9414-dda51d11c6f2/w:1024/p:16x9/AR-20261220-170418-170810-CS.jpg",
    "published_at": "2026-12-20T16:35:13Z",
    "via": "rss",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تقرير إخباري عن توقيف مطلق النار وسقوط قتيل.",
-   "framing_en": "Straight report of the arrest and one death."
+   "framing_ar": "خبر مقتضب عن توقيف مطلق النار وسقوط قتيل بحسب مصدر.",
+   "framing_en": "Brief report of the gunman's arrest and one death per a source."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261220-%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%82%D8%AA%D9%8A%D9%84-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D9%81%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%84%D8%A7",
    "title": "مظاهرات حزب الله : قتيل وجرحى في إطلاق نار في منطقة الكولا",
-   "title_en": "Hezbollah protests: one dead and wounded in shooting in the Cola area",
+   "title_en": "Hezbollah demonstrations: one dead and wounded in shooting in Kola area",
    "image": "https://s.france24.com/media/display/447418b2-fc87-11f1-a2fc-b345180e84f4/w:1024/p:16x9/AR-20261220-160233-160343-CS.jpg",
    "published_at": "2026-12-20T15:32:02Z",
    "via": "rss",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "ينسب إطلاق النار إلى مجهولين ويشير إلى أنه أول قتيل منذ بدء الاحتجاجات.",
-   "framing_en": "Attributes the shooting to unknown gunmen, noting it is the first death since protests began."
+   "framing_ar": "تنقل رواية مصدر عسكري عن إطلاق نار من مجهولين وتشير إلى أنه أول قتيل منذ بدء الاحتجاجات.",
+   "framing_en": "Relays an army source on shooting by unknown gunmen, noting it is the first death since protests began."
   },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ybU8yU2RXWDlWNkpWNmNPR0tLdW9LWmdZdDNKYXhnS0NNOC1JdmRFaGZEa0JfOHFvUVlpMTZNZV9uWUNrYlRobEZjdlctRFF0QXhBc3RBazZsQjM3RXdIZWF3MEt5Vmt4c05tWVAwRlR4aUU?oc=5",
    "title": "حزب الله في مواجهة الدولة اللبنانية.. قتيلان واشتباكات مع الجيش",
-   "title_en": "Hezbollah confronting the Lebanese state.. two dead and clashes with the army",
+   "title_en": "Hezbollah versus the Lebanese state.. two dead and clashes with the army",
    "image": "",
+   "publisher_url": "https://al-ain.com/article/hezbollah-confrontation-lebanese-state",
+   "photo": "https://cdn.al-ain.com/images/2026/12/20/162-193609-hezbollah-confrontation-lebanese-state_700x400.jpg",
    "published_at": "2026-12-20T15:36:10Z",
    "via": "google_news",
-   "emotion": 50,
+   "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "حزب الله في مواجهة الدولة اللبنانية",
-     "text_en": "Hezbollah confronting the Lebanese state",
-     "why_ar": "يصور الحزب كخصم للدولة",
-     "why_en": "Casts the party as an adversary of the state"
+     "text_en": "Hezbollah versus the Lebanese state",
+     "why_ar": "تصور الحزب خصماً للدولة",
+     "why_en": "Casts Hezbollah as an adversary of the state"
     },
     {
-     "text": "اشتباكات مع الجيش",
-     "text_en": "clashes with the army",
-     "why_ar": "يربط الحادث بصدام مع الجيش",
-     "why_en": "Ties the incident to a clash with the army"
+     "text": "شاحنة المتفجرات.. بداية الخلاف",
+     "text_en": "The explosives truck.. the start of the dispute",
+     "why_ar": "تربط الاحتجاجات بقضية المتفجرات",
+     "why_en": "Links the protests to the explosives case"
     }
    ],
-   "framing_ar": "يقدم الحدث كمواجهة بين حزب الله والدولة.",
-   "framing_en": "Frames the event as Hezbollah versus the state."
+   "framing_ar": "تضع إطلاق النار ضمن تسلسل مواجهات الحزب مع الجيش والدولة منذ قضية المتفجرات.",
+   "framing_en": "Embeds the shooting in a timeline of Hezbollah clashes with the army and state since the explosives case."
   },
   {
    "outlet_id": "dw-arabic",
    "url": "https://www.dw.com/ar/مقتل-شخصين-في-إطلاق-نار-دامٍ-ببيروت-والسلم-الأهلي-أمام-اختبار-خطير/live-80235265?maca=ara-rss-ar-all-1125-xml-mrss",
    "title": "مقتل شخصين في إطلاق نار دامٍ ببيروت.. والسلم الأهلي أمام اختبار خطير",
-   "title_en": "Two killed in bloody shooting in Beirut.. civil peace faces a serious test",
+   "title_en": "Two killed in a bloody shooting in Beirut.. and civil peace faces a serious test",
    "image": "https://static.dw.com/image/80268021_6.jpg",
    "published_at": "2026-12-19T22:19:00Z",
    "via": "rss",
-   "emotion": 35,
-   "emotion_label": "charged",
+   "emotion": 30,
+   "emotion_label": "calm",
    "loaded_phrases": [
-    {
-     "text": "إطلاق نار دامٍ",
-     "text_en": "bloody shooting",
-     "why_ar": "وصف مثير للعاطفة",
-     "why_en": "Emotive description"
-    },
     {
      "text": "السلم الأهلي أمام اختبار خطير",
      "text_en": "civil peace faces a serious test",
-     "why_ar": "يوحي بخطر حرب أهلية",
-     "why_en": "Suggests a risk of civil war"
+     "why_ar": "تبرز خطر الانزلاق إلى العنف",
+     "why_en": "Stresses the risk of sliding into violence"
+    },
+    {
+     "text": "حزب الله اللبناني الموالي لإيران",
+     "text_en": "Iran-loyal Lebanese Hezbollah",
+     "why_ar": "تصف الحزب بولائه لإيران",
+     "why_en": "Labels Hezbollah by its loyalty to Iran"
     }
    ],
-   "framing_ar": "يضع الحادث في سياق تهديد السلم الأهلي في لبنان.",
-   "framing_en": "Places the incident in the context of a threat to Lebanon's civil peace."
+   "framing_ar": "تدرج الحادثة في نشرة إقليمية وتركز على دعوة سلام للوحدة وعلى السلم الأهلي.",
+   "framing_en": "Places the incident in a regional live feed, focusing on Salam's unity call and civil peace."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "أُطلقت النار على مناصرين لحزب الله في بيروت بعد تجمع احتجاجي للحزب.",
-   "text_en": "Shots were fired at Hezbollah supporters in Beirut after a party rally.",
+   "text_ar": "أُطلق النار على أنصار حزب الله بعد انتهاء تجمع حاشد للحزب في بيروت يوم الأحد.",
+   "text_en": "Gunfire hit Hezbollah supporters after a large Hezbollah rally in Beirut on Sunday.",
    "highlights_ar": [
-    "مناصرين لحزب الله",
-    "بيروت"
+    "أنصار حزب الله",
+    "تجمع حاشد للحزب"
    ],
    "highlights_en": [
     "Hezbollah supporters",
-    "Beirut"
-   ]
-  },
-  {
-   "text_ar": "سقط قتلى أو قتيل وجرحى جراء إطلاق النار.",
-   "text_en": "The shooting left at least one dead and wounded.",
-   "highlights_ar": [
-    "قتلى أو قتيل",
-    "جرحى"
-   ],
-   "highlights_en": [
-    "at least one dead",
-    "wounded"
+    "large Hezbollah rally"
    ]
   },
   {
    "text_ar": "أعلن الجيش اللبناني توقيف مطلق النار في منطقة الكولا.",
-   "text_en": "The Lebanese army announced it arrested the shooter in the Cola area.",
+   "text_en": "The Lebanese army announced the arrest of the gunman in the Kola area.",
    "highlights_ar": [
     "الجيش اللبناني",
     "توقيف مطلق النار",
-    "الكولا"
+    "منطقة الكولا"
    ],
    "highlights_en": [
     "Lebanese army",
-    "arrested the shooter",
-    "Cola"
+    "arrest of the gunman",
+    "Kola area"
    ]
   },
   {
-   "text_ar": "حذّر رئيس الحكومة نواف سلام من الفتنة بعد الحادث.",
-   "text_en": "PM Nawaf Salam warned against strife after the incident.",
+   "text_ar": "أسفر إطلاق النار عن سقوط قتيل على الأقل وجرحى.",
+   "text_en": "The shooting left at least one dead and others wounded.",
    "highlights_ar": [
-    "رئيس الحكومة نواف سلام",
-    "الفتنة"
+    "سقوط قتيل على الأقل",
+    "جرحى"
    ],
    "highlights_en": [
-    "PM Nawaf Salam",
-    "strife"
+    "at least one dead",
+    "others wounded"
+   ]
+  },
+  {
+   "text_ar": "جاء التجمع ضمن احتجاجات حزب الله على قرارات الحكومة المتعلقة بسلاحه.",
+   "text_en": "The rally was part of Hezbollah's protests against government decisions concerning its weapons.",
+   "highlights_ar": [
+    "احتجاجات حزب الله",
+    "قرارات الحكومة"
+   ],
+   "highlights_en": [
+    "Hezbollah's protests",
+    "government decisions"
+   ]
+  },
+  {
+   "text_ar": "شدد حزب الله على أنه لن ينجر إلى الفتنة.",
+   "text_en": "Hezbollah stressed it will not be drawn into strife.",
+   "highlights_ar": [
+    "لن ينجر إلى الفتنة"
+   ],
+   "highlights_en": [
+    "will not be drawn into strife"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "حصيلة القتلى شخصان",
-   "claim_en": "The death toll is two",
+   "claim_ar": "قُتل شخصان في إطلاق النار.",
+   "claim_en": "Two people were killed in the shooting.",
    "asserted_by": [
     "european",
     "israel",
@@ -366,82 +379,102 @@
    ],
    "disputed_by": [
     "european",
-    "iran-allies"
+    "uae"
    ],
    "asserted_by_outlets": [
     "al-ain-news",
     "dw-arabic",
-    "i24news-arabic",
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-mayadeen",
-    "france-24-arabic"
-   ]
-  },
-  {
-   "claim_ar": "السلطة ووزير العدل يتحملون مسؤولية إطلاق النار",
-   "claim_en": "The authorities and the justice minister bear responsibility for the shooting",
-   "asserted_by": [
-    "iran-allies",
-    "saudi-arabia"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "al-arabiya",
-    "al-mayadeen"
-   ],
-   "disputed_by_outlets": [
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "بدأت التوترات بهتافات مسيئة ورفع أعلام إيرانية من مناصري الحزب أثارت غضب شبان في الكولا",
-   "claim_en": "Tensions began with Hezbollah supporters carrying Iranian flags and chanting insults, angering local youths in Cola",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "european",
-    "iran-allies"
-   ],
-   "asserted_by_outlets": [
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-mayadeen",
-    "france-24-arabic"
-   ]
-  },
-  {
-   "claim_ar": "وقعت اشتباكات بين حزب الله والجيش",
-   "claim_en": "There were clashes between Hezbollah and the army",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "european",
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "al-ain-news"
+    "i24news-arabic"
    ],
    "disputed_by_outlets": [
     "france-24-arabic",
     "sky-news-arabia"
    ]
+  },
+  {
+   "claim_ar": "أُصيب ما لا يقل عن 10 أشخاص.",
+   "claim_en": "At least 10 people were wounded.",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [
+    "european",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "dw-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الضحايا من أنصار حزب الله، ومنهم حسن المقداد من عشيرة المقداد.",
+   "claim_en": "The victims were Hezbollah supporters, including Hassan al-Miqdad of the Miqdad clan.",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "سبقت إطلاق النار اشتباكات بالأيدي بين أنصار الحزب وسكان الحي ذي الغالبية السنية.",
+   "claim_en": "Fistfights between Hezbollah supporters and residents of the Sunni-majority neighbourhood preceded the shooting.",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "الأجهزة الأمنية مسؤولة عن خطاب تحريضي أدى إلى إطلاق النار.",
+   "claim_en": "Security agencies are responsible for inciting rhetoric that led to the shooting.",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "مناصرو حزب الله اعتدوا على الجيش والقوى الأمنية خلال الأسابيع الماضية وأصابوا نحو 150 عنصراً.",
+   "claim_en": "Hezbollah supporters attacked the army and security forces in recent weeks, injuring about 150 personnel.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "الضحايا",
-   "concept_en": "The dead",
+   "concept_ar": "وصف الحادثة",
+   "concept_en": "Naming the incident",
    "terms": [
     {
-     "term": "شهيد",
-     "term_en": "martyr",
+     "term": "الاعتداء على المتظاهرين",
+     "term_en": "the attack on the demonstrators",
      "camps": [
       "iran-allies"
      ],
@@ -450,8 +483,8 @@
      ]
     },
     {
-     "term": "قتيل / قتيلان",
-     "term_en": "killed / two killed",
+     "term": "إطلاق نار",
+     "term_en": "shooting",
      "camps": [
       "european",
       "israel",
@@ -465,24 +498,34 @@
      ]
     },
     {
-     "term": "مقتل شخصين",
-     "term_en": "killing of two people",
+     "term": "إطلاق نار دامٍ",
+     "term_en": "bloody shooting",
      "camps": [
       "european"
      ],
      "outlets": [
       "dw-arabic"
      ]
+    },
+    {
+     "term": "أحداث بيروت",
+     "term_en": "the Beirut events",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
     }
    ]
   },
   {
-   "concept_ar": "المستهدفون بإطلاق النار",
-   "concept_en": "Those shot at",
+   "concept_ar": "الأشخاص المستهدفون",
+   "concept_en": "The people targeted",
    "terms": [
     {
      "term": "المتظاهرين",
-     "term_en": "the protesters",
+     "term_en": "the demonstrators",
      "camps": [
       "european",
       "iran-allies"
@@ -496,16 +539,16 @@
      "term": "أنصار حزب الله",
      "term_en": "Hezbollah supporters",
      "camps": [
-      "european",
-      "israel"
+      "israel",
+      "uae"
      ],
      "outlets": [
-      "france-24-arabic",
-      "i24news-arabic"
+      "i24news-arabic",
+      "sky-news-arabia"
      ]
     },
     {
-     "term": "مناصري حزب الله",
+     "term": "مناصرين لحزب الله",
      "term_en": "Hezbollah partisans",
      "camps": [
       "european",
@@ -513,19 +556,64 @@
      ],
      "outlets": [
       "dw-arabic",
-      "erem-news",
       "sky-news-arabia"
      ]
     }
    ]
   },
   {
-   "concept_ar": "تحرك حزب الله",
-   "concept_en": "Hezbollah's mobilisation",
+   "concept_ar": "سياسة الحكومة بشأن السلاح",
+   "concept_en": "The government's weapons policy",
    "terms": [
     {
-     "term": "مظاهرات حزب الله",
-     "term_en": "Hezbollah demonstrations",
+     "term": "نزع سلاحه",
+     "term_en": "disarming it",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "حصر السلاح بيد الدولة",
+     "term_en": "confining arms to the state",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "استعادة احتكار الدولة للسلاح",
+     "term_en": "restoring the state's monopoly on arms",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "العلاقة بين حزب الله والدولة",
+   "concept_en": "Hezbollah's relation to the state",
+   "terms": [
+    {
+     "term": "حزب الله في مواجهة الدولة اللبنانية",
+     "term_en": "Hezbollah versus the Lebanese state",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "الحزب الشيعي",
+     "term_en": "the Shiite party",
      "camps": [
       "european"
      ],
@@ -534,23 +622,13 @@
      ]
     },
     {
-     "term": "تصعيد حزب الله",
-     "term_en": "Hezbollah's escalation",
+     "term": "حزب الله اللبناني الموالي لإيران",
+     "term_en": "Iran-loyal Lebanese Hezbollah",
      "camps": [
-      "uae"
+      "european"
      ],
      "outlets": [
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "حزب الله في مواجهة الدولة اللبنانية",
-     "term_en": "Hezbollah confronting the Lebanese state",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
+      "dw-arabic"
      ]
     }
    ]
@@ -558,94 +636,109 @@
  ],
  "blame_map": [
   {
+   "camp": "uae",
+   "villain_ar": "حزب الله وتصعيده في الشارع وخطابه الطائفي",
+   "villain_en": "Hezbollah, its street escalation and sectarian rhetoric",
+   "victim_ar": "الدولة اللبنانية والسلم الأهلي والقوى الأمنية",
+   "victim_en": "The Lebanese state, civil peace and security forces",
+   "hero_ar": "رئيس الوزراء نواف سلام والجيش",
+   "hero_en": "PM Nawaf Salam and the army"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "المعتدون على المتظاهرين",
+   "villain_en": "Those who attacked the demonstrators",
+   "victim_ar": "متظاهرو حزب الله",
+   "victim_en": "Hezbollah demonstrators",
+   "hero_ar": "حزب الله لرفضه الانجرار إلى الفتنة",
+   "hero_en": "Hezbollah, for refusing to be drawn into strife"
+  },
+  {
    "camp": "united-states",
    "villain_ar": "لا أحد",
    "villain_en": "none",
    "victim_ar": "لا أحد",
    "victim_en": "none",
    "hero_ar": "الجيش اللبناني",
-   "hero_en": "Lebanese army"
+   "hero_en": "The Lebanese army"
   },
   {
    "camp": "israel",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "أنصار حزب الله القتلى",
-   "victim_en": "Killed Hezbollah supporters",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "saudi-arabia",
-   "villain_ar": "السلطة (بحسب حزب الله)",
-   "villain_en": "The authorities (per Hezbollah)",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "iran-allies",
-   "villain_ar": "السلطة ووزير العدل",
-   "villain_en": "The authorities and the justice minister",
-   "victim_ar": "المتظاهرون والشهيد",
-   "victim_en": "The protesters and the martyr",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "حزب الله وتصعيده",
-   "villain_en": "Hezbollah and its escalation",
-   "victim_ar": "الدولة والجيش وسكان بيروت",
-   "victim_en": "The state, the army and Beirut residents",
-   "hero_ar": "نواف سلام والجيش اللبناني",
-   "hero_en": "Nawaf Salam and the Lebanese army"
+   "villain_ar": "المسلح مطلق النار",
+   "villain_en": "The gunman",
+   "victim_ar": "أنصار حزب الله من عشيرة المقداد",
+   "victim_en": "Hezbollah supporters from the Miqdad clan",
+   "hero_ar": "الجيش اللبناني",
+   "hero_en": "The Lebanese army"
   },
   {
    "camp": "european",
-   "villain_ar": "مطلقو نار مجهولون",
-   "villain_en": "Unknown gunmen",
-   "victim_ar": "متظاهرون من أنصار حزب الله",
-   "victim_en": "Hezbollah-supporting protesters",
-   "hero_ar": "الجيش اللبناني",
-   "hero_en": "Lebanese army"
+   "villain_ar": "مطلقو النار المجهولون",
+   "villain_en": "Unidentified gunmen",
+   "victim_ar": "المتظاهرون والسلم الأهلي",
+   "victim_en": "The demonstrators and civil peace",
+   "hero_ar": "الجيش اللبناني ودعوة سلام إلى الوحدة",
+   "hero_en": "The Lebanese army and Salam's call for unity"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "al-mayadeen",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, Iran's ally, organised the rally and its supporters were shot).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف إيران، منظم التجمع وأنصاره هم المستهدفون)."
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah organised the rally and the victims were its supporters).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله نظم التجمع والضحايا من أنصاره)."
   }
  ],
  "quiz": {
   "article_index": 3,
   "outlet_id": "al-mayadeen",
   "camp": "iran-allies",
-  "headline": "شهيد و3 جرحى بإطلاق نار على المتظاهرين في بيروت",
-  "headline_en": "One martyr and 3 wounded in shooting at protesters in Beirut",
-  "why_en": "The headline calls the dead person a \"martyr\" (shahid) and refers to the victims simply as \"demonstrators\" without naming Hezbollah, wording typical of outlets aligned with the party.",
-  "why_ar": "يصف العنوان القتيل بـ\"شهيد\" ويسمّي الضحايا \"المتظاهرين\" دون ذكر حزب الله، وهي صياغة شائعة في الوسائل القريبة من الحزب."
+  "headline": "حزب الله يدين الاعتداء على المتظاهرين: لن ننجر إلى الفتنة والدماء لن تذهب هدراً",
+  "headline_en": "Hezbollah condemns the attack on the demonstrators: we won't be drawn into strife and the blood will not go in vain",
+  "why_en": "The headline describes the incident as an \"assault on the protesters\" and leads with Hezbollah's own vow that the \"blood will not go in vain,\" which presents the event from the group's perspective.",
+  "why_ar": "يصف العنوان الحادثة بأنها \"اعتداء على المتظاهرين\" ويتصدّره تعهّد حزب الله نفسه بأن \"الدماء لن تذهب هدراً\"، فيعرض الحدث من منظور الحزب."
  },
  "visuals": {
-  "summary_en": "Sky News Arabia paired a close-up of PM Nawaf Salam speaking with a wide shot of the flag-filled rally, while France 24 Arabic used its Beirut correspondent on screen and DW Arabic used an aerial view of the huge crowd; none of these photos shows the shooting scene or casualties.",
-  "summary_ar": "اختارت سكاي نيوز عربية صورة مقرّبة لرئيس الحكومة نواف سلام متحدثاً وصورة واسعة للتجمع المليء بالأعلام، فيما استخدمت فرانس 24 عربي مراسلها في بيروت على الشاشة، واستخدمت دويتشه فيله عربي صورة جوية للحشد الضخم؛ ولا تُظهر أيّ من هذه الصور موقع إطلاق النار أو الضحايا.",
+  "summary_en": "UAE outlets showed a dense flag-waving Hezbollah crowd, the prime minister, and a masked man in a party sash overlooking the rally; i24NEWS showed young supporters waving flags on a rooftop; the European outlets showed the rally from above and their correspondent on air. None of the photos show the shooting, the victims or the arrest.",
+  "summary_ar": "عرضت المنافذ الإماراتية حشداً كثيفاً يرفع أعلام حزب الله، ورئيس الوزراء، ورجلاً ملثماً بوشاح الحزب يطل على التظاهرة؛ وعرضت i24NEWS شباناً من المناصرين يلوّحون بالأعلام على سطح؛ أما المنافذ الأوروبية فعرضت التظاهرة من الأعلى ومراسلها على الهواء. لا تُظهر أي صورة إطلاق النار أو الضحايا أو التوقيف.",
   "by_camp": [
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed PM Nawaf Salam speaking before a Lebanese flag and a wide view of the Hezbollah rally.",
-    "line_ar": "عرضت سكاي نيوز عربية رئيس الحكومة نواف سلام متحدثاً أمام العلم اللبناني ومشهداً واسعاً لتجمع حزب الله."
+    "line_en": "Sky News Arabia and Al-Ain chose the size of the Hezbollah crowd, a masked man in a party sash, and PM Salam speaking, putting the group's street power and the state's response in front of the reader.",
+    "line_ar": "اختارت سكاي نيوز عربية والعين حجم حشد حزب الله ورجلاً ملثماً بوشاح الحزب ورئيس الوزراء سلام متحدثاً، فوضعتا قوة الحزب في الشارع ورد الدولة أمام القارئ."
+   },
+   {
+    "camp": "israel",
+    "line_en": "i24NEWS Arabic showed young supporters, some masked, waving Hezbollah flags above the rally, putting partisan mobilisation at the centre.",
+    "line_ar": "عرضت i24NEWS عربي شباناً مناصرين، بعضهم مقنّع، يلوّحون بأعلام حزب الله فوق التظاهرة، فوضعت التعبئة الحزبية في الواجهة."
    },
    {
     "camp": "european",
-    "line_en": "France 24 Arabic showed its correspondent alongside rally footage, and DW Arabic an aerial view of the massive crowd in central Beirut.",
-    "line_ar": "عرضت فرانس 24 عربي مراسلها إلى جانب لقطات التجمع، وعرضت دويتشه فيله عربي صورة جوية للحشد الكبير وسط بيروت."
+    "line_en": "France 24 and DW showed wide views of the rally and a reporter on camera, presenting the event as a large demonstration with news captions.",
+    "line_ar": "عرضت فرانس 24 ودويتشه فيله مشاهد واسعة للتظاهرة ومراسلاً أمام الكاميرا، فقدّمتا الحدث تظاهرةً ضخمة مع عناوين إخبارية."
    }
   ],
   "images": [
    {
-    "article_index": 5,
+    "article_index": 0,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912521/1200/630/1-1912521.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912522-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D9%81%D8%AA%D8%AD-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%B9-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D9%81%D8%AA%D9%86%D8%A9",
+    "depicts": [
+     "crowds_protest"
+    ],
+    "description_en": "A dense crowd waving yellow Hezbollah flags and Lebanese flags, some holding portraits.",
+    "description_ar": "حشد كثيف يلوّح بأعلام حزب الله الصفراء وأعلام لبنان، وبعضهم يحمل صوراً.",
+    "emphasis_en": "Puts the scale and partisan character of the Hezbollah rally at the centre.",
+    "emphasis_ar": "يضع حجم تظاهرة حزب الله وطابعها الحزبي في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912496/1200/630/1-1912496.jpg",
@@ -653,10 +746,29 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Lebanese PM Nawaf Salam speaks and gestures in front of a Lebanese flag.",
-    "description_ar": "رئيس الحكومة اللبنانية نواف سلام يتحدث ويشير بيده أمام العلم اللبناني.",
-    "emphasis_en": "Puts the state's response and the PM's warning against strife at the centre.",
-    "emphasis_ar": "يضع ردّ الدولة وتحذير رئيس الحكومة من الفتنة في الواجهة.",
+    "description_en": "Prime Minister Nawaf Salam speaking in front of a Lebanese flag.",
+    "description_ar": "رئيس الوزراء نواف سلام يتحدث أمام العلم اللبناني.",
+    "emphasis_en": "Puts the government's voice and its warning against strife in front of the reader.",
+    "emphasis_ar": "يضع صوت الحكومة وتحذيرها من الفتنة أمام القارئ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/92/c7/b1/fa/2d/b4/ff/47/77/02/3a/9d/ed/ff/40/75/92c7b1fa2db4ff4777023a9dedff4075.jpg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-1d484bbd",
+    "depicts": [
+     "crowds_protest"
+    ],
+    "description_en": "Young men, some in masks, wave Hezbollah flags on a rooftop above the rally in central Beirut.",
+    "description_ar": "شبان، بعضهم بكمامات، يلوّحون بأعلام حزب الله على سطح فوق التظاهرة وسط بيروت.",
+    "emphasis_en": "Shows the event through young, flag-waving partisan supporters.",
+    "emphasis_ar": "يقدّم الحدث عبر مناصرين شبان يلوّحون بالأعلام الحزبية.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -665,25 +777,6 @@
    },
    {
     "article_index": 6,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912483/1200/630/1-1912483.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1912484-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%A7%D8%B3%D8%AA%D9%86%D9%81%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9",
-    "depicts": [
-     "crowds_protest"
-    ],
-    "description_en": "A large crowd waves yellow Hezbollah and Lebanese flags in a central Beirut square.",
-    "description_ar": "حشد كبير يلوّح بأعلام حزب الله الصفراء والأعلام اللبنانية في ساحة وسط بيروت.",
-    "emphasis_en": "Shows the scale of the Hezbollah rally that preceded the shooting.",
-    "emphasis_ar": "يُظهر حجم تجمع حزب الله الذي سبق إطلاق النار.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 8,
     "outlet_id": "france-24-arabic",
     "camp": "european",
     "url": "https://s.france24.com/media/display/71db8624-fc90-11f1-9414-dda51d11c6f2/w:1024/p:16x9/AR-20261220-170418-170810-CS.jpg",
@@ -692,10 +785,10 @@
      "crowds_protest",
      "other"
     ],
-    "description_en": "Split screen of a dense flag-waving crowd and the France 24 correspondent in Beirut, with a caption on the shooter's arrest.",
-    "description_ar": "شاشة مقسومة تُظهر حشداً كثيفاً يلوّح بالأعلام ومراسل فرانس 24 في بيروت، مع عنوان عن توقيف مطلق النار.",
-    "emphasis_en": "Pairs the rally's size with live reporting on the army's arrest.",
-    "emphasis_ar": "يجمع بين حجم التجمع والتغطية المباشرة لتوقيف الجيش مطلق النار.",
+    "description_en": "TV split screen of a correspondent beside aerial footage of the yellow-flag rally, captioned that the army arrested the gunman.",
+    "description_ar": "شاشة تلفزيونية مقسومة تُظهر مراسلاً بجانب لقطات جوية للتظاهرة بالأعلام الصفراء، مع عنوان عن توقيف الجيش لمطلق النار.",
+    "emphasis_en": "Pairs the rally's size with the news that the army made an arrest.",
+    "emphasis_ar": "يجمع بين حجم التظاهرة وخبر توقيف الجيش لمطلق النار.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -703,7 +796,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 9,
+    "article_index": 7,
     "outlet_id": "france-24-arabic",
     "camp": "european",
     "url": "https://s.france24.com/media/display/447418b2-fc87-11f1-a2fc-b345180e84f4/w:1024/p:16x9/AR-20261220-160233-160343-CS.jpg",
@@ -711,10 +804,10 @@
     "depicts": [
      "other"
     ],
-    "description_en": "The France 24 correspondent before a backdrop of a Beirut mosque, with a caption reporting one dead and three wounded.",
-    "description_ar": "مراسل فرانس 24 أمام خلفية لمسجد في بيروت، مع عنوان عن قتيل وثلاثة جرحى.",
-    "emphasis_en": "Conveys the casualty toll through on-screen text rather than images.",
-    "emphasis_ar": "ينقل حصيلة الضحايا عبر النص على الشاشة لا عبر الصور.",
+    "description_en": "A France 24 correspondent on air with a Beirut mosque backdrop and a caption on one dead and three wounded.",
+    "description_ar": "مراسل فرانس 24 على الهواء وخلفه مسجد في بيروت، مع عنوان عن قتيل وثلاثة جرحى.",
+    "emphasis_en": "Puts the reporter and the casualty toll in text, without showing the scene.",
+    "emphasis_ar": "يضع المراسل وحصيلة الضحايا نصاً دون إظهار المكان.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -722,7 +815,27 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 11,
+    "article_index": 8,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/20/162-193609-hezbollah-confrontation-lebanese-state_700x400.jpg",
+    "article_url": "https://al-ain.com/article/hezbollah-confrontation-lebanese-state",
+    "depicts": [
+     "crowds_protest",
+     "fighters_weapons"
+    ],
+    "description_en": "A man in a black balaclava and yellow Hezbollah sash stands in the foreground overlooking the rally.",
+    "description_ar": "رجل بقناع أسود ووشاح حزب الله الأصفر يقف في المقدمة مطلاً على التظاهرة.",
+    "emphasis_en": "Puts a masked, anonymous figure in front of the crowd, giving the rally a menacing tone.",
+    "emphasis_ar": "يضع شخصاً ملثماً مجهول الهوية أمام الحشد، مما يمنح التظاهرة طابعاً مهدِّداً.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 9,
     "outlet_id": "dw-arabic",
     "camp": "european",
     "url": "https://static.dw.com/image/80268021_6.jpg",
@@ -730,10 +843,10 @@
     "depicts": [
      "crowds_protest"
     ],
-    "description_en": "Aerial view of a vast crowd filling central Beirut streets near the sea.",
-    "description_ar": "صورة جوية لحشد هائل يملأ شوارع وسط بيروت قرب البحر.",
-    "emphasis_en": "Highlights the sheer size of the gathering in the heart of the capital.",
-    "emphasis_ar": "يبرز ضخامة التجمع في قلب العاصمة.",
+    "description_en": "Aerial view of a huge crowd filling streets near the Grand Serail in central Beirut.",
+    "description_ar": "لقطة جوية لحشد ضخم يملأ الشوارع قرب السراي الحكومي وسط بيروت.",
+    "emphasis_en": "Shows the event as a mass demonstration in the city centre.",
+    "emphasis_ar": "يُظهر الحدث تظاهرةً حاشدة في قلب المدينة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

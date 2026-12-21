@@ -1,0 +1,433 @@
+{
+ "id": "5af178add8a5",
+ "headline_ar": "مقتل مدنيين بينهم أطفال في ضربة مسيّرة على ملعب كرة قدم بمخيم للنازحين في نيالا",
+ "headline_en": "Civilians including children killed in drone strike on football pitch in Nyala displacement camp",
+ "summary_ar": "قالت مجموعة \"محامو الطوارئ\" إن طائرة مسيّرة قصفت ملعب كرة قدم في حي دريج للنازحين بمدينة نيالا في جنوب دارفور، ما أسفر عن مقتل 13 مدنياً بينهم أربعة أطفال، وحمّلت الجيش السوداني المسؤولية. تنسب الوسائل الإماراتية الضربة إلى الجيش مباشرة، بينما تنقلها بي بي سي كاتهام وتورد حصيلة أقل من مصادر أخرى.",
+ "summary_en": "The rights group Emergency Lawyers said a drone struck a football pitch in the Daraij displacement area of Nyala, South Darfur, killing 13 civilians including four children, and blamed the Sudanese army. UAE outlets attribute the strike directly to the army, while the BBC reports it as an accusation and cites a lower toll from other sources.",
+ "first_seen": "2026-12-20T07:42:59Z",
+ "last_updated": "2026-12-20T14:28:35Z",
+ "article_count": 4,
+ "outlet_count": 3,
+ "coverage": {
+  "uae": 3,
+  "european": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "iran-allies",
+  "israel",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "uae",
+   "european"
+  ],
+  "note_en": "Covered almost only by Emirati-backed outlets and European public broadcasters.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات وهيئات البث العامة الأوروبية."
+ },
+ "emotion_avg": 39,
+ "emotion_by_camp": {
+  "uae": 47,
+  "european": 15
+ },
+ "tags": [
+  "Sudan",
+  "Darfur",
+  "Drone warfare",
+  "Civilians"
+ ],
+ "tags_ar": [
+  "السودان",
+  "دارفور",
+  "حرب المسيّرات",
+  "المدنيون"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912449/1200/630/1-1912449.png",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1912451-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%AA%D9%82%D8%AA%D9%84-13-%D9%85%D8%AF%D9%86%D9%8A%D8%A7-%D9%85%D9%84%D8%B9%D8%A8-%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85"
+ },
+ "articles": [
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00TUw4VEZMV2lxUkF3bDVVWUdSeDFZQ0dSblZCT3VEdTFCSk9QVlhvRlV5MTR2VGtfelctRlQwQWxTR2U5SnZQU01xeHRiLWk0VkxNLUJVSkpDdmZ1UDdn?oc=5",
+   "title": "قتلى في دارفور بينهم أطفال.. كانوا يطاردون الكرة فلاحقتهم مسيرات الجيش",
+   "title_en": "Dead in Darfur including children... they were chasing the ball, and the army's drones chased them",
+   "image": "",
+   "published_at": "2026-12-20T14:28:35Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "كانوا يطاردون الكرة فلاحقتهم مسيرات الجيش",
+     "text_en": "they were chasing the ball, and the army's drones chased them",
+     "why_ar": "صياغة أدبية مؤثرة تنسب الهجوم للجيش مباشرة",
+     "why_en": "Emotive literary wording that directly attributes the attack to the army"
+    }
+   ],
+   "framing_ar": "يصوّر الحادث كاستهداف الجيش لأطفال يلعبون.",
+   "framing_en": "Frames the event as the army hunting down children at play."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10cm1ZczFRZ3ZRbjNFcE0wcERiYURWclNqVzhNTG9rVzdWb0l3YjR5clo4WERtdlYyRlFUbThTQjNaTExXanZ6aURKR1hTcmZRaXVRRFhRMnk?oc=5",
+   "title": "بينهم أطفال.. 13 قتيلا في هجوم للجيش السوداني على مخيم للنازحين بنيالا",
+   "title_en": "Including children.. 13 dead in Sudanese army attack on displacement camp in Nyala",
+   "image": "",
+   "published_at": "2026-12-20T07:42:59Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "هجوم للجيش السوداني على مخيم للنازحين",
+     "text_en": "Sudanese army attack on a displacement camp",
+     "why_ar": "ينسب الهجوم للجيش كحقيقة ويبرز استهداف النازحين",
+     "why_en": "States army responsibility as fact and stresses the displaced as target"
+    }
+   ],
+   "framing_ar": "يقدّم الحادث كهجوم للجيش على مخيم نازحين مع إبراز الأطفال.",
+   "framing_en": "Presents it as an army attack on a displacement camp, highlighting children."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/crpddll5147xo?at_medium=RSS&at_campaign=rss",
+   "title": "السودان: مقتل 13 شخصاً في قصف بمسيرة في دارفور، وفرض حظر للتجوال في القضارف",
+   "title_en": "Sudan: 13 people killed in drone strike in Darfur, curfew imposed in Gedaref",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/74c1/live/8b875a10-fc51-11f1-861d-a3620960c0b0.jpg",
+   "published_at": "2026-12-20T12:37:35Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل الحادث كاتهام من مجموعة حقوقية مع روايات متباينة للحصيلة وسياق استخدام الطرفين للمسيّرات.",
+   "framing_en": "Reports the event as a rights group's accusation, with differing tolls and context of both sides using drones."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1912451-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%AA%D9%82%D8%AA%D9%84-13-%D9%85%D8%AF%D9%86%D9%8A%D8%A7-%D9%85%D9%84%D8%B9%D8%A8-%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85",
+   "title": "مسيّرة للجيش السوداني تقتل 13 مدنياً في ملعب كرة قدم",
+   "title_en": "Sudanese army drone kills 13 civilians on football pitch",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912449/1200/630/1-1912449.png",
+   "published_at": "2026-12-20T09:56:12Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "استهدافاً متعمداً للمدنيين",
+     "text_en": "deliberate targeting of civilians",
+     "why_ar": "اقتباس يتهم بالتعمد دون رأي مقابل",
+     "why_en": "Quote alleging intent, with no counter-view given"
+    },
+    {
+     "text": "تصاعد لافت لاستخدام الجيش السوداني الطائرات المسيّرة ضد المواقع والمنشآت المدنية",
+     "text_en": "a notable escalation in the Sudanese army's use of drones against civilian sites and facilities",
+     "why_ar": "تعميم بصوت الموقع يُدين الجيش وحده",
+     "why_en": "Generalisation in the outlet's own voice blaming only the army"
+    }
+   ],
+   "framing_ar": "يقدّم الضربة كجزء من نمط متصاعد لاستهداف الجيش للمدنيين.",
+   "framing_en": "Frames the strike as part of an escalating army pattern of targeting civilians."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "ضربت طائرة مسيّرة ملعباً لكرة القدم في حي دريج للنازحين بمدينة نيالا.",
+   "text_en": "A drone hit a football pitch in the Daraij displacement area of Nyala.",
+   "highlights_ar": [
+    "طائرة مسيّرة",
+    "ملعباً لكرة القدم",
+    "نيالا"
+   ],
+   "highlights_en": [
+    "drone",
+    "football pitch",
+    "Nyala"
+   ]
+  },
+  {
+   "text_ar": "قالت مجموعة محامو الطوارئ إن 13 مدنياً قُتلوا بينهم أربعة أطفال وفق حصيلة أولية.",
+   "text_en": "Emergency Lawyers said 13 civilians were killed, including four children, per an initial toll.",
+   "highlights_ar": [
+    "محامو الطوارئ",
+    "13 مدنياً",
+    "أربعة أطفال"
+   ],
+   "highlights_en": [
+    "Emergency Lawyers",
+    "13 civilians",
+    "four children"
+   ]
+  },
+  {
+   "text_ar": "حمّلت المجموعة قيادة الجيش السوداني المسؤولية وطالبت بـتحقيق مستقل.",
+   "text_en": "The group held the Sudanese army leadership responsible and called for an independent investigation.",
+   "highlights_ar": [
+    "قيادة الجيش السوداني",
+    "تحقيق مستقل"
+   ],
+   "highlights_en": [
+    "Sudanese army leadership",
+    "independent investigation"
+   ]
+  },
+  {
+   "text_ar": "تزامن الهجوم مع إعلان مصادر مقربة من الجيش تنفيذ غارات على مواقع قوات الدعم السريع في نيالا.",
+   "text_en": "The attack coincided with army-aligned sources announcing strikes on RSF positions in Nyala.",
+   "highlights_ar": [
+    "مصادر مقربة من الجيش",
+    "قوات الدعم السريع"
+   ],
+   "highlights_en": [
+    "army-aligned sources",
+    "RSF"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "حصيلة القتلى 13 مدنياً",
+   "claim_en": "The death toll is 13 civilians",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الجيش السوداني نفّذ الضربة (كحقيقة لا كاتهام)",
+   "claim_en": "The Sudanese army carried out the strike (stated as fact, not allegation)",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "تصاعد استخدام الجيش للمسيّرات ضد المنشآت المدنية في دارفور",
+   "claim_en": "The army is escalating drone use against civilian sites in Darfur",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "منفذ الضربة",
+   "concept_en": "Perpetrator of the strike",
+   "terms": [
+    {
+     "term": "مسيرات الجيش",
+     "term_en": "the army's drones",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "مسيّرة للجيش السوداني",
+     "term_en": "a Sudanese army drone",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "اتهمت الجيش السوداني بتنفيذه",
+     "term_en": "accused the Sudanese army of carrying it out",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الضحايا",
+   "concept_en": "The victims",
+   "terms": [
+    {
+     "term": "مدنياً",
+     "term_en": "civilians",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "قتلى ... بينهم أطفال",
+     "term_en": "dead ... including children",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "شخصاً",
+     "term_en": "people",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "طبيعة الهجوم",
+   "concept_en": "Nature of the attack",
+   "terms": [
+    {
+     "term": "هجوم للجيش السوداني على مخيم للنازحين",
+     "term_en": "Sudanese army attack on a displacement camp",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "قصف بمسيرة في دارفور",
+     "term_en": "drone bombardment in Darfur",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "uae",
+   "villain_ar": "الجيش السوداني",
+   "villain_en": "Sudanese army",
+   "victim_ar": "المدنيون والأطفال النازحون",
+   "victim_en": "Displaced civilians and children",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "الجيش السوداني (وفق اتهام مجموعة حقوقية)",
+   "villain_en": "Sudanese army (as accused by a rights group)",
+   "victim_ar": "المدنيون في مخيم دريج",
+   "victim_en": "Civilians in Daraij camp",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 0,
+  "outlet_id": "al-ain-news",
+  "camp": "uae",
+  "headline": "قتلى في دارفور بينهم أطفال.. كانوا يطاردون الكرة فلاحقتهم مسيرات الجيش",
+  "headline_en": "Dead in Darfur including children... they were chasing the ball, and the army's drones chased them",
+  "why_en": "The headline uses an emotive image of children chasing a ball who were then \"pursued\" by \"the army's drones,\" stating the army's responsibility as fact rather than as an accusation.",
+  "why_ar": "يستخدم العنوان صورة عاطفية لأطفال \"يطاردون الكرة فلاحقتهم مسيرات الجيش\"، ويقدّم مسؤولية الجيش كحقيقة لا كاتهام."
+ },
+ "visuals": {
+  "summary_en": "BBC News Arabic showed a convoy of armed fighters on gun-mounted pickups, putting armed forces in front of the reader. Sky News Arabia showed men on a street bending over something wrapped in white cloth, which points toward human loss.",
+  "summary_ar": "عرضت بي بي سي عربي رتلاً من المقاتلين على سيارات مزودة برشاشات، فوضعت القوات المسلحة أمام القارئ، بينما عرضت سكاي نيوز عربية رجالاً في شارع ينحنون فوق شيء ملفوف بقماش أبيض، ما يشير إلى الخسائر البشرية.",
+  "by_camp": [
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic chose a file-style image of an armed convoy rather than the strike site.",
+    "line_ar": "اختارت بي بي سي عربي صورة لرتل مسلح بدلاً من موقع الضربة."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia chose a street scene of men tending to something wrapped in white cloth, possibly a body.",
+    "line_ar": "اختارت سكاي نيوز عربية مشهداً لرجال ينحنون فوق شيء ملفوف بقماش أبيض، ربما جثة."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 2,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/74c1/live/8b875a10-fc51-11f1-861d-a3620960c0b0.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/crpddll5147xo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "fighters_weapons",
+     "military_hardware"
+    ],
+    "description_en": "A column of mud-covered pickup trucks with mounted heavy machine guns carries armed men in fatigues along a road.",
+    "description_ar": "رتل من سيارات الدفع الرباعي المغطاة بالطين مزودة برشاشات ثقيلة تقل مسلحين بزي عسكري على طريق.",
+    "emphasis_en": "Puts armed forces and military hardware at the centre, not the victims or the strike site.",
+    "emphasis_ar": "يضع القوات المسلحة والعتاد العسكري في الواجهة، لا الضحايا أو موقع الضربة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/20/1912449/1200/630/1-1912449.png",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1912451-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%AA%D9%82%D8%AA%D9%84-13-%D9%85%D8%AF%D9%86%D9%8A%D8%A7-%D9%85%D9%84%D8%B9%D8%A8-%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85",
+    "depicts": [
+     "casualties",
+     "everyday_life"
+    ],
+    "description_en": "Two men bend over something wrapped in white cloth on a street while another man walks past.",
+    "description_ar": "رجلان ينحنيان فوق شيء ملفوف بقماش أبيض في شارع بينما يمر رجل آخر.",
+    "emphasis_en": "Puts possible human loss and its aftermath in front of the reader.",
+    "emphasis_ar": "يضع الخسائر البشرية المحتملة وتبعاتها أمام القارئ.",
+    "intensity": 2,
+    "graphic": true,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}
