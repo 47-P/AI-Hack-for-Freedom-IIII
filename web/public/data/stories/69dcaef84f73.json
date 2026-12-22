@@ -1,0 +1,376 @@
+{
+ "id": "69dcaef84f73",
+ "headline_ar": "نتنياهو يتهم آيزنكوت بإلغاء ضربة واسعة على إيران وآيزنكوت ينفي",
+ "headline_en": "Netanyahu accuses Eisenkot of cancelling a major Iran strike; Eisenkot denies",
+ "summary_ar": "اتهم نتنياهو، زعيم المعارضة الإسرائيلية، خلفه آيزنكوت بإلغاء ضربة واسعة كان قد أمر بالتحضير لها ضد إيران. نفى حزب آيزنكوت ذلك واتهم نتنياهو بالكذب واستغلال الأمن لأغراض شخصية. ركزت التغطيات على السجال بين الطرفين.",
+ "summary_en": "Netanyahu, now Israel's opposition leader, accused his successor Eisenkot of cancelling a large strike on Iran he had ordered prepared. Eisenkot's party denied it and accused Netanyahu of lying and exploiting security for personal ends. Coverage focused on the clash between the two.",
+ "first_seen": "2026-12-21T13:56:59Z",
+ "last_updated": "2026-12-21T21:53:42Z",
+ "article_count": 4,
+ "outlet_count": 4,
+ "coverage": {
+  "uae": 2,
+  "israel": 2
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "iran-allies",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "uae",
+   "israel"
+  ],
+  "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 34,
+ "emotion_by_camp": {
+  "uae": 38,
+  "israel": 30
+ },
+ "tags": [
+  "Israel",
+  "Iran",
+  "Israeli politics"
+ ],
+ "tags_ar": [
+  "إسرائيل",
+  "إيران",
+  "السياسة الإسرائيلية"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912749/1200/630/1-1912749.jpg",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/world/1912750-%D8%B6%D8%B1%D8%A8%D8%A9-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-%D8%B6%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%87%D9%85-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%86%D9%81%D9%8A"
+ },
+ "articles": [
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CclV2SW1POVVRSUw2RTRPU1BfU1ZyWlRreDMwc1RHT0l5UjB4YzZDZ25Kdk1yc01tM25EOVFXbHdad1FPUjhtVDNmWGc3Nk9ZZ0NQazRn?oc=5",
+   "title": "سجال إيران وغزة يتصاعد.. مكتب آيزنكوت يحذّر نتنياهو من \"تخريب\" لقاء ترامب",
+   "title_en": "Iran and Gaza row escalates.. Eisenkot's office warns Netanyahu against 'sabotaging' Trump meeting",
+   "image": "",
+   "published_at": "2026-12-21T21:53:42Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تخريب",
+     "text_en": "sabotage",
+     "why_ar": "اتهام منقول يصوّر نتنياهو معرقلا متعمدا.",
+     "why_en": "Quoted accusation casting Netanyahu as a deliberate spoiler."
+    },
+    {
+     "text": "يتصاعد",
+     "text_en": "escalates",
+     "why_ar": "يضخّم حدة الخلاف.",
+     "why_en": "Amplifies the intensity of the dispute."
+    }
+   ],
+   "framing_ar": "يقدّم القصة من زاوية رد آيزنكوت وتحذيره لنتنياهو.",
+   "framing_en": "Frames the story through Eisenkot's response and warning to Netanyahu."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1912750-%D8%B6%D8%B1%D8%A8%D8%A9-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-%D8%B6%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%87%D9%85-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%86%D9%81%D9%8A",
+   "title": "ضربة واسعة ضد إيران.. نتنياهو يتهم وآيزنكوت ينفي",
+   "title_en": "Major strike against Iran.. Netanyahu accuses and Eisenkot denies",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912749/1200/630/1-1912749.jpg",
+   "published_at": "2026-12-21T17:44:19Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ينشر الأكاذيب والأباطيل كما يتنفس",
+     "text_en": "spreads lies and falsehoods as he breathes",
+     "why_ar": "تصريح منقول بلغة هجومية حادة ضد نتنياهو.",
+     "why_en": "Quoted statement with harsh, insulting language about Netanyahu."
+    },
+    {
+     "text": "يستغل أمن الدولة لأغراض شخصية",
+     "text_en": "exploits state security for personal purposes",
+     "why_ar": "اتهام منقول بتسييس الأمن.",
+     "why_en": "Quoted charge of politicising security."
+    }
+   ],
+   "framing_ar": "يعرض الاتهام والنفي بالتوازي مع خلفية عن الحرب مع إيران.",
+   "framing_en": "Presents accusation and denial side by side, with background on the Iran war."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQzVORGZpa05TUFNYWjFBQmNISy1fbWlZcjROYjhwbjJOYUpqbmpwZEpyMll6ZXBzaVZlR3N2UVdieUNZRldiaFNXTlhjMy1uTVFhLWpVeHJtVjd3WDE4SG85TU9yeGlXUkg5bVJYaUNOeldrUkVBc3VyMEtTdkxnZ3UwMm5OcHJ4Z2c?oc=5",
+   "title": "سجال حاد بين نتنياهو وأيزنكوت بشأن إيران.. هل أُلغيت خطة الهجوم؟",
+   "title_en": "Fierce row between Netanyahu and Eisenkot over Iran.. was the attack plan cancelled?",
+   "image": "",
+   "published_at": "2026-12-21T16:02:32Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "سجال حاد",
+     "text_en": "fierce row",
+     "why_ar": "يبرز حدة المواجهة السياسية.",
+     "why_en": "Highlights the sharpness of the political clash."
+    }
+   ],
+   "framing_ar": "يطرح الإلغاء كسؤال مفتوح وسط خلاف سياسي حاد.",
+   "framing_en": "Treats the cancellation as an open question amid a sharp political row."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BUldCanJFdHNIX3M5RUxaN01ld2tCa1R2WWVWN0NjRXVjY0lsZVREa0huQ21WbE9UT1pLTUMwcGtnYTRnSG5EVmlOcXBpTmN1NGticVJzMWRxdlBxbk5BZzJuYzk0ckZtSkVudjFHSlM0SU0?oc=5",
+   "title": "نتنياهو يتّهم آيزنكوت وليبرمان بإلغاء هجوم واسع على إيران",
+   "title_en": "Netanyahu accuses Eisenkot and Liberman of cancelling a wide attack on Iran",
+   "image": "",
+   "published_at": "2026-12-21T13:56:59Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل اتهام نتنياهو بصيغة خبرية ويضيف ليبرمان إلى المتهمين.",
+   "framing_en": "Reports Netanyahu's accusation plainly and adds Liberman to those accused."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "اندلع سجال بين نتنياهو وآيزنكوت بشأن إيران.",
+   "text_en": "A dispute broke out between Netanyahu and Eisenkot over Iran.",
+   "highlights_ar": [
+    "سجال",
+    "نتنياهو",
+    "آيزنكوت"
+   ],
+   "highlights_en": [
+    "dispute",
+    "Netanyahu",
+    "Eisenkot"
+   ]
+  },
+  {
+   "text_ar": "يدور الخلاف حول ما إذا كان هجوم واسع على إيران قد أُلغي.",
+   "text_en": "The row centres on whether a major attack on Iran was cancelled.",
+   "highlights_ar": [
+    "هجوم واسع على إيران",
+    "أُلغي"
+   ],
+   "highlights_en": [
+    "major attack on Iran",
+    "cancelled"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "آيزنكوت ألغى ضربة واسعة على إيران كان نتنياهو قد أمر بالتحضير لها.",
+   "claim_en": "Eisenkot cancelled a major strike on Iran that Netanyahu had ordered prepared.",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [
+    "israel",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "makan-33"
+   ],
+   "disputed_by_outlets": [
+    "i24news-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "ليبرمان شارك مع آيزنكوت في إلغاء الهجوم.",
+   "claim_en": "Liberman, along with Eisenkot, was involved in cancelling the attack.",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "makan-33"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "نتنياهو يستغل أمن الدولة لأغراض شخصية.",
+   "claim_en": "Netanyahu exploits state security for personal purposes.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "نتنياهو يسعى إلى تخريب لقاء آيزنكوت مع ترامب.",
+   "claim_en": "Netanyahu is trying to sabotage Eisenkot's meeting with Trump.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف الخلاف بين الرجلين",
+   "concept_en": "Describing the clash between the two men",
+   "terms": [
+    {
+     "term": "سجال حاد",
+     "term_en": "fierce row",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "سجال يتصاعد",
+     "term_en": "escalating row",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "يتهم",
+     "term_en": "accuses",
+     "camps": [
+      "israel",
+      "uae"
+     ],
+     "outlets": [
+      "makan-33",
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "العملية العسكرية المزعومة ضد إيران",
+   "concept_en": "The alleged military operation against Iran",
+   "terms": [
+    {
+     "term": "ضربة واسعة",
+     "term_en": "wide-scale strike",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "هجوم واسع",
+     "term_en": "wide attack",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
+    {
+     "term": "خطة الهجوم",
+     "term_en": "attack plan",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "uae",
+   "villain_ar": "نتنياهو، وفق ما ينقله معسكر آيزنكوت",
+   "villain_en": "Netanyahu, as quoted from Eisenkot's camp",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "آيزنكوت وليبرمان، وفق اتهام نتنياهو",
+   "villain_en": "Eisenkot and Liberman, per Netanyahu's accusation",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "i24news-arabic",
+   "reason_en": "Backed by the Israeli state, a party to this story (The row is between Israel's prime minister and opposition leader over an Israeli strike on Iran).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الخلاف بين رئيس الحكومة الإسرائيلية وزعيم المعارضة حول ضربة إسرائيلية لإيران)."
+  },
+  {
+   "outlet_id": "makan-33",
+   "reason_en": "Backed by the Israeli state, a party to this story (The row is between Israel's prime minister and opposition leader over an Israeli strike on Iran).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الخلاف بين رئيس الحكومة الإسرائيلية وزعيم المعارضة حول ضربة إسرائيلية لإيران)."
+  }
+ ],
+ "quiz": {
+  "article_index": 0,
+  "outlet_id": "erem-news",
+  "camp": "uae",
+  "headline": "سجال إيران وغزة يتصاعد.. مكتب آيزنكوت يحذّر نتنياهو من \"تخريب\" لقاء ترامب",
+  "headline_en": "Iran and Gaza row escalates.. Eisenkot's office warns Netanyahu against 'sabotaging' Trump meeting",
+  "why_en": "The headline leads with Eisenkot's office warning Netanyahu of \"sabotaging\" a Trump meeting and bundles Iran with Gaza, centering the dispute on Netanyahu's alleged spoiling role rather than the strike claim itself.",
+  "why_ar": "يتصدر العنوان تحذير مكتب آيزنكوت لنتنياهو من \"تخريب\" لقاء ترامب ويربط إيران بغزة، فيركز على دور نتنياهو المزعوم في العرقلة بدلاً من ادعاء الضربة نفسه."
+ },
+ "visuals": {
+  "summary_en": "Sky News Arabia, the only outlet with a photo here, illustrated the story with a split portrait of Netanyahu and Eisenkot facing each other, framing it as a personal clash between two leaders rather than showing any military or Iranian imagery.",
+  "summary_ar": "اختارت سكاي نيوز عربية، وهي الوسيلة الوحيدة التي تتوفر صورتها هنا، صورة مزدوجة لنتنياهو وآيزنكوت متقابلين، ما يقدّم القصة صراعاً شخصياً بين قائدين بدلاً من إظهار أي صور عسكرية أو إيرانية.",
+  "by_camp": [
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed a face-to-face split portrait of Netanyahu and Eisenkot, centring the political dispute between them.",
+    "line_ar": "عرضت سكاي نيوز عربية صورة مزدوجة لنتنياهو وآيزنكوت متقابلين، مركّزةً على الخلاف السياسي بينهما."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 1,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/21/1912749/1200/630/1-1912749.jpg",
+    "article_url": "https://www.skynewsarabia.com/world/1912750-%D8%B6%D8%B1%D8%A8%D8%A9-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-%D8%B6%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%87%D9%85-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%86%D9%81%D9%8A",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A split-screen composite of close-up portraits of Benjamin Netanyahu and Gadi Eisenkot, positioned as if facing each other.",
+    "description_ar": "صورة مركّبة مقسومة تضم لقطتين مقرّبتين لبنيامين نتنياهو وغادي آيزنكوت يبدوان كأنهما متقابلان.",
+    "emphasis_en": "Puts the personal confrontation between the two Israeli leaders at the centre, not the strike on Iran itself.",
+    "emphasis_ar": "تضع المواجهة الشخصية بين القائدين الإسرائيليين في الواجهة، لا الضربة على إيران نفسها.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

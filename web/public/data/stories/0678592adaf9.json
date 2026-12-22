@@ -1,137 +1,134 @@
 {
  "id": "0678592adaf9",
- "headline_ar": "انفجار سيارة قرب طهران يقتل شخصين وسط تقارير عن اغتيال",
- "headline_en": "Car explosion near Tehran kills two amid assassination reports",
- "summary_ar": "انفجرت مركبة في صفادشت غرب طهران صباح الأحد، ما أدى إلى مقتل شخصين وصفتهما التقارير بعالمين أو بخبير بارز وسائقه. ونقلت وسائل إعلام إيرانية عن مصادر أن الحادث عملية اغتيال، بينما قال مسؤول محلي إن السبب لا يزال مجهولاً والتحقيقات جارية.",
- "summary_en": "A vehicle exploded in Safadasht, west of Tehran, on Sunday, killing two people described either as two scientists or as a senior expert and his driver. Iranian media cited sources calling it an assassination, while a local official said the cause was still unknown and under investigation.",
+ "headline_ar": "انفجار سيارة غربي طهران يقتل شخصين وسط شبهات اغتيال",
+ "headline_en": "Car explosion west of Tehran kills two amid assassination suspicions",
+ "summary_ar": "انفجرت سيارة قرب طهران فقُتل شخصان، وقالت السلطات الإيرانية إن الحادثة ذات طابع أمني وفتحت تحقيقاً. وتداولت وسائل إعلام إيرانية أنها عملية اغتيال لشخصية علمية، بينما نفت شركة فضائية مقتل مديرها.",
+ "summary_en": "A car exploded near Tehran, killing two people. Iranian authorities called it security-related and opened an investigation. Iranian media spoke of an assassination of a scientific figure, while a space company denied its CEO was killed.",
  "first_seen": "2026-12-20T13:41:44Z",
- "last_updated": "2026-12-21T01:00:37Z",
+ "last_updated": "2026-12-21T22:26:52Z",
  "article_count": 5,
- "outlet_count": 4,
+ "outlet_count": 5,
  "coverage": {
+  "united-states": 2,
+  "iran-allies": 1,
   "qatar": 1,
-  "uae": 2,
-  "united-states": 1,
   "israel": 1
  },
  "missing_camps": [
   "saudi-arabia",
-  "iran-allies",
+  "uae",
   "european",
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 23,
+ "emotion_avg": 26,
  "emotion_by_camp": {
-  "qatar": 30,
-  "uae": 28,
-  "united-states": 20,
-  "israel": 10
+  "united-states": 28,
+  "iran-allies": 40,
+  "qatar": 20,
+  "israel": 15
  },
  "tags": [
   "Iran",
-  "Israel",
-  "Assassinations",
+  "Tehran",
+  "Assassination",
   "Security"
  ],
  "tags_ar": [
   "إيران",
-  "إسرائيل",
-  "اغتيالات",
+  "طهران",
+  "اغتيال",
   "أمن"
  ],
- "image": null,
+ "image": {
+  "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/2121212-1797771900.jpg?resize=1920%2C1280&quality=80",
+  "outlet_id": "al-jazeera-arabic",
+  "article_url": "https://www.aljazeera.net/news/2026/12/22/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-109?traffic_source=rss"
+ },
  "articles": [
   {
-   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMzBTOU1ZLUhtYTZHbkhvdGMtUnpUUnZMM2VnYnoybnM1UWVGRzM4c1dDX2VyUENhY1FhYVE2UWlFZVAzRnEtUEdxajdBT0J6M2RLVjlEQ2ZTek5uYVNLNDljb1NpTnJFaWhNSUtTejNybzZVNTV2eTJXM0htWl9mWHE3X1JtQ2VBWWt4Rk1tVnd5QVE?oc=5",
-   "title": "انفجار يرجّح عودة االغتياالت إلى إيران",
-   "title_en": "Explosion suggests the return of assassinations to Iran",
+   "outlet_id": "al-monitor",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnZ0a3JleTk3TFluODRCaGZUdUx2YzBBOVNoMzZNVUtiSDlnQjVYNndtb1k1TGNnalFxekVDX0NZaVpjSXRURUQ4cTdNMFNPRENheDNYanFYdWlRS25ESDN1YVBpM0kwNGlzSnhRcU9RVTVtcWw0a05tWGV5dTB5bm12ZW9SSm9CalR2R1JXb3JDMl9YcFZsRTVUS2RJTmp4T2pQaWdHVnRWTkpValBYbkYtQ3k3N19wbUkyLTRJNA?oc=5",
+   "title": "انفجار قرب طهران يختبر أجهزة التجسس الإيرانية المنافسة، ويعيد إحياء المخاوف الإسرائيلية من عمليات اغتيال محتملة.",
+   "title_en": "Explosion near Tehran tests Iran's rival spy agencies, revives Israeli fears of possible assassination operations",
    "image": "",
-   "publisher_url": "https://www.alaraby.co.uk/sites/default/files/pdf-imports/21-12-2026/global-Fullpaper.pdf",
-   "published_at": "2026-12-21T01:00:37Z",
+   "published_at": "2026-12-21T22:26:52Z",
    "via": "google_news",
    "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "عودة الاغتيالات",
-     "text_en": "return of assassinations",
-     "why_ar": "يرجّح الاغتيال ويربطه بسلسلة سابقة قبل اتضاح الملابسات",
-     "why_en": "Leans toward assassination and links it to a past series before facts are clear"
+     "text": "أجهزة التجسس الإيرانية المنافسة",
+     "text_en": "Iran's rival spy agencies",
+     "why_ar": "يربط الحادثة بالتنافس الاستخباراتي الإيراني",
+     "why_en": "Links the incident to Iranian intelligence rivalry"
     }
    ],
-   "framing_ar": "يقدّم الانفجار مؤشراً على استئناف الاغتيالات داخل إيران.",
-   "framing_en": "Frames the blast as a sign that assassinations inside Iran are resuming.",
-   "photo": "",
-   "photo_tries": 1
+   "framing_ar": "يقدّم الانفجار اختباراً للأجهزة الأمنية الإيرانية ومرتبطاً بمخاوف اغتيالات.",
+   "framing_en": "Frames the blast as a test of Iran's security services tied to assassination fears."
   },
   {
-   "outlet_id": "al-ain-news",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JcUhjOGNLU2xScm1EQ3Bocml6bDMwYjFIRVR5VXhZZ2lOXzhNcnVPN1AydTRBWU1XV016Y0lqajExc3pIMjFYcEhxdDVuay1odkhNM2NNdW1ZSnNZanlmZkY2ZTdtd1k?oc=5",
-   "title": "هجوم شرقا وانفجار في طهران.. مشهد أمني ملتبس في إيران",
-   "title_en": "Attack in the east and explosion in Tehran.. a murky security picture in Iran",
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPRkJXS0RGbFJLQ1Frd2ZIbHdNRXZNbGc3bGdVVlNTMWNFLVVrUWY1Zld6Y2VGUUp6aWFXcGdlWlNyQUpOS1kzeVlGcWdlNDRodXVlTUFCRmZOSFBJcjhKZ19HYVJvVy0wZ3ZYRS1OWVNrc1I3THpfME94Y2dIU1E3blhzWUFPclUwWEhKbjRBelkzU3dKWUl6a2d5SHp3M2pXSU4xSzRxVURJRURrazNudkhBMDNrYVNlWWNYdDIwbWJOQXlzaDdheWh1SVZYdDBTU2IyWWdfZzlKdTQ3QlNtTzlJV1NsU0JtZkhOTy1sdzlFZ3ZwRmRIUy1vZmJ0WU5lYXJpTDBXWWNXcVRQX2RSX2tHUjJ1eGdJQVA4ZXNSRjBjb1BhNVhDeTVqNEhDcGNYRVg0a3UwTHl2cjZhc1BJUy1tdWJrcktlS1YtLUwwWktpWG5PbUV3S01sdUwxaC1yT0Zoem9sOERHMjRwSmVtcnpERHIzRW9uVU9IYVBkSktKTHoycHpVakZPQm1OUmtYQl9ZYWNldEFQOGd5SXVxUnplOHdJNDVMVTlpVVJuOG1GZEh1dFhZSHJUU0xJU21TVldSYzRxb0lhVC02TVAySUlYOHBIWXhhaV9jWU95ajVxMHJEdWdYcWhjMndmck93SGNOOGFnaFRlMGpQVkQ3NnJwNnBMUjR4?oc=5",
+   "title": "إيران: وزارة الخارجية: إيران اتخذت التدابير اللازمة للتحقيق في الجريمة والعثور على مرتكبيها والمخططين لها ومحاكمتهم ومعاقبتهم",
+   "title_en": "Iran: Foreign Ministry: Iran has taken necessary measures to investigate the crime and find, try and punish its perpetrators and planners",
    "image": "",
-   "publisher_url": "https://al-ain.com/article/iran-attack-explosion-mystery",
-   "photo": "https://cdn.al-ain.com/images/2026/12/20/216-214524-iran-attack-explosion-mystery_700x400.jpg",
-   "published_at": "2026-12-20T17:45:24Z",
+   "published_at": "2026-12-21T20:16:08Z",
    "via": "google_news",
-   "emotion": 20,
-   "emotion_label": "calm",
+   "emotion": 40,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "مشهد أمني ملتبس",
-     "text_en": "murky security picture",
-     "why_ar": "يوحي باضطراب أمني عام في إيران",
-     "why_en": "Suggests broader security turmoil in Iran"
-    }
-   ],
-   "framing_ar": "يربط الانفجار بهجوم في سيستان-بلوشستان ويعرض روايتي الاغتيال والسبب المجهول.",
-   "framing_en": "Links the blast to an attack in Sistan-Baluchestan and presents both the assassination and unknown-cause versions."
-  },
-  {
-   "outlet_id": "al-ain-news",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oZW85ZXAyaFpwV1Q0UTJRUW9mTDNERGw0MEYzNnUtQWRXVHloYmZYVXhWYWdwV0FQSkdyRlJIMjdMZDFtVl9hNDcyMUVvdDJpZjhVeFZWb0JJeVox?oc=5",
-   "title": "انفجار غامض في طهران يثير اهتمامًا بالغًا في إسرائيل.. من الهدف؟",
-   "title_en": "Mysterious explosion in Tehran draws intense interest in Israel.. who was the target?",
-   "image": "",
-   "publisher_url": "https://al-ain.com/article/iran-explosion-israel",
-   "photo": "https://cdn.al-ain.com/images/2026/12/20/216-184851-iran-explosion-israel_700x400.jpg",
-   "published_at": "2026-12-20T14:48:51Z",
-   "via": "google_news",
-   "emotion": 35,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "انفجار غامض",
-     "text_en": "mysterious explosion",
-     "why_ar": "يضفي طابع الإثارة والغموض",
-     "why_en": "Adds intrigue and mystery"
+     "text": "الجريمة",
+     "text_en": "the crime",
+     "why_ar": "يفترض فعلاً إجرامياً متعمداً",
+     "why_en": "Presumes a deliberate criminal act"
     },
     {
-     "text": "قُضي على علماء نوويين بارزين",
-     "text_en": "prominent nuclear scientists were eliminated",
-     "why_ar": "تعبير منقول يصف القتل بلغة عسكرية",
-     "why_en": "Quoted phrasing describing killings in military terms"
+     "text": "ومحاكمتهم ومعاقبتهم",
+     "text_en": "and try and punish them",
+     "why_ar": "يركز على الحزم والعقاب",
+     "why_en": "Stresses resolve and punishment"
     }
    ],
-   "framing_ar": "يضع الانفجار في سياق تاريخ إسرائيل في استهداف العلماء الإيرانيين وحكومة آيزنكوت الجديدة.",
-   "framing_en": "Places the blast in the context of Israel's history of targeting Iranian scientists and the new Eisenkot government."
+   "framing_ar": "يقدّم الحادثة جريمة متعمدة تتعهد الدولة الإيرانية بملاحقة منفذيها.",
+   "framing_en": "Frames the event as a deliberate crime the Iranian state vows to punish."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2026/12/22/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-109?traffic_source=rss",
+   "title": "مسؤول إيراني: انفجار السيارة غربي طهران مرتبط بأسباب أمنية",
+   "title_en": "Iranian official: car explosion west of Tehran linked to security reasons",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/2121212-1797771900.jpg?resize=1920%2C1280&quality=80",
+   "published_at": "2026-12-21T19:07:23Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل الروايات الرسمية والمتضاربة ويشير إلى شبهة اغتيال مع إبقاء الأسباب غامضة.",
+   "framing_en": "Relays official and conflicting accounts, noting assassination suspicion while keeping causes unclear."
   },
   {
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjdHTjBOVjdBZ2JjODBZaG1DdW5mUW8ySUhGMk9hM2R6ZU5jSW1jZ3NRSU5qRGN1c3lHczNrSmZLRmpMQjVBUVc2VGRVQlltdmVrLTJWT2N5YUxGMEE1OVhXY1VWX0k0WmdReHA0dV90SzZtcmUwMTVfZFdSQWRKTExpQTNSZTlIdXpnQk91dW0xTC1XYzdNZmZYYXdNNTk3b3p0bURiWV90WDRE?oc=5",
    "title": "إعلام إيراني يتحدث عن \"اغتيال\" خبير بارز في انفجار سيارة قرب طهران.. ماذا نعرف؟",
-   "title_en": "Iranian media speak of the \"assassination\" of a senior expert in car explosion near Tehran.. what do we know?",
+   "title_en": "Iranian media speak of \"assassination\" of prominent expert in car explosion near Tehran.. what do we know?",
    "image": "",
    "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/20/car-blast-kills-two-near-tehran-targeted-assassination",
    "published_at": "2026-12-20T15:35:33Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 25,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "ينسب وصف الاغتيال إلى الإعلام الإيراني ويضعه بين علامتي تنصيص.",
-   "framing_en": "Attributes the assassination label to Iranian media, placing it in quotation marks.",
+   "loaded_phrases": [
+    {
+     "text": "\"اغتيال\"",
+     "text_en": "\"assassination\"",
+     "why_ar": "منسوب للإعلام الإيراني بين علامتي تنصيص",
+     "why_en": "Attributed to Iranian media in quotation marks"
+    }
+   ],
+   "framing_ar": "يعرض رواية الاغتيال الإيرانية مع التحفظ عليها.",
+   "framing_en": "Presents the Iranian assassination narrative with distance.",
    "photo": "",
    "photo_tries": 1
   },
@@ -144,11 +141,11 @@
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-5d1e3e0e",
    "published_at": "2026-12-20T13:41:44Z",
    "via": "google_news",
-   "emotion": 10,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "ينقل الخبر عن تقرير إيراني مركزاً على مقتل عالمين دون ذكر الاغتيال.",
-   "framing_en": "Relays an Iranian report focusing on two scientists killed, without mentioning assassination.",
+   "framing_ar": "يقدّم الحادثة مقتل عالمين نقلاً عن تقرير إيراني.",
+   "framing_en": "Frames the event as the killing of two scientists, citing an Iranian report.",
    "photo": "",
    "photo_tries": 1
   }
@@ -156,14 +153,14 @@
  "agreed_facts": [
   {
    "text_ar": "وقع انفجار سيارة قرب طهران.",
-   "text_en": "A car explosion took place near Tehran.",
+   "text_en": "A car explosion occurred near Tehran.",
    "highlights_ar": [
     "انفجار سيارة",
-    "طهران"
+    "قرب طهران"
    ],
    "highlights_en": [
     "car explosion",
-    "Tehran"
+    "near Tehran"
    ]
   },
   {
@@ -177,151 +174,158 @@
    ]
   },
   {
-   "text_ar": "تحدثت وسائل إعلام إيرانية عن احتمال أن يكون الحادث اغتيالاً.",
-   "text_en": "Iranian media raised the possibility that the incident was an assassination.",
+   "text_ar": "السلطات الإيرانية فتحت تحقيقاً في الحادثة.",
+   "text_en": "Iranian authorities opened an investigation into the incident.",
    "highlights_ar": [
-    "وسائل إعلام إيرانية",
-    "اغتيالاً"
+    "السلطات الإيرانية",
+    "تحقيقاً"
    ],
    "highlights_en": [
-    "Iranian media",
-    "assassination"
+    "Iranian authorities",
+    "investigation"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الانفجار عملية اغتيال ذات بعد أمني",
-   "claim_en": "The explosion was an assassination with a security dimension",
-   "asserted_by": [
-    "qatar",
-    "uae",
-    "united-states"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "al-ain-news",
-    "al-araby-tv-al-araby-al-jadeed",
-    "cnn-arabic"
-   ],
-   "disputed_by_outlets": [
-    "al-ain-news"
-   ]
-  },
-  {
-   "claim_ar": "القتيلان عالمان",
-   "claim_en": "The two dead were scientists",
+   "claim_ar": "القتيلان عالمان أو خبير علمي بارز",
+   "claim_en": "The dead were scientists or a prominent scientific expert",
    "asserted_by": [
     "israel",
-    "uae"
-   ],
-   "disputed_by": [
     "united-states"
    ],
+   "disputed_by": [
+    "qatar"
+   ],
    "asserted_by_outlets": [
-    "al-ain-news",
+    "cnn-arabic",
     "i24news-arabic"
    ],
    "disputed_by_outlets": [
-    "cnn-arabic"
+    "al-jazeera-arabic"
    ]
   },
   {
-   "claim_ar": "القتيل هو حسين شهرابي فراهاني مدير مشروع القمر الصناعي أوميد",
-   "claim_en": "The victim was Hossein Shahrabi Farahani, head of the Omid satellite project",
+   "claim_ar": "قُتل المدير التنفيذي لشركة أميد فازا الفضائية في الانفجار",
+   "claim_en": "The CEO of the Omid Faza space company was killed in the blast",
    "asserted_by": [
-    "uae"
+    "united-states"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "qatar"
+   ],
    "asserted_by_outlets": [
-    "al-ain-news"
+    "cnn-arabic"
    ],
-   "disputed_by_outlets": []
+   "disputed_by_outlets": [
+    "al-jazeera-arabic"
+   ]
   },
   {
-   "claim_ar": "احتمال تورط إسرائيل في الحادث",
-   "claim_en": "Possible Israeli involvement in the incident",
+   "claim_ar": "الانفجار عملية اغتيال أو جريمة متعمدة",
+   "claim_en": "The explosion was an assassination or deliberate crime",
    "asserted_by": [
-    "uae"
+    "iran-allies",
+    "united-states"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "qatar"
+   ],
    "asserted_by_outlets": [
-    "al-ain-news"
+    "al-mayadeen",
+    "al-monitor",
+    "cnn-arabic"
    ],
-   "disputed_by_outlets": []
+   "disputed_by_outlets": [
+    "al-jazeera-arabic"
+   ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "هوية القتلى",
-   "concept_en": "Identity of the dead",
+   "concept_ar": "وصف الحادثة",
+   "concept_en": "Describing the incident",
    "terms": [
     {
-     "term": "عالمين",
-     "term_en": "two scientists",
+     "term": "الجريمة",
+     "term_en": "the crime",
      "camps": [
-      "israel",
-      "uae"
+      "iran-allies"
      ],
      "outlets": [
-      "al-ain-news",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "اغتيال",
+     "term_en": "assassination",
+     "camps": [
+      "qatar",
+      "united-states"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "انفجار",
+     "term_en": "explosion",
+     "camps": [
+      "israel",
+      "qatar",
+      "united-states"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "al-monitor",
       "i24news-arabic"
      ]
     },
     {
-     "term": "خبير بارز",
-     "term_en": "senior expert",
+     "term": "ذات طابع أمني",
+     "term_en": "of a security nature",
      "camps": [
-      "uae",
-      "united-states"
+      "qatar"
      ],
      "outlets": [
-      "al-ain-news",
-      "cnn-arabic"
+      "al-jazeera-arabic"
      ]
     }
    ]
   },
   {
-   "concept_ar": "طبيعة الحادث",
-   "concept_en": "Nature of the incident",
+   "concept_ar": "وصف القتيلين",
+   "concept_en": "Describing the dead",
    "terms": [
     {
-     "term": "الاغتيالات",
-     "term_en": "assassinations",
+     "term": "عالمين",
+     "term_en": "two scientists",
      "camps": [
-      "qatar",
-      "uae",
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "خبير بارز",
+     "term_en": "prominent expert",
+     "camps": [
       "united-states"
      ],
      "outlets": [
-      "al-ain-news",
-      "al-araby-tv-al-araby-al-jadeed",
       "cnn-arabic"
      ]
     },
     {
-     "term": "انفجار غامض",
-     "term_en": "mysterious explosion",
+     "term": "مالك شركة خاصة وسائقه",
+     "term_en": "owner of a private company and his driver",
      "camps": [
-      "uae"
+      "qatar"
      ],
      "outlets": [
-      "al-ain-news"
-     ]
-    },
-    {
-     "term": "انفجار سيارة",
-     "term_en": "car explosion",
-     "camps": [
-      "israel",
-      "united-states"
-     ],
-     "outlets": [
-      "cnn-arabic",
-      "i24news-arabic"
+      "al-jazeera-arabic"
      ]
     }
    ]
@@ -329,29 +333,29 @@
  ],
  "blame_map": [
   {
-   "camp": "qatar",
-   "villain_ar": "جهة غير مسماة تقف وراء الاغتيالات",
-   "villain_en": "Unnamed party behind assassinations",
-   "victim_ar": "إيران",
-   "victim_en": "Iran",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "إسرائيل كجهة مشتبه بها وفق تقارير منقولة",
-   "villain_en": "Israel as a suspect, per cited reports",
-   "victim_ar": "العالمان أو الخبير وسائقه",
-   "victim_en": "The two scientists or the expert and his driver",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
    "camp": "united-states",
+   "villain_ar": "لا أحد صراحة",
+   "villain_en": "none explicitly",
+   "victim_ar": "خبير بارز قُتل",
+   "victim_en": "a prominent expert killed",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "مرتكبو الجريمة ومخططوها",
+   "villain_en": "the perpetrators and planners of the crime",
+   "victim_ar": "لا أحد محدد",
+   "victim_en": "none specified",
+   "hero_ar": "وزارة الخارجية والسلطات الإيرانية",
+   "hero_en": "Iran's Foreign Ministry and authorities"
+  },
+  {
+   "camp": "qatar",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "خبير بارز",
-   "victim_en": "A senior expert",
+   "victim_ar": "مواطنان إيرانيان يعملان في شركات تكنولوجيا",
+   "victim_en": "two Iranian citizens working at tech companies",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -360,77 +364,57 @@
    "villain_ar": "لا أحد",
    "villain_en": "none",
    "victim_ar": "عالمان",
-   "victim_en": "Two scientists",
+   "victim_en": "two scientists",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
  ],
  "conflict_flags": [
   {
-   "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Suspected in media reports without official comment; its channel is cited for naming the victim).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (مشتبه به في تقارير إعلامية دون تعليق رسمي، وقناته مصدر تحديد هوية القتيل)."
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is where the blast happened and its authorities are investigating).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران مكان الحادثة وسلطاتها تحقق فيها)."
   }
  ],
  "quiz": {
-  "article_index": 2,
-  "outlet_id": "al-ain-news",
-  "camp": "uae",
-  "headline": "انفجار غامض في طهران يثير اهتمامًا بالغًا في إسرائيل.. من الهدف؟",
-  "headline_en": "Mysterious explosion in Tehran draws intense interest in Israel.. who was the target?",
-  "why_en": "The headline calls the blast \"mysterious\" and centers it on \"great interest in Israel\" with a teaser question about the target, presenting an Iranian incident through Israel's reaction.",
-  "why_ar": "يصف العنوان الانفجار بأنه \"غامض\" ويربطه بـ\"اهتمام بالغ في إسرائيل\" مع سؤال تشويقي عن الهدف، فيقدّم حدثًا إيرانيًا من زاوية رد الفعل الإسرائيلي."
+  "article_index": 1,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "إيران: وزارة الخارجية: إيران اتخذت التدابير اللازمة للتحقيق في الجريمة والعثور على مرتكبيها والمخططين لها ومحاكمتهم ومعاقبتهم",
+  "headline_en": "Iran: Foreign Ministry: Iran has taken necessary measures to investigate the crime and find, try and punish its perpetrators and planners",
+  "why_en": "The headline calls the blast a \"crime\" and speaks of finding, trying and punishing its \"perpetrators and planners\", which relays the Iranian government's own wording as the main framing.",
+  "why_ar": "يصف العنوان الانفجار بأنه \"جريمة\" ويتحدث عن العثور على \"مرتكبيها والمخططين لها\" ومحاكمتهم ومعاقبتهم، فيعتمد صياغة الحكومة الإيرانية نفسها إطاراً رئيسياً للخبر."
  },
  "visuals": {
-  "summary_en": "Al-Ain News, the only outlet with photos here, used a stylised illustration of uniformed officers and a large smoke plume over a city, neither of which clearly shows the Safadasht car blast. This puts a general mood of security tension and explosions in front of the reader rather than the victims or the scene.",
-  "summary_ar": "استخدمت العين الإخبارية، وهي المنفذ الوحيد الذي تتوفر صوره هنا، رسماً توضيحياً لضباط بالزي العسكري وعمود دخان كثيف فوق مدينة، ولا تُظهر أيٌّ منهما بوضوح انفجار السيارة في صفادشت. وهذا يضع أمام القارئ أجواء توتر أمني وانفجارات عامة بدلاً من الضحايا أو موقع الحادث.",
+  "summary_en": "The only photo available, from Al Jazeera Arabic, shows the aftermath itself: a firefighter hosing down the burning wreck of the car, with no people visible among the dead or wounded.",
+  "summary_ar": "الصورة الوحيدة المتاحة، من الجزيرة، تُظهر آثار الحادث مباشرة: رجل إطفاء يرش المياه على حطام السيارة المحترقة، دون ظهور قتلى أو جرحى.",
   "by_camp": [
    {
-    "camp": "uae",
-    "line_en": "Al-Ain News showed a stylised image of military officers and a smoke plume over a city skyline, emphasising security tension rather than the specific attack.",
-    "line_ar": "عرضت العين الإخبارية صورة فنية لضباط عسكريين وعمود دخان فوق أفق مدينة، مبرزةً التوتر الأمني لا الهجوم بعينه."
+    "camp": "qatar",
+    "line_en": "Al Jazeera Arabic showed firefighters putting out the burning car wreck, keeping the focus on the blast scene rather than on victims.",
+    "line_ar": "عرضت الجزيرة رجال إطفاء يخمدون حطام السيارة المشتعل، مركّزةً على موقع الانفجار لا على الضحايا."
    }
   ],
   "images": [
    {
-    "article_index": 1,
-    "outlet_id": "al-ain-news",
-    "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/20/216-214524-iran-attack-explosion-mystery_700x400.jpg",
-    "article_url": "https://al-ain.com/article/iran-attack-explosion-mystery",
-    "depicts": [
-     "security_forces",
-     "other"
-    ],
-    "description_en": "A stylised, apparently digitally created image of an older officer in an olive uniform and cap on a staircase, with two other uniformed men and a radar-like graphic behind.",
-    "description_ar": "صورة فنية تبدو مُنشأة رقمياً لضابط مسنّ بزي وقبعة زيتونيين على درج، وخلفه رجلان بالزي العسكري ورسم يشبه الرادار.",
-    "emphasis_en": "Frames the story as a murky security and intelligence matter centred on the military establishment.",
-    "emphasis_ar": "تقدّم القصة كقضية أمنية واستخباراتية غامضة تتمحور حول المؤسسة العسكرية.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "no"
-   },
-   {
     "article_index": 2,
-    "outlet_id": "al-ain-news",
-    "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/20/216-184851-iran-explosion-israel_700x400.jpg",
-    "article_url": "https://al-ain.com/article/iran-explosion-israel",
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/2121212-1797771900.jpg?resize=1920%2C1280&quality=80",
+    "article_url": "https://www.aljazeera.net/news/2026/12/22/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-109?traffic_source=rss",
     "depicts": [
      "destruction",
-     "other"
+     "security_forces"
     ],
-    "description_en": "A tall grey plume of smoke rises behind residential buildings in a city at the foot of mountains.",
-    "description_ar": "عمود كثيف من الدخان الرمادي يتصاعد خلف مبانٍ سكنية في مدينة عند سفح الجبال.",
-    "emphasis_en": "Puts the scale of an explosion over an urban area at the centre, though it is unclear this is the Safadasht car blast.",
-    "emphasis_ar": "تضع حجم انفجار فوق منطقة حضرية في الواجهة، مع أنه من غير الواضح أنها لانفجار السيارة في صفادشت.",
+    "description_en": "A firefighter sprays water on a smoking, burnt-out car beside a block wall as other responders stand near a fire truck.",
+    "description_ar": "رجل إطفاء يرش المياه على سيارة محترقة يتصاعد منها الدخان بجانب جدار، بينما يقف عناصر آخرون قرب شاحنة إطفاء.",
+    "emphasis_en": "Puts the physical force of the explosion and the emergency response at the centre.",
+    "emphasis_ar": "يضع قوة الانفجار المادية والاستجابة الطارئة في الواجهة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "unclear"
+    "matches_story": "yes"
    }
   ]
  }

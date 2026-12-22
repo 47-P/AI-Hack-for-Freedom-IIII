@@ -1,266 +1,222 @@
 {
  "id": "b266c980410c",
- "headline_ar": "العراق يجري تدويراً في مناصب عسكرية عليا بوزارة الدفاع",
- "headline_en": "Iraq rotates senior military posts at the Defence Ministry",
- "summary_ar": "أعلنت وكالة الأنباء العراقية الرسمية تدوير عدد من القادة العسكريين في وزارة الدفاع، بينهم قائد القوات البرية ومدير الاستخبارات العسكرية. وربطت التغطية الخطوة بمساعي رئيس الوزراء علي الزيدي لبسط سلطة الدولة ومكافحة تهريب النفط، بما في ذلك إلغاء ثلاثة ألوية لكتائب حزب الله في جرف الصخر.",
- "summary_en": "Iraq's official news agency announced a rotation of military commanders at the Defence Ministry, including the ground forces commander and the military intelligence director. Coverage linked the move to PM Ali al-Zaidi's drive to extend state authority and fight oil smuggling, including dissolving three Kataib Hezbollah brigades in Jurf al-Sakhar.",
+ "headline_ar": "العراق يجري تغييرات في مناصب عسكرية عليا بوزارة الدفاع",
+ "headline_en": "Iraq reshuffles senior posts in the Defence Ministry",
+ "summary_ar": "أعلن العراق تغييرات في مناصب عسكرية عليا بوزارة الدفاع، شملت قائد القوات البرية ومدير الاستخبارات العسكرية. وتربط سكاي نيوز عربية والعين الإخبارية الخطوة بمساعي رئيس الوزراء علي الزيدي لتوسيع سلطة الحكومة، فيما تنقل فرانس 24 عن مصدر أنها تهدف إلى التكيّف مع الوضع الأمني الجديد.",
+ "summary_en": "Iraq announced changes to senior military posts in the Defence Ministry, including the ground forces commander and the military intelligence director. Sky News Arabia and Al-Ain link the move to PM Ali al-Zaidi's drive to extend government authority, while France 24 cites a source saying it aims to adapt to the new security situation.",
  "first_seen": "2026-12-21T13:30:45Z",
- "last_updated": "2026-12-21T14:57:24Z",
+ "last_updated": "2026-12-21T16:21:30Z",
  "article_count": 3,
  "outlet_count": 3,
  "coverage": {
-  "saudi-arabia": 2,
-  "uae": 1
+  "european": 1,
+  "uae": 2
  },
  "missing_camps": [
+  "saudi-arabia",
   "qatar",
   "iran-allies",
   "israel",
-  "european",
   "united-states",
   "independent"
  ],
  "blindspot": {
   "kind": "only",
   "camps": [
-   "saudi-arabia",
-   "uae"
+   "uae",
+   "european"
   ],
-  "note_en": "Covered almost only by Saudi-backed outlets and Emirati-backed outlets.",
-  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من الإمارات."
+  "note_en": "Covered almost only by Emirati-backed outlets and European public broadcasters.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات وهيئات البث العامة الأوروبية."
  },
- "emotion_avg": 15,
+ "emotion_avg": 23,
  "emotion_by_camp": {
-  "saudi-arabia": 10,
-  "uae": 25
+  "european": 8,
+  "uae": 31
  },
  "tags": [
   "Iraq",
   "Military",
-  "Oil Smuggling",
-  "Armed Factions"
+  "Security Reform",
+  "PMF"
  ],
  "tags_ar": [
   "العراق",
   "الجيش",
-  "تهريب النفط",
-  "الفصائل المسلحة"
+  "الإصلاح الأمني",
+  "الحشد الشعبي"
  ],
  "image": {
-  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920168.jpeg.webp?VersionId=ltT4zgkeJIDLMgduUBzAtbwYXgvueIo.",
-  "outlet_id": "asharq-al-awsat",
-  "article_url": "https://aawsat.com/node/5355277"
+  "url": "https://www.skynewsarabia.com/images/v2/2026/10/26/1900721/1200/630/1-1900721.jpg",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1912693-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1%D8%A7%D8%AA-%D9%82%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A8%D8%A7%D8%B1%D8%B2%D8%A9-%D8%A8%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9"
  },
  "articles": [
   {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5355277",
-   "title": "تعديلات في مناصب عليا بوزارة الدفاع العراقية",
-   "title_en": "Adjustments to senior posts at the Iraqi Defence Ministry",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920168.jpeg.webp?VersionId=ltT4zgkeJIDLMgduUBzAtbwYXgvueIo.",
-   "published_at": "2026-12-21T14:57:24Z",
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261221-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D9%86%D8%A7%D8%B5%D8%A8-%D8%B9%D9%84%D9%8A%D8%A7-%D8%A8%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%AA%D8%B4%D9%85%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA",
+   "title": "العراق: تعديلات في مناصب عليا بوزارة الدفاع تشمل قيادة القوات البرية والاستخبارات",
+   "title_en": "Iraq: changes to senior Defence Ministry posts including ground forces command and intelligence",
+   "image": "https://s.france24.com/media/display/d5824996-fd59-11f1-8682-c96e65c7c051/w:1024/p:16x9/AR-20261221-170626-170921-CS.jpg",
+   "published_at": "2026-12-21T16:21:30Z",
    "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "الفصيل الشيعي العراقي المتحالف مع إيران",
-     "text_en": "the Iran-allied Iraqi Shiite faction",
-     "why_ar": "يبرز الهوية الطائفية والارتباط بإيران",
-     "why_en": "Foregrounds sectarian identity and ties to Iran"
-    },
-    {
-     "text": "أثار تساؤلات حول مدى إحكام إدارته السيطرة",
-     "text_en": "raised questions about how firmly his administration controls",
-     "why_ar": "يلمّح إلى ضعف قبضة الحكومة",
-     "why_en": "Hints at a weak government grip"
-    }
-   ],
-   "framing_ar": "يضع التغييرات في سياق حملة الزيدي على التهريب وكتائب حزب الله والتوتر مع الأكراد، مع إبراز نفي الكتائب والتشكيك في سيطرته.",
-   "framing_en": "Places the changes within Zaidi's campaign on smuggling, Kataib Hezbollah and Kurdish tensions, noting the group's denial and doubts about his control."
-  },
-  {
-   "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNR0ZxUmFkaFM3WVNVRWpDR3RXUVBYV0RqUnYtT3hjV3Nvbnp3dURnTHdpTnIxNS16czBqYjRzdTBzbnZRUmlKVDNydEdhZUpsNlFNZklDTGJqTGVTeGhzM0d5MS1obHV1dU1ycHVmYU1TazRxLXh5UW5OVlZ6NVdVS2lXcDBtWHhzbTdsRzRZQU0yN1FVblV4Qjk0NVFfTS03M1NVZV9udklrS29xeWt5bzdIQ3REQldENFhiQUZqSjhfU3Fjakw4eG1ScFJ3RmJXd1VwUnZRdW1GOUk1TTczWU1VYVFLN1VnMWkwR2IwcTJMX3VVZ0NjcUwwV2xLM2RTMTQ5cEVQbndBampOeGMwejRMZWNPOTN5cFo0cVpLZlg0TWQ3RGROOWxfbVc0dl9Nb0UzRzc5a2NwQnJnZzJFWXlGc2NPMG5fMTZCcDZhclUtcmhXcmY3bTROUHZqOFAyckVPcEc2R0Z3eU4xNVkxNjZsRHd3YmFSdk5HN04wN2RjUThRWlc2dVl6RXFaeGZPNmMzVkluNUVCeVMzUDc0UHlYNkZENGpnSGUtSzhiY00yTWtRVF9ZVWZFRUhTQVVUSHZPeUFzd3lIOVBPbkhZRUl0WUtJZHNIdDJxOEVUNm11d00tOHRxZUpjcGs1YzllM2I4akg4bXBBUFnSAYAEQVVfeXFMTkJKXzhmenRKdTd6c01zak9sdDd2dmdMOWVab3dQTXktdkxqenl6SmhRMWJtX0NWSndnQzdxM29SalBoVEFOZTlQak1OblE3cEZIWVhIN0Iyd0ZIMFo2R0l6VnRMelVzNFM5N2R6cjJCYmp4Y09vZEpQY3RlZW5fOEFuaXZfckFDa2ZPbnhOaTEyMVpBbFZ1WDJybTZWSWxEN3lSTXlRMlItc3kxUUQ4MHEtMzFDN1JiV1Zqd3YyYVNxLXNSNVliU1BxLWtZOHFxbC13S0pTYlRKWV9aUFhjSmpUQ2t6X2NjQWRuT3RjZ09tNm9tcEVsUnF5WVNUZFgxakZaR3JwNGgzODRRYm5LeF83cjRLN2FzajNsMDMyRnYwT21tbTBBRHN4UEQycFhuSDZiSGoxY0ZKQll6QW0zdUlyczJMWW51MFlnTnpYSkNHbk9LVFluOWlwTGdKODJ5YUt0Q0ZVNmE4d3BvVklDaXZOM0sxYXhIdEhFZDlBd3NIQk9WMmtDRFpud1Z0V3BCSHg5OFF6TlFmNm9pV2x6OHh0eVVIVFBVOTczTjM2TVh0VVRkeVdENlFNUkFwb0tNNWpJeUdTZlBkM1Z4YlhZN0p5aUZNWHlBelBzWnVlVi1NREJYSklNaU94MHdnajZrcUVzNzZpcUduNW9BMTFwbFg?oc=5",
-   "title": "الحكومة العراقية تجري تعديلات في مناصب عليا بوزارة الدفاع",
-   "title_en": "Iraqi government makes changes to senior posts at the Defence Ministry",
-   "image": "",
-   "publisher_url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/21/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%AC%D8%B1%D9%8A-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D9%86%D8%A7%D8%B5%D8%A8-%D8%B9%D9%84%D9%8A%D8%A7-%D8%A8%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9",
-   "published_at": "2026-12-21T14:01:00Z",
-   "via": "google_news",
-   "emotion": 5,
+   "emotion": 8,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان إخباري مقتضب يعرض التغييرات كإجراء حكومي روتيني.",
-   "framing_en": "A brief news headline presenting the changes as a routine government step.",
-   "photo": "",
-   "photo_tries": 1
+   "framing_ar": "تقدم التغييرات كإجراء إداري تقني للتكيّف مع الوضع الأمني الجديد.",
+   "framing_en": "Presents the changes as a technical administrative step to adapt to the new security situation."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wSDR1LWRrcW9vTnRONHJQc1F0YUVTaE9MNlBDYktmcXdIVHV5bzZRTnREckRNREpkMFZNa0c4eXBIWDUyVHZQaG5fVU1QQkZ6b3pxSURUNA?oc=5",
+   "title": "تغيير قيادات بالجيش العراقي.. الزيدي يوسع معركة بسط النفوذ",
+   "title_en": "Iraqi army command changes.. Zaidi widens the battle to extend influence",
+   "image": "",
+   "published_at": "2026-12-21T15:48:46Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "معركة بسط النفوذ",
+     "text_en": "battle to extend influence",
+     "why_ar": "تصوّر التغييرات صراعاً على النفوذ لا إجراءً إدارياً.",
+     "why_en": "Casts the changes as a power struggle rather than an administrative step."
+    }
+   ],
+   "framing_ar": "تصوّر التغييرات جبهة في معركة الزيدي لتوسيع نفوذه.",
+   "framing_en": "Frames the reshuffle as a front in Zaidi's battle to expand his control."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1912693-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1%D8%A7%D8%AA-%D9%82%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A8%D8%A7%D8%B1%D8%B2%D8%A9-%D8%A8%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9",
    "title": "العراق.. تغييرات في قيادات عسكرية بارزة بوزارة الدفاع",
-   "title_en": "Iraq.. changes to prominent military commanders at the Defence Ministry",
+   "title_en": "Iraq.. changes to prominent military commanders in the Defence Ministry",
    "image": "https://www.skynewsarabia.com/images/v2/2026/10/26/1900721/1200/630/1-1900721.jpg",
    "published_at": "2026-12-21T13:30:45Z",
    "via": "rss",
-   "emotion": 25,
+   "emotion": 22,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "لا فصائل من بعد اليوم",
      "text_en": "No factions from today on",
-     "why_ar": "اقتباس حاسم يُبرز صرامة الحكومة",
-     "why_en": "A decisive quote highlighting government resolve"
+     "why_ar": "اقتباس حاسم يبرز المواجهة مع الفصائل.",
+     "why_en": "A defiant quote that highlights confrontation with the factions."
     },
     {
      "text": "حصر السلاح بيد الدولة",
-     "text_en": "restricting weapons to the state's hands",
-     "why_ar": "شعار سياسي يتبنى رواية الحكومة",
-     "why_en": "Political slogan adopting the government narrative"
+     "text_en": "restricting arms to the hands of the state",
+     "why_ar": "شعار سياسي يضع الفصائل في مواجهة الدولة.",
+     "why_en": "Political slogan pitting the factions against the state."
     }
    ],
-   "framing_ar": "يقدّم التغييرات جزءاً من إصلاح حكومي متسارع لتعزيز السيادة وسيادة القانون وتفكيك الفصائل.",
-   "framing_en": "Presents the changes as part of an accelerating government reform to boost sovereignty, rule of law and dismantle factions."
+   "framing_ar": "تضع التغييرات ضمن حملة حكومية لبسط سلطة الدولة وتقليص نفوذ الفصائل ومكافحة الفساد.",
+   "framing_en": "Places the changes within a government campaign to assert state authority, curb factions and fight corruption."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "شهدت وزارة الدفاع العراقية «تدوير عدد من القادة العسكريين» وفق وكالة الأنباء الرسمية.",
-   "text_en": "Iraq's Defence Ministry saw a \"rotation of a number of military commanders\", per the official news agency.",
+   "text_ar": "أجرى العراق تغييرات في مناصب عسكرية عليا بوزارة الدفاع.",
+   "text_en": "Iraq made changes to senior military posts in the Defence Ministry.",
    "highlights_ar": [
-    "وزارة الدفاع العراقية"
+    "العراق",
+    "مناصب عسكرية عليا"
    ],
    "highlights_en": [
-    "Iraq's Defence Ministry"
+    "Iraq",
+    "senior military posts"
    ]
   },
   {
-   "text_ar": "شملت التغييرات قائد القوات البرية ومدير الاستخبارات العسكرية.",
-   "text_en": "The changes included the ground forces commander and the military intelligence director.",
+   "text_ar": "شملت التغييرات قيادة القوات البرية والاستخبارات العسكرية.",
+   "text_en": "The changes covered the ground forces command and military intelligence.",
    "highlights_ar": [
-    "قائد القوات البرية",
-    "مدير الاستخبارات العسكرية"
+    "قيادة القوات البرية",
+    "الاستخبارات العسكرية"
    ],
    "highlights_en": [
-    "ground forces commander",
-    "military intelligence director"
-   ]
-  },
-  {
-   "text_ar": "تأتي الخطوة ضمن مساعي علي الزيدي لبسط سلطة الدولة ومكافحة تهريب النفط.",
-   "text_en": "The move comes amid Ali al-Zaidi's efforts to extend state authority and fight oil smuggling.",
-   "highlights_ar": [
-    "علي الزيدي",
-    "تهريب النفط"
-   ],
-   "highlights_en": [
-    "Ali al-Zaidi",
-    "oil smuggling"
-   ]
-  },
-  {
-   "text_ar": "قررت الحكومة إنهاء ثلاثة ألوية تابعة لـكتائب حزب الله وانسحابها من جرف الصخر.",
-   "text_en": "The government ordered the end of three brigades of Kataib Hezbollah and their withdrawal from Jurf al-Sakhar.",
-   "highlights_ar": [
-    "ثلاثة ألوية",
-    "كتائب حزب الله",
-    "جرف الصخر"
-   ],
-   "highlights_en": [
-    "three brigades",
-    "Kataib Hezbollah",
-    "Jurf al-Sakhar"
+    "ground forces command",
+    "military intelligence"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "حملة الزيدي أثارت تساؤلات حول مدى إحكام إدارته السيطرة على الأوضاع.",
-   "claim_en": "Zaidi's campaign raised questions about how firmly his administration controls the situation.",
+   "claim_ar": "الهدف من التغييرات هو التكيّف مع الوضع الأمني الجديد، وقد تشمل مناصب أخرى.",
+   "claim_en": "The changes aim to adapt to the new security situation and may extend to other posts.",
    "asserted_by": [
-    "saudi-arabia"
+    "european"
    ],
    "disputed_by": [
     "uae"
    ],
    "asserted_by_outlets": [
-    "asharq-al-awsat"
+    "france-24-arabic"
    ],
    "disputed_by_outlets": [
+    "al-ain-news",
     "sky-news-arabia"
    ]
   },
   {
-   "claim_ar": "كتائب حزب الله نفت اتهام الحكومة لها بتهريب النفط من خط أنابيب حكومي.",
-   "claim_en": "Kataib Hezbollah denied the government's accusation of smuggling oil from a state pipeline.",
+   "claim_ar": "التغييرات جزء من مساعي حكومة الزيدي لبسط سلطة الدولة وحصر السلاح بيدها وتقليص نفوذ الفصائل.",
+   "claim_en": "The changes are part of the Zaidi government's push to extend state authority, monopolise arms and curb the factions.",
    "asserted_by": [
-    "saudi-arabia"
+    "uae"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "شملت التغييرات ستة مناصب بينها قيادتا عمليات كربلاء ونينوى.",
+   "claim_en": "The changes covered six posts including the Karbala and Nineveh operations commands.",
+   "asserted_by": [
+    "european"
    ],
    "disputed_by": [],
    "asserted_by_outlets": [
-    "asharq-al-awsat"
+    "france-24-arabic"
    ],
    "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "التغييرات في المناصب",
-   "concept_en": "The personnel changes",
+   "concept_ar": "طبيعة التغييرات",
+   "concept_en": "Nature of the changes",
    "terms": [
     {
      "term": "تعديلات",
      "term_en": "adjustments",
      "camps": [
-      "saudi-arabia"
+      "european"
      ],
      "outlets": [
-      "al-arabiya",
-      "asharq-al-awsat"
+      "france-24-arabic"
      ]
     },
     {
-     "term": "تغييرات",
-     "term_en": "changes",
+     "term": "إعادة توزيع القيادات",
+     "term_en": "redistribution of commands",
      "camps": [
-      "uae"
+      "european"
      ],
      "outlets": [
-      "sky-news-arabia"
+      "france-24-arabic"
      ]
     },
     {
-     "term": "تدوير",
-     "term_en": "rotation",
-     "camps": [
-      "saudi-arabia",
-      "uae"
-     ],
-     "outlets": [
-      "asharq-al-awsat",
-      "sky-news-arabia"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "كتائب حزب الله",
-   "concept_en": "Kataib Hezbollah",
-   "terms": [
-    {
-     "term": "الفصيل الشيعي العراقي المتحالف مع إيران",
-     "term_en": "the Iran-allied Iraqi Shiite faction",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    },
-    {
-     "term": "مقاتلي كتائب حزب الله",
-     "term_en": "Kataib Hezbollah fighters",
+     "term": "تدوير عدد من القادة العسكريين",
+     "term_en": "rotation of a number of military commanders",
      "camps": [
       "uae"
      ],
@@ -271,27 +227,37 @@
    ]
   },
   {
-   "concept_ar": "مصير الألوية الثلاثة",
-   "concept_en": "Fate of the three brigades",
+   "concept_ar": "هدف الحكومة",
+   "concept_en": "The government's aim",
    "terms": [
     {
-     "term": "حل نفسها والانسحاب",
-     "term_en": "dissolve themselves and withdraw",
+     "term": "معركة بسط النفوذ",
+     "term_en": "battle to extend influence",
      "camps": [
-      "saudi-arabia"
+      "uae"
      ],
      "outlets": [
-      "asharq-al-awsat"
+      "al-ain-news"
      ]
     },
     {
-     "term": "إلغاء 3 ألوية وإعادة توزيع مقاتليها",
-     "term_en": "abolishing 3 brigades and redistributing their fighters",
+     "term": "بسط سلطة الدولة وتعزيز سيادة القانون",
+     "term_en": "extending state authority and strengthening rule of law",
      "camps": [
       "uae"
      ],
      "outlets": [
       "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "التكيّف مع الوضع الأمني الجديد",
+     "term_en": "adapting to the new security situation",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
      ]
     }
    ]
@@ -299,9 +265,9 @@
  ],
  "blame_map": [
   {
-   "camp": "saudi-arabia",
-   "villain_ar": "كتائب حزب الله (وفق اتهام الحكومة)",
-   "villain_en": "Kataib Hezbollah (per government accusation)",
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
    "victim_ar": "لا أحد",
    "victim_en": "none",
    "hero_ar": "لا أحد",
@@ -309,59 +275,59 @@
   },
   {
    "camp": "uae",
-   "villain_ar": "الفصائل المسلحة ومهربو النفط",
-   "villain_en": "Armed factions and oil smugglers",
+   "villain_ar": "الفصائل المسلحة مثل كتائب حزب الله، والفساد وتهريب النفط",
+   "villain_en": "Armed factions such as Kataib Hezbollah, corruption and oil smuggling",
    "victim_ar": "لا أحد",
    "victim_en": "none",
-   "hero_ar": "رئيس الوزراء علي الزيدي",
-   "hero_en": "PM Ali al-Zaidi"
+   "hero_ar": "رئيس الوزراء علي الزيدي وحكومته",
+   "hero_en": "PM Ali al-Zaidi and his government"
   }
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 2,
-  "outlet_id": "sky-news-arabia",
+  "article_index": 1,
+  "outlet_id": "al-ain-news",
   "camp": "uae",
-  "headline": "العراق.. تغييرات في قيادات عسكرية بارزة بوزارة الدفاع",
-  "headline_en": "Iraq.. changes to prominent military commanders at the Defence Ministry",
-  "why_en": "The headline opens with the country name followed by a dotted pause (\"العراق..\"), a common headline convention, and describes the changes as affecting \"prominent military leaderships\" rather than simply \"senior posts\".",
-  "why_ar": "يبدأ العنوان باسم البلد متبوعاً بنقطتين (\"العراق..\")، وهي صيغة شائعة في العناوين، ويصف التغييرات بأنها طالت \"قيادات عسكرية بارزة\" بدلاً من الاكتفاء بعبارة \"مناصب عليا\"."
+  "headline": "تغيير قيادات بالجيش العراقي.. الزيدي يوسع معركة بسط النفوذ",
+  "headline_en": "Iraqi army command changes.. Zaidi widens the battle to extend influence",
+  "why_en": "The headline names PM al-Zaidi and describes the reshuffle as widening a \"battle to extend influence,\" framing it as part of a political power drive rather than a routine administrative change.",
+  "why_ar": "يذكر العنوان رئيس الوزراء الزيدي ويصف التغييرات بأنها توسيع لـ\"معركة بسط النفوذ\"، فيقدمها جزءاً من مسعى سياسي لتعزيز السلطة لا تعديلاً إدارياً روتينياً."
  },
  "visuals": {
-  "summary_en": "Both photos illustrate a story about personnel changes with Iraqi military hardware rather than the officials involved: Asharq Al-Awsat shows armoured vehicles moving in a dusty field setting, while Sky News Arabia shows uniformed tank crews under Iraqi flags in a more ceremonial pose.",
-  "summary_ar": "توضّح الصورتان خبراً عن تغييرات في المناصب بعتاد عسكري عراقي بدلاً من المسؤولين المعنيين: تعرض الشرق الأوسط مدرعات تتحرك في بيئة ميدانية مغبرة، بينما تعرض سكاي نيوز عربية أطقم دبابات بزي رسمي تحت أعلام عراقية في مشهد أقرب إلى الاستعراض.",
+  "summary_en": "France 24 Arabic shows a correspondent alongside a screenshot of the two senior officers named in the reshuffle, keeping the focus on the individuals. Sky News Arabia uses a file-style photo of Iraqi soldiers on armoured vehicles under Iraqi flags, putting military strength in front of the reader.",
+  "summary_ar": "تعرض فرانس 24 عربي مراسلاً إلى جانب لقطة شاشة لضابطين كبيرين مشمولين بالتغييرات، فيبقى التركيز على الأشخاص. أما سكاي نيوز عربية فتستخدم صورة لجنود عراقيين على مدرعات تحت الأعلام العراقية، فتضع القوة العسكرية أمام القارئ.",
   "by_camp": [
    {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed a column of armoured vehicles with masked troops in a field setting.",
-    "line_ar": "عرضت الشرق الأوسط رتلاً من المدرعات مع جنود ملثمين في بيئة ميدانية."
+    "camp": "european",
+    "line_en": "France 24 Arabic showed its Baghdad correspondent beside a news-site screenshot of the two officers in the reshuffle.",
+    "line_ar": "عرضت فرانس 24 عربي مراسلها في بغداد بجانب لقطة شاشة من موقع إخباري للضابطين المشمولين بالتغييرات."
    },
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed Iraqi tank crews standing in turrets beneath national flags.",
-    "line_ar": "عرضت سكاي نيوز عربية أطقم دبابات عراقية واقفين في الأبراج تحت الأعلام الوطنية."
+    "line_en": "Sky News Arabia showed Iraqi soldiers on armoured vehicles with Iraqi flags, a general image of the army rather than the officials involved.",
+    "line_ar": "عرضت سكاي نيوز عربية جنوداً عراقيين على مدرعات مع أعلام عراقية، وهي صورة عامة للجيش لا للمسؤولين المعنيين."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1920168.jpeg.webp?VersionId=ltT4zgkeJIDLMgduUBzAtbwYXgvueIo.",
-    "article_url": "https://aawsat.com/node/5355277",
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/d5824996-fd59-11f1-8682-c96e65c7c051/w:1024/p:16x9/AR-20261221-170626-170921-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261221-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D9%86%D8%A7%D8%B5%D8%A8-%D8%B9%D9%84%D9%8A%D8%A7-%D8%A8%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%AA%D8%B4%D9%85%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA",
     "depicts": [
-     "military_hardware",
+     "officials",
      "security_forces"
     ],
-    "description_en": "A column of black armoured vehicles carrying helmeted, masked Iraqi troops moves along a dusty road, with an Iraqi flag on one vehicle.",
-    "description_ar": "رتل من المدرعات السوداء يقل جنوداً عراقيين بخوذ وأقنعة يسير على طريق مغبر، وعلم عراقي على إحدى المركبات.",
-    "emphasis_en": "Puts Iraqi forces in operational, field-ready mode at the centre rather than the officials being reshuffled.",
-    "emphasis_ar": "تضع القوات العراقية في حالة جاهزية ميدانية في الواجهة بدلاً من المسؤولين الذين شملهم التغيير.",
-    "intensity": 1,
+    "description_en": "A TV split screen: a correspondent in Baghdad next to a news-site screenshot showing two uniformed senior Iraqi officers.",
+    "description_ar": "شاشة تلفزيونية مقسومة: مراسل في بغداد بجانب لقطة شاشة من موقع إخباري تُظهر ضابطين عراقيين كبيرين بالزي العسكري.",
+    "emphasis_en": "Puts the specific officers named in the reshuffle and on-the-ground reporting at the centre.",
+    "emphasis_ar": "يضع الضابطين المعنيين بالتغييرات والتغطية الميدانية في الواجهة.",
+    "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "unclear"
+    "matches_story": "yes"
    },
    {
     "article_index": 2,
@@ -373,10 +339,10 @@
      "military_hardware",
      "security_forces"
     ],
-    "description_en": "Iraqi soldiers in tank helmets stand in the turrets of armoured vehicles under Iraqi flags, apparently at a parade or display.",
-    "description_ar": "جنود عراقيون بخوذ الدبابات يقفون في أبراج مدرعات تحت أعلام عراقية، على ما يبدو في عرض عسكري.",
-    "emphasis_en": "Presents the Iraqi army as an orderly, flag-bearing state institution.",
-    "emphasis_ar": "تقدم الجيش العراقي مؤسسةً نظامية للدولة ترفع العلم الوطني.",
+    "description_en": "Iraqi soldiers in tank helmets stand in the turrets of armoured vehicles with Iraqi flags flying behind them (AFP).",
+    "description_ar": "جنود عراقيون بخوذ الدبابات يقفون في أبراج مدرعات وخلفهم أعلام عراقية ترفرف (فرانس برس).",
+    "emphasis_en": "Frames the story through army strength and hardware, not the individuals being replaced; appears to be a file photo.",
+    "emphasis_ar": "يقدّم الخبر من زاوية قوة الجيش وعتاده لا الأشخاص المعنيين بالتغيير، ويبدو أنها صورة أرشيفية.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
