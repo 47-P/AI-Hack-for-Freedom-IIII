@@ -1,0 +1,398 @@
+{
+ "id": "8f37076489b1",
+ "headline_ar": "إيران تعلن إصابة ناقلات نفط «مخالفة» بألغام بحرية في مضيق هرمز",
+ "headline_en": "Iran says 'violating' oil tankers hit sea mines in the Strait of Hormuz",
+ "summary_ar": "أعلنت بحرية الحرس الثوري وبحرية الجيش الإيراني اشتعال النيران في ناقلات نفط إثر اصطدامها بألغام بحرية شرق مضيق هرمز وغربه، ووصفتها بأنها «مخالفة». وأضافت الشرق الأوسط تقارير بريطانية عن إصابة سفن أخرى بمقذوفات مجهولة وسياق الحرب والحصار الأميركي.",
+ "summary_en": "The IRGC navy and the Iranian army's navy announced fires on oil tankers that hit sea mines east and west of the Strait of Hormuz, calling them 'violating' vessels. Asharq Al-Awsat added British reports of other ships hit by unknown projectiles and context on the war and the US blockade.",
+ "first_seen": "2026-12-20T19:31:20Z",
+ "last_updated": "2026-12-22T13:12:24Z",
+ "article_count": 5,
+ "outlet_count": 3,
+ "coverage": {
+  "saudi-arabia": 1,
+  "iran-allies": 4
+ },
+ "missing_camps": [
+  "qatar",
+  "uae",
+  "israel",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "saudi-arabia",
+   "iran-allies"
+  ],
+  "note_en": "Covered almost only by Saudi-backed outlets and outlets aligned with Iran and its allies.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المحسوبة على إيران وحلفائها."
+ },
+ "emotion_avg": 22,
+ "emotion_by_camp": {
+  "saudi-arabia": 25,
+  "iran-allies": 21
+ },
+ "tags": [
+  "Iran",
+  "Strait of Hormuz",
+  "Shipping",
+  "Gulf Security"
+ ],
+ "tags_ar": [
+  "إيران",
+  "مضيق هرمز",
+  "الملاحة",
+  "أمن الخليج"
+ ],
+ "image": {
+  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921225.jpeg.webp?VersionId=IBChR3w60Y67qXAHh7P5LdhalVRAmOa_",
+  "outlet_id": "asharq-al-awsat",
+  "article_url": "https://aawsat.com/node/5355618"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5355618",
+   "title": "«الحرس الثوري» يعلن انفجار 4 ناقلات بألغام بحرية في «هرمز»",
+   "title_en": "'IRGC' announces explosion of 4 tankers by sea mines in 'Hormuz'",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921225.jpeg.webp?VersionId=IBChR3w60Y67qXAHh7P5LdhalVRAmOa_",
+   "published_at": "2026-12-22T13:12:24Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "وزعم أنه لاستهداف سفينة",
+     "text_en": "and claimed it was of targeting a ship",
+     "why_ar": "فعل «زعم» يشكك في الرواية الإيرانية.",
+     "why_en": "The verb 'claimed' casts doubt on the Iranian account."
+    },
+    {
+     "text": "تقييد الملاحة في المضيق وإجبار السفن على سلوك مسار تسيطر عليه",
+     "text_en": "restricting navigation in the strait and forcing ships onto a route it controls",
+     "why_ar": "يصوّر إيران طرفاً قسرياً يعطّل الملاحة.",
+     "why_en": "Portrays Iran as a coercive actor disrupting shipping."
+    }
+   ],
+   "framing_ar": "ينقل البيانات الإيرانية مع مسافة نقدية ويضعها في سياق هجمات متصاعدة على الملاحة.",
+   "framing_en": "Relays Iranian statements with critical distance, placing them in a context of escalating attacks on shipping."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BR0FNcF9feWh4Zkd0eWt6eFlOMkJzUWYxLWUyekVNQmdNNFk4SjJJWWEzQ2hmUmpoZ3p4WVNvenJsLTZpaUtQRQ?oc=5",
+   "title": "الجيش الإيراني يعلن إسقاط مسيّرة أمريكية واندلاع حريق في ناقلة نفط شرقي مضيق هرمز",
+   "title_en": "Iranian army announces downing of American drone and fire on oil tanker east of Strait of Hormuz",
+   "image": "",
+   "published_at": "2026-12-22T11:20:58Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدّم الحدث كإنجاز عسكري إيراني إلى جانب إسقاط مسيّرة أمريكية.",
+   "framing_en": "Presents the event alongside a US drone downing as Iranian military action."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90eHRYaDVLdkNneTU5a2VaZUV4Y2t6SE9jRlZhSFNVX0lPVHBudkN3ZmJYR1hlV1ZlOFU2MmIzYzdLREpNSjYwSg?oc=5",
+   "title": "حرس الثورة: تعرض ناقلتي نفط لانفجارين إثر اصطدامهما بألغام بحرية في مضيق هرمز",
+   "title_en": "Revolution Guard: two oil tankers exploded after hitting sea mines in Strait of Hormuz",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/316729",
+   "published_at": "2026-12-20T19:31:20Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل بيان حرس الثورة كما هو دون تعليق.",
+   "framing_en": "Relays the Revolution Guard statement as is, without comment.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQaURkTjFqNEhlaEV6eVN3WjkwTnBDRi1BNDczVFNaUm53UGE3WDBDUXRLdGUyUkVwNDhrTWF0Z2htNTNWQ2lQTklCSjdPb2k2bmVzTkxJQVQ2OHJnMlBndGlhaklEaGpZZjJ2OTlSeVhjcU1YOU1aeEJoVkI2cUFEV0JMS0pBd0VKMzRsZk92VzdRdGxQaVdhRzd2Wm9JVWxZem9NV0R2ZHdKQmt0d1VSb2dzaWdRcnpodUxMZzVtSHhyc0t0N0hlcHdzYXZ5QVpUd0lYb1pGVFhYTHJCcHo4RURaZHFqa0NkSzBFUzZ6cGYybE9BcmE4X3VTdVVtd21EelVtNHVoeTRMNW9kZW1JYUFUcUZsdC12MmhFWnRiMmRldl9fNjc3UExDWmNNTFJLaGlXQUZKazV4NmIzd0dMWGdtX0gzRElpRlkzdTFQSzdUcW1LYm03UXVCdVhTZk1jWGw2RGM1dWJDc2dlbTRudkhpVHQ5aWMwUklzVlY4Nno5b3E5?oc=5",
+   "title": "انفجار ناقلتي نفط مخالفتين شرق وغرب مضيق هرمز",
+   "title_en": "Explosion of two violating oil tankers east and west of Strait of Hormuz",
+   "image": "",
+   "published_at": "2026-12-22T02:09:27Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ناقلتي نفط مخالفتين",
+     "text_en": "two violating oil tankers",
+     "why_ar": "يتبنى الوصف الإيراني الذي يحمّل الناقلات المسؤولية.",
+     "why_en": "Adopts the Iranian label blaming the tankers."
+    }
+   ],
+   "framing_ar": "يصوّر الناقلات كمخالفة تستحق ما أصابها.",
+   "framing_en": "Frames the tankers as violators responsible for their fate."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxOekRfWjJBSWpySjk5NEFpTjNpUjJPQ3o2X25lbTczWU5WRmFqcE1PRzFybnVjLTRCNWJpdE5FVnhjemV1UGc2VjhnVGNJdVJNUVc1MHFpTElFbGJKWHhMUUhKb1d1WU5fcEdfMEg5am42SEIxd2RCVXhBVExaUE5lS1lQa242eUc3QmExRnBBaEg5T1F0bzZzSjBFc3FqQVEzM25QMmdjZ1pvcGtKRzdfckxVcVNhRUk5bjBkWWhiazRDNnhqdUdVeGdnbWIzX2ZPZ0NtN0pNVmxQMEFvVlB5VXRDb1ZZSWtjRldYa1VyVDg5YzFqS2tidXdYUFAwY21wbmlDR085Sy1XWm1hVmdfeF83dlctOUNCT1RFVXpwMFJXZEFfRkEtdjJXTGFaQ05ZNEVwVUNJY1czdUhIeDFIa29tM2M5SXNtdFlzQVFueE0tbDJUaXVIaDVkd2NqU1JRc1Z0cGhKeVVlMkJQd1lGdmNQbUNnRzBfWElnX2I4QWsxdVhoNHBsUUJPVkZVcTN1QWRPLTVmRnVCUjdwZGdNVUlGaFljX29tUG9SYUtIeWs3TGdTUG1MdmVoS3hYb2hfRUREWElzcjlLU21VUDA4aVY0d1pWYTVZQUgxSDdIVF95ZWxrRHoyZFBzcFpXeGpfRC1pVFZaUm1kZUtDNUhaeVE4ZFpuZnIwTW1JN29yeDA?oc=5",
+   "title": "اشتعال النيران بناقلتي نفط إثر اصطدامهما بألغام بحرية شرقي مضيق هرمز",
+   "title_en": "Fire breaks out on two oil tankers after hitting sea mines east of Strait of Hormuz",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7723728/%D8%A7%D8%B4%D8%AA%D8%B9%D8%A7%D9%84-%D8%A7%D9%84%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A5%D8%AB%D8%B1-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85%D9%87%D9%85%D8%A7-%D8%A8%D8%A3%D9%84%D8%BA%D8%A7%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%B4%D8%B1%D9%82%D9%8A-%D9%85%D8%B6%D9%8A%D9%82-%D9%87",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/21/179783163958602700.jpg",
+   "published_at": "2026-12-21T05:43:12Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "كانت تبحر متخفية",
+     "text_en": "was sailing covertly",
+     "why_ar": "يوحي بسلوك مريب من الناقلة.",
+     "why_en": "Implies suspicious conduct by the tanker."
+    },
+    {
+     "text": "متجاهلة التحذيرات السابقة",
+     "text_en": "ignoring previous warnings",
+     "why_ar": "يحمّل الناقلة مسؤولية الحادث.",
+     "why_en": "Places responsibility for the incident on the tanker."
+    },
+    {
+     "text": "المنطقة المحظورة",
+     "text_en": "the prohibited zone",
+     "why_ar": "يضفي شرعية على السيطرة الإيرانية على المضيق.",
+     "why_en": "Lends legitimacy to Iranian control over the strait."
+    }
+   ],
+   "framing_ar": "يعرض الحادث نتيجةً لمخالفة الناقلات تحذيرات البحرية الإيرانية.",
+   "framing_en": "Presents the incident as the result of tankers defying Iranian naval warnings."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "أعلنت القوات البحرية الإيرانية اصطدام ناقلات نفط بـألغام بحرية في مضيق هرمز.",
+   "text_en": "Iranian naval forces announced that oil tankers hit sea mines in the Strait of Hormuz.",
+   "highlights_ar": [
+    "القوات البحرية الإيرانية",
+    "ناقلات نفط",
+    "ألغام بحرية"
+   ],
+   "highlights_en": [
+    "Iranian naval forces",
+    "oil tankers",
+    "sea mines"
+   ]
+  },
+  {
+   "text_ar": "اندلعت النيران في الناقلات شرق مضيق هرمز.",
+   "text_en": "Fires broke out on the tankers east of the Strait of Hormuz.",
+   "highlights_ar": [
+    "النيران",
+    "شرق مضيق هرمز"
+   ],
+   "highlights_en": [
+    "Fires",
+    "east of the Strait of Hormuz"
+   ]
+  },
+  {
+   "text_ar": "وصفت الجهات الإيرانية الناقلات بأنها «مخالفة» وتبحر في منطقة محظورة.",
+   "text_en": "Iranian authorities described the tankers as 'violating' and sailing in a prohibited zone.",
+   "highlights_ar": [
+    "«مخالفة»",
+    "منطقة محظورة"
+   ],
+   "highlights_en": [
+    "'violating'",
+    "prohibited zone"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الناقلات كانت تهرّب النفط وتبحر متخفية متجاهلة التحذيرات، ما يجعلها مسؤولة عن الحادث.",
+   "claim_en": "The tankers were smuggling oil and sailing covertly, ignoring warnings, making them responsible for the incident.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-alam"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "عدد الناقلات المصابة أربع ناقلات وفق الحرس الثوري، مقابل ناقلتين في عناوين أخرى.",
+   "claim_en": "Four tankers were hit according to the IRGC, versus two in other headlines.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "al-alam",
+    "al-masirah"
+   ]
+  },
+  {
+   "claim_ar": "إيران تسعى لتقييد الملاحة وإجبار السفن على مسار تسيطر عليه وتستهدف السفن تحت الحماية الأميركية.",
+   "claim_en": "Iran seeks to restrict navigation, force ships onto a route it controls, and targets ships under US protection.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "al-alam"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "اسم القوة الإيرانية",
+   "concept_en": "Name of the Iranian force",
+   "terms": [
+    {
+     "term": "الحرس الثوري",
+     "term_en": "Revolutionary Guard",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "حرس الثورة",
+     "term_en": "Guard of the Revolution",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الناقلات المصابة",
+   "concept_en": "Description of the hit tankers",
+   "terms": [
+    {
+     "term": "ناقلتي نفط مخالفتين",
+     "term_en": "two violating oil tankers",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "ناقلات نفط «مخالفة» (بين مزدوجين)",
+     "term_en": "'violating' oil tankers (in quotation marks)",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "ناقلتي نفط",
+     "term_en": "two oil tankers",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "إيران ضمنياً لتقييدها الملاحة واستهداف السفن",
+   "villain_en": "Iran, implicitly, for restricting navigation and targeting ships",
+   "victim_ar": "الناقلات وطواقمها والملاحة التجارية",
+   "victim_en": "Tankers, their crews and commercial shipping",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الناقلات المخالفة التي تجاهلت التحذيرات",
+   "villain_en": "Violating tankers that ignored warnings",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "القوات البحرية الإيرانية",
+   "hero_en": "Iranian naval forces"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iranian forces announce the incidents and enforce control over the strait).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (القوات الإيرانية هي من تعلن الحوادث وتفرض السيطرة على المضيق)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iranian forces announce the incidents and enforce control over the strait).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (القوات الإيرانية هي من تعلن الحوادث وتفرض السيطرة على المضيق)."
+  }
+ ],
+ "quiz": {
+  "article_index": 3,
+  "outlet_id": "al-alam",
+  "camp": "iran-allies",
+  "headline": "انفجار ناقلتي نفط مخالفتين شرق وغرب مضيق هرمز",
+  "headline_en": "Explosion of two violating oil tankers east and west of Strait of Hormuz",
+  "why_en": "The headline adopts the Iranian official label «مخالفتين» (violating) for the tankers without attribution, presenting Tehran's characterization as the headline's own description.",
+  "why_ar": "يتبنى العنوان الوصف الإيراني الرسمي «مخالفتين» للناقلات دون نسبته إلى مصدر، فيقدّم توصيف طهران كأنه وصف العنوان نفسه."
+ },
+ "visuals": {
+  "summary_en": "Only Asharq Al-Awsat's photo is available: a hazy, video-style frame of a ship at sea with a dark smoke plume rising beside it, putting the blast itself at the centre.",
+  "summary_ar": "الصورة المتاحة الوحيدة من «الشرق الأوسط»: لقطة ضبابية تبدو مأخوذة من مقطع فيديو لسفينة في البحر يتصاعد بجانبها عمود دخان داكن، فتضع الانفجار نفسه في صدارة المشهد.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed a distant explosion beside a vessel at sea, with no people visible.",
+    "line_ar": "عرضت «الشرق الأوسط» انفجاراً بعيداً بجانب سفينة في البحر من دون ظهور أشخاص."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921225.jpeg.webp?VersionId=IBChR3w60Y67qXAHh7P5LdhalVRAmOa_",
+    "article_url": "https://aawsat.com/node/5355618",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "A low-quality frame shows a long, low vessel on a hazy sea with a dark smoke cloud rising from an explosion beside it.",
+    "description_ar": "لقطة منخفضة الجودة تُظهر سفينة طويلة منخفضة في بحر ضبابي، وبجانبها سحابة دخان داكنة تتصاعد من انفجار.",
+    "emphasis_en": "Puts the moment of a blast at sea in front of the reader, presenting the event as a physical attack on shipping.",
+    "emphasis_ar": "تضع لحظة انفجار في البحر أمام القارئ، وتقدّم الحدث بوصفه هجوماً مادياً على الملاحة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}
