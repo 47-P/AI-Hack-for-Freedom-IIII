@@ -1,16 +1,16 @@
 {
  "id": "a2bd0c2876db",
- "headline_ar": "أحكام بالسجن على الطاقم الطبي في قضية وفاة مارادونا",
- "headline_en": "Medical staff sentenced to prison in Maradona death trial",
- "summary_ar": "أدانت محكمة سان إيسيدرو في الأرجنتين أفراداً من الطاقم الطبي الذي رعى دييغو مارادونا قبل وفاته عام 2020. وحُكم على طبيبه ليوبولدو لوكي بالسجن 10 سنوات، وعلى متهمَين رئيسيين آخرين بالسجن 9 و8 سنوات. وتباينت التغطيات في توصيف التهمة وفي إبراز ردود فعل الأسرة أو حجج الدفاع.",
- "summary_en": "A court in San Isidro, Argentina, convicted members of the medical team that cared for Diego Maradona before his 2020 death. His doctor Leopoldo Luque got 10 years in prison, and two other main defendants got 9 and 8 years. Coverage differed on how the charge was described and on whether it stressed the family's reaction or the defence's case.",
+ "headline_ar": "إدانة ستة من الطاقم الطبي لمارادونا وأحكام بالسجن تصل إلى 10 سنوات",
+ "headline_en": "Six members of Maradona's medical team convicted, with prison terms of up to 10 years",
+ "summary_ar": "أدانت محكمة سان إيسيدرو في الأرجنتين ستة من أفراد الفريق الطبي الذي كان يرعى دييغو مارادونا بالمسؤولية عن وفاته عام 2020. وصدر بحق طبيبه الخاص ليوبولدو لوكي حكم بالسجن عشر سنوات، فيما تراوحت باقي الأحكام بين تسع وثلاث سنوات. والأحكام قابلة للطعن، وجاءت بعد إبطال محاكمة أولى عام 2025.",
+ "summary_en": "A court in San Isidro, Argentina, convicted six members of Diego Maradona's medical team over his 2020 death. His personal doctor Leopoldo Luque got ten years in prison, and the other sentences ranged from nine to three years. The verdicts can be appealed and follow a first trial that was annulled in 2025.",
  "first_seen": "2026-12-22T13:20:22Z",
- "last_updated": "2026-12-22T21:39:26Z",
+ "last_updated": "2026-12-23T03:51:36Z",
  "article_count": 8,
- "outlet_count": 6,
+ "outlet_count": 7,
  "coverage": {
-  "saudi-arabia": 2,
-  "european": 3,
+  "european": 4,
+  "saudi-arabia": 1,
   "united-states": 1,
   "uae": 2
  },
@@ -21,24 +21,24 @@
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 19,
+ "emotion_avg": 22,
  "emotion_by_camp": {
-  "saudi-arabia": 25,
-  "european": 15,
+  "european": 18,
+  "saudi-arabia": 30,
   "united-states": 10,
-  "uae": 25
+  "uae": 32
  },
  "tags": [
   "Argentina",
-  "Football",
+  "Maradona",
   "Courts",
-  "Maradona"
+  "Football"
  ],
  "tags_ar": [
   "الأرجنتين",
-  "كرة القدم",
+  "مارادونا",
   "القضاء",
-  "مارادونا"
+  "كرة القدم"
  ],
  "image": {
   "url": "https://s.france24.com/media/display/dab96c5a-fe03-11f1-83de-c96e65c7c051/w:1024/p:16x9/AR-20261222-132121-132231-CS.jpg",
@@ -47,6 +47,20 @@
  },
  "articles": [
   {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c8g44qn4rxg7o?at_medium=RSS&at_campaign=rss",
+   "title": "إدانة ستة أعضاء من الفريق الطبي لمارادونا بالمساهمة في وفاته",
+   "title_en": "Six members of Maradona's medical team convicted of contributing to his death",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5f82/live/00b93c00-fe59-11f1-83aa-1be806eb3ef7.jpg",
+   "published_at": "2026-12-23T03:51:36Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير مفصّل يعرض التهم والأحكام وردود الأسرة والدفاع.",
+   "framing_en": "A detailed report laying out charges, sentences, and family and defence reactions."
+  },
+  {
    "outlet_id": "asharq-al-awsat",
    "url": "https://aawsat.com/node/5355802",
    "title": "ابنة مارادونا بعد إدانة أطبائه: والدي سيرقد أخيراً في سلام",
@@ -54,44 +68,24 @@
    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921884.jpeg.webp?VersionId=DdRmeM.1E_naopeO7fupNoubziz2dKKN",
    "published_at": "2026-12-22T21:39:26Z",
    "via": "rss",
-   "emotion": 35,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "المحكمة أثبتت أن دييغو مات مقتولاً",
-     "text_en": "The court proved that Diego died murdered",
-     "why_ar": "اقتباس من محامٍ يصف الوفاة بالقتل رغم أن التهمة غير عمدية.",
-     "why_en": "Lawyer's quote calls it murder though the charge was unintentional."
-    },
-    {
-     "text": "أحكام السجن المشددة",
-     "text_en": "harsh prison sentences",
-     "why_ar": "وصف تقييمي لشدة الأحكام.",
-     "why_en": "Evaluative description of the sentences' severity."
+     "text_en": "The court proved that Diego was killed",
+     "why_ar": "اقتباس يصوّر الوفاة كقتل.",
+     "why_en": "A quote casting the death as a killing."
     }
    ],
-   "framing_ar": "يؤطر الحكم كإنصاف للأسرة عبر شهادات ابنة مارادونا ومحامي زوجته السابقة.",
-   "framing_en": "Frames the verdict as justice for the family through the daughter's and ex-partner's lawyer's reactions."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5355715",
-   "title": "محاكمة وفاة مارادونا: السجن بين 8 و10 سنوات بحق المتهمين الثلاثة الرئيسيين",
-   "title_en": "Maradona death trial: 8 to 10 years in prison for the three main defendants",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921644.jpeg.webp?VersionId=qdARCAammgSbdfOdJbvU83FgzOfwmPcA",
-   "published_at": "2026-12-22T16:30:01Z",
-   "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تقرير قضائي وقائعي يركز على الأحكام وتوصيف التهمة.",
-   "framing_en": "Factual court report focused on sentences and the legal charge."
+   "framing_ar": "يركّز على ارتياح العائلة ويصوّر الحكم انتصاراً للعدالة.",
+   "framing_en": "Centres the family's relief and presents the verdict as justice served."
   },
   {
    "outlet_id": "dw-arabic",
    "url": "https://www.dw.com/ar/أحكام-بالسجن-في-قضية-وفاة-مارادونا-وابنته-أخيراً-سيرقد-بسلام/a-80282008?maca=ara-rss-ar-all-1125-xml-mrss",
    "title": "أحكام بالسجن في قضية وفاة مارادونا.. وابنته: أخيراً سيرقد بسلام",
-   "title_en": "Prison sentences in Maradona death case.. and his daughter: He will finally rest in peace",
+   "title_en": "Prison sentences in Maradona death case... and his daughter: He will finally rest in peace",
    "image": "https://static.dw.com/image/80281159_6.jpg",
    "published_at": "2026-12-22T19:32:00Z",
    "via": "rss",
@@ -101,12 +95,12 @@
     {
      "text": "أحكام السجن المشددة",
      "text_en": "harsh prison sentences",
-     "why_ar": "وصف تقييمي لشدة الأحكام.",
-     "why_en": "Evaluative description of the sentences' severity."
+     "why_ar": "يصف الأحكام بالشدة.",
+     "why_en": "Characterises the sentences as severe."
     }
    ],
-   "framing_ar": "يقدم الحكم من زاوية ارتياح الأسرة مع التأكيد على أنه غير نهائي.",
-   "framing_en": "Presents the verdict through the family's relief while stressing it is not final."
+   "framing_ar": "يقدّم الحكم من منظور العائلة مع إبراز أنه غير نهائي.",
+   "framing_en": "Frames the verdict through the family while stressing it is not final."
   },
   {
    "outlet_id": "cnn-arabic",
@@ -120,8 +114,8 @@
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان إخباري مباشر يركز على عقوبة الطبيب.",
-   "framing_en": "Straight news headline focused on the doctor's sentence.",
+   "framing_ar": "عنوان إخباري يركّز على عقوبة الطبيب الخاص.",
+   "framing_en": "A news headline focused on the personal doctor's sentence.",
    "photo": "",
    "photo_tries": 1
   },
@@ -129,71 +123,65 @@
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/sport/1912967-%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9-%D8%B7%D9%88%D9%8A%D9%84%D8%A9-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D8%B4%D8%AF%D8%AF%D8%A9-%D8%A8%D9%82%D8%B6%D9%8A%D8%A9-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7",
    "title": "بعد محاكمة طويلة.. أحكام مشددة بقضية مارادونا",
-   "title_en": "After a long trial.. harsh sentences in the Maradona case",
+   "title_en": "After a long trial... harsh sentences in the Maradona case",
    "image": "https://www.skynewsarabia.com/images/v3/2023/04/20/1614357/1200/630/1-1614357.PNG",
    "published_at": "2026-12-22T16:23:05Z",
    "via": "rss",
-   "emotion": 25,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "أحكام مشددة",
      "text_en": "harsh sentences",
-     "why_ar": "يبرز قسوة الأحكام في العنوان.",
-     "why_en": "Highlights the sentences' severity in the headline."
+     "why_ar": "يصف الأحكام بالشدة.",
+     "why_en": "Characterises the sentences as severe."
     },
     {
-     "text": "عانى طويلا من إدمان المخدرات والكحول",
-     "text_en": "long suffered from drug and alcohol addiction",
-     "why_ar": "يضيف سياقاً عن ماضي مارادونا الصحي لا تذكره منافذ أخرى.",
-     "why_en": "Adds context on Maradona's health history other outlets omit."
-    },
-    {
-     "text": "الأرجنتين في حزن عارم",
-     "text_en": "Argentina in overwhelming grief",
-     "why_ar": "لغة عاطفية لوصف أثر الوفاة.",
-     "why_en": "Emotive language on the death's impact."
+     "text": "حزن عارم",
+     "text_en": "overwhelming grief",
+     "why_ar": "لغة عاطفية عن وقع الوفاة.",
+     "why_en": "Emotive language about the death's impact."
     }
    ],
-   "framing_ar": "يركز على شدة الأحكام مع تذكير بإدمان مارادونا وحزن الأرجنتين.",
-   "framing_en": "Stresses the sentences' severity, recalling Maradona's addiction and Argentina's grief."
+   "framing_ar": "يركّز على المتهمين الثلاثة الرئيسيين ومنعهم من مزاولة المهنة.",
+   "framing_en": "Focuses on the three main defendants and their bans from practising."
   },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HN2w0ZGFacW9FeElReUxpdnZiVlhMb1l0MTNWVUFSWHlMbmhXdTZHQXJ5THhLZjM5emZxbDdBUlZFd203Z0JEMElGZFRHeTlVOVFTd3BaMUFza0x1SHc?oc=5",
    "title": "القضاء قال كلمته.. السجن 10 سنوات لطبيب مارادونا",
-   "title_en": "The judiciary has spoken.. 10 years in prison for Maradona's doctor",
+   "title_en": "The judiciary has had its say... 10 years in prison for Maradona's doctor",
    "image": "",
    "publisher_url": "https://al-ain.com/article/maradona-doctor-prison",
    "photo": "https://cdn.al-ain.com/images/2026/12/22/124-195406-maradona-doctor-prison_700x400.jpg",
    "published_at": "2026-12-22T15:54:07Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 35,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "القضاء قال كلمته",
-     "text_en": "The judiciary has spoken",
-     "why_ar": "عبارة توحي بالحسم والنهائية رغم أن الحكم غير نهائي.",
-     "why_en": "Suggests finality though the ruling is not final."
+     "text_en": "The judiciary has had its say",
+     "why_ar": "صياغة توحي بالحسم النهائي رغم قابلية الطعن.",
+     "why_en": "Suggests finality although appeals remain possible."
     }
    ],
-   "framing_ar": "يقدم الحكم كحسم قضائي مع عرض موقفي الادعاء والدفاع.",
-   "framing_en": "Presents the ruling as judicial closure while giving both prosecution and defence positions."
+   "framing_ar": "يقدّم الحكم حسماً قضائياً مع ذكر نفي المتهمين للإهمال.",
+   "framing_en": "Presents the ruling as decisive while noting the defendants deny negligence."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261222-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86-%D8%A8%D8%AD%D9%82-%D8%A7%D9%84%D9%85%D8%AA%D9%87%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7",
    "title": "السجن بين ثماني وعشر سنوات بحق المتهمين الثلاثة الرئيسيين في قضية وفاة مارادونا",
-   "title_en": "8 to 10 years in prison for the three main defendants in Maradona death case",
+   "title_en": "Between eight and ten years in prison for the three main defendants in Maradona death case",
    "image": "",
    "published_at": "2026-12-22T15:48:19Z",
    "via": "rss",
-   "emotion": 5,
+   "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان وقائعي عن الأحكام الرئيسية.",
-   "framing_en": "Factual headline on the main sentences.",
+   "framing_ar": "عنوان إخباري يركّز على أحكام المتهمين الرئيسيين.",
+   "framing_en": "A news headline on the main defendants' sentences.",
    "photo": "",
    "photo_tries": 1
   },
@@ -211,18 +199,30 @@
     {
      "text": "الفوضى في التنظيم",
      "text_en": "chaos in organisation",
-     "why_ar": "اقتباس من الادعاء يصف الرعاية بالفوضى.",
-     "why_en": "Prosecution quote describing the care as chaotic."
+     "why_ar": "وصف الادعاء للرعاية، منسوب إليه.",
+     "why_en": "The prosecution's description of the care, attributed."
     }
    ],
-   "framing_ar": "تقرير سابق للحكم يعرض رواية الادعاء والدفاع بالتوازي.",
-   "framing_en": "Pre-verdict piece setting prosecution and defence versions side by side."
+   "framing_ar": "يعرض قبل الحكم رواية الادعاء مقابل رواية الدفاع بشكل متوازن.",
+   "framing_en": "A pre-verdict piece setting prosecution and defence versions side by side."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "حُكم على الطبيب ليوبولدو لوكي بالسجن 10 سنوات في قضية وفاة مارادونا.",
-   "text_en": "Doctor Leopoldo Luque was sentenced to 10 years in prison over Maradona's death.",
+   "text_ar": "أدانت محكمة أرجنتينية أفراداً من الطاقم الطبي لمارادونا في قضية وفاته.",
+   "text_en": "An Argentine court convicted members of Maradona's medical team over his death.",
+   "highlights_ar": [
+    "محكمة أرجنتينية",
+    "الطاقم الطبي"
+   ],
+   "highlights_en": [
+    "Argentine court",
+    "medical team"
+   ]
+  },
+  {
+   "text_ar": "حُكم على الطبيب ليوبولدو لوكي بالسجن 10 سنوات.",
+   "text_en": "Doctor Leopoldo Luque was sentenced to 10 years in prison.",
    "highlights_ar": [
     "ليوبولدو لوكي",
     "10 سنوات"
@@ -233,65 +233,54 @@
    ]
   },
   {
-   "text_ar": "صدرت الأحكام عن محكمة أرجنتينية في سان إيسيدرو يوم الثلاثاء.",
-   "text_en": "The rulings came from an Argentine court in San Isidro on Tuesday.",
+   "text_ar": "توفي مارادونا في 25 نوفمبر 2020 عن 60 عاماً في منزله أثناء تعافيه من جراحة في الدماغ.",
+   "text_en": "Maradona died on 25 November 2020, aged 60, at home while recovering from brain surgery.",
    "highlights_ar": [
-    "محكمة أرجنتينية",
-    "سان إيسيدرو"
+    "25 نوفمبر 2020",
+    "60 عاماً",
+    "جراحة في الدماغ"
    ],
    "highlights_en": [
-    "Argentine court",
-    "San Isidro"
+    "25 November 2020",
+    "60",
+    "brain surgery"
    ]
   },
   {
-   "text_ar": "توفي مارادونا عام 2020 عن 60 عاماً إثر مشكلة في القلب أثناء تعافيه في منزل.",
-   "text_en": "Maradona died in 2020 aged 60 of a heart problem while recovering at a home.",
+   "text_ar": "جاءت الإدانة بعد إبطال محاكمة أولى عام 2025.",
+   "text_en": "The conviction came after a first trial was annulled in 2025.",
    "highlights_ar": [
-    "مارادونا",
-    "2020",
-    "60 عاماً"
+    "إبطال محاكمة أولى",
+    "2025"
    ],
    "highlights_en": [
-    "Maradona",
-    "2020",
-    "60"
+    "first trial was annulled",
+    "2025"
    ]
   },
   {
-   "text_ar": "تراوحت أحكام المتهمين الرئيسيين الثلاثة بين 8 و10 سنوات.",
-   "text_en": "The three main defendants received sentences of 8 to 10 years.",
+   "text_ar": "الأحكام غير نهائية ولن يدخل المدانون السجن فوراً.",
+   "text_en": "The verdicts are not final and those convicted will not go to prison immediately.",
    "highlights_ar": [
-    "المتهمين الرئيسيين الثلاثة",
-    "8 و10 سنوات"
+    "غير نهائية",
+    "فوراً"
    ],
    "highlights_en": [
-    "three main defendants",
-    "8 to 10 years"
-   ]
-  },
-  {
-   "text_ar": "طالب الادعاء بعقوبات بين 4 و12 عاماً بسبب إهمال الطاقم الطبي.",
-   "text_en": "Prosecutors sought sentences of 4 to 12 years, citing medical team negligence.",
-   "highlights_ar": [
-    "الادعاء",
-    "4 و12 عاماً"
-   ],
-   "highlights_en": [
-    "Prosecutors",
-    "4 to 12 years"
+    "not final",
+    "immediately"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "أُدين لوكي بتهمة القتل غير العمد.",
-   "claim_en": "Luque was convicted of manslaughter (unintentional homicide).",
+   "claim_ar": "أُدين لوكي وفورليني بتهمة القتل غير العمد.",
+   "claim_en": "Luque and Forlini were convicted of manslaughter (unintentional homicide).",
    "asserted_by": [
     "european",
     "saudi-arabia"
    ],
    "disputed_by": [
+    "european",
     "uae"
    ],
    "asserted_by_outlets": [
@@ -299,68 +288,69 @@
     "dw-arabic"
    ],
    "disputed_by_outlets": [
+    "bbc-news-arabic",
     "sky-news-arabia"
    ]
   },
   {
-   "claim_ar": "أُدين المتهمون الثلاثة الرئيسيون بالقتل العمد مع القبول باحتمال وقوع الوفاة.",
-   "claim_en": "The three main defendants were convicted of homicide with acceptance of the possibility of death (eventual intent).",
+   "claim_ar": "أُدين المتهمون الثلاثة الرئيسيون بالقتل مع القصد الاحتمالي.",
+   "claim_en": "The three main defendants were convicted of homicide with eventual intent.",
    "asserted_by": [
-    "saudi-arabia",
+    "european",
     "uae"
+   ],
+   "disputed_by": [
+    "european",
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat",
+    "dw-arabic"
+   ]
+  },
+  {
+   "claim_ar": "صدر بحق اثنين من مقدمي الرعاية حكم بالسجن ثلاث سنوات مع وقف التنفيذ.",
+   "claim_en": "Two caregivers received three-year suspended sentences.",
+   "asserted_by": [
+    "european",
+    "saudi-arabia"
    ],
    "disputed_by": [
     "european"
    ],
    "asserted_by_outlets": [
     "asharq-al-awsat",
-    "sky-news-arabia"
+    "dw-arabic"
    ],
    "disputed_by_outlets": [
-    "dw-arabic"
+    "bbc-news-arabic"
    ]
   },
   {
-   "claim_ar": "نفى المتهمون أي مخالفة، والوفاة كانت انهياراً مفاجئاً لا يمكن التنبؤ به.",
-   "claim_en": "The defendants denied wrongdoing; the death was a sudden, unforeseeable collapse.",
+   "claim_ar": "أُبطلت المحاكمة الأولى لأن قاضية سمحت بالتصوير لفيلم وثائقي.",
+   "claim_en": "The first trial was annulled because a judge allowed filming for a documentary.",
    "asserted_by": [
-    "european",
-    "uae"
+    "european"
    ],
    "disputed_by": [
     "european",
     "saudi-arabia"
    ],
    "asserted_by_outlets": [
-    "al-ain-news",
-    "france-24-arabic"
+    "bbc-news-arabic"
    ],
    "disputed_by_outlets": [
     "asharq-al-awsat",
     "dw-arabic"
-   ]
-  },
-  {
-   "claim_ar": "المحاكمة الأولى أُلغيت بسبب تحيز أحد القضاة.",
-   "claim_en": "The first trial collapsed due to a judge's alleged bias.",
-   "asserted_by": [
-    "european",
-    "saudi-arabia"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "asharq-al-awsat",
-    "dw-arabic"
-   ],
-   "disputed_by_outlets": [
-    "al-ain-news"
    ]
   },
   {
    "claim_ar": "المحكمة أثبتت أن مارادونا مات مقتولاً.",
-   "claim_en": "The court proved Maradona was killed.",
+   "claim_en": "The court proved that Maradona was killed.",
    "asserted_by": [
     "saudi-arabia"
    ],
@@ -373,58 +363,39 @@
    ],
    "disputed_by_outlets": [
     "al-ain-news",
+    "bbc-news-arabic",
     "france-24-arabic"
    ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "توصيف التهمة",
-   "concept_en": "Naming the charge",
+   "concept_ar": "التهمة التي أُدين بها المتهمون الرئيسيون",
+   "concept_en": "The charge the main defendants were convicted of",
    "terms": [
     {
-     "term": "القتل غير العمد",
-     "term_en": "unintentional homicide / manslaughter",
+     "term": "القتل بالقصد الاحتمالي",
+     "term_en": "homicide with eventual intent",
      "camps": [
-      "european",
-      "saudi-arabia"
+      "european"
      ],
      "outlets": [
-      "asharq-al-awsat",
-      "dw-arabic"
+      "bbc-news-arabic"
      ]
     },
     {
      "term": "القتل العمد مع القبول باحتمال وقوع الوفاة",
-     "term_en": "intentional homicide accepting the possibility of death",
+     "term_en": "intentional homicide accepting the likelihood of death",
      "camps": [
-      "saudi-arabia",
       "uae"
      ],
      "outlets": [
-      "asharq-al-awsat",
       "sky-news-arabia"
      ]
     },
     {
-     "term": "مات مقتولاً",
-     "term_en": "died murdered",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "سبب الوفاة",
-   "concept_en": "Cause of death",
-   "terms": [
-    {
-     "term": "قصور في القلب",
-     "term_en": "heart failure",
+     "term": "القتل غير العمد",
+     "term_en": "unintentional homicide",
      "camps": [
       "european",
       "saudi-arabia"
@@ -432,26 +403,6 @@
      "outlets": [
       "asharq-al-awsat",
       "dw-arabic"
-     ]
-    },
-    {
-     "term": "نوبة قلبية",
-     "term_en": "heart attack",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "أزمة قلبية ووذمة رئوية",
-     "term_en": "heart attack and pulmonary oedema",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
      ]
     }
    ]
@@ -461,8 +412,8 @@
    "concept_en": "Describing the sentences",
    "terms": [
     {
-     "term": "أحكام السجن المشددة",
-     "term_en": "harsh prison sentences",
+     "term": "أحكام مشددة",
+     "term_en": "harsh sentences",
      "camps": [
       "european",
       "saudi-arabia",
@@ -476,12 +427,22 @@
     },
     {
      "term": "القضاء قال كلمته",
-     "term_en": "the judiciary has spoken",
+     "term_en": "the judiciary has had its say",
      "camps": [
       "uae"
      ],
      "outlets": [
       "al-ain-news"
+     ]
+    },
+    {
+     "term": "عبثي",
+     "term_en": "absurd",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
      ]
     }
    ]
@@ -489,22 +450,22 @@
  ],
  "blame_map": [
   {
-   "camp": "saudi-arabia",
-   "villain_ar": "الطاقم الطبي بقيادة لوكي",
-   "villain_en": "The medical team led by Luque",
-   "victim_ar": "مارادونا وأسرته",
+   "camp": "european",
+   "villain_ar": "الطاقم الطبي المقصّر",
+   "villain_en": "The negligent medical team",
+   "victim_ar": "مارادونا وعائلته",
    "victim_en": "Maradona and his family",
-   "hero_ar": "المحكمة والعدالة",
-   "hero_en": "The court and justice"
+   "hero_ar": "المحكمة",
+   "hero_en": "The court"
   },
   {
-   "camp": "european",
-   "villain_ar": "الطاقم الطبي المُدان",
-   "villain_en": "The convicted medical staff",
-   "victim_ar": "مارادونا وأسرته",
+   "camp": "saudi-arabia",
+   "villain_ar": "الطاقم الطبي وخاصة الطبيب لوكي",
+   "villain_en": "The medical team, especially Dr Luque",
+   "victim_ar": "مارادونا وعائلته",
    "victim_en": "Maradona and his family",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
+   "hero_ar": "القضاء",
+   "hero_en": "The judiciary"
   },
   {
    "camp": "united-states",
@@ -517,8 +478,8 @@
   },
   {
    "camp": "uae",
-   "villain_ar": "الفريق الطبي المقصّر",
-   "villain_en": "The negligent medical team",
+   "villain_ar": "الطاقم الطبي",
+   "villain_en": "The medical team",
    "victim_ar": "مارادونا",
    "victim_en": "Maradona",
    "hero_ar": "القضاء",
@@ -527,89 +488,48 @@
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 4,
-  "outlet_id": "sky-news-arabia",
+  "article_index": 5,
+  "outlet_id": "al-ain-news",
   "camp": "uae",
-  "headline": "بعد محاكمة طويلة.. أحكام مشددة بقضية مارادونا",
-  "headline_en": "After a long trial.. harsh sentences in the Maradona case",
-  "why_en": "The headline calls the sentences \"harsh\" (مشددة) and adds \"after a long trial\", wording that characterises the verdict instead of stating the prison terms.",
-  "why_ar": "يصف العنوان الأحكام بأنها \"مشددة\" ويضيف \"بعد محاكمة طويلة\"، وهي صياغة تقدّم وصفاً للحكم بدلاً من ذكر مدد السجن."
- },
- "blindspot_check": {
-  "checked": true,
-  "found": [
-   {
-    "camp": "qatar",
-    "outlet_id": "al-jazeera-arabic",
-    "title": "بعد 6 سنوات من رحيله.. القضاء الأرجنتيني يصدر أحكامه بحق المتسببين في وفاة مارادونا",
-    "url": "https://www.aljazeera.net/sport/2026/12/22/%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86"
-   },
-   {
-    "camp": "qatar",
-    "outlet_id": "al-araby-tv-al-araby-al-jadeed",
-    "title": "ابنة مارادونا: والدي يستطيع أخيراً أن يرقد بسلام",
-    "url": "https://www.alaraby.co.uk/sport/%D8%A7%D8%A8%D9%86%D8%A9-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7-%D9%88%D8%A7%D9%84%D8%AF%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B7%D9%8A%D8%B9-%D8%A3%D8%AE%D9%8A%D8%B1%D8%A7%D9%8B-%D8%A3%D9%86-%D9%8A%D8%B1%D9%82%D8%AF-%D8%A8%D8%B3%D9%84%D8%A7%D9%85"
-   },
-   {
-    "camp": "qatar",
-    "outlet_id": "al-araby-tv-al-araby-al-jadeed",
-    "title": "قضية وفاة مارادونا.. السجن بين 3 و10 سنوات لستة من أفراد طاقمه الطبي",
-    "url": "https://www.alaraby.co.uk/sport/%D9%82%D8%B6%D9%8A%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%A8%D9%8A%D9%86-3-%D9%8810-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%84%D8%B3%D8%AA%D8%A9-%D9%85%D9%86-%D8%A3%D9%81%D8%B1%D8%A7%D8%AF-%D8%B7%D8%A7%D9%82%D9%85%D9%87-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A"
-   },
-   {
-    "camp": "iran-allies",
-    "outlet_id": "al-mayadeen",
-    "title": "السجن 10 سنوات لطبيب مارادونا الشخصي!",
-    "url": "https://www.almayadeen.net/sports/%D8%A7%D9%84%D8%B3%D8%AC%D9%86-10-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%84%D8%B7%D8%A8%D9%8A%D8%A8-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A"
-   }
-  ],
-  "blindspot": {
-   "kind": "ignored",
-   "camps": [
-    "israel"
-   ],
-   "note_en": "Widely covered, but our search of Israeli outlets we track found no report.",
-   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام الإسرائيلية التي نتابعها لم يعثر على أي تقرير عنها."
-  },
-  "missing_camps": [
-   "israel",
-   "independent"
-  ]
+  "headline": "القضاء قال كلمته.. السجن 10 سنوات لطبيب مارادونا",
+  "headline_en": "The judiciary has had its say... 10 years in prison for Maradona's doctor",
+  "why_en": "The headline opens with the idiomatic, dramatic phrase \"the judiciary has spoken its word\" before stating the sentence, a punchy editorial style rather than a plain factual report.",
+  "why_ar": "يفتتح العنوان بعبارة \"القضاء قال كلمته\" ذات الطابع الدرامي قبل ذكر الحكم، وهو أسلوب تحريري لافت بدلاً من الصياغة الخبرية المباشرة."
  },
  "visuals": {
-  "summary_en": "Asharq Al-Awsat showed the trial's people: Maradona's daughter speaking to reporters and defendants seated in court. DW Arabic and the UAE outlets showed Maradona himself through fan banners or archive photos, while France 24 Arabic showed defendants arriving amid press.",
-  "summary_ar": "عرضت الشرق الأوسط أطراف المحاكمة: ابنة مارادونا تتحدث للصحافة والمتهمين جالسين في المحكمة. أما دويتشه فيله والمنافذ الإماراتية فأبرزت مارادونا نفسه عبر لافتات المشجعين أو صور أرشيفية، بينما عرضت فرانس 24 وصول المتهمين وسط الصحفيين.",
+  "summary_en": "European outlets mixed a file portrait of Maradona, fan tributes and people arriving at court, while the Saudi outlet showed his daughter reacting and the UAE outlets used archive photos of Maradona himself, one sombre and one celebratory.",
+  "summary_ar": "تنوّعت صور المنافذ الأوروبية بين صورة أرشيفية لمارادونا ولافتات المشجعين ووصول أشخاص إلى المحكمة، بينما أظهرت الصحيفة السعودية ابنته وهي تعلّق، واستخدم المنفذان الإماراتيان صوراً أرشيفية لمارادونا نفسه، إحداهما حزينة والأخرى احتفالية.",
   "by_camp": [
    {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed the family's reaction and the defendants in the courtroom.",
-    "line_ar": "عرضت الشرق الأوسط ردّ فعل العائلة والمتهمين داخل قاعة المحكمة."
+    "camp": "european",
+    "line_en": "BBC, DW and France 24 showed a file portrait of Maradona, fan banners with daisies, and a crowded court arrival.",
+    "line_ar": "عرضت بي بي سي ودويتشه فيله وفرانس 24 صورة أرشيفية لمارادونا ولافتات المشجعين مع زهور الأقحوان ووصولاً مزدحماً إلى المحكمة."
    },
    {
-    "camp": "european",
-    "line_en": "DW Arabic showed fan tributes to Maradona; France 24 Arabic showed a defendant arriving at court amid media.",
-    "line_ar": "عرضت دويتشه فيله لافتات تكريم المشجعين لمارادونا، وعرضت فرانس 24 وصول أحد المتهمين إلى المحكمة وسط الإعلام."
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed Maradona's daughter speaking to reporters from a car, centring the family's reaction.",
+    "line_ar": "عرضت الشرق الأوسط ابنة مارادونا تتحدث للصحفيين من سيارة، مبرزةً ردّ فعل العائلة."
    },
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia and Al-Ain News used archive photos of Maradona himself, one sombre and one celebratory.",
-    "line_ar": "استخدمت سكاي نيوز عربية والعين الإخبارية صوراً أرشيفية لمارادونا نفسه، إحداها حزينة والأخرى احتفالية."
+    "line_en": "Sky News Arabia and Al-Ain used archive photos of Maradona, one sombre behind a car window and one waving to a crowd.",
+    "line_ar": "استخدمت سكاي نيوز عربية والعين صوراً أرشيفية لمارادونا، إحداهما حزينة خلف زجاج سيارة والأخرى يلوّح فيها للجمهور."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921884.jpeg.webp?VersionId=DdRmeM.1E_naopeO7fupNoubziz2dKKN",
-    "article_url": "https://aawsat.com/node/5355802",
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5f82/live/00b93c00-fe59-11f1-83aa-1be806eb3ef7.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c8g44qn4rxg7o?at_medium=RSS&at_campaign=rss",
     "depicts": [
      "other"
     ],
-    "description_en": "Maradona's daughter in sunglasses and a daisy pin speaks to a reporter's microphone from a car.",
-    "description_ar": "ابنة مارادونا بنظارة شمسية ودبوس زهرة تتحدث إلى ميكروفون صحفي من داخل سيارة.",
-    "emphasis_en": "Puts the family's reaction to the verdict at the centre.",
-    "emphasis_ar": "يضع ردّ فعل العائلة على الحكم في الواجهة.",
+    "description_en": "File close-up portrait of Maradona in a cap and tracksuit at a stadium.",
+    "description_ar": "صورة أرشيفية مقرّبة لمارادونا بقبعة وبدلة رياضية في ملعب.",
+    "emphasis_en": "Puts the late star himself at the centre, in a reflective pose.",
+    "emphasis_ar": "تضع النجم الراحل نفسه في الواجهة بوضعية تأملية.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -620,15 +540,15 @@
     "article_index": 1,
     "outlet_id": "asharq-al-awsat",
     "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921644.jpeg.webp?VersionId=qdARCAammgSbdfOdJbvU83FgzOfwmPcA",
-    "article_url": "https://aawsat.com/node/5355715",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921884.jpeg.webp?VersionId=DdRmeM.1E_naopeO7fupNoubziz2dKKN",
+    "article_url": "https://aawsat.com/node/5355802",
     "depicts": [
-     "officials"
+     "other"
     ],
-    "description_en": "Men in suits, including defendants and lawyers, sit in a crowded courtroom.",
-    "description_ar": "رجال ببدلات رسمية، بينهم متهمون ومحامون، يجلسون في قاعة محكمة مكتظة.",
-    "emphasis_en": "Shows the defendants facing the court proceedings.",
-    "emphasis_ar": "يُظهر المتهمين في مواجهة إجراءات المحكمة.",
+    "description_en": "Maradona's daughter in dark glasses speaks to a microphone from a car window.",
+    "description_ar": "ابنة مارادونا بنظارة داكنة تتحدث إلى ميكروفون من نافذة سيارة.",
+    "emphasis_en": "Centres the family's reaction to the verdict.",
+    "emphasis_ar": "تبرز ردّ فعل العائلة على الحكم.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -644,10 +564,10 @@
     "depicts": [
      "crowds_protest"
     ],
-    "description_en": "Fan banners with Maradona's image and the word 'D10S' behind cut-out daisies.",
-    "description_ar": "لافتات للمشجعين تحمل صورة مارادونا وكلمة D10S خلف زهور أقحوان ورقية.",
-    "emphasis_en": "Foregrounds public devotion and remembrance of Maradona.",
-    "emphasis_ar": "يبرز تعلّق الجمهور بمارادونا وإحياء ذكراه.",
+    "description_en": "Fan banners showing Maradona, one calling him 'D10S', with paper daisies in front.",
+    "description_ar": "لافتات للمشجعين تحمل صورة مارادونا، إحداها تصفه بـ\"D10S\"، وأمامها زهور أقحوان ورقية.",
+    "emphasis_en": "Puts public devotion and mourning for Maradona in front of the reader.",
+    "emphasis_ar": "تضع تعلّق الجمهور بمارادونا وحزنه عليه أمام القارئ.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -663,17 +583,17 @@
     "depicts": [
      "other"
     ],
-    "description_en": "Archive photo of Maradona looking out through a car window with his hand on the glass.",
-    "description_ar": "صورة أرشيفية لمارادونا ينظر من نافذة سيارة ويده على الزجاج.",
-    "emphasis_en": "Puts a sombre, personal image of Maradona in front of the reader.",
-    "emphasis_ar": "يضع أمام القارئ صورة شخصية حزينة لمارادونا.",
+    "description_en": "Archive photo of Maradona looking out from behind a car window, hand on the glass.",
+    "description_ar": "صورة أرشيفية لمارادونا ينظر من خلف زجاج سيارة ويده على الزجاج.",
+    "emphasis_en": "Gives a sombre, vulnerable image of Maradona.",
+    "emphasis_ar": "تقدّم صورة حزينة وهشّة لمارادونا.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": {
      "month": "2023-04"
     },
-    "matches_story": "unclear"
+    "matches_story": "yes"
    },
    {
     "article_index": 5,
@@ -684,15 +604,15 @@
     "depicts": [
      "other"
     ],
-    "description_en": "Archive photo of Maradona waving in a stadium while holding a ball.",
-    "description_ar": "صورة أرشيفية لمارادونا يلوّح في ملعب ممسكاً بكرة.",
-    "emphasis_en": "Recalls Maradona as a celebrated football figure.",
-    "emphasis_ar": "يستحضر مارادونا نجماً كروياً محتفى به.",
+    "description_en": "Archive photo of Maradona waving and holding a ball on a cart at a stadium.",
+    "description_ar": "صورة أرشيفية لمارادونا يلوّح ويحمل كرة على عربة في ملعب.",
+    "emphasis_en": "Recalls Maradona as a celebrated, beloved figure.",
+    "emphasis_ar": "تستحضر مارادونا شخصيةً محتفى بها ومحبوبة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "unclear"
+    "matches_story": "yes"
    },
    {
     "article_index": 7,
@@ -701,14 +621,13 @@
     "url": "https://s.france24.com/media/display/dab96c5a-fe03-11f1-83de-c96e65c7c051/w:1024/p:16x9/AR-20261222-132121-132231-CS.jpg",
     "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261222-%D8%A7%D9%84%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D9%8A%D8%B5%D8%AF%D8%B1-%D8%AD%D9%83%D9%85%D9%87-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A8%D8%AD%D9%82-%D8%B7%D8%A8%D9%8A%D8%A8%D8%A9-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7-%D9%88%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%87%D9%85",
     "depicts": [
-     "crowds_protest",
-     "officials"
+     "crowds_protest"
     ],
-    "description_en": "A man in a suit, apparently defendant Leopoldo Luque, arrives at court surrounded by cameras and people.",
-    "description_ar": "رجل ببدلة، يبدو أنه المتهم ليوبولدو لوكي، يصل إلى المحكمة محاطاً بالكاميرات والناس.",
-    "emphasis_en": "Focuses on the defendants and media attention on the trial.",
-    "emphasis_ar": "يركّز على المتهمين والاهتمام الإعلامي بالمحاكمة.",
-    "intensity": 1,
+    "description_en": "People in suits arrive at a building surrounded by cameras and reporters.",
+    "description_ar": "أشخاص ببدلات رسمية يصلون إلى مبنى وسط الكاميرات والصحفيين.",
+    "emphasis_en": "Focuses on the trial and the people involved in it.",
+    "emphasis_ar": "تركّز على المحاكمة والأشخاص المعنيين بها.",
+    "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,

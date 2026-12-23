@@ -1,42 +1,49 @@
 {
  "id": "dadc6d768360",
- "headline_ar": "المحكمة العليا الإسبانية تؤيد نهائياً إدانة روبياليس بالاعتداء الجنسي بسبب قبلة هيرموسو",
- "headline_en": "Spain's Supreme Court makes Rubiales' sexual assault conviction over Hermoso kiss final",
- "summary_ar": "أيدت المحكمة العليا الإسبانية الثلاثاء إدانة الرئيس السابق للاتحاد الإسباني لكرة القدم لويس روبياليس بتهمة الاعتداء الجنسي لتقبيله اللاعبة جيني هيرموسو دون موافقتها خلال تتويج كأس العالم للسيدات 2023. وأكدت المحكمة غرامة 10,800 يورو وتعويضاً بثلاثة آلاف يورو ومنعه من الاقتراب منها، ورفضت دفعه بأن القبلة كانت بالتراضي.",
- "summary_en": "Spain's Supreme Court on Tuesday upheld the sexual assault conviction of former Spanish football federation president Luis Rubiales for kissing player Jenni Hermoso without consent at the 2023 Women's World Cup ceremony. It confirmed a €10,800 fine, €3,000 compensation and a restraining order, rejecting his argument that the kiss was consensual.",
+ "headline_ar": "المحكمة العليا الإسبانية تؤيد نهائيا إدانة روبياليس بالاعتداء الجنسي على هيرموسو",
+ "headline_en": "Spain's Supreme Court makes Rubiales sexual assault conviction final",
+ "summary_ar": "أيدت المحكمة العليا الإسبانية إدانة الرئيس السابق للاتحاد الإسباني لكرة القدم لويس روبياليس بالاعتداء الجنسي على اللاعبة جيني هيرموسو بتقبيلها دون موافقتها بعد نهائي كأس العالم للسيدات 2023. وأكدت المحكمة غرامة قدرها 10,800 يورو وتعويضا وأمر إبعاد، ورفضت طعنه.",
+ "summary_en": "Spain's Supreme Court upheld the sexual assault conviction of former Spanish football federation president Luis Rubiales for kissing player Jenni Hermoso without consent after the 2023 Women's World Cup final. The court confirmed a €10,800 fine, compensation and a restraining order, and rejected his appeal.",
  "first_seen": "2026-12-22T12:46:30Z",
  "last_updated": "2026-12-22T18:45:00Z",
- "article_count": 4,
- "outlet_count": 4,
+ "article_count": 3,
+ "outlet_count": 3,
  "coverage": {
   "european": 2,
-  "qatar": 1,
   "uae": 1
  },
  "missing_camps": [
   "saudi-arabia",
+  "qatar",
   "iran-allies",
   "israel",
   "united-states",
   "independent"
  ],
- "blindspot": null,
- "emotion_avg": 22,
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "uae",
+   "european"
+  ],
+  "note_en": "Covered almost only by Emirati-backed outlets and European public broadcasters.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات وهيئات البث العامة الأوروبية."
+ },
+ "emotion_avg": 18,
  "emotion_by_camp": {
-  "european": 22,
-  "qatar": 30,
+  "european": 20,
   "uae": 15
  },
  "tags": [
   "Spain",
   "Football",
-  "Women's rights",
+  "Sexual Assault",
   "Courts"
  ],
  "tags_ar": [
   "إسبانيا",
   "كرة القدم",
-  "حقوق المرأة",
+  "الاعتداء الجنسي",
   "القضاء"
  ],
  "image": {
@@ -49,7 +56,7 @@
    "outlet_id": "dw-arabic",
    "url": "https://www.dw.com/ar/أخيرا-انتهى-الأمر-هيرموسو-تحتفل-بإدانة-روبياليس-نهائيا-بسبب-القبلة/a-80281716?maca=ara-rss-ar-all-1125-xml-mrss",
    "title": "\"أخيرا انتهى الأمر\".. هيرموسو تحتفل بإدانة روبياليس نهائيا بسبب القبلة",
-   "title_en": "\"Finally it's over\"... Hermoso celebrates Rubiales' final conviction over the kiss",
+   "title_en": "\"Finally it's over\".. Hermoso celebrates Rubiales's final conviction over the kiss",
    "image": "https://static.dw.com/image/67856338_6.jpg",
    "published_at": "2026-12-22T18:45:00Z",
    "via": "rss",
@@ -57,53 +64,26 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "موجة استنكار عالمية",
-     "text_en": "a global wave of condemnation",
-     "why_ar": "تضخيم لحجم ردود الفعل",
-     "why_en": "Amplifies the scale of the reaction"
-    },
-    {
      "text": "رمز لمناهضة التمييز الجنسي في الرياضة",
      "text_en": "a symbol of the fight against sexism in sport",
-     "why_ar": "يمنح القضية بعداً نضالياً",
-     "why_en": "Casts the case as part of a broader struggle"
-    }
-   ],
-   "framing_ar": "تؤطر الحكم من منظور هيرموسو كنهاية منتصرة لمعركة شخصية وعامة.",
-   "framing_en": "Frames the ruling through Hermoso's eyes as a triumphant end to a personal and public battle."
-  },
-  {
-   "outlet_id": "al-jazeera-arabic",
-   "url": "https://www.aljazeera.net/sport/2026/12/22/%d8%a8%d8%b9%d8%af-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-3-%d8%b3%d9%86%d9%88%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%82%d8%a8%d9%84%d8%a9-%d8%a7%d9%84%d9%82%d8%b3%d8%b1%d9%8a%d8%a9?traffic_source=rss",
-   "title": "بعد أكثر من 3 سنوات على القبلة القسرية.. القضاء الإسباني يحسم مصير روبياليس",
-   "title_en": "More than 3 years after the forced kiss... Spanish judiciary decides Rubiales' fate",
-   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2aba40-1797962304.jpg?resize=1920%2C1440",
-   "published_at": "2026-12-22T17:59:00Z",
-   "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "القبلة القسرية",
-     "text_en": "the forced kiss",
-     "why_ar": "وصف يتبنى رواية الإكراه في العنوان",
-     "why_en": "Adopts a coercion framing in the headline"
+     "why_ar": "يضفي على القضية بعدا رمزيا يتجاوز الواقعة القانونية.",
+     "why_en": "Gives the case a symbolic dimension beyond the legal facts."
     },
     {
-     "text": "قبلة أطاحت برئيس الاتحاد الإسباني",
-     "text_en": "a kiss that toppled the Spanish federation president",
-     "why_ar": "صياغة درامية لسقوطه",
-     "why_en": "Dramatic phrasing of his downfall"
+     "text": "موجة استنكار عالمية",
+     "text_en": "a wave of global outrage",
+     "why_ar": "يبرز حجم الغضب العام.",
+     "why_en": "Emphasises the scale of public anger."
     }
    ],
-   "framing_ar": "تقدم سرداً قانونياً مفصلاً يشمل دفوع روبياليس والرأي المخالف، مع ربط القضية بحركة \"مي تو\".",
-   "framing_en": "Gives a detailed legal account including Rubiales' arguments and the dissent, linking the case to #MeToo."
+   "framing_ar": "يؤطر الحكم كانتصار شخصي ورمزي لهيرموسو ونهاية لمعركة طويلة.",
+   "framing_en": "Frames the ruling as a personal and symbolic victory for Hermoso ending a long battle."
   },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VcmViaG5ycWJ0clNSaUtFamIyb19PeFhUM2NwbzY3bDh4WGtHTzF5dl91N3RrZVZuMFNtZjVNMmtYNmRqSWdHdG5WTFg1REZkMjl6cnMxNVJvU0dJakJUUXF4T0MxOEljYXJaSw?oc=5",
    "title": "بعد تقبيله لاعبة إسبانيا.. المحكمة تؤيد إدانة روبياليس",
-   "title_en": "After kissing Spain's player... court upholds Rubiales' conviction",
+   "title_en": "After he kissed Spain's player.. Court upholds Rubiales's conviction",
    "image": "",
    "publisher_url": "https://al-ain.com/article/court-rubiales-kiss-jenni-hermoso",
    "photo": "https://cdn.al-ain.com/images/2026/12/22/124-203321-court-rubiales-kiss-jenni-hermoso_700x400.jpg",
@@ -112,8 +92,8 @@
    "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تركز على الحيثيات القانونية للحكم ومفهوم الموافقة كما عرضته المحكمة.",
-   "framing_en": "Focuses on the court's legal reasoning and its concept of consent."
+   "framing_ar": "يركز على الحيثيات القانونية للحكم ويعرض حجج الدفاع وردّ المحكمة عليها.",
+   "framing_en": "Focuses on the legal reasoning, presenting the defence's arguments and the court's rebuttal."
   },
   {
    "outlet_id": "france-24-arabic",
@@ -123,24 +103,17 @@
    "image": "https://s.france24.com/media/display/ba1f87ec-e94f-11ef-a8e1-005056a97e36/w:1024/p:16x9/000_36XL8MZ.jpg",
    "published_at": "2026-12-22T12:46:30Z",
    "via": "rss",
-   "emotion": 10,
+   "emotion": 5,
    "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "رغما عنها",
-     "text_en": "against her will",
-     "why_ar": "تعبير يؤكد غياب الموافقة بصيغة قوية",
-     "why_en": "Emphatically asserts lack of consent"
-    }
-   ],
-   "framing_ar": "خبر مقتضب يقدم الحكم كإجراء قضائي نهائي.",
-   "framing_en": "A brief wire-style report presenting the ruling as a final judicial step."
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب يقدم الحكم كإجراء قضائي بحت.",
+   "framing_en": "A brief report presenting the ruling as a purely judicial step."
   }
  ],
  "agreed_facts": [
   {
    "text_ar": "أيدت المحكمة العليا الإسبانية إدانة لويس روبياليس بتهمة الاعتداء الجنسي.",
-   "text_en": "Spain's Supreme Court upheld Luis Rubiales' conviction for sexual assault.",
+   "text_en": "Spain's Supreme Court upheld Luis Rubiales's conviction for sexual assault.",
    "highlights_ar": [
     "المحكمة العليا الإسبانية",
     "لويس روبياليس",
@@ -148,113 +121,69 @@
    ],
    "highlights_en": [
     "Spain's Supreme Court",
-    "Luis Rubiales'",
+    "Luis Rubiales's",
     "sexual assault"
    ]
   },
   {
-   "text_ar": "تتعلق القضية بتقبيله جيني هيرموسو دون موافقتها بعد نهائي كأس العالم للسيدات 2023 في سيدني.",
-   "text_en": "The case concerns his kissing Jenni Hermoso without consent after the 2023 Women's World Cup final in Sydney.",
+   "text_ar": "تعود القضية إلى تقبيل روبياليس جيني هيرموسو دون موافقتها بعد نهائي كأس العالم للسيدات 2023 في سيدني.",
+   "text_en": "The case stems from Rubiales kissing Jenni Hermoso without consent after the 2023 Women's World Cup final in Sydney.",
    "highlights_ar": [
     "جيني هيرموسو",
-    "كأس العالم للسيدات 2023",
-    "سيدني"
+    "نهائي كأس العالم للسيدات 2023"
    ],
    "highlights_en": [
     "Jenni Hermoso",
-    "2023 Women's World Cup",
-    "Sydney"
+    "2023 Women's World Cup final"
    ]
   },
   {
-   "text_ar": "شمل الحكم غرامة 10,800 يورو وتعويضاً 3 آلاف يورو ومنع الاقتراب منها لمسافة 200 متر لمدة عام.",
-   "text_en": "The ruling includes a €10,800 fine, €3,000 compensation and a 200-metre restraining order for one year.",
+   "text_ar": "روبياليس هو الرئيس السابق للاتحاد الإسباني لكرة القدم.",
+   "text_en": "Rubiales is the former president of the Spanish Football Federation.",
    "highlights_ar": [
-    "10,800 يورو",
-    "3 آلاف يورو",
-    "200 متر"
+    "الرئيس السابق للاتحاد الإسباني لكرة القدم"
    ],
    "highlights_en": [
-    "€10,800 fine",
-    "€3,000 compensation",
-    "200-metre"
-   ]
-  },
-  {
-   "text_ar": "رفضت المحكمة طعن روبياليس الذي دفع بأن القبلة كانت بالتراضي أو بلا نية جنسية.",
-   "text_en": "The court rejected Rubiales' appeal arguing the kiss was consensual or without sexual intent.",
-   "highlights_ar": [
-    "طعن روبياليس",
-    "بالتراضي"
-   ],
-   "highlights_en": [
-    "Rubiales' appeal",
-    "consensual"
+    "former president of the Spanish Football Federation"
    ]
   }
  ],
- "disputed_claims": [
-  {
-   "claim_ar": "صدر الحكم بأغلبية أربعة قضاة من خمسة مع رأي مخالف للقاضي ليوبولدو بوينتي يرى وجوب البراءة.",
-   "claim_en": "The ruling was 4-1, with Judge Leopoldo Puente dissenting that Rubiales should have been acquitted.",
-   "asserted_by": [
-    "qatar"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-jazeera-arabic"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "عززت القضية زخم حركة \"مي تو\" وأصبحت رمزاً لمناهضة التمييز الجنسي في الرياضة.",
-   "claim_en": "The case boosted the #MeToo movement and became a symbol against sexism in sport.",
-   "asserted_by": [
-    "european",
-    "qatar"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-jazeera-arabic",
-    "dw-arabic"
-   ],
-   "disputed_by_outlets": []
-  }
- ],
+ "disputed_claims": [],
  "word_choices": [
   {
-   "concept_ar": "وصف القبلة",
-   "concept_en": "Describing the kiss",
+   "concept_ar": "الفعل موضوع القضية",
+   "concept_en": "The act at the centre of the case",
    "terms": [
     {
-     "term": "القبلة القسرية",
-     "term_en": "the forced kiss",
+     "term": "القبلة",
+     "term_en": "the kiss",
      "camps": [
-      "qatar"
+      "european"
      ],
      "outlets": [
-      "al-jazeera-arabic"
+      "dw-arabic"
      ]
     },
     {
-     "term": "تقبيله اللاعبة دون موافقتها",
-     "term_en": "kissing the player without her consent",
+     "term": "تقبيله لاعبة إسبانيا",
+     "term_en": "his kissing of Spain's player",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "الاعتداء الجنسي",
+     "term_en": "sexual assault",
      "camps": [
       "european",
       "uae"
      ],
      "outlets": [
       "al-ain-news",
-      "dw-arabic"
-     ]
-    },
-    {
-     "term": "رغما عنها",
-     "term_en": "against her will",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
+      "dw-arabic",
       "france-24-arabic"
      ]
     }
@@ -264,26 +193,17 @@
  "blame_map": [
   {
    "camp": "european",
-   "villain_ar": "لويس روبياليس",
-   "villain_en": "Luis Rubiales",
+   "villain_ar": "روبياليس",
+   "villain_en": "Rubiales",
    "victim_ar": "جيني هيرموسو",
    "victim_en": "Jenni Hermoso",
-   "hero_ar": "جيني هيرموسو لصمودها في معركتها القضائية",
-   "hero_en": "Jenni Hermoso, for persisting in her legal fight"
-  },
-  {
-   "camp": "qatar",
-   "villain_ar": "لويس روبياليس",
-   "villain_en": "Luis Rubiales",
-   "victim_ar": "جيني إيرموسو",
-   "victim_en": "Jenni Hermoso",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
+   "hero_ar": "هيرموسو والمحكمة العليا",
+   "hero_en": "Hermoso and the Supreme Court"
   },
   {
    "camp": "uae",
-   "villain_ar": "لويس روبياليس",
-   "villain_en": "Luis Rubiales",
+   "villain_ar": "روبياليس",
+   "villain_en": "Rubiales",
    "victim_ar": "جيني هيرموسو",
    "victim_en": "Jenni Hermoso",
    "hero_ar": "لا أحد",
@@ -293,31 +213,26 @@
  "conflict_flags": [],
  "quiz": {
   "article_index": 1,
-  "outlet_id": "al-jazeera-arabic",
-  "camp": "qatar",
-  "headline": "بعد أكثر من 3 سنوات على القبلة القسرية.. القضاء الإسباني يحسم مصير روبياليس",
-  "headline_en": "More than 3 years after the forced kiss... Spanish judiciary decides Rubiales' fate",
-  "why_en": "The headline calls the kiss \"forced\" (القسرية) and says the judiciary \"decides the fate\" of Rubiales, which presents the act as coercive and the ruling as a decisive reckoning, while the other headlines describe it simply as a kiss or a conviction.",
-  "why_ar": "يصف العنوان القبلة بأنها \"القسرية\" ويقول إن القضاء \"يحسم مصير\" روبياليس، فيقدّم الفعل على أنه إكراه والحكم على أنه حسم نهائي، بينما تصفها العناوين الأخرى بالقبلة أو تكتفي بذكر الإدانة."
+  "outlet_id": "al-ain-news",
+  "camp": "uae",
+  "headline": "بعد تقبيله لاعبة إسبانيا.. المحكمة تؤيد إدانة روبياليس",
+  "headline_en": "After he kissed Spain's player.. Court upholds Rubiales's conviction",
+  "why_en": "The headline describes the act only as \"kissing a Spain player\" without naming the charge of sexual assault or the player, a softer framing than the other headlines.",
+  "why_ar": "يصف العنوان الفعل بأنه \"تقبيل لاعبة إسبانيا\" فقط دون ذكر تهمة الاعتداء الجنسي أو اسم اللاعبة، وهي صياغة أخف من العناوين الأخرى."
  },
  "visuals": {
-  "summary_en": "The European outlets split: DW shows the 2023 kiss itself, and France 24 shows Rubiales walking to court. Al Jazeera shows Rubiales smiling before reporters' microphones, while Al-Ain uses a moment from the 2023 ceremony embrace.",
-  "summary_ar": "انقسمت المنافذ الأوروبية: إذ عرضت DW لحظة القبلة عام 2023، بينما عرضت فرانس 24 روبياليس متوجهاً إلى المحكمة. أما الجزيرة فعرضت روبياليس مبتسماً أمام ميكروفونات الصحفيين، واستخدمت العين الإخبارية لقطة من عناق حفل 2023.",
+  "summary_en": "Both European outlets and the UAE outlet differ mainly in moment shown: DW Arabic and Al-Ain News used photos of the 2023 embrace on the World Cup podium, putting the incident itself in front of the reader, while France 24 Arabic showed Rubiales walking with a woman outside a building, putting the legal proceedings and the man at the centre.",
+  "summary_ar": "اختار موقعا دويتشه فيله العربية والعين الإخبارية صورا للعناق على منصة التتويج في مونديال 2023، فوضعا الواقعة نفسها أمام القارئ، بينما عرضت فرانس 24 العربية روبياليس يسير برفقة امرأة خارج مبنى، فركزت على المسار القضائي وعلى الرجل نفسه.",
   "by_camp": [
    {
     "camp": "european",
-    "line_en": "DW leads with the kiss at the 2023 ceremony, while France 24 shows Rubiales arriving at court with a woman beside him.",
-    "line_ar": "تتصدر DW صورة القبلة في حفل 2023، بينما تعرض فرانس 24 روبياليس لدى وصوله إلى المحكمة وبجانبه امرأة."
-   },
-   {
-    "camp": "qatar",
-    "line_en": "Al Jazeera shows Rubiales smiling as reporters hold microphones to him, keeping the focus on him today.",
-    "line_ar": "تعرض الجزيرة روبياليس مبتسماً بينما يمد الصحفيون ميكروفوناتهم نحوه، فيبقى التركيز عليه في الوقت الراهن."
+    "line_en": "DW Arabic showed the moment of the kiss during the embrace, while France 24 Arabic showed Rubiales walking outside, apparently arriving at court proceedings.",
+    "line_ar": "عرضت دويتشه فيله العربية لحظة القبلة أثناء العناق، بينما عرضت فرانس 24 العربية روبياليس سائرا في الخارج، على ما يبدو في طريقه إلى إجراءات قضائية."
    },
    {
     "camp": "uae",
-    "line_en": "Al-Ain shows Rubiales grinning as he embraces Hermoso at the 2023 ceremony.",
-    "line_ar": "تعرض العين الإخبارية روبياليس ضاحكاً وهو يعانق هيرموسو في حفل 2023."
+    "line_en": "Al-Ain News showed Rubiales smiling broadly while embracing the player on the podium.",
+    "line_ar": "عرضت العين الإخبارية روبياليس مبتسما ابتسامة عريضة وهو يعانق اللاعبة على المنصة."
    }
   ],
   "images": [
@@ -331,10 +246,10 @@
      "officials",
      "other"
     ],
-    "description_en": "Rubiales kisses and embraces Hermoso, wearing the No. 11 Spain shirt, at the World Cup ceremony.",
-    "description_ar": "روبياليس يقبّل هيرموسو ويعانقها وهي ترتدي قميص منتخب إسبانيا رقم 11 خلال حفل كأس العالم.",
-    "emphasis_en": "Puts the disputed act itself in front of the reader.",
-    "emphasis_ar": "تضع الفعل المتنازع عليه نفسه أمام القارئ.",
+    "description_en": "Rubiales, eyes closed, kisses and embraces a Spain player in a number 11 shirt at the World Cup ceremony.",
+    "description_ar": "روبياليس مغمض العينين يقبّل ويعانق لاعبة إسبانية ترتدي القميص رقم 11 خلال حفل التتويج بالمونديال.",
+    "emphasis_en": "Puts the contested kiss itself, the act at the heart of the conviction, in front of the reader.",
+    "emphasis_ar": "تضع القبلة محل النزاع، وهي الفعل الذي قامت عليه الإدانة، أمام القارئ مباشرة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -343,25 +258,6 @@
    },
    {
     "article_index": 1,
-    "outlet_id": "al-jazeera-arabic",
-    "camp": "qatar",
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2aba40-1797962304.jpg?resize=1920%2C1440",
-    "article_url": "https://www.aljazeera.net/sport/2026/12/22/%d8%a8%d8%b9%d8%af-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-3-%d8%b3%d9%86%d9%88%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%82%d8%a8%d9%84%d8%a9-%d8%a7%d9%84%d9%82%d8%b3%d8%b1%d9%8a%d8%a9?traffic_source=rss",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Rubiales smiles as reporters hold microphones to him outside a building.",
-    "description_ar": "روبياليس يبتسم بينما يمد الصحفيون ميكروفوناتهم نحوه خارج أحد المباني.",
-    "emphasis_en": "Centres Rubiales as a public figure facing the media.",
-    "emphasis_ar": "تجعل روبياليس محور الصورة بوصفه شخصية عامة في مواجهة الإعلام.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 2,
     "outlet_id": "al-ain-news",
     "camp": "uae",
     "url": "https://cdn.al-ain.com/images/2026/12/22/124-203321-court-rubiales-kiss-jenni-hermoso_700x400.jpg",
@@ -370,10 +266,10 @@
      "officials",
      "other"
     ],
-    "description_en": "Rubiales grins as he hugs Hermoso at the 2023 ceremony.",
-    "description_ar": "روبياليس يضحك وهو يعانق هيرموسو في حفل عام 2023.",
-    "emphasis_en": "Shows the ceremony moment, with Rubiales's exuberance in view.",
-    "emphasis_ar": "تُظهر لحظة الحفل مع إبراز ابتهاج روبياليس.",
+    "description_en": "Rubiales, grinning, hugs a Spain player on the World Cup podium.",
+    "description_ar": "روبياليس مبتسما يعانق لاعبة إسبانية على منصة التتويج بالمونديال.",
+    "emphasis_en": "Shows the incident moment, with Rubiales' exuberant expression at the centre.",
+    "emphasis_ar": "تُظهر لحظة الواقعة مع إبراز تعابير روبياليس المبتهجة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -381,7 +277,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 3,
+    "article_index": 2,
     "outlet_id": "france-24-arabic",
     "camp": "european",
     "url": "https://s.france24.com/media/display/ba1f87ec-e94f-11ef-a8e1-005056a97e36/w:1024/p:16x9/000_36XL8MZ.jpg",
@@ -389,10 +285,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Rubiales walks beside a grey-haired woman along a concrete wall, apparently on the way to court.",
-    "description_ar": "روبياليس يسير بجانب امرأة ذات شعر رمادي بمحاذاة جدار خرساني، ويبدو أنه في طريقه إلى المحكمة.",
-    "emphasis_en": "Frames the story around the legal process rather than the kiss.",
-    "emphasis_ar": "تؤطر القصة حول المسار القضائي لا حول القبلة.",
+    "description_en": "Rubiales in a suit walks beside an older woman along a concrete wall outside a building.",
+    "description_ar": "روبياليس ببذلة رسمية يسير إلى جانب امرأة مسنّة بمحاذاة جدار خرساني خارج مبنى.",
+    "emphasis_en": "Puts the accused and the legal process in focus rather than the original incident.",
+    "emphasis_ar": "تركز على المتهم وعلى المسار القضائي بدلا من الواقعة الأصلية.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
