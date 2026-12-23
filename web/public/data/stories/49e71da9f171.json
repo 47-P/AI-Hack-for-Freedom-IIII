@@ -1,0 +1,403 @@
+{
+ "id": "49e71da9f171",
+ "headline_ar": "هجمات بمسيّرات على ناقلات نفط قبالة البصرة وتحرك عراقي",
+ "headline_en": "Drone attacks on oil tankers off Basra prompt Iraqi response",
+ "summary_ar": "أعلنت السلطات العراقية تعرّض ناقلتي نفط لهجمات بطائرات مسيّرة جنوب ميناء البصرة دون خسائر بشرية. وشكّلت بغداد لجنة برئاسة هادي العامري لمتابعة الهجمات، فيما أشارت تغطية إلى سلسلة هجمات أوسع وشكوك حول دور إيراني.",
+ "summary_en": "Iraqi authorities said two oil tankers were hit by drones south of Basra port, with no casualties. Baghdad formed a committee led by Hadi al-Amiri to follow up, while some coverage pointed to a wider series of attacks and suspicions of an Iranian role.",
+ "first_seen": "2026-12-22T22:25:00Z",
+ "last_updated": "2026-12-23T13:50:56Z",
+ "article_count": 4,
+ "outlet_count": 4,
+ "coverage": {
+  "saudi-arabia": 2,
+  "european": 1,
+  "iran-allies": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "uae",
+  "israel",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 19,
+ "emotion_by_camp": {
+  "saudi-arabia": 15,
+  "european": 30,
+  "iran-allies": 15
+ },
+ "tags": [
+  "Iraq",
+  "Oil tankers",
+  "Gulf shipping",
+  "Iran"
+ ],
+ "tags_ar": [
+  "العراق",
+  "ناقلات النفط",
+  "الملاحة في الخليج",
+  "إيران"
+ ],
+ "image": {
+  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922472.jpeg.webp?VersionId=_utnQPPeQATzNZ0JfLYCBeOZalyffepZ",
+  "outlet_id": "asharq-al-awsat",
+  "article_url": "https://aawsat.com/node/5356029"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5356029",
+   "title": "العراق: استهداف ناقلتي نفط قبالة ميناء البصرة",
+   "title_en": "Iraq: Two oil tankers targeted off Basra port",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922472.jpeg.webp?VersionId=_utnQPPeQATzNZ0JfLYCBeOZalyffepZ",
+   "published_at": "2026-12-23T13:50:56Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "لن ترى النور ما دام فينا عرق ينبض",
+     "text_en": "will not see the light as long as a vein beats in us",
+     "why_ar": "تهديد مقتبس من كتائب حزب الله يُدرج بجوار خبر الهجمات",
+     "why_en": "A quoted Kataib Hezbollah threat placed alongside the attack report"
+    }
+   ],
+   "framing_ar": "تنقل الخبر عن بيان رسمي عراقي ووكالة رويترز، مع إدراج تهديد لكتائب حزب الله في السياق.",
+   "framing_en": "Relays the news from an Iraqi official statement via Reuters, with a Kataib Hezbollah threat placed in context.}"
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c84gg90910lqo?at_medium=RSS&at_campaign=rss",
+   "title": "تصعيد بحري في الخليج: هجمات قبالة العراق وواشنطن تستهدف سفينة في خليج عُمان",
+   "title_en": "Maritime escalation in the Gulf: attacks off Iraq and Washington targets a ship in the Gulf of Oman",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/430c/live/25518270-fe9f-11f1-a986-a1980be45793.jpg",
+   "published_at": "2026-12-23T07:06:12Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تصعيد بحري في الخليج",
+     "text_en": "maritime escalation in the Gulf",
+     "why_ar": "يضع الحادثة ضمن مواجهة إقليمية أوسع",
+     "why_en": "Places the incident within a wider regional confrontation"
+    },
+    {
+     "text": "مسيّرتين قادمتين من الجانب الإيراني",
+     "text_en": "two drones coming from the Iranian side",
+     "why_ar": "ينسب مصدر الهجوم إلى إيران عبر مصدر مجهول",
+     "why_en": "Attributes the attack's origin to Iran via an anonymous source"
+    }
+   ],
+   "framing_ar": "تربط الهجمات بالتوتر الأمريكي الإيراني والحصار البحري وتنقل ترجيحات بدور إيراني.",
+   "framing_en": "Links the attacks to US-Iran tensions and the naval blockade, citing suggestions of an Iranian role."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxQejhNeFlKcGVYSDNGTXVpZFJwNFlDU0NxalZaYVU3dE5uR3ZURE1ORUVRZDRxaWR1blFjcWt5cjlueFhMcXpMeWVHZ3MzLW5jWVNvZ3FsazZuV1J5aHo5cUlmb2h1T1pKQ2EwTzJvYU5yRHVwWVBGYVp3bFl2OW5Geld1NzM3eVZUVFV6dVdrNVpRM3RtQk5fX0hjTTc2aEpIMEdrUVFmUlh1ZloxNl9GLVhZR1BYMTg5cVAwcDh4T3hNaGdYRmxGRm5tVThzWEUtRE1sVHFVa2R4czhOU0ZTZVRtLV94aUItZ3VNN0lkZzRXR09lRWZZZEpjaUFvU09kT0g2aVJZZEladkhQLTVETmpMMlJERERuZHl3Yk5IMFU4a2hpNS0ydWM4R1NueXVBME5pT0FZNjB1aWRnWDl4TjJKTUdsV1ZId0JXSi16dEZ6VEctS2tMTDRxMWdwaEVmTFRqSUxROHFrQ1BNZDVTU3EtWDl0amVGdS1VVHJsUktUUDBCTFpvZ2Q0Sk5hSUxlU094V3h1NjlubE84Y1F4YndDN2M1WDI4V1RNRlFmOW12TUtGZGlPdjN3Nm02MXI2X3Zjam0tY0F4OS0wRks1R1hpbFluLVUxdXVWMGdrN1hRUllxb1hvY3I1RWRUUmM5R0UtQ0lVS0JsdUVGMlNkWUNB?oc=5",
+   "title": "العراق: المجلس شكل لجنة برئاسة هادي العامري لمتابعة الأحداث الجارية وما تتعرض له السفن والبواخر العراقية من استهدافات",
+   "title_en": "Iraq: The council formed a committee headed by Hadi al-Amiri to follow current events and the targeting of Iraqi ships and vessels",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/latestnews/2026/12/23/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%B4%D9%83%D9%84-%D9%84%D8%AC%D9%86%D8%A9-%D8%A8%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D9%87%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%B1%D9%8A-%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB-%D8%A7",
+   "published_at": "2026-12-22T23:01:08Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "السفن والبواخر العراقية",
+     "text_en": "Iraqi ships and vessels",
+     "why_ar": "يقدّم الضحايا كسفن عراقية دون ذكر المهاجم",
+     "why_en": "Presents the targets as Iraqi vessels without naming an attacker"
+    }
+   ],
+   "framing_ar": "تركّز على التحرك العراقي بقيادة العامري دون الإشارة إلى الجهة المهاجمة.",
+   "framing_en": "Focuses on the Iraqi response led by al-Amiri without mentioning any attacker.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxQRUZINUdFdWFGcVU1X1kwSjB6QjFPcEdXZ0dXVHJkbDByaW9taVVZZmdZUUVCYVdNWTlfM3RVOXl6cFM4X0tlM2NFV01EaGVqanFXZTF3ZVJ1Qk1rZUw5LXhEVnJEeWs0MlZQQlFnZVI5TU02akNhM2RxcG84VFZFT1FxUGRvVVRpNkdWam5zR3g2RTNtNzV4eWVMUEluSGIzQnRRZlJlbFhkM3g2UURldVNtbC00SHNnLTl0ZnM0dFM0RTVVdk9lcHRiemhKY0cwOURfdlRGcWRBNEpyal9LdlpuT2VwRDAwaDk4eHhjLXlQNUxEazVBZDlCSHFmYW1wVF9qNTJKRzFFVzd0d25RUldJR1VydFo4Y1YxWDdfTkdNdFp2MlVvcHFnS2xoaGxRVGF0WURIazk4YjNSb3JQMWI4aXlZME9aWmxPUWN4czQtVGZGLTg4aExrMXFtckk4emExdktWR3liNkR3Wlc2TlNEM3ZqWHdTaHhMaWVmR0xQTTdJZVk4MzFUWGt2aUZ0MFVxZVJ3THNDRXpYWXAwaV9pbjd3ZmpscTMwSWRTdUptRGNFTk5HSXlDREY1UUdwODI5S2pBZTlkdUUyd0c2UV96b1l0QzdsT25kUzVPMHVzUdIB5wNBVV95cUxPYmMzd3FWaHB5YXJhZjQtQmdTalJOVmVQNXFMeWk0M0lVQmNLaWFoMFhlckpQd2VoLVJFOW9Obi1mY0M0YmdFc3BLamM0bzd5alpYbzNHelk1aUFGZUFSLU5VbHhGc2F0aWJ3ZkV1N00xUXZSMUFja3h0blY3eTFxRHdlZU1CVG1TLWFkX0p5SUR4OHY0WjlZaGNHeWJ3X2VDVWZGWExUcElKYkVTYk5IRUtlOEZjb0ptVS1hREtQV1FzVS1OR0cxYkVFUVByNkR5Y3h2VU1rZW1reG9DdWpYbHpVcnNCZzRvdTZkNDl1YnNPSzU3V1FCZDNGeDh3a1NhUjNKSHBoby1Bbzd6Z2RvYTR2a0FrVF9CZXB4S0k0UkszdS15Wkp4NmxQRzZYSVZGTWFFSmRuSFdHZWNYa3pCUThDMmZMWWFxZE5mUDR3ZmRvQnNTZF9hTUUxNEtCbVBQZk4xUkVxWEd6MUNPSVgtbW42X3RJc0F6VktZRkJpNHhwN2diRGZRYzVvcnZYZGdENWtjcHoxbXQwT3pvcklMczBYdHd1RWZXRkN6YlJGVDJzU0VkUzFYckhWai1EazU0R2I5d2Jya3BVRk92c3haVEYxVGZTSUN3UllBYnktVER3NUtyekFJ?oc=5",
+   "title": "العراق يتحرك أمنياً ودبلوماسياً لوقف هجمات ناقلات النفط",
+   "title_en": "Iraq moves on security and diplomatic fronts to stop attacks on oil tankers",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/23/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%AA%D8%AD%D8%B1%D9%83-%D8%A7%D9%85%D9%86%D9%8A%D8%A7-%D9%88%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A7-%D9%84%D9%88%D9%82%D9%81-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7",
+   "published_at": "2026-12-22T22:25:00Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقدّم الخبر من زاوية التحرك الأمني والدبلوماسي العراقي.",
+   "framing_en": "Frames the story around Iraq's security and diplomatic response.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "تعرّضت ناقلات نفط لهجمات قرب ميناء البصرة في المياه العراقية.",
+   "text_en": "Oil tankers were attacked near Basra port in Iraqi waters.",
+   "highlights_ar": [
+    "ناقلات نفط",
+    "ميناء البصرة"
+   ],
+   "highlights_en": [
+    "Oil tankers",
+    "Basra port"
+   ]
+  },
+  {
+   "text_ar": "أعلنت خلية الإعلام الأمني أن ناقلتين استُهدفتا بطائرات مسيّرة دون تسجيل خسائر بشرية.",
+   "text_en": "The Security Media Cell said two tankers were hit by drones, with no casualties.",
+   "highlights_ar": [
+    "خلية الإعلام الأمني",
+    "بطائرات مسيّرة",
+    "خسائر بشرية"
+   ],
+   "highlights_en": [
+    "Security Media Cell",
+    "drones",
+    "no casualties"
+   ]
+  },
+  {
+   "text_ar": "شكّلت السلطات العراقية لجنة برئاسة هادي العامري لمتابعة الهجمات.",
+   "text_en": "Iraqi authorities formed a committee headed by Hadi al-Amiri to follow up on the attacks.",
+   "highlights_ar": [
+    "لجنة",
+    "هادي العامري"
+   ],
+   "highlights_en": [
+    "committee",
+    "Hadi al-Amiri"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "إيران تقف وراء الهجمات، إذ رجّح خبراء ذلك وقال مصدر أمني إن المسيّرات قدمت من الجانب الإيراني.",
+   "claim_en": "Iran is behind the attacks: experts suggested so and a security source said the drones came from the Iranian side.",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "السفن المستهدفة سفن وبواخر عراقية.",
+   "claim_en": "The targeted vessels are Iraqi ships and vessels.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الهجمات جزء من سلسلة طالت سبع ناقلات على الأقل خلال أسبوع وسط تصعيد بحري أوسع.",
+   "claim_en": "The attacks are part of a series hitting at least seven tankers in a week amid wider maritime escalation.",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الهجمات على الناقلات",
+   "concept_en": "The attacks on the tankers",
+   "terms": [
+    {
+     "term": "استهداف",
+     "term_en": "targeting",
+     "camps": [
+      "iran-allies",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "هجمات",
+     "term_en": "attacks",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "asharq-al-awsat",
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "تصعيد بحري",
+     "term_en": "maritime escalation",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "اعتداءات",
+     "term_en": "aggressions",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "السفن المستهدفة",
+   "concept_en": "The targeted vessels",
+   "terms": [
+    {
+     "term": "ناقلتي نفط",
+     "term_en": "two oil tankers",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "السفن والبواخر العراقية",
+     "term_en": "Iraqi ships and vessels",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد (مهاجمون غير محددين)",
+   "villain_en": "none (unidentified attackers)",
+   "victim_ar": "ناقلات النفط",
+   "victim_en": "The oil tankers",
+   "hero_ar": "السلطات العراقية",
+   "hero_en": "Iraqi authorities"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "مهاجمون مجهولون، مع ترجيح دور إيراني",
+   "villain_en": "Unknown attackers, with a suspected Iranian role",
+   "victim_ar": "ناقلات النفط والملاحة قبالة العراق",
+   "victim_en": "Oil tankers and shipping off Iraq",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "السفن والبواخر العراقية",
+   "victim_en": "Iraqi ships and vessels",
+   "hero_ar": "اللجنة برئاسة هادي العامري",
+   "hero_en": "The committee headed by Hadi al-Amiri"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran is suspected in BBC coverage and is the destination of al-Amiri's visit to probe the attacks).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران مشتبه بها في تغطية بي بي سي ووجهة زيارة العامري لبحث أسباب الهجمات)."
+  }
+ ],
+ "quiz": {
+  "article_index": 2,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "العراق: المجلس شكل لجنة برئاسة هادي العامري لمتابعة الأحداث الجارية وما تتعرض له السفن والبواخر العراقية من استهدافات",
+  "headline_en": "Iraq: The council formed a committee headed by Hadi al-Amiri to follow current events and the targeting of Iraqi ships and vessels",
+  "why_en": "The headline foregrounds the committee led by Hadi al-Amiri and frames Iraqi ships as targets of attacks, without mentioning any suspected attacker.",
+  "why_ar": "يُبرز العنوان اللجنة التي يرأسها هادي العامري ويصوّر السفن العراقية بوصفها هدفاً للاستهدافات، من دون ذكر أي جهة يُشتبه بوقوفها وراء الهجمات."
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat shows a close, hazy view of a tanker trailing heavy black smoke, putting the attack itself at the centre. BBC News Arabic shows a wide sunset seascape with distant ships, one smoking, and seagulls on the shore, placing the incident within a broader Gulf shipping scene.",
+  "summary_ar": "تعرض الشرق الأوسط ناقلة يتصاعد منها دخان أسود كثيف في مشهد ضبابي، فتضع الهجوم نفسه في الواجهة. أما بي بي سي عربي فتعرض مشهدا بحريا واسعا عند الغروب لسفن بعيدة يتصاعد الدخان من إحداها مع نوارس على الشاطئ، فتضع الحادثة في سياق أوسع للملاحة في الخليج.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat chose a direct image of a tanker emitting black smoke at sea, focusing on the damage from the strike.",
+    "line_ar": "اختارت الشرق الأوسط صورة مباشرة لناقلة يتصاعد منها دخان أسود في البحر، مركزة على أضرار الاستهداف."
+   },
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic chose a wide, calm-toned seascape of distant ships with smoke, with seagulls in the foreground, framing the story as part of wider maritime tension.",
+    "line_ar": "اختارت بي بي سي عربي مشهدا بحريا واسعا هادئ الألوان لسفن بعيدة ودخان مع نوارس في المقدمة، مؤطرة القصة ضمن توتر بحري أوسع."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922472.jpeg.webp?VersionId=_utnQPPeQATzNZ0JfLYCBeOZalyffepZ",
+    "article_url": "https://aawsat.com/node/5356029",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "A large tanker on hazy water with thick black smoke rising from its stern.",
+    "description_ar": "ناقلة كبيرة في مياه ضبابية يتصاعد دخان أسود كثيف من مؤخرتها.",
+    "emphasis_en": "Puts the attacked tanker and the visible damage directly in front of the reader.",
+    "emphasis_ar": "تضع الناقلة المستهدفة والأضرار الظاهرة مباشرة أمام القارئ.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/430c/live/25518270-fe9f-11f1-a986-a1980be45793.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c84gg90910lqo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "destruction",
+     "other"
+    ],
+    "description_en": "A sunset view from a beach with seagulls, and several ships on the horizon, smoke drifting near one of them.",
+    "description_ar": "مشهد غروب من شاطئ عليه نوارس، وعدة سفن في الأفق ودخان يتصاعد قرب إحداها.",
+    "emphasis_en": "Places the incident in a wide, atmospheric picture of Gulf shipping rather than a close view of the attack; it is unclear if it shows the Basra tankers.",
+    "emphasis_ar": "تضع الحادثة في صورة واسعة للملاحة في الخليج بدل لقطة قريبة للهجوم، وليس واضحا إن كانت تظهر ناقلتي البصرة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}

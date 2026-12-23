@@ -1,31 +1,38 @@
 {
  "id": "70b2ece52b89",
- "headline_ar": "آيزنكوت يهدي ترامب منحوتة من حجر جباليا في أول لقاء بينهما",
- "headline_en": "Eisenkot gives Trump a sculpture made from a Jabalia stone at their first meeting",
- "summary_ar": "قدّم رئيس الوزراء الإسرائيلي غادي آيزنكوت للرئيس الأمريكي دونالد ترامب، في أول لقاء بينهما، منحوتة قاعدتها حجر من جباليا في غزة حيث قُتل نجله غال عام 2023، وتعلوها شجرة زيتون من بقايا صواريخ حماس وفق مكتبه. وتناولت التغطية أيضاً أجندة اللقاء حول إيران وغزة، وانتقادات نتنياهو.",
- "summary_en": "Israeli PM Gadi Eisenkot gave US President Donald Trump, at their first meeting, a sculpture whose base is a stone from Jabalia in Gaza, where his son Gal was killed in 2023, topped by an olive tree made from Hamas rocket remnants, according to his office. Coverage also touched on the Iran-and-Gaza agenda and Netanyahu's criticism.",
+ "headline_ar": "آيزنكوت يهدي ترامب منحوتة من حجر من جباليا في أول لقاء بينهما",
+ "headline_en": "Eisenkot gives Trump a sculpture built on a stone from Jabalia at their first meeting",
+ "summary_ar": "قدّم رئيس الوزراء الإسرائيلي غادي آيزنكوت للرئيس الأميركي دونالد ترامب هدية منحوتة قاعدتها حجر من جباليا في غزة، حيث قُتل نجله غال عام 2023. وتصف التغطية الإماراتية المنحوتة بأنها شجرة زيتون من بقايا صواريخ حماس، وتضع اللقاء في سياق مباحثات حول إيران وغزة.",
+ "summary_en": "Israeli Prime Minister Gadi Eisenkot gave US President Donald Trump a sculpture whose base is a stone from Jabalia in Gaza, where his son Gal was killed in 2023. Emirati coverage describes it as an olive tree made from Hamas rocket remnants and places the meeting in talks on Iran and Gaza.",
  "first_seen": "2026-12-22T18:43:53Z",
  "last_updated": "2026-12-22T22:51:55Z",
- "article_count": 5,
- "outlet_count": 5,
+ "article_count": 4,
+ "outlet_count": 4,
  "coverage": {
   "uae": 3,
-  "israel": 1,
-  "qatar": 1
+  "israel": 1
  },
  "missing_camps": [
   "saudi-arabia",
+  "qatar",
   "iran-allies",
   "european",
   "united-states",
   "independent"
  ],
- "blindspot": null,
- "emotion_avg": 24,
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "uae",
+   "israel"
+  ],
+  "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 22,
  "emotion_by_camp": {
   "uae": 25,
-  "israel": 15,
-  "qatar": 30
+  "israel": 15
  },
  "tags": [
   "Israel",
@@ -49,7 +56,7 @@
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1913010-%D9%82%D8%B7%D8%B9%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%B3%D8%B1-%D9%87%D8%AF%D9%8A%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
    "title": "\"قطعة من غزة\".. ما سر هدية آيزنكوت لترامب؟",
-   "title_en": "\"A piece of Gaza\".. What is the secret of Eisenkot's gift to Trump?",
+   "title_en": "\"A piece of Gaza\"... What is the secret of Eisenkot's gift to Trump?",
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913009/1200/630/1-1913009.jpg",
    "published_at": "2026-12-22T22:51:55Z",
    "via": "rss",
@@ -59,145 +66,123 @@
     {
      "text": "قطعة من غزة",
      "text_en": "A piece of Gaza",
-     "why_ar": "عنوان مشوّق يركّز على رمزية غزة",
-     "why_en": "Teaser headline stressing Gaza symbolism"
+     "why_ar": "عنوان تشويقي يبرز رمزية غزة",
+     "why_en": "Teaser headline playing on Gaza's symbolism"
     }
    ],
-   "framing_ar": "يقدّم الهدية كقصة شخصية عن مقتل النجل ضمن سياق لقاء دبلوماسي جديد.",
-   "framing_en": "Frames the gift as a personal story of the son's death within a new diplomatic meeting."
+   "framing_ar": "يقدّم الهدية كقصة شخصية مرتبطة بمقتل النجل، وكمسعى آيزنكوت لتقديم نفسه حليفاً موثوقاً بعد نتنياهو.",
+   "framing_en": "Frames the gift as a personal story of the son's death and Eisenkot's bid to present himself as a reliable ally after Netanyahu."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWHpZUkVBSHVnZjNxX0NtbE1wY3lpa2RFT1pzNjVBcG5NTERzbVBtRy1VSlJvcVRoZThaX0o0UHllNHh1RVVmeEF5SnVsOEViNVROWmZDdzlHZnA3bGVzQXZfUkUzN1RoeUx6dWhFS3hVSHJ1dC04cDRMQnlfNjk0Z25zTmREeTgyT2c?oc=5",
    "title": "آيزنكوت يهدي ترامب منحوتة تكريماً لذكرى نجله الذي قُتل في غزة",
-   "title_en": "Eisenkot gives Trump a sculpture honouring the memory of his son who was killed in Gaza",
+   "title_en": "Eisenkot gives Trump a sculpture honouring the memory of his son killed in Gaza",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-8ebf5b1a",
    "published_at": "2026-12-22T20:39:27Z",
    "via": "google_news",
    "emotion": 15,
    "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "تكريماً لذكرى نجله",
-     "text_en": "honouring the memory of his son",
-     "why_ar": "يبرز البعد العاطفي التذكاري",
-     "why_en": "Foregrounds the commemorative, emotional angle"
-    }
-   ],
-   "framing_ar": "يقدّم الهدية كتكريم شخصي لذكرى الابن.",
-   "framing_en": "Frames the gift as a personal tribute to the son's memory.",
+   "loaded_phrases": [],
+   "framing_ar": "يركّز على البعد التذكاري والشخصي للهدية.",
+   "framing_en": "Focuses on the commemorative, personal side of the gift.",
    "photo": "",
    "photo_tries": 1
-  },
-  {
-   "outlet_id": "al-jazeera-arabic",
-   "url": "https://www.aljazeera.net/news/2026/12/23/%d8%ad%d8%ac%d8%b1-%d9%85%d9%86-%d8%ac%d8%a8%d8%a7%d9%84%d9%8a%d8%a7-%d9%88%d8%b4%d8%ac%d8%b1%d8%a9-%d8%b2%d9%8a%d8%aa%d9%88%d9%86-%d9%87%d8%af%d9%8a%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa?traffic_source=rss",
-   "title": "حجر من جباليا.. هدية آيزنكوت لترمب في أول لقاء بينهما",
-   "title_en": "A stone from Jabalia.. Eisenkot's gift to Trump at their first meeting",
-   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/989-1797976431.jpg?resize=1920%2C1280&quality=80",
-   "published_at": "2026-12-22T19:20:44Z",
-   "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "ما سماه \"أرض إسرائيل\"",
-     "text_en": "what it called the \"Land of Israel\"",
-     "why_ar": "صياغة تنأى بالمنفذ عن المصطلح الإسرائيلي",
-     "why_en": "Wording distances the outlet from the Israeli term"
-    },
-    {
-     "text": "ما وُصفت بأنها \"عملية لإنقاذ أسرى\"",
-     "text_en": "what was described as an \"operation to rescue captives\"",
-     "why_ar": "ينسب الرواية للجانب الإسرائيلي دون تبنيها",
-     "why_en": "Attributes the account without endorsing it"
-    },
-    {
-     "text": "أمر فظيع ومروع",
-     "text_en": "terrible and appalling",
-     "why_ar": "اقتباس حاد من مقربي آيزنكوت ضد نتنياهو",
-     "why_en": "Sharp quote from Eisenkot's aides against Netanyahu"
-    }
-   ],
-   "framing_ar": "يضع الهدية ضمن اختبار دبلوماسي أول لآيزنكوت وصراعه الداخلي مع نتنياهو، مع تحفظ لغوي على الرواية الإسرائيلية.",
-   "framing_en": "Places the gift within Eisenkot's first diplomatic test and his feud with Netanyahu, with linguistic distance from Israeli narratives."
   },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10ZFpBUXdLLUdEaGk3dVgzTjEtaTluNWx4VjA5ZWJzZjlTNXB1V1lxcDl3TWRQc1NJQjY1VmYyeTR4NVpiaFRva1FZMWYxUjkyU20yYVkzTmRWWGlPdzJkZw?oc=5",
    "title": "هدية من قلب غزة.. ماذا اختار آيزنكوت لترامب؟ (صور)",
-   "title_en": "A gift from the heart of Gaza.. What did Eisenkot choose for Trump? (Photos)",
+   "title_en": "A gift from the heart of Gaza... What did Eisenkot choose for Trump? (Photos)",
    "image": "",
    "publisher_url": "https://al-ain.com/article/gift-eizenkot-gave-trump",
    "photo": "https://cdn.al-ain.com/images/2026/12/22/155-230422-gift-eizenkot-gave-trump_700x400.jpg",
    "published_at": "2026-12-22T19:04:24Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "هدية من قلب غزة",
      "text_en": "A gift from the heart of Gaza",
-     "why_ar": "عنوان جذاب يبرز رمزية غزة",
-     "why_en": "Catchy headline stressing Gaza symbolism"
+     "why_ar": "صياغة تشويقية عاطفية",
+     "why_en": "Emotive teaser wording"
+    },
+    {
+     "text": "صمود المواطنين الإسرائيليين",
+     "text_en": "the steadfastness of Israeli citizens",
+     "why_ar": "منقول من بيان رسمي دون تعليق",
+     "why_en": "Official statement language relayed without comment"
     },
     {
      "text": "أعظم صديق لدولة إسرائيل",
      "text_en": "the greatest friend of the State of Israel",
-     "why_ar": "اقتباس مديحي لترامب دون تعليق",
-     "why_en": "Laudatory quote about Trump carried uncommented"
+     "why_ar": "وصف تمجيدي لترامب منقول عن آيزنكوت",
+     "why_en": "Laudatory description of Trump quoted from Eisenkot"
     }
    ],
-   "framing_ar": "ينقل بيان مكتب رئيس الوزراء الإسرائيلي بتفصيل، ويقارن آيزنكوت بنتنياهو الملاحق من المحكمة الجنائية.",
-   "framing_en": "Relays the Israeli PM's office statement in detail and contrasts Eisenkot with ICC-wanted Netanyahu."
+   "framing_ar": "ينقل بإسهاب رواية مكتب رئيس الوزراء الإسرائيلي ورمزية الهدية، ويشير إلى تباين مسار الرحلة عن نتنياهو بسبب مذكرة المحكمة الجنائية.",
+   "framing_en": "Relays the Israeli PM's office account and symbolism at length, noting the flight route contrast with Netanyahu over the ICC warrant."
   },
   {
    "outlet_id": "erem-news",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12NExnd0tCaFhvamN0QVo1R3pVaWFRa2FDa2c4bHF2bEZHT0hCbTY5dW1TNVlYV29mQ21EYjN0NnZPaUYydzlSc3J3eXhvVlNNRTV1LVR3?oc=5",
    "title": "حجر من جباليا وصواريخ حماس.. آيزنكوت يهدي ترامب تمثال \"مهمّة غزة\" (صورة)",
-   "title_en": "A stone from Jabalia and Hamas rockets.. Eisenkot gives Trump a \"Gaza mission\" statue (Photo)",
+   "title_en": "A stone from Jabalia and Hamas rockets... Eisenkot gives Trump a \"Gaza Mission\" statue (Photo)",
    "image": "",
    "publisher_url": "https://www.eremnews.com/news/world/o8j8y6g",
    "photo": "https://cdn.eremnews.com/media/5adc98a9-0eb3-44e8-b42f-d43341c03321_v3",
    "published_at": "2026-12-22T18:43:53Z",
    "via": "google_news",
-   "emotion": 30,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "تمثال \"مهمّة غزة\"",
-     "text_en": "\"Gaza mission\" statue",
-     "why_ar": "تسمية تختزل الهدية في رواية المهمة العسكرية",
-     "why_en": "Label casts the gift through the military-mission narrative"
+     "text": "مهمّة غزة",
+     "text_en": "Gaza Mission",
+     "why_ar": "تسمية تتبنى خطاب الرسالة المرفقة",
+     "why_en": "Label echoing the dedication's language"
     },
     {
      "text": "مختطفينا",
      "text_en": "our abductees",
      "why_ar": "مصطلح إسرائيلي منقول في الإهداء",
-     "why_en": "Israeli term carried in the dedication"
+     "why_en": "Israeli term carried in the quoted dedication"
     }
    ],
-   "framing_ar": "يربط الهدية بأجندة اللقاء حول إيران وغزة والتحديات الداخلية لحكومة آيزنكوت.",
-   "framing_en": "Links the gift to the Iran-Gaza agenda and domestic challenges facing Eisenkot's government."
+   "framing_ar": "يقدّم الهدية ضمن سياق سياسي يشمل خطة وقف إطلاق النار المتعثرة وتحديات حكومة آيزنكوت الداخلية.",
+   "framing_en": "Places the gift in political context: the stalled ceasefire plan and Eisenkot's domestic coalition challenges."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "قدّم غادي آيزنكوت لترامب منحوتة تكريماً لنجله الذي قُتل في غزة.",
-   "text_en": "Gadi Eisenkot gave Trump a sculpture honouring his son killed in Gaza.",
+   "text_ar": "قدّم غادي آيزنكوت للرئيس ترامب هدية مرتبطة بغزة.",
+   "text_en": "Gadi Eisenkot gave President Trump a gift tied to Gaza.",
    "highlights_ar": [
     "غادي آيزنكوت",
-    "منحوتة"
+    "ترامب"
    ],
    "highlights_en": [
     "Gadi Eisenkot",
-    "sculpture"
+    "Trump"
    ]
   },
   {
-   "text_ar": "قُتل نجله غال مئير آيزنكوت في جباليا في ديسمبر 2023.",
-   "text_en": "His son Gal Meir Eisenkot was killed in Jabalia in December 2023.",
+   "text_ar": "الهدية منحوتة تكريماً لذكرى نجله الذي قُتل في غزة.",
+   "text_en": "The gift is a sculpture honouring his son, who was killed in Gaza.",
+   "highlights_ar": [
+    "منحوتة",
+    "نجله"
+   ],
+   "highlights_en": [
+    "sculpture",
+    "son"
+   ]
+  },
+  {
+   "text_ar": "قُتل غال مئير آيزنكوت في جباليا في ديسمبر 2023.",
+   "text_en": "Gal Meir Eisenkot was killed in Jabalia in December 2023.",
    "highlights_ar": [
     "غال مئير آيزنكوت",
     "جباليا",
@@ -210,46 +195,29 @@
    ]
   },
   {
-   "text_ar": "الهدية جاءت في أول لقاء بين آيزنكوت وترامب.",
-   "text_en": "The gift came at the first meeting between Eisenkot and Trump.",
+   "text_ar": "هذا اللقاء الأول بين آيزنكوت وترامب، ويتناول إيران وغزة.",
+   "text_en": "It was the first meeting between Eisenkot and Trump, focused on Iran and Gaza.",
    "highlights_ar": [
-    "أول لقاء",
-    "ترامب"
+    "اللقاء الأول",
+    "إيران وغزة"
    ],
    "highlights_en": [
     "first meeting",
-    "Trump"
-   ]
-  },
-  {
-   "text_ar": "قاعدة الهدية حجر من جباليا وتعلوها شجرة زيتون من بقايا صواريخ حماس بحسب التقارير المفصلة.",
-   "text_en": "The gift's base is a stone from Jabalia topped by an olive tree made from Hamas rocket remnants, per detailed reports.",
-   "highlights_ar": [
-    "حجر من جباليا",
-    "شجرة زيتون",
-    "صواريخ حماس"
-   ],
-   "highlights_en": [
-    "stone from Jabalia",
-    "olive tree",
-    "Hamas rocket"
+    "Iran and Gaza"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "قُتل غال خلال عملية لاستعادة رهائن أو إنقاذ أسرى من قبضة حماس.",
-   "claim_en": "Gal was killed in an operation to recover or rescue hostages held by Hamas.",
+   "claim_ar": "قُتل غال خلال هجوم يهدف إلى استعادة رهائن أحياء.",
+   "claim_en": "Gal was killed in an assault aimed at recovering hostages.",
    "asserted_by": [
-    "qatar",
     "uae"
    ],
    "disputed_by": [
     "uae"
    ],
    "asserted_by_outlets": [
-    "al-jazeera-arabic",
-    "erem-news",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": [
@@ -257,32 +225,30 @@
    ]
   },
   {
-   "claim_ar": "كانت العملية لاستعادة جثامين رهائن، لا رهائن أحياء.",
-   "claim_en": "The operation was to recover hostages' bodies, not living hostages.",
+   "claim_ar": "قُتل غال خلال عملية لاستعادة جثامين رهائن.",
+   "claim_en": "Gal was killed during an operation to recover hostages' bodies.",
    "asserted_by": [
     "uae"
    ],
    "disputed_by": [
-    "qatar",
     "uae"
    ],
    "asserted_by_outlets": [
     "al-ain-news"
    ],
    "disputed_by_outlets": [
-    "al-jazeera-arabic",
     "sky-news-arabia"
    ]
   },
   {
-   "claim_ar": "قُتل غال بانفجار عبوة ناسفة داخل فتحة نفق.",
-   "claim_en": "Gal was killed by an explosive device in a tunnel shaft.",
+   "claim_ar": "جلب الجيش الإسرائيلي الحجر من مخيم جباليا.",
+   "claim_en": "The Israeli army brought the stone from Jabalia camp.",
    "asserted_by": [
     "uae"
    ],
    "disputed_by": [],
    "asserted_by_outlets": [
-    "sky-news-arabia"
+    "erem-news"
    ],
    "disputed_by_outlets": []
   }
@@ -296,23 +262,11 @@
      "term": "رهائن",
      "term_en": "hostages",
      "camps": [
-      "qatar",
       "uae"
      ],
      "outlets": [
       "al-ain-news",
-      "al-jazeera-arabic",
       "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "أسرى",
-     "term_en": "captives",
-     "camps": [
-      "qatar"
-     ],
-     "outlets": [
-      "al-jazeera-arabic"
      ]
     },
     {
@@ -328,7 +282,7 @@
    ]
   },
   {
-   "concept_ar": "موت نجل آيزنكوت",
+   "concept_ar": "وفاة نجل آيزنكوت",
    "concept_en": "Death of Eisenkot's son",
    "terms": [
     {
@@ -336,11 +290,9 @@
      "term_en": "was killed",
      "camps": [
       "israel",
-      "qatar",
       "uae"
      ],
      "outlets": [
-      "al-jazeera-arabic",
       "erem-news",
       "i24news-arabic",
       "sky-news-arabia"
@@ -360,38 +312,10 @@
      "term": "ضحى بحياته",
      "term_en": "sacrificed his life",
      "camps": [
-      "qatar",
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "al-jazeera-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "الأرض",
-   "concept_en": "The land",
-   "terms": [
-    {
-     "term": "أرض إسرائيل",
-     "term_en": "Land of Israel",
-     "camps": [
       "uae"
      ],
      "outlets": [
       "al-ain-news"
-     ]
-    },
-    {
-     "term": "ما سماه أرض إسرائيل",
-     "term_en": "what it called the Land of Israel",
-     "camps": [
-      "qatar"
-     ],
-     "outlets": [
-      "al-jazeera-arabic"
      ]
     }
    ]
@@ -400,10 +324,10 @@
  "blame_map": [
   {
    "camp": "uae",
-   "villain_ar": "حماس (هجوم 7 أكتوبر والصواريخ)",
-   "villain_en": "Hamas (Oct 7 attack and rockets)",
-   "victim_ar": "نجل آيزنكوت والرهائن",
-   "victim_en": "Eisenkot's son and the hostages",
+   "villain_ar": "حماس (عبر هجوم 7 أكتوبر والصواريخ)",
+   "villain_en": "Hamas (via the 7 October attack and rockets)",
+   "victim_ar": "غال آيزنكوت وعائلته",
+   "victim_en": "Gal Eisenkot and his family",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -415,22 +339,13 @@
    "victim_en": "Eisenkot's son",
    "hero_ar": "لا أحد",
    "hero_en": "none"
-  },
-  {
-   "camp": "qatar",
-   "villain_ar": "نتنياهو (وفق مقربين من آيزنكوت)",
-   "villain_en": "Netanyahu (per Eisenkot's aides)",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel's prime minister is the gift-giver and a party to the meeting).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (رئيس الوزراء الإسرائيلي هو مقدّم الهدية وطرف اللقاء)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's prime minister gave the gift and is a party to the meeting).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (رئيس الوزراء الإسرائيلي هو مقدّم الهدية وطرف في اللقاء)."
   }
  ],
  "quiz": {
@@ -438,23 +353,18 @@
   "outlet_id": "i24news-arabic",
   "camp": "israel",
   "headline": "آيزنكوت يهدي ترامب منحوتة تكريماً لذكرى نجله الذي قُتل في غزة",
-  "headline_en": "Eisenkot gives Trump a sculpture honouring the memory of his son who was killed in Gaza",
-  "why_en": "The headline frames the gift as a tribute to the memory of Eisenkot's son killed in Gaza, centering the Israeli leader's personal loss rather than the stone's origin.",
-  "why_ar": "يقدّم العنوان الهدية على أنها تكريم لذكرى نجل آيزنكوت الذي قُتل في غزة، فيركّز على الخسارة الشخصية للزعيم الإسرائيلي بدلاً من مصدر الحجر."
+  "headline_en": "Eisenkot gives Trump a sculpture honouring the memory of his son killed in Gaza",
+  "why_en": "The headline centers the gift as a tribute to the memory of Eisenkot's son killed in Gaza, framing the story around personal Israeli loss and commemoration.",
+  "why_ar": "يركّز العنوان على أن الهدية تكريم لذكرى نجل آيزنكوت الذي قُتل في غزة، فيؤطّر الخبر حول الفقد الشخصي الإسرائيلي وإحياء الذكرى."
  },
  "visuals": {
-  "summary_en": "Al Jazeera showed the gift itself, the olive-tree sculpture on a stone base with Eisenkot's dedication letters, while the UAE outlets focused on the people: a Trump–Eisenkot greeting, Eisenkot alone at a party podium, and an illustrated pairing of the two leaders.",
-  "summary_ar": "عرضت الجزيرة الهدية نفسها، أي منحوتة شجرة الزيتون على قاعدة حجرية مع رسائل إهداء آيزنكوت، بينما ركزت المنافذ الإماراتية على الأشخاص: مصافحة ترامب وآيزنكوت، وآيزنكوت وحده أمام منصة حزبية، ورسم توضيحي يجمع الزعيمين.",
+  "summary_en": "All three UAE-camp photos centre on the two leaders rather than on Gaza or the gift itself: Sky News Arabia shows a warm handshake moment, Al-Ain shows Eisenkot alone at a podium, and Erem News uses a painted-style composite of both men before their national flags.",
+  "summary_ar": "تركز صور المعسكر الإماراتي الثلاث على الزعيمين لا على غزة أو الهدية نفسها: سكاي نيوز عربية تعرض لحظة ترحيب ودية، والعين تعرض آيزنكوت وحده أمام منصة، وإرم نيوز تستخدم صورة مركبة بأسلوب رسم للرجلين أمام علمي بلديهما.",
   "by_camp": [
    {
     "camp": "uae",
-    "line_en": "UAE outlets showed the leaders rather than the gift: a warm Trump–Eisenkot greeting (Sky News Arabia), an older file photo of Eisenkot at a party event (Al-Ain), and a painted-style composite of the two before their flags (Erem News).",
-    "line_ar": "عرضت المنافذ الإماراتية الزعيمين بدل الهدية: لقاء ودي بين ترامب وآيزنكوت (سكاي نيوز عربية)، وصورة أرشيفية لآيزنكوت في فعالية حزبية (العين)، ورسماً مركباً للاثنين أمام علمي بلديهما (إرم نيوز)."
-   },
-   {
-    "camp": "qatar",
-    "line_en": "Al Jazeera showed the gift itself: the olive-tree sculpture on its stone base, with the dedication cards and a bottle of olive oil.",
-    "line_ar": "عرضت الجزيرة الهدية نفسها: منحوتة شجرة الزيتون على قاعدتها الحجرية مع بطاقات الإهداء وعبوة زيت زيتون."
+    "line_en": "UAE outlets showed the leaders themselves (a friendly greeting, a solo podium shot, a flag-backed composite), with no image of Gaza, Jabalia or the sculpture.",
+    "line_ar": "عرضت المنافذ الإماراتية الزعيمين أنفسهما (ترحيب ودي، لقطة منفردة أمام منصة، صورة مركبة بخلفية الأعلام)، دون أي صورة لغزة أو جباليا أو المنحوتة."
    }
   ],
   "images": [
@@ -467,10 +377,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Trump places a hand on Eisenkot's shoulder as they greet each other indoors.",
-    "description_ar": "ترامب يضع يده على كتف آيزنكوت أثناء تبادلهما التحية في مكان مغلق.",
-    "emphasis_en": "Puts the personal warmth of the meeting between the two leaders at the centre.",
-    "emphasis_ar": "يبرز الطابع الودي للقاء بين الزعيمين.",
+    "description_en": "Trump greets Eisenkot with a hand on his shoulder at a doorway.",
+    "description_ar": "ترامب يستقبل آيزنكوت واضعاً يده على كتفه عند مدخل.",
+    "emphasis_en": "Puts the warmth of the personal meeting between the two leaders in front of the reader.",
+    "emphasis_ar": "تضع ودّية اللقاء الشخصي بين الزعيمين أمام القارئ.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -479,25 +389,6 @@
    },
    {
     "article_index": 2,
-    "outlet_id": "al-jazeera-arabic",
-    "camp": "qatar",
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/989-1797976431.jpg?resize=1920%2C1280&quality=80",
-    "article_url": "https://www.aljazeera.net/news/2026/12/23/%d8%ad%d8%ac%d8%b1-%d9%85%d9%86-%d8%ac%d8%a8%d8%a7%d9%84%d9%8a%d8%a7-%d9%88%d8%b4%d8%ac%d8%b1%d8%a9-%d8%b2%d9%8a%d8%aa%d9%88%d9%86-%d9%87%d8%af%d9%8a%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa?traffic_source=rss",
-    "depicts": [
-     "other"
-    ],
-    "description_en": "A metal olive-tree sculpture on a stone base, shown with dedication cards signed by Eisenkot and a bottle of olive oil.",
-    "description_ar": "منحوتة معدنية لشجرة زيتون على قاعدة حجرية، مع بطاقات إهداء موقعة من آيزنكوت وعبوة زيت زيتون.",
-    "emphasis_en": "Puts the gift and its written message, including the reference to his son's death in Gaza, in front of the reader.",
-    "emphasis_ar": "يضع الهدية ورسالتها المكتوبة، بما فيها الإشارة إلى مقتل ابنه في غزة، أمام القارئ.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 3,
     "outlet_id": "al-ain-news",
     "camp": "uae",
     "url": "https://cdn.al-ain.com/images/2026/12/22/155-230422-gift-eizenkot-gave-trump_700x400.jpg",
@@ -505,10 +396,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Eisenkot holds papers at a podium in front of his party's banner and an Israeli flag, with a cameraman nearby.",
-    "description_ar": "آيزنكوت يحمل أوراقاً أمام منصة وخلفه لافتة حزبه وعلم إسرائيل، وبجانبه مصور.",
-    "emphasis_en": "Shows Eisenkot as a politician at an earlier party event; it does not show the gift or the meeting.",
-    "emphasis_ar": "يظهر آيزنكوت سياسياً في فعالية حزبية سابقة، ولا يظهر الهدية أو اللقاء.",
+    "description_en": "Eisenkot stands at a podium holding papers, beside an Israeli flag and party-branded backdrop, with a cameraman nearby.",
+    "description_ar": "آيزنكوت يقف أمام منصة حاملاً أوراقاً بجانب علم إسرائيل وخلفية حزبية، وبقربه مصور.",
+    "emphasis_en": "Focuses on Eisenkot as a political figure; appears to be a file photo from a press event rather than the Trump meeting.",
+    "emphasis_ar": "تركز على آيزنكوت كشخصية سياسية، وتبدو صورة أرشيفية من مؤتمر صحفي لا من لقاء ترامب.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -516,18 +407,19 @@
     "matches_story": "unclear"
    },
    {
-    "article_index": 4,
+    "article_index": 3,
     "outlet_id": "erem-news",
     "camp": "uae",
     "url": "https://cdn.eremnews.com/media/5adc98a9-0eb3-44e8-b42f-d43341c03321_v3",
     "article_url": "https://www.eremnews.com/news/world/o8j8y6g",
     "depicts": [
-     "officials"
+     "officials",
+     "map_graphic"
     ],
-    "description_en": "A painted-style composite of Trump and Eisenkot side by side in front of the US and Israeli flags.",
-    "description_ar": "رسم مركب بأسلوب لوحة لترامب وآيزنكوت جنباً إلى جنب أمام العلمين الأمريكي والإسرائيلي.",
-    "emphasis_en": "Frames the story as a pairing of the two leaders and their national alliance.",
-    "emphasis_ar": "يقدم القصة على أنها لقاء بين زعيمين وتحالف بين بلديهما.",
+    "description_en": "A painted-style composite of Trump and Eisenkot side by side before US and Israeli flags.",
+    "description_ar": "صورة مركبة بأسلوب رسم لترامب وآيزنكوت جنباً إلى جنب أمام علمي أمريكا وإسرائيل.",
+    "emphasis_en": "Frames the story as a pairing of the two states and their leaders.",
+    "emphasis_ar": "تؤطر القصة كاقتران بين الدولتين وزعيميهما.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

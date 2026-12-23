@@ -1,81 +1,124 @@
 {
  "id": "ed7a7fdf2341",
- "headline_ar": "ضربة مسيّرة في ذي قار تقتل إيرانيين وعراقياً وتثير ردود فعل",
- "headline_en": "Drone strike in Dhi Qar kills Iranians and an Iraqi, prompting reactions",
- "summary_ar": "استهدفت طائرة مسيّرة مركبة على الطريق بين بغداد والبصرة في محافظة ذي قار، ما أدى إلى مقتل إيرانيين وعراقي. وأبلغ رئيس الوزراء العراقي علي الزيدي القائم بالأعمال الأميركي أن حكومته لن تسمح بانتهاك السيادة، وأمر بالتحقيق. واتهمت طهران واشنطن وتوعدت بالرد، فيما نقلت وسائل إعلام عن مسؤولين أميركيين أن الجيش الأميركي نفذ الضربة.",
- "summary_en": "A drone struck a vehicle on the Baghdad–Basra road in Dhi Qar province, killing Iranians and an Iraqi. Iraqi PM Ali al-Zaidi told the US chargé d'affaires his government would not allow violations of sovereignty and ordered an investigation. Tehran blamed Washington and vowed retaliation, while media cited US officials saying the US military carried out the strike.",
+ "headline_ar": "ضربة في ذي قار تقتل إيرانيين وقيادياً في كتائب حزب الله وطهران تتوعد واشنطن",
+ "headline_en": "Strike in Iraq's Dhi Qar kills Iranians and a Kataib Hezbollah commander; Iran vows response",
+ "summary_ar": "استهدفت ضربة سيارة في محافظة ذي قار جنوب العراق، ما أدى إلى مقتل إيرانيين وقيادي في كتائب حزب الله. وتوعد الحرس الثوري الإيراني الولايات المتحدة برد حاسم، وطالب الحكومة العراقية بملاحقة المنفذين، فيما بحث رئيس الوزراء العراقي الهجوم مع القائم بأعمال السفير الأمريكي.",
+ "summary_en": "A strike hit a car in Dhi Qar province in southern Iraq, killing Iranians and a Kataib Hezbollah commander. Iran's Revolutionary Guard vowed a decisive response against the US and urged Baghdad to prosecute those responsible, while Iraq's prime minister discussed the attack with the US chargé d'affaires.",
  "first_seen": "2026-12-21T18:10:55Z",
- "last_updated": "2026-12-23T04:22:40Z",
- "article_count": 14,
- "outlet_count": 9,
+ "last_updated": "2026-12-23T13:39:15Z",
+ "article_count": 11,
+ "outlet_count": 8,
  "coverage": {
+  "european": 1,
+  "saudi-arabia": 1,
+  "qatar": 1,
   "iran-allies": 6,
-  "saudi-arabia": 2,
-  "european": 3,
-  "united-states": 2,
-  "uae": 1
+  "united-states": 2
  },
  "missing_camps": [
-  "qatar",
+  "uae",
   "israel",
   "independent"
  ],
  "blindspot": {
   "kind": "ignored",
   "camps": [
-   "qatar",
+   "uae",
    "israel"
   ],
-  "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+  "note_en": "Widely covered, but not by Emirati-backed outlets and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
  },
- "emotion_avg": 37,
+ "emotion_avg": 39,
  "emotion_by_camp": {
-  "iran-allies": 61,
-  "saudi-arabia": 28,
-  "european": 17,
-  "united-states": 12,
-  "uae": 20
+  "european": 20,
+  "saudi-arabia": 10,
+  "qatar": 50,
+  "iran-allies": 54,
+  "united-states": 10
  },
  "tags": [
   "Iraq",
   "Iran",
   "United States",
-  "Drone strike"
+  "Kataib Hezbollah"
  ],
  "tags_ar": [
   "العراق",
   "إيران",
   "الولايات المتحدة",
-  "ضربة مسيّرة"
+  "كتائب حزب الله"
  ],
  "image": {
-  "url": "https://s.france24.com/media/display/c1bef4c8-fdee-11f1-8a4e-c96e65c7c051/w:1024/p:16x9/capture-2b6b1cb9.jpg",
+  "url": "https://s.france24.com/media/display/e916c426-fecd-11f1-afcf-93f4f5b28d02/w:1024/p:16x9/AR-20261223-131713-131849-CS.jpg",
   "outlet_id": "france-24-arabic",
-  "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261222-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D9%82%D8%AA%D9%84-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%81%D9%8A-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A8%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B0%D9%8A-%D9%82%D8%A7%D8%B1-%D9%88%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D9%81%D8%AA%D8%AD-%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7"
+  "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D9%85%D9%82%D8%AA%D9%84-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A8%D9%80-%D8%B1%D8%AF-%D8%AD%D8%A7%D8%B3%D9%85"
  },
  "articles": [
   {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxOTFZ6czJ4b0VVMFhtVk4wTWNZVU8yRnFXQU9vMjV6eE5PSFM1Sk5NNmxTS2ZQdldEQTdjNnpMTmhiTHB1UDZkLXhiSklmWmdCNmEyNlI3OVJLeDlQdTlKSjdZSGZieGVFRk0yWmJyaGVGWW9hVGRiTlVHRWxYQVNlMkxMXzVHbWhPd1BCWUdSN0FwT18tZFl1Q194Tm45cTI4M2ljRXJVNWw3d05WLUppNXVxaTFFbTAwdUVTUUdycXEyV0hDU1JrYXZyeFJLWmpSbXVuSm9rOFRHb2QtMGFUa1lORUVoWXQ3ajJ0RHVnckhxRVdfMUxTR0F2MlJSbkJjaDRtZ2MxSW9ibzBLTTFucVJ1dUh5R2tfUm41NC13dlJPUWtOSFlvLWxaQS1iWnllSlF1UUJNWl9oVXJIYXZkYjJuOUM2dkxHcGdZaFFYTU54OE8teThWQWVtV0NvSVRIY25CYzM1Y2NZc0VsNTBPUW5CZTJKOXg3dDhnd0RmbFR3cHpSeDE5VEktZW95Tnoxc2pidXJoZ011N3F2Wmd2QTV0YVhLLVR5VDVFNTJ2b0ROMmk3Z0djeENOTzU1VTdnLTFOTElNdHV6TkZvT1kzU3JNYjd0Z3V0cC1nVmRNU2JsMEVzemtfZEhvYS1vUWcxNjNxV3ZXSjZiQ05kUUlua0IzVHBwYlZLZEZ4VnBDZXNMQThMNkFfUnlnOEQwd0IwU25PSXNtekdUeG5MZE11d1IzVUNhSnZNY0hj?oc=5",
-   "title": "اغتيال مستشارين إيرانيين في العراق.. هل تتّسع المواجهة الأمنية إلى لبنان؟",
-   "title_en": "Assassination of Iranian advisers in Iraq.. will the security confrontation expand to Lebanon?",
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D9%85%D9%82%D8%AA%D9%84-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A8%D9%80-%D8%B1%D8%AF-%D8%AD%D8%A7%D8%B3%D9%85",
+   "title": "مقتل ثلاثة إيرانيين في العراق: إيران تتوعد الولايات المتحدة بـ \"رد حاسم\"",
+   "title_en": "Three Iranians killed in Iraq: Iran threatens the US with a 'decisive response'",
+   "image": "https://s.france24.com/media/display/e916c426-fecd-11f1-afcf-93f4f5b28d02/w:1024/p:16x9/AR-20261223-131713-131849-CS.jpg",
+   "published_at": "2026-12-23T13:39:15Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقدم الحدث عبر بيان الحرس الثوري مع الإشارة إلى عدم تأكيد هوية القتلى.",
+   "framing_en": "Frames the event through the IRGC statement, noting the victims' affiliation is unconfirmed."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQb2ZJY2FqNGpMbmRJSW5FbmhMT2VYVm9PM1lIMVBHRXRuZ1VBNmpjUi02WVM1cVRNaDVkQmV1RUFqeXhERGVGQTNwekMwY0poZXJscGRxUjlrRnpNTnVxSUtrY21kbzVVT01hNmd1VllhdVRGOVczTkp5dC1ad29wT1FuWURXWDk5bkRvbTNoNVVMa1R6MXF3UENYWVZVdGd5NXNGTjRLNDlLT1Y1VHBTbEtCWHZhREhTY0xmeUJXNW1WSEtkWldqbmdaN1p1Wjh4aTVMWndQd3M4QXpZUUkxLXFmT2h2ODBSNXNTSFB6MmRDUmg1YmpXOTlGbzI4Q0duZXp5SUMydnJyeGdXTEgyeGYxTXdrdUFBUE1WZjM3ZVQyT3N3TFlwcnplQnF2dmRhdFJsZjJBbEhBZWRhd1hMZWFGOUJiQ2lTcm5jVlUtTFViZEdFbVpKTm0zNk1hQjBxcjJRd2FBSWVwQm5pNzFn0gH0AkFVX3lxTE9GSGV2MnRoQUZzNUx6NXlsSTNuX08xeUxtZ3VIU3BxczRVYTkyTVBhZkd0UV9fZmZNV2pDc0pCUmpYOGkxLW8xY1NZNU9qcF84ck5FZHM3VnRheWJNbmM4d0ZiaGZSM0syRWhpd0RoQkZ4VnEzSWVGLTNaYTVpaDhlUXhXRjM2TFhjS1ZiQk05SzVBX3d6QXNsU0FOZVBFWkh6aWlnUnUyM2lnTWFiTUFZNzZQb2M0WW53OVE0TDdkMzN0VktkbVZWU2V1Z1ZEaGduMk0yd2lOT0plazJfcjQ2U3BsRXVFejEzY2pjYkwxOEYyMjNsUmFERlFUUkJsbzREa0dvUHBsT3c3RlE1dDdPSXBGVDIxR3hnbWJPTmN3VHVuSjlCQVRld0o0TDhWSXBkb04xZlcwbmVMVU11Y2x5S1h3LVFMUktTRjNjY0J1UkQ2WXpNX1F0cmxJVy12cGpBWXZORXA4RXFrNHJfZENVbHVCWA?oc=5",
+   "title": "بعد ضربة ذي قار.. طهران تحث بغداد على التحرك",
+   "title_en": "After the Dhi Qar strike.. Tehran urges Baghdad to act",
    "image": "",
-   "publisher_url": "https://www.almayadeen.net/episodes-tv/2026/12/22/%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%87%D9%84-%D8%AA%D8%AA%D8%B3%D8%B9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D8%B5%D8%A9",
-   "published_at": "2026-12-23T04:22:40Z",
+   "publisher_url": "https://www.alarabiya.net/iran/2026/12/23/%D8%A8%D8%B9%D8%AF-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%B0%D9%8A-%D9%82%D8%A7%D8%B1-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%AD%D8%AB-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%83",
+   "published_at": "2026-12-23T05:59:00Z",
    "via": "google_news",
-   "emotion": 45,
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تركز على الضغط الإيراني على بغداد دون ذكر المنفذ.",
+   "framing_en": "Focuses on Iranian pressure on Baghdad without naming the perpetrator.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM2NaV21zR3o2RG5WUjVwN2VoZl9RY2ZiS1lHbkwtUjRFX2w4Zmo4dXRmVVNHRmgxUzNfYXNVVEJIZ1hTakdoc0VsX3NFdjZYMXZ0c0c5X2xGWExpRWtEdUt2Q2I5YW9hUWR0cjl0NDhmUVBPbEhtb2J2SGF3V2lxMWZ1d1pidWdOOEhEMkIzYUNXM3M?oc=5",
+   "title": "اغتيال البطحاء يُقحم العراق في الحرب األميركية على إيران",
+   "title_en": "Al-Bathaa assassination drags Iraq into the American war on Iran",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/sites/default/files/pdf-imports/23-12-2026/global-Fullpaper.pdf",
+   "published_at": "2026-12-23T01:00:18Z",
+   "via": "google_news",
+   "emotion": 50,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "اغتيال مستشارين إيرانيين",
-     "text_en": "assassination of Iranian advisers",
-     "why_ar": "يصف القتلى بالمستشارين ويصف الضربة بالاغتيال",
-     "why_en": "Labels the dead advisers and the strike an assassination"
+     "text": "اغتيال البطحاء",
+     "text_en": "Al-Bathaa assassination",
+     "why_ar": "وصف القتل بالاغتيال يوحي بعمل متعمد غير مشروع.",
+     "why_en": "Calling it assassination implies a deliberate illegitimate killing."
+    },
+    {
+     "text": "يُقحم العراق",
+     "text_en": "drags Iraq",
+     "why_ar": "يصور العراق طرفاً مجبراً على الحرب.",
+     "why_en": "Casts Iraq as forced into the conflict."
+    },
+    {
+     "text": "الحرب األميركية على إيران",
+     "text_en": "the American war on Iran",
+     "why_ar": "ينسب الحرب إلى واشنطن وحدها.",
+     "why_en": "Attributes the war solely to Washington."
     }
    ],
-   "framing_ar": "يقدم الضربة اغتيالاً ضمن مواجهة إقليمية قد تمتد إلى لبنان.",
-   "framing_en": "Frames the strike as an assassination within a regional confrontation that may spread to Lebanon.",
+   "framing_ar": "تصور الضربة كخطوة أمريكية تجر العراق إلى حرب إقليمية.",
+   "framing_en": "Frames the strike as a US move pulling Iraq into a regional war.",
    "photo": "",
    "photo_tries": 1
   },
@@ -83,107 +126,125 @@
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNUnpVUVROQjV5emswRG9PbUw1dGYzRXJEOFV3S2dXd2xwLWZTVTY0MEdvYzMtblhVU2hrWFdqc3dpSVd5UnlVOExsdmNBaVgxREc0UndvMzhVdnFEYy1yY3lldDBvM1pJUU1mSlRaUTBvWTRfTDhNUXRuZjB6QVViUmU4VE1SeUZfNnlBZlZMY0JDSnhoa2NPSXZVemFzM3JrNFJTT3A4Wnhhcm9hNUlfSWwwei1sbGc5OFpKdXpwVzJtRzRsb1VrX2tXd2E4d1RYWkNjclVPTXVabVZNZlc5N01aX3U5SkJKbG1QeVRiWlphMkg2ZGVaMW1yTUY1cFpsUXlhamlIREpqUHpSZXJaT0lHV0FBSjM2M1BpRGpQNlZrZllMb1lsa3VOdjFWSDk3S2I2U3pfN3p5Y2l0UlBaZ1Z1WlU1Z0prdkhQbHRkV2cwYzJfanZjaFhWcUY5dEpVWUlpbmVNX29aOHQ0YkJOakU2MlRrMnZhbUlPQmk4TEY2ZTB5VERpQ3JOTnpUNmRLeDBqS3NpOG1FR3VKRkZXcEVuTnV5THpfSW1kUzQtTTI1LWprMVhqWXRZSkRkdmo4aWQ0WElZNUh3bk9mYzFDOFJGM2thQlFyeXFxVTEwaWFTUkVFeEh0QmJIY0I0dy1objNYS0M1NA?oc=5",
    "title": "حرس الثورة: الولايات المتحدة ستتلقى رداً حازماً وقاسياً على اغتيال أربعة إيرانيين في العراق",
-   "title_en": "Revolutionary Guard: The United States will receive a firm and harsh response to the assassination of four Iranians in Iraq",
+   "title_en": "Revolutionary Guard: The US will receive a firm and harsh response to the assassination of four Iranians in Iraq",
    "image": "",
    "publisher_url": "https://www.almayadeen.net/news/politics/%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%B3%D8%AA%D8%AA%D9%84%D9%82%D9%89-%D8%B1%D8%AF%D8%A7-%D8%AD%D8%A7%D8%B2%D9%85%D8%A7-%D9%88%D9%82%D8%A7%D8%B3%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D8%BA%D8%AA%D9%8A",
    "published_at": "2026-12-22T22:33:05Z",
    "via": "google_news",
-   "emotion": 55,
+   "emotion": 50,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "رداً حازماً وقاسياً",
-     "text_en": "a firm and harsh response",
-     "why_ar": "يبرز تهديد الحرس الثوري بالانتقام",
-     "why_en": "Foregrounds the IRGC threat of revenge"
-    },
-    {
      "text": "اغتيال أربعة إيرانيين",
      "text_en": "assassination of four Iranians",
-     "why_ar": "يعد القتلى الأربعة إيرانيين خلافاً لروايات أخرى",
-     "why_en": "Counts all four dead as Iranian, unlike other accounts"
+     "why_ar": "يصف القتل بالاغتيال ويتبنى رواية الحرس.",
+     "why_en": "Labels the killing an assassination, adopting the IRGC account."
+    },
+    {
+     "text": "رداً حازماً وقاسياً",
+     "text_en": "a firm and harsh response",
+     "why_ar": "ينقل لغة التهديد في العنوان دون مسافة.",
+     "why_en": "Carries threat language into the headline without distance."
     }
    ],
-   "framing_ar": "يقدم الحدث من زاوية وعيد الحرس الثوري لواشنطن.",
-   "framing_en": "Frames the event through the IRGC's threat against Washington.",
+   "framing_ar": "تقدم الحدث من منظور تهديد الحرس الثوري للولايات المتحدة.",
+   "framing_en": "Frames the event through the IRGC's threat to the US.",
    "photo": "",
    "photo_tries": 1
   },
   {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5355854",
-   "title": "الزيدي: لن نسمح بانتهاك السيادة العراقية",
-   "title_en": "Al-Zaidi: We will not allow violation of Iraqi sovereignty",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921951_0.jpeg.webp?VersionId=6q4wPwI.QOXdZWZ3tVQFeB1N8N73r6pT",
-   "published_at": "2026-12-23T03:10:28Z",
-   "via": "rss",
-   "emotion": 25,
-   "emotion_label": "calm",
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxOTFZ6czJ4b0VVMFhtVk4wTWNZVU8yRnFXQU9vMjV6eE5PSFM1Sk5NNmxTS2ZQdldEQTdjNnpMTmhiTHB1UDZkLXhiSklmWmdCNmEyNlI3OVJLeDlQdTlKSjdZSGZieGVFRk0yWmJyaGVGWW9hVGRiTlVHRWxYQVNlMkxMXzVHbWhPd1BCWUdSN0FwT18tZFl1Q194Tm45cTI4M2ljRXJVNWw3d05WLUppNXVxaTFFbTAwdUVTUUdycXEyV0hDU1JrYXZyeFJLWmpSbXVuSm9rOFRHb2QtMGFUa1lORUVoWXQ3ajJ0RHVnckhxRVdfMUxTR0F2MlJSbkJjaDRtZ2MxSW9ibzBLTTFucVJ1dUh5R2tfUm41NC13dlJPUWtOSFlvLWxaQS1iWnllSlF1UUJNWl9oVXJIYXZkYjJuOUM2dkxHcGdZaFFYTU54OE8teThWQWVtV0NvSVRIY25CYzM1Y2NZc0VsNTBPUW5CZTJKOXg3dDhnd0RmbFR3cHpSeDE5VEktZW95Tnoxc2pidXJoZ011N3F2Wmd2QTV0YVhLLVR5VDVFNTJ2b0ROMmk3Z0djeENOTzU1VTdnLTFOTElNdHV6TkZvT1kzU3JNYjd0Z3V0cC1nVmRNU2JsMEVzemtfZEhvYS1vUWcxNjNxV3ZXSjZiQ05kUUlua0IzVHBwYlZLZEZ4VnBDZXNMQThMNkFfUnlnOEQwd0IwU25PSXNtekdUeG5MZE11d1IzVUNhSnZNY0hj?oc=5",
+   "title": "اغتيال مستشارين إيرانيين في العراق.. هل تتّسع المواجهة الأمنية إلى لبنان؟",
+   "title_en": "Assassination of Iranian advisers in Iraq.. Will the security confrontation expand to Lebanon?",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/episodes-tv/2026/12/22/%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%87%D9%84-%D8%AA%D8%AA%D8%B3%D8%B9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D8%B5%D8%A9",
+   "published_at": "2026-12-22T21:00:00Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "صيداً فصائلياً ثميناً",
-     "text_en": "valuable factional prey",
-     "why_ar": "يصور القتلى أهدافاً ثمينة للفصائل",
-     "why_en": "Casts the dead as high-value militia targets"
+     "text": "اغتيال مستشارين إيرانيين",
+     "text_en": "assassination of Iranian advisers",
+     "why_ar": "وصف القتل بالاغتيال.",
+     "why_en": "Describes the killing as assassination."
     }
    ],
-   "framing_ar": "يركز على موقف الحكومة العراقية ويكشف أن القتلى ذوو أدوار مؤثرة لدى الفصائل.",
-   "framing_en": "Focuses on the Iraqi government's stance while revealing the dead had influential militia roles."
+   "framing_ar": "تضع الضربة في سياق مواجهة إقليمية قد تمتد إلى لبنان.",
+   "framing_en": "Places the strike in a regional confrontation that may spread to Lebanon.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5355788",
-   "title": "غريب آبادي: إيران سترد «رداً قوياً» على ضربة العراق",
-   "title_en": "Gharibabadi: Iran will respond 'strongly' to the Iraq strike",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921873.jpeg.webp?VersionId=u.dSo86GL5Z6y0i4Hp6MCddqeOIf2O88",
-   "published_at": "2026-12-22T20:49:47Z",
-   "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPQ3lhRmphbElkTlQxNi1kYjZ4SGsxZ3Z3c0h1VkNzVjdtQzRQZmQtWERjVnZaTkRtNEc0V1phQUM4amxkdU9RRzN6MHpkUlhGMjk3OVFXNTJHSnNHeUY2QnNoanBiSFQ2d2Zyd0x6dHUwZFJaaWdERk8ydVMyODJrVnZXYV9jaGdpUlFzMW0wOXgxOEhOVlA1UFZTNGN6d21Gcm9iZm9Bc2ZSZ1psY1ZoNmx0YUNCZVd4RWNBSXgzQnFuemxGMDUzeWkwT2tiSDFUQmcybGxJX2htTXNobWZfY3hxcHRld1lKSm9wdWxPNGlVMHUzWlZiTS0wYksxSGJmbHJscnJnN29PeWdZVDF2M3N6cmE1SlhkRnBHbGFJa3lveHJZVzAxeVpfSU0ydHNUX2JUaHBCQ2NkaUR2Qm5HYmV6SlVNVlI5em5QUENCbkFtcE5TWWxRSnJGS05kYkZ5YjhOcFNPTmcwV2ZvWXh2NzliS1hYZE5CVEFrWmZZaU9LaDBOcGdqU2dkUUtmRXJSSzFpOVR4TzNXNW5scWtQLWZ4ZnVfVnFqZ3h3TlhfaUUyRGxmRzdyNW5lbUkxNFFrNmRBeUdlTlNBakU0aWZFd0NnS1RCWGxPZnU4Ni1FQ1luTVpaSEN0dng0V1I3NTlGT1I4bmVDc1NvamppMkZkakpSUXpYLTVv?oc=5",
+   "title": "حرس الثورة: ستتلقى أمريكا ردًا حاسمًا وقاسيًا في إطار حق الدفاع المشروع",
+   "title_en": "Revolutionary Guard: America will receive a decisive and harsh response within the right of legitimate self-defense",
+   "image": "",
+   "publisher_url": "http://www.alalam.ir/news/7725298/%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%B3%D8%AA%D8%AA%D9%84%D9%82%D9%89-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%B1%D8%AF%D9%8B%D8%A7-%D8%AD%D8%A7%D8%B3%D9%85%D9%8B%D8%A7-%D9%88%D9%82%D8%A7%D8%B3%D9%8A%D9%8B%D8%A7-%D9%81%D9%8A-%D8%A5%D8%B7%D8%A7%D8%B1-%D8%AD%D9%82-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/23/179797554994863400.png",
+   "published_at": "2026-12-22T21:46:48Z",
+   "via": "google_news",
+   "emotion": 90,
+   "emotion_label": "inflammatory",
    "loaded_phrases": [
     {
-     "text": "وزعم غريب آبادي",
-     "text_en": "Gharibabadi claimed",
-     "why_ar": "يشكك في تصريحات المسؤول الإيراني",
-     "why_en": "Signals doubt about the Iranian official's statements"
+     "text": "أمريكا المجرمة والقاتلة للأطفال",
+     "text_en": "criminal, child-killing America",
+     "why_ar": "وصف تحقيري مباشر للولايات المتحدة.",
+     "why_en": "Directly vilifying description of the US."
     },
     {
-     "text": "مواطنون أبرياء",
-     "text_en": "innocent citizens",
-     "why_ar": "يقابل الوصف الإيراني بتقرير إيسنا عن انتمائهم للحرس",
-     "why_en": "Contrasts Iran's description with ISNA's report they were IRGC"
+     "text": "عملية إرهابية",
+     "text_en": "terrorist operation",
+     "why_ar": "يصنف الضربة إرهاباً.",
+     "why_en": "Labels the strike as terrorism."
+    },
+    {
+     "text": "الاغتيال الجبان",
+     "text_en": "the cowardly assassination",
+     "why_ar": "لغة إدانة عاطفية.",
+     "why_en": "Emotive condemnatory language."
     }
    ],
-   "framing_ar": "ينقل التهديد الإيراني مع إبراز تناقضاته وسياق المواجهة الأوسع مع واشنطن.",
-   "framing_en": "Reports Iran's threat while highlighting its contradictions and the wider standoff with Washington."
+   "framing_ar": "تنشر بيان الحرس كاملاً وتصور الضحايا زواراً شهداء والضربة جريمة أمريكية.",
+   "framing_en": "Publishes the IRGC statement in full, casting victims as martyred pilgrims and the strike as a US crime."
   },
   {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261222-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D9%82%D8%AA%D9%84-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A3%D8%B1%D8%A7%D9%85%D9%83%D9%88-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%AE%D9%84%D9%8A%D8%AC-%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
-   "title": "طهران تتهم واشنطن بقتل ثلاثة إيرانيين في العراق والحوثيون يعلنون استهداف منشآت للطاقة بالسعودية",
-   "title_en": "Tehran accuses Washington of killing three Iranians in Iraq and the Houthis announce targeting energy facilities in Saudi Arabia",
-   "image": "https://s.france24.com/media/display/55d0e760-d528-11f1-a626-1beafce15fea/w:1024/p:16x9/%D9%85%D8%AC%D8%AA%D8%A8%D9%89.jpg",
-   "published_at": "2026-12-22T23:57:43Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يعرض الضربة ضمن موجة تصعيد إقليمي مع نسبة الاتهام لطهران.",
-   "framing_en": "Presents the strike within a wave of regional escalation, attributing the accusation to Tehran."
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261222-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D9%82%D8%AA%D9%84-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%81%D9%8A-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A8%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B0%D9%8A-%D9%82%D8%A7%D8%B1-%D9%88%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D9%81%D8%AA%D8%AD-%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7",
-   "title": "العراق: مقتل أربعة أشخاص في ضربة بمسيرة في محافظة ذي قار وبغداد تفتح تحقيقا",
-   "title_en": "Iraq: Four killed in drone strike in Dhi Qar province and Baghdad opens investigation",
-   "image": "https://s.france24.com/media/display/c1bef4c8-fdee-11f1-8a4e-c96e65c7c051/w:1024/p:16x9/capture-2b6b1cb9.jpg",
-   "published_at": "2026-12-22T10:49:06Z",
-   "via": "rss",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تقرير وقائعي يربط الضربة بالضغوط على كتائب حزب الله لنزع سلاحها.",
-   "framing_en": "Factual report linking the strike to pressure on Kataib Hezbollah to disarm."
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxPZ05WdktGU0tWWk1VT2s4Wi1paHpCRi1vQzBEUFZNRWdlZmp2QWdTOURqWXo5SkdZaEhQTUtoU3piTW1KbnhyVXhOVXRjd0NFdm1uTldDclVlMC1TcGszNG5SajNiYm9OUlM1SGVxZU81TW40cTRmQ294c250c2lQTko3bWd1MmlOMUJXVVdBaTZ0SU9FWW9MeVFWWUJSX09XaDE0YkV6X2c4YnFzc21uaVlMVURwQjY0YmtLbDFXdklxdDNsdlpPUUY2NFpzS0wyUnpKSVoxWkdjb0ozelp1Nlh6aVVqLWEtRURqSkM1elhvc2RvX3BmRmNvaE9sek9oTkU0eEtGdkZHRDA4Tl9nYVN4QVpFNG5QWF9BTWd4bjdGM2VvbnZMUkp1QXQtNDRHa3FZTWpSdkhDX3diT1ZPLWNWWXNqRkNFWFJDZnhTbDFobU9yVWZvaWdLVjNPUjN1akpmSm82R19NWmtNNFlydlJWVGVOenNLZGtEbzREb1VCTnM0RlBNdkdaNVp4YUFTcGZETGtmNW1mS285Y3NyTllQYXZtUEprd20tbk43cXpnZUhZRnZselZtMkRVek5OTGFXd1pGa3RaMjNMcWJCQlFWcjBTOVdRT0RWUndpSnlKWWo2N2lBMTkzdFJLdGRtSnBsc191T0MwSXdCbUtvVkVtU1M?oc=5",
+   "title": "العامري يدين الإعتداء الأمريكي على سيادة العراق وإنتهاك حرماته",
+   "title_en": "Al-Amiri condemns the American aggression on Iraq's sovereignty and violation of its sanctities",
+   "image": "",
+   "publisher_url": "http://www.alalam.ir/news/7724923/%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%B1%D9%8A-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A5%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%B9%D9%84%D9%89-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D8%A5%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D8%AD%D8%B1%D9%85%D8%A7%D8%AA%D9%87",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/22/179794582295668800.png",
+   "published_at": "2026-12-22T13:46:31Z",
+   "via": "google_news",
+   "emotion": 75,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "الإعتداء الأمريكي الآثم",
+     "text_en": "the sinful American aggression",
+     "why_ar": "وصف ديني أخلاقي للضربة.",
+     "why_en": "Moral-religious condemnation of the strike."
+    },
+    {
+     "text": "يسرح ويمرح في سماء العراق",
+     "text_en": "roams freely in Iraq's skies",
+     "why_ar": "تعبير ساخر يصور الطيران الأمريكي متمادياً.",
+     "why_en": "Sarcastic image of US aircraft acting with impunity."
+    },
+    {
+     "text": "الاستهداف الغادر",
+     "text_en": "the treacherous targeting",
+     "why_ar": "يصف الضربة بالغدر.",
+     "why_en": "Casts the strike as treacherous."
+    }
+   ],
+   "framing_ar": "تقدم الضربة انتهاكاً لسيادة العراق وتدعو لمراجعة العلاقة مع واشنطن.",
+   "framing_en": "Frames the strike as a breach of Iraqi sovereignty requiring a review of ties with Washington."
   },
   {
    "outlet_id": "cnn-arabic",
@@ -197,137 +258,8 @@
    "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يقدم الحدث من زاوية دبلوماسية بحتة.",
-   "framing_en": "Frames the event purely as a diplomatic exchange.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1912963-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%84%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%86%D8%B3%D9%85%D8%AD-%D8%A8%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-   "title": "الزيدي لواشنطن: لن نسمح بانتهاك سيادة العراق",
-   "title_en": "Al-Zaidi to Washington: We will not allow violation of Iraq's sovereignty",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912958/1200/630/1-1912958.jpg",
-   "published_at": "2026-12-22T16:32:25Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "استشهاد وإصابة عدد من المدنيين",
-     "text_en": "martyrdom and injury of a number of civilians",
-     "why_ar": "ينقل وصف الحكومة للقتلى بالشهداء والمدنيين",
-     "why_en": "Relays the government's description of the dead as civilian martyrs"
-    }
-   ],
-   "framing_ar": "يركز على حزم الحكومة العراقية في الدفاع عن السيادة دون تسمية المنفذ.",
-   "framing_en": "Centres the Iraqi government's firm defence of sovereignty without naming the attacker."
-  },
-  {
-   "outlet_id": "bbc-news-arabic",
-   "url": "https://www.bbc.com/arabic/articles/c9x2205x6v8zo?at_medium=RSS&at_campaign=rss",
-   "title": "الزيدي يؤكد عدم السماح بانتهاك سيادة العراق، وإيران تتوعد بالرد على أي هجوم يستهدف مواطنيها",
-   "title_en": "Al-Zaidi stresses no violation of Iraq's sovereignty will be allowed, and Iran vows to respond to any attack on its citizens",
-   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0eee/live/8d868050-fe10-11f1-946f-6352b676968a.jpg",
-   "published_at": "2026-12-22T14:26:28Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يعرض مواقف بغداد وطهران والفصائل مع ذكر انتماء القتلى للحرس الثوري.",
-   "framing_en": "Lays out Baghdad, Tehran and militia positions while noting the dead were IRGC members."
-  },
-  {
-   "outlet_id": "al-alam",
-   "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxPZ05WdktGU0tWWk1VT2s4Wi1paHpCRi1vQzBEUFZNRWdlZmp2QWdTOURqWXo5SkdZaEhQTUtoU3piTW1KbnhyVXhOVXRjd0NFdm1uTldDclVlMC1TcGszNG5SajNiYm9OUlM1SGVxZU81TW40cTRmQ294c250c2lQTko3bWd1MmlOMUJXVVdBaTZ0SU9FWW9MeVFWWUJSX09XaDE0YkV6X2c4YnFzc21uaVlMVURwQjY0YmtLbDFXdklxdDNsdlpPUUY2NFpzS0wyUnpKSVoxWkdjb0ozelp1Nlh6aVVqLWEtRURqSkM1elhvc2RvX3BmRmNvaE9sek9oTkU0eEtGdkZHRDA4Tl9nYVN4QVpFNG5QWF9BTWd4bjdGM2VvbnZMUkp1QXQtNDRHa3FZTWpSdkhDX3diT1ZPLWNWWXNqRkNFWFJDZnhTbDFobU9yVWZvaWdLVjNPUjN1akpmSm82R19NWmtNNFlydlJWVGVOenNLZGtEbzREb1VCTnM0RlBNdkdaNVp4YUFTcGZETGtmNW1mS285Y3NyTllQYXZtUEprd20tbk43cXpnZUhZRnZselZtMkRVek5OTGFXd1pGa3RaMjNMcWJCQlFWcjBTOVdRT0RWUndpSnlKWWo2N2lBMTkzdFJLdGRtSnBsc191T0MwSXdCbUtvVkVtU1M?oc=5",
-   "title": "العامري يدين الإعتداء الأمريكي على سيادة العراق وإنتهاك حرماته",
-   "title_en": "Al-Amiri condemns the American aggression on Iraq's sovereignty and violation of its sanctities",
-   "image": "",
-   "publisher_url": "http://www.alalam.ir/news/7724923/%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%B1%D9%8A-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A5%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%B9%D9%84%D9%89-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D8%A5%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D8%AD%D8%B1%D9%85%D8%A7%D8%AA%D9%87",
-   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/22/179794582295668800.png",
-   "published_at": "2026-12-22T13:46:31Z",
-   "via": "google_news",
-   "emotion": 85,
-   "emotion_label": "inflammatory",
-   "loaded_phrases": [
-    {
-     "text": "الإعتداء الأمريكي الآثم",
-     "text_en": "the sinful American assault",
-     "why_ar": "وصف أخلاقي إدانيّ للضربة",
-     "why_en": "Morally condemning label for the strike"
-    },
-    {
-     "text": "الاستهداف الغادر",
-     "text_en": "the treacherous targeting",
-     "why_ar": "يصور الضربة خيانة وغدراً",
-     "why_en": "Portrays the strike as treachery"
-    },
-    {
-     "text": "يسرح ويمرح في سماء العراق",
-     "text_en": "roams freely in Iraq's skies",
-     "why_ar": "يصور الطيران الأميركي مستبيحاً للأجواء",
-     "why_en": "Depicts US aircraft as acting with impunity"
-    }
-   ],
-   "framing_ar": "يقدم الضربة عدواناً أميركياً على السيادة وقتلاً لشهداء من الحشد ودبلوماسيين إيرانيين.",
-   "framing_en": "Frames the strike as US aggression on sovereignty that martyred PMF members and Iranian diplomats."
-  },
-  {
-   "outlet_id": "al-alam",
-   "url": "https://news.google.com/rss/articles/CBMijARBVV95cUxPY2VLSDVucG96eE1VWXd2a1lZSG9zMUF0WFNOSF9pMGEySzFoV21sVlhPal9hOGdhOERzckJ4Wmg3YTRwUU1sbEFqcW1RWjlFZm5FY3BTVmFfMzFaM2VSWWkzOEVPcjJUdDh3TnEzMVQ2TkUxdTdXVVRXVHE5YjZvSHFRSW92STk4V1VMTllKcDQ1bXlyLXVDYVhiZFpscUJnOG1DMXRoZU1qTVFoMUFENlVRZW0tZkI3V3Zjc2hZSHZ5NHJaZktXOG1wb1Y2aTVBb3Y0WVpNUGxqQXhJcnRYUjVKMzlsN2I1dEw0Z2dKRGlNbDZPekpnT2JyOUNEcUNtMWxkZms2Q0pMdHd0UnFBSzBvdUtMRDhFeVRsdkpYQ2lYVzQzQWNzZ083LTg0eV9mUWdabVpmWFdfU0pibmpEMzNjbU15aHctUklGVWVOMVl2VlJEQ2JHOG53YWxaNE9GN3ZRakt6SlZwSlFJRXdLRmRabkJxaUpTVTZSTWdQS3lkcEFUbTE0aDZFOTlVeElYQzFjQTF2T3pqWWhHY25obFRFbUNTZm1MUmdQRkVHR0l2TzREV0FEQ3FScmU4cU5uTldlenp3bTZUMjUybFk1X0dfazZDOVAzVjlJRXNLN3R6TFFKNjVrQktYdVpxNVlaN2I1RERMOWQ4dTJFZmQxdHN4aE1GYm80Tng4Nw?oc=5",
-   "title": "اختراق الأجواء واستهداف المسؤولين: اختبار جديد للسيادة العراقية",
-   "title_en": "Airspace breach and targeting of officials: A new test for Iraqi sovereignty",
-   "image": "",
-   "publisher_url": "https://www.alalam.ir/news/7724763/%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D9%88%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D9%86-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9",
-   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/22/179793760556890700.jpg",
-   "published_at": "2026-12-22T11:11:31Z",
-   "via": "google_news",
-   "emotion": 45,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "استهداف المسؤولين",
-     "text_en": "targeting of officials",
-     "why_ar": "يصف القتلى بمسؤولين وضيوف رسميين",
-     "why_en": "Casts the dead as officials and official guests"
-    }
-   ],
-   "framing_ar": "يقدم الضربة اختراقاً للأجواء يهدد الاستقرار ويطالب بالمحاسبة.",
-   "framing_en": "Frames the strike as an airspace breach threatening stability and demanding accountability."
-  },
-  {
-   "outlet_id": "al-masirah",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91bjhMb1lqOFZTMkxEVklfeU56VVFwT2N2SXhDV1RQOVhHTEhwUHo1TWFVTk9VYkFuUlFUbC1EWGZ1cW5PRno3Sg?oc=5",
-   "title": "كتائب حزب الله العراقية تزف استشهاد أربعة من مجاهديها جراء عدوان صهيوني أمريكي غادر",
-   "title_en": "Iraq's Kataib Hezbollah proudly announces the martyrdom of four of its mujahideen in a treacherous Zionist-American aggression",
-   "image": "",
-   "publisher_url": "https://masirahtv.net/post/316851",
-   "published_at": "2026-12-22T10:56:50Z",
-   "via": "google_news",
-   "emotion": 85,
-   "emotion_label": "inflammatory",
-   "loaded_phrases": [
-    {
-     "text": "تزف استشهاد",
-     "text_en": "proudly announces the martyrdom",
-     "why_ar": "يحتفي بالموت بوصفه شهادة",
-     "why_en": "Celebrates the deaths as martyrdom"
-    },
-    {
-     "text": "مجاهديها",
-     "text_en": "its holy warriors",
-     "why_ar": "يضفي صفة دينية بطولية على القتلى",
-     "why_en": "Gives the dead a heroic religious status"
-    },
-    {
-     "text": "عدوان صهيوني أمريكي غادر",
-     "text_en": "treacherous Zionist-American aggression",
-     "why_ar": "يضيف إسرائيل فاعلاً ويصف الضربة بالغدر",
-     "why_en": "Adds Israel as an actor and calls the strike treacherous"
-    }
-   ],
-   "framing_ar": "يقدم القتلى مجاهدين شهداء لعدوان أميركي إسرائيلي مشترك.",
-   "framing_en": "Frames the dead as martyred fighters of a joint US-Israeli aggression.",
+   "framing_ar": "تركز على المسار الدبلوماسي العراقي الأمريكي.",
+   "framing_en": "Focuses on Iraqi-US diplomatic follow-up.",
    "photo": "",
    "photo_tries": 1
   },
@@ -335,23 +267,47 @@
    "outlet_id": "al-masirah",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsWlkwSXZCeVI4alFYUmZITllhTGV4QmFSV2toeW9seVJFNzJlU29oWC1JUGkxNlNaeHNBTmpRM0s3SnBwVkdyUg?oc=5",
    "title": "الخارجية الإيرانية تدين العدوان الأمريكي على سيارة بين البصرة وبغداد وتطالب بتحقيق فوري",
-   "title_en": "Iranian Foreign Ministry condemns the American aggression on a car between Basra and Baghdad and demands an immediate investigation",
+   "title_en": "Iranian Foreign Ministry condemns the American aggression on a car between Basra and Baghdad and demands immediate investigation",
    "image": "",
    "publisher_url": "https://masirahtv.net/post/316864",
    "published_at": "2026-12-22T08:34:18Z",
    "via": "google_news",
-   "emotion": 50,
+   "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "العدوان الأمريكي",
      "text_en": "the American aggression",
-     "why_ar": "يحسم المسؤولية الأميركية بوصف عدائي",
-     "why_en": "Asserts US responsibility with a hostile label"
+     "why_ar": "يصف الضربة بالعدوان ويجزم بالمنفذ.",
+     "why_en": "Labels the strike aggression and asserts the perpetrator."
     }
    ],
-   "framing_ar": "يقدم الحدث عدواناً أميركياً من خلال موقف الخارجية الإيرانية.",
-   "framing_en": "Frames the event as US aggression via Iran's Foreign Ministry stance.",
+   "framing_ar": "تقدم الحدث عدواناً أمريكياً عبر الموقف الإيراني الرسمي.",
+   "framing_en": "Presents the event as US aggression via Iran's official stance.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuZ2VUQmRHbUNnZmZmaUJUTS05UkpGdzJZNUgtWWlEdl9iLThxcnJRX09YNDdHNHpvRFR2SzY5TlZvdWYzMVp4Uw?oc=5",
+   "title": "العراق يدين انتهاك سيادته بهجوم استهدف سيارة مدنية في ذي قار",
+   "title_en": "Iraq condemns violation of its sovereignty in attack targeting a civilian car in Dhi Qar",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/316848",
+   "published_at": "2026-12-22T07:20:09Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "سيارة مدنية",
+     "text_en": "civilian car",
+     "why_ar": "يبرز الطابع المدني للهدف دون ذكر القيادي.",
+     "why_en": "Stresses a civilian target, omitting the commander."
+    }
+   ],
+   "framing_ar": "تؤطر الحدث انتهاكاً لسيادة العراق ضد هدف مدني.",
+   "framing_en": "Frames the event as a sovereignty violation against a civilian target.",
    "photo": "",
    "photo_tries": 1
   },
@@ -364,325 +320,315 @@
    "publisher_url": "https://www.al-monitor.com/ar/originals/2026/12/afadt-altqaryr-ghart-amrykyt-fy-jnwb-alraq-asfrt-n-mqtl-nasr-mn-mylyshyat-mdwmt",
    "published_at": "2026-12-21T18:10:55Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "ميليشيات مدعومة من إيران",
      "text_en": "Iran-backed militias",
-     "why_ar": "يصف القتلى بعناصر ميليشيات تابعة لإيران",
-     "why_en": "Labels the dead as members of Iran-aligned militias"
+     "why_ar": "تصنيف الفصائل كميليشيات تابعة لإيران.",
+     "why_en": "Labels the groups as Iranian-proxy militias."
     },
     {
      "text": "قمع الميليشيات",
      "text_en": "suppressing the militias",
-     "why_ar": "يقدم نزع السلاح هدفاً حكومياً مشروعاً",
-     "why_en": "Presents disarmament as a legitimate government goal"
+     "why_ar": "يصور الفصائل مشكلة يجب كبحها.",
+     "why_en": "Casts the groups as a problem to be curbed."
     }
    ],
-   "framing_ar": "يقدم الضربة عملية أميركية ضد ميليشيات قد تعقد جهود الزيدي لنزع سلاحها.",
-   "framing_en": "Frames the strike as a US operation against militias that may complicate Zaidi's disarmament push.",
+   "framing_ar": "تؤكد مسؤولية الجيش الأمريكي وتضع الضربة في سياق جهود نزع سلاح الفصائل.",
+   "framing_en": "Confirms US responsibility and situates the strike within militia disarmament efforts.",
    "photo": "",
    "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "استهدفت طائرة مسيّرة مركبة في محافظة ذي قار جنوب العراق.",
-   "text_en": "A drone struck a vehicle in Dhi Qar province in southern Iraq.",
+   "text_ar": "استهدفت ضربة سيارة في ذي قار جنوب العراق وأسفرت عن مقتل إيرانيين.",
+   "text_en": "A strike on a car in Dhi Qar, southern Iraq, killed Iranians.",
    "highlights_ar": [
-    "طائرة مسيّرة",
-    "مركبة",
-    "محافظة ذي قار"
+    "ضربة",
+    "ذي قار",
+    "مقتل إيرانيين"
    ],
    "highlights_en": [
-    "drone",
-    "vehicle",
-    "Dhi Qar province"
+    "strike",
+    "Dhi Qar",
+    "killed Iranians"
    ]
   },
   {
-   "text_ar": "أسفرت الضربة عن مقتل إيرانيين وعراقي كان برفقتهم.",
-   "text_en": "The strike killed Iranians and an Iraqi travelling with them.",
+   "text_ar": "توعد الحرس الثوري الإيراني الولايات المتحدة برد حاسم وقاسٍ.",
+   "text_en": "Iran's Revolutionary Guard vowed a decisive, harsh response against the United States.",
    "highlights_ar": [
-    "إيرانيين",
-    "عراقي"
+    "الحرس الثوري الإيراني",
+    "الولايات المتحدة"
    ],
    "highlights_en": [
-    "Iranians",
-    "Iraqi"
+    "Iran's Revolutionary Guard",
+    "United States"
    ]
   },
   {
-   "text_ar": "بحث رئيس الوزراء علي الزيدي الهجوم مع القائم بالأعمال الأميركي وأكد رفض انتهاك السيادة.",
-   "text_en": "PM Ali al-Zaidi discussed the attack with the US chargé d'affaires and rejected any violation of sovereignty.",
+   "text_ar": "طالبت طهران الحكومة العراقية بالتحرك وملاحقة المنفذين.",
+   "text_en": "Tehran urged the Iraqi government to act and pursue the perpetrators.",
    "highlights_ar": [
-    "رئيس الوزراء علي الزيدي",
-    "القائم بالأعمال الأميركي",
-    "انتهاك السيادة"
+    "الحكومة العراقية",
+    "ملاحقة المنفذين"
    ],
    "highlights_en": [
-    "PM Ali al-Zaidi",
-    "US chargé d'affaires",
-    "violation of sovereignty"
+    "Iraqi government",
+    "pursue the perpetrators"
    ]
   },
   {
-   "text_ar": "أعلنت الحكومة العراقية فتح تحقيق في الحادث.",
-   "text_en": "The Iraqi government opened an investigation into the incident.",
+   "text_ar": "قُتل في الضربة قيادي في كتائب حزب الله العراقية.",
+   "text_en": "A commander of Iraq's Kataib Hezbollah was killed in the strike.",
    "highlights_ar": [
-    "فتح تحقيق"
+    "قيادي",
+    "كتائب حزب الله"
    ],
    "highlights_en": [
-    "opened an investigation"
-   ]
-  },
-  {
-   "text_ar": "إيران حمّلت الولايات المتحدة المسؤولية وتوعدت بالرد.",
-   "text_en": "Iran blamed the United States and vowed retaliation.",
-   "highlights_ar": [
-    "إيران",
-    "الولايات المتحدة",
-    "توعدت بالرد"
-   ],
-   "highlights_en": [
-    "Iran",
-    "the United States",
-    "vowed retaliation"
+    "commander",
+    "Kataib Hezbollah"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الجيش الأميركي هو من نفذ الضربة.",
-   "claim_en": "The US military carried out the strike.",
+   "claim_ar": "عدد القتلى الإيرانيين أربعة",
+   "claim_en": "Four Iranians were killed",
    "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
     "european",
-    "iran-allies",
-    "saudi-arabia",
     "united-states"
    ],
-   "disputed_by": [],
    "asserted_by_outlets": [
     "al-alam",
-    "al-masirah",
-    "al-mayadeen",
-    "al-monitor",
-    "asharq-al-awsat",
-    "bbc-news-arabic",
-    "france-24-arabic"
+    "al-mayadeen"
    ],
-   "disputed_by_outlets": []
+   "disputed_by_outlets": [
+    "al-monitor",
+    "france-24-arabic"
+   ]
   },
   {
-   "claim_ar": "الضربة عدوان صهيوني أميركي مشترك.",
-   "claim_en": "The strike was a joint Zionist-American aggression.",
+   "claim_ar": "الضحايا الإيرانيون زوار مدنيون عائدون من كربلاء",
+   "claim_en": "The Iranian victims were civilian pilgrims returning from Karbala",
    "asserted_by": [
     "iran-allies"
    ],
    "disputed_by": [
     "european",
     "iran-allies",
-    "saudi-arabia",
     "united-states"
    ],
    "asserted_by_outlets": [
+    "al-alam",
     "al-masirah"
    ],
    "disputed_by_outlets": [
-    "al-alam",
     "al-mayadeen",
     "al-monitor",
-    "asharq-al-awsat",
-    "bbc-news-arabic",
     "france-24-arabic"
    ]
   },
   {
-   "claim_ar": "عدد القتلى الإيرانيين ثلاثة.",
-   "claim_en": "Three Iranians were killed.",
+   "claim_ar": "الضحايا الإيرانيون مستشارون عسكريون أو عناصر في الحرس الثوري",
+   "claim_en": "The Iranian victims were military advisers or Revolutionary Guard members",
    "asserted_by": [
     "european",
-    "saudi-arabia"
-   ],
-   "disputed_by": [
     "iran-allies",
     "united-states"
    ],
+   "disputed_by": [
+    "iran-allies"
+   ],
    "asserted_by_outlets": [
-    "asharq-al-awsat",
-    "bbc-news-arabic",
+    "al-mayadeen",
+    "al-monitor",
     "france-24-arabic"
    ],
    "disputed_by_outlets": [
+    "al-alam"
+   ]
+  },
+  {
+   "claim_ar": "الجيش الأمريكي هو منفذ الضربة",
+   "claim_en": "The US military carried out the strike",
+   "asserted_by": [
+    "iran-allies",
+    "qatar",
+    "united-states"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-araby-tv-al-araby-al-jadeed",
+    "al-masirah",
     "al-mayadeen",
     "al-monitor"
-   ]
-  },
-  {
-   "claim_ar": "القتلى مدنيون أو دبلوماسيون أبرياء.",
-   "claim_en": "The dead were civilians or innocent diplomats.",
-   "asserted_by": [
-    "iran-allies",
-    "uae"
    ],
-   "disputed_by": [
-    "european",
-    "iran-allies",
-    "saudi-arabia",
-    "united-states"
-   ],
-   "asserted_by_outlets": [
-    "al-alam",
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-masirah",
-    "al-monitor",
-    "asharq-al-awsat",
-    "bbc-news-arabic"
-   ]
-  },
-  {
-   "claim_ar": "الإيرانيون أعضاء في الحرس الثوري والعراقي قيادي في كتائب حزب الله.",
-   "claim_en": "The Iranians were IRGC members and the Iraqi a Kataib Hezbollah commander.",
-   "asserted_by": [
-    "european",
-    "saudi-arabia",
-    "united-states"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "al-monitor",
-    "asharq-al-awsat",
-    "bbc-news-arabic",
-    "france-24-arabic"
-   ],
-   "disputed_by_outlets": [
-    "sky-news-arabia"
-   ]
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "وصف الوفاة",
-   "concept_en": "Describing the deaths",
+   "concept_ar": "وصف القتل",
+   "concept_en": "Describing the killing",
    "terms": [
+    {
+     "term": "مقتل",
+     "term_en": "killing",
+     "camps": [
+      "european",
+      "united-states"
+     ],
+     "outlets": [
+      "al-monitor",
+      "france-24-arabic"
+     ]
+    },
     {
      "term": "اغتيال",
      "term_en": "assassination",
      "camps": [
-      "european",
-      "iran-allies"
+      "iran-allies",
+      "qatar"
      ],
      "outlets": [
-      "al-mayadeen",
-      "france-24-arabic"
+      "al-alam",
+      "al-araby-tv-al-araby-al-jadeed",
+      "al-mayadeen"
      ]
     },
     {
      "term": "استشهاد",
      "term_en": "martyrdom",
      "camps": [
-      "iran-allies",
-      "uae"
+      "iran-allies"
      ],
      "outlets": [
-      "al-alam",
-      "al-masirah",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "مقتل",
-     "term_en": "killing",
-     "camps": [
-      "european",
-      "saudi-arabia",
-      "united-states"
-     ],
-     "outlets": [
-      "al-monitor",
-      "asharq-al-awsat",
-      "bbc-news-arabic",
-      "france-24-arabic"
+      "al-alam"
      ]
     }
    ]
   },
   {
-   "concept_ar": "وصف الهجوم",
-   "concept_en": "Describing the attack",
+   "concept_ar": "وصف الضربة",
+   "concept_en": "Describing the strike",
    "terms": [
     {
-     "term": "عدوان صهيوني أمريكي غادر",
-     "term_en": "treacherous Zionist-American aggression",
+     "term": "هجوم",
+     "term_en": "attack",
+     "camps": [
+      "european",
+      "iran-allies",
+      "united-states"
+     ],
+     "outlets": [
+      "al-masirah",
+      "cnn-arabic",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "ضربة / غارة",
+     "term_en": "strike / raid",
+     "camps": [
+      "saudi-arabia",
+      "united-states"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "al-monitor"
+     ]
+    },
+    {
+     "term": "العدوان الأمريكي",
+     "term_en": "American aggression",
      "camps": [
       "iran-allies"
      ],
      "outlets": [
+      "al-alam",
       "al-masirah"
      ]
     },
     {
-     "term": "الإعتداء الأمريكي الآثم",
-     "term_en": "sinful American assault",
+     "term": "عملية إرهابية",
+     "term_en": "terrorist operation",
      "camps": [
       "iran-allies"
      ],
      "outlets": [
       "al-alam"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الفصائل العراقية",
+   "concept_en": "Describing the Iraqi armed groups",
+   "terms": [
     {
-     "term": "ضربة بمسيرة",
-     "term_en": "drone strike",
-     "camps": [
-      "european",
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat",
-      "france-24-arabic"
-     ]
-    },
-    {
-     "term": "غارة أمريكية",
-     "term_en": "US raid",
+     "term": "ميليشيات مدعومة من إيران",
+     "term_en": "Iran-backed militias",
      "camps": [
       "united-states"
      ],
      "outlets": [
       "al-monitor"
      ]
+    },
+    {
+     "term": "كتائب حزب الله العراقية المدعومة من طهران",
+     "term_en": "Tehran-backed Iraqi Kataib Hezbollah",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "جبهة المقاومة / الحشد الشعبي",
+     "term_en": "Resistance Front / Popular Mobilization",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
     }
    ]
   },
   {
-   "concept_ar": "وصف القتلى",
-   "concept_en": "Describing the dead",
+   "concept_ar": "وصف الضحايا الإيرانيين",
+   "concept_en": "Describing the Iranian victims",
    "terms": [
     {
      "term": "مستشارين إيرانيين",
      "term_en": "Iranian advisers",
      "camps": [
-      "iran-allies"
+      "iran-allies",
+      "united-states"
      ],
      "outlets": [
-      "al-alam",
-      "al-mayadeen"
+      "al-mayadeen",
+      "al-monitor"
      ]
     },
     {
-     "term": "مجاهديها",
-     "term_en": "its holy warriors",
+     "term": "الزوار الإيرانيين",
+     "term_en": "Iranian pilgrims",
      "camps": [
       "iran-allies"
      ],
      "outlets": [
-      "al-masirah"
+      "al-alam"
      ]
     },
     {
@@ -696,23 +642,13 @@
      ]
     },
     {
-     "term": "عناصر من ميليشيات مدعومة من إيران",
-     "term_en": "members of Iran-backed militias",
+     "term": "سيارة مدنية",
+     "term_en": "civilian car",
      "camps": [
-      "united-states"
+      "iran-allies"
      ],
      "outlets": [
-      "al-monitor"
-     ]
-    },
-    {
-     "term": "صيداً فصائلياً ثميناً",
-     "term_en": "valuable factional prey",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
+      "al-masirah"
      ]
     }
    ]
@@ -720,212 +656,107 @@
  ],
  "blame_map": [
   {
-   "camp": "iran-allies",
-   "villain_ar": "الولايات المتحدة (وإسرائيل لدى المسيرة)",
-   "villain_en": "The United States (and Israel, per Al-Masirah)",
-   "victim_ar": "المستشارون الإيرانيون وعناصر الحشد والسيادة العراقية",
-   "victim_en": "Iranian advisers, PMF members and Iraqi sovereignty",
-   "hero_ar": "الحرس الثوري وكتائب حزب الله وقادة الحشد",
-   "hero_en": "The IRGC, Kataib Hezbollah and PMF leaders"
+   "camp": "european",
+   "villain_ar": "لا أحد (ينقل اتهام إيران لواشنطن)",
+   "villain_en": "none (relays Iran's accusation of the US)",
+   "victim_ar": "ثلاثة إيرانيين وقيادي في كتائب حزب الله",
+   "victim_en": "Three Iranians and a Kataib Hezbollah commander",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
   },
   {
    "camp": "saudi-arabia",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "السيادة العراقية",
-   "victim_en": "Iraqi sovereignty",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
-   "camp": "european",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "القتلى الأربعة",
-   "victim_en": "The four people killed",
+   "camp": "qatar",
+   "villain_ar": "الولايات المتحدة وحربها على إيران",
+   "villain_en": "The US and its war on Iran",
+   "victim_ar": "العراق الذي يُقحم في الحرب",
+   "victim_en": "Iraq, dragged into the war",
    "hero_ar": "لا أحد",
    "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الولايات المتحدة",
+   "villain_en": "The United States",
+   "victim_ar": "المواطنون الإيرانيون والحشد الشعبي وسيادة العراق",
+   "victim_en": "Iranian citizens, the PMF and Iraq's sovereignty",
+   "hero_ar": "حرس الثورة وجبهة المقاومة",
+   "hero_en": "The Revolutionary Guard and the Resistance Front"
   },
   {
    "camp": "united-states",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
+   "villain_ar": "لا أحد صراحة؛ الميليشيات توصف بتحدي بغداد",
+   "villain_en": "none explicitly; militias shown defying Baghdad",
    "victim_ar": "جهود الزيدي لنزع سلاح الميليشيات",
-   "victim_en": "Zaidi's militia disarmament efforts",
+   "victim_en": "Al-Zaidi's militia disarmament efforts",
    "hero_ar": "لا أحد",
    "hero_en": "none"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "جهة غير مسماة نفذت الاعتداء",
-   "villain_en": "Unnamed attacker",
-   "victim_ar": "المدنيون العراقيون والسيادة",
-   "victim_en": "Iraqi civilians and sovereignty",
-   "hero_ar": "رئيس الوزراء علي الزيدي",
-   "hero_en": "PM Ali al-Zaidi"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "al-alam",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Iran and Kataib Hezbollah lost members in the strike and vow retaliation).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران وكتائب حزب الله فقدتا عناصر في الضربة وتتوعدان بالرد)."
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iranians and a Kataib Hezbollah commander were killed; the IRGC vows retaliation).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيرانيون وقيادي في كتائب حزب الله قُتلوا، والحرس الثوري يتوعد بالرد)."
   },
   {
    "outlet_id": "al-masirah",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Iran and Kataib Hezbollah lost members in the strike and vow retaliation).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران وكتائب حزب الله فقدتا عناصر في الضربة وتتوعدان بالرد)."
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iranians and a Kataib Hezbollah commander were killed; the IRGC vows retaliation).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيرانيون وقيادي في كتائب حزب الله قُتلوا، والحرس الثوري يتوعد بالرد)."
   },
   {
    "outlet_id": "al-mayadeen",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Iran and Kataib Hezbollah lost members in the strike and vow retaliation).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران وكتائب حزب الله فقدتا عناصر في الضربة وتتوعدان بالرد)."
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iranians and a Kataib Hezbollah commander were killed; the IRGC vows retaliation).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيرانيون وقيادي في كتائب حزب الله قُتلوا، والحرس الثوري يتوعد بالرد)."
   }
  ],
  "quiz": {
-  "article_index": 11,
-  "outlet_id": "al-masirah",
+  "article_index": 6,
+  "outlet_id": "al-alam",
   "camp": "iran-allies",
-  "headline": "كتائب حزب الله العراقية تزف استشهاد أربعة من مجاهديها جراء عدوان صهيوني أمريكي غادر",
-  "headline_en": "Iraq's Kataib Hezbollah proudly announces the martyrdom of four of its mujahideen in a treacherous Zionist-American aggression",
-  "why_en": "The headline uses \"تزف استشهاد\" (announces the martyrdom), \"مجاهديها\" (its mujahideen), and \"عدوان صهيوني أمريكي غادر\" (treacherous Zionist-American aggression), language typical of the Iran-aligned camp.",
-  "why_ar": "يستخدم العنوان عبارات «تزف استشهاد» و«مجاهديها» و«عدوان صهيوني أمريكي غادر»، وهي صياغة معتادة لدى المعسكر المتحالف مع إيران."
+  "headline": "العامري يدين الإعتداء الأمريكي على سيادة العراق وإنتهاك حرماته",
+  "headline_en": "Al-Amiri condemns the American aggression on Iraq's sovereignty and violation of its sanctities",
+  "why_en": "The headline uses the phrases \"American aggression\" and \"violation of Iraq's sovereignty and sanctities,\" attributing the strike directly to the US and framing it as an assault on Iraq.",
+  "why_ar": "يستخدم العنوان عبارتي \"الاعتداء الأمريكي\" و\"انتهاك سيادة العراق وحرماته\"، فينسب الضربة مباشرة إلى الولايات المتحدة ويقدّمها على أنها اعتداء على العراق."
  },
  "visuals": {
-  "summary_en": "The Saudi and UAE outlets' photos centre on officials and a pro-faction gathering with ambulances, while the European outlets mix officials and Iranian military symbolism with a mourner at a flag-draped coffin that puts the loss of life at the centre.",
-  "summary_ar": "تركّز صور المنفذين السعودي والإماراتي على المسؤولين وتجمّع لأنصار فصائل مع سيارات إسعاف، بينما تمزج المنافذ الأوروبية بين المسؤولين والرموز العسكرية الإيرانية وصورة رجل ينتحب عند نعش ملفوف بالعلم تضع الخسارة البشرية في الواجهة.",
+  "summary_en": "The only photo, from France 24 Arabic, shows a calm street scene at Tehran's Azadi Tower with Iranian flags, placing Iran as a state at the centre rather than the strike site or the victims.",
+  "summary_ar": "الصورة الوحيدة، من فرانس 24 عربي، تُظهر مشهداً هادئاً عند برج آزادي في طهران مع أعلام إيرانية، فتضع إيران كدولة في الواجهة بدلاً من موقع الضربة أو الضحايا.",
   "by_camp": [
    {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed ambulances beside a crowd waving yellow faction flags, and an Iranian official speaking at a press conference.",
-    "line_ar": "عرضت الشرق الأوسط سيارات إسعاف بجانب حشد يرفع رايات صفراء لفصيل، ومسؤولاً إيرانياً يتحدث في مؤتمر صحفي."
-   },
-   {
     "camp": "european",
-    "line_en": "France 24 and BBC Arabic showed Iranian uniformed men before a leader's portrait, an Iraqi official at a desk, and a man weeping over a coffin draped in the Iranian flag.",
-    "line_ar": "عرضت فرانس 24 وبي بي سي عربي عسكريين إيرانيين أمام صورة قائد، ومسؤولاً عراقياً خلف مكتب، ورجلاً يبكي على نعش ملفوف بالعلم الإيراني."
-   },
-   {
-    "camp": "uae",
-    "line_en": "Sky News Arabia showed the Iraqi prime minister formally receiving US diplomats.",
-    "line_ar": "عرضت سكاي نيوز عربية رئيس الوزراء العراقي يستقبل دبلوماسيين أمريكيين بشكل رسمي."
+    "line_en": "France 24 Arabic used a generic view of Tehran's Azadi Tower and Iranian flags, not the strike in Iraq.",
+    "line_ar": "استخدمت فرانس 24 عربي مشهداً عاماً لبرج آزادي في طهران وأعلاماً إيرانية، لا للضربة في العراق."
    }
   ],
   "images": [
    {
-    "article_index": 2,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921951_0.jpeg.webp?VersionId=6q4wPwI.QOXdZWZ3tVQFeB1N8N73r6pT",
-    "article_url": "https://aawsat.com/node/5355854",
+    "article_index": 0,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/e916c426-fecd-11f1-afcf-93f4f5b28d02/w:1024/p:16x9/AR-20261223-131713-131849-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D9%85%D9%82%D8%AA%D9%84-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A8%D9%80-%D8%B1%D8%AF-%D8%AD%D8%A7%D8%B3%D9%85",
     "depicts": [
-     "crowds_protest",
+     "everyday_life",
      "other"
     ],
-    "description_en": "Ambulances parked on a street at dusk beside a crowd holding yellow faction flags.",
-    "description_ar": "سيارات إسعاف متوقفة في شارع عند الغسق بجانب حشد يحمل رايات صفراء لفصيل.",
-    "emphasis_en": "Puts emergency response and an armed faction's supporters in front of the reader.",
-    "emphasis_ar": "يضع الاستجابة الطارئة وأنصار فصيل مسلح أمام القارئ.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 3,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921873.jpeg.webp?VersionId=u.dSo86GL5Z6y0i4Hp6MCddqeOIf2O88",
-    "article_url": "https://aawsat.com/node/5355788",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "An Iranian official speaks into a microphone at a press conference.",
-    "description_ar": "مسؤول إيراني يتحدث أمام ميكروفون في مؤتمر صحفي.",
-    "emphasis_en": "Centres Iran's official voice and its threat of a response.",
-    "emphasis_ar": "يبرز الصوت الإيراني الرسمي وتوعده بالرد.",
+    "description_en": "Iranian flags fly near Tehran's Azadi Tower as cars pass and a man walks across a park.",
+    "description_ar": "أعلام إيرانية ترفرف قرب برج آزادي في طهران بينما تمر سيارات ويسير رجل في حديقة.",
+    "emphasis_en": "Puts Iran, the party issuing the threat, in front of the reader through a calm national landmark rather than the attack itself.",
+    "emphasis_ar": "تضع إيران، الطرف المتوعد، أمام القارئ عبر معلم وطني هادئ بدلاً من الهجوم نفسه.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 4,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/55d0e760-d528-11f1-a626-1beafce15fea/w:1024/p:16x9/%D9%85%D8%AC%D8%AA%D8%A8%D9%89.jpg",
-    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261222-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D9%82%D8%AA%D9%84-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A3%D8%B1%D8%A7%D9%85%D9%83%D9%88-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%AE%D9%84%D9%8A%D8%AC-%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
-    "depicts": [
-     "security_forces"
-    ],
-    "description_en": "Iranian uniformed men with flag sashes stand before a portrait of a cleric.",
-    "description_ar": "عسكريون إيرانيون بأوشحة العلم يقفون أمام صورة رجل دين.",
-    "emphasis_en": "Frames the story through Iranian state and military symbolism.",
-    "emphasis_ar": "يقدّم القصة من خلال رموز الدولة والجيش الإيرانيين.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 5,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/c1bef4c8-fdee-11f1-8a4e-c96e65c7c051/w:1024/p:16x9/capture-2b6b1cb9.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261222-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D9%82%D8%AA%D9%84-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%81%D9%8A-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A8%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B0%D9%8A-%D9%82%D8%A7%D8%B1-%D9%88%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D9%81%D8%AA%D8%AD-%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "An Iraqi official sits at a desk beside the Iraqi flag.",
-    "description_ar": "مسؤول عراقي يجلس خلف مكتب بجانب العلم العراقي.",
-    "emphasis_en": "Puts the Iraqi state's official response and investigation at the centre.",
-    "emphasis_ar": "يضع الرد الرسمي العراقي والتحقيق في الواجهة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 7,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912958/1200/630/1-1912958.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1912963-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%84%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%86%D8%B3%D9%85%D8%AD-%D8%A8%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Iraq's prime minister meets US diplomats in a formal reception room.",
-    "description_ar": "رئيس الوزراء العراقي يلتقي دبلوماسيين أمريكيين في قاعة استقبال رسمية.",
-    "emphasis_en": "Highlights diplomacy between Baghdad and Washington.",
-    "emphasis_ar": "يبرز الدبلوماسية بين بغداد وواشنطن.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 8,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0eee/live/8d868050-fe10-11f1-946f-6352b676968a.jpg",
-    "article_url": "https://www.bbc.com/arabic/articles/c9x2205x6v8zo?at_medium=RSS&at_campaign=rss",
-    "depicts": [
-     "casualties"
-    ],
-    "description_en": "A man weeps with his head on a coffin draped in the Iranian flag.",
-    "description_ar": "رجل يبكي ورأسه على نعش ملفوف بالعلم الإيراني.",
-    "emphasis_en": "Puts grief and the human loss of the Iranian dead at the centre.",
-    "emphasis_ar": "يضع الحزن والخسارة البشرية للقتلى الإيرانيين في الواجهة.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
+    "matches_story": "no"
    }
   ]
  }

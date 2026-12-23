@@ -1,0 +1,323 @@
+{
+ "id": "2a5c8ac458e0",
+ "headline_ar": "الحرس الثوري يعلن استهداف منظومة باتريوت في قاعدة علي السالم بالكويت",
+ "headline_en": "IRGC claims strike on Patriot system at Kuwait's Ali Al-Salem base",
+ "summary_ar": "أعلن الحرس الثوري الإيراني استهداف موقع منظومة باتريوت في قاعدة علي السالم الجوية بالكويت بصواريخ أرض-أرض. وقدّمت وسائل إعلام موالية لإيران الضربة ردّاً على هجوم أمريكي على منطقة جاسك، فيما وصفتها وسيلة إماراتية بهجوم عدواني على الكويت، وتحققت CNN بالعربية من فيديو متداول عن الهجوم.",
+ "summary_en": "Iran's IRGC announced it struck a Patriot missile-defence site at Kuwait's Ali Al-Salem air base with surface-to-surface missiles. Pro-Iran outlets presented it as retaliation for a US attack on the Jask area, an Emirati outlet called it an aggressive attack on Kuwait, and CNN Arabic fact-checked a circulating video of the attack.",
+ "first_seen": "2026-12-21T23:21:30Z",
+ "last_updated": "2026-12-22T18:24:41Z",
+ "article_count": 4,
+ "outlet_count": 4,
+ "coverage": {
+  "uae": 1,
+  "united-states": 1,
+  "iran-allies": 2
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "israel",
+  "european",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 49,
+ "emotion_by_camp": {
+  "uae": 60,
+  "united-states": 20,
+  "iran-allies": 58
+ },
+ "tags": [
+  "Iran",
+  "Kuwait",
+  "United States",
+  "Gulf Security"
+ ],
+ "tags_ar": [
+  "إيران",
+  "الكويت",
+  "الولايات المتحدة",
+  "أمن الخليج"
+ ],
+ "image": null,
+ "articles": [
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qM0ItZGtlX3hXd04takVFSm5GRllYb29oT1gzeTh4RW5VM2RYWlhfNHBBSmRfeERoSmdUdjQ4dzVWQzJCbzdvcTFYX00yczQ5RDNrbTR4alVvUk9MVjY4OHFENDNZejNMTGNzblQ0OEw4S1Rqa3RTRjZB?oc=5",
+   "title": "«انتهاك صارخ».. الإمارات تدين بشدة الهجوم الإيراني العدواني على الكويت",
+   "title_en": "\"Flagrant violation\".. UAE strongly condemns the aggressive Iranian attack on Kuwait",
+   "image": "",
+   "published_at": "2026-12-22T18:24:41Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "انتهاك صارخ",
+     "text_en": "flagrant violation",
+     "why_ar": "وصف حاد يُبرز إدانة الهجوم",
+     "why_en": "Sharp wording foregrounding condemnation"
+    },
+    {
+     "text": "الهجوم الإيراني العدواني",
+     "text_en": "the aggressive Iranian attack",
+     "why_ar": "يصف الهجوم بالعدوانية دون ذكر سياق",
+     "why_en": "Labels the attack aggressive with no context"
+    }
+   ],
+   "framing_ar": "يقدّم الحدث عدواناً إيرانياً على سيادة الكويت عبر إدانة إماراتية.",
+   "framing_en": "Frames the event as Iranian aggression on Kuwaiti sovereignty via a UAE condemnation."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQWN6dEJEQXVzRmkwV3h5Ty1NeE9INFJkNkNQaWhfNUtBN1Y5bU5Xcnh0UGRKS0g3VlZYNGZrTDB1UWdXRlhrdE1IWkUzZUJWNmpMNTZ4WlVQS3RMVVowQ09XekZldUc5bkxLbVBaV2F0QXp2LTRmT1RqeUxBQUZ0cUVHa3h2ZWtlU1N2TDRVUVZSNEtQdi1qODZIVXd2TW1OOEoxcUY3RGlqSWFIbFdra2VR?oc=5",
+   "title": "فيديو متداول لـ\"لحظة حدوث هجوم إيراني في الكويت\".. هذه حقيقته",
+   "title_en": "Circulating video of \"the moment of an Iranian attack in Kuwait\".. here is the truth",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/22/an-old-video-circulating-with-claims-iranian-attack-kuwait",
+   "published_at": "2026-12-22T13:31:43Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركّز على التحقق من صحة فيديو متداول لا على الهجوم ذاته.",
+   "framing_en": "Focuses on verifying a circulating video rather than the attack itself.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxOVEtDdndkU3lBdldHbTVoRjRuaThCWS1FenNiekpvNm5FeW5RTjlPQUQtT09LMVN2RU9qY0hlaHp0aWhId1RYNGpqcURDN0l4UHBZakVaLTM2X2JxcTdWLXEwZUtxanVJb0pBalBxTWItclBVbDRBWEFZTjBmUFNzTWZNVVJfdE1makN6S3gyYXppZEtqQnotTDIzQnpLY3NybngzSjlrSHFZYktybDBEWFZDQVVBNkdNVGxQM3NXZElhUzVmbWRoNk1mTFRQaUZLTWNKS3pGemstaWk5MWhFSktnTnAzZW5mWnN0akZ4QmlSWDZRRzhIcjAtVXJ4OElTQWRDZHJXdFF6VTV1U0paZy02MjRXVGpuUm5OOFpHVVdhMkhoZG4yM1UweDRab05MUGJHbDR1alJXcTA2dXRUb1FObWFyZF9FWkNQRW9QbVE1RnhDY3FOTGhMSnM5N2t2VDRER0NGMzhmdFJZYjJZVDJCb3FKSFhlNkNxMkZ5WkV4R3RtbmhfcFlGZ2p2NmR2WERZMVBmQlRIbGFWTHhKLWdVd25rNkJuamFJdWRNdzlGRDNuaE4wTlJGLUtoVEZTSnA5eExSOGc5TmR6SF9TU3VfbVZhbXh0ak9FdmgxLXVCckZZQjZuNTJGVklvcmhXWk11WGN6TlkxRk12bjJzUHhDU1BJX3JJZnlUcGo4Zw?oc=5",
+   "title": "الحرس الثوري يعلن استهداف منظومة باتريوت في قاعدة علي السالم بالكويت",
+   "title_en": "The Revolutionary Guard announces targeting of Patriot system at Ali Al-Salem base in Kuwait",
+   "image": "",
+   "publisher_url": "http://www.alalam.ir/news/7724358/%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A8%D8%A7%D8%AA%D8%B1%D9%8A%D9%88%D8%AA-%D9%81%D9%8A-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B9%D9%84%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%85-%D8%A8%D8%A7%D9%84%D9%83",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/22/179789543932501000.jpg",
+   "published_at": "2026-12-22T00:18:35Z",
+   "via": "google_news",
+   "emotion": 70,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "الاعتداء الفاشل للجيش الأمريكي",
+     "text_en": "the failed assault of the American army",
+     "why_ar": "يصوّر الفعل الأمريكي عدواناً فاشلاً",
+     "why_en": "Casts the US action as a failed aggression"
+    },
+    {
+     "text": "الأعين الثاقبة للمدافعين عن إيران",
+     "text_en": "the piercing eyes of Iran's defenders",
+     "why_ar": "لغة تمجيدية للقوات الإيرانية",
+     "why_en": "Glorifying language for Iranian forces"
+    },
+    {
+     "text": "ردٍّ قاطع دون مجاملة أو تهاون",
+     "text_en": "a decisive response without compromise or leniency",
+     "why_ar": "لغة تهديدية",
+     "why_en": "Threatening language"
+    }
+   ],
+   "framing_ar": "ينقل بيان الحرس كاملاً ويقدّم الضربة ردّاً مشروعاً على عدوان أمريكي.",
+   "framing_en": "Relays the IRGC statement in full, framing the strike as legitimate retaliation for US aggression."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GbGhKLU9VYjNpZmw4MlM0UjYwM0tlOGFXX3VxUnNXMTh3YWlNdDZEaEJzYzlDNjdGVG93TjJFWFBFZ0xyM3lUcA?oc=5",
+   "title": "الحرس الثوري: استهداف منظومة \"باتريوت\" في قاعدة علي السالم رداً على العدوان الأمريكي على جاسك",
+   "title_en": "Revolutionary Guard: Targeting of \"Patriot\" system at Ali Al-Salem base in response to American aggression on Jask",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/316852",
+   "published_at": "2026-12-21T23:21:30Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "العدوان الأمريكي",
+     "text_en": "the American aggression",
+     "why_ar": "يصف الفعل الأمريكي بالعدوان",
+     "why_en": "Labels the US action as aggression"
+    }
+   ],
+   "framing_ar": "يقدّم الضربة ردّاً على عدوان أمريكي على جاسك.",
+   "framing_en": "Frames the strike as a response to US aggression on Jask.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "وقع هجوم إيراني طال الكويت.",
+   "text_en": "An Iranian attack involving Kuwait took place.",
+   "highlights_ar": [
+    "هجوم إيراني",
+    "الكويت"
+   ],
+   "highlights_en": [
+    "Iranian attack",
+    "Kuwait"
+   ]
+  },
+  {
+   "text_ar": "الحرس الثوري هو الجهة التي أعلنت تنفيذ الضربة، ولم تنفِ أي وسيلة ذلك.",
+   "text_en": "The IRGC announced the strike, and no outlet denied it.",
+   "highlights_ar": [
+    "الحرس الثوري"
+   ],
+   "highlights_en": [
+    "IRGC"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الضربة جاءت ردّاً على عدوان أمريكي على مواقع في جاسك وانتهاك للمجال الجوي الإيراني.",
+   "claim_en": "The strike was retaliation for a US attack on sites in Jask and a violation of Iranian airspace.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-masirah"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news"
+   ]
+  },
+  {
+   "claim_ar": "الهدف كان منظومة باتريوت الأمريكية في القاعدة لا الكويت نفسها.",
+   "claim_en": "The target was the Patriot system at the base, not Kuwait itself.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-masirah"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الضربة الإيرانية",
+   "concept_en": "The Iranian strike",
+   "terms": [
+    {
+     "term": "استهداف",
+     "term_en": "targeting",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "الهجوم الإيراني العدواني",
+     "term_en": "the aggressive Iranian attack",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "هجوم إيراني",
+     "term_en": "Iranian attack",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الفعل الأمريكي في جاسك",
+   "concept_en": "US action at Jask",
+   "terms": [
+    {
+     "term": "العدوان الأمريكي",
+     "term_en": "the American aggression",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "الاعتداء الفاشل للجيش الأمريكي",
+     "term_en": "the failed assault of the American army",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "uae",
+   "villain_ar": "إيران",
+   "villain_en": "Iran",
+   "victim_ar": "الكويت",
+   "victim_en": "Kuwait",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الجيش الأمريكي",
+   "villain_en": "The US military",
+   "victim_ar": "إيران",
+   "victim_en": "Iran",
+   "hero_ar": "الحرس الثوري",
+   "hero_en": "The IRGC"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran's IRGC carried out the strike).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحرس الثوري الإيراني نفّذ الضربة)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran's IRGC carried out the strike).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحرس الثوري الإيراني نفّذ الضربة)."
+  }
+ ],
+ "quiz": {
+  "article_index": 3,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "الحرس الثوري: استهداف منظومة \"باتريوت\" في قاعدة علي السالم رداً على العدوان الأمريكي على جاسك",
+  "headline_en": "Revolutionary Guard: Targeting of \"Patriot\" system at Ali Al-Salem base in response to American aggression on Jask",
+  "why_en": "The headline describes the strike as a response to \"the American aggression on Jask,\" adopting the IRGC's retaliation framing and labeling the US action as aggression.",
+  "why_ar": "يصف العنوان الضربة بأنها \"رد على العدوان الأمريكي على جاسك\"، متبنياً رواية الحرس الثوري عن الرد وواصفاً الفعل الأمريكي بالعدوان."
+ }
+}

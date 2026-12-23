@@ -1,133 +1,69 @@
 {
  "id": "477298a1e89a",
  "headline_ar": "تعيين صدام حفتر قائداً عاماً للجيش في شرق ليبيا بين ترحيب خارجي ورفض في طرابلس",
- "headline_en": "Saddam Haftar named eastern Libya army commander, welcomed abroad and rejected in Tripoli",
- "summary_ar": "عيّن مجلس النواب الليبي في بنغازي صدام حفتر قائداً عاماً للجيش في شرق ليبيا خلفاً لوالده خليفة حفتر، بترشيح من الأخير، وألغى منصب نائب القائد العام. رحّب المبعوث الأمريكي مسعد بولس بالخطوة، فيما رفضها المجلس الأعلى للدولة في طرابلس بوصفها إجراءً أحادياً.",
- "summary_en": "Libya's House of Representatives in Benghazi named Saddam Haftar general commander of the eastern army, succeeding his father Khalifa Haftar on his nomination, and abolished the deputy commander post. US envoy Massad Boulos welcomed the move, while the Tripoli-based High Council of State rejected it as unilateral.",
+ "headline_en": "Saddam Haftar named commander of eastern Libya's army amid foreign welcome and Tripoli rejection",
+ "summary_ar": "عيّن مجلس النواب في شرق ليبيا صدام حفتر قائداً عاماً للجيش خلفاً لوالده خليفة حفتر، مع إلغاء منصب نائب القائد العام الذي كان يشغله. رحّب المبعوث الأميركي مسعد بولس بالخطوة، فيما رفضها المجلس الأعلى للدولة في طرابلس معتبراً إياها خطوة أحادية تعمّق الانقسام.",
+ "summary_en": "Eastern Libya's House of Representatives appointed Saddam Haftar general commander of the army, succeeding his father Khalifa Haftar, and abolished the deputy commander post he held. US envoy Massad Boulos welcomed the move, while the Tripoli-based High Council of State rejected it as a unilateral step deepening division.",
  "first_seen": "2026-12-21T17:50:47Z",
- "last_updated": "2026-12-22T23:33:07Z",
- "article_count": 8,
- "outlet_count": 7,
+ "last_updated": "2026-12-22T21:23:31Z",
+ "article_count": 5,
+ "outlet_count": 4,
  "coverage": {
-  "qatar": 1,
   "european": 1,
-  "uae": 1,
   "iran-allies": 2,
-  "saudi-arabia": 1,
   "united-states": 2
  },
  "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "uae",
   "israel",
   "independent"
  ],
- "blindspot": {
-  "kind": "ignored",
-  "camps": [
-   "israel"
-  ],
-  "note_en": "Widely covered, but not by Israeli outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية."
- },
+ "blindspot": null,
  "emotion_avg": 18,
  "emotion_by_camp": {
-  "qatar": 25,
-  "european": 15,
-  "uae": 25,
-  "iran-allies": 18,
-  "saudi-arabia": 20,
+  "european": 12,
+  "iran-allies": 26,
   "united-states": 12
  },
  "tags": [
   "Libya",
   "Haftar",
   "Military",
-  "Politics"
+  "US diplomacy"
  ],
  "tags_ar": [
   "ليبيا",
   "حفتر",
   "الجيش",
-  "السياسة"
+  "الدبلوماسية الأميركية"
  ],
  "image": {
-  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921446.jpeg.webp?VersionId=ehZRohZoI5ldsD1iA4azG0SbRxKh82cd",
-  "outlet_id": "asharq-al-awsat",
-  "article_url": "https://aawsat.com/node/5355746"
+  "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/91e2/live/08bdd330-fe21-11f1-b462-6bbda1ac84cb.png",
+  "outlet_id": "bbc-news-arabic",
+  "article_url": "https://www.bbc.com/arabic/articles/ck8ddjeq2rd2o?at_medium=RSS&at_campaign=rss"
  },
  "articles": [
-  {
-   "outlet_id": "al-jazeera-arabic",
-   "url": "https://www.aljazeera.net/news/2026/12/23/%d8%b1%d8%ba%d9%85-%d8%a7%d9%84%d8%b1%d9%81%d8%b6-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a-%d8%aa%d8%b1%d8%ad%d9%8a%d8%a8-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d9%85%d8%b5%d8%b1%d9%8a?traffic_source=rss",
-   "title": "ترحيب أمريكي ومصري بتعيين صدام حفتر قائدا لقوات شرق ليبيا",
-   "title_en": "US and Egyptian welcome for appointing Saddam Haftar commander of eastern Libya's forces",
-   "image": "https://www.aljazeera.net/wp-content/uploads/2025/07/774-1753646062.png?resize=1920%2C1440",
-   "published_at": "2026-12-22T23:33:07Z",
-   "via": "rss",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "ترسيخ نفوذ العائلة",
-     "text_en": "entrenching the family's influence",
-     "why_ar": "يصوّر التعيين كتوريث عائلي للسلطة",
-     "why_en": "Frames the appointment as dynastic consolidation"
-    },
-    {
-     "text": "توارث النفوذ",
-     "text_en": "inheritance of influence",
-     "why_ar": "اقتباس يوحي بالتوريث",
-     "why_en": "Quoted phrase implying hereditary rule"
-    }
-   ],
-   "framing_ar": "يقابل الترحيب الأمريكي والمصري برفض طرابلس ويبرز تمدد نفوذ عائلة حفتر.",
-   "framing_en": "Contrasts US and Egyptian welcome with Tripoli's rejection and highlights Haftar family influence."
-  },
   {
    "outlet_id": "bbc-news-arabic",
    "url": "https://www.bbc.com/arabic/articles/ck8ddjeq2rd2o?at_medium=RSS&at_campaign=rss",
    "title": "بين الترحيب والرفض.. ماذا يعني تعيين صدام حفتر قائداً للجيش في شرق ليبيا؟",
-   "title_en": "Between welcome and rejection.. what does appointing Saddam Haftar army commander in eastern Libya mean?",
+   "title_en": "Between welcome and rejection.. What does Saddam Haftar's appointment as army commander in eastern Libya mean?",
    "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/91e2/live/08bdd330-fe21-11f1-b462-6bbda1ac84cb.png",
    "published_at": "2026-12-22T21:23:31Z",
    "via": "rss",
-   "emotion": 15,
+   "emotion": 12,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تحليل متوازن يعرض الرفض الليبي والترحيب الدولي وأدوار مصر وتركيا.",
-   "framing_en": "Balanced explainer weighing Libyan rejection, international welcome and Egyptian and Turkish roles."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1912992-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%82%D8%A7%D8%A6%D8%AF%D8%A7-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%86%D9%82%D8%B3%D8%A7%D9%85%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7",
-   "title": "صدام حفتر قائدا للجيش.. هل يفجر القرار انقساما جديدا؟",
-   "title_en": "Saddam Haftar army commander.. will the decision ignite a new split?",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912990/1200/630/1-1912990.jpg",
-   "published_at": "2026-12-22T19:32:15Z",
-   "via": "rss",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "هل يفجر القرار انقساما جديدا",
-     "text_en": "will the decision ignite a new split",
-     "why_ar": "صياغة مثيرة في العنوان",
-     "why_en": "Dramatic headline wording"
-    },
-    {
-     "text": "واقع صعود صدام حفتر",
-     "text_en": "the reality of Saddam Haftar's rise",
-     "why_ar": "يقدّم صعوده كأمر واقع لا يُرد",
-     "why_en": "Presents his rise as an irreversible fact"
-    }
-   ],
-   "framing_ar": "يصوّر الخلاف كإجرائي ويبرز دعم التعيين وإمكان توحيده للجيش.",
-   "framing_en": "Casts the dispute as procedural and stresses backing for the appointment and its unifying potential."
+   "framing_ar": "يقدّم التعيين كخطوة تثير تساؤلات حول توحيد المؤسسات، موازناً بين الرفض المحلي والترحيب الأميركي والمصري.",
+   "framing_en": "Presents the appointment as raising questions about institutional unification, balancing domestic rejection with US and Egyptian welcome."
   },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxNMjJJN0hTcVZ1UFc1OXNYQmJ0cUYyc0twajBrYjczMHEwd2xSQVp4eEZmUF96QWh6VWQ2d0dLeExRblpXd0ZBck5oTTdJV1dlUHhGWERDQkVkRmFlQVlvYzlvc044MFZvckg3cGFJM0U1c1JwcHVXTkJuSHVqbGJmTXJHbXNWN0FqTy1YNUhoRE9NZDNPYTUxR1AxelVGdms2OHF1WkRhRFduMjg0TjI2WW01WDRULVBKeG04NUJVVGxwN2dobUlvZnY4ek5hVXdnM2FWenR1al9UYXdEREctRjljb000M2ZZUkhIX1VONVdyNE00UURxZjlxZTVqOVFZZkYxSy0xakxWaWpVX0d1X3FxNUdPZEEyaUZweXpUcG9CbV85bWVpQVE4d1RYUUNIRUl5SVA5RGdVVFYtQm5jcTM3OWJnSXdwQjdGOW02R1V6UTVJVTlmLW5mZGczVEJhNmR2c0JnaDlwT09PUU44QkVNb2ZPNEQwblluVjFaNHA5ZDJROEZSSmZNc3NmeExxZHk1b1g1RE9WSlhya3pydFBwZE9rb3dfekF0bE5IOVBKUllELWNtV2dkUmhPRUxxTEtJRnhYaWZjT1RIVWVjZjd5cGhXWnhQMlhxRGMxTkZoN0dVY2dxWldYcGQ2dU9sel9pYXVMTmU?oc=5",
    "title": "ليبيا: المجلس الأعلى للدولة يرفض تعيين صدام حفتر قائداً للجيش ويعتزم اللجوء للقضاء",
-   "title_en": "Libya: High Council of State rejects appointing Saddam Haftar army commander and plans to go to court",
+   "title_en": "Libya: High Council of State rejects Saddam Haftar's appointment as army commander and plans to go to court",
    "image": "",
    "publisher_url": "https://staging-ar.almayadeen.net/news/politics/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%8A%D8%B1%D9%81%D8%B6-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%82%D8%A7%D8%A6%D8%AF%D8%A7-%D9%84%D9%84%D8%AC%D9%8A%D8%B4",
    "photo": "https://media-front.almayadeen.net/media/image/2026/12/22/b79c968a-7623-4537-9b45-82f4f0764e55.jpg?width=1000",
@@ -137,58 +73,55 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "رفضه القاطع",
-     "text_en": "its categorical rejection",
-     "why_ar": "يشدد على حدة الرفض",
-     "why_en": "Emphasizes the firmness of the rejection"
-    },
-    {
      "text": "\"الجيش الوطني الليبي\"",
      "text_en": "the \"Libyan National Army\" (in quotes)",
-     "why_ar": "علامات التنصيص تشكك في التسمية",
-     "why_en": "Scare quotes distance the outlet from the name"
+     "why_ar": "وضع الاسم بين مزدوجين يوحي بالتشكيك في صفته الوطنية.",
+     "why_en": "Scare quotes imply doubt about its national status."
+    },
+    {
+     "text": "رفضه القاطع",
+     "text_en": "its categorical rejection",
+     "why_ar": "يبرز حدة الموقف الرافض.",
+     "why_en": "Emphasises the force of the opposition."
     }
    ],
-   "framing_ar": "يتصدر الرفض في طرابلس، مع الترحيب الأمريكي وصمت مصر وتركيا.",
-   "framing_en": "Leads with Tripoli's rejection, noting US welcome and Egyptian and Turkish silence."
+   "framing_ar": "يركّز على رفض طرابلس وتحذيرها من تعميق الانقسام، مع الإشارة إلى الترحيب الأميركي.",
+   "framing_en": "Centres Tripoli's rejection and warnings of deeper division, noting the US welcome."
   },
   {
    "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNai1vYV9oc0xibE83T3lFZWJRX1pnemVqbEpRNThIT3BwTmZ3S1VZREI2RFpVWjJ1cVlPTzZocXlEV2NuYklEeUd0c0plbGFuMlNyYk91MUZoSlhUUjd0dXBORmU3QjFnS1BxVW1ZVUpFclNHMXNrNkNpSVBzRGpFa2RjXzBENEwyUUYwZFdQRXAxbnhqRnpsMnBMRUFvZjJkN3lnWmhYZ3BNS1RFbXo4eXVIeVVxQjBiYktHbmt3c1F5LW5IS1gxQTJkUnVVYVRWN2lsbWJ4eGF1Q0x3WUlFbVZiekRjVlR1LXVZYWFEenlnMG4xd0RKc1ZiZXNScGE3d0ZFOENIRFpWTmxJNC1ndDVVSER6blI2QkhLUnQza3pWVDlNcFNpSlhTVExsVFBvR3B6QkZCVXN6bS1pYVVYb2R3RXlIeWF3ZkFUMTU3Z2lSUHVYOVI2c2Z0ZFNGSmVKX1l3eHNmRzUzMlFUdHJNNVMwWFA3QS1HdTRmX2FCX2JlRmlidDFBVDhuRGtmUnB0X1o0YUtyY1hva19hdXp3QWRxREhyS0ptbnpsVHlKSEJTZzl4WmFLVVJjRnUzRGZIUlNFTS1qazhFclN1ZGNKR3M1V2Z0UDdfa0hKUzJNcw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxPcERkSTRBYWhwRXBkTUpPeW9xNkdIbHBsMFRFN3YwbkV5STVvdl9nSlVXWXBpWGNiZkRDT0dJWG5hTE50c1FwSnZMNmd5cnNMZmZ2eGJLSHlodEt3YXNhMEpZS2NNUE1vSnhPN0VNYWp1aDlNTTJJbXJMMnk2TThFMjJnZ0FlWm02N3JTa01aTk1obGtmaDBnZVQ5OHEyM3BkQ3Y3R0ZLcTFUTDRESkFzNE9wSDVOMnZwdGtuaTF0RnJmSDZ3VWZ1eVZubDFMeU82RUFNZWg4bXVMMnRxbDNlLUpxejR5T0dpb1NVSlBqdVJSbmhGREFEc1V4VlRRZEItcjlNZENYd2FpQ3JwaGdxQ2VrSU4zNTZGbWFMWjVXU3ZmQ2xEdTNpRjdBZ2FqdFhERk5tbU9JeDNjcjRjN1UyQkUyZ3lQV1lFVHU0NUt0SEhWLUFEMGpBTzlsdmhFUmcyY2V4ZzFYNkIzcW5QQmtRcmVPM2pzZHZidFgxNXRtcGkzeUtxOERhWlgzRDBFQ2ltcS1wT1RaNVNfUG1KVk9RUFRmVnVsRkFTN2NsNDNIakRDLWl4OU83ZUlhVE9rLW4wTXF0dGVrRTlwbkNxUWJUcU1ZUnJ5VTNhMFBjbVN4ekFCbVBDNl9heg?oc=5",
    "title": "واشنطن ترحب بتعيين صدام حفتر قائداً لـ\"الجيش الوطني الليبي\"",
-   "title_en": "Washington welcomes appointment of Saddam Haftar as commander of the \"Libyan National Army\"",
+   "title_en": "Washington welcomes Saddam Haftar's appointment as commander of the \"Libyan National Army\"",
    "image": "",
-   "publisher_url": "https://www.almayadeen.net/news/politics/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B1%D8%AD%D8%A8-%D8%A8%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%82%D8%A7%D8%A6%D8%AF%D8%A7-%D9%84%D9%80-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A",
-   "published_at": "2026-12-22T12:34:36Z",
+   "publisher_url": "https://staging-ar.almayadeen.net/news/politics/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B1%D8%AD%D8%A8-%D8%A8%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%82%D8%A7%D8%A6%D8%AF%D8%A7-%D9%84%D9%80-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A",
+   "photo": "https://media-front.almayadeen.net/media/image/2025/5/5/716fc6e1-fa89-4138-bbb0-f76be5ced662.jpg?v=3&width=1000",
+   "published_at": "2026-12-22T13:32:04Z",
    "via": "google_news",
-   "emotion": 10,
+   "emotion": 28,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "\"الجيش الوطني الليبي\"",
-     "text_en": "the \"Libyan National Army\" (in quotes)",
-     "why_ar": "علامات التنصيص تشكك في التسمية",
-     "why_en": "Scare quotes distance the outlet from the name"
+     "text": "تكرّس قبضة صدام حفتر على السلطة",
+     "text_en": "entrenches Saddam Haftar's grip on power",
+     "why_ar": "اقتباس يصوّر التعيين كتعزيز لسلطة فردية.",
+     "why_en": "Quote casts the move as consolidating personal power."
+    },
+    {
+     "text": "بنية سلطوية تهيمن على مختلف جوانب الحياة",
+     "text_en": "an authoritarian structure dominating all aspects of life",
+     "why_ar": "وصف سلبي للجيش في برقة.",
+     "why_en": "Negative depiction of the army in Cyrenaica."
+    },
+    {
+     "text": "\"الشرق الأوسط\"",
+     "text_en": "the \"Middle East\" (in quotes)",
+     "why_ar": "التشكيك في المصطلح الجغرافي الغربي.",
+     "why_en": "Signals distance from a Western geographic term."
     }
    ],
-   "framing_ar": "خبر قصير يركز على التأييد الأمريكي.",
-   "framing_en": "Brief item focused on US endorsement.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5355746",
-   "title": "تكليف صدام حفتر بقيادة الجيش يكشف تباين المواقف بغرب ليبيا",
-   "title_en": "Assigning Saddam Haftar to lead the army reveals divergent positions in western Libya",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921446.jpeg.webp?VersionId=ehZRohZoI5ldsD1iA4azG0SbRxKh82cd",
-   "published_at": "2026-12-22T17:55:38Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يركز على انقسام المعسكر الغربي ووجود تأييد للتعيين في طرابلس ومصراتة.",
-   "framing_en": "Focuses on divisions in the western camp and support for the appointment in Tripoli and Misrata."
+   "framing_ar": "يعرض الترحيب الأميركي ثم يوازنه بآراء خبراء تحذّر من ترسيخ السلطة وتقويض التوحيد.",
+   "framing_en": "Reports the US welcome, then balances it with experts warning of power consolidation and undermined unification."
   },
   {
    "outlet_id": "cnn-arabic",
@@ -199,11 +132,11 @@
    "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/22/the-egyptian-army-congratulates-saddam-hafta-commander-in-chief-libyan-army",
    "published_at": "2026-12-22T17:08:41Z",
    "via": "google_news",
-   "emotion": 10,
+   "emotion": 5,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر قصير يبرز التهنئة المصرية.",
-   "framing_en": "Brief item highlighting Egypt's congratulations.",
+   "framing_ar": "يقتصر على التهنئة المصرية كرد فعل إقليمي.",
+   "framing_en": "Limited to Egypt's congratulations as a regional reaction.",
    "photo": "",
    "photo_tries": 1
   },
@@ -216,66 +149,68 @@
    "publisher_url": "https://www.al-monitor.com/ar/originals/2026/12/sdam-hftr-yuntkhb-qaydaan-jdydaan-lljysh-fy-shrq-lybya-khlfaan-lwaldh-ma-yjb",
    "published_at": "2026-12-21T17:50:47Z",
    "via": "google_news",
-   "emotion": 15,
+   "emotion": 18,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "عملية الخلافة داخل الأسرة",
-     "text_en": "succession process within the family",
-     "why_ar": "يصوّر الحدث كتوريث عائلي",
-     "why_en": "Frames the event as family succession"
+     "text_en": "the succession process within the family",
+     "why_ar": "يصوّر التعيين كتوريث عائلي.",
+     "why_en": "Frames the appointment as dynastic inheritance."
+    },
+    {
+     "text": "الأسرة التي سيطرت على جزء كبير من شرق وجنوب ليبيا",
+     "text_en": "the family that has controlled much of eastern and southern Libya",
+     "why_ar": "يركّز على سيطرة عائلية لا مؤسسية.",
+     "why_en": "Stresses family rather than institutional control."
     }
    ],
-   "framing_ar": "يقدّم التعيين كإضفاء طابع رسمي على خلافة عائلية مع تشكيك في الإعلان الرسمي.",
-   "framing_en": "Presents the move as formalizing a family succession, noting uncertainty over the official announcement.",
+   "framing_ar": "يقدّم الخطوة كإضفاء طابع رسمي على خلافة عائلية، مع التنبيه إلى غموض تفاصيل التصويت.",
+   "framing_en": "Presents the move as formalising family succession, noting unclear voting details.",
    "photo": "",
    "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "عيّن مجلس النواب الليبي صدام حفتر قائداً عاماً للجيش خلفاً لوالده خليفة حفتر.",
-   "text_en": "The Libyan House of Representatives appointed Saddam Haftar general commander, succeeding his father Khalifa Haftar.",
+   "text_ar": "عُيّن صدام حفتر قائداً عاماً للجيش في شرق ليبيا خلفاً لوالده خليفة حفتر.",
+   "text_en": "Saddam Haftar was appointed general commander of the army in eastern Libya, succeeding his father Khalifa Haftar.",
    "highlights_ar": [
-    "مجلس النواب الليبي",
     "صدام حفتر",
-    "خليفة حفتر"
+    "خلفاً لوالده خليفة حفتر"
    ],
    "highlights_en": [
-    "Libyan House of Representatives",
     "Saddam Haftar",
-    "Khalifa Haftar"
+    "succeeding his father Khalifa Haftar"
    ]
   },
   {
-   "text_ar": "ألغى القرار منصب نائب القائد العام الذي كان يشغله صدام منذ أغسطس 2025.",
-   "text_en": "The decision abolished the deputy commander post Saddam had held since August 2025.",
+   "text_ar": "صدر القرار عن مجلس النواب في شرق ليبيا يوم الاثنين.",
+   "text_en": "The decision came from eastern Libya's House of Representatives on Monday.",
+   "highlights_ar": [
+    "مجلس النواب",
+    "الاثنين"
+   ],
+   "highlights_en": [
+    "House of Representatives",
+    "Monday"
+   ]
+  },
+  {
+   "text_ar": "كان صدام يشغل منصب نائب القائد العام منذ 2025، وقد أُلغي هذا المنصب.",
+   "text_en": "Saddam had held the deputy commander post since 2025, and that post was abolished.",
    "highlights_ar": [
     "نائب القائد العام",
-    "أغسطس 2025"
+    "2025"
    ],
    "highlights_en": [
     "deputy commander",
-    "August 2025"
+    "2025"
    ]
   },
   {
-   "text_ar": "رفض المجلس الأعلى للدولة في طرابلس القرار بوصفه إجراءً أحادياً يهدد توحيد المؤسسة العسكرية.",
-   "text_en": "The High Council of State in Tripoli rejected the decision as a unilateral step threatening military unification.",
-   "highlights_ar": [
-    "المجلس الأعلى للدولة",
-    "طرابلس",
-    "إجراءً أحادياً"
-   ],
-   "highlights_en": [
-    "High Council of State",
-    "Tripoli",
-    "unilateral step"
-   ]
-  },
-  {
-   "text_ar": "وصف المبعوث الأمريكي مسعد بولس التعيين بأنه \"فرصة مهمة\" للحوار وتوحيد المؤسسات.",
-   "text_en": "US envoy Massad Boulos called the appointment an \"important opportunity\" for dialogue and unifying institutions.",
+   "text_ar": "رحّب المبعوث الأميركي مسعد بولس بالتعيين ووصفه بأنه \"فرصة مهمة\" لتوحيد المؤسسات.",
+   "text_en": "US envoy Massad Boulos welcomed the appointment, calling it an \"important opportunity\" to unify institutions.",
    "highlights_ar": [
     "مسعد بولس",
     "\"فرصة مهمة\""
@@ -286,30 +221,30 @@
    ]
   },
   {
-   "text_ar": "دعا المجلس الأعلى إلى تفعيل اللجنة العسكرية المشتركة (5+5).",
-   "text_en": "The High Council called for activating the 5+5 Joint Military Committee.",
+   "text_ar": "رفض المجلس الأعلى للدولة في طرابلس القرار بوصفه خطوة أحادية.",
+   "text_en": "The Tripoli-based High Council of State rejected the decision as unilateral.",
    "highlights_ar": [
-    "اللجنة العسكرية المشتركة (5+5)"
+    "المجلس الأعلى للدولة",
+    "أحادية"
    ],
    "highlights_en": [
-    "5+5 Joint Military Committee"
+    "High Council of State",
+    "unilateral"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الجيش المصري هنّأ صدام حفتر بمنصبه الجديد.",
-   "claim_en": "The Egyptian army congratulated Saddam Haftar on his new post.",
+   "claim_ar": "هنّأ الجيش المصري صدام حفتر بتوليه المنصب.",
+   "claim_en": "Egypt's army congratulated Saddam Haftar on taking the post.",
    "asserted_by": [
     "european",
-    "qatar",
     "united-states"
    ],
    "disputed_by": [
     "iran-allies"
    ],
    "asserted_by_outlets": [
-    "al-jazeera-arabic",
     "bbc-news-arabic",
     "cnn-arabic"
    ],
@@ -318,124 +253,72 @@
    ]
   },
   {
-   "claim_ar": "الاعتراض يتعلق بآلية القرار لا بشخص صدام حفتر.",
-   "claim_en": "The objection concerns the decision's procedure, not Saddam Haftar himself.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "iran-allies",
-    "qatar"
-   ],
-   "asserted_by_outlets": [
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-jazeera-arabic",
-    "al-mayadeen"
-   ]
-  },
-  {
-   "claim_ar": "بيان المجلس الأعلى للدولة لا يعبّر عن موقف رسمي نهائي لأنه لم يصدر في جلسة عامة.",
-   "claim_en": "The High Council's statement is not its final official position since it was not issued in a plenary session.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "european",
-    "iran-allies",
-    "qatar",
-    "saudi-arabia"
-   ],
-   "asserted_by_outlets": [
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-jazeera-arabic",
-    "al-mayadeen",
-    "asharq-al-awsat",
-    "bbc-news-arabic"
-   ]
-  },
-  {
-   "claim_ar": "التعيين يرسّخ خلافة عائلية ونفوذ أسرة حفتر.",
-   "claim_en": "The appointment entrenches a family succession and Haftar family influence.",
-   "asserted_by": [
-    "qatar",
-    "united-states"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "al-jazeera-arabic",
-    "al-monitor"
-   ],
-   "disputed_by_outlets": [
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "حُدد موعد أداء اليمين أو تسلّم المهام في 28 ديسمبر.",
-   "claim_en": "The swearing-in or handover was set for 28 December.",
+   "claim_ar": "تحدّد موعد أداء اليمين أو تسلّم المهام في 28 ديسمبر.",
+   "claim_en": "The oath or handover was set for 28 December.",
    "asserted_by": [
     "european",
-    "iran-allies",
-    "qatar"
+    "iran-allies"
    ],
    "disputed_by": [
     "united-states"
    ],
    "asserted_by_outlets": [
-    "al-jazeera-arabic",
     "al-mayadeen",
     "bbc-news-arabic"
    ],
    "disputed_by_outlets": [
     "al-monitor"
    ]
+  },
+  {
+   "claim_ar": "صدر التعيين بقرار من رئيس المجلس بناء على ترشيح خليفة حفتر، لا بتصويت معلن العدد.",
+   "claim_en": "The appointment was issued by the speaker on Khalifa Haftar's nomination, rather than via a vote with known tallies.",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-monitor"
+   ]
+  },
+  {
+   "claim_ar": "التعيين يكرّس خلافة عائلية وقبضة حفتر على السلطة في الشرق.",
+   "claim_en": "The appointment formalises family succession and entrenches Haftar's grip on power in the east.",
+   "asserted_by": [
+    "iran-allies",
+    "united-states"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-mayadeen",
+    "al-monitor"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "القوات التي يقودها حفتر",
-   "concept_en": "The forces Haftar commands",
+   "concept_ar": "القوات المسلحة في شرق ليبيا",
+   "concept_en": "The armed forces of eastern Libya",
    "terms": [
-    {
-     "term": "قوات شرق ليبيا",
-     "term_en": "eastern Libya forces",
-     "camps": [
-      "qatar"
-     ],
-     "outlets": [
-      "al-jazeera-arabic"
-     ]
-    },
     {
      "term": "الجيش في شرق ليبيا",
      "term_en": "the army in eastern Libya",
      "camps": [
-      "european",
-      "united-states"
+      "european"
      ],
      "outlets": [
-      "al-monitor",
       "bbc-news-arabic"
      ]
     },
     {
-     "term": "الجيش الليبي",
-     "term_en": "the Libyan army",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "\"الجيش الوطني الليبي\"",
-     "term_en": "the \"Libyan National Army\" (in quotes)",
+     "term": "\"الجيش الوطني الليبي\" (بين مزدوجين)",
+     "term_en": "the \"Libyan National Army\" (in scare quotes)",
      "camps": [
       "iran-allies",
       "united-states"
@@ -446,47 +329,69 @@
      ]
     },
     {
-     "term": "«الجيش الوطني»",
-     "term_en": "the «National Army»",
+     "term": "الجيش الوطني الليبي",
+     "term_en": "the Libyan National Army",
      "camps": [
-      "saudi-arabia"
+      "united-states"
      ],
      "outlets": [
-      "asharq-al-awsat"
+      "al-monitor"
      ]
     }
    ]
   },
   {
-   "concept_ar": "إجراء نقل القيادة",
-   "concept_en": "The act of naming the commander",
+   "concept_ar": "الجهة التي أصدرت القرار",
+   "concept_en": "The body that issued the decision",
+   "terms": [
+    {
+     "term": "مجلس النواب الليبي",
+     "term_en": "the Libyan House of Representatives",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "مجلس النواب في بنغازي",
+     "term_en": "the House of Representatives in Benghazi",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "مجلس النواب في شرق ليبيا",
+     "term_en": "the House of Representatives in eastern Libya",
+     "camps": [
+      "iran-allies",
+      "united-states"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "al-monitor"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "طبيعة انتقال القيادة",
+   "concept_en": "Nature of the leadership transfer",
    "terms": [
     {
      "term": "تعيين",
      "term_en": "appointment",
      "camps": [
       "european",
-      "iran-allies",
-      "qatar",
-      "uae"
+      "iran-allies"
      ],
      "outlets": [
-      "al-jazeera-arabic",
       "al-mayadeen",
-      "bbc-news-arabic",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "تكليف",
-     "term_en": "assignment/mandate",
-     "camps": [
-      "saudi-arabia",
-      "uae"
-     ],
-     "outlets": [
-      "asharq-al-awsat",
-      "sky-news-arabia"
+      "bbc-news-arabic"
      ]
     },
     {
@@ -498,56 +403,21 @@
      "outlets": [
       "al-monitor"
      ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "طبيعة انتقال السلطة داخل عائلة حفتر",
-   "concept_en": "Nature of the transfer within the Haftar family",
-   "terms": [
-    {
-     "term": "ترسيخ نفوذ العائلة",
-     "term_en": "entrenching the family's influence",
-     "camps": [
-      "qatar"
-     ],
-     "outlets": [
-      "al-jazeera-arabic"
-     ]
     },
     {
      "term": "عملية الخلافة داخل الأسرة",
-     "term_en": "succession process within the family",
+     "term_en": "succession within the family",
      "camps": [
       "united-states"
      ],
      "outlets": [
       "al-monitor"
      ]
-    },
-    {
-     "term": "استكمالاً لمسيرة والده",
-     "term_en": "continuation of his father's path",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
     }
    ]
   }
  ],
  "blame_map": [
-  {
-   "camp": "qatar",
-   "villain_ar": "مجلس النواب وعائلة حفتر (ضمنياً)",
-   "villain_en": "House of Representatives and Haftar family (implicitly)",
-   "victim_ar": "جهود توحيد المؤسسة العسكرية",
-   "victim_en": "Efforts to unify the military",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
   {
    "camp": "european",
    "villain_ar": "لا أحد",
@@ -558,29 +428,11 @@
    "hero_en": "none"
   },
   {
-   "camp": "uae",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "صدام حفتر بوصفه موحداً محتملاً للجيش",
-   "hero_en": "Saddam Haftar as a possible unifier of the army"
-  },
-  {
    "camp": "iran-allies",
-   "villain_ar": "مجلس النواب في بنغازي",
-   "villain_en": "House of Representatives in Benghazi",
-   "victim_ar": "مسار توحيد المؤسسة العسكرية",
-   "victim_en": "The military unification track",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "saudi-arabia",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
+   "villain_ar": "الخطوة الأحادية لمجلس النواب في الشرق (على لسان المنتقدين)",
+   "villain_en": "The eastern House's unilateral move (per quoted critics)",
+   "victim_ar": "جهود توحيد المؤسسة العسكرية",
+   "victim_en": "Efforts to unify the military",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -596,81 +448,64 @@
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 0,
-  "outlet_id": "al-jazeera-arabic",
-  "camp": "qatar",
-  "headline": "ترحيب أمريكي ومصري بتعيين صدام حفتر قائدا لقوات شرق ليبيا",
-  "headline_en": "US and Egyptian welcome for appointing Saddam Haftar commander of eastern Libya's forces",
-  "why_en": "The headline describes the force as 'forces of eastern Libya' rather than 'the army' or 'Libyan National Army', framing it as a regional militia-like force, and it leads only with foreign welcomes.",
-  "why_ar": "يصف العنوان القوة بأنها \"قوات شرق ليبيا\" بدلاً من \"الجيش\" أو \"الجيش الوطني الليبي\"، فيقدّمها كقوة مناطقية، ويقتصر على ذكر الترحيب الخارجي."
+  "article_index": 2,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "واشنطن ترحب بتعيين صدام حفتر قائداً لـ\"الجيش الوطني الليبي\"",
+  "headline_en": "Washington welcomes Saddam Haftar's appointment as commander of the \"Libyan National Army\"",
+  "why_en": "The headline leads with Washington's welcome and places \"Libyan National Army\" in quotation marks, a distancing device that signals skepticism toward the force's self-given name while spotlighting US backing.",
+  "why_ar": "يتصدّر العنوانَ ترحيبُ واشنطن، ويضع تسمية \"الجيش الوطني الليبي\" بين علامتي تنصيص، وهو أسلوب يوحي بالتحفّظ على التسمية التي تطلقها هذه القوة على نفسها، مع إبراز الدعم الأمريكي."
  },
  "visuals": {
-  "summary_en": "All five photos show Saddam Haftar himself, but in different settings: Al Jazeera shows him shaking hands with a Western diplomat, Sky News Arabia uses a civilian close-up, BBC Arabic shows him in uniform as a seated commander, Al-Mayadeen shows him saluting before a portrait of his father, and Asharq Al-Awsat shows him beside his father in camouflage.",
-  "summary_ar": "تُظهر الصور الخمس صدام حفتر نفسه، لكن في سياقات مختلفة: الجزيرة تعرضه يصافح دبلوماسياً غربياً، وسكاي نيوز عربية تستخدم صورة مقرّبة له بلباس مدني، وبي بي سي عربي تظهره قائداً جالساً بالزي العسكري، والميادين تعرضه يؤدي التحية أمام صورة والده، والشرق الأوسط تظهره بجانب والده بالزي المموّه.",
+  "summary_en": "BBC News Arabic shows Saddam Haftar seated in uniform and sunglasses, while Al-Mayadeen shows him saluting in dress uniform before a portrait of his father, and also pictures the US envoy speaking, putting Washington's welcome in focus.",
+  "summary_ar": "تعرض بي بي سي نيوز عربي صدام حفتر جالساً بالزي العسكري والنظارات الشمسية، بينما تعرضه الميادين مؤدياً التحية العسكرية أمام صورة لوالده، كما تنشر صورة للمبعوث الأمريكي متحدثاً، فتضع الترحيب الأمريكي في الواجهة.",
   "by_camp": [
    {
-    "camp": "qatar",
-    "line_en": "Al Jazeera Arabic showed Saddam Haftar in uniform shaking hands with a suited diplomat, matching its focus on foreign welcome.",
-    "line_ar": "عرضت الجزيرة صدام حفتر بالزي العسكري يصافح دبلوماسياً ببدلة، بما يتوافق مع تركيزها على الترحيب الخارجي."
-   },
-   {
     "camp": "european",
-    "line_en": "BBC News Arabic showed Saddam Haftar alone in uniform, beret and sunglasses at an official event.",
-    "line_ar": "عرضت بي بي سي عربي صدام حفتر منفرداً بالزي العسكري والقبعة والنظارة الشمسية في مناسبة رسمية."
-   },
-   {
-    "camp": "uae",
-    "line_en": "Sky News Arabia showed a civilian close-up of Saddam Haftar in a suit.",
-    "line_ar": "عرضت سكاي نيوز عربية صورة مقرّبة لصدام حفتر ببدلة مدنية."
+    "line_en": "BBC News Arabic chose a close portrait of Saddam Haftar in military uniform at an official event.",
+    "line_ar": "اختارت بي بي سي نيوز عربي صورة مقربة لصدام حفتر بالزي العسكري في مناسبة رسمية."
    },
    {
     "camp": "iran-allies",
-    "line_en": "Al-Mayadeen showed Saddam Haftar saluting in ceremonial uniform in front of a large image of his father.",
-    "line_ar": "عرضت الميادين صدام حفتر يؤدي التحية بزي تشريفي أمام صورة كبيرة لوالده."
-   },
-   {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed Saddam Haftar standing beside his father Khalifa Haftar in camouflage, putting the succession in view.",
-    "line_ar": "عرضت الشرق الأوسط صدام حفتر واقفاً بجانب والده خليفة حفتر بالزي المموّه، ما يضع انتقال القيادة أمام القارئ."
+    "line_en": "Al-Mayadeen showed Saddam Haftar saluting beside an image of his father, and the US envoy at a podium for the welcome story.",
+    "line_ar": "عرضت الميادين صدام حفتر يؤدي التحية بجوار صورة والده، والمبعوث الأمريكي أمام الميكروفون في خبر الترحيب."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "al-jazeera-arabic",
-    "camp": "qatar",
-    "url": "https://www.aljazeera.net/wp-content/uploads/2025/07/774-1753646062.png?resize=1920%2C1440",
-    "article_url": "https://www.aljazeera.net/news/2026/12/23/%d8%b1%d8%ba%d9%85-%d8%a7%d9%84%d8%b1%d9%81%d8%b6-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a-%d8%aa%d8%b1%d8%ad%d9%8a%d8%a8-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d9%85%d8%b5%d8%b1%d9%8a?traffic_source=rss",
-    "depicts": [
-     "officials",
-     "security_forces"
-    ],
-    "description_en": "Saddam Haftar in military uniform shakes hands with a man in a suit wearing a US flag pin.",
-    "description_ar": "صدام حفتر بالزي العسكري يصافح رجلاً ببدلة يضع دبوس العلم الأمريكي.",
-    "emphasis_en": "Puts diplomatic contact and foreign engagement at the centre.",
-    "emphasis_ar": "يضع التواصل الدبلوماسي والانخراط الخارجي في الواجهة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": {
-     "month": "2025-07"
-    },
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 1,
     "outlet_id": "bbc-news-arabic",
     "camp": "european",
     "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/91e2/live/08bdd330-fe21-11f1-b462-6bbda1ac84cb.png",
     "article_url": "https://www.bbc.com/arabic/articles/ck8ddjeq2rd2o?at_medium=RSS&at_campaign=rss",
     "depicts": [
-     "security_forces",
-     "officials"
+     "officials",
+     "security_forces"
     ],
-    "description_en": "Saddam Haftar sits in uniform, beret and aviator sunglasses at what appears to be a military ceremony.",
-    "description_ar": "صدام حفتر جالساً بالزي العسكري والقبعة والنظارة الشمسية فيما يبدو مراسم عسكرية.",
-    "emphasis_en": "Presents him as a stern military commander.",
-    "emphasis_ar": "يقدّمه قائداً عسكرياً صارم الملامح.",
+    "description_en": "Saddam Haftar sits in a green military uniform, beret and mirrored sunglasses at what appears to be an official ceremony.",
+    "description_ar": "صدام حفتر جالساً بزي عسكري أخضر وقبعة ونظارات شمسية عاكسة في ما يبدو مناسبة رسمية.",
+    "emphasis_en": "Puts the newly appointed commander's military persona at the centre.",
+    "emphasis_ar": "تضع الصورة الشخصية العسكرية للقائد المعيّن حديثاً في المركز.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "al-mayadeen",
+    "camp": "iran-allies",
+    "url": "https://media-front.almayadeen.net/media/image/2026/12/22/b79c968a-7623-4537-9b45-82f4f0764e55.jpg?width=1000",
+    "article_url": "https://staging-ar.almayadeen.net/news/politics/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%8A%D8%B1%D9%81%D8%B6-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%82%D8%A7%D8%A6%D8%AF%D8%A7-%D9%84%D9%84%D8%AC%D9%8A%D8%B4",
+    "depicts": [
+     "officials",
+     "security_forces"
+    ],
+    "description_en": "Saddam Haftar salutes in a dress uniform and peaked cap, with a large image of Khalifa Haftar saluting behind him.",
+    "description_ar": "صدام حفتر يؤدي التحية العسكرية بزي رسمي وقبعة، وخلفه صورة كبيرة لخليفة حفتر يؤدي التحية.",
+    "emphasis_en": "Highlights the father-to-son succession by framing the son against the father's image.",
+    "emphasis_ar": "تبرز انتقال القيادة من الأب إلى الابن بوضع الابن أمام صورة والده.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -679,57 +514,17 @@
    },
    {
     "article_index": 2,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/22/1912990/1200/630/1-1912990.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1912992-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%82%D8%A7%D8%A6%D8%AF%D8%A7-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%86%D9%82%D8%B3%D8%A7%D9%85%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Close-up of Saddam Haftar in a dark suit and tie, smiling slightly.",
-    "description_ar": "صورة مقرّبة لصدام حفتر ببدلة داكنة وربطة عنق مع ابتسامة خفيفة.",
-    "emphasis_en": "Shows him in a civilian, politician-like image rather than military dress.",
-    "emphasis_ar": "يُظهره بصورة مدنية أقرب إلى السياسي بدلاً من الزي العسكري.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 3,
     "outlet_id": "al-mayadeen",
     "camp": "iran-allies",
-    "url": "https://media-front.almayadeen.net/media/image/2026/12/22/b79c968a-7623-4537-9b45-82f4f0764e55.jpg?width=1000",
-    "article_url": "https://staging-ar.almayadeen.net/news/politics/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%8A%D8%B1%D9%81%D8%B6-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%82%D8%A7%D8%A6%D8%AF%D8%A7-%D9%84%D9%84%D8%AC%D9%8A%D8%B4",
+    "url": "https://media-front.almayadeen.net/media/image/2025/5/5/716fc6e1-fa89-4138-bbb0-f76be5ced662.jpg?v=3&width=1000",
+    "article_url": "https://staging-ar.almayadeen.net/news/politics/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B1%D8%AD%D8%A8-%D8%A8%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%82%D8%A7%D8%A6%D8%AF%D8%A7-%D9%84%D9%80-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A",
     "depicts": [
-     "security_forces",
      "officials"
     ],
-    "description_en": "Saddam Haftar salutes in ceremonial uniform before a large poster of Khalifa Haftar saluting.",
-    "description_ar": "صدام حفتر يؤدي التحية بزي تشريفي أمام ملصق كبير لخليفة حفتر وهو يؤدي التحية.",
-    "emphasis_en": "Puts the father-son line of command in front of the reader.",
-    "emphasis_ar": "يضع تسلسل القيادة من الأب إلى الابن أمام القارئ.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 5,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921446.jpeg.webp?VersionId=ehZRohZoI5ldsD1iA4azG0SbRxKh82cd",
-    "article_url": "https://aawsat.com/node/5355746",
-    "depicts": [
-     "security_forces",
-     "officials"
-    ],
-    "description_en": "Khalifa Haftar waves from a vehicle beside Saddam Haftar, both in camouflage and berets.",
-    "description_ar": "خليفة حفتر يلوّح من مركبة بجانب صدام حفتر، وكلاهما بالزي المموّه والقبعات.",
-    "emphasis_en": "Shows the two side by side, highlighting continuity of leadership.",
-    "emphasis_ar": "يُظهر الاثنين جنباً إلى جنب، مبرزاً استمرارية القيادة.",
+    "description_en": "A man in a suit and glasses, apparently US envoy Massad Boulos, speaks into a microphone before a US Embassy backdrop.",
+    "description_ar": "رجل ببدلة ونظارات، يبدو أنه المبعوث الأمريكي مسعد بولس، يتحدث أمام ميكروفون وخلفه شعار السفارة الأمريكية.",
+    "emphasis_en": "Puts the US welcome of the appointment in front of the reader.",
+    "emphasis_ar": "تضع الترحيب الأمريكي بالتعيين أمام القارئ.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
