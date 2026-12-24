@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:19:40Z",
+ "generated_at": "2026-12-24T14:05:14Z",
  "window_hours": 48,
  "stories": [
   {
@@ -52,98 +52,153 @@
    }
   },
   {
-   "id": "8ba7655a4faf",
-   "headline_ar": "بدء سريان هدنة عيد الميلاد بين روسيا وأوكرانيا بعد ضربات روسية دامية",
-   "headline_en": "Russia-Ukraine Christmas truce takes effect after deadly Russian strikes",
-   "summary_ar": "دخلت مساء الأربعاء هدنة لمدة 48 ساعة بين روسيا وأوكرانيا بمناسبة عيد الميلاد، وهي الأولى من ثلاث هدن تم التوصل إليها بوساطة أمريكية. وسبقتها ضربات روسية واسعة على كييف وزابوريجيا ومدن أخرى أوقعت قتلى، فيما تعهد الطرفان بالالتزام بالهدنة والرد على أي خرق.",
-   "summary_en": "A 48-hour Christmas truce between Russia and Ukraine took effect on Wednesday evening, the first of three US-brokered holiday truces. It was preceded by large Russian strikes on Kyiv, Zaporizhzhia and other cities that killed people, while both sides pledged to observe it and to respond to any violation.",
-   "first_seen": "2026-12-23T11:27:00Z",
-   "last_updated": "2026-12-24T04:27:48Z",
-   "article_count": 12,
-   "outlet_count": 10,
+   "id": "d464d9b41b31",
+   "headline_ar": "هدنة عيد الميلاد بين روسيا وأوكرانيا تدخل حيز التنفيذ وسط اتهامات متبادلة بخرقها ودعوة زيلينسكي لتمديدها",
+   "headline_en": "Russia-Ukraine Christmas truce takes effect amid mutual violation claims and Zelensky's call to extend it",
+   "summary_ar": "دخلت هدنة عيد الميلاد لمدة 48 ساعة بين روسيا وأوكرانيا حيز التنفيذ مساء الأربعاء بوساطة أميركية، بعد ضربات روسية أوقعت قتلى في كييف وزابوريجيا ودنيبرو. اتهمت موسكو كييف بخرق الهدنة، بينما تحدث زيلينسكي عن انتهاكات روسية محدودة واقترح تمديد الهدنة أسبوعين.",
+   "summary_en": "A 48-hour US-mediated Christmas truce between Russia and Ukraine took effect Wednesday night, after Russian strikes killed people in Kyiv, Zaporizhzhia and Dnipro. Moscow accused Kyiv of violating it, while Zelensky reported limited Russian violations and proposed a two-week extension.",
+   "first_seen": "2026-12-23T21:03:52Z",
+   "last_updated": "2026-12-24T13:18:44Z",
+   "article_count": 14,
+   "outlet_count": 9,
    "coverage": {
-    "united-states": 2,
     "european": 3,
-    "saudi-arabia": 2,
-    "qatar": 1,
+    "iran-allies": 2,
     "uae": 3,
-    "iran-allies": 1
+    "qatar": 1,
+    "saudi-arabia": 2,
+    "israel": 1,
+    "united-states": 2
    },
    "missing_camps": [
-    "israel",
     "independent"
    ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "israel"
-    ],
-    "note_en": "Widely covered, but not by Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية."
-   },
+   "blindspot": null,
    "emotion_avg": 24,
    "emotion_by_camp": {
-    "united-states": 28,
-    "european": 30,
-    "saudi-arabia": 18,
-    "qatar": 20,
-    "uae": 25,
-    "iran-allies": 15
+    "european": 23,
+    "iran-allies": 22,
+    "uae": 28,
+    "qatar": 15,
+    "saudi-arabia": 12,
+    "israel": 40,
+    "united-states": 28
    },
    "tags": [
     "Russia-Ukraine War",
     "Ceasefire",
-    "US Diplomacy"
+    "United States",
+    "Diplomacy"
    ],
    "tags_ar": [
     "الحرب الروسية الأوكرانية",
     "وقف إطلاق النار",
-    "الدبلوماسية الأمريكية"
+    "الولايات المتحدة",
+    "دبلوماسية"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/09/12/1891575/1200/630/1-1891575.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1913161-%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A8%D8%B1%D8%AF-%D9%88%D8%A7%D8%B3%D8%B9"
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1503/live/5d393f00-ff2d-11f1-98a3-c1a7b2fcc972.jpg",
+    "outlet_id": "bbc-news-arabic",
+    "article_url": "https://www.bbc.com/arabic/articles/cklyyg4eevnno?at_medium=RSS&at_campaign=rss"
    }
   },
   {
-   "id": "2d441b8d02ad",
-   "headline_ar": "احتجاجات أنصار حزب الله تقطع طرق بيروت وإحراق شجرة الميلاد يثير الجدل",
-   "headline_en": "Hezbollah supporters' protests block Beirut roads as Christmas tree burning sparks controversy",
-   "summary_ar": "قطع مناصرو حزب الله طرقاً رئيسية في بيروت وضواحيها والبقاع يوم الأربعاء، في اليوم الثالث والعشرين من احتجاجاتهم على قرارات حكومية أبرزها إحالة قضية شحنة متفجرات إلى المجلس العدلي. وأُحرقت شجرة الميلاد في ساحة الشهداء، فنفت اللجنة المنظمة أي علاقة بالحادثة، فيما وجّه رئيس الحكومة نواف سلام بالتشدد مع مثيري الشغب.",
-   "summary_en": "Hezbollah supporters blocked major roads in Beirut, its suburbs and the Bekaa on Wednesday, the 23rd day of protests against government decisions, chiefly referring an explosives shipment case to the Judicial Council. The Christmas tree in Martyrs' Square was burned; the protest organisers denied involvement, while PM Nawaf Salam ordered a firmer line against rioters.",
-   "first_seen": "2026-12-23T06:41:33Z",
-   "last_updated": "2026-12-24T02:02:54Z",
+   "id": "8a67f73bf391",
+   "headline_ar": "لقاء ترامب وآيزنكوت في مارالاغو: لا خطة فورية ضد إيران وتركيز على سلاح حماس والانسحاب من سوريا",
+   "headline_en": "Trump-Eisenkot Mar-a-Lago meeting: no immediate Iran plan, focus on Hamas disarmament and Syria withdrawal",
+   "summary_ar": "التقى الرئيس الأمريكي دونالد ترامب رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت يوم الثلاثاء في منتجع مارالاغو بفلوريدا في أول لقاء بينهما بعد سقوط حكومة نتنياهو. وبحث الجانبان ملفات إيران وغزة وسوريا وحزب الله، وقال ترامب إنه لا توجد خطة فورية لمهاجمة إيران، وإنه سيدعم تحركاً إسرائيلياً إذا رفضت حماس نزع سلاحها. وتختلف التغطيات في تقدير مدى التفاهم بشأن الخيار العسكري والمساعدات الأمريكية والانسحاب من سوريا.",
+   "summary_en": "US President Donald Trump met new Israeli Prime Minister Gadi Eisenkot on Tuesday at Mar-a-Lago, Florida, their first meeting since Netanyahu's government fell. They discussed Iran, Gaza, Syria and Hezbollah; Trump said there was no immediate plan to attack Iran and that he would back Israeli action if Hamas refused to disarm. Coverage differs on the military option, US aid and an Israeli withdrawal from Syria.",
+   "first_seen": "2026-12-23T00:23:39Z",
+   "last_updated": "2026-12-24T12:58:00Z",
    "article_count": 14,
-   "outlet_count": 10,
+   "outlet_count": 9,
    "coverage": {
-    "saudi-arabia": 1,
-    "uae": 3,
-    "qatar": 1,
-    "european": 3,
-    "united-states": 3,
-    "iran-allies": 3
+    "european": 1,
+    "uae": 4,
+    "israel": 4,
+    "iran-allies": 2,
+    "united-states": 2,
+    "independent": 1
    },
    "missing_camps": [
-    "israel",
-    "independent"
+    "saudi-arabia",
+    "qatar"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
+     "saudi-arabia",
+     "qatar"
+    ],
+    "note_en": "Widely covered, but not by Saudi-backed outlets and Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
+   },
+   "emotion_avg": 22,
+   "emotion_by_camp": {
+    "european": 30,
+    "uae": 19,
+    "israel": 20,
+    "iran-allies": 18,
+    "united-states": 18,
+    "independent": 50
+   },
+   "tags": [
+    "Israel",
+    "Iran",
+    "Gaza",
+    "Syria"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "إيران",
+    "غزة",
+    "سوريا"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913247/1200/630/1-1913247.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1913248-%D9%84%D9%82%D8%A7%D8%A1-%D9%81%D9%84%D9%88%D8%B1%D9%8A%D8%AF%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B1%D8%B3%D9%85%D8%A7%D9%86-3-%D8%AE%D8%B7%D9%88%D8%B7-%D8%AD%D9%85%D8%B1%D8%A7%D8%A1-%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86"
+   }
+  },
+  {
+   "id": "d1a6fd1e55aa",
+   "headline_ar": "إحراق شجرة الميلاد في بيروت وسط تصاعد احتجاجات أنصار حزب الله ودعوة سلام إلى الحزم",
+   "headline_en": "Beirut Christmas tree burned amid escalating Hezbollah protests as PM Salam urges firmness",
+   "summary_ar": "أُحرقت شجرة الميلاد في ساحة الشهداء ببيروت الأربعاء، تزامناً مع احتجاجات واسعة لأنصار حزب الله أغلقت طرقاً في بيروت وخارجها رفضاً لقرارات حكومية. ودعا رئيس الحكومة نواف سلام إلى التعامل بمزيد من الحزم مع أعمال الشغب، فيما نفى حزب الله مسؤوليته عن إحراق الشجرة وأعلن تعليق احتجاجاته خلال عيد الميلاد.",
+   "summary_en": "The Christmas tree in Beirut's Martyrs' Square was burned on Wednesday, alongside large Hezbollah supporter protests that blocked roads in and beyond Beirut against government decisions. PM Nawaf Salam called for a firmer response to rioting, while Hezbollah denied burning the tree and announced a pause in protests over Christmas.",
+   "first_seen": "2026-12-22T15:09:41Z",
+   "last_updated": "2026-12-24T13:23:03Z",
+   "article_count": 9,
+   "outlet_count": 8,
+   "coverage": {
+    "saudi-arabia": 1,
+    "uae": 3,
+    "qatar": 1,
+    "european": 1,
+    "united-states": 2,
+    "independent": 1
+   },
+   "missing_camps": [
+    "iran-allies",
+    "israel"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "iran-allies",
      "israel"
     ],
-    "note_en": "Widely covered, but not by Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية."
+    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
    },
-   "emotion_avg": 35,
+   "emotion_avg": 36,
    "emotion_by_camp": {
-    "saudi-arabia": 68,
-    "uae": 50,
-    "qatar": 30,
-    "european": 17,
-    "united-states": 25,
-    "iran-allies": 40
+    "saudi-arabia": 35,
+    "uae": 62,
+    "qatar": 10,
+    "european": 10,
+    "united-states": 18,
+    "independent": 45
    },
    "tags": [
     "Lebanon",
@@ -158,66 +213,66 @@
     "عيد الميلاد"
    ],
    "image": {
-    "url": "https://s.france24.com/media/display/9d2cb3b2-fece-11f1-be36-216aed18483f/w:1024/p:16x9/AR-20261223-133240-133504-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%B7%D8%B1%D9%82%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%B3%D8%AD%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%84%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D9%87"
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913304/1200/630/1-1913304.jpeg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1913305-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%B9-%D9%8A%D8%AE%D8%AA%D8%A8%D8%B1-%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9"
    }
   },
   {
-   "id": "3f0dc706082c",
-   "headline_ar": "لقاء ترامب وآيزنكوت في مارالاغو: لا خطة فورية لضرب إيران وتوافق على منع السلاح النووي والكيميائي",
-   "headline_en": "Trump and Eisenkot meet at Mar-a-Lago: no immediate plan to strike Iran, agreement to block nuclear and chemical weapons",
-   "summary_ar": "التقى الرئيس الأمريكي دونالد ترامب رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت للمرة الأولى في منتجع مارالاغو بفلوريدا. وقال ترامب إنه لا توجد خطة فورية لعمل عسكري ضد إيران، فيما أعلن الطرفان توافقاً على منع طهران من امتلاك سلاح نووي أو كيميائي. وتناول اللقاء أيضاً غزة ونزع سلاح حماس وسوريا والمساعدات العسكرية الأمريكية.",
-   "summary_en": "US President Donald Trump met new Israeli Prime Minister Gadi Eisenkot for the first time at Mar-a-Lago in Florida. Trump said there was no immediate plan for military action against Iran, while both sides said they agreed to prevent Tehran from obtaining nuclear or chemical weapons. The talks also covered Gaza, Hamas disarmament, Syria and US military aid.",
-   "first_seen": "2026-12-23T06:06:40Z",
-   "last_updated": "2026-12-24T01:40:43Z",
-   "article_count": 14,
-   "outlet_count": 9,
+   "id": "5d86aadc7630",
+   "headline_ar": "الولايات المتحدة والصين تمددان الهدنة التجارية ستة أشهر حتى 10 يوليو",
+   "headline_en": "US and China extend trade truce by six months to July 10",
+   "summary_ar": "اتفقت واشنطن وبكين على تمديد هدنتهما التجارية المبرمة في بوسان ستة أشهر حتى 10 يوليو، مع الإبقاء على سقف الرسوم الجمركية وتدفق المعادن الحيوية الصينية. وركزت بعض التغطيات على أثر التمديد في الأسواق، فيما أبرزت أخرى مخاطر تجدد التوتر بسبب تشريع أميركي يقيد صادرات الرقائق.",
+   "summary_en": "Washington and Beijing agreed to extend their Busan trade truce by six months to July 10, keeping tariff caps and Chinese critical-mineral flows in place. Some coverage focused on the market impact, while other reports highlighted the risk of renewed tension over a US bill restricting chip exports.",
+   "first_seen": "2026-12-23T23:02:38Z",
+   "last_updated": "2026-12-24T12:45:20Z",
+   "article_count": 9,
+   "outlet_count": 8,
    "coverage": {
-    "uae": 5,
-    "european": 1,
-    "iran-allies": 2,
-    "israel": 3,
-    "saudi-arabia": 1,
-    "united-states": 2
+    "saudi-arabia": 3,
+    "qatar": 2,
+    "european": 2,
+    "uae": 1,
+    "united-states": 1
    },
    "missing_camps": [
-    "qatar",
+    "iran-allies",
+    "israel",
     "independent"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
-     "qatar"
+     "iran-allies",
+     "israel"
     ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
    },
-   "emotion_avg": 26,
+   "emotion_avg": 13,
    "emotion_by_camp": {
-    "uae": 30,
-    "european": 15,
-    "iran-allies": 28,
-    "israel": 25,
-    "saudi-arabia": 35,
-    "united-states": 18
+    "saudi-arabia": 10,
+    "qatar": 10,
+    "european": 10,
+    "uae": 40,
+    "united-states": 5
    },
    "tags": [
-    "Iran",
-    "Israel",
-    "United States",
-    "Gaza"
+    "US-China",
+    "Trade",
+    "Markets",
+    "Semiconductors"
    ],
    "tags_ar": [
-    "إيران",
-    "إسرائيل",
-    "الولايات المتحدة",
-    "غزة"
+    "أميركا والصين",
+    "التجارة",
+    "الأسواق",
+    "أشباه الموصلات"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913247/1200/630/1-1913247.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1913248-%D9%84%D9%82%D8%A7%D8%A1-%D9%81%D9%84%D9%88%D8%B1%D9%8A%D8%AF%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B1%D8%B3%D9%85%D8%A7%D9%86-3-%D8%AE%D8%B7%D9%88%D8%B7-%D8%AD%D9%85%D8%B1%D8%A7%D8%A1-%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86"
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923459.jpeg.webp?VersionId=.doQQUJMb.pI2EC.Dv0pae6FXF2hk.pk",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5356438"
    }
   },
   {
@@ -268,90 +323,376 @@
    }
   },
   {
-   "id": "2c287a3884e5",
-   "headline_ar": "أصالة ترد على الجدل حول فيديو قديم عن محمد منير بعد وفاته",
-   "headline_en": "Assala responds to controversy over an old video about Mohamed Mounir after his death",
-   "summary_ar": "أُعيد تداول مقطع من برنامج «صولا» الذي قدمته أصالة قبل سنوات، بعد وفاة المطرب المصري محمد منير، واعتبره متابعون إساءة له. طالبت نقابة المهن الموسيقية المصرية أصالة باعتذار، ونفت جنات أي إساءة منها، فيما أصدرت أصالة رسالة أكدت فيها حبها لمصر واحترامها لمنير.",
-   "summary_en": "A clip from Assala's old show \"Sola\" resurfaced after the death of Egyptian singer Mohamed Mounir, and viewers saw it as insulting him. Egypt's Musicians' Syndicate demanded an apology from Assala, Janat denied any offence on her part, and Assala issued a message affirming her love for Egypt and respect for Mounir.",
-   "first_seen": "2026-12-23T13:21:08Z",
-   "last_updated": "2026-12-24T03:34:07Z",
-   "article_count": 7,
-   "outlet_count": 6,
+   "id": "8c8af107ebe7",
+   "headline_ar": "تفجير يستهدف جنازة في شمال غربي باكستان وحصيلة القتلى تتفاوت بين التقارير",
+   "headline_en": "Bombing targets funeral in northwest Pakistan as reported death tolls vary",
+   "summary_ar": "استهدف تفجير، الخميس، مراسم تشييع جنازة في شمال غربي باكستان، ما أسفر عن قتلى وجرحى. وتراوحت الحصيلة المنشورة بين 8 و27 قتيلاً، فيما لم تعلن أي جهة مسؤوليتها. ووصفته معظم التغطيات بأنه هجوم انتحاري، بينما تحدثت المسيرة عن سيارة مفخخة.",
+   "summary_en": "On Thursday, a bombing targeted a funeral in northwest Pakistan, killing and injuring people. Reported death tolls ranged from 8 to 27, and no group claimed responsibility. Most coverage called it a suicide attack, while Al-Masirah described a car bomb.",
+   "first_seen": "2026-12-24T07:19:49Z",
+   "last_updated": "2026-12-24T13:57:08Z",
+   "article_count": 6,
+   "outlet_count": 5,
    "coverage": {
-    "saudi-arabia": 2,
-    "israel": 1,
-    "united-states": 1,
-    "qatar": 2,
-    "uae": 1
+    "saudi-arabia": 1,
+    "iran-allies": 3,
+    "uae": 2
    },
    "missing_camps": [
-    "iran-allies",
+    "qatar",
+    "israel",
     "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 14,
+   "emotion_by_camp": {
+    "saudi-arabia": 20,
+    "iran-allies": 17,
+    "uae": 8
+   },
+   "tags": [
+    "Pakistan",
+    "Terrorism",
+    "Khyber Pakhtunkhwa",
+    "Afghanistan"
+   ],
+   "tags_ar": [
+    "باكستان",
+    "إرهاب",
+    "خيبر بختونخوا",
+    "أفغانستان"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913330/1200/630/1-1913330.jpeg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1913331-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%82%D8%AA%D9%84-12-%D8%B4%D8%AE%D8%B5%D8%A7-%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D8%A7%D9%86%D8%AA%D8%AD%D8%A7%D8%B1%D9%8A-%D8%AC%D9%86%D8%A7%D8%B2%D8%A9"
+   }
+  },
+  {
+   "id": "70df252808f2",
+   "headline_ar": "حزب الله يعلق احتجاجاته ليومين بمناسبة عيد الميلاد ويتعهد باستئنافها",
+   "headline_en": "Hezbollah suspends protests for two days over Christmas, vows to resume them",
+   "summary_ar": "أعلن حزب الله في بيان يوم الخميس تعليق تحركاته الاحتجاجية ضد الحكومة اللبنانية يومي الخميس والجمعة بمناسبة عيد الميلاد، على أن يستأنفها بعد انتهاء المناسبة. وجاء الإعلان غداة قطع مناصريه طرقاً في بيروت ومناطق أخرى، فيما توعدت الحكومة بالتشدد مع المخلين بالأمن.",
+   "summary_en": "Hezbollah announced on Thursday that it was suspending its protests against the Lebanese government on Thursday and Friday for Christmas, and would resume them after the holiday. The move came a day after its supporters blocked roads in Beirut and elsewhere, while the government pledged a firmer line against those disrupting security.",
+   "first_seen": "2026-12-24T07:52:22Z",
+   "last_updated": "2026-12-24T13:37:10Z",
+   "article_count": 5,
+   "outlet_count": 5,
+   "coverage": {
+    "european": 2,
+    "uae": 1,
+    "united-states": 1,
+    "iran-allies": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 27,
+   "emotion_by_camp": {
+    "european": 22,
+    "uae": 45,
+    "united-states": 30,
+    "iran-allies": 15
+   },
+   "tags": [
+    "Lebanon",
+    "Hezbollah",
+    "Protests",
+    "Christmas"
+   ],
+   "tags_ar": [
+    "لبنان",
+    "حزب الله",
+    "احتجاجات",
+    "عيد الميلاد"
+   ],
+   "image": {
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+    "outlet_id": "bbc-news-arabic",
+    "article_url": "https://www.bbc.com/arabic/articles/c6wyy9k82jl9o?at_medium=RSS&at_campaign=rss"
+   }
+  },
+  {
+   "id": "8b5786d218f8",
+   "headline_ar": "هجمات بمسيّرات على ناقلات نفط قبالة البصرة والعراق ينفي انطلاقها من أراضيه",
+   "headline_en": "Drone attacks hit oil tankers off Basra as Iraq denies they came from its territory",
+   "summary_ar": "تعرضت ناقلات نفط لهجمات بطائرات مسيّرة في المياه العراقية قبالة ميناء البصرة يوم الأربعاء، ضمن سلسلة هجمات متكررة منذ منتصف ديسمبر، مع أضرار طفيفة ودون إصابات بشرية. وقالت لجنة تحقيق عراقية إن الهجمات لم تنطلق من الأراضي العراقية، دون تحديد الجهة المسؤولة.",
+   "summary_en": "Oil tankers were hit by drone attacks in Iraqi waters off Basra port on Wednesday, part of a series of repeated attacks since mid-December, with minor damage and no casualties. An Iraqi investigative committee said the attacks did not originate from Iraqi territory, without naming who was responsible.",
+   "first_seen": "2026-12-23T16:25:18Z",
+   "last_updated": "2026-12-24T12:10:01Z",
+   "article_count": 7,
+   "outlet_count": 5,
+   "coverage": {
+    "united-states": 1,
+    "european": 2,
+    "qatar": 1,
+    "uae": 2,
+    "iran-allies": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "israel",
     "independent"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
-     "iran-allies",
-     "european"
+     "saudi-arabia",
+     "israel"
     ],
-    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and European public broadcasters.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها وهيئات البث العامة الأوروبية."
+    "note_en": "Widely covered, but not by Saudi-backed outlets and Israeli outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الإسرائيلية."
    },
-   "emotion_avg": 32,
+   "emotion_avg": 19,
    "emotion_by_camp": {
-    "saudi-arabia": 25,
-    "israel": 30,
-    "united-states": 35,
+    "united-states": 20,
+    "european": 12,
     "qatar": 30,
-    "uae": 50
+    "uae": 20,
+    "iran-allies": 15
    },
    "tags": [
-    "Egypt",
-    "Entertainment",
-    "Music",
-    "Media"
+    "Iraq",
+    "Oil Tankers",
+    "Maritime Security",
+    "Gulf"
    ],
    "tags_ar": [
-    "مصر",
-    "الفن",
-    "الموسيقى",
-    "الإعلام"
+    "العراق",
+    "ناقلات النفط",
+    "الأمن البحري",
+    "الخليج"
    ],
    "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923017.png.webp?VersionId=1l47cBMIKIRS9sf3ycaHEa6kQBmIDyCo",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5356141"
+    "url": "https://s.france24.com/media/display/62144c4a-fbef-11f1-a117-216aed18483f/w:1024/p:16x9/2026-12-19T083615Z-1287303194-RC2UAPAA9XCU-RTRMADP-3-IRAN-CRISIS-YEMEN-AIRSTRIKES.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261223-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8"
    }
   },
   {
-   "id": "6208b87abee8",
-   "headline_ar": "قاض أميركي يعلق مؤقتا خطة إدارة ترامب لترحيل آلاف اللاجئين الصوماليين",
-   "headline_en": "US judge temporarily suspends Trump administration plan to deport thousands of Somali refugees",
-   "summary_ar": "أصدر قاض فدرالي في بوسطن قرارا بتعليق مؤقت لخطة إدارة ترامب ترحيل أكثر من 4400 لاجئ صومالي لم يحصلوا على الإقامة الدائمة، وذلك حتى 8 يناير. وجاء القرار بعد دعوى رفعتها منظمات للاجئين، فيما كانت الإدارة قد أمهلت هؤلاء حتى منتصف فبراير للمغادرة طوعا أو مواجهة الترحيل.",
-   "summary_en": "A federal judge in Boston temporarily suspended the Trump administration's plan to deport more than 4,400 Somali refugees lacking permanent residency, until January 8. The ruling followed a lawsuit by refugee groups; the administration had given them until mid-February to leave voluntarily or face deportation.",
-   "first_seen": "2026-12-23T12:43:55Z",
-   "last_updated": "2026-12-24T02:43:24Z",
-   "article_count": 6,
-   "outlet_count": 6,
+   "id": "f17de96e8ba7",
+   "headline_ar": "الحوثيون يعلنون استهداف معمل غاز شدقم والتحالف يعلن اعتراض صاروخ باتجاه المنطقة الشرقية",
+   "headline_en": "Houthis claim strike on Shadqam gas plant as coalition says it intercepted a missile heading for the Eastern Province",
+   "summary_ar": "أعلن الحوثيون استهداف معمل للغاز في شرق السعودية وتنفيذ ثلاث عمليات داخل المملكة. وقال التحالف بقيادة السعودية إنه اعترض ودمر صاروخاً باليستياً أُطلق باتجاه المنطقة الشرقية دون إصابات. وتأتي الحادثة في ظل تجدد المواجهات عبر الحدود منذ يوليو.",
+   "summary_en": "The Houthis announced they targeted a gas plant in eastern Saudi Arabia and carried out three operations inside the kingdom. The Saudi-led coalition said it intercepted and destroyed a ballistic missile fired toward the Eastern Province, with no injuries. The incident comes amid cross-border fighting renewed since July.",
+   "first_seen": "2026-12-22T22:53:14Z",
+   "last_updated": "2026-12-24T10:48:24Z",
+   "article_count": 7,
+   "outlet_count": 5,
    "coverage": {
-    "uae": 3,
-    "european": 1,
-    "qatar": 2
+    "iran-allies": 5,
+    "united-states": 1,
+    "european": 1
    },
    "missing_camps": [
     "saudi-arabia",
-    "iran-allies",
+    "qatar",
+    "uae",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 39,
+   "emotion_by_camp": {
+    "iran-allies": 50,
+    "united-states": 10,
+    "european": 10
+   },
+   "tags": [
+    "Yemen",
+    "Saudi Arabia",
+    "Houthis",
+    "Energy"
+   ],
+   "tags_ar": [
+    "اليمن",
+    "السعودية",
+    "الحوثيون",
+    "الطاقة"
+   ],
+   "image": {
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5a65/live/af48d8d0-ff66-11f1-9898-dd7b9c3a0ba8.jpg",
+    "outlet_id": "bbc-news-arabic",
+    "article_url": "https://www.bbc.com/arabic/articles/cm877xjnpgj1o?at_medium=RSS&at_campaign=rss"
+   }
+  },
+  {
+   "id": "dadbd9dcee3d",
+   "headline_ar": "حرائق في ناقلات نفط قرب مضيق هرمز وإصابة ناقلات قبالة عُمان",
+   "headline_en": "Tankers catch fire near Strait of Hormuz and vessels hit off Oman",
+   "summary_ar": "أعلنت هيئة عمليات التجارة البحرية البريطانية إصابة ناقلات بمقذوفات مجهولة قبالة شناص وصحار في عُمان. وأعلن الجيش الإيراني والحرس الثوري انفجار واحتراق عدة ناقلات إثر اصطدامها بألغام بحرية أثناء محاولتها عبور مضيق هرمز دون إذن، مع تباين في عدد الناقلات المذكورة.",
+   "summary_en": "The UK Maritime Trade Operations agency reported tankers struck by unknown projectiles off Shinas and Sohar in Oman. Iran's army and Revolutionary Guard announced that several tankers exploded and caught fire after hitting naval mines while trying to cross the Strait of Hormuz without permission, with outlets citing differing numbers of vessels.",
+   "first_seen": "2026-12-23T15:51:32Z",
+   "last_updated": "2026-12-24T08:24:45Z",
+   "article_count": 6,
+   "outlet_count": 5,
+   "coverage": {
+    "uae": 1,
+    "european": 1,
+    "iran-allies": 3,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 27,
+   "emotion_by_camp": {
+    "uae": 8,
+    "european": 22,
+    "iran-allies": 35,
+    "united-states": 25
+   },
+   "tags": [
+    "Strait of Hormuz",
+    "Iran",
+    "Shipping",
+    "Oman"
+   ],
+   "tags_ar": [
+    "مضيق هرمز",
+    "إيران",
+    "الملاحة البحرية",
+    "عُمان"
+   ],
+   "image": {
+    "url": "https://static.dw.com/image/80236247_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/الحرس-الثوري-يعلن-اصطدام-ناقلات-بألغام-وهيئة-بحرية-تعلن-إصابة-ناقلتين/live-80290907?maca=ara-rss-ar-all-1125-xml-mrss"
+   }
+  },
+  {
+   "id": "3798a782e1ab",
+   "headline_ar": "معارك عنيفة على قمة جبل العروس في تعز وروايات متضاربة حول السيطرة عليها",
+   "headline_en": "Heavy fighting over Jabal al-Arous peak in Taiz, with conflicting accounts of who controls it",
+   "summary_ar": "تدور معارك بين الحوثيين والقوات الحكومية اليمنية حول جبل العروس، أعلى قمة مطلة على مدينة تعز. وتتباين الروايات: فبعض الوسائل تقول إن الحوثيين سيطروا على القمة، وأخرى تقول إن القوات الحكومية استعادت مواقع فيها. وتزامن ذلك مع إعلان التحالف اعتراض صاروخ باليستي حوثي أُطلق نحو شرق السعودية.",
+   "summary_en": "Houthis and Yemeni government forces are fighting over Jabal al-Arous, the highest peak overlooking Taiz. Accounts diverge: some outlets say the Houthis took the summit, while others say government forces recaptured positions there. At the same time, the coalition said it intercepted a Houthi ballistic missile fired toward eastern Saudi Arabia.",
+   "first_seen": "2026-12-23T13:13:00Z",
+   "last_updated": "2026-12-24T12:31:45Z",
+   "article_count": 4,
+   "outlet_count": 4,
+   "coverage": {
+    "saudi-arabia": 1,
+    "european": 1,
+    "iran-allies": 1,
+    "uae": 1
+   },
+   "missing_camps": [
+    "qatar",
     "israel",
     "united-states",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 22,
+   "emotion_avg": 40,
    "emotion_by_camp": {
-    "uae": 27,
-    "european": 5,
-    "qatar": 22
+    "saudi-arabia": 40,
+    "european": 20,
+    "iran-allies": 55,
+    "uae": 45
+   },
+   "tags": [
+    "Yemen",
+    "Taiz",
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "tags_ar": [
+    "اليمن",
+    "تعز",
+    "الحوثيون",
+    "السعودية"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/29ae7e8e-ff8c-11f1-a1ad-c96e65c7c051/w:1024/p:16x9/2026-12-14T161608Z-1622682747-RC2L7PAG7MDO-RTRMADP-3-IRAN-CRISIS-YEMEN-TAIZ.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261224-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D8%B9%D9%84%D9%86%D9%88%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D8%B5%D9%81%D8%A7%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D8%B9%D8%AA%D8%B1%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D8%A7-%D8%A8%D8%A7%D9%84%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7"
+   }
+  },
+  {
+   "id": "ac5bbc91b884",
+   "headline_ar": "الصين تنتقد مشروع قانون أميركي لتشديد الرقابة على صادرات الرقائق وتلوّح بإجراءات مضادة",
+   "headline_en": "China criticizes US bill tightening chip export controls and threatens countermeasures",
+   "summary_ar": "أقرّ الكونغرس الأميركي حزمة تشريعية تشدّد الرقابة على صادرات الرقائق المتقدمة، وأحالها إلى الرئيس ترامب لتوقيعها أو نقضها. وحذّرت الصين من أن التشريع يضرّ بالعلاقات، وهدّدت بإجراءات مضادة قد تشمل المعادن النادرة. وتتباين التغطية بين التركيز على الردّ الصيني وموقف ترامب المنتقد للمشروع.",
+   "summary_en": "The US Congress passed a legislative package tightening controls on advanced chip exports and sent it to President Trump to sign or veto. China warned the legislation harms relations and threatened countermeasures, possibly involving rare earths. Coverage differs between a focus on China's response and Trump's own criticism of the bill.",
+   "first_seen": "2026-12-23T14:29:24Z",
+   "last_updated": "2026-12-24T11:01:05Z",
+   "article_count": 4,
+   "outlet_count": 4,
+   "coverage": {
+    "saudi-arabia": 2,
+    "iran-allies": 1,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "uae",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 34,
+   "emotion_by_camp": {
+    "saudi-arabia": 35,
+    "iran-allies": 40,
+    "united-states": 25
+   },
+   "tags": [
+    "China",
+    "United States",
+    "Semiconductors",
+    "Trade"
+   ],
+   "tags_ar": [
+    "الصين",
+    "الولايات المتحدة",
+    "أشباه الموصلات",
+    "التجارة"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923440.jpeg.webp?VersionId=uVXvCZ3Qk_mYk5GtoUExGzJ80AgX3y.3",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5356433"
+   }
+  },
+  {
+   "id": "78593b9b9478",
+   "headline_ar": "قاض فدرالي أميركي يعلق مؤقتاً خطة إدارة ترامب لترحيل لاجئين صوماليين",
+   "headline_en": "US federal judge temporarily halts Trump administration plan to deport Somali refugees",
+   "summary_ar": "علق قاض فدرالي أميركي تنفيذ قرار إدارة ترامب ترحيل آلاف اللاجئين الصوماليين الذين لم يحصلوا على الإقامة الدائمة، حتى الثامن من يناير. وكانت الإدارة قد أمهلتهم حتى منتصف فبراير للمغادرة طوعاً أو مواجهة الترحيل. وجاء القرار بعد دعوى رفعتها منظمات معنية باللاجئين، وفق إحدى التغطيات.",
+   "summary_en": "A US federal judge suspended the Trump administration's decision to deport thousands of Somali refugees who lack permanent residency, until January 8. The administration had given them until mid-February to leave voluntarily or face deportation. According to one report, the ruling followed a lawsuit filed by refugee organisations.",
+   "first_seen": "2026-12-23T20:04:01Z",
+   "last_updated": "2026-12-24T09:08:25Z",
+   "article_count": 4,
+   "outlet_count": 4,
+   "coverage": {
+    "qatar": 1,
+    "united-states": 1,
+    "european": 1,
+    "uae": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "iran-allies",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 15,
+   "emotion_by_camp": {
+    "qatar": 12,
+    "united-states": 10,
+    "european": 8,
+    "uae": 30
    },
    "tags": [
     "United States",
@@ -372,454 +713,75 @@
    }
   },
   {
-   "id": "543f35998dec",
-   "headline_ar": "استهداف ناقلات نفط قبالة البصرة والعراق ينفي انطلاق الهجمات من أراضيه",
-   "headline_en": "Oil tankers attacked off Basra; Iraq says attacks did not originate from its territory",
-   "summary_ar": "تعرضت عدة ناقلات نفط لهجمات بطائرات مسيّرة ومقذوفات قبالة ميناء البصرة خلال أيام متتالية، بينها ناقلة كان على متنها بحارة مصريون. وقالت لجنة تحقيق عراقية إن الهجمات لم تنطلق من الأراضي العراقية، فيما تتواصل التحقيقات لتحديد مصدرها والجهات المسؤولة.",
-   "summary_en": "Several oil tankers were hit by drones and projectiles off Basra port over consecutive days, including one carrying Egyptian sailors. An Iraqi investigative committee said the attacks did not originate from Iraqi territory, while investigations continue to identify their source and those responsible.",
-   "first_seen": "2026-12-23T16:43:43Z",
-   "last_updated": "2026-12-24T04:40:01Z",
-   "article_count": 8,
-   "outlet_count": 5,
+   "id": "d283d76e4bd6",
+   "headline_ar": "بيت لحم تحتفل بعيد الميلاد وسط أزمة اقتصادية",
+   "headline_en": "Bethlehem celebrates Christmas amid economic struggles",
+   "summary_ar": "احتفلت بيت لحم بعيد الميلاد في ساحة المهد بمشاركة فرق الكشافة والزوار والحجاج، تمهيداً لقداس منتصف الليل. وتشير التغطية إلى أن السياحة والاقتصاد المحلي لم يتعافيا بعد من تداعيات الحرب التي اندلعت في أكتوبر 2023.",
+   "summary_en": "Bethlehem celebrated Christmas in Manger Square with scout parades, visitors and pilgrims ahead of midnight mass. Coverage notes that tourism and the local economy have not recovered from the war that began in October 2023.",
+   "first_seen": "2026-12-24T11:38:09Z",
+   "last_updated": "2026-12-24T12:34:25Z",
+   "article_count": 4,
+   "outlet_count": 3,
    "coverage": {
-    "united-states": 1,
-    "uae": 2,
     "european": 3,
-    "saudi-arabia": 2
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 14,
-   "emotion_by_camp": {
-    "united-states": 15,
-    "uae": 12,
-    "european": 18,
-    "saudi-arabia": 8
-   },
-   "tags": [
-    "Iraq",
-    "Oil tankers",
-    "Gulf security",
-    "Iran"
-   ],
-   "tags_ar": [
-    "العراق",
-    "ناقلات النفط",
-    "أمن الخليج",
-    "إيران"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/98008dae-feed-11f1-9321-c96e65c7c051/w:1024/p:16x9/AR-20261223-171049-171247-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D9%83%D9%8A%D9%84-%D9%84%D8%AC%D9%86%D8%A9-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D9%81%D9%8A"
-   }
-  },
-  {
-   "id": "819f2097aa40",
-   "headline_ar": "إيران تتوعد بالرد على مقتل إيرانيين بضربة أميركية في العراق",
-   "headline_en": "Iran vows response after Iranians killed in US strike in Iraq",
-   "summary_ar": "قُتل إيرانيون في هجوم بالعراق نُسب إلى الولايات المتحدة، وتوعد الحرس الثوري واشنطن برد «حاسم وقاسٍ». وأكدت وزارة الدفاع الإيرانية مواصلة معاقبة الآمرين بالاغتيالات ومنفذيها. وتختلف التغطيات في عدد القتلى وانتمائهم وفي تحديد المسؤولين عن الهجوم.",
-   "summary_en": "Iranians were killed in an attack in Iraq attributed to the United States, and the IRGC vowed a \"decisive and harsh\" response against Washington. Iran's defence ministry pledged to keep punishing those who ordered and carried out assassinations. Coverage differs on the death toll, the victims' affiliation and who is responsible.",
-   "first_seen": "2026-12-22T19:29:21Z",
-   "last_updated": "2026-12-24T01:43:04Z",
-   "article_count": 7,
-   "outlet_count": 5,
-   "coverage": {
-    "saudi-arabia": 1,
-    "iran-allies": 5,
-    "european": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "uae",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 50,
-   "emotion_by_camp": {
-    "saudi-arabia": 30,
-    "iran-allies": 61,
-    "european": 15
-   },
-   "tags": [
-    "Iran",
-    "Iraq",
-    "United States",
-    "IRGC"
-   ],
-   "tags_ar": [
-    "إيران",
-    "العراق",
-    "الولايات المتحدة",
-    "الحرس الثوري"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/e916c426-fecd-11f1-afcf-93f4f5b28d02/w:1024/p:16x9/AR-20261223-131713-131849-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D9%85%D9%82%D8%AA%D9%84-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A8%D9%80-%D8%B1%D8%AF-%D8%AD%D8%A7%D8%B3%D9%85"
-   }
-  },
-  {
-   "id": "ad6371ad8a23",
-   "headline_ar": "وفاة كلينت إيستوود عن 96 عاماً: تغطية متقاربة تحتفي بإرثه السينمائي",
-   "headline_en": "Clint Eastwood dies at 96: similar coverage celebrating his film legacy",
-   "summary_ar": "توفي الممثل والمخرج الأمريكي كلينت إيستوود عن 96 عاماً في كاليفورنيا، وفق التغطية. ركزت المنافذ على مسيرته الممتدة لعقود في أفلام الغرب الأمريكي والإخراج وجوائز الأوسكار، فيما تناول بعضها مواقفه السياسية وإشادة ترمب به.",
-   "summary_en": "American actor and director Clint Eastwood died at 96 in California, according to the coverage. Outlets focused on his decades-long career in Westerns, directing and Oscar wins, while some covered his politics and Trump's tribute.",
-   "first_seen": "2026-12-23T08:18:00Z",
-   "last_updated": "2026-12-24T01:37:40Z",
-   "article_count": 6,
-   "outlet_count": 5,
-   "coverage": {
-    "saudi-arabia": 2,
-    "european": 2,
-    "israel": 1,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "uae",
-    "iran-allies",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 18,
-   "emotion_by_camp": {
-    "saudi-arabia": 18,
-    "european": 18,
-    "israel": 20,
-    "united-states": 20
-   },
-   "tags": [
-    "Cinema",
-    "Hollywood",
-    "Obituary",
-    "United States"
-   ],
-   "tags_ar": [
-    "السينما",
-    "هوليوود",
-    "رحيل",
-    "الولايات المتحدة"
-   ],
-   "image": {
-    "url": "https://static.dw.com/image/80283246_6.jpg",
-    "outlet_id": "dw-arabic",
-    "article_url": "https://www.dw.com/ar/وفاة-الممثل-كلينت-إيستوود-أسطورة-أفلام-الغرب-الأمريكي-ورعاة-البقر/a-80283656?maca=ara-rss-ar-all-1125-xml-mrss"
-   }
-  },
-  {
-   "id": "1a363621b37a",
-   "headline_ar": "تعيين كاثرين بولارد أمينة عامة مؤقتة للأمم المتحدة بعد تعثر اختيار خليفة غوتيريش",
-   "headline_en": "Catherine Pollard appointed interim UN secretary-general after deadlock over Guterres's successor",
-   "summary_ar": "اعتمدت الجمعية العامة للأمم المتحدة بالتزكية توصية مجلس الأمن بتعيين الدبلوماسية الغويانية كاثرين بولارد أمينة عامة مؤقتة من 1 يناير حتى 28 فبراير. جاء التعيين بعد إخفاق مجلس الأمن في اختيار خليفة لأنطونيو غوتيريش الذي تنتهي ولايته في 31 ديسمبر. وتربط التغطية التعيين بأزمة مالية وتراجع دور المنظمة.",
-   "summary_en": "The UN General Assembly approved by acclamation a Security Council recommendation to appoint Guyanese diplomat Catherine Pollard interim secretary-general from 1 January to 28 February. The move followed the Council's failure to choose a successor to António Guterres, whose term ends on 31 December. Coverage links it to a financial crisis and the UN's diminished role.",
-   "first_seen": "2026-12-23T20:33:12Z",
-   "last_updated": "2026-12-24T00:02:54Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "qatar": 1,
-    "uae": 2,
-    "european": 1,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "iran-allies",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 14,
-   "emotion_by_camp": {
-    "qatar": 25,
-    "uae": 8,
-    "european": 10,
-    "saudi-arabia": 20
-   },
-   "tags": [
-    "United Nations",
-    "Diplomacy",
-    "Leadership succession"
-   ],
-   "tags_ar": [
-    "الأمم المتحدة",
-    "دبلوماسية",
-    "خلافة القيادة"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913264/1200/630/1-1913264.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1913265-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%83%D8%A7%D8%AB%D8%B1%D9%8A%D9%86-%D8%A8%D9%88%D9%84%D8%A7%D8%B1%D8%AF-%D8%A3%D9%85%D9%8A%D9%86%D8%A9-%D9%85%D8%A4%D9%82%D8%AA%D8%A9"
-   }
-  },
-  {
-   "id": "8b89233a7bcb",
-   "headline_ar": "إسبانيا تقاطع يوروفيجن 2027 للعام الثاني احتجاجاً على مشاركة إسرائيل",
-   "headline_en": "Spain boycotts Eurovision 2027 for a second year in protest at Israel's participation",
-   "summary_ar": "قررت هيئة الإذاعة والتلفزيون الإسبانية يوم الأربعاء عدم المشاركة في يوروفيجن 2027 احتجاجاً على مشاركة إسرائيل، للعام الثاني على التوالي. وأفادت بعض التغطيات بأن القرار اتُّخذ بتصويت 10 أصوات مقابل 5 داخل مجلس إدارة الهيئة.",
-   "summary_en": "Spain's public broadcaster RTVE decided on Wednesday not to take part in Eurovision 2027 in protest at Israel's participation, for the second year running. Some coverage reports the decision was taken by a 10-5 board vote.",
-   "first_seen": "2026-12-23T12:01:50Z",
-   "last_updated": "2026-12-23T21:34:40Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "uae": 1,
-    "qatar": 1,
-    "european": 1,
-    "israel": 2
+    "uae": 1
    },
    "missing_camps": [
     "saudi-arabia",
+    "qatar",
     "iran-allies",
+    "israel",
     "united-states",
     "independent"
    ],
-   "blindspot": null,
-   "emotion_avg": 12,
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "european"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and European public broadcasters.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات وهيئات البث العامة الأوروبية."
+   },
+   "emotion_avg": 24,
    "emotion_by_camp": {
-    "uae": 12,
-    "qatar": 10,
-    "european": 15,
-    "israel": 12
+    "european": 25,
+    "uae": 20
    },
    "tags": [
-    "Spain",
-    "Israel",
-    "Eurovision",
-    "Culture"
+    "Palestine",
+    "Bethlehem",
+    "Christmas",
+    "Economy"
    ],
    "tags_ar": [
-    "إسبانيا",
-    "إسرائيل",
-    "يوروفيجن",
-    "ثقافة"
+    "فلسطين",
+    "بيت لحم",
+    "عيد الميلاد",
+    "الاقتصاد"
    ],
    "image": {
-    "url": "https://s.france24.com/media/display/0379430c-fedd-11f1-a8f8-b345180e84f4/w:1024/p:16x9/AP26227416652753.jpg",
+    "url": "https://s.france24.com/media/display/d00903bc-ff87-11f1-b865-b345180e84f4/w:1024/p:16x9/AR-20261224-110827-111020-CS.jpg",
     "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261223-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%BA%D8%B2%D8%A9-%D9%85%D9%82%D8%A7%D8%B7%D8%B9%D8%A9-%D9%8A%D9%88%D8%B1%D9%88%D9%81%D9%8A%D8%AC%D9%86-2027-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89-%D8%A8%D9%84%D8%BA%D8%A7%D8%B1%D9%8A%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84"
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261224-%D8%A8%D9%8A%D8%AA-%D9%84%D8%AD%D9%85-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD-%D9%88%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%AC-%D9%88%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%B9%D8%B4%D9%8A%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF"
    }
   },
   {
-   "id": "3628404096cb",
-   "headline_ar": "ارتفاع معدل الفقر في مصر إلى 36.6%",
-   "headline_en": "Egypt's poverty rate rises to 36.6%",
-   "summary_ar": "أعلن الجهاز المركزي للتعبئة العامة والإحصاء نتائج بحث الدخل والإنفاق لعام 2023/2024، وأظهرت ارتفاع معدل الفقر إلى 36.6%. وجاء الإعلان عشية طرح الحكومة برنامجها لـ«التحول الاقتصادي» بعد انتهاء برنامج صندوق النقد الدولي. وتباينت التغطيات في تفسير الأسباب وفي توصيف تأخر نشر البيانات.",
-   "summary_en": "Egypt's statistics agency CAPMAS released its 2023/24 income and expenditure survey, showing the poverty rate rose to 36.6%. The release came on the eve of the government unveiling its 'economic transformation' programme after the end of its IMF programme. Coverage differed on the causes and on how to describe the delay in publishing the data.",
-   "first_seen": "2026-12-22T16:43:11Z",
-   "last_updated": "2026-12-24T03:00:03Z",
-   "article_count": 6,
-   "outlet_count": 4,
+   "id": "5ab8a4850ed2",
+   "headline_ar": "صادرات النفط السعودية ترتفع 48.9% في أكتوبر 2026",
+   "headline_en": "Saudi oil exports rise 48.9% in October 2026",
+   "summary_ar": "أظهرت بيانات الهيئة العامة للإحصاء ارتفاع الصادرات النفطية السعودية 48.9% على أساس سنوي في أكتوبر 2026، ما رفع إجمالي الصادرات السلعية 28.9%. وتراجعت الصادرات غير النفطية شاملة إعادة التصدير 12%، وارتفعت حصة النفط من الصادرات إلى 77.7%. وتختلف المنافذ في بعض تفاصيل الشركاء التجاريين وفي السياق المرافق.",
+   "summary_en": "General Authority for Statistics data showed Saudi oil exports rose 48.9% year on year in October 2026, lifting total merchandise exports 28.9%. Non-oil exports including re-exports fell 12%, and oil's share of exports rose to 77.7%. Outlets differ on some trade-partner details and on context.",
+   "first_seen": "2026-12-24T05:46:00Z",
+   "last_updated": "2026-12-24T10:53:15Z",
+   "article_count": 3,
+   "outlet_count": 3,
    "coverage": {
-    "qatar": 2,
-    "saudi-arabia": 1,
-    "independent": 2,
-    "iran-allies": 1
-   },
-   "missing_camps": [
-    "uae",
-    "israel",
-    "european",
-    "united-states"
-   ],
-   "blindspot": null,
-   "emotion_avg": 28,
-   "emotion_by_camp": {
-    "qatar": 25,
-    "saudi-arabia": 20,
-    "independent": 42,
-    "iran-allies": 15
-   },
-   "tags": [
-    "Egypt",
-    "Poverty",
-    "Economy",
-    "IMF"
-   ],
-   "tags_ar": [
-    "مصر",
-    "الفقر",
-    "الاقتصاد",
-    "صندوق النقد الدولي"
-   ],
-   "image": {
-    "url": "https://www.madamasr.com/wp-content/uploads/2025/08/website-scaled.png",
-    "outlet_id": "mada-masr",
-    "article_url": "https://www.madamasr.com/2026/12/22/news/u/%d9%81%d9%82%d8%b1-%d8%a3%d8%ad%d8%af%d8%ab-%d9%81%d9%82%d8%b1-%d8%a3%d9%83%d8%aa%d8%b1/"
-   }
-  },
-  {
-   "id": "1091074bfbc5",
-   "headline_ar": "مستثمرون إماراتيون مرتبطون بالشيخ طحنون ينسحبون من شركة عملات مشفرة مرتبطة بعائلة ترامب",
-   "headline_en": "Emirati investors linked to Sheikh Tahnoun exit Trump family-linked crypto company",
-   "summary_ar": "أفادت التغطية بأن جهة استثمارية إماراتية مرتبطة بالشيخ طحنون بن زايد انسحبت من شركة العملات المشفرة المرتبطة بعائلة ترامب. وذكر المونيتور، نقلاً عن وول ستريت جورنال، أن الحصة البالغة 49% نُقلت إلى صندوق خيري أمريكي. وربط بعض المنافذ التوقيت بالكونغرس.",
-   "summary_en": "Coverage reports that an Emirati investment entity linked to Sheikh Tahnoun bin Zayed exited the Trump family-linked crypto company. Al-Monitor, citing the Wall Street Journal, says the 49% stake went to a US charitable fund. Some outlets link the timing to Congress.",
-   "first_seen": "2026-12-23T12:31:47Z",
-   "last_updated": "2026-12-23T18:16:00Z",
-   "article_count": 4,
-   "outlet_count": 4,
-   "coverage": {
-    "saudi-arabia": 1,
-    "united-states": 1,
-    "iran-allies": 1,
+    "saudi-arabia": 2,
     "qatar": 1
    },
    "missing_camps": [
     "uae",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 19,
-   "emotion_by_camp": {
-    "saudi-arabia": 5,
-    "united-states": 20,
-    "iran-allies": 40,
-    "qatar": 10
-   },
-   "tags": [
-    "UAE",
-    "United States",
-    "Crypto",
-    "Trump"
-   ],
-   "tags_ar": [
-    "الإمارات",
-    "الولايات المتحدة",
-    "العملات المشفرة",
-    "ترامب"
-   ],
-   "image": null
-  },
-  {
-   "id": "92c6258805ac",
-   "headline_ar": "إيران تعلن احتراق ناقلات نفط إثر اصطدامها بألغام قرب مضيق هرمز",
-   "headline_en": "Iran says oil tankers caught fire after hitting mines near the Strait of Hormuz",
-   "summary_ar": "أعلن الجيش الإيراني وبحرية حرس الثورة اندلاع حرائق وانفجارات في عدة ناقلات نفط قرب مضيق هرمز إثر اصطدامها بألغام بحرية. وتقول طهران إن السفن سلكت مسارات غير مصرح بها وعطّلت أنظمة الملاحة. وتتفاوت الأعداد المعلنة بين المنافذ.",
-   "summary_en": "Iran's army and the IRGC navy announced fires and explosions on several oil tankers near the Strait of Hormuz after they hit naval mines. Tehran says the ships took unauthorised routes and switched off navigation systems. The numbers reported vary between outlets.",
-   "first_seen": "2026-12-22T11:20:58Z",
-   "last_updated": "2026-12-23T17:04:14Z",
-   "article_count": 7,
-   "outlet_count": 4,
-   "coverage": {
-    "united-states": 1,
-    "iran-allies": 6
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "uae",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "iran-allies",
-     "united-states"
-    ],
-    "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 42,
-   "emotion_by_camp": {
-    "united-states": 15,
-    "iran-allies": 47
-   },
-   "tags": [
-    "Iran",
-    "Strait of Hormuz",
-    "Shipping",
-    "United States"
-   ],
-   "tags_ar": [
-    "إيران",
-    "مضيق هرمز",
-    "الملاحة",
-    "الولايات المتحدة"
-   ],
-   "image": null
-  },
-  {
-   "id": "90723d4c9aaf",
-   "headline_ar": "قتيلان في قصف إسرائيلي جنوبي قطاع غزة وسط عمليات نسف شرقي مدينة غزة",
-   "headline_en": "Two killed in Israeli strikes in southern Gaza amid demolitions east of Gaza City",
-   "summary_ar": "أفادت التغطيات بمقتل فلسطينيَّين اثنين وإصابة آخرين في قصف إسرائيلي جنوبي قطاع غزة، بينما نفذ الجيش الإسرائيلي عمليات نسف شرقي مدينة غزة. وتختلف الروايات حول موقع الضربات وظروفها، وتنقل جميعها حصيلة وزارة الصحة في غزة منذ أكتوبر 2023.",
-   "summary_en": "Coverage reports two Palestinians killed and others wounded in Israeli strikes in southern Gaza, while the Israeli army carried out demolitions east of Gaza City. Accounts differ on where and how the strikes happened, and all cite Gaza health ministry tolls since October 2023.",
-   "first_seen": "2026-12-23T17:26:19Z",
-   "last_updated": "2026-12-24T04:59:34Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "uae": 1,
-    "qatar": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "iran-allies",
-    "israel",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "qatar",
-     "uae"
-    ],
-    "note_en": "Covered almost only by Qatari-backed outlets and Emirati-backed outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من الإمارات."
-   },
-   "emotion_avg": 37,
-   "emotion_by_camp": {
-    "uae": 15,
-    "qatar": 48
-   },
-   "tags": [
-    "Gaza",
-    "Khan Younis",
-    "Israel",
-    "Ceasefire"
-   ],
-   "tags_ar": [
-    "غزة",
-    "خان يونس",
-    "إسرائيل",
-    "وقف إطلاق النار"
-   ],
-   "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b2c9e1cb692f-1798086172.jpg?resize=1920%2C1440",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/news/2026/12/24/%d8%b4%d9%87%d9%8a%d8%af%d8%a7%d9%86-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a7%d8%aa-%d9%81%d9%8a-%d8%ae%d8%a7%d9%86-%d9%8a%d9%88%d9%86%d8%b3-%d9%88%d8%a7%d9%84%d9%85%d8%b7%d8%a8%d8%ae?traffic_source=rss"
-   }
-  },
-  {
-   "id": "edb15747d851",
-   "headline_ar": "الشرطة البرازيلية تستهدف شبكة يُشتبه بتخطيطها لهجمات قبل تنصيب لولا",
-   "headline_en": "Brazilian police target network suspected of plotting attacks before Lula's inauguration",
-   "summary_ar": "أطلقت الشرطة البرازيلية الأربعاء عملية في ثماني ولايات لتفكيك شبكة يُشتبه بتخطيطها لهجمات في برازيليا قبيل تنصيب لولا دا سيلفا في 5 يناير. وتقول الشرطة إن المشتبه بهم تقاسموا مهام التجنيد والتدريب واللوجستيات وشراء الأسلحة، وإن الأهداف شملت الكونغرس والقصر الرئاسي. وتربط التغطية الحدث بأعمال عنف أنصار بولسونارو قبل نحو أربع سنوات.",
-   "summary_en": "On Wednesday Brazilian police launched an operation in eight states to dismantle a network suspected of planning attacks in Brasília before Lula da Silva's 5 January inauguration. Police say suspects shared roles in recruitment, training, logistics and buying weapons, and that targets included Congress and the presidential palace. Coverage links it to violence by Bolsonaro supporters about four years earlier.",
-   "first_seen": "2026-12-23T16:17:28Z",
-   "last_updated": "2026-12-23T19:49:46Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "saudi-arabia": 1,
-    "uae": 2
-   },
-   "missing_camps": [
-    "qatar",
     "iran-allies",
     "israel",
     "european",
@@ -830,84 +792,140 @@
     "kind": "only",
     "camps": [
      "saudi-arabia",
-     "uae"
+     "qatar"
     ],
-    "note_en": "Covered almost only by Saudi-backed outlets and Emirati-backed outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من الإمارات."
+    "note_en": "Covered almost only by Saudi-backed outlets and Qatari-backed outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
    },
-   "emotion_avg": 15,
+   "emotion_avg": 11,
    "emotion_by_camp": {
-    "saudi-arabia": 12,
-    "uae": 16
+    "saudi-arabia": 11,
+    "qatar": 12
    },
    "tags": [
-    "Brazil",
-    "Security",
-    "Latin America"
+    "Saudi Arabia",
+    "Oil",
+    "Trade",
+    "Economy"
    ],
    "tags_ar": [
-    "البرازيل",
-    "الأمن",
-    "أمريكا اللاتينية"
+    "السعودية",
+    "النفط",
+    "التجارة",
+    "الاقتصاد"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v2/2016/08/02/862535/1200/630/1-862535.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1913215-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D8%AE%D8%B7%D8%B7%D8%A7-%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D8%B5%D8%B1-%D9%82%D8%A8%D9%8A%D9%84-%D8%AA%D9%86%D8%B5%D9%8A%D8%A8"
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923410.jpeg.webp?VersionId=G.Yhp5nyBuOOTY.RAx14ULtHo123Nq3W",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5356430"
    }
   },
   {
-   "id": "a9f905a1cd91",
-   "headline_ar": "الكويت تعلن إحباط مخططين إرهابيين لعنصرين من «داعش» و«القاعدة»",
-   "headline_en": "Kuwait announces it foiled two terror plots by ISIS and al-Qaeda members",
-   "summary_ar": "أعلنت وزارة الداخلية الكويتية إحباط مخطط لعنصر من «داعش» يستهدف مناسبات دينية لأحد المذاهب، والقبض على مواطن تلقى تدريبات إرهابية. وأفادت بعض التغطيات بإحباط مخطط ثانٍ لعنصر من «القاعدة» يستهدف منشأة حيوية، وإحالة المتهمين إلى الجهات المختصة.",
-   "summary_en": "Kuwait's Interior Ministry said it foiled an ISIS member's plot targeting religious occasions of one sect and arrested a citizen who had received terrorist training. Some coverage also reports a second foiled plot by an al-Qaeda member targeting a vital facility, with both suspects referred for prosecution.",
-   "first_seen": "2026-12-23T13:46:55Z",
-   "last_updated": "2026-12-23T16:20:01Z",
+   "id": "3644cebe918d",
+   "headline_ar": "الاتحاد الأوروبي يتفق مع حكومة آيزنكوت على خريطة طريق لإحياء العلاقات مع إسرائيل",
+   "headline_en": "EU agrees roadmap with Eisenkot government to revive ties with Israel",
+   "summary_ar": "أعلن الاتحاد الأوروبي الأربعاء اتفاقه مع الحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت على خريطة طريق لتحسين العلاقات بعد سنوات من التوتر خلال حكم نتنياهو. وتشمل الخطوات دعوة وزير الخارجية يائير لابيد لاجتماع وزراء خارجية الاتحاد واستئناف التعاون العلمي، مقابل تعهدات إسرائيلية بشأن غزة والضفة الغربية.",
+   "summary_en": "The EU announced on Wednesday a roadmap with Israel's new government under Gadi Eisenkot to improve relations after years of tension under Netanyahu. Steps include inviting Foreign Minister Yair Lapid to an EU foreign ministers' meeting and resuming scientific cooperation, in return for Israeli pledges on Gaza and the West Bank.",
+   "first_seen": "2026-12-23T15:41:55Z",
+   "last_updated": "2026-12-24T07:20:14Z",
    "article_count": 3,
    "outlet_count": 3,
    "coverage": {
     "uae": 2,
-    "united-states": 1
+    "israel": 1
    },
    "missing_camps": [
     "saudi-arabia",
     "qatar",
     "iran-allies",
-    "israel",
     "european",
+    "united-states",
     "independent"
    ],
    "blindspot": {
     "kind": "only",
     "camps": [
      "uae",
-     "united-states"
+     "israel"
     ],
-    "note_en": "Covered almost only by Emirati-backed outlets and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
+    "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
    },
    "emotion_avg": 17,
    "emotion_by_camp": {
-    "uae": 20,
-    "united-states": 10
+    "uae": 22,
+    "israel": 5
    },
    "tags": [
-    "Kuwait",
-    "Terrorism",
-    "ISIS",
-    "Al-Qaeda"
+    "EU",
+    "Israel",
+    "Gaza",
+    "Diplomacy"
    ],
    "tags_ar": [
-    "الكويت",
-    "الإرهاب",
-    "داعش",
-    "القاعدة"
+    "الاتحاد الأوروبي",
+    "إسرائيل",
+    "غزة",
+    "دبلوماسية"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v3/2022/07/24/1541735/1200/630/1-1541735.jpg",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913320/1200/630/1-1913320.jpg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913184-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AD%D8%A8%D8%B7-%D9%85%D8%AE%D8%B7%D8%B7%D8%A7-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A%D8%A7-%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA-%D8%AF%D9%8A%D9%86%D9%8A%D8%A9"
+    "article_url": "https://www.skynewsarabia.com/middle-east/1913321-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%AA%D8%B9%D9%8A%D8%AF-%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AE%D8%AA%D8%A8%D8%B1-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D8%A8"
+   }
+  },
+  {
+   "id": "8b89233a7bcb",
+   "headline_ar": "إسبانيا تقاطع يوروفيجن 2027 للعام الثاني احتجاجاً على مشاركة إسرائيل",
+   "headline_en": "Spain boycotts Eurovision 2027 for a second year over Israel's participation",
+   "summary_ar": "قرر مجلس إدارة هيئة الإذاعة والتلفزيون الإسبانية عدم المشاركة في يوروفيجن 2027 بسبب مشاركة إسرائيل، للعام الثاني على التوالي. وجاء القرار بتصويت 10 أعضاء مقابل 5. وأضافت سكاي نيوز عربية سياق حرب غزة ومواقف دول أوروبية أخرى.",
+   "summary_en": "Spanish public broadcaster RTVE's board decided not to take part in Eurovision 2027 because of Israel's participation, for the second year running. The decision passed by a 10-5 vote. Sky News Arabia added the Gaza war context and other European countries' positions.",
+   "first_seen": "2026-12-23T12:01:50Z",
+   "last_updated": "2026-12-23T21:34:40Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 1,
+    "israel": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "israel"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 12,
+   "emotion_by_camp": {
+    "uae": 10,
+    "israel": 12
+   },
+   "tags": [
+    "Eurovision",
+    "Spain",
+    "Israel",
+    "Culture"
+   ],
+   "tags_ar": [
+    "يوروفيجن",
+    "إسبانيا",
+    "إسرائيل",
+    "ثقافة"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913259/1200/630/1-1913259.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/varieties/1913213-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D9%82%D8%A7%D8%B7%D8%B9-%D9%8A%D9%88%D8%B1%D9%88%D9%81%D9%8A%D8%AC%D9%86-2027"
    }
   }
  ],
