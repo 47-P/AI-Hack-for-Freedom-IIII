@@ -1,18 +1,18 @@
 {
  "id": "d1015e494b91",
- "headline_ar": "قتلى وجرحى في انفجار سيارة بحي المزة في دمشق",
- "headline_en": "Car explosion in Damascus's Mezzeh district kills and injures several",
- "summary_ar": "انفجرت سيارة أجرة في منطقة المزة بدمشق الخميس، ما أدى إلى مقتل ثلاثة أشخاص وإصابة آخرين بحسب مصادر رسمية سورية. وطوّقت قوى الأمن الداخلي الموقع وباشرت التحقيق، فيما أفادت مصادر أمنية ومحلية بأن عبوة ناسفة زُرعت في السيارة.",
- "summary_en": "A taxi exploded in Damascus's Mezzeh area on Thursday, killing three people and injuring others, according to Syrian official sources. Internal security forces cordoned off the site and opened an investigation, while security and local sources said an explosive device had been planted in the car.",
+ "headline_ar": "انفجار سيارة أجرة في حي المزة بدمشق يقتل ثلاثة ويصيب آخرين",
+ "headline_en": "Taxi explosion in Damascus's Mezzeh district kills three and injures others",
+ "summary_ar": "انفجرت سيارة أجرة في منطقة المزة بدمشق يوم الخميس، ما أسفر عن مقتل ثلاثة أشخاص وإصابة آخرين وفق وزارة الصحة السورية. وتحدثت مصادر أمنية وإعلامية عن عبوة ناسفة مزروعة في السيارة، وباشرت قوى الأمن التحقيق. وأدانت الإمارات التفجير.",
+ "summary_en": "A taxi exploded in Damascus's Mezzeh area on Thursday, killing three people and injuring others, according to the Syrian Health Ministry. Security and media sources spoke of an explosive device planted in the car, and security forces opened an investigation. The UAE condemned the bombing.",
  "first_seen": "2026-12-24T14:26:17Z",
- "last_updated": "2026-12-24T16:13:02Z",
- "article_count": 5,
- "outlet_count": 5,
+ "last_updated": "2026-12-25T02:52:54Z",
+ "article_count": 8,
+ "outlet_count": 7,
  "coverage": {
-  "european": 2,
-  "united-states": 1,
-  "saudi-arabia": 1,
-  "uae": 1
+  "saudi-arabia": 2,
+  "european": 3,
+  "uae": 2,
+  "united-states": 1
  },
  "missing_camps": [
   "qatar",
@@ -21,24 +21,24 @@
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 17,
+ "emotion_avg": 13,
  "emotion_by_camp": {
-  "european": 10,
-  "united-states": 15,
-  "saudi-arabia": 25,
-  "uae": 25
+  "saudi-arabia": 14,
+  "european": 8,
+  "uae": 20,
+  "united-states": 8
  },
  "tags": [
   "Syria",
   "Damascus",
   "Security",
-  "Explosion"
+  "Bombing"
  ],
  "tags_ar": [
   "سوريا",
   "دمشق",
   "الأمن",
-  "انفجار"
+  "تفجير"
  ],
  "image": {
   "url": "https://s.france24.com/media/display/9643a5fa-ffb0-11f1-b59a-b345180e84f4/w:1024/p:16x9/AR-20261224-163210-163327-CS.jpg",
@@ -47,6 +47,69 @@
  },
  "articles": [
   {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5356674",
+   "title": "3 قتلى و7 إصابات بانفجار في دمشق",
+   "title_en": "3 dead and 7 injured in Damascus explosion",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924418_0.jpeg.webp?VersionId=FiS24F.uhW7XT4oaDW4WZvVy1hTg77Aa",
+   "published_at": "2026-12-25T02:52:54Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير وقائعي يعتمد على وزارة الصحة والمستشفى ويشير إلى وقوع الانفجار قرب مركز أمني.",
+   "framing_en": "A factual report relying on the Health Ministry and hospital, noting the blast was near a security centre."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261225-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AF%D9%85%D8%B4%D9%82-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B2%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%AC%D8%B1%D8%AD%D9%89-%D8%AA%D8%AD%D9%82%D9%8A%D9%82",
+   "title": "سوريا: مقتل 3 أشخاص وإصابة 7 آخرين بانفجار سيارة في منطقة المزة بدمشق",
+   "title_en": "Syria: 3 killed and 7 injured in car explosion in Damascus's Mezzeh area",
+   "image": "https://s.france24.com/media/display/a7179bee-0009-11f2-8475-216aed18483f/w:1024/p:16x9/2026-12-24T163426Z-1304018415-RC2GEPAYXSI9-RTRMADP-3-SYRIA-SECURITY-EXPLOSION.jpg",
+   "published_at": "2026-12-25T02:20:48Z",
+   "via": "rss",
+   "emotion": 12,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يضع الانفجار في سياق التحديات الأمنية المتواصلة منذ سقوط حكم الأسد مع ذكر الإدانات.",
+   "framing_en": "Places the blast within ongoing security challenges since Assad's fall, noting condemnations."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261224-%D9%85%D9%82%D8%AA%D9%84-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B3%D8%A8%D8%B9%D8%A9-%D8%A8%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%AD%D9%8A-%D8%A7%D9%84%D9%85%D8%B2%D8%A9-%D8%A8%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AF%D9%85%D8%B4%D9%82",
+   "title": "مقتل ثلاثة أشخاص وإصابة سبعة بانفجار سيارة في حي المزة بالعاصمة السورية دمشق",
+   "title_en": "Three killed and seven injured in car explosion in Mezzeh district of the Syrian capital Damascus",
+   "image": "https://s.france24.com/media/display/9643a5fa-ffb0-11f1-b59a-b345180e84f4/w:1024/p:16x9/AR-20261224-163210-163327-CS.jpg",
+   "published_at": "2026-12-24T15:55:54Z",
+   "via": "rss",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب ينقل رواية التلفزيون الرسمي بأن الأسباب لم تُحدد بعد.",
+   "framing_en": "A brief item relaying state TV's account that the cause is not yet determined."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtWTNGMWRMV0Z4OEtTdElUSV9FaEgzUEN5NDYtR2FoMDN6Wi1VeWROLU9SUTdKLXlrc3NKY3U1ZGpXODl4X0pUTU9pa3pYb21YR1BPcE9DUG5Id29ldXQtOTNndDlTMWhzQ2VJ?oc=5",
+   "title": "الإمارات تُدين التفجير في دمشق وتؤكد رفضها العنف والإرهاب",
+   "title_en": "UAE condemns the bombing in Damascus and affirms its rejection of violence and terrorism",
+   "image": "",
+   "published_at": "2026-12-24T19:37:31Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "العنف والإرهاب",
+     "text_en": "violence and terrorism",
+     "why_ar": "يصنف الحادث إرهاباً قبل نتائج التحقيق.",
+     "why_en": "Labels the incident as terrorism before investigation results."
+    }
+   ],
+   "framing_ar": "يركز على الموقف الدبلوماسي الإماراتي المدين للتفجير.",
+   "framing_en": "Focuses on the UAE's diplomatic condemnation of the bombing."
+  },
+  {
    "outlet_id": "bbc-news-arabic",
    "url": "https://www.bbc.com/arabic/articles/ckvggejr45v5o?at_medium=RSS&at_campaign=rss",
    "title": "3 وفيات وإصابة آخرين بانفجار سيارة أجرة في منطقة المزة في دمشق",
@@ -54,134 +117,138 @@
    "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0074/live/6087e170-ffb4-11f1-8339-b1ccc0a8b0b9.jpg",
    "published_at": "2026-12-24T16:13:02Z",
    "via": "rss",
-   "emotion": 10,
+   "emotion": 8,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تقرير وقائعي يستند إلى مصادر رسمية وأمنية ويضع الحادث في سياق تفجيرات سابقة بدمشق.",
-   "framing_en": "A factual report drawing on official and security sources, placing the blast in the context of earlier Damascus bombings."
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261224-%D9%85%D9%82%D8%AA%D9%84-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B3%D8%A8%D8%B9%D8%A9-%D8%A8%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%AD%D9%8A-%D8%A7%D9%84%D9%85%D8%B2%D8%A9-%D8%A8%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AF%D9%85%D8%B4%D9%82",
-   "title": "مقتل ثلاثة أشخاص وإصابة سبعة بانفجار سيارة في حي المزة بالعاصمة السورية دمشق",
-   "title_en": "Three killed, seven injured in car explosion in Mezzeh district of Syrian capital Damascus",
-   "image": "https://s.france24.com/media/display/9643a5fa-ffb0-11f1-b59a-b345180e84f4/w:1024/p:16x9/AR-20261224-163210-163327-CS.jpg",
-   "published_at": "2026-12-24T15:55:54Z",
-   "via": "rss",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "خبر موجز يذكر الحصيلة والعبوة الناسفة ويشير إلى أن الأسباب لم تُحدد.",
-   "framing_en": "A brief item giving the toll and the explosive device, noting the cause is undetermined."
+   "framing_ar": "تقرير مفصل يضيف خلفية عن المنطقة وتفجيرات سابقة نُسب بعضها لتنظيم الدولة.",
+   "framing_en": "A detailed report adding background on the area and earlier bombings, some attributed to Islamic State."
   },
   {
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkFZV3FvTkdNM21BS1c0OVdyLWJoRElLcUgtMk1uTUZmS2h2bE1ObDk5dkQ3UlBac3ZDSU0yWmhIUERSU0Y0M0hPVTJESHhhMEstaWlObUFIeDVna2ZZS2tXQXlXTnNLSHM5S3BTOEJqNGFxYllaTVFRMnhEcTdzWGN4OGMtNHcxUmJwQ3lGdHUtVE9nOE5kX2IxeV9QWkFZWmc?oc=5",
    "title": "سوريا.. قتلى ومصابون بانفجار سيارة في دمشق والأمن يبدأ التحقيق",
-   "title_en": "Syria.. Dead and injured in car explosion in Damascus, security opens investigation",
+   "title_en": "Syria.. dead and wounded in car explosion in Damascus and security begins investigation",
    "image": "",
    "published_at": "2026-12-24T15:49:42Z",
    "via": "google_news",
-   "emotion": 15,
+   "emotion": 8,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان يبرز الضحايا وبدء التحقيق الأمني.",
-   "framing_en": "A headline highlighting casualties and the start of a security investigation."
+   "framing_ar": "يبرز الضحايا وبدء التحقيق الأمني.",
+   "framing_en": "Highlights the casualties and the start of the security investigation."
   },
   {
    "outlet_id": "al-arabiya",
    "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQQ0s3SHNXZnp5NGk5OUtIbUpSb19ybWlOVWpFRDVrMlBid0dNMXpfMmhid2JkUDFLWXZUUElSQ2lZWVhmRFprRVdIeHFSYXR5NVlqRm1nOWVnNmhrSHlvTWdFT3FoMk9JYWI3M05SeGN0UWpMQTZoWk9zWWdqREs1QndUUjhFRm01TXNGV1F4eXI2U2JZSG1VZmdTR1M1dEVuY09KOVMyWk5FSkFLR2gwUlpuV3dqR0FTSnBRWkFLWU9QZWIzSUxhTm5ObFVLdmdveV9Bbm1xanlRMUZ5OTVJTTdrQTZZQXEyUWpnNmFmZ1pnVTlRMVNjNzlZMHZKT1NXalhreGFHLVFxVF9kczJfTHd4d3o1TUZJSU41Yy1mUjdSWlJUanlIV3lpaGQ3SnF5VnpzTWJlQVNrRlhPRU1FLTYzbXZydFFHaGt6QmRJRXl6NjJacGZGb09lOTRRMTdPT0VXUWdvZWpsTUtYRUh4eWQzSXlqcGEzZ05mOHRESnlMTnVJTEM5cUEwZEtOZ1NXZlk4MTI2b2cxZTVXWEloOGhEb1Z6d0tuRkxKaXBseXZjYklJVGxlUi1nZ29EYVRJdE5XdVdaVjRLUkNHcHFzY1I3bFdPV2dWU0p3MDFIN2JEejk0aGZSb0RQVENSd9IB8wNBVV95cUxOckdPdXNqZTVlcXo1bUVZZkIxNlhkNHNHZ0EyNVhHTHQ5cUNKNUhoUk0wUmNUQmxNOTdPTHQzdVpHZmZNeDBCTWtjdEpPSjFrUFJ6RDlLd0E4Zl9kVncxZF9OZWRTb0t3ODk2X09VNlphWXprV3JuXzEtU2JoV1FGSjFWVkJsRUxwZ09GenNiVHNQRU5ZcU1ack5BdGZwN3dFVHdXbWxGMjdvNHJ0bjRMZ1V0Q1FuMndHV2R6VGx5bWttUGpXNThTQ2MtZHFnRURjRmVBNEV0MkU2NWRPQTlsemRUdTNzTzJGNk9zejR3SVZEUDg1eVdWcHNQRnZNSHhOWUtaYTBwVWp1QTQ2azBoZHpwUzBRMllYZnBWX3R5ZGJEMmUtTXpJM2Z0WnlITFBrbkduampRQm5kWUlZbXlRci1pOF9KLUs5d3RDOVZaajRzUDlGcTJsU0xvTnFpU2UwbkN0T2VQYzUyOGliYlF3cnlETWNZdEhaVmV0NzdKTTNpeVpSdzFzYzhnSHEtZkRzTVRrRm5SR2FsaVVrZjZSQ3pia3N1ckFCaEoxLUdmeVdyTzZ2WXNvYV85NFpIRzNDZ3ZtemxlT1UxTVFEZ2V0RGdqWW9RcGhwdTUyYnBkZ3RVdXBZSmFvUEQzczB3d044aXdz?oc=5",
    "title": "قتلى وجرحى في انفجار سيارة مفخخة في حي المزة غرب العاصمة السورية دمشق",
-   "title_en": "Dead and wounded in car bomb explosion in Mezzeh district, west of Syrian capital Damascus",
+   "title_en": "Dead and wounded in car bomb explosion in Mezzeh district west of the Syrian capital Damascus",
    "image": "",
    "published_at": "2026-12-24T14:42:00Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 18,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "سيارة مفخخة",
      "text_en": "car bomb",
-     "why_ar": "يجزم بطبيعة الهجوم المتعمد قبل إعلان نتائج التحقيق.",
-     "why_en": "Asserts a deliberate bombing before the investigation's findings."
+     "why_ar": "يجزم بأن السيارة كانت مفخخة عمداً.",
+     "why_en": "Asserts the car was deliberately rigged."
     }
    ],
-   "framing_ar": "يقدّم الحادث كتفجير بسيارة مفخخة.",
-   "framing_en": "Frames the incident as a car-bomb attack."
+   "framing_ar": "يقدّم الحدث بوصفه هجوماً بسيارة مفخخة.",
+   "framing_en": "Presents the event as a car-bomb attack."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1913446-%D8%AF%D9%85%D8%B4%D9%82-%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D8%A8%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%8A%D9%87%D8%B2-%D8%AD%D9%8A-%D8%A7%D9%84%D9%85%D8%B2%D8%A9",
    "title": "دمشق.. قتلى وجرحى بانفجار يهز حي المزة",
-   "title_en": "Damascus.. Dead and wounded as explosion rocks Mezzeh district",
+   "title_en": "Damascus.. dead and wounded as explosion rocks Mezzeh district",
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913442/1200/630/1-1913442.jpeg",
    "published_at": "2026-12-24T14:26:17Z",
    "via": "rss",
-   "emotion": 25,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "انفجار يهز حي المزة",
-     "text_en": "explosion rocks Mezzeh district",
-     "why_ar": "صياغة تصويرية تضخم وقع الحدث.",
-     "why_en": "Vivid wording that amplifies the event's impact."
+     "text": "انفجار يهز",
+     "text_en": "explosion rocks",
+     "why_ar": "تعبير يضفي إحساساً بالصدمة.",
+     "why_en": "Wording that conveys a sense of shock."
     }
    ],
-   "framing_ar": "تغطية ميدانية تبرز الحصيلة المتصاعدة وازدحام المكان وجهود الأمن والإسعاف.",
-   "framing_en": "On-the-ground coverage stressing the rising toll, the crowded location and security and rescue efforts."
+   "framing_ar": "يركز على استهداف ساحة مدنية مكتظة تضم سفارات ومنظمات، مع رواية مراسل وشهود.",
+   "framing_en": "Emphasises a crowded civilian square with embassies and NGOs, citing its correspondent and witnesses."
   }
  ],
  "agreed_facts": [
   {
    "text_ar": "وقع انفجار في سيارة بمنطقة المزة في دمشق يوم الخميس.",
-   "text_en": "A car explosion occurred in the Mezzeh area of Damascus on Thursday.",
+   "text_en": "An explosion in a car struck the Mezzeh area of Damascus on Thursday.",
    "highlights_ar": [
     "انفجار في سيارة",
-    "المزة",
-    "دمشق"
+    "المزة"
    ],
    "highlights_en": [
-    "car explosion",
-    "Mezzeh",
-    "Damascus"
+    "explosion in a car",
+    "Mezzeh"
    ]
   },
   {
-   "text_ar": "أسفر الانفجار عن قتلى وجرحى، وتحدثت التقارير المفصلة عن 3 قتلى.",
-   "text_en": "The blast left dead and wounded; detailed reports put the toll at 3 killed.",
+   "text_ar": "أسفر الانفجار عن مقتل 3 أشخاص وإصابة آخرين.",
+   "text_en": "The blast killed three people and injured others.",
    "highlights_ar": [
-    "قتلى وجرحى",
-    "3 قتلى"
+    "مقتل 3 أشخاص",
+    "إصابة آخرين"
    ],
    "highlights_en": [
-    "dead and wounded",
-    "3 killed"
+    "killed three people",
+    "injured others"
    ]
   },
   {
-   "text_ar": "قوى الأمن طوّقت الموقع وبدأت التحقيق في ملابسات الانفجار.",
-   "text_en": "Security forces cordoned off the site and opened an investigation into the blast.",
+   "text_ar": "باشرت السلطات الأمنية السورية التحقيق في ملابسات الانفجار.",
+   "text_en": "Syrian security authorities opened an investigation into the circumstances of the blast.",
    "highlights_ar": [
-    "قوى الأمن",
+    "السلطات الأمنية السورية",
     "التحقيق"
    ],
    "highlights_en": [
-    "Security forces",
+    "Syrian security authorities",
     "investigation"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "أُصيب سبعة أشخاص في الانفجار.",
-   "claim_en": "Seven people were injured in the blast.",
+   "claim_ar": "وقع الانفجار قرب مركز أو حاجز أمني.",
+   "claim_en": "The explosion occurred near a security centre or checkpoint.",
    "asserted_by": [
-    "european"
+    "european",
+    "saudi-arabia"
    ],
    "disputed_by": [
     "uae"
    ],
    "asserted_by_outlets": [
+    "asharq-al-awsat",
+    "france-24-arabic"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "عدد المصابين سبعة.",
+   "claim_en": "Seven people were injured.",
+   "asserted_by": [
+    "european",
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat",
     "bbc-news-arabic",
     "france-24-arabic"
    ],
@@ -190,48 +257,31 @@
    ]
   },
   {
-   "claim_ar": "الانفجار ناجم عن عبوة ناسفة زُرعت في السيارة.",
-   "claim_en": "The blast was caused by an explosive device planted in the car.",
-   "asserted_by": [
-    "european",
-    "saudi-arabia",
-    "uae"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-arabiya",
-    "bbc-news-arabic",
-    "france-24-arabic",
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "أسباب الانفجار لم تُحدد بعد وفق التلفزيون الرسمي.",
-   "claim_en": "The cause of the blast has not yet been determined, per state TV.",
+   "claim_ar": "العبوة الناسفة كانت مزروعة في صندوق السيارة.",
+   "claim_en": "The explosive device was planted in the car's trunk.",
    "asserted_by": [
     "european"
    ],
    "disputed_by": [
-    "saudi-arabia"
+    "uae"
    ],
    "asserted_by_outlets": [
     "bbc-news-arabic",
     "france-24-arabic"
    ],
    "disputed_by_outlets": [
-    "al-arabiya"
+    "sky-news-arabia"
    ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "وصف أداة الانفجار",
-   "concept_en": "Describing the explosive",
+   "concept_ar": "طبيعة السيارة المنفجرة",
+   "concept_en": "Nature of the exploding vehicle",
    "terms": [
     {
      "term": "سيارة مفخخة",
-     "term_en": "car bomb",
+     "term_en": "booby-trapped car / car bomb",
      "camps": [
       "saudi-arabia"
      ],
@@ -244,30 +294,47 @@
      "term_en": "explosive device placed in a car",
      "camps": [
       "european",
-      "uae"
+      "saudi-arabia"
      ],
      "outlets": [
+      "asharq-al-awsat",
       "bbc-news-arabic",
-      "france-24-arabic",
-      "sky-news-arabia"
+      "france-24-arabic"
      ]
     },
     {
      "term": "انفجار سيارة",
      "term_en": "car explosion",
      "camps": [
+      "european",
       "united-states"
      ],
      "outlets": [
-      "cnn-arabic"
+      "cnn-arabic",
+      "france-24-arabic"
      ]
     }
    ]
   },
   {
-   "concept_ar": "وصف الضحايا الذين فارقوا الحياة",
-   "concept_en": "Describing those who died",
+   "concept_ar": "وصف الضحايا",
+   "concept_en": "Describing the dead",
    "terms": [
+    {
+     "term": "قتلى",
+     "term_en": "killed",
+     "camps": [
+      "saudi-arabia",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "asharq-al-awsat",
+      "cnn-arabic",
+      "sky-news-arabia"
+     ]
+    },
     {
      "term": "وفيات",
      "term_en": "deaths",
@@ -277,19 +344,31 @@
      "outlets": [
       "bbc-news-arabic"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "concept_ar": "تسمية الحدث",
+   "concept_en": "Naming the event",
+   "terms": [
     {
-     "term": "قتلى / مقتل",
-     "term_en": "killed",
+     "term": "الإرهاب",
+     "term_en": "terrorism",
      "camps": [
-      "european",
-      "saudi-arabia",
-      "uae",
-      "united-states"
+      "uae"
      ],
      "outlets": [
-      "al-arabiya",
-      "cnn-arabic",
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "الحادث",
+     "term_en": "the incident",
+     "camps": [
+      "european",
+      "uae"
+     ],
+     "outlets": [
       "france-24-arabic",
       "sky-news-arabia"
      ]
@@ -299,9 +378,27 @@
  ],
  "blame_map": [
   {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "القتلى والجرحى",
+   "victim_en": "the dead and injured",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
    "camp": "european",
-   "villain_ar": "لا أحد (يذكر بي بي سي تفجيرات سابقة نُسبت لتنظيم الدولة)",
-   "villain_en": "none (BBC notes earlier bombings attributed to Islamic State)",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "القتلى والجرحى",
+   "victim_en": "the dead and injured",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "العنف والإرهاب",
+   "villain_en": "violence and terrorism",
    "victim_ar": "القتلى والجرحى",
    "victim_en": "the dead and injured",
    "hero_ar": "لا أحد",
@@ -312,25 +409,7 @@
    "villain_ar": "لا أحد",
    "villain_en": "none",
    "victim_ar": "القتلى والمصابون",
-   "victim_en": "the dead and injured",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "saudi-arabia",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "القتلى والجرحى",
    "victim_en": "the dead and wounded",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "ركاب سيارة الأجرة والمصابون",
-   "victim_en": "the taxi passengers and the injured",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
@@ -338,43 +417,49 @@
  "conflict_flags": [],
  "quiz": {
   "article_index": 3,
-  "outlet_id": "al-arabiya",
-  "camp": "saudi-arabia",
-  "headline": "قتلى وجرحى في انفجار سيارة مفخخة في حي المزة غرب العاصمة السورية دمشق",
-  "headline_en": "Dead and wounded in car bomb explosion in Mezzeh district, west of Syrian capital Damascus",
-  "why_en": "The headline calls it a 'booby-trapped car' (مفخخة), stating the explosive cause outright, while the other headlines describe only a car explosion.",
-  "why_ar": "يصف العنوان السيارة بأنها «مفخخة» فيحسم سبب الانفجار مباشرة، بينما تكتفي العناوين الأخرى بذكر انفجار سيارة."
+  "outlet_id": "al-ain-news",
+  "camp": "uae",
+  "headline": "الإمارات تُدين التفجير في دمشق وتؤكد رفضها العنف والإرهاب",
+  "headline_en": "UAE condemns the bombing in Damascus and affirms its rejection of violence and terrorism",
+  "why_en": "The headline centers on the UAE's own condemnation of the bombing and its rejection of violence and terrorism, rather than on the casualties, which points to a UAE-aligned outlet.",
+  "why_ar": "يركّز العنوان على إدانة الإمارات للتفجير وتأكيدها رفض العنف والإرهاب بدلاً من الضحايا، ما يشير إلى منبر قريب من الإمارات."
  },
  "visuals": {
-  "summary_en": "BBC News Arabic shows the wrecked taxi behind a police cordon, and France 24 Arabic shows a chaotic street scene with debris and what may be blood. Sky News Arabia puts a person lying beside the wreck, being tended by a bystander, in the frame.",
-  "summary_ar": "تعرض بي بي سي عربي سيارة الأجرة المدمرة خلف شريط الطوق الأمني، وتعرض فرانس 24 مشهداً فوضوياً لحطام في الشارع مع ما قد يكون دماء، بينما تضع سكاي نيوز عربية في الإطار شخصاً ممدداً قرب الحطام يسعفه أحد المارة.",
+  "summary_en": "Asharq Al-Awsat and BBC News Arabic show the cordoned-off wrecked taxi after the scene was secured, and one France 24 Arabic photo shows a forensic investigator at work. Another France 24 Arabic frame and the Sky News Arabia image show the raw moments right after the blast, including debris and what appears to be a casualty on the ground.",
+  "summary_ar": "تعرض الشرق الأوسط وبي بي سي عربي سيارة الأجرة المدمرة خلف شريط أمني بعد تطويق المكان، وتُظهر إحدى صور فرانس 24 خبيراً جنائياً أثناء عمله. أما صورة أخرى لفرانس 24 وصورة سكاي نيوز عربية فتعرضان اللحظات الأولى بعد الانفجار، بما في ذلك الحطام وما يبدو أنه مصاب على الأرض.",
   "by_camp": [
    {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed the taped-off wreck with bystanders and security personnel nearby.",
+    "line_ar": "عرضت الشرق الأوسط الحطام المطوّق بشريط أمني مع مارّة وعناصر أمن بالقرب منه."
+   },
+   {
     "camp": "european",
-    "line_en": "BBC News Arabic and France 24 Arabic focus on the destroyed taxi and the scene, one cordoned off and calm, the other raw amateur footage with debris.",
-    "line_ar": "ركزت بي بي سي عربي وفرانس 24 على السيارة المدمرة وموقع الانفجار، الأولى بمشهد مطوّق وهادئ والثانية بلقطات هواة تظهر الحطام."
+    "line_en": "France 24 Arabic and BBC News Arabic focused on the destroyed taxi and the investigation, with one France 24 frame showing the bloodied immediate aftermath.",
+    "line_ar": "ركزت فرانس 24 وبي بي سي عربي على سيارة الأجرة المدمرة والتحقيق، مع لقطة لفرانس 24 تُظهر آثار الدماء في اللحظات الأولى."
    },
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia shows the wreck with a casualty on the ground being helped, putting human harm at the centre.",
-    "line_ar": "عرضت سكاي نيوز عربية الحطام مع مصاب على الأرض يتلقى المساعدة، فوضعت الضرر البشري في الواجهة."
+    "line_en": "Sky News Arabia showed the immediate aftermath, with a man kneeling over a person lying beside the wreck.",
+    "line_ar": "عرضت سكاي نيوز عربية اللحظات الأولى بعد الانفجار، ورجلاً جاثياً فوق شخص ممدد بجانب الحطام."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0074/live/6087e170-ffb4-11f1-8339-b1ccc0a8b0b9.jpg",
-    "article_url": "https://www.bbc.com/arabic/articles/ckvggejr45v5o?at_medium=RSS&at_campaign=rss",
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924418_0.jpeg.webp?VersionId=FiS24F.uhW7XT4oaDW4WZvVy1hTg77Aa",
+    "article_url": "https://aawsat.com/node/5356674",
     "depicts": [
      "destruction",
-     "security_forces"
+     "security_forces",
+     "crowds_protest"
     ],
-    "description_en": "A destroyed yellow taxi behind red-and-white police tape, with a man on a phone nearby.",
-    "description_ar": "سيارة أجرة صفراء مدمرة خلف شريط أمني أحمر وأبيض، ورجل يتحدث بالهاتف بقربها.",
-    "emphasis_en": "Puts the physical damage and the security cordon in front of the reader, without casualties.",
-    "emphasis_ar": "يبرز الدمار المادي والطوق الأمني دون إظهار ضحايا.",
+    "description_en": "A wrecked yellow taxi behind red-and-white police tape, with bystanders and an armed security member nearby in daylight.",
+    "description_ar": "سيارة أجرة صفراء مدمرة خلف شريط أمني أحمر وأبيض، مع مارّة وعنصر أمن مسلح قربها في وضح النهار.",
+    "emphasis_en": "Puts the secured blast scene and the material damage in front of the reader.",
+    "emphasis_ar": "تضع أمام القارئ موقع الانفجار المطوّق والأضرار المادية.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -385,16 +470,36 @@
     "article_index": 1,
     "outlet_id": "france-24-arabic",
     "camp": "european",
+    "url": "https://s.france24.com/media/display/a7179bee-0009-11f2-8475-216aed18483f/w:1024/p:16x9/2026-12-24T163426Z-1304018415-RC2GEPAYXSI9-RTRMADP-3-SYRIA-SECURITY-EXPLOSION.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261225-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AF%D9%85%D8%B4%D9%82-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B2%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%AC%D8%B1%D8%AD%D9%89-%D8%AA%D8%AD%D9%82%D9%8A%D9%82",
+    "depicts": [
+     "destruction",
+     "security_forces"
+    ],
+    "description_en": "At night, a forensic investigator in a white suit examines the destroyed taxi as security officers stand by.",
+    "description_ar": "ليلاً، خبير جنائي ببدلة بيضاء يفحص سيارة الأجرة المدمرة بينما يقف عناصر أمن بالقرب.",
+    "emphasis_en": "Highlights the wreck and the official investigation under way.",
+    "emphasis_ar": "تبرز الحطام والتحقيق الرسمي الجاري.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
     "url": "https://s.france24.com/media/display/9643a5fa-ffb0-11f1-b59a-b345180e84f4/w:1024/p:16x9/AR-20261224-163210-163327-CS.jpg",
     "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261224-%D9%85%D9%82%D8%AA%D9%84-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B3%D8%A8%D8%B9%D8%A9-%D8%A8%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%AD%D9%8A-%D8%A7%D9%84%D9%85%D8%B2%D8%A9-%D8%A8%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AF%D9%85%D8%B4%D9%82",
     "depicts": [
      "destruction",
-     "crowds_protest"
+     "casualties"
     ],
-    "description_en": "An amateur video frame of wreckage and debris on a street, with red patches that may be blood, as people gather nearby.",
-    "description_ar": "لقطة من فيديو هواة لحطام وأنقاض في الشارع مع بقع حمراء قد تكون دماء، وأشخاص يتجمعون بالقرب.",
-    "emphasis_en": "Shows the immediate, chaotic aftermath of the blast as filmed by witnesses.",
-    "emphasis_ar": "يُظهر اللحظات الأولى الفوضوية بعد الانفجار كما صوّرها شهود.",
+    "description_en": "A video frame sourced from the internet shows debris and what appear to be blood stains on the street beside the wreck as people move around.",
+    "description_ar": "لقطة من فيديو منقول عن الإنترنت تُظهر حطاماً وما يبدو أنه بقع دماء في الشارع بجانب السيارة مع تحرك أشخاص حولها.",
+    "emphasis_en": "Puts the raw, bloody moments right after the blast at the centre.",
+    "emphasis_ar": "تضع اللحظات الأولى الدامية بعد الانفجار في الواجهة.",
     "intensity": 2,
     "graphic": true,
     "children_harmed": false,
@@ -403,6 +508,25 @@
    },
    {
     "article_index": 4,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/0074/live/6087e170-ffb4-11f1-8339-b1ccc0a8b0b9.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/ckvggejr45v5o?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "A close-up of the gutted yellow taxi behind police tape, with a man on the phone in the background.",
+    "description_ar": "لقطة قريبة لسيارة الأجرة الصفراء المحطمة خلف شريط أمني، ورجل يتحدث بالهاتف في الخلفية.",
+    "emphasis_en": "Focuses on the force of the blast through the destroyed vehicle.",
+    "emphasis_ar": "تركز على قوة الانفجار من خلال السيارة المدمرة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 7,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913442/1200/630/1-1913442.jpeg",
@@ -411,10 +535,10 @@
      "casualties",
      "destruction"
     ],
-    "description_en": "A wrecked taxi with a man crouching to help a person lying on the ground under a blanket.",
-    "description_ar": "سيارة أجرة مدمرة ورجل ينحني لمساعدة شخص ممدد على الأرض تحت غطاء.",
-    "emphasis_en": "Puts a casualty and the human cost of the blast at the centre.",
-    "emphasis_ar": "يضع مصاباً والكلفة البشرية للانفجار في مركز الصورة.",
+    "description_en": "A screen grab of the immediate aftermath: a man kneels over a person lying on the ground beside the shattered taxi.",
+    "description_ar": "لقطة شاشة للحظات الأولى بعد الانفجار: رجل يجثو فوق شخص ممدد على الأرض بجانب سيارة الأجرة المحطمة.",
+    "emphasis_en": "Puts the human toll and the chaos at the scene in front of the reader.",
+    "emphasis_ar": "تضع الخسائر البشرية والفوضى في الموقع أمام القارئ.",
     "intensity": 2,
     "graphic": true,
     "children_harmed": false,

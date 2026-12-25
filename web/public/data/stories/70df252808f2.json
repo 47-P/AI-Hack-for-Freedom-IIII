@@ -1,44 +1,53 @@
 {
  "id": "70df252808f2",
- "headline_ar": "حزب الله يعلّق احتجاجاته يومي 24 و25 ديسمبر بمناسبة عيد الميلاد",
- "headline_en": "Hezbollah suspends its protests on 24-25 December for Christmas",
- "summary_ar": "أعلن حزب الله الخميس تعليق احتجاجاته ضد الحكومة اللبنانية ليومين بمناسبة عيد الميلاد، على أن يستأنفها بعد انتهاء المناسبة. وجاء الإعلان بعد يوم من قطع مناصريه طرقاً واسعة في بيروت ومناطق أخرى، ضمن احتجاجات بدأت مطلع ديسمبر رفضاً لإحالة قضية متفجرات تابعة للحزب إلى المجلس العدلي.",
- "summary_en": "Hezbollah announced on Thursday it would suspend its protests against the Lebanese government for two days for Christmas, resuming them afterwards. The announcement came a day after its supporters blocked roads widely in Beirut and elsewhere, in protests that began in early December over referring a case of Hezbollah explosives to the Judicial Council.",
+ "headline_ar": "حزب الله يعلّق احتجاجاته في لبنان يومين بمناسبة عيد الميلاد",
+ "headline_en": "Hezbollah suspends Lebanon protests for two days over Christmas",
+ "summary_ar": "أعلن حزب الله تعليق احتجاجاته ضد الحكومة اللبنانية يومي 24 و25 ديسمبر بمناسبة عيد الميلاد، على أن يستأنفها بعد انتهاء المناسبة. وجاء الإعلان غداة قطع واسع للطرق في بيروت وإحراق شجرة الميلاد في وسط العاصمة، ثم أُعيدت إضاءتها. وتتعلق الاحتجاجات بقرارات حكومية بشأن سلاح الحزب وقضية متفجرات.",
+ "summary_en": "Hezbollah announced it would suspend its anti-government protests on 24 and 25 December for Christmas, resuming afterwards. The announcement followed widespread road blockades in Beirut and the burning of the Christmas tree in the city centre, which was later relit. The protests concern government decisions on the group's weapons and an explosives case.",
  "first_seen": "2026-12-24T07:52:22Z",
- "last_updated": "2026-12-24T18:09:19Z",
- "article_count": 5,
- "outlet_count": 5,
+ "last_updated": "2026-12-25T02:57:18Z",
+ "article_count": 6,
+ "outlet_count": 6,
  "coverage": {
+  "saudi-arabia": 1,
   "european": 2,
   "uae": 1,
   "united-states": 1,
   "iran-allies": 1
  },
  "missing_camps": [
-  "saudi-arabia",
   "qatar",
   "israel",
   "independent"
  ],
- "blindspot": null,
- "emotion_avg": 24,
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar",
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 28,
  "emotion_by_camp": {
-  "european": 18,
+  "saudi-arabia": 60,
+  "european": 15,
   "uae": 40,
   "united-states": 25,
-  "iran-allies": 20
+  "iran-allies": 15
  },
  "tags": [
   "Lebanon",
   "Hezbollah",
   "Protests",
-  "Disarmament"
+  "Christmas"
  ],
  "tags_ar": [
   "لبنان",
   "حزب الله",
   "احتجاجات",
-  "حصر السلاح"
+  "عيد الميلاد"
  ],
  "image": {
   "url": "https://s.france24.com/media/display/d3a75032-eff1-11f1-b680-bb901a9e300d/w:1024/p:16x9/2026-12-04T115827Z-1313176949-RC2Z0PAJ74V5-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg",
@@ -47,51 +56,71 @@
  },
  "articles": [
   {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5356675",
+   "title": "«حزب الله» يُعلّق احتجاجاته ليومين... بعد فشلها",
+   "title_en": "\"Hezbollah\" suspends its protests for two days... after their failure",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924420_0.jpeg.webp?VersionId=9tf_x0uBRQiwH63p50IrFbIAfkEceOhW",
+   "published_at": "2026-12-25T02:57:18Z",
+   "via": "rss",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "بعد فشلها",
+     "text_en": "after their failure",
+     "why_ar": "يحكم على الاحتجاجات بالفشل في العنوان",
+     "why_en": "Declares the protests a failure in the headline"
+    },
+    {
+     "text": "الشغب",
+     "text_en": "riots",
+     "why_ar": "يصف الاحتجاجات بأعمال شغب",
+     "why_en": "Labels the protests as rioting"
+    },
+    {
+     "text": "أحرق «حزب الله» اللبناني أمس، شوارع بيروت وأشجارها",
+     "text_en": "Lebanon's Hezbollah yesterday burned Beirut's streets and trees",
+     "why_ar": "ينسب الإحراق مباشرة للحزب",
+     "why_en": "Directly attributes the burning to the party"
+    }
+   ],
+   "framing_ar": "يصوّر التعليق انسحاباً بعد احتجاجات فاشلة أضرت بالمواطنين.",
+   "framing_en": "Frames the pause as a retreat after failed protests that harmed citizens."
+  },
+  {
    "outlet_id": "bbc-news-arabic",
    "url": "https://www.bbc.com/arabic/articles/cw300p939vg3o?at_medium=RSS&at_campaign=rss",
    "title": "إضاءة شجرة ميلاد جديدة بعد إحراق سابقتها في بيروت، وحزب الله يعلّق احتجاجاته بمناسبة عيد الميلاد",
-   "title_en": "New Christmas tree lit after its predecessor was burned in Beirut, and Hezbollah suspends its protests for Christmas",
+   "title_en": "New Christmas tree lit after its predecessor burned in Beirut, and Hezbollah suspends its protests for Christmas",
    "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b1e8/live/73ebd650-ffc2-11f1-bc63-bd7fb867b951.jpg",
    "published_at": "2026-12-24T18:09:19Z",
    "via": "rss",
-   "emotion": 25,
+   "emotion": 20,
    "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "قراراتها الظالمة",
-     "text_en": "its unjust decisions",
-     "why_ar": "اقتباس من بيان الحزب يصف قرارات الحكومة بالظلم",
-     "why_en": "Quoted Hezbollah wording calling government decisions unjust"
-    },
-    {
-     "text": "لا يمكن القبول باستمرار أعمال الشغب",
-     "text_en": "continued rioting cannot be accepted",
-     "why_ar": "اقتباس من رئيس الحكومة يصف الاحتجاجات بالشغب",
-     "why_en": "Quoted PM wording labelling protests as riots"
-    }
-   ],
-   "framing_ar": "يربط التعليق بإحراق شجرة الميلاد وأثر قطع الطرق على معيشة الناس، مع عرض مواقف الحزب والحكومة.",
-   "framing_en": "Links the suspension to the tree burning and road closures' toll on livelihoods, presenting both Hezbollah and government positions."
+   "loaded_phrases": [],
+   "framing_ar": "يعرض التعليق مع أثر قطع الطرق على الناس ونفي المنظمين حرق الشجرة.",
+   "framing_en": "Presents the pause alongside the road closures' impact on people and organisers' denial of burning the tree."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261224-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AC%D9%88%D8%B2%D8%A7%D9%81-%D8%B9%D9%88%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
    "title": "لبنان: حزب الله يعلن تعليق الاحتجاجات خلال عيد الميلاد على أن يستأنفها \"بعد انتهاء المناسبة\"",
-   "title_en": "Lebanon: Hezbollah announces suspension of protests over Christmas, to resume them 'after the occasion ends'",
+   "title_en": "Lebanon: Hezbollah announces suspension of protests over Christmas, to resume them \"after the holiday ends\"",
    "image": "https://s.france24.com/media/display/d3a75032-eff1-11f1-b680-bb901a9e300d/w:1024/p:16x9/2026-12-04T115827Z-1313176949-RC2Z0PAJ74V5-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg",
    "published_at": "2026-12-24T13:37:10Z",
    "via": "rss",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر مقتضب يقدّم التعليق في سياق الاحتجاجات على إحالة قضية المتفجرات.",
-   "framing_en": "Brief report placing the suspension in the context of protests over the explosives case referral."
+   "framing_ar": "خبر مقتضب يربط التعليق بقضية المتفجرات وقطع الطرق.",
+   "framing_en": "Brief report linking the pause to the explosives case and road blockades."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1913377-%D8%B4%D9%84%D9%84-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D9%84%D9%82-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA%D9%87-%D9%85%D8%A4%D9%82%D8%AA%D8%A7",
    "title": "بعد شلل بيروت.. حزب الله يعلق احتجاجاته مؤقتا",
-   "title_en": "After Beirut's paralysis.. Hezbollah temporarily suspends its protests",
+   "title_en": "After paralysing Beirut... Hezbollah temporarily suspends its protests",
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913375/1200/630/1-1913375.jpg",
    "published_at": "2026-12-24T10:18:22Z",
    "via": "rss",
@@ -99,32 +128,32 @@
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "شلل بيروت",
-     "text_en": "Beirut's paralysis",
-     "why_ar": "يبرز الضرر الذي سببته الاحتجاجات",
-     "why_en": "Stresses the damage caused by the protests"
-    },
-    {
-     "text": "تهديد السلم الأهلي",
-     "text_en": "threat to civil peace",
-     "why_ar": "يربط الاحتجاجات بخطر الفتنة والحرب الأهلية",
-     "why_en": "Ties the protests to risk of strife and civil war"
+     "text": "بعد شلل بيروت",
+     "text_en": "after paralysing Beirut",
+     "why_ar": "يربط التعليق بإحداث شلل في العاصمة",
+     "why_en": "Ties the pause to paralysing the capital"
     },
     {
      "text": "حزب الله المدعوم من إيران",
      "text_en": "Iran-backed Hezbollah",
      "why_ar": "يبرز الارتباط الخارجي للحزب",
-     "why_en": "Highlights the group's foreign backing"
+     "why_en": "Highlights the party's foreign backing"
+    },
+    {
+     "text": "النوع الجديد من المظاهرات التخريبية",
+     "text_en": "the new kind of sabotaging demonstrations",
+     "why_ar": "اقتباس يصف الاحتجاجات بالتخريب",
+     "why_en": "Quoted label casting protests as sabotage"
     }
    ],
-   "framing_ar": "يصوّر التعليق كتراجع مؤقت بعد تصعيد خطير يهدد السلم الأهلي، مع إبراز دعم البطريرك والدولة لحصر السلاح.",
-   "framing_en": "Frames the suspension as a temporary pause after a dangerous escalation threatening civil peace, highlighting church and state support for disarmament."
+   "framing_ar": "يقدّم الاحتجاجات تهديداً للسلم الأهلي ويبرز دعم الدولة لحصر السلاح.",
+   "framing_en": "Presents the protests as a threat to civil peace and highlights support for state weapons monopoly."
   },
   {
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGNKblg0SktFVTJzRGhpYURvTjgtYmpVNmlVaVotUG5lYVVRT2tOenJhNXUweXFfNXNjQTJpVmtucmZSRVJGQmxiV0NNZnZCaDZxRzBoVTZ4czBuUWFMS1NobThmQTI5QXI5Z1VnTExZd0I5NHEwdkZpc3ZmZ2M0WjUwR09GbXFBU0RSTnFBQzEtYk5sbGMtUERWYTN3dklKb1kzby1EQQ?oc=5",
    "title": "جدد هجومه على الحكومة اللبنانية.. حزب الله يعلن تعليق احتجاجاته ليومين تزامنًا مع \"عيد الميلاد\"",
-   "title_en": "Renewing its attack on the Lebanese government.. Hezbollah announces two-day suspension of its protests coinciding with 'Christmas'",
+   "title_en": "Renewing its attack on the Lebanese government.. Hezbollah announces two-day suspension of protests coinciding with \"Christmas\"",
    "image": "",
    "published_at": "2026-12-24T08:24:16Z",
    "via": "google_news",
@@ -132,137 +161,139 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "جدد هجومه على الحكومة اللبنانية",
-     "text_en": "renewed its attack on the Lebanese government",
-     "why_ar": "يبرز طابع المواجهة في بيان التعليق",
-     "why_en": "Emphasises the confrontational tone of the statement"
+     "text": "جدد هجومه على الحكومة",
+     "text_en": "renewed its attack on the government",
+     "why_ar": "يبرز موقف الحزب العدائي إلى جانب التعليق",
+     "why_en": "Foregrounds the party's hostility alongside the pause"
     }
    ],
-   "framing_ar": "يقدم التعليق مقروناً بتجديد الحزب هجومه على الحكومة.",
-   "framing_en": "Presents the suspension as paired with Hezbollah renewing its attack on the government."
+   "framing_ar": "يقرن التعليق بتجديد الحزب هجومه على الحكومة.",
+   "framing_en": "Pairs the pause with the party renewing its attack on the government."
   },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxPbnA5OUZrWVlZbVJLWHlXa0hwSV9jOUlhV0FaUXdLSmhoZnpIOGJ2X2dTTktHVllqUUJudTR0UlY3dUxJQlZHTDQ2blZMV3F4UDhJRXJXTkZrQXROUnUwRDR0c2g5aHVWbHZaM3UybjV3bTZFejlieEVBWTZ0NHhXOWdOWDJreDFDUm9YZFh5VmxSOU9GREE3dHNmaVFUOFIxOHBiNzRobEZmUW9qblpWTmVyRFlLM29wWGhTd2pkQlZ0VDJubWptWXVCUDBVbEtEa3pmdVpwRWFiVUpSNFJBM3BreFVab1MtMURKMGNMLW83QTNHTTUwMzFXajFpbGowYUJpUVRMVDVfODlncTk0dXZ5Nm1NelZKa2ZDTHY0UU9MOEJmMlZhWkpReFZHU0tKXzFPYXprSzc3c3JPZFF2cGlkVUhhSjNtSnVSU3lJN1N3SnJ1bFpzcndjMVNzMXg4Nm5aanVPSko5M0RhTnh4REpxNkFrNG1FUW1nOFJBVS15dXZKdjRVcmJtcXNkSHZwa3JnUEVNcFc0QTRQaXFPRkZod2hFMW9td1RYQUhHd19uWmRZWHRPbnpwMHBmOVVWRm1HWm5mUU9JNEY0cGJKVkRiUFNlZUxIQV9ZZ2Z4cFNHZVBSVlo4aDFmVFhHY2RwQmxXenB2OA?oc=5",
    "title": "حزب الله يعلق التحركات الشعبية ليومين حرصاً على إحياء عيد الميلاد",
-   "title_en": "Hezbollah suspends popular movements for two days out of care for celebrating Christmas",
+   "title_en": "Hezbollah suspends popular mobilisations for two days out of care for celebrating Christmas",
    "image": "",
    "published_at": "2026-12-24T07:52:22Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "التحركات الشعبية",
-     "text_en": "popular movements",
-     "why_ar": "يتبنى وصف الحزب لاحتجاجاته كحراك شعبي",
-     "why_en": "Adopts Hezbollah's description of its protests as popular action"
-    },
-    {
      "text": "حرصاً على إحياء عيد الميلاد",
      "text_en": "out of care for celebrating Christmas",
-     "why_ar": "يقدم القرار كبادرة حسن نية",
-     "why_en": "Presents the decision as a goodwill gesture"
+     "why_ar": "يتبنى تبرير الحزب للتعليق",
+     "why_en": "Adopts the party's own justification"
     }
    ],
-   "framing_ar": "يقدم التعليق كبادرة حرص من الحزب على شركائه المسيحيين.",
-   "framing_en": "Frames the suspension as a considerate gesture by Hezbollah toward Christian compatriots."
+   "framing_ar": "يقدّم التعليق بادرة حسن نية من الحزب تجاه المسيحيين.",
+   "framing_en": "Presents the pause as a goodwill gesture by the party toward Christians."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "أعلن حزب الله الخميس تعليق احتجاجاته بمناسبة عيد الميلاد.",
-   "text_en": "Hezbollah announced on Thursday a suspension of its protests for Christmas.",
+   "text_ar": "أعلن حزب الله تعليق احتجاجاته لمدة يومين بمناسبة عيد الميلاد.",
+   "text_en": "Hezbollah announced a two-day suspension of its protests for Christmas.",
    "highlights_ar": [
     "حزب الله",
-    "تعليق احتجاجاته",
+    "لمدة يومين",
     "عيد الميلاد"
    ],
    "highlights_en": [
     "Hezbollah",
-    "suspension of its protests",
+    "two-day",
     "Christmas"
    ]
   },
   {
-   "text_ar": "يشمل التعليق يومين هما 24 و25 ديسمبر، على أن تُستأنف التحركات بعد انتهاء المناسبة.",
-   "text_en": "The suspension covers two days, 24-25 December, with protests to resume after the occasion ends.",
+   "text_ar": "قال الحزب إن التعليق جاء «حرصاً على شركائنا في الوطن»، وإنه سيستأنف التحركات بعد المناسبة.",
+   "text_en": "The party said the pause was \"out of care for our partners in the nation\" and that protests would resume after the holiday.",
    "highlights_ar": [
-    "يومين",
-    "بعد انتهاء المناسبة"
+    "«حرصاً على شركائنا في الوطن»",
+    "بعد المناسبة"
    ],
    "highlights_en": [
-    "two days",
-    "after the occasion ends"
+    "\"out of care for our partners in the nation\"",
+    "after the holiday"
    ]
   },
   {
-   "text_ar": "جاء الإعلان غداة قطع مناصري الحزب للطرق في بيروت ومناطق أخرى، في أوسع تحرك منذ بدء الاحتجاجات.",
-   "text_en": "It came a day after Hezbollah supporters blocked roads in Beirut and elsewhere, the widest action since the protests began.",
+   "text_ar": "الاحتجاجات موجهة ضد الحكومة اللبنانية ومستمرة منذ أكثر من ثلاثة أسابيع.",
+   "text_en": "The protests target the Lebanese government and have lasted over three weeks.",
    "highlights_ar": [
-    "قطع مناصري الحزب للطرق",
-    "بيروت"
+    "الحكومة اللبنانية",
+    "أكثر من ثلاثة أسابيع"
    ],
    "highlights_en": [
-    "Hezbollah supporters blocked roads",
-    "Beirut"
+    "Lebanese government",
+    "over three weeks"
    ]
   },
   {
-   "text_ar": "بدأت الاحتجاجات قبل أكثر من ثلاثة أسابيع رفضاً لقرارات حكومية تتعلق بسلاح الحزب.",
-   "text_en": "The protests began more than three weeks earlier against government decisions concerning Hezbollah's weapons.",
+   "text_ar": "أُحرقت شجرة الميلاد في وسط بيروت ثم أُعيدت إضاءتها.",
+   "text_en": "The Christmas tree in central Beirut was burned and later relit.",
    "highlights_ar": [
-    "أكثر من ثلاثة أسابيع",
-    "بسلاح الحزب"
+    "شجرة الميلاد",
+    "وسط بيروت"
    ],
    "highlights_en": [
-    "more than three weeks",
-    "Hezbollah's weapons"
+    "Christmas tree",
+    "central Beirut"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الاحتجاجات «تحركات شعبية» مشروعة ضد قرارات حكومية ظالمة",
-   "claim_en": "The protests are legitimate 'popular movements' against unjust government decisions",
+   "claim_ar": "الاحتجاجات فشلت في تحقيق أهدافها، والتعليق جاء بعد هذا الفشل.",
+   "claim_en": "The protests failed to achieve their goals and the pause came after that failure.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "al-mayadeen"
+   ]
+  },
+  {
+   "claim_ar": "مناصرو حزب الله أحرقوا شجرة الميلاد وأشجار بيروت.",
+   "claim_en": "Hezbollah supporters burned the Christmas tree and Beirut's trees.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "european",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "الدافع للتعليق هو الحرص على إحياء عيد الميلاد.",
+   "claim_en": "The motive for the pause is care for celebrating Christmas.",
    "asserted_by": [
     "iran-allies"
    ],
    "disputed_by": [
+    "saudi-arabia",
     "uae"
    ],
    "asserted_by_outlets": [
     "al-mayadeen"
    ],
    "disputed_by_outlets": [
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "الاحتجاجات تهدد السلم الأهلي وتثير مخاوف من انزلاق طائفي يذكّر بالحرب الأهلية",
-   "claim_en": "The protests threaten civil peace and raise fears of a sectarian slide recalling the civil war",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "شحنة المتفجرات جزء من ترسانة الحزب لمواجهة إسرائيل التي تحتل أجزاء من جنوب لبنان",
-   "claim_en": "The explosives shipment is part of Hezbollah's arsenal to confront Israel, which occupies parts of south Lebanon",
-   "asserted_by": [
-    "european"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "bbc-news-arabic"
-   ],
-   "disputed_by_outlets": [
+    "asharq-al-awsat",
     "sky-news-arabia"
    ]
   }
@@ -273,69 +304,46 @@
    "concept_en": "Hezbollah supporters' street actions",
    "terms": [
     {
+     "term": "التحركات الشعبية",
+     "term_en": "popular mobilisations",
+     "camps": [
+      "european",
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "france-24-arabic"
+     ]
+    },
+    {
      "term": "احتجاجات",
      "term_en": "protests",
      "camps": [
       "european",
+      "saudi-arabia",
       "uae",
       "united-states"
      ],
      "outlets": [
+      "asharq-al-awsat",
       "bbc-news-arabic",
       "cnn-arabic",
-      "france-24-arabic",
       "sky-news-arabia"
      ]
     },
     {
-     "term": "التحركات الشعبية",
-     "term_en": "popular movements",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen"
-     ]
-    },
-    {
-     "term": "أعمال الشغب",
+     "term": "الشغب",
      "term_en": "riots",
      "camps": [
-      "european"
+      "saudi-arabia"
      ],
      "outlets": [
-      "bbc-news-arabic"
+      "asharq-al-awsat"
      ]
     },
     {
      "term": "المظاهرات التخريبية",
-     "term_en": "sabotage demonstrations",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "نزع سلاح حزب الله",
-   "concept_en": "Disarming Hezbollah",
-   "terms": [
-    {
-     "term": "تجريده من سلاحه",
-     "term_en": "stripping it of its weapons",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "bbc-news-arabic"
-     ]
-    },
-    {
-     "term": "حصر السلاح بيد الدولة",
-     "term_en": "confining arms to the state",
+     "term_en": "sabotaging demonstrations",
      "camps": [
       "uae"
      ],
@@ -379,22 +387,31 @@
  ],
  "blame_map": [
   {
+   "camp": "saudi-arabia",
+   "villain_ar": "حزب الله",
+   "villain_en": "Hezbollah",
+   "victim_ar": "المواطنون اللبنانيون والاقتصاد",
+   "victim_en": "Lebanese citizens and the economy",
+   "hero_ar": "الرئيس عون ورئيس الحكومة سلام وبلدية بيروت",
+   "hero_en": "President Aoun, PM Salam and Beirut municipality"
+  },
+  {
    "camp": "european",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "السكان والمسافرون المتضررون من قطع الطرق",
-   "victim_en": "Residents and travellers hit by road closures",
+   "victim_ar": "المتضررون من قطع الطرق",
+   "victim_en": "People hit by road closures",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "uae",
-   "villain_ar": "حزب الله المدعوم من إيران واحتجاجاته",
-   "villain_en": "Iran-backed Hezbollah and its protests",
-   "victim_ar": "اللبنانيون والسلم الأهلي",
-   "victim_en": "The Lebanese and civil peace",
-   "hero_ar": "الدولة اللبنانية والبطريرك الراعي الداعمون لحصر السلاح",
-   "hero_en": "The Lebanese state and Patriarch Rai backing arms monopoly"
+   "villain_ar": "حزب الله المدعوم من إيران",
+   "villain_en": "Iran-backed Hezbollah",
+   "victim_ar": "سكان بيروت والسلم الأهلي",
+   "victim_en": "Beirut residents and civil peace",
+   "hero_ar": "الدولة اللبنانية والبطريرك الراعي",
+   "hero_en": "The Lebanese state and Patriarch Rai"
   },
   {
    "camp": "united-states",
@@ -411,56 +428,62 @@
    "villain_en": "none",
    "victim_ar": "لا أحد",
    "victim_en": "none",
-   "hero_ar": "حزب الله الحريص على إحياء عيد الميلاد",
-   "hero_en": "Hezbollah, keen on allowing Christmas celebrations"
+   "hero_ar": "حزب الله",
+   "hero_en": "Hezbollah"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "al-mayadeen",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, an Iran ally, organises the protests and decided their suspension).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف إيران، هو منظم الاحتجاجات وصاحب قرار تعليقها)."
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, an Iranian ally, organised the protests and announced the pause).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف إيران، هو منظم الاحتجاجات ومعلن تعليقها)."
   }
  ],
  "quiz": {
-  "article_index": 4,
+  "article_index": 5,
   "outlet_id": "al-mayadeen",
   "camp": "iran-allies",
   "headline": "حزب الله يعلق التحركات الشعبية ليومين حرصاً على إحياء عيد الميلاد",
-  "headline_en": "Hezbollah suspends popular movements for two days out of care for celebrating Christmas",
-  "why_en": "The headline calls the protests \"popular movements\" and presents the pause as stemming from concern for allowing Christmas to be celebrated, framing Hezbollah's decision in a considerate light.",
-  "why_ar": "يصف العنوان الاحتجاجات بـ\"التحركات الشعبية\" ويقدّم التعليق على أنه \"حرص على إحياء عيد الميلاد\"، ما يضع قرار حزب الله في إطار مراعٍ."
+  "headline_en": "Hezbollah suspends popular mobilisations for two days out of care for celebrating Christmas",
+  "why_en": "The headline calls the protests \"popular movements\" and attributes the pause to a wish to allow Christmas to be observed, presenting the group's motive in its own terms.",
+  "why_ar": "يصف العنوان الاحتجاجات بـ«التحركات الشعبية» وينسب التعليق إلى «الحرص على إحياء عيد الميلاد»، فيعرض دافع الحزب بمفرداته هو."
  },
  "visuals": {
-  "summary_en": "BBC News Arabic shows a Christmas tree being rebuilt beside a mosque and church in Beirut, centring the holiday and coexistence. France 24 Arabic and Sky News Arabia show the protests themselves: a large crowd with Hezbollah flags facing soldiers, and burning tyres blocking a road.",
-  "summary_ar": "تعرض بي بي سي عربي شجرة ميلاد يُعاد بناؤها قرب مسجد وكنيسة في بيروت، فتضع المناسبة والتعايش في الواجهة. أما فرانس 24 وسكاي نيوز عربية فتعرضان الاحتجاجات نفسها: حشداً كبيراً يرفع أعلام حزب الله قبالة جنود، وإطارات مشتعلة تقطع طريقاً.",
+  "summary_en": "Asharq Al-Awsat showed the burned Christmas tree guarded by soldiers, and BBC Arabic showed a new tree going up beside the same mosque. France 24 showed a dense crowd of masked protesters with Hezbollah flags facing troops, and Sky News Arabia showed burning tyres blocking a road.",
+  "summary_ar": "عرضت الشرق الأوسط شجرة الميلاد المحترقة يحرسها جنود، وعرضت بي بي سي عربي شجرة جديدة تُقام قرب المسجد نفسه. أما فرانس 24 فعرضت حشداً من المحتجين الملثمين يرفعون رايات حزب الله أمام قوات أمنية، وعرضت سكاي نيوز عربية إطارات مشتعلة تقطع طريقاً.",
   "by_camp": [
    {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed the charred Christmas tree with army troops in front of it, foregrounding the damage and the security response.",
+    "line_ar": "عرضت الشرق الأوسط شجرة الميلاد المتفحمة وأمامها جنود من الجيش، مبرزةً الضرر والانتشار الأمني."
+   },
+   {
     "camp": "european",
-    "line_en": "BBC News Arabic chose the rebuilt Christmas tree beside a mosque and church, while France 24 Arabic chose a dense protest crowd with Hezbollah flags facing soldiers.",
-    "line_ar": "اختارت بي بي سي عربي شجرة الميلاد المعاد بناؤها قرب مسجد وكنيسة، بينما اختارت فرانس 24 حشداً احتجاجياً كثيفاً يرفع أعلام حزب الله قبالة جنود."
+    "line_en": "BBC Arabic showed a new tree being installed beside the mosque, while France 24 showed masked Hezbollah-flag protesters facing troops.",
+    "line_ar": "عرضت بي بي سي عربي تركيب شجرة جديدة قرب المسجد، بينما عرضت فرانس 24 محتجين ملثمين برايات حزب الله في مواجهة قوات الأمن."
    },
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed burning tyres and thick smoke on a blocked road, foregrounding disruption.",
-    "line_ar": "عرضت سكاي نيوز عربية إطارات مشتعلة ودخاناً كثيفاً على طريق مقطوع، مبرزة الشلل والاضطراب."
+    "line_en": "Sky News Arabia showed burning tyres blocking a road, putting the disruption of the protests at the centre.",
+    "line_ar": "عرضت سكاي نيوز عربية إطارات مشتعلة تقطع طريقاً، واضعةً الفوضى الناجمة عن الاحتجاجات في الواجهة."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b1e8/live/73ebd650-ffc2-11f1-bc63-bd7fb867b951.jpg",
-    "article_url": "https://www.bbc.com/arabic/articles/cw300p939vg3o?at_medium=RSS&at_campaign=rss",
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924420_0.jpeg.webp?VersionId=9tf_x0uBRQiwH63p50IrFbIAfkEceOhW",
+    "article_url": "https://aawsat.com/node/5356675",
     "depicts": [
-     "everyday_life"
+     "destruction",
+     "security_forces"
     ],
-    "description_en": "Workers on scaffolding and a crane build a large Christmas tree next to the Mohammad al-Amin Mosque and a church bell tower in central Beirut.",
-    "description_ar": "عمال على سقالات ورافعة يبنون شجرة ميلاد كبيرة بجوار مسجد محمد الأمين وبرج جرس كنيسة في وسط بيروت.",
-    "emphasis_en": "Puts the Christmas occasion and religious coexistence at the centre rather than the protests.",
-    "emphasis_ar": "يضع مناسبة الميلاد والتعايش الديني في الواجهة بدلاً من الاحتجاجات.",
-    "intensity": 0,
+    "description_en": "The burned metal frame of Beirut's Christmas tree beside the Mohammad al-Amin Mosque, with soldiers standing in front.",
+    "description_ar": "هيكل شجرة الميلاد المحترق في بيروت بجوار مسجد محمد الأمين، وأمامه جنود.",
+    "emphasis_en": "Puts the burned tree and the army presence in front of the reader.",
+    "emphasis_ar": "تضع الشجرة المحترقة والوجود العسكري أمام القارئ.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
@@ -468,6 +491,26 @@
    },
    {
     "article_index": 1,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b1e8/live/73ebd650-ffc2-11f1-bc63-bd7fb867b951.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cw300p939vg3o?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "everyday_life",
+     "other"
+    ],
+    "description_en": "Workers on a crane installing a new green Christmas tree next to the mosque, with a church bell tower visible.",
+    "description_ar": "عمال على رافعة يركّبون شجرة ميلاد خضراء جديدة بجانب المسجد، ويظهر برج جرس كنيسة.",
+    "emphasis_en": "Emphasises the tree's replacement and the mosque and church side by side.",
+    "emphasis_ar": "تبرز استبدال الشجرة وتجاور المسجد والكنيسة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
     "outlet_id": "france-24-arabic",
     "camp": "european",
     "url": "https://s.france24.com/media/display/d3a75032-eff1-11f1-b680-bb901a9e300d/w:1024/p:16x9/2026-12-04T115827Z-1313176949-RC2Z0PAJ74V5-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg",
@@ -476,10 +519,10 @@
      "crowds_protest",
      "security_forces"
     ],
-    "description_en": "A large crowd of mostly masked men in black waving yellow Hezbollah flags stands on a wet street, with soldiers lined up behind and green smoke rising.",
-    "description_ar": "حشد كبير من رجال معظمهم ملثمون بلباس أسود يلوّحون بأعلام حزب الله الصفراء في شارع مبلل، وخلفهم صف من الجنود ودخان أخضر.",
-    "emphasis_en": "Shows the protests as a mass, organised Hezbollah mobilisation facing the army.",
-    "emphasis_ar": "يُظهر الاحتجاجات تعبئة جماهيرية منظمة لحزب الله في مواجهة الجيش.",
+    "description_en": "A large crowd of mostly masked men in black waving yellow Hezbollah flags, with green smoke, as soldiers stand behind them.",
+    "description_ar": "حشد كبير من رجال ملثمين في معظمهم بملابس سوداء يلوّحون برايات حزب الله الصفراء وسط دخان أخضر، وخلفهم جنود.",
+    "emphasis_en": "Shows the protesters as a dense, masked crowd confronting security forces.",
+    "emphasis_ar": "تُظهر المحتجين حشداً كثيفاً ملثماً في مواجهة قوات الأمن.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -487,7 +530,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 2,
+    "article_index": 3,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913375/1200/630/1-1913375.jpg",
@@ -496,10 +539,10 @@
      "crowds_protest",
      "destruction"
     ],
-    "description_en": "Tyres burn with high flames and black smoke on a road blocked with rubble as a person tends the fire.",
-    "description_ar": "إطارات تحترق بلهب مرتفع ودخان أسود على طريق مقطوع بالركام بينما يقترب شخص من النار.",
-    "emphasis_en": "Foregrounds road blockages and disruption caused by the protests.",
-    "emphasis_ar": "يبرز قطع الطرق والشلل الناتج عن الاحتجاجات.",
+    "description_en": "Tyres burning on a road with thick black smoke, as a person tends the fire.",
+    "description_ar": "إطارات مشتعلة على طريق يتصاعد منها دخان أسود كثيف، وشخص قرب النار.",
+    "emphasis_en": "Puts road blockades and fire at the centre of the story.",
+    "emphasis_ar": "تضع قطع الطرق والنيران في قلب القصة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
