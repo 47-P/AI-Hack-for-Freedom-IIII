@@ -1,0 +1,403 @@
+{
+ "id": "8d4a1dfe2eb9",
+ "headline_ar": "نزوح مئات الأسر من جبل صبر جنوب شرقي تعز مع تصاعد المعارك",
+ "headline_en": "Hundreds of families displaced from Taiz's Jabal Sabir as fighting escalates",
+ "summary_ar": "أفادت التغطية بنزوح مئات الأسر من قرى مديرية صبر الموادم جنوب شرقي تعز بسبب القصف والاشتباكات. وتحولت مدارس إلى مراكز إيواء لأسر وصلت دون فرش أو بطانيات أو أدوات طبخ. وتختلف المصادر في أعداد النازحين وفي تحديد الطرف المسؤول.",
+ "summary_en": "Coverage reports hundreds of families fleeing villages in Sabir al-Mawadim district, southeast Taiz, because of shelling and clashes. Schools have become shelters for families who arrived without bedding, blankets or cooking supplies. Sources differ on displacement figures and on who is responsible.",
+ "first_seen": "2026-12-25T04:26:30Z",
+ "last_updated": "2026-12-25T10:20:29Z",
+ "article_count": 3,
+ "outlet_count": 2,
+ "coverage": {
+  "qatar": 2,
+  "uae": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "iran-allies",
+  "israel",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "qatar",
+   "uae"
+  ],
+  "note_en": "Covered almost only by Qatari-backed outlets and Emirati-backed outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من الإمارات."
+ },
+ "emotion_avg": 42,
+ "emotion_by_camp": {
+  "qatar": 38,
+  "uae": 50
+ },
+ "tags": [
+  "Yemen",
+  "Taiz",
+  "Displacement",
+  "Houthis"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "تعز",
+  "النزوح",
+  "الحوثيون"
+ ],
+ "image": {
+  "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/13-1798197737.jpg?resize=1920%2C1280&quality=80",
+  "outlet_id": "al-jazeera-arabic",
+  "article_url": "https://www.aljazeera.net/news/2026/12/25/%d8%ac%d8%a8%d9%84-%d8%b5%d8%a8%d8%b1-%d8%a8%d8%aa%d8%b9%d8%b2-%d8%ad%d9%8a%d9%86-%d8%aa%d8%b7%d8%ba%d9%89-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84%d9%89-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9?traffic_source=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/video/2026/12/25/%d9%86%d8%b2%d9%88%d8%ad-%d9%85%d8%a6%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%b3%d8%b1-%d9%85%d9%86-%d8%b5%d8%a8%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af%d9%85-%d8%a8%d8%aa%d8%b9%d8%b2?traffic_source=rss",
+   "title": "نزوح مئات الأسر من صبر الموادم بتعز بسبب المواجهات العسكرية",
+   "title_en": "Hundreds of families displaced from Sabir al-Mawadim in Taiz by military confrontations",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798198197.jpg?resize=1920%2C1080&quality=80",
+   "published_at": "2026-12-25T10:20:29Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "حرب أحالت فصولا دراسية كانت تضج بأصوات الطلبة إلى ملاجئ وجدران صامتة",
+     "text_en": "a war that turned classrooms once bustling with students into shelters and silent walls",
+     "why_ar": "صياغة أدبية تستثير التعاطف",
+     "why_en": "Literary imagery designed to evoke sympathy"
+    }
+   ],
+   "framing_ar": "يقدم النزوح كمأساة إنسانية دون تسمية أي طرف مسؤول.",
+   "framing_en": "Frames the displacement as a human tragedy without naming any responsible party."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2026/12/25/%d8%ac%d8%a8%d9%84-%d8%b5%d8%a8%d8%b1-%d8%a8%d8%aa%d8%b9%d8%b2-%d8%ad%d9%8a%d9%86-%d8%aa%d8%b7%d8%ba%d9%89-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84%d9%89-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9?traffic_source=rss",
+   "title": "جبل صبر بتعز.. حين تطغى الحرب على ذاكرة المشاقر وصموده",
+   "title_en": "Taiz's Jabal Sabir.. when war overwhelms the memory of its basil fields and its steadfastness",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/13-1798197737.jpg?resize=1920%2C1280&quality=80",
+   "published_at": "2026-12-25T09:23:08Z",
+   "via": "rss",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "رمزية الصمود",
+     "text_en": "symbolism of steadfastness",
+     "why_ar": "يضفي على المنطقة بعدا رمزيا بطوليا",
+     "why_en": "Gives the area a heroic symbolic dimension"
+    }
+   ],
+   "framing_ar": "يركز على أثر الحرب على حياة السكان وطبيعة جبل صبر دون تحديد الطرف المهاجم.",
+   "framing_en": "Focuses on the war's toll on residents and Jabal Sabir's landscape without identifying the attacker."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MaFhkSEhTUXE5ZmF2N3I4US0taElYMDIyMkpDdlhvRkFNWUIyRUFJVUpMVnJ6S25Fa2tBQU5vM1NnSFVfZjE2dGFMYXpab3dmUXNKU2R3?oc=5",
+   "title": "المعارك تتمدد في جبل صبر.. موجة نزوح جديدة تفاقم أزمة تعز المحاصرة",
+   "title_en": "Battles spread in Jabal Sabir.. a new wave of displacement deepens besieged Taiz's crisis",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/world/86m6aey",
+   "photo": "https://cdn.eremnews.com/media/30f53aff-959a-4241-9dd9-eca8b20320b1_v3",
+   "published_at": "2026-12-25T04:26:30Z",
+   "via": "google_news",
+   "emotion": 50,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "ميليشيا الحوثي",
+     "text_en": "the Houthi militia",
+     "why_ar": "وصف ينزع الشرعية عن الحوثيين",
+     "why_en": "A label that delegitimises the Houthis"
+    },
+    {
+     "text": "انتهاكات انتقامية جديدة من جانب الحوثيين",
+     "text_en": "new revenge abuses by the Houthis",
+     "why_ar": "يحمّل الحوثيين نوايا انتقامية",
+     "why_en": "Attributes vengeful intent to the Houthis"
+    },
+    {
+     "text": "ترقى إلى جرائم حرب",
+     "text_en": "amount to war crimes",
+     "why_ar": "توصيف قانوني ثقيل وإن جاء مشروطا",
+     "why_en": "Heavy legal label, though conditional"
+    }
+   ],
+   "framing_ar": "يحمّل الحوثيين مسؤولية النزوح والحصار والانتهاكات بحق المدنيين.",
+   "framing_en": "Blames the Houthis for the displacement, the siege and abuses against civilians."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "نزحت مئات الأسر من قرى صبر الموادم جنوب شرقي تعز بسبب القصف والمواجهات.",
+   "text_en": "Hundreds of families fled villages in Sabir al-Mawadim, southeast Taiz, because of shelling and clashes.",
+   "highlights_ar": [
+    "مئات الأسر",
+    "صبر الموادم"
+   ],
+   "highlights_en": [
+    "Hundreds of families",
+    "Sabir al-Mawadim"
+   ]
+  },
+  {
+   "text_ar": "تحولت المدارس إلى مراكز إيواء للأسر النازحة.",
+   "text_en": "Schools were turned into shelters for displaced families.",
+   "highlights_ar": [
+    "المدارس",
+    "مراكز إيواء"
+   ],
+   "highlights_en": [
+    "Schools",
+    "shelters"
+   ]
+  },
+  {
+   "text_ar": "وصل كثير من النازحين دون فرش أو بطانيات أو أدوات طبخ.",
+   "text_en": "Many displaced people arrived without bedding or blankets or cooking supplies.",
+   "highlights_ar": [
+    "فرش أو بطانيات",
+    "أدوات طبخ"
+   ],
+   "highlights_en": [
+    "bedding or blankets",
+    "cooking supplies"
+   ]
+  },
+  {
+   "text_ar": "شملت المعارك قرية وتير في جبل صبر المطل على مدينة تعز.",
+   "text_en": "The fighting reached Wateer village on Jabal Sabir, which overlooks Taiz city.",
+   "highlights_ar": [
+    "وتير",
+    "جبل صبر"
+   ],
+   "highlights_en": [
+    "Wateer",
+    "Jabal Sabir"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الحوثيون هم مصدر القصف والتقدم الذي سبب النزوح.",
+   "claim_en": "The Houthis are behind the shelling and advance that caused the displacement.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic"
+   ]
+  },
+  {
+   "claim_ar": "بلغ عدد الأسر النازحة في صبر الموادم نحو 3700 أسرة وفق مدير المديرية.",
+   "claim_en": "Displaced families in Sabir al-Mawadim number about 3,700, per the district director.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "erem-news"
+   ]
+  },
+  {
+   "claim_ar": "ارتكب عناصر حوثيون انتهاكات شملت النهب وتدمير نحو 250 منزلا قد ترقى إلى جرائم حرب.",
+   "claim_en": "Houthi fighters committed abuses including looting and destroying about 250 homes, possibly amounting to war crimes.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "سيطر الحوثيون على جبل العروس ووتير وقرى مجاورة.",
+   "claim_en": "The Houthis took control of Jabal al-Arous, Wateer and nearby villages.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "erem-news"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الطرف المسبب للقتال",
+   "concept_en": "The party behind the fighting",
+   "terms": [
+    {
+     "term": "ميليشيا الحوثي",
+     "term_en": "Houthi militia",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "المواجهات العسكرية",
+     "term_en": "military confrontations",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الحصار",
+   "concept_en": "The siege",
+   "terms": [
+    {
+     "term": "الحصار الحوثي",
+     "term_en": "the Houthi siege",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "الحصار الناري الذي فرضته المعارك",
+     "term_en": "the fire siege imposed by the battles",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "qatar",
+   "villain_ar": "لا أحد (الحرب عموما)",
+   "villain_en": "none (the war in general)",
+   "victim_ar": "الأسر القروية النازحة",
+   "victim_en": "Displaced village families",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "ميليشيا الحوثي",
+   "villain_en": "The Houthi militia",
+   "victim_ar": "سكان تعز والأسر النازحة",
+   "victim_en": "Taiz residents and displaced families",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 2,
+  "outlet_id": "erem-news",
+  "camp": "uae",
+  "headline": "المعارك تتمدد في جبل صبر.. موجة نزوح جديدة تفاقم أزمة تعز المحاصرة",
+  "headline_en": "Battles spread in Jabal Sabir.. a new wave of displacement deepens besieged Taiz's crisis",
+  "why_en": "The headline calls Taiz \"besieged\" (المحاصرة) and speaks of fighting \"spreading\" and a \"new wave\" of displacement, framing the event within the wider siege narrative rather than simply reporting the displacement.",
+  "why_ar": "يصف العنوان تعز بـ\"المحاصرة\" ويتحدث عن \"تمدد\" المعارك و\"موجة نزوح جديدة\"، مما يضع الحدث في سياق رواية الحصار الأوسع بدل الاكتفاء بنقل خبر النزوح."
+ },
+ "visuals": {
+  "summary_en": "Al Jazeera's two photos show displaced people inside a makeshift school shelter strewn with clothes and sacks, while Erem News shows women and young children sitting outdoors near tents. Both put displacement at the centre without graphic content: Al Jazeera foregrounds shelter conditions, Erem News foregrounds children.",
+  "summary_ar": "تُظهر صورتا الجزيرة نازحين داخل مدرسة تحولت إلى مأوى تتكدس فيه الملابس والأكياس، بينما تُظهر إرم نيوز نساءً وأطفالًا صغارًا جالسين في العراء قرب خيام. وتضع الصور جميعها النزوح في الواجهة دون مشاهد صادمة، إذ تبرز الجزيرة ظروف الإيواء وتبرز إرم نيوز الأطفال.",
+  "by_camp": [
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera showed a woman sorting piles of clothes and sacks in a school classroom used as a shelter.",
+    "line_ar": "عرضت الجزيرة امرأة تفرز أكوام الملابس والأكياس في فصل دراسي تحول إلى مأوى."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Erem News showed a group of women and young children sitting outdoors beside tents.",
+    "line_ar": "عرضت إرم نيوز مجموعة من النساء والأطفال الصغار جالسين في العراء بجوار خيام."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798198197.jpg?resize=1920%2C1080&quality=80",
+    "article_url": "https://www.aljazeera.net/video/2026/12/25/%d9%86%d8%b2%d9%88%d8%ad-%d9%85%d8%a6%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%b3%d8%b1-%d9%85%d9%86-%d8%b5%d8%a8%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af%d9%85-%d8%a8%d8%aa%d8%b9%d8%b2?traffic_source=rss",
+    "depicts": [
+     "everyday_life",
+     "other"
+    ],
+    "description_en": "A veiled woman stands among heaps of clothes and sacks in a classroom while a man looks in from the doorway.",
+    "description_ar": "امرأة منقبة تقف بين أكوام الملابس والأكياس في فصل دراسي بينما ينظر رجل من الباب.",
+    "emphasis_en": "Puts the crowded, makeshift conditions of a school used as a shelter in front of the reader.",
+    "emphasis_ar": "تضع أمام القارئ الظروف المكتظة والمؤقتة لمدرسة تحولت إلى مأوى.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/13-1798197737.jpg?resize=1920%2C1280&quality=80",
+    "article_url": "https://www.aljazeera.net/news/2026/12/25/%d8%ac%d8%a8%d9%84-%d8%b5%d8%a8%d8%b1-%d8%a8%d8%aa%d8%b9%d8%b2-%d8%ad%d9%8a%d9%86-%d8%aa%d8%b7%d8%ba%d9%89-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84%d9%89-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9?traffic_source=rss",
+    "depicts": [
+     "everyday_life",
+     "other"
+    ],
+    "description_en": "A woman in a yellow headscarf bends over piles of clothing beside an aid sack in a classroom.",
+    "description_ar": "امرأة بوشاح أصفر تنحني فوق أكوام الملابس بجوار كيس مساعدات في فصل دراسي.",
+    "emphasis_en": "Focuses on the scarce belongings and aid supplies families depend on in the shelter.",
+    "emphasis_ar": "تركز على الممتلكات القليلة والمساعدات التي تعتمد عليها الأسر في المأوى.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/30f53aff-959a-4241-9dd9-eca8b20320b1_v3",
+    "article_url": "https://www.eremnews.com/news/world/86m6aey",
+    "depicts": [
+     "children",
+     "everyday_life"
+    ],
+    "description_en": "Women and several young children sit on the ground outside near tents and a water container.",
+    "description_ar": "نساء وعدد من الأطفال الصغار يجلسون على الأرض في العراء قرب خيام وخزان ماء.",
+    "emphasis_en": "Puts children and families in a camp setting at the centre of the displacement story.",
+    "emphasis_ar": "تضع الأطفال والأسر في بيئة مخيم في قلب قصة النزوح.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}

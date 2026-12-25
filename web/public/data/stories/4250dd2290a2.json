@@ -1,0 +1,763 @@
+{
+ "id": "4250dd2290a2",
+ "headline_ar": "ترامب يعتزم توقيع قانون يشدد تصدير رقائق الذكاء الاصطناعي إلى الصين وبكين تهدد بالرد",
+ "headline_en": "Trump to sign bill tightening AI chip exports to China as Beijing threatens response",
+ "summary_ar": "أعلن ترامب أنه لن يستخدم حق النقض ضد قانون أقره الكونغرس يشدد قيود تصدير الرقائق المتطورة ومعدات تصنيعها إلى الصين، رغم تحفظاته عليه. وهددت بكين باتخاذ تدابير مضادة حازمة، فيما يأتي القانون بعد أيام من تمديد الهدنة التجارية بين البلدين.",
+ "summary_en": "Trump said he will not veto a Congress-passed bill tightening exports of advanced chips and chipmaking equipment to China, despite his reservations. Beijing threatened firm countermeasures, and the bill comes days after the two countries extended their trade truce.",
+ "first_seen": "2026-12-24T19:53:16Z",
+ "last_updated": "2026-12-25T11:16:34Z",
+ "article_count": 12,
+ "outlet_count": 9,
+ "coverage": {
+  "saudi-arabia": 4,
+  "european": 2,
+  "qatar": 3,
+  "uae": 2,
+  "iran-allies": 1
+ },
+ "missing_camps": [
+  "israel",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "israel",
+   "united-states"
+  ],
+  "note_en": "Widely covered, but not by Israeli outlets and US-based outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 15,
+ "emotion_by_camp": {
+  "saudi-arabia": 18,
+  "european": 10,
+  "qatar": 17,
+  "uae": 18,
+  "iran-allies": 5
+ },
+ "tags": [
+  "US-China",
+  "AI chips",
+  "Trade",
+  "Nvidia"
+ ],
+ "tags_ar": [
+  "أميركا والصين",
+  "رقائق الذكاء الاصطناعي",
+  "التجارة",
+  "إنفيديا"
+ ],
+ "image": {
+  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924477.jpeg.webp?VersionId=LVKI.NHu9z6MFF9KVaDGKP9pyBJKr0Vj",
+  "outlet_id": "asharq-al-awsat",
+  "article_url": "https://aawsat.com/node/5356706"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5356786",
+   "title": "معركة الرقائق الأميركية الصينية المنتظرة... من يدفع التكلفة؟",
+   "title_en": "The awaited US-China chip battle... who pays the cost?",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924579.jpeg.webp?VersionId=ZyXGaJ7Ta0JdmBhsDX5iz_FipxkXhF4z",
+   "published_at": "2026-12-25T11:16:34Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "معركة الرقائق",
+     "text_en": "the chip battle",
+     "why_ar": "يصور الخلاف التجاري كمعركة",
+     "why_en": "Frames a trade dispute as a battle"
+    }
+   ],
+   "framing_ar": "تحليل اقتصادي لكلفة القيود على الشركات الأميركية والصينية.",
+   "framing_en": "An economic analysis of the cost of the curbs for US and Chinese firms."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5356706",
+   "title": "هدنة واشنطن وبكين تصطدم بقيود الرقائق... وأداء متباين للأسواق الآسيوية",
+   "title_en": "Washington-Beijing truce collides with chip curbs... mixed performance for Asian markets",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924477.jpeg.webp?VersionId=LVKI.NHu9z6MFF9KVaDGKP9pyBJKr0Vj",
+   "published_at": "2026-12-25T07:04:57Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "فضيحة طالت عملاق الذكاء الاصطناعي",
+     "text_en": "a scandal that hit the AI giant",
+     "why_ar": "وصف القضية بالفضيحة",
+     "why_en": "Labels the affair a scandal"
+    }
+   ],
+   "framing_ar": "يقدم الخبر من زاوية أسواق المال وتأثير التوتر على المستثمرين.",
+   "framing_en": "Frames the story through financial markets and investor caution."
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/قيود-أمريكية-على-رقائق-الذكاء-الاصطناعي-تهدد-الهدنة-مع-الصين/a-80294633?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "قيود أمريكية على رقائق الذكاء الاصطناعي تهدد الهدنة مع الصين",
+   "title_en": "US curbs on AI chips threaten truce with China",
+   "image": "https://static.dw.com/image/80293765_6.jpg",
+   "published_at": "2026-12-25T10:05:00Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على تهديد القيود للهدنة وعلى معارضة الصين وأوروبا وتحفظات ترامب.",
+   "framing_en": "Focuses on the threat to the truce and on Chinese, European and Trump's own objections."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/ebusiness/2026/12/25/%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d9%85%d9%86-%d8%ad%d8%b1%d8%a8-%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d9%85%d8%b9-%d8%aa%d9%82%d9%8a%d9%8a%d8%af-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa?traffic_source=rss",
+   "title": "مخاوف من حرب تجارية مع تقييد صادرات الرقائق الأمريكية للصين",
+   "title_en": "Fears of a trade war as US chip exports to China are restricted",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2e13961542-1798181782.jpg?resize=1920%2C1440",
+   "published_at": "2026-12-25T09:28:28Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "مخاوف من حرب تجارية",
+     "text_en": "fears of a trade war",
+     "why_ar": "يبرز احتمال التصعيد",
+     "why_en": "Highlights escalation risk"
+    }
+   ],
+   "framing_ar": "يبرز خطر حرب تجارية ويمنح مساحة واسعة للموقف الصيني ونفي بكين.",
+   "framing_en": "Highlights trade-war risk and gives wide space to China's position and denial."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/business/1913575-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B3%D9%8A%D9%88%D9%82%D8%B9-%D9%85%D8%B6%D8%B6-%D9%82%D8%A7%D9%86%D9%88%D9%86%D8%A7-%D9%8A%D9%82%D9%8A%D8%AF-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+   "title": "ترامب سيوقع على مضض قانوناً يقيد رقائق الذكاء الاصطناعي",
+   "title_en": "Trump will reluctantly sign a law restricting AI chips",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913574/1200/630/1-1913574.JPG",
+   "published_at": "2026-12-25T08:27:31Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "على مضض",
+     "text_en": "reluctantly",
+     "why_ar": "يصور ترامب موقّعاً مكرهاً",
+     "why_en": "Casts Trump as signing under duress"
+    },
+    {
+     "text": "الخصوم الأجانب",
+     "text_en": "foreign adversaries",
+     "why_ar": "يصنف الصين ودولاً أخرى خصوماً",
+     "why_en": "Classes China and others as adversaries"
+    }
+   ],
+   "framing_ar": "يصور ترامب يوازن بين الكونغرس المتشدد والعلاقة المستقرة مع بكين.",
+   "framing_en": "Portrays Trump balancing a hawkish Congress against stable ties with Beijing."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPQWdzNzhMbTJvM1dCQk5IZHgtY2Zjek5VQWh5c2FyZEJaWmpmSzhjUktBYTd0S1R2YmNoTHVsZVk5ZHdqcHFCWVZMTGRsS09HQlBMemJSWW44SjdHWjRVOVdDUTBnc3V2cGVySXRDZU1teEhIaUl1V3BoN2RfUmFkRTRTNHNObXhkMTlTdy1ocXBDTFhNN0NWNU42eFNEdjd6ejRzQ3BZV1hiODZXOXN1RXZqUEhlZ0NOUWhSSm51bTlaWFptOWx4Q0doSGFqTWJqc3gwVTgzX00wWVlOWFB3RkIzUUdVWHdSZ1ItMGRaOU1mZDFZMXN5ZkRNRXZyWUNXNGFvRU84YjBfcG91bVZtd3ZIMnBka1pwdlFfVnBuOEI1V0RJZXkwdGs2cEp5aVRHTWVfQ05GMzRlSkVMOHB6YXVrNW4yLURFN3E5X3FieEdwTDMycGo4UmFKLVE0SHk2b1FLcFQwd3VIT2M4MWktdFJtVTFFSjdVVmt5YUUyMHVOOW52SGx6R1kwV0l1TkRFaFpRX3FIb0pJOVdNZGVNLXhHbU5vajJjVkFoWmdITHp2c0l1VllXMFltcDREaHgyWDMxbHo0UFBwMEJyOTQtQjgwZlZxVFRsWlFocVMxZmhNR2ZZVEpfNnlGbDVCY3Ru?oc=5",
+   "title": "ترامب: لن أستخدم \"الفيتو\" ضد مشروع قانون تقييد صادرات الرقائق الإلكترونية",
+   "title_en": "Trump: I will not use the 'veto' against the bill restricting chip exports",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D9%86-%D8%A3%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%A7%D9%84%D9%81%D9%8A%D8%AA%D9%88-%D8%B6%D8%AF-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%82%D9%8A%D9%8A%D8%AF-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7",
+   "published_at": "2026-12-25T07:49:51Z",
+   "via": "google_news",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان إخباري يركز على قرار ترامب عدم استخدام النقض.",
+   "framing_en": "A news headline focused on Trump's decision not to veto.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNNUZYMHJteVJJWmJZeWt6b0NoZHI0TDdTRTBHMXdoTDRtOF9Wa3dVeVJPY0tXOE9MTVg4cHhGQ3VyRVI5VWN5d1pnYk9GdllUdGFJN2dTc25BQTRCR3RRUWxNWlIyRkpjZ2I3bVJiaHJLNGFLcXI4dFpuc3lXd1dKX09nWlZPR2xNeHJJNnUxRE9NYmdYMnpsUnFsUVd6WWZDaWRIS3RyZ3BXeGRHVGE3VVJ3eW03S0UwVEhmemxrR1JnaHZJUEo3QnZJeGU2ZDRaaTBKX2d4cFhQMDNzakJRdTJ4VHpwbGI1T2NtZUM5bmhmR3pXcFgxclAzYUg1RHdKOUV1Q1hxVDk2aWFLbF80LUc5bE9icURqZjhybHBKOTg0SWdfVlYtdW1iQ3ZDVWJyOFdzYnNkTE9ETi0tZmNfbEF1M0Vub3dvSEhXSDRiM1ZSUXV3YkF4eUxtM3JFX0oxV0NQNnh1bVJVZlhSV0pPU3ZpWGxjM3h6UUExS0hoeWt0UG5KaEs5OWxsbi1EYVlWSjktaUdvempZTHdBeHN3ZGJvWmJRTThDU0Npb3d2TUZzMHJnWnJHZUppbUdxOGt4bWxUZkFxa2tHVEo2QmpLUTJvVnR1UVVZV25aejBQTHJoT0N0RGtvV19Ia0dqbjNHdDN6ampsS2NLdnJENzVuNlVJak5uTFUwWkxoVzlTY2FaMWF1UEHSAZsEQVVfeXFMUG84Y1hxNDNYdFNzVzF6SFFPWWpvNWVuNFJHdWNzVDF0RHlJSEx1NmFyTVVIejVkbHduVDFSVGNOSkdPT0NjY3Z2M18zM3NBTzVLclZNSHB0YURWcmV6aGVRcUNiYzZMaVdMUU9IcXgyallkWXJDb3YwQVdSYl9fU29RZS1qM0dsTUhCQUFETm5RNVRiVHdRMTNoVHpNUFRCVlQtcW5NcXVWRVRaVVZJbzZZUHhHdnRoSTIyTzAyREdkRUF6Um1lRV9jQzdpV1hGci1ySk91UGo5bTJTMndaZk93Yk82VWtGd1hpVWtPcU1pRUlDeGVHZzZBZTMyT3VzZWNVREhMdEVINmJCZUpVU05VTVhBUzhKWEdlZlJXcTkxY0ZJT2EyVlluS29LbzBTa1owWUl6Y3p3T1M0aGhGbDF0OHVJcDdOUDE1UzNkVTV5eTQxYkdfWWVxdXNIWHFwZTBnaVFqUGptc0hZUTU2dHp1b0t0dzlPaGd5c3FFSm1JeFgtRWxWYVpZdVdKcnR4cWNEaDdyZ05DSTZPUHdCWUtpMFVQVGJHbmR3Q2tMcDI0NVNCU01SWS1XUzV1MjVTWlB3UzV1cjFybjRuMmtfMWc0SWc5X1JvaGV2bnBtQl82MVA1UDdGWGtFUWJPMnMyMlFsdjV1Vk5lTmNZNEhJTTFueXpyNmFaNkppSjJzdGtsNXlCZUZXMno0ZDA?oc=5",
+   "title": "ترامب يعتزم توقيع قانون الرقائق الإلكترونية رغم تهديد الصين بالرد",
+   "title_en": "Trump intends to sign chips law despite China's threat to respond",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/economy/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D8%AA%D8%B2%D9%85-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%B1%D8%BA%D9%85-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF",
+   "published_at": "2026-12-25T07:18:54Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يضع نية ترامب في مقابل تهديد الصين.",
+   "framing_en": "Sets Trump's intent against China's threat.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPNHNfODFCWUVCOEctOUZkaDB3TENuRlNGNDFPamFVMEdYeHY1N3Jub3A4bHBjOWR2VnctY1ZscHU3QnlEVjdwbkQ3TzhjMzBoSDh6RV9BeHR3RWdzZ0h4dVF5dnFNM0tmYUFLeVp0NXEwSE1GSVhkM3Q0Q1BXNE1kLVQ5Zml3T0dTMUlicXVtbUMtaGZhQTRIZ3dVRE9NNTNPU0VPeXNLdFR0d2k1aXNzZlNxVURoQWpNLVMxTll2UExLenpUYmZRWlNWbEpXWUktWTVZQVhJQl9saldhd0ZTb3MyYjBEejFUYnpPdXhCNVdBNEpaZE52Vi13N1puVTlKWVBhVG1PVktMZ2pYSjk3WTZuWmN5VTUzUkdUb0paNVVvYzMyWm5KLTlwN1dPMVE5dmQ0dHRJUEFCbDlmWkVjOHZQQ0d1cjFLa0hLV1Q2aDh4RlBOUV95WQ?oc=5",
+   "title": "هدنة واشنطن وبكين تختبرها قيود الرقائق",
+   "title_en": "Washington-Beijing truce tested by chip curbs",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/economy/%D9%87%D8%AF%D9%86%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%A8%D9%83%D9%8A%D9%86-%D8%AA%D8%AE%D8%AA%D8%A8%D8%B1%D9%87%D8%A7-%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82",
+   "published_at": "2026-12-25T03:00:03Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على اختبار القيود للهدنة التجارية.",
+   "framing_en": "Focuses on the curbs testing the trade truce.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxObDlxNkZ2VjZReDdGazdHLWJicWxVYzVMeFVtclZ4d2VpUzFhQUxjb0JHbzZmNGJ6TU5SN3Q2VXpMTk0tRS1KS192RHVWc19CZ0RxOW0tcEp3NzhLNFo5NHJ5VDI3Rnh2WGtnV3lTNkNrQm1pTlJmZWxFX1RrdmZCSzhSUEVHeHZGNENZZXFCRTYzTFZ1b1hOa0NyRG5XZjhackZ1djlia2x3TWFkeFFESXhOYndCenhrUWhGOVZlbzY0UWY2UXo2dnhWMEpQOE9xcWw4b2V3Q2s5R3hQYjFfNzZoczFiWGJUeENzZHpsdXpZR3NtNXpxSHRSTGt5NEtSRWF2SzNCUlJGUW1yT1RFWjNTZEg3QUxodjN1U2wzZWdKNHJIS3o1NjNiVDJibFJGYkFjTUMyMUdodEgxbUF4Uy1ORzRqODhueno2YTNMRGJwWEJ1b3owQlpDSnJobUo4R25leU1nVmNPY1JnVlk4NlVrcHdnTnBMZVV6REtVbGlXSE9kVXlQbzRWRXR4QUF4a1VTS3pBRGh1TDR3WGNCMDVQOXNycTNpdnBDeUxLUk5IU3d1c2NiQS1OU3pjVk1CekJNN3dvRkQ4WnhNT0pNOW54ZVlRU1ZyRG9ob3FNSlRrX0lHWWpuVjlCWDZvdkRvWDBn0gH4A0FVX3lxTE11ak5SeWM4aVBCejFvai1YMkg4OUJSS3dFTzZYVzhSdmJKd3paOGw4VG9wOTJ6N1o2SnM3dHhXalVRVmMxZ2tVZnc2NXpwb01TYVh0VWZ0TnBHeDg1MkJDNXVaRVBmMXZxcnM1REdZZzRkVnlMRlRPbjdKdVJvM2hUQ1QteTAyeGNWVmdnbzBldnotcHMwczcwY1ZlV0ptSGYzRE91ZzRSSXNTUXlVZl9mbVpIb0NoWTFXRVNXeldYQV9YQnA2VXNEbEtTWk1GdF9RTWdvRW45cmlMSjFRT1lDc1VGa2VDWGFmaXd6YzZ6Unh4djVhWkV1WGdleklHQ2tDTTJ1ZG16eDlmZkdrN0JZWU9aVVFCelpGQnE2cDRBc0l0X0xDd0NiWE1ISEF1aTg0aHk0SFhWc0RnaUR3b24tOXRWNDZYOHVGenk0SmQtQ04xQkRtSFc0bmZGcGFCMEtxajFiTi1xVUs4dHdwZ2ctY1dFeWtwX21KX1B6RGlFd1lBU2pqZ2c5ZFczaG01RU5XbFdlQ29PdmZEeFFxRm9WNVdwVzhsdFNkZzJCY0dnQVBlRVliX2c2QWhHczJUU2hlcnE0QlZQQ29MT3BYY20zQmF6blQyYkwzenB0aXIyUXB4cUhOWVNDZ3BTNHJBNHVRQkFXUHo4UQ?oc=5",
+   "title": "ترامب يعتزم توقيع تشريع صادرات الرقائق والصين تهدد بالرد",
+   "title_en": "Trump intends to sign chip export legislation and China threatens to respond",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/technology/in-focus/2026/12/25/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D8%AA%D8%B2%D9%85-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D9%87%D8%AF%D8%AF-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF",
+   "published_at": "2026-12-25T07:01:00Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان إخباري يقرن نية ترامب بتهديد الصين.",
+   "framing_en": "A news headline pairing Trump's intent with China's threat.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPSGdDZl9tUXZwSUprYkpZXzRuU29oMHVZVEVxcV9JQ25RYVhYcUhtV0hSbFpGNllRcDN0SVBueXlITXlzUjlTMGI5Z3dac1dMR3BYSUF3N0RnaGRpVnFPdElwRjB3d0ZDOXhsUkJNeG9MMFhUSVdiZTFjaFFrQjF6Mm43Z3ZROUhNQzFIZVppODFZTzF0UGFJNURQOWJEa3drem9qMFA1QTZJYURHM0tMcW1HdUR2ZUhoU1ptdHpTYm80STREemNYVDJIVGlJRkRWeWZJVm1QaVVqRXg0T1FSNzJzeV9qX3BjTVNrbElQSTZIeW13ZzJhRGdkcHFRZHMteWlqWkdIVVNyWjJWUy1XRUgweTZ1RFd5TGtfS0lWcnphSXUwOVZJQ015YVVuSzdvZlJGM3RIRDlXZTF1WUdPZU9vUnhBLVVFMWdqNUlDZVB3eS11VUpxQzhORzJyUl9YeVFWbGt6akJjSWV0WExBZ0NQT0UyLXN4eXVwLWFyc0JyNGU1THp0YVZpN1J6d3dDb2tUUzB2T3BQek9zOFN4bWdVYk1hWkdaOUNwZk9HTXRmUi1seEx4TkRwdVpmODItOWlKNG5NZGExMEdlQjBHN0tfU0RJb2ZrM3laN1N3dU04TWxhOW5yQm9BOUZZT20waElvMGJqT0JhdDZNX19KVjZjRENLMndadkVMN3F2RWZ0N0Y3OVZEOS1EYkF1SDVTRUlwUdIBqgRBVV95cUxQbG8xNzlpdnNRM05NZ3hHRmFhN3hOb3F1VTQtcTZFMWR0VUtFUEI3NmQ4VjZrcV9XakZ4bXpLN214WnE2OFBpSWc5M0o0VUQwcngzWFozcUdRYThtTTR5MDBvRjFpLW9zQWROUTZNcm5GaWNwZTlwaFRCcHhtZy1SOGd3VE9zSTRJUVV4NjhWUVlMTFY0aFhTVGJkVWJ3bDZxV2Z4blVnTE5TTk9BcEVMYXFPazhVLVJsMGQ4VDlISURZUXJpdjBRS3VWYWhzUzlJdUdwa1pzeDVraS1KeEstMGU5TGNqTURSZXpRcnJJTzRwU1JFdWs1NEJ3MkU2SzB1SzUtVFVGTmNHemtPbzRwd3VJUEtSVEpLSDJhcGlSdHZOeklWVjVJVU9fSkVXT2E3a2RIeTAyaTM4bHI1LTVKNnltUFBlbUNyMnlmbjg5UHNWd3hId1p1bS1lbUh5N2xldmNjNC0tb3BkdmFkdzJiR3pQcGFqWnRKeWhPaGNLM1F6Y3lRZjkyeFphQXVIWG40WXlNc3AwR3lMdVcyQ0thelVqZ2tGMmNWSktIZEN4LVlzZlhvSWkzZVV5NkhiVjVMeDdGd2dKdG95ZndRcEQyQzFNOW5ZQ19FdW81azk1TzlEOVpvUE9kakwwMGlHQ2thQ18wSFVuT2FnRzBjZ3otRHBsYUtZMjRmdXY2MGhGSHVTaUdyQ0NtNkxhTVlDcGxERjRZVXNzNDRmUQ?oc=5",
+   "title": "ترامب يتجه لتشديد قيود رقائق الذكاء الاصطناعي.. والصين تتوعد بالرد",
+   "title_en": "Trump heads toward tightening AI chip curbs.. and China vows retaliation",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/aswaq/economy/2026/12/25/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D8%AC%D9%87-%D9%84%D8%AA%D8%B4%D8%AF%D9%8A%D8%AF-%D9%82%D9%8A%D9%88%D8%AF-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF",
+   "published_at": "2026-12-25T06:50:00Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تتوعد بالرد",
+     "text_en": "vows retaliation",
+     "why_ar": "فعل يوحي بالتهديد والوعيد",
+     "why_en": "A verb implying menace"
+    }
+   ],
+   "framing_ar": "يقدم المواجهة بين تشدد ترامب ووعيد الصين.",
+   "framing_en": "Presents a standoff between Trump's tightening and China's vow.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261225-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%88%D9%82%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D8%B4%D8%AF%D9%8A%D8%AF-%D9%82%D9%8A%D9%88%D8%AF-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%B1%D8%BA%D9%85-%D8%AA%D8%AD%D9%81%D8%B8%D8%A7%D8%AA-%D8%A8%D9%83%D9%8A%D9%86",
+   "title": "ترامب يوقع قانون تشديد قيود تصدير الرقائق الإلكترونية رغم تحفظات بكين",
+   "title_en": "Trump signs law tightening chip export curbs despite Beijing's reservations",
+   "image": "https://s.france24.com/media/display/c38ce606-dc98-11f1-af0b-1beafce15fea/w:1024/p:16x9/AFP-20261109-D6YK6RR-v1-HighRes-UsPresidentDonaldTrumpFollowedByPresidentAndCeo.jpg",
+   "published_at": "2026-12-25T06:24:00Z",
+   "via": "rss",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب يخفف رد الصين إلى مجرد تحفظات في العنوان.",
+   "framing_en": "A brief report that softens China's reaction to mere reservations in the headline."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HY2c3UHQxWVVCeUJVbnhEVHAwVU9NOTI4b2hKbnJxSEs5N3RUQnpfYzZfVmhtc1EtLW45ZUtNYWMxOENyOHFLOVVoRVFHVjhjV2c?oc=5",
+   "title": "ترامب يعتزم تشديد القيود على تصدير رقائق الذكاء الاصطناعي إلى الصين",
+   "title_en": "Trump intends to tighten curbs on AI chip exports to China",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/economy/tl3vrww",
+   "photo": "https://cdn.eremnews.com/media/c1f41596-5143-481c-bf08-a410513f48a6_v3",
+   "published_at": "2026-12-24T19:53:16Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "فضيحة تورطت فيها شركة إنفيديا",
+     "text_en": "a scandal in which Nvidia was implicated",
+     "why_ar": "يصور إنفيديا متورطة في فضيحة",
+     "why_en": "Depicts Nvidia as implicated in scandal"
+    }
+   ],
+   "framing_ar": "يركز على خطر الانتقام الصيني وتجدد التوتر التجاري.",
+   "framing_en": "Focuses on the risk of Chinese retaliation and renewed trade tension."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "قال ترامب إنه سيقرأ القانون قبيل عيد الميلاد وسيوقّعه.",
+   "text_en": "Trump said he would read the bill before Christmas and sign it.",
+   "highlights_ar": [
+    "ترامب",
+    "سيوقّعه"
+   ],
+   "highlights_en": [
+    "Trump",
+    "sign it"
+   ]
+  },
+  {
+   "text_ar": "أقر الكونغرس القانون بتأييد واسع من الحزبين.",
+   "text_en": "Congress passed the bill with broad support from both parties.",
+   "highlights_ar": [
+    "الكونغرس",
+    "الحزبين"
+   ],
+   "highlights_en": [
+    "Congress",
+    "both parties"
+   ]
+  },
+  {
+   "text_ar": "هددت الصين باتخاذ تدابير مضادة حازمة إذا مضت واشنطن في التشريع.",
+   "text_en": "China threatened firm countermeasures if Washington goes ahead with the law.",
+   "highlights_ar": [
+    "الصين",
+    "تدابير مضادة حازمة"
+   ],
+   "highlights_en": [
+    "China",
+    "firm countermeasures"
+   ]
+  },
+  {
+   "text_ar": "يأتي القانون بعد اتفاق البلدين على تمديد الهدنة التجارية نحو ستة أشهر حتى يوليو 2027.",
+   "text_en": "The bill follows the two countries' agreement to extend their trade truce by about six months, to July 2027.",
+   "highlights_ar": [
+    "تمديد الهدنة التجارية",
+    "ستة أشهر"
+   ],
+   "highlights_en": [
+    "extend their trade truce",
+    "six months"
+   ]
+  },
+  {
+   "text_ar": "يوسع القانون إشراف الكونغرس على صادرات الرقائق ويلزم الشركات بتتبع الرقائق ويشدد قيود معدات التصنيع من حلفاء واشنطن.",
+   "text_en": "The bill widens congressional oversight of chip exports, requires firms to track chips, and tightens equipment exports from US allies.",
+   "highlights_ar": [
+    "إشراف الكونغرس",
+    "بتتبع الرقائق",
+    "حلفاء واشنطن"
+   ],
+   "highlights_en": [
+    "congressional oversight",
+    "track chips",
+    "US allies"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "أقر الكونغرس القانون بالإجماع",
+   "claim_en": "Congress passed the bill unanimously",
+   "asserted_by": [
+    "qatar",
+    "uae"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "dw-arabic",
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "تزايد دعم القانون بعد فضيحة علاقة رئيس إنفيديا بامرأة متهمة بصلات بالاستخبارات الصينية",
+   "claim_en": "Support for the bill grew after a scandal over Nvidia's CEO's relationship with a woman accused of Chinese intelligence ties",
+   "asserted_by": [
+    "european",
+    "qatar",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "asharq-al-awsat",
+    "dw-arabic",
+    "erem-news"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "تنفي بكين صلات أليس هوانغ بالمخابرات الصينية",
+   "claim_en": "Beijing denies Alice Huang has links to Chinese intelligence",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "سيستخدم ترامب صلاحياته التقديرية للسماح ببيع الرقائق الأقل تطوراً",
+   "claim_en": "Trump will use discretionary powers to allow sales of less advanced chips",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "موقف ترامب من القانون",
+   "concept_en": "Trump's stance on the bill",
+   "terms": [
+    {
+     "term": "على مضض",
+     "term_en": "reluctantly",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "رغم تحفظاته",
+     "term_en": "despite his reservations",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "dw-arabic",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "قد يتسبب في الكثير من المشكلات",
+     "term_en": "may cause a lot of problems",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "رد الصين",
+   "concept_en": "China's reaction",
+   "terms": [
+    {
+     "term": "تهدد بالرد",
+     "term_en": "threatens to respond",
+     "camps": [
+      "qatar",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "al-araby-tv-al-araby-al-jadeed",
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "تتوعد بالرد",
+     "term_en": "vows retaliation",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya"
+     ]
+    },
+    {
+     "term": "تحفظات بكين",
+     "term_en": "Beijing's reservations",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "قضية رئيس إنفيديا",
+   "concept_en": "The Nvidia CEO affair",
+   "terms": [
+    {
+     "term": "فضيحة",
+     "term_en": "scandal",
+     "camps": [
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "erem-news"
+     ]
+    },
+    {
+     "term": "علاقة عاطفية",
+     "term_en": "romantic relationship",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    },
+    {
+     "term": "علاقة غرامية",
+     "term_en": "love affair",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "إنفيديا وشركات الحوسبة الصينية التي تتحمل الكلفة",
+   "victim_en": "Nvidia and Chinese computing firms bearing the cost",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "الهدنة التجارية والشركاء التجاريون الملزمون بالمواءمة",
+   "victim_en": "The trade truce and partners forced to align",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "العلاقات التجارية والمستثمرون",
+   "victim_en": "Trade relations and investors",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "asharq-al-awsat",
+  "camp": "saudi-arabia",
+  "headline": "هدنة واشنطن وبكين تصطدم بقيود الرقائق... وأداء متباين للأسواق الآسيوية",
+  "headline_en": "Washington-Beijing truce collides with chip curbs... mixed performance for Asian markets",
+  "why_en": "The headline pairs the chip-restriction story with the mixed performance of Asian markets, a markets-and-economy angle typical of Saudi-backed business coverage.",
+  "why_ar": "يربط العنوان قصة قيود الرقائق بالأداء المتباين للأسواق الآسيوية، وهي زاوية اقتصادية تتعلق بالأسواق تميز التغطية الاقتصادية للمنافذ المدعومة سعودياً."
+ },
+ "visuals": {
+  "summary_en": "Most photos centre on Trump alone at press events, while Asharq Al-Awsat showed a Trump–Xi handshake and Asian market screens, and Erem News used a flags-and-chip illustration that puts the technology rivalry itself in front of the reader.",
+  "summary_ar": "تركّز معظم الصور على ترامب منفرداً في مناسبات إعلامية، بينما عرضت الشرق الأوسط مصافحة بين ترامب وشي وشاشات أسواق آسيوية، واستخدمت إرم نيوز رسماً توضيحياً لعلمين ورقاقة يضع التنافس التقني نفسه أمام القارئ.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed Trump and Xi about to shake hands and a Seoul trading room, stressing diplomacy and market impact.",
+    "line_ar": "عرضت الشرق الأوسط ترامب وشي على وشك المصافحة وقاعة تداول في سيول، مبرزةً الدبلوماسية والأثر على الأسواق."
+   },
+   {
+    "camp": "european",
+    "line_en": "DW Arabic and France 24 Arabic both showed Trump speaking, putting the US president at the centre.",
+    "line_ar": "عرضت دويتشه فيله وفرانس 24 ترامب وهو يتحدث، فوضعتا الرئيس الأميركي في الصدارة."
+   },
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera Arabic showed Trump seated at a briefing table, focusing on him as decision-maker.",
+    "line_ar": "عرضت الجزيرة ترامب جالساً إلى طاولة إحاطة، مركّزةً عليه بوصفه صاحب القرار."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed Trump before a Christmas tree, while Erem News used a US-China flags and chip illustration.",
+    "line_ar": "عرضت سكاي نيوز عربية ترامب أمام شجرة عيد الميلاد، بينما استخدمت إرم نيوز رسماً لعلمي أميركا والصين ورقاقة."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924579.jpeg.webp?VersionId=ZyXGaJ7Ta0JdmBhsDX5iz_FipxkXhF4z",
+    "article_url": "https://aawsat.com/node/5356786",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Trump and Xi Jinping reach to shake hands in front of US and Chinese flags.",
+    "description_ar": "ترامب وشي جين بينغ يمدّان يديهما للمصافحة أمام العلمين الأميركي والصيني.",
+    "emphasis_en": "Puts the leader-level relationship and the truce at the centre.",
+    "emphasis_ar": "يضع العلاقة بين الزعيمين والهدنة في الصدارة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924477.jpeg.webp?VersionId=LVKI.NHu9z6MFF9KVaDGKP9pyBJKr0Vj",
+    "article_url": "https://aawsat.com/node/5356706",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "Traders work in a Seoul bank dealing room beneath screens showing the KOSPI index and won rate.",
+    "description_ar": "متعاملون في قاعة تداول بمصرف في سيول تحت شاشات تعرض مؤشر كوسبي وسعر الوون.",
+    "emphasis_en": "Highlights the effect on Asian financial markets.",
+    "emphasis_ar": "يبرز الأثر على الأسواق المالية الآسيوية.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "dw-arabic",
+    "camp": "european",
+    "url": "https://static.dw.com/image/80293765_6.jpg",
+    "article_url": "https://www.dw.com/ar/قيود-أمريكية-على-رقائق-الذكاء-الاصطناعي-تهدد-الهدنة-مع-الصين/a-80294633?maca=ara-rss-ar-all-1125-xml-mrss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Close-up of Trump speaking in front of a US flag.",
+    "description_ar": "لقطة مقرّبة لترامب يتحدث أمام العلم الأميركي.",
+    "emphasis_en": "Puts the US president personally at the centre of the decision.",
+    "emphasis_ar": "يضع الرئيس الأميركي شخصياً في قلب القرار.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2e13961542-1798181782.jpg?resize=1920%2C1440",
+    "article_url": "https://www.aljazeera.net/ebusiness/2026/12/25/%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d9%85%d9%86-%d8%ad%d8%b1%d8%a8-%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d9%85%d8%b9-%d8%aa%d9%82%d9%8a%d9%8a%d8%af-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa?traffic_source=rss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Trump sits at a table with papers and a presidential seal, speaking.",
+    "description_ar": "ترامب جالس إلى طاولة عليها أوراق وختم رئاسي ويتحدث.",
+    "emphasis_en": "Shows Trump as the official making policy.",
+    "emphasis_ar": "يظهر ترامب بوصفه المسؤول صانع السياسة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913574/1200/630/1-1913574.JPG",
+    "article_url": "https://www.skynewsarabia.com/business/1913575-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B3%D9%8A%D9%88%D9%82%D8%B9-%D9%85%D8%B6%D8%B6-%D9%82%D8%A7%D9%86%D9%88%D9%86%D8%A7-%D9%8A%D9%82%D9%8A%D8%AF-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Trump speaks in front of a decorated Christmas tree.",
+    "description_ar": "ترامب يتحدث أمام شجرة عيد ميلاد مزيّنة.",
+    "emphasis_en": "Focuses on Trump's remarks in a festive setting.",
+    "emphasis_ar": "يركّز على تصريحات ترامب في أجواء احتفالية.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 10,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/c38ce606-dc98-11f1-af0b-1beafce15fea/w:1024/p:16x9/AFP-20261109-D6YK6RR-v1-HighRes-UsPresidentDonaldTrumpFollowedByPresidentAndCeo.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261225-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%88%D9%82%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D8%B4%D8%AF%D9%8A%D8%AF-%D9%82%D9%8A%D9%88%D8%AF-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%B1%D8%BA%D9%85-%D8%AA%D8%AD%D9%81%D8%B8%D8%A7%D8%AA-%D8%A8%D9%83%D9%8A%D9%86",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Trump gestures with both hands at the White House briefing room podium.",
+    "description_ar": "ترامب يلوّح بيديه على منصة غرفة الإحاطة في البيت الأبيض.",
+    "emphasis_en": "Presents Trump as the speaking, assertive decision-maker.",
+    "emphasis_ar": "يقدّم ترامب صاحبَ قرار يتحدث بحزم.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 11,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/c1f41596-5143-481c-bf08-a410513f48a6_v3",
+    "article_url": "https://www.eremnews.com/economy/tl3vrww",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "Illustration of US and Chinese flags beside a computer chip on a circuit board.",
+    "description_ar": "رسم توضيحي لعلمي أميركا والصين بجانب رقاقة إلكترونية على لوحة دارات.",
+    "emphasis_en": "Puts the technology rivalry between the two countries in front of the reader.",
+    "emphasis_ar": "يضع التنافس التقني بين البلدين أمام القارئ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

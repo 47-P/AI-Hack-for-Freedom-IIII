@@ -1,0 +1,686 @@
+{
+ "id": "a1d0258e4ab9",
+ "headline_ar": "حادث جرف الصخر: احتراق مركبتين لكتائب حزب الله بين رواية القصف الجوي والنفي الرسمي",
+ "headline_en": "Jurf al-Sakhar incident: two Kataib Hezbollah vehicles burn amid airstrike claims and official denial",
+ "summary_ar": "احترقت أو انفجرت مركبتان مرتبطتان بكتائب حزب الله في جرف الصخر (جرف النصر) شمال بابل مساء الخميس. قالت مصادر مقربة من الفصيل ووسائل إعلام إن قصفاً جوياً استهدفهما وأوقع قتلى، فيما نفت السلطات العراقية وقوع أي قصف. وحذّر المبعوث الأمريكي توم باراك من افتعال أحداث لإثارة الانقسام.",
+ "summary_en": "Two vehicles linked to Kataib Hezbollah burned or exploded in Jurf al-Sakhar (Jurf al-Nasr), north Babil, on Thursday evening. Sources close to the faction and some media said an airstrike hit them and killed several people, while Iraqi authorities denied any strike. US envoy Tom Barrack warned of staged events meant to sow division.",
+ "first_seen": "2026-12-24T18:57:00Z",
+ "last_updated": "2026-12-25T09:39:55Z",
+ "article_count": 8,
+ "outlet_count": 7,
+ "coverage": {
+  "saudi-arabia": 3,
+  "european": 1,
+  "united-states": 1,
+  "uae": 2,
+  "iran-allies": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "israel",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar",
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 28,
+ "emotion_by_camp": {
+  "saudi-arabia": 28,
+  "european": 15,
+  "united-states": 10,
+  "uae": 28,
+  "iran-allies": 60
+ },
+ "tags": [
+  "Iraq",
+  "Kataib Hezbollah",
+  "Airstrike",
+  "Armed factions"
+ ],
+ "tags_ar": [
+  "العراق",
+  "كتائب حزب الله",
+  "قصف جوي",
+  "الفصائل المسلحة"
+ ],
+ "image": {
+  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924478_0.jpeg.webp?VersionId=D5okXB7YHjr6iDqmceCfuy5vJU0sqnHw",
+  "outlet_id": "asharq-al-awsat",
+  "article_url": "https://aawsat.com/node/5356705"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5356767",
+   "title": "وثيقة استخبارية عراقية تستبعد قصف مركبتي جرف الصخر",
+   "title_en": "Iraqi intelligence document rules out strike on Jurf al-Sakhar vehicles",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924554.jpeg.webp?VersionId=I22lezIyJIdS2GW_QP1qHw.pWDnRqQnH",
+   "published_at": "2026-12-25T09:39:55Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الحادث على الأرجح مدبر من جهات داخلية",
+     "text_en": "the incident was most likely orchestrated by internal parties",
+     "why_ar": "يرجّح رواية الافتعال اعتماداً على مصدر حكومي مجهول.",
+     "why_en": "Favors the staging narrative based on an anonymous official."
+    },
+    {
+     "text": "«الكتائب» تحشد أنصارها",
+     "text_en": "'The Brigades' mobilize their supporters",
+     "why_ar": "يربط الحادث بتحرك الفصيل ضد الحكومة.",
+     "why_en": "Ties the incident to the faction's anti-government mobilization."
+    }
+   ],
+   "framing_ar": "يقدّم الحادث كحريق مفتعل على الأرجح من كتائب حزب الله استناداً إلى وثيقة استخبارية ونفي أمريكي.",
+   "framing_en": "Frames the incident as a likely fire staged by Kataib Hezbollah, citing an intelligence document and US denial."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5356705",
+   "title": "العراق: قصف جوي يستهدف جرف الصخر",
+   "title_en": "Iraq: airstrike targets Jurf al-Sakhar",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924478_0.jpeg.webp?VersionId=D5okXB7YHjr6iDqmceCfuy5vJU0sqnHw",
+   "published_at": "2026-12-25T07:04:01Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "خطة لشل حركة العاصمة بغداد",
+     "text_en": "a plan to paralyze the capital Baghdad",
+     "why_ar": "يصوّر تحرك الفصيل كتهديد للعاصمة.",
+     "why_en": "Portrays the faction's mobilization as a threat to the capital."
+    },
+    {
+     "text": "رعونة (حزب الله)",
+     "text_en": "the recklessness of (Hezbollah)",
+     "why_ar": "وصف ازدرائي ضمن نص ملحق عن لبنان.",
+     "why_en": "Disparaging description in appended text on Lebanon."
+    }
+   ],
+   "framing_ar": "ينقل خبر قصف جوي أوقع ستة قتلى بينهم قياديون، في سياق يصوّر الفصائل كمصدر اضطراب.",
+   "framing_en": "Reports an airstrike killing six including commanders, in a context casting factions as disruptive."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cmlyyg6q1vpzo?at_medium=RSS&at_campaign=rss",
+   "title": "العراق ينفي وقوع قصف جوي في جرف النصر وباراك يحذّر من محاولات إثارة الانقسام",
+   "title_en": "Iraq denies airstrike in Jurf al-Nasr and Barrack warns of attempts to stir division",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/4efb/live/f548be00-ffd8-11f1-b842-2dd35fbad256.jpg",
+   "published_at": "2026-12-25T07:42:41Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يعرض النفي الرسمي وروايات المصادر المقربة من الكتائب وتحذير باراك مع إبراز التضارب.",
+   "framing_en": "Presents the official denial, faction-linked sources and Barrack's warning, stressing the conflicting accounts."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWtiNGxzaDBVcm5WTnoyUFRNTFpiUzN3XzhMZFJWQVcza2JfUHhCY0EwaWhtVkVQNjBNNEowY2dTY2pnblBWUndxb1cyYTNrNEE4ZmdLMnZTTlByZGR3ZlRsUy04YmV3Vk5mcDU2ZzNTZ254RFpuWXZieTZlekRfVHFUdnJBZFNYMGo3SnNLb3AwYVk1VU1heGUtUHlwM1g0X2FfSXFR?oc=5",
+   "title": "توم باراك يعلق على أحداث جرف الصخر في العراق",
+   "title_en": "Tom Barrack comments on Jurf al-Sakhar events in Iraq",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/25/tom-barak-iraq-babel-2-cars-reports-arieal-strike",
+   "published_at": "2026-12-25T03:59:12Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركّز على تعليق المبعوث الأمريكي على الحادث.",
+   "framing_en": "Focuses on the US envoy's comment on the incident.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WNm1kR2VJaUh5OUxSRXRWWllTNGhjWXdYXy1kVkRRN2RrQVNpaTNaTDNPNXZKOS1TTzR6WVc3TV9nc2o4MGF3UG02Y2VSQk82MjBGaUtjTmpRNmM5N2FkZ0JVOURWMzJtWEE?oc=5",
+   "title": "العراق يستبعد فرضية القصف.. قتلى في انفجار مركبتين لـ«كتائب حزب الله»",
+   "title_en": "Iraq rules out strike hypothesis.. dead in explosion of two 'Kataib Hezbollah' vehicles",
+   "image": "",
+   "publisher_url": "https://al-ain.com/article/iraq-jurf-al-sakhr-two-vehicles",
+   "photo": "https://cdn.al-ain.com/images/2026/12/25/216-013839-iraq-jurf-al-sakhr-two-vehicles_700x400.jpg",
+   "published_at": "2026-12-24T21:38:39Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدّم النفي الرسمي للقصف ضمن سياق حلّ ألوية الكتائب وتحقيقات تهريب النفط.",
+   "framing_en": "Presents the official strike denial in the context of the brigades' dissolution and oil-smuggling probes."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtOGNlOGJzZFhQVWM3eDk4bWpfY1FoaU9zRE9OSDR2U1Npb3NZSFVXU09hVFBfZE5nU25qXzhsaWdwUExhQjBCRllBU1JCMEtaRk5MRWNqNjlDLWJJ?oc=5",
+   "title": "ثلاثة صواريخ في قلب جرف الصخر.. أنباء عن اغتيال قيادي بـ\"كتائب حزب الله\" (فيديو)",
+   "title_en": "Three missiles in the heart of Jurf al-Sakhar.. reports of assassination of 'Kataib Hezbollah' commander (video)",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/arab-world/dckxiwe",
+   "photo": "https://cdn.eremnews.com/media/4ac256bc-b8f8-4444-b7e4-1c09b8de31db_v3",
+   "published_at": "2026-12-24T20:03:33Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "ثلاثة صواريخ في قلب جرف الصخر",
+     "text_en": "Three missiles in the heart of Jurf al-Sakhar",
+     "why_ar": "عنوان درامي يقدّم القصف كحقيقة.",
+     "why_en": "Dramatic headline presenting the strike as fact."
+    },
+    {
+     "text": "اغتيال قيادي",
+     "text_en": "assassination of a commander",
+     "why_ar": "يتبنى رواية الاغتيال غير المؤكدة.",
+     "why_en": "Adopts the unconfirmed assassination narrative."
+    }
+   ],
+   "framing_ar": "يصوّر الحادث كضربة بمسيرة مجهولة على الكتائب في سياق الضغط الحكومي ومقتل إيرانيين سابقاً.",
+   "framing_en": "Frames the incident as an unidentified drone strike on the faction amid government pressure and earlier Iranian deaths."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPUVRfZHowWU1wcVpvU1Y0dXRqYzYxVmh6TElUUVNBZFFOY2F6Q0VNWVl3Ym4xSDF4dTNWbFcwYlZfTHgydDZzcThoN016bGlQWExkbG9OQU9NdFlHTmJQd1Y3YUIyM19qSWRjOUgyMnJOb0pHS3JlYjNwSEZoQWd4WkIzYWN2U2ZKVHg3TVRocVQwT05FMUU3aHVITkMzcVNGVGU0a2htcGV5clR3NDFDWmtlVEhKTnZyenJITDMtb2VLSGpWN2psb0VDcHJlRkdjTkxtSjBzVWJIcHZoVmluUEw0aDh3cWN5QUdKSWxnazlBbmRTb3ltcGV2QVdXcUhRSHFCNWh5eTJKMFBhVVQwX2o5YUpnTHpDNW5YUTVfcFJETWRwN3lIZ1o3QlhrV3NCMnUydDRGU1lZRXF0ZW1CN2tuMHRtaUU1TldwVVU1Zk85SmxVbGFuQ21TNDNoYW1FYWZZc1EwX0ZUT3Fhblp2Vkc4RVQ0ajlaVGlZMklndFg4dWl4cGNRSEx5SENodEgwVy1KQ1BmTWZha0h2VEV2eXhqR2NBWl9VVEY0LTdKNXc0ZnI4N2NObWtXVXpuN3Q4Q1RXWXlZSVZHUHdmb0R1cmtIUmlHRjdkN0k1WHBab21MYlZqektwLXFOUDF5SWtXOUlTUFpuTmRPYkNwS1o3bnVYamZxMnMtbWQzVFoxek4?oc=5",
+   "title": "بالفيديو: شهداء وجرحى جرّاء عدوان جوي استهدف عجلتين بمنطقة جرف النصر بالعراق",
+   "title_en": "Video: martyrs and wounded in aerial aggression targeting two vehicles in Jurf al-Nasr, Iraq",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7726373/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D8%AC%D8%B1%D9%91%D8%A7%D8%A1-%D8%B9%D8%AF%D9%88%D8%A7%D9%86-%D8%AC%D9%88%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B9%D8%AC%D9%84%D8%AA%D9%8A%D9%86-%D8%A8%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D9%86",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/24/179813961174711200.png",
+   "published_at": "2026-12-24T19:18:45Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "شهداء",
+     "text_en": "martyrs",
+     "why_ar": "يضفي صفة دينية تمجيدية على القتلى.",
+     "why_en": "Gives the dead a glorifying religious status."
+    },
+    {
+     "text": "عدوان جوي",
+     "text_en": "aerial aggression",
+     "why_ar": "يصف الحادث كاعتداء خارجي مؤكد.",
+     "why_en": "Casts the incident as a confirmed foreign attack."
+    },
+    {
+     "text": "عملية اغتيال استهدفت قيادات كتائب حزب الله",
+     "text_en": "an assassination operation targeting Kataib Hezbollah leaders",
+     "why_ar": "يتبنى رواية الاغتيال دون ذكر النفي الرسمي.",
+     "why_en": "Adopts the assassination narrative without the official denial."
+    }
+   ],
+   "framing_ar": "يقدّم الحادث كعدوان جوي واغتيال لقيادات الكتائب دون ذكر النفي الرسمي.",
+   "framing_en": "Frames the incident as an aerial aggression and assassination of faction leaders, omitting the official denial."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNd0MyeWhPOWxIYlV5RThSM3pZM0h0N1M3bXhIZ1BrVU5hMGtWZGhSbkp0eHNkYVJBZXk5dm5fNy04WGpleHJJcDl2SlZRVHZsY2x6VWJ6ZmktbjNvMy1yNVpTN21zR2VlbmRZZG1TZHNhcjlUUmFnaU0xcGZGSUNrS29RSXhqSFBqVTlpQVRxcm80cVFqM2xOdFZ2R2ZXcXFhRURtOFJ3OGlWNlFsVkpwVjBtTU5Dc0NjamN0dzN6Vy1iWXd3YlhWLUZrU3dCeXhpQ1lUbzFYWk9MUFVXWmRpZnVlSEZyQUZIWWgwVlVzWktoN1VXVUtTcFFhUlQ5RTdoWXJjcXJlcXVlUGw2eS04aVN2eTNOLWM3U3pLN0xiOFlmN2EwQVBPMjJmb3VDWXFrQXdIWjU3aU5VbHFQamViQ2o3WmdZdlp1WWtQR2pUdDhaUTJuX21lZ3ZNeGE5bHp6UHpROG55dUtCZUdDVkFXbHpwcC1uYkpEeDh5b09rREM5TVRhSmMwbDFTTHlGZ1ltelUwUy1UY3JHVVVvZjY3b0dwLS1MVThDbjgyVU1YZ2lCU3BKR1h2Y2lkTHN3UDZya2Mxb1BmSG9pN2dra2FpaU41Rlgta2hJNm0zYnotakRkSzItUjJGRzV4bWdYbTJHbmNpLU9CQ3ViSDRVS2VNOHJn0gGHBEFVX3lxTE8ycDhhUXhaQkJqM3RKSkRwTTRRc1c3cnhoRmtfNklaVnNUQ1pyeFUwYU1YMUtMTXRvYmM3YUg0MUJJWEd1ZEw5VDdHVERwT2dGbnFEZExXOXJ2UldSYWRSZUNtTmNVN0p5alZ1ZnFiZWFxdEc0Nk1TRG4tWld5V0VQcDNKbVA0SWhBUGVPYXVWOGtRMWhxSi1XM2hHX1NUVjAxVWo5LTd2Z0JNaXM5d2NDZHFFbmpPWXQ1WXZwSDhiNUFhS050YlJGM0VlVHFCU1ZNeVhSVlJuWEpyNnRlS1BRamhONEcyYWNXN21aWnE0WndQQ3Brb3RTQU5Idlo4M0dILUEzSHRxX1VPUzhoZ2VrUUlIM05oMGg4WE9kRW0wWkxfcU4wamRKUGZwMEhpVzRRQ0c0MUNhTmNFTlpPRGphdjZmejRYSjdBNXFYR0JkNjRnWklpaXF6LTdMWnd2OEQ5NHVjbExrRU1DTHEzbE9EQmhja0c3RnpCeG40Qmg4SVB5Vm1DeDBiTnBIY18xek81UTFnbFJ0d0VyakozeWlFalFKNmFZTGdsUk5yTXAzNTJRcF9JdGhPSnZqTXNDSkdjN1lIUEx0MnFURmhRRmZrS2FoZHEzYm1KanR2YldTamRtSEpULXMwOVd2Yndka2NNSUN6cG1ZR3pqU2ZDajBOd2xvd25jOA?oc=5",
+   "title": "مصادر لـ\"العربية\": لا صحة لتعرض جرف الصخر لقصف جوي",
+   "title_en": "Sources to Al Arabiya: no truth to Jurf al-Sakhar being hit by airstrike",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/24/%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D9%85%D9%82%D8%AA%D9%84-5-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D8%B1%D9%83%D8%A8%D8%AA%D9%8A%D9%86-%D9%84%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-",
+   "published_at": "2026-12-24T18:57:00Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينفي وقوع القصف الجوي استناداً إلى مصادر.",
+   "framing_en": "Denies the airstrike, citing sources.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "احترقت أو انفجرت مركبتان في جرف الصخر/جرف النصر شمال محافظة بابل مساء الخميس.",
+   "text_en": "Two vehicles burned or exploded in Jurf al-Sakhar/Jurf al-Nasr, north Babil, on Thursday evening.",
+   "highlights_ar": [
+    "مركبتان",
+    "جرف الصخر/جرف النصر",
+    "الخميس"
+   ],
+   "highlights_en": [
+    "Two vehicles",
+    "Jurf al-Sakhar/Jurf al-Nasr",
+    "Thursday"
+   ]
+  },
+  {
+   "text_ar": "ربطت التغطية المركبتين بـكتائب حزب الله أو الحشد الشعبي.",
+   "text_en": "Coverage linked the vehicles to Kataib Hezbollah or the Popular Mobilization Forces.",
+   "highlights_ar": [
+    "كتائب حزب الله",
+    "الحشد الشعبي"
+   ],
+   "highlights_en": [
+    "Kataib Hezbollah",
+    "Popular Mobilization Forces"
+   ]
+  },
+  {
+   "text_ar": "تداولت منصات مقربة من الفصائل مقاطع فيديو قالت إنها توثق قصفاً جوياً.",
+   "text_en": "Faction-linked platforms circulated videos they said showed an airstrike.",
+   "highlights_ar": [
+    "مقاطع فيديو",
+    "قصفاً جوياً"
+   ],
+   "highlights_en": [
+    "videos",
+    "airstrike"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "المركبتان تعرضتا لقصف جوي.",
+   "claim_en": "The vehicles were hit by an airstrike.",
+   "asserted_by": [
+    "iran-allies",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "european",
+    "saudi-arabia",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "asharq-al-awsat",
+    "erem-news"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "al-arabiya",
+    "asharq-al-awsat",
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الحريق نجم عن محاولة مجموعة الاقتراب من أنبوب نفطي.",
+   "claim_en": "The fire was caused by a group approaching an oil pipeline.",
+   "asserted_by": [
+    "european",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "asharq-al-awsat",
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-alam",
+    "erem-news"
+   ]
+  },
+  {
+   "claim_ar": "الحادث مدبّر داخلياً، ويُشتبه أن كتائب حزب الله افتعلته لإظهاره كاستهداف خارجي.",
+   "claim_en": "The incident was staged internally, with Kataib Hezbollah suspected of faking an external strike.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "al-alam"
+   ]
+  },
+  {
+   "claim_ar": "العملية كانت محاولة اغتيال لقيادات في كتائب حزب الله.",
+   "claim_en": "The incident was an assassination attempt on Kataib Hezbollah leaders.",
+   "asserted_by": [
+    "iran-allies",
+    "uae"
+   ],
+   "disputed_by": [
+    "saudi-arabia",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "erem-news"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "قُتل خمسة إلى ستة أشخاص.",
+   "claim_en": "Five to six people were killed.",
+   "asserted_by": [
+    "european",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "asharq-al-awsat",
+    "bbc-news-arabic",
+    "erem-news"
+   ],
+   "disputed_by_outlets": [
+    "al-alam"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "طبيعة الحادث",
+   "concept_en": "Nature of the incident",
+   "terms": [
+    {
+     "term": "عدوان جوي",
+     "term_en": "aerial aggression",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "قصف جوي",
+     "term_en": "airstrike",
+     "camps": [
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "erem-news"
+     ]
+    },
+    {
+     "term": "حادث غامض",
+     "term_en": "mysterious incident",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "انفجار مركبتين",
+     "term_en": "explosion of two vehicles",
+     "camps": [
+      "european",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "القتلى",
+   "concept_en": "The dead",
+   "terms": [
+    {
+     "term": "شهداء",
+     "term_en": "martyrs",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    },
+    {
+     "term": "قتلى",
+     "term_en": "dead / killed",
+     "camps": [
+      "european",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "asharq-al-awsat",
+      "bbc-news-arabic",
+      "erem-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "اسم المنطقة",
+   "concept_en": "Name of the area",
+   "terms": [
+    {
+     "term": "جرف النصر",
+     "term_en": "Jurf al-Nasr ('Cliff of Victory')",
+     "camps": [
+      "european",
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "جرف الصخر",
+     "term_en": "Jurf al-Sakhar",
+     "camps": [
+      "saudi-arabia",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "al-arabiya",
+      "asharq-al-awsat",
+      "cnn-arabic",
+      "erem-news"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "كتائب حزب الله، المشتبه بافتعال الحادث",
+   "villain_en": "Kataib Hezbollah, suspected of staging the incident",
+   "victim_ar": "الحكومة العراقية وقرارها المستقل",
+   "victim_en": "The Iraqi government and its independent decision-making",
+   "hero_ar": "حكومة الزيدي وخطة حصر السلاح",
+   "hero_en": "Al-Zaidi's government and its arms-control plan"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "طائرة مسيرة مجهولة (إرم نيوز)",
+   "villain_en": "An unidentified drone (Erem News)",
+   "victim_ar": "عناصر كتائب حزب الله القتلى",
+   "victim_en": "Kataib Hezbollah members killed",
+   "hero_ar": "مساعي الحكومة لحصر السلاح بيد الدولة",
+   "hero_en": "The government's drive to put arms under state control"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "منفذو العدوان الجوي (غير مسمّين)",
+   "villain_en": "The unnamed perpetrators of the aerial aggression",
+   "victim_ar": "شهداء كتائب حزب الله",
+   "victim_en": "Kataib Hezbollah martyrs",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-alam",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran-backed Kataib Hezbollah is the faction either targeted or accused of staging the incident).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (كتائب حزب الله المدعومة من إيران هي الفصيل المستهدف أو المتهم بافتعال الحادث)."
+  }
+ ],
+ "quiz": {
+  "article_index": 6,
+  "outlet_id": "al-alam",
+  "camp": "iran-allies",
+  "headline": "بالفيديو: شهداء وجرحى جرّاء عدوان جوي استهدف عجلتين بمنطقة جرف النصر بالعراق",
+  "headline_en": "Video: martyrs and wounded in aerial aggression targeting two vehicles in Jurf al-Nasr, Iraq",
+  "why_en": "The headline calls the dead \"martyrs\" (shuhada), describes the event as an \"air aggression\" (udwan jawwi), and uses the name \"Jurf al-Nasr\", the name preferred by the faction and its allies.",
+  "why_ar": "يصف العنوان القتلى بـ\"شهداء\" والحادث بـ\"عدوان جوي\"، ويستخدم اسم \"جرف النصر\" الذي تفضّله الفصائل وحلفاؤها."
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat used a burning car alongside an unrelated official meeting, and Al-Ain also showed the burning vehicles, putting the incident itself in view. BBC Arabic and Erem News instead showed Kataib Hezbollah supporters and uniformed members with the faction's flags, putting the group at the centre.",
+  "summary_ar": "استخدمت الشرق الأوسط صورة سيارة مشتعلة إلى جانب صورة لقاء رسمي لا صلة له بالحادث، كما عرضت العين المركبتين المحترقتين، فبرز الحادث نفسه. أما بي بي سي عربي وإرم نيوز فعرضتا أنصار كتائب حزب الله وعناصرها بالزي العسكري مع رايات الفصيل، فوضعتا الجماعة في الواجهة.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed a burning car at night and, separately, an unrelated meeting between Iraqi and Kurdish officials.",
+    "line_ar": "عرضت الشرق الأوسط سيارة مشتعلة ليلاً، وفي مادة أخرى لقاءً لا صلة له بالحادث بين مسؤولين عراقيين وأكراد."
+   },
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic showed Kataib Hezbollah supporters waving the faction's flags from a car in a city street.",
+    "line_ar": "عرضت بي بي سي عربي أنصاراً لكتائب حزب الله يلوّحون برايات الفصيل من سيارة في شارع بالمدينة."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Al-Ain showed the two burning vehicles, while Erem News showed a uniformed Kataib Hezbollah parade with flags.",
+    "line_ar": "عرضت العين المركبتين المشتعلتين، بينما عرضت إرم نيوز استعراضاً لعناصر كتائب حزب الله بالزي العسكري مع الرايات."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924554.jpeg.webp?VersionId=I22lezIyJIdS2GW_QP1qHw.pWDnRqQnH",
+    "article_url": "https://aawsat.com/node/5356767",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "A car engulfed in flames on a road at night.",
+    "description_ar": "سيارة تلتهمها النيران على طريق ليلاً.",
+    "emphasis_en": "Puts the burning vehicle, the physical result of the incident, in front of the reader.",
+    "emphasis_ar": "تضع المركبة المشتعلة، أي النتيجة المادية للحادث، أمام القارئ.",
+    "intensity": 2,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1924478_0.jpeg.webp?VersionId=D5okXB7YHjr6iDqmceCfuy5vJU0sqnHw",
+    "article_url": "https://aawsat.com/node/5356705",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "An Iraqi official in a suit meets a Kurdish leader in traditional dress, seated between Iraqi and Kurdistan flags.",
+    "description_ar": "مسؤول عراقي ببدلة رسمية يلتقي زعيماً كردياً بالزي التقليدي بين العلمين العراقي والكردستاني.",
+    "emphasis_en": "Shows a formal political meeting unrelated to the Jurf al-Sakhar incident.",
+    "emphasis_ar": "تُظهر لقاءً سياسياً رسمياً لا علاقة له بحادث جرف الصخر.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "no"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/4efb/live/f548be00-ffd8-11f1-b842-2dd35fbad256.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cmlyyg6q1vpzo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "crowds_protest"
+    ],
+    "description_en": "Men sitting on and leaning out of an SUV wave Kataib Hezbollah flags in a city street at night.",
+    "description_ar": "رجال على سيارة رباعية الدفع يلوّحون برايات كتائب حزب الله في شارع بالمدينة ليلاً.",
+    "emphasis_en": "Puts the faction's supporters and its flags at the centre rather than the incident site.",
+    "emphasis_ar": "تضع أنصار الفصيل ورايته في الواجهة بدلاً من موقع الحادث.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/25/216-013839-iraq-jurf-al-sakhr-two-vehicles_700x400.jpg",
+    "article_url": "https://al-ain.com/article/iraq-jurf-al-sakhr-two-vehicles",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "Two vehicles burning on a dark road with debris scattered on the ground.",
+    "description_ar": "مركبتان تحترقان على طريق مظلم مع حطام متناثر على الأرض.",
+    "emphasis_en": "Shows the scene of the two burning vehicles described in the story.",
+    "emphasis_ar": "تُظهر مشهد المركبتين المحترقتين الوارد في الخبر.",
+    "intensity": 2,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/4ac256bc-b8f8-4444-b7e4-1c09b8de31db_v3",
+    "article_url": "https://www.eremnews.com/news/arab-world/dckxiwe",
+    "depicts": [
+     "fighters_weapons",
+     "crowds_protest"
+    ],
+    "description_en": "Uniformed men in red berets march carrying large Kataib Hezbollah flags, likely a file photo of a parade.",
+    "description_ar": "رجال بالزي العسكري وقبعات حمراء يسيرون حاملين رايات كتائب حزب الله، وهي على الأرجح صورة أرشيفية لاستعراض.",
+    "emphasis_en": "Presents the faction as an organised, uniformed armed group.",
+    "emphasis_ar": "تقدّم الفصيل جماعةً مسلحة منظمة بالزي العسكري.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}
