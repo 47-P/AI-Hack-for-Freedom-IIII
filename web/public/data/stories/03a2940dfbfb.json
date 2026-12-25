@@ -1,0 +1,516 @@
+{
+ "id": "03a2940dfbfb",
+ "headline_ar": "عاصفة شتوية تعطل السفر وتلغي رحلات في الولايات المتحدة خلال موسم الأعياد",
+ "headline_en": "Winter storm disrupts US holiday travel and cancels flights",
+ "summary_ar": "ضربت عاصفة شتوية مصحوبة بثلوج وأمطار غزيرة وفيضانات مناطق واسعة من الولايات المتحدة تزامناً مع عيد الميلاد، فألغيت مئات الرحلات الجوية وتأخرت أخرى. وأفادت بعض التغطيات بانقطاع الكهرباء وإعلان حالة الطوارئ في ولايات عدة. أما نص مقال الشرق الأوسط فيتناول موضوعاً مختلفاً عن عنوانه.",
+ "summary_en": "A winter storm bringing snow, heavy rain and floods hit wide areas of the United States around Christmas, cancelling hundreds of flights and delaying others. Some coverage reported power outages and states of emergency in several states. Asharq Al-Awsat's article text covers a different topic from its headline.",
+ "first_seen": "2026-12-24T19:44:28Z",
+ "last_updated": "2026-12-25T18:17:32Z",
+ "article_count": 7,
+ "outlet_count": 6,
+ "coverage": {
+  "saudi-arabia": 2,
+  "european": 2,
+  "united-states": 1,
+  "uae": 2
+ },
+ "missing_camps": [
+  "qatar",
+  "iran-allies",
+  "israel",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 24,
+ "emotion_by_camp": {
+  "saudi-arabia": 20,
+  "european": 22,
+  "united-states": 30,
+  "uae": 28
+ },
+ "tags": [
+  "United States",
+  "Weather",
+  "Travel",
+  "Floods"
+ ],
+ "tags_ar": [
+  "الولايات المتحدة",
+  "الطقس",
+  "السفر",
+  "فيضانات"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913613/1200/630/1-1913613.JPG",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/world/1913615-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%B4%D8%AA%D9%88%D9%8A%D8%A9-%D8%AA%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%88%D8%AA%D9%84%D8%BA%D9%8A-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5356919",
+   "title": "عاصفة شديدة تعرقل حركة السفر في الولايات المتحدة خلال موسم الأعياد",
+   "title_en": "Severe storm hinders travel in the United States during the holiday season",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925245.jpeg.webp?VersionId=Qs3VVSVN8N0xN7izWITq6GUg7s7acpeC",
+   "published_at": "2026-12-25T18:17:32Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "العنوان عن العاصفة لكن النص يتناول مخاوف الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي على المصارف.",
+   "framing_en": "The headline is about the storm but the text covers fears of AI-driven cyberattacks on banks."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%B9%D9%88%D8%A7%D8%B5%D9%81-%D9%88%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D8%B9%D9%83%D8%B1-%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%88%D8%A5%D9%84%D8%BA%D8%A7%D8%A1-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-770-%D8%B1%D8%AD%D9%84%D8%A9",
+   "title": "الولايات المتحدة: عواصف وفيضانات تعكر أجواء الميلاد وإلغاء أكثر من 770 رحلة",
+   "title_en": "United States: storms and floods spoil Christmas mood and over 770 flights cancelled",
+   "image": "https://s.france24.com/media/display/621e15d0-0082-11f2-a8ed-93f4f5b28d02/w:1024/p:16x9/AR-20261225-171028-171152-CS.jpg",
+   "published_at": "2026-12-25T16:51:07Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تعكر أجواء الميلاد",
+     "text_en": "spoil the Christmas mood",
+     "why_ar": "يضفي طابعاً عاطفياً على أثر الطقس",
+     "why_en": "Adds an emotional touch to the weather impact"
+    }
+   ],
+   "framing_ar": "تقرير موجز عن تعطل السفر والفيضانات مع أرقام الإلغاءات.",
+   "framing_en": "Brief report on travel disruption and floods with cancellation figures."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261225-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D9%82%D9%88%D9%8A%D8%A9-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%85%D9%86%D8%A7%D8%AE-%D8%B3%D9%81%D8%B1",
+   "title": "عاصفة قوية تشل حركة الطيران الأمريكي وتحذيرات من استمرارها حتى عيد الميلاد",
+   "title_en": "Strong storm paralyzes US air traffic, warnings it will last until Christmas",
+   "image": "https://s.france24.com/media/display/526cc8cc-c66a-11f1-b5c7-3774aeac812a/w:1024/p:16x9/04459513a8f80ee3c478ec44adac883f85d48b72.jpg",
+   "published_at": "2026-12-25T16:03:53Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تشل حركة الطيران الأمريكي",
+     "text_en": "paralyzes US air traffic",
+     "why_ar": "مبالغة نسبية مقارنة بعدد الرحلات الملغاة",
+     "why_en": "Somewhat dramatic relative to the cancellations reported"
+    }
+   ],
+   "framing_ar": "يركز على اضطراب خطط سفر الملايين في موسم ازدحام قياسي.",
+   "framing_en": "Focuses on disrupted travel plans for millions in a record-busy season."
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxQMS1xUXMwT2hVYWxwb3d1bVZhck05ZG5sTWdNc19sSFFIbWJabnBZNTJ3bGNNRW1rRURxZFM5bEg3TGh4ZG93NlM5SGlITzRYY1hYVU5rRm0xZHRrbkdHeWZTbUdoNDBfNWoyTE1KUE1HSTZBREVoTkJqZkduWlJBaEpteng0blNtZjhmbFlZb2FZNlVTbmQ5cDgydjF0bThYRGFHOEx6dms5d3ZDTGJuLWE0ZkVwYS0zXzJjeXl5U21UODMwYVJkeVJOME4ybVZxVkJZT3JBWV9tQkJlQXMwUW1SbTJWWnlFQ1VaakViX3pYQVNTYkp3R29TWGk3eUpVWUJmcXM3VmRBeG9fcnBtaWxOTkg3anVkVkRaX3RSR1NkNXRldEhYNU9WSkdoN3hoSDBSTHBGQ251SC1ZeW5DczdSckJyM2ZNZE80UUdwbXE1U1l0WlM0N19KMHMwdXdIUXpuakhwck1ZTTQzWGJOZWh5ZkxhelV5RHpHYUljWUIyVU1EcXVVY2JoS0pVbmxxcUR3WTVMeGlja2c3cWR2YUpWYUp1TFdiU1BlbHpOcTl1b2Jra0lGUDVzNlA1Snl3cW12dEU3WFo4eVpFMEJDUmd4Qk9CUkdTdVR3dVNXZDE5VzJ3Z21xQW9YZ0gxZXV3aVhYQUhiblN1RHk1anJzZmtUN3g0VmpQbk1oNzVabDBoaF9nZ0hiUmNYTDRfNUM5b2lkdDh0TXFJekItdDFyVS12Q2psazR0VmNPYThlWUZwMmM4R1FHR2RLeTBCTzNXY3ZGcldVMTd0WlJPQURKQzJVVTRWS3fSAewEQVVfeXFMUFlmdElrb0pma3NudUVCUGN0eTdsdzJLNDUwVkZFYXZfcmJZdFRnc3BBNm1ta3RNRXR5WFJ2bmZNcm13ZnFXSkhFLUItMFFiWGFFZlhhR0ExSmMyLU4wd2NGa2FpUHBhYTROMnEtQkttd1RxOHlIM1RqTzBzaFNsOVFYU0wtRE14N3M1LTZQNGN1TlNkTFJSeURhY0JacVM3UXhaVDN0azdJcnd3dFNCS25GRmFJektqeDJYcy13VHZnVThYUEVyRjhUQzBwWE50NWlrc3BXcDdER1RnYlY0N3NiNjlSNW15aDhEMHdpNkJXb2xoU0dXQ2djc092YVAtODdGSVFMRlJQWUgyeVdDMFZZejRmVVpYX3J6YV9qSi1VNE9LbkIyc3dyTUJmX2Q3RGJSMVR2dEFMaXV6LWxtQS1UWm5Za3pRYVlHUDg0UnA2WEVYNW9mVDVtZHRqTlZadVlhR2d0NDZTMzdTNjBvZlhaOHdzckhrUXNQRTIyMkExQ0x6S1ZCZ3hwSXRnWTdhbzhnVVFwam5DaXlkUndHRUxGNHpNWGlFSk52SUs2NDdzNFhkZGEwN1ZNZElKUGsyaXRWTUFLZ184TXJhTUpIWmZSc05zUzViWnpOUjZpM2lXdjVsd3V2dDV6QWZKTElpV0lnX2tQV3lrcEdRaUU5b1VyNW90YlI4dk11R0t3U1hVSEt6aFZJWEhrd29lMHM0TmRGUzN5ZHRBcE4wdGIyckdPWE9jeFR1U05YU2VpZEEtdHVmb1htMmxQaFZPTnkyNVc4aW11Z1l4NDJKM2JPQnB6NDNLTkhGLUNhNTg?oc=5",
+   "title": "عاصفة شتوية تشل حركة السفر في أميركا وتلغي مئات الرحلات خلال موسم الأعياد",
+   "title_en": "Winter storm paralyzes travel in America and cancels hundreds of flights during holiday season",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/aswaq/travel-and-tourism/2026/12/25/%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%B4%D8%AA%D9%88%D9%8A%D8%A9-%D8%AA%D8%B4%D9%84-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D8%B1-%D9%81%D9%8A-%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D9%88%D8%AA%D9%84%D8%BA%D9%8A-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%A7%D8%B9%D9%8A%D8%A7%D8%AF",
+   "published_at": "2026-12-25T12:37:00Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تشل حركة السفر",
+     "text_en": "paralyzes travel",
+     "why_ar": "فعل قوي يوحي بتوقف تام",
+     "why_en": "Strong verb implying a total halt"
+    }
+   ],
+   "framing_ar": "عنوان يبرز تعطل السفر وإلغاء الرحلات.",
+   "framing_en": "Headline highlighting travel disruption and cancellations.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTUlTdm82cXJ6bVRVUU1JLWNONlFaeVg5UUpnNUhCTFFOOWF0WUdqOWkxcjBlVzJubjQwb0tFV094LXdUYmlPXzQyRlhGcmxmLWtLUXotT1BRZXJ3Qm5fVUxnY0kzaUpMbEUzaVlTbE5zNVgwTkx2cmVKQVBsQ0I3OHVxRnJTbzNoRUhKNllhaDFINkVuVUN0SzVfQjVFY0plUHl1cmlFcDZrSFlrLXVsOHVmbkVnbkxxZzZtbVgxU0VrQQ?oc=5",
+   "title": "الأمطار تغمر المنازل وتجرف الطرق.. إعلان الطوارئ في جورجيا الأمريكية",
+   "title_en": "Rains flood homes and sweep away roads.. state of emergency declared in US Georgia",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/video/2026/12/25/v207648-state-of-emergency-declared-after-major-flooding-in-georgia-hnk-digvid",
+   "published_at": "2026-12-25T11:06:40Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على أضرار الفيضانات وإعلان الطوارئ في جورجيا لا على السفر.",
+   "framing_en": "Focuses on flood damage and Georgia's emergency rather than travel.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1913615-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%B4%D8%AA%D9%88%D9%8A%D8%A9-%D8%AA%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%88%D8%AA%D9%84%D8%BA%D9%8A-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
+   "title": "عاصفة شتوية تقطع الكهرباء وتلغي مئات الرحلات في أميركا",
+   "title_en": "Winter storm cuts power and cancels hundreds of flights in America",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913613/1200/630/1-1913613.JPG",
+   "published_at": "2026-12-25T10:31:09Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تغطية تفصيلية للرحلات وانقطاع الكهرباء والفيضانات وجهود الطوارئ.",
+   "framing_en": "Detailed coverage of flights, outages, floods and emergency efforts."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40amltcXlncEJQa0dwekxrMEc5RUVJRktIZDdxdlhscU5fc3Z2anlhZGU1ejhTcXp3Z2JYQjZmZnIzRkl6dWpORzBJWVFwNHgwYmJyam9oLVhhZnBlekZQN192UE4yejA?oc=5",
+   "title": "ثلوج وأعاصير وفيضانات.. عاصفة شتوية تضرب أمريكا وتهدد ملايين الأشخاص",
+   "title_en": "Snow, tornadoes and floods.. winter storm strikes America and threatens millions",
+   "image": "",
+   "publisher_url": "https://al-ain.com/article/us-winter-storm-snow-flooding",
+   "photo": "https://cdn.al-ain.com/images/2026/12/24/214-234427-us-winter-storm-snow-flooding_700x400.jpg",
+   "published_at": "2026-12-24T19:44:28Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تهدد ملايين الأشخاص",
+     "text_en": "threatens millions of people",
+     "why_ar": "يبرز حجم الخطر",
+     "why_en": "Emphasizes the scale of danger"
+    },
+    {
+     "text": "العواصف الثلجية العاتية",
+     "text_en": "ferocious blizzards",
+     "why_ar": "وصف مكثف لحالة الطقس",
+     "why_en": "Intense description of the weather"
+    }
+   ],
+   "framing_ar": "يقدم العاصفة كطقس عنيف واسع النطاق يهدد ملايين الأمريكيين.",
+   "framing_en": "Presents the storm as widespread violent weather threatening millions of Americans."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "ضربت عاصفة شتوية الولايات المتحدة خلال موسم الأعياد.",
+   "text_en": "A winter storm hit the United States during the holiday season.",
+   "highlights_ar": [
+    "عاصفة شتوية",
+    "الولايات المتحدة",
+    "موسم الأعياد"
+   ],
+   "highlights_en": [
+    "winter storm",
+    "United States",
+    "holiday season"
+   ]
+  },
+  {
+   "text_ar": "تسببت العاصفة في إلغاء مئات الرحلات الجوية وتعطيل حركة السفر.",
+   "text_en": "The storm caused hundreds of flight cancellations and disrupted travel.",
+   "highlights_ar": [
+    "إلغاء مئات الرحلات الجوية"
+   ],
+   "highlights_en": [
+    "hundreds of flight cancellations"
+   ]
+  },
+  {
+   "text_ar": "رافقت العاصفة أمطار غزيرة وفيضانات في عدة مناطق.",
+   "text_en": "The storm brought heavy rain and flooding to several areas.",
+   "highlights_ar": [
+    "أمطار غزيرة",
+    "فيضانات"
+   ],
+   "highlights_en": [
+    "heavy rain",
+    "flooding"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "إلغاء أكثر من 770 رحلة عشية عيد الميلاد",
+   "claim_en": "More than 770 flights were cancelled on Christmas Eve",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "france-24-arabic"
+   ],
+   "disputed_by_outlets": [
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "العاصفة قد تؤثر في نحو 300 مليون شخص",
+   "claim_en": "The storm could affect about 300 million people",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-ain-news"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "أثر العاصفة على السفر",
+   "concept_en": "Storm's effect on travel",
+   "terms": [
+    {
+     "term": "تشل",
+     "term_en": "paralyzes",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "تعرقل",
+     "term_en": "hinders",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "تعكر أجواء الميلاد",
+     "term_en": "spoils the Christmas mood",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "تهدد ملايين الأشخاص",
+     "term_en": "threatens millions of people",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "تسمية فترة العطلة",
+   "concept_en": "Naming the holiday period",
+   "terms": [
+    {
+     "term": "موسم الأعياد",
+     "term_en": "holiday season",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "asharq-al-awsat",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "عيد الميلاد",
+     "term_en": "Christmas",
+     "camps": [
+      "european",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "france-24-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "عطلة نهاية العام",
+     "term_en": "year-end holiday",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "العاصفة الشتوية",
+   "villain_en": "The winter storm",
+   "victim_ar": "المسافرون",
+   "victim_en": "Travelers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "العواصف والفيضانات",
+   "villain_en": "Storms and floods",
+   "victim_ar": "المسافرون والسكان",
+   "victim_en": "Travelers and residents",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "الأمطار والفيضانات",
+   "villain_en": "Rain and floods",
+   "victim_ar": "سكان جورجيا",
+   "victim_en": "Georgia residents",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "العاصفة الشتوية",
+   "villain_en": "The winter storm",
+   "victim_ar": "المسافرون والسكان المتضررون من الانقطاع والفيضانات",
+   "victim_en": "Travelers and residents hit by outages and floods",
+   "hero_ar": "فرق الطوارئ والإنقاذ",
+   "hero_en": "Emergency and rescue teams"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "france-24-arabic",
+  "camp": "european",
+  "headline": "الولايات المتحدة: عواصف وفيضانات تعكر أجواء الميلاد وإلغاء أكثر من 770 رحلة",
+  "headline_en": "United States: storms and floods spoil Christmas mood and over 770 flights cancelled",
+  "why_en": "The headline frames the storm around Christmas with the phrase \"spoil the Christmas atmosphere\" and leads with the country label \"United States:\" followed by a precise flight count, a datelined wire-service style common to European broadcasters' Arabic sites.",
+  "why_ar": "يربط العنوان العاصفة بعيد الميلاد بعبارة \"تعكر أجواء الميلاد\" ويبدأ باسم البلد \"الولايات المتحدة:\" مع رقم دقيق للرحلات الملغاة، وهو أسلوب وكالات شائع في المواقع العربية للقنوات الأوروبية."
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat and one France 24 Arabic photo show parked airliners, putting the travel disruption first, while France 24's other photo, Sky News Arabia and Al-Ain News show the storm's effect on roads and people on foot in rain and snow. None of the photos is graphic.",
+  "summary_ar": "تُظهر صورة الشرق الأوسط وإحدى صورتي فرانس 24 طائرات متوقفة، فتضع تعطل السفر في المقدمة، بينما تُظهر الصورة الأخرى لفرانس 24 وصورتا سكاي نيوز عربية والعين الإخبارية أثر العاصفة على الطرق والمشاة تحت المطر والثلج. لا توجد صور صادمة.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed United Airlines planes parked on a wet, grey tarmac, focusing on air travel.",
+    "line_ar": "عرضت الشرق الأوسط طائرات يونايتد متوقفة على مدرج مبلل تحت سماء رمادية، مركزة على حركة الطيران."
+   },
+   {
+    "camp": "european",
+    "line_en": "France 24 Arabic showed both a car stuck in snow and a pilot silhouetted before a grounded plane, covering road and air disruption.",
+    "line_ar": "عرضت فرانس 24 سيارة عالقة في الثلج وطيارًا يظهر ظله أمام طائرة متوقفة، فغطت تعطل الطرق والطيران معًا."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia and Al-Ain News showed pedestrians struggling through heavy rain and snow, putting ordinary people's exposure to the weather in front.",
+    "line_ar": "عرضت سكاي نيوز عربية والعين الإخبارية مشاة يكافحون المطر الغزير والثلوج، فأبرزتا معاناة الناس العاديين مع الطقس."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925245.jpeg.webp?VersionId=Qs3VVSVN8N0xN7izWITq6GUg7s7acpeC",
+    "article_url": "https://aawsat.com/node/5356919",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "United Airlines jets parked at an airport on a rainy, foggy day.",
+    "description_ar": "طائرات تابعة ليونايتد إيرلاينز متوقفة في مطار في يوم ممطر وضبابي.",
+    "emphasis_en": "Puts the disruption to air travel at the centre.",
+    "emphasis_ar": "يضع تعطل حركة الطيران في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/621e15d0-0082-11f2-a8ed-93f4f5b28d02/w:1024/p:16x9/AR-20261225-171028-171152-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%B9%D9%88%D8%A7%D8%B5%D9%81-%D9%88%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D8%B9%D9%83%D8%B1-%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%88%D8%A5%D9%84%D8%BA%D8%A7%D8%A1-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-770-%D8%B1%D8%AD%D9%84%D8%A9",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "A white SUV slid off a snow-covered road.",
+    "description_ar": "سيارة رباعية الدفع بيضاء انزلقت عن طريق مغطى بالثلوج.",
+    "emphasis_en": "Shows the hazardous road conditions caused by the storm.",
+    "emphasis_ar": "يبرز خطورة الطرق بسبب العاصفة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/526cc8cc-c66a-11f1-b5c7-3774aeac812a/w:1024/p:16x9/04459513a8f80ee3c478ec44adac883f85d48b72.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261225-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D9%82%D9%88%D9%8A%D8%A9-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%85%D9%86%D8%A7%D8%AE-%D8%B3%D9%81%D8%B1",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "A pilot's silhouette at an airport window in front of a Delta plane on a snowy apron.",
+    "description_ar": "ظل طيار عند نافذة مطار أمام طائرة دلتا على مدرج مغطى بالثلج.",
+    "emphasis_en": "Frames the story around grounded flights and waiting.",
+    "emphasis_ar": "يؤطر القصة حول الرحلات المتوقفة والانتظار.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913613/1200/630/1-1913613.JPG",
+    "article_url": "https://www.skynewsarabia.com/world/1913615-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%B4%D8%AA%D9%88%D9%8A%D8%A9-%D8%AA%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%88%D8%AA%D9%84%D8%BA%D9%8A-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "Pedestrians in heavy rain, one under a poncho and one with an umbrella, on a city street.",
+    "description_ar": "مشاة تحت مطر غزير في شارع بمدينة، أحدهم بمعطف واقٍ وآخر بمظلة.",
+    "emphasis_en": "Shows the storm's effect on daily life in the street.",
+    "emphasis_ar": "يبرز أثر العاصفة على الحياة اليومية في الشارع.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/24/214-234427-us-winter-storm-snow-flooding_700x400.jpg",
+    "article_url": "https://al-ain.com/article/us-winter-storm-snow-flooding",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "A person wrapped in a blanket crossing a snowy road in a blizzard.",
+    "description_ar": "شخص ملتف ببطانية يعبر طريقًا مثلجًا وسط عاصفة ثلجية.",
+    "emphasis_en": "Puts an individual's exposure to harsh cold at the centre.",
+    "emphasis_ar": "يضع معاناة فرد مع البرد القارس في الواجهة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}
