@@ -1,56 +1,60 @@
 {
  "id": "8335fc7e97ac",
- "headline_ar": "الزيدي يكشف عن تفكير جهات في اغتياله ويتعهد بإنهاء السلاح خارج الدولة",
- "headline_en": "Al-Zaidi says some are contemplating his assassination, vows to end weapons outside state control",
- "summary_ar": "أدلى رئيس الوزراء العراقي علي الزيدي يوم الجمعة بتصريحات أكد فيها مضي حكومته في إنهاء ملف السلاح خارج إطار الدولة. ركزت وسائل إعلام سعودية وقطرية على كشفه أن هناك من يفكر في اغتياله، بينما ركزت وسائل إعلام إماراتية وأمريكية على قوله إن الحكومة وقعت شهادة وفاة السلاح خارج الدولة.",
- "summary_en": "Iraqi PM Ali al-Zaidi said on Friday that his government will press on with ending weapons outside state control. Saudi and Qatari outlets highlighted his remark that some are contemplating his assassination, while Emirati and US outlets focused on his line that the government had signed the death certificate of weapons outside the state.",
+ "headline_ar": "رئيس الوزراء العراقي علي الزيدي يكشف عن تهديدات باغتياله ويؤكد المضي في برنامجه",
+ "headline_en": "Iraqi PM Ali al-Zaidi reveals assassination threats, vows to press on with his programme",
+ "summary_ar": "قال رئيس الوزراء العراقي علي الزيدي إن هناك من يفكر في اغتياله، مؤكداً أن ذلك لن يثنيه عن تنفيذ برنامجه الحكومي. ونقلت الشرق الأوسط أنه لم يسمِّ الجهات المعنية، وجدد تعهده بإنهاء ملف السلاح خارج الدولة، فيما هددت كتائب حزب الله بعواقب بعد اعتقال عناصر منها.",
+ "summary_en": "Iraqi PM Ali al-Zaidi said some are considering assassinating him, stressing this will not stop his government programme. Asharq Al-Awsat reported he did not name those behind it and renewed his pledge to end uncontrolled weapons, while Kataib Hezbollah threatened consequences over the arrest of its members.",
  "first_seen": "2026-12-25T14:40:00Z",
  "last_updated": "2026-12-26T01:54:26Z",
- "article_count": 6,
- "outlet_count": 6,
+ "article_count": 3,
+ "outlet_count": 3,
  "coverage": {
   "saudi-arabia": 2,
-  "uae": 2,
-  "qatar": 1,
-  "united-states": 1
+  "qatar": 1
  },
  "missing_camps": [
+  "uae",
   "iran-allies",
   "israel",
   "european",
+  "united-states",
   "independent"
  ],
- "blindspot": null,
- "emotion_avg": 31,
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "saudi-arabia",
+   "qatar"
+  ],
+  "note_en": "Covered almost only by Saudi-backed outlets and Qatari-backed outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
+ },
+ "emotion_avg": 23,
  "emotion_by_camp": {
-  "saudi-arabia": 30,
-  "uae": 35,
-  "qatar": 25,
-  "united-states": 30
+  "saudi-arabia": 25,
+  "qatar": 20
  },
  "tags": [
   "Iraq",
-  "Armed factions",
-  "Popular Mobilization Forces",
-  "Security"
+  "Security",
+  "Armed Factions"
  ],
  "tags_ar": [
   "العراق",
-  "الفصائل المسلحة",
-  "الحشد الشعبي",
-  "الأمن"
+  "الأمن",
+  "الفصائل المسلحة"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2026/12/26/1913732/1200/630/1-1913732.jpg",
-  "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/middle-east/1913733-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%88%D9%82%D8%B9%D9%86%D8%A7-%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82"
+  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925359_0.jpeg.webp?VersionId=HEARk2ukiohNC0CSLrA_yitSRpGEW5eP",
+  "outlet_id": "asharq-al-awsat",
+  "article_url": "https://aawsat.com/node/5356981"
  },
  "articles": [
   {
    "outlet_id": "asharq-al-awsat",
    "url": "https://aawsat.com/node/5356981",
    "title": "الزيدي: فكرة اغتيالي لن تعطل عملي",
-   "title_en": "Al-Zaidi: The idea of assassinating me will not disrupt my work",
+   "title_en": "Zaidi: The idea of assassinating me will not disrupt my work",
    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925359_0.jpeg.webp?VersionId=HEARk2ukiohNC0CSLrA_yitSRpGEW5eP",
    "published_at": "2026-12-26T01:54:26Z",
    "via": "rss",
@@ -60,226 +64,124 @@
     {
      "text": "السلاح المنفلت",
      "text_en": "unruly weapons",
-     "why_ar": "وصف سلبي يصوّر السلاح كفوضى خارجة عن السيطرة",
-     "why_en": "Negative label casting the weapons as chaotic and out of control"
-    }
-   ],
-   "framing_ar": "يقدّم الزيدي قائداً صامداً أمام تهديدات اغتيال ويربط ذلك بتوترات الفصائل والاحتجاج أمام السفارة الإيرانية.",
-   "framing_en": "Presents al-Zaidi as a leader defying assassination threats, linked to faction tensions and a protest at the Iranian embassy."
-  },
-  {
-   "outlet_id": "al-ain-news",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sd0k2V2pCdm1QeTNDUmZlck5sMXRSQmM2cmtmZWZIZmxZQTU3X3p3Tk9JYy1TUHNNX2xwanlwTF9jR1dmclU4eE5ua2hjdnJ0dTdIeUtBM3FzTHpobTZqaktRYW42cDhnM1BV?oc=5",
-   "title": "«شهادة وفاة السلاح خارج الدولة».. العراق يحسم ملف الفصائل",
-   "title_en": "\"Death certificate for weapons outside the state\".. Iraq settles the factions file",
-   "image": "",
-   "publisher_url": "https://al-ain.com/article/iraq-al-zaidi-the-weapon-the-end",
-   "photo": "https://cdn.al-ain.com/images/2026/12/26/216-052016-iraq-al-zaidi-the-weapon-the-end_700x400.jpg",
-   "published_at": "2026-12-26T01:20:17Z",
-   "via": "google_news",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "العراق يحسم ملف الفصائل",
-     "text_en": "Iraq settles the factions file",
-     "why_ar": "يصوّر الملف محسوماً رغم أن المهلة ممتدة وفصائل ترفض",
-     "why_en": "Presents the issue as settled though the deadline runs on and some factions refuse"
+     "why_ar": "وصف سلبي لسلاح الفصائل",
+     "why_en": "Negative label for faction weapons"
     },
     {
-     "text": "شهادة وفاة السلاح خارج الدولة",
-     "text_en": "death certificate of weapons outside the state",
-     "why_ar": "استعارة حاسمة مقتبسة في العنوان",
-     "why_en": "Emphatic metaphor quoted in the headline"
+     "text": "خطوط الدم",
+     "text_en": "lines of blood",
+     "why_ar": "اقتباس تهديدي من الكتائب",
+     "why_en": "Threatening quote from Kataib Hezbollah"
     },
     {
-     "text": "بيئة طاردة للاستثمار",
-     "text_en": "an environment that repels investment",
-     "why_ar": "يربط الفصائل بالضرر الاقتصادي",
-     "why_en": "Ties the factions to economic harm"
+     "text": "وقد أُعذر من أنذر",
+     "text_en": "he who warns is excused",
+     "why_ar": "عبارة إنذار تهديدية مقتبسة",
+     "why_en": "Quoted ominous warning formula"
     }
    ],
-   "framing_ar": "يصوّر الحكومة حاسمة في إنهاء نفوذ الفصائل مع خلفية عن مهلة نزع السلاح.",
-   "framing_en": "Frames the government as decisively ending faction power, with background on the disarmament deadline."
+   "framing_ar": "يقدم الزيدي مصمماً على نزع سلاح الفصائل في مواجهة تهديدات كتائب حزب الله.",
+   "framing_en": "Frames Zaidi as determined to disarm factions in the face of Kataib Hezbollah threats."
   },
   {
    "outlet_id": "al-araby-tv-al-araby-al-jadeed",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHdvNUdJaDdpcGlJYVVjY3RpVUUtN3k4WFdMYmVhTXYyek5DUlhLWlhIUHFSNHpkVkplQ1U3dFNud1hwaHpoQUNqS3BKZi1ZYVd4NzV3cVJmbXlOUEdoYlEtQURUcTk4VHk5cEZmbWJJNGllZUpvNXBSNjktLWxfRUM0OFZ3MXBxeTR1V011MkRNbXM?oc=5",
    "title": "الزيدي: هناك من يفكر في اغتيالي",
-   "title_en": "Al-Zaidi: There are those thinking of assassinating me",
+   "title_en": "Zaidi: There are those thinking of assassinating me",
    "image": "",
    "publisher_url": "https://www.alaraby.co.uk/sites/default/files/pdf-imports/26-12-2026/global-Fullpaper.pdf",
    "published_at": "2026-12-26T01:00:09Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يركّز العنوان على تهديد الاغتيال بصيغة اقتباس مباشر.",
-   "framing_en": "Headline focuses on the assassination threat as a direct quote.",
+   "framing_ar": "ينقل تصريح الزيدي مباشرة دون سياق.",
+   "framing_en": "Relays Zaidi's statement directly without context.",
    "photo": "",
    "photo_tries": 1
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0d0czhVZi1VUW5INnJ3Q0hKWG1QV2ttdjF0N0FPc1dBc3ZoRHE4U3NQa0d1YVZmTUVxMkZ6cXMzSXhWQlViMUt0YlpweWpNX2Z6MVJYSUpjb094d2x1NFNnVjBfQ0pYVkpNMThmTHRmSmFveUhFNGVKOFEwZmlZaGlkQWlzcnJ2cmlZREdNZlFtemc?oc=5",
-   "title": "\"وقّعنا شهادة وفاة السلاح خارج الدولة\".. ماذا قال رئيس وزراء العراق عن الفصائل المسلحة؟",
-   "title_en": "\"We signed the death certificate of weapons outside the state\".. What did Iraq's PM say about armed factions?",
-   "image": "",
-   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/26/iraqi-prime-minister-armed-factions",
-   "published_at": "2026-12-26T00:39:54Z",
-   "via": "google_news",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "وقّعنا شهادة وفاة السلاح خارج الدولة",
-     "text_en": "we signed the death certificate of weapons outside the state",
-     "why_ar": "استعارة قوية مقتبسة تبرز الحسم",
-     "why_en": "Strong quoted metaphor highlighting decisiveness"
-    }
-   ],
-   "framing_ar": "يقدّم تصريحات الزيدي عن الفصائل بصيغة تفسيرية مع إبراز الاقتباس الحاسم.",
-   "framing_en": "Presents al-Zaidi's remarks on factions in explainer style, foregrounding the emphatic quote.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1913733-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%88%D9%82%D8%B9%D9%86%D8%A7-%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-   "title": "الزيدي: وقعنا شهادة وفاة السلاح خارج الدولة في العراق",
-   "title_en": "Al-Zaidi: We signed the death certificate of weapons outside the state in Iraq",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/26/1913732/1200/630/1-1913732.jpg",
-   "published_at": "2026-12-26T00:36:50Z",
-   "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "شهادة وفاة السلاح خارج الدولة",
-     "text_en": "death certificate of weapons outside the state",
-     "why_ar": "استعارة حاسمة يتبناها العنوان",
-     "why_en": "Emphatic metaphor adopted in the headline"
-    }
-   ],
-   "framing_ar": "ينقل تصريحات الزيدي عن السلاح والوحدة الوطنية وكردستان بوصفه رجل دولة يرسخ سلطة الحكومة.",
-   "framing_en": "Relays al-Zaidi's remarks on weapons, national unity and Kurdistan, casting him as a statesman consolidating state authority."
   },
   {
    "outlet_id": "al-arabiya",
    "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxQMXRqY0ZSWG9yaGhsMUlWRnBNWjFMelZqZnRDZzd4eGwxek5HWHhZbk1sWW0zZmg3aWR4a1lmSVI2WDYyc1hvR0JuX245aVNWOENVaDNZMmJ5RnBoOFhRZzNzbGlFbF95Tlpkb0Q4eTJIWWRvWl9OUF9XaGVJTk9Ga2g2UGJaQU9FZTZlVEZZQ0lHSDRwN3pfRV8xVFZwZ29KNEpmNVk2NXFwZEZFb0J0UjVOdVpYQzFIOTdEVXh6RkFzWGpURUNhTkhCS1hWR0tPOVpLS01BbzlCZGpDWWl1TUhDakFFLUE5enNxLVQ5VG1OQ0E3clJjTmxtNHRwWUxETHJsWmZBOWtrekxJUk5tc1dGUXBnOWdrQTR5UFpTcjVZSkdQclJiZWVra3dBaEU1cklyR2ZwS1FSRl8wX2I1cHpvTnNtYlh2MXVRTmpiYWc2aDRNMEl0NktCWVdydzg3RTQyd05lbEFiQ1lWTWY2V19XSDZ5c01ybl9mQ1RlSmpCODRXRUJLalFOeUItZnd0VzFrQTVGbjVQWm9ocTdENS1YZGs4aTYxaE02OUs2MndjSC1scXFRYlZ1a1VaNDhSSm1ZcTM4dDVOcHhhdmFmenJOX0J1UVkyb2REUnR2T3JoVEU1THRIOXFDSDhhNm9nVE9pVGRNSWQ1NDdKWHlwSVpkNXc4NlM2Z3NDUVZuWFh5bDB4RHA3ZUVvNWdEUdIBowRBVV95cUxPMUtqdWNlYUpSY2tKME9Qd3ZwZDhwd29RTjBLTkcxVVR2ZFVzeG1ONHZNUzNMVUh1d0Z5WV9xdVJsTS0ycXREQ1VfYXJ6RWhYWmlkbTZUdC01dzlhYzFjRldRVWlBTFlPX1NLNHk1ZW10M2lPeEYtRFA1SW54YmF5MTJTQTBnRmV1QkJNa0RaSnhfOW55d2pFY094ZW9pX3Z5ZTZ1R2RZbTlwTVRGaGFfMjVWQ2pYWnhzc1VpcU5MTmdPZXFuYWdPSWI0VFpiRHc4X3VKNEJ3NDJiTFBuZl9aSm5GWkVvcWROa2FJRWhFSzdNQkVJYVloV29oeEtTbk5ELXlPaC1hRjQ0WlRfZ05rTWl1czlpSk1DOVNDUE5ORHQ4Wkxtd1JmWTZRT2syNXIxUW9uNlFLMDkyNzlsZ1Zkd3cyQ1ZZVkFOcEN6NlRrQzc4NzJnb1ZrNFBhZE9VVDVzZ2l2N0RHLVA0S0hnV05xbEdYTVhreXFPb0NZSHRtdnJ1MGNPQlNFZlBZR0xZTGV4eVpUNXVGOVRzdTRlSk1WOVlVTW52RFR4Z0hWaS1jOWVoZlgwSzY0Yzk2Z0VGcXF2YXo2NDlvS21nby1fd1gyMmFDWXZBVzUwa0M1S2hGVzNOQ0lzSHZoUklQakNPeUQ4akplT1J5c1ozMzFJNVc0cGV6cGRqMmwwQkZHZ016ckdLZ3V0RFYzMXEzWFplQkZMd0dv?oc=5",
    "title": "الزيدي يلمح إلى مساع ٍ لاغتياله ويؤكد على عدم التراجع في إجراءاته",
-   "title_en": "Al-Zaidi hints at efforts to assassinate him and stresses no retreat from his measures",
+   "title_en": "Zaidi hints at efforts to assassinate him and stresses he will not retreat from his measures",
    "image": "",
    "publisher_url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/25/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D9%84%D9%85%D8%AD-%D8%A7%D9%84%D9%89-%D9%85%D8%B3%D8%A7%D8%B9-%D9%84%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D9%87-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D8%B9%D9%84%D9%89-%D8%B9%D8%AF%D9%85-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%81%D9%8A-%D8%A7%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%D9%87",
    "published_at": "2026-12-25T14:40:00Z",
    "via": "google_news",
-   "emotion": 30,
+   "emotion": 20,
    "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "مساعٍ لاغتياله",
-     "text_en": "efforts to assassinate him",
-     "why_ar": "يوحي بمحاولات فعلية أبعد من مجرد التفكير",
-     "why_en": "Suggests active attempts beyond mere contemplation"
-    }
-   ],
-   "framing_ar": "يربط العنوان تلميح الزيدي بمساعي اغتياله بإصراره على إجراءاته.",
-   "framing_en": "Headline links al-Zaidi's hint at assassination efforts to his resolve on his measures.",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على تمسك الزيدي بإجراءاته رغم مساعي اغتياله.",
+   "framing_en": "Focuses on Zaidi holding to his measures despite assassination efforts.",
    "photo": "",
    "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "أدلى رئيس الوزراء العراقي علي الزيدي بتصريحات يوم الجمعة.",
-   "text_en": "Iraqi Prime Minister Ali al-Zaidi made statements on Friday.",
+   "text_ar": "قال علي الزيدي إن هناك من يفكر في اغتياله",
+   "text_en": "Ali al-Zaidi said some people are considering assassinating him",
    "highlights_ar": [
-    "رئيس الوزراء العراقي علي الزيدي",
-    "الجمعة"
+    "علي الزيدي",
+    "يفكر في اغتياله"
    ],
    "highlights_en": [
-    "Iraqi Prime Minister Ali al-Zaidi",
-    "Friday"
+    "Ali al-Zaidi",
+    "considering assassinating him"
    ]
   },
   {
-   "text_ar": "أكد الزيدي عدم التراجع عن برنامج حكومته وإجراءاتها.",
-   "text_en": "Al-Zaidi stressed there would be no retreat from his government's programme and measures.",
+   "text_ar": "أكد الزيدي عدم التراجع عن برنامجه وإجراءاته",
+   "text_en": "Zaidi stressed he would not back down from his programme and measures",
    "highlights_ar": [
     "عدم التراجع"
    ],
    "highlights_en": [
-    "no retreat"
-   ]
-  },
-  {
-   "text_ar": "تسعى الحكومة إلى إنهاء السلاح خارج سيطرة الدولة وملف الفصائل المسلحة.",
-   "text_en": "The government seeks to end weapons outside state control and the armed factions file.",
-   "highlights_ar": [
-    "السلاح خارج سيطرة الدولة",
-    "الفصائل المسلحة"
-   ],
-   "highlights_en": [
-    "weapons outside state control",
-    "armed factions"
+    "not back down"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الزيدي كشف أن هناك من يفكر في اغتياله أو يسعى إليه",
-   "claim_en": "Al-Zaidi revealed that some are contemplating or seeking his assassination",
+   "claim_ar": "كتائب حزب الله هددت بعواقب على مصرف وشركات الزيدي وعلى محيط السفارة الأميركية بعد اعتقال عناصر منها",
+   "claim_en": "Kataib Hezbollah threatened consequences for Zaidi's bank and companies and the US embassy area after arrests of its members",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "الزيدي صرّح بالتهديدات صراحة لا تلميحاً",
+   "claim_en": "Zaidi stated the threats openly rather than merely hinting",
    "asserted_by": [
     "qatar",
     "saudi-arabia"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
    "asserted_by_outlets": [
-    "al-arabiya",
     "al-araby-tv-al-araby-al-jadeed",
     "asharq-al-awsat"
    ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "الهدف فك ارتباط الفصائل المسلحة عن هيئة الحشد الشعبي",
-   "claim_en": "The aim is to detach armed factions from the Popular Mobilization Forces",
-   "asserted_by": [
-    "saudi-arabia"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "asharq-al-awsat"
-   ],
    "disputed_by_outlets": [
-    "sky-news-arabia"
+    "al-arabiya"
    ]
-  },
-  {
-   "claim_ar": "المهلة لحصر السلاح تنتهي بحلول منتصف 2027 (ستة أشهر أو 30 يونيو 2027)",
-   "claim_en": "The deadline to end uncontrolled weapons runs to mid-2027 (six months, or 30 June 2027)",
-   "asserted_by": [
-    "saudi-arabia",
-    "uae"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-ain-news",
-    "asharq-al-awsat"
-   ],
-   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "الأسلحة غير الخاضعة للدولة",
-   "concept_en": "Weapons not under state control",
+   "concept_ar": "وصف تصريح الزيدي",
+   "concept_en": "Characterising Zaidi's statement",
    "terms": [
     {
-     "term": "السلاح المنفلت",
-     "term_en": "unruly/loose weapons",
+     "term": "كشف",
+     "term_en": "revealed",
      "camps": [
       "saudi-arabia"
      ],
@@ -288,42 +190,13 @@
      ]
     },
     {
-     "term": "السلاح خارج الدولة",
-     "term_en": "weapons outside the state",
-     "camps": [
-      "uae",
-      "united-states"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "cnn-arabic",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "حصر السلاح في يد الدولة",
-     "term_en": "confining weapons to the state's hands",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "التهديد بالاغتيال",
-   "concept_en": "The assassination threat",
-   "terms": [
-    {
-     "term": "فكرة اغتيالي",
-     "term_en": "the idea of assassinating me",
+     "term": "يلمح",
+     "term_en": "hints",
      "camps": [
       "saudi-arabia"
      ],
      "outlets": [
-      "asharq-al-awsat"
+      "al-arabiya"
      ]
     },
     {
@@ -335,16 +208,6 @@
      "outlets": [
       "al-araby-tv-al-araby-al-jadeed"
      ]
-    },
-    {
-     "term": "مساعٍ لاغتياله",
-     "term_en": "efforts to assassinate him",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "al-arabiya"
-     ]
     }
    ]
   }
@@ -352,95 +215,41 @@
  "blame_map": [
   {
    "camp": "saudi-arabia",
-   "villain_ar": "جهات غير مسماة تفكر في اغتياله والسلاح المنفلت",
-   "villain_en": "Unnamed parties contemplating his assassination; unruly weapons",
-   "victim_ar": "الزيدي",
-   "victim_en": "Al-Zaidi",
-   "hero_ar": "الزيدي المصر على برنامجه",
-   "hero_en": "Al-Zaidi, determined to press on"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "السلاح خارج الدولة والفصائل الرافضة لتسليمه",
-   "villain_en": "Weapons outside the state and factions refusing to disarm",
-   "victim_ar": "العراق ومناخ الاستثمار فيه",
-   "victim_en": "Iraq and its investment climate",
-   "hero_ar": "الحكومة العراقية والزيدي",
-   "hero_en": "The Iraqi government and al-Zaidi"
+   "villain_ar": "الفصائل المسلحة وكتائب حزب الله (ضمنياً)",
+   "villain_en": "Armed factions and Kataib Hezbollah (implied)",
+   "victim_ar": "الزيدي وموظفو شركاته ومودعو مصرفه",
+   "victim_en": "Zaidi, his companies' staff and his bank's depositors",
+   "hero_ar": "الزيدي",
+   "hero_en": "Zaidi"
   },
   {
    "camp": "qatar",
-   "villain_ar": "جهة غير مسماة تفكر في اغتياله",
-   "villain_en": "An unnamed party contemplating his assassination",
+   "villain_ar": "جهات مجهولة تفكر في اغتياله",
+   "villain_en": "Unnamed parties considering his assassination",
    "victim_ar": "الزيدي",
-   "victim_en": "Al-Zaidi",
+   "victim_en": "Zaidi",
    "hero_ar": "لا أحد",
    "hero_en": "none"
-  },
-  {
-   "camp": "united-states",
-   "villain_ar": "السلاح خارج الدولة",
-   "villain_en": "Weapons outside the state",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "الحكومة العراقية",
-   "hero_en": "The Iraqi government"
   }
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 1,
-  "outlet_id": "al-ain-news",
-  "camp": "uae",
-  "headline": "«شهادة وفاة السلاح خارج الدولة».. العراق يحسم ملف الفصائل",
-  "headline_en": "\"Death certificate for weapons outside the state\".. Iraq settles the factions file",
-  "why_en": "The headline presents the issue as settled, saying Iraq \"decides\" (يحسم) the factions file, and leads with the \"death certificate\" quote rather than the assassination remark.",
-  "why_ar": "يقدّم العنوان المسألة على أنها محسومة بقوله إن العراق «يحسم» ملف الفصائل، ويتصدّره اقتباس «شهادة الوفاة» بدلاً من تصريح الاغتيال."
- },
- "blindspot_check": {
-  "checked": true,
-  "found": [
-   {
-    "camp": "iran-allies",
-    "outlet_id": "al-mayadeen",
-    "title": "الزيدي: يفكرون باغتيالي.. ونستهدف إنهاء \"السلاح المنفلت\" خلال 6 أشهر",
-    "url": "https://staging-ar.almayadeen.net/news/politics/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D9%81%D9%83%D8%B1%D9%88%D9%86-%D8%A8%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D9%8A-%D9%88%D9%86%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%85%D9%86%D9%81%D9%84%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-6-%D8%A3"
-   },
-   {
-    "camp": "iran-allies",
-    "outlet_id": "al-mayadeen",
-    "title": "الزيدي: يفكرون باغتيالي.. ونستهدف إنهاء \"السلاح المنفلت\" خلال 6 أشهر",
-    "url": "https://www.almayadeen.net/news/politics/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D9%81%D9%83%D8%B1%D9%88%D9%86-%D8%A8%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D9%8A-%D9%88%D9%86%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%85%D9%86%D9%81%D9%84%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-6-%D8%A3"
-   }
-  ],
-  "blindspot": {
-   "kind": "ignored",
-   "camps": [
-    "israel",
-    "european"
-   ],
-   "note_en": "Widely covered, but our search of Israeli outlets and European public broadcasters we track found no report.",
-   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام الإسرائيلية وهيئات البث العامة الأوروبية التي نتابعها لم يعثر على أي تقرير عنها."
-  },
-  "missing_camps": [
-   "israel",
-   "european",
-   "independent"
-  ]
+  "article_index": 2,
+  "outlet_id": "al-arabiya",
+  "camp": "saudi-arabia",
+  "headline": "الزيدي يلمح إلى مساع ٍ لاغتياله ويؤكد على عدم التراجع في إجراءاته",
+  "headline_en": "Zaidi hints at efforts to assassinate him and stresses he will not retreat from his measures",
+  "why_en": "The headline pairs the assassination hint with a pledge of 'no retreat in his measures', foregrounding the PM's resolve on his security steps rather than only the threat itself.",
+  "why_ar": "يقرن العنوان التلميح إلى مساعي الاغتيال بالتأكيد على «عدم التراجع في إجراءاته»، فيبرز عزم رئيس الوزراء على المضي في خطواته بدلاً من الاكتفاء بذكر التهديد."
  },
  "visuals": {
-  "summary_en": "Asharq Al-Awsat (Saudi camp) chose a warm scene of al-Zaidi greeting Christian nuns and clergy, while the Emirati outlets showed him in formal official settings, seated at a desk or speaking at a podium with Iraqi flags and the state emblem.",
-  "summary_ar": "اختارت الشرق الأوسط (المعسكر السعودي) مشهداً ودياً للزيدي يحيّي راهبات ورجال دين مسيحيين، بينما أظهرته المنصات الإماراتية في أجواء رسمية، جالساً إلى مكتب أو متحدثاً من منصة أمام الأعلام العراقية وشعار الدولة.",
+  "summary_en": "The only photo, from Asharq Al-Awsat, shows the prime minister warmly greeting Christian nuns at what appears to be an official venue, presenting him as a conciliatory leader rather than showing the threats or armed groups in the story.",
+  "summary_ar": "الصورة الوحيدة، من الشرق الأوسط، تُظهر رئيس الوزراء يحيّي راهبات مسيحيات بودّ في مقر يبدو رسمياً، فتقدّمه قائداً تصالحياً بدلاً من إظهار التهديدات أو الفصائل المسلحة الواردة في الخبر.",
   "by_camp": [
    {
     "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed al-Zaidi in a warm, personal moment with Christian nuns, presenting him as approachable and inclusive.",
-    "line_ar": "أظهرت الشرق الأوسط الزيدي في لحظة ودية مع راهبات مسيحيات، مقدّمةً إياه قريباً من الناس ومنفتحاً على المكونات."
-   },
-   {
-    "camp": "uae",
-    "line_en": "Al-Ain News and Sky News Arabia showed al-Zaidi in formal state settings, emphasising official authority behind the pledge on weapons.",
-    "line_ar": "أظهرت العين الإخبارية وسكاي نيوز عربية الزيدي في أجواء رسمية للدولة، مبرزتين السلطة الرسمية خلف تعهده بشأن السلاح."
+    "line_en": "Asharq Al-Awsat showed the prime minister in a warm, official meeting with Christian nuns and a cleric.",
+    "line_ar": "عرضت الشرق الأوسط رئيس الوزراء في لقاء رسمي ودّي مع راهبات مسيحيات ورجل دين.ٍ"
    }
   ],
   "images": [
@@ -452,50 +261,12 @@
     "article_url": "https://aawsat.com/node/5356981",
     "depicts": [
      "officials",
-     "other"
+     "everyday_life"
     ],
-    "description_en": "Al-Zaidi kisses the head of a smiling nun while other nuns and a bishop stand nearby in a formal hall with the Iraqi emblem.",
-    "description_ar": "الزيدي يقبّل رأس راهبة مبتسمة بينما تقف راهبات أخريات وأسقف بالقرب منه في قاعة رسمية يعلوها الشعار العراقي.",
-    "emphasis_en": "Puts the prime minister's personal warmth and outreach to Christians in front of the reader, rather than security.",
-    "emphasis_ar": "يضع أمام القارئ دفء رئيس الوزراء الشخصي وتواصله مع المسيحيين بدلاً من الجانب الأمني.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 1,
-    "outlet_id": "al-ain-news",
-    "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/26/216-052016-iraq-al-zaidi-the-weapon-the-end_700x400.jpg",
-    "article_url": "https://al-ain.com/article/iraq-al-zaidi-the-weapon-the-end",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Al-Zaidi sits at a desk in a dark suit, looking serious, in an official hall.",
-    "description_ar": "الزيدي جالس إلى مكتب ببدلة داكنة بملامح جادة في قاعة رسمية.",
-    "emphasis_en": "Presents the prime minister as a composed figure of state authority.",
-    "emphasis_ar": "يقدّم رئيس الوزراء رمزاً هادئاً لسلطة الدولة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 4,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/26/1913732/1200/630/1-1913732.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913733-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%88%D9%82%D8%B9%D9%86%D8%A7-%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Al-Zaidi speaks at a podium bearing the Iraqi state emblem, with Iraqi flags behind him.",
-    "description_ar": "الزيدي يتحدث من منصة تحمل شعار الدولة العراقية وخلفه الأعلام العراقية.",
-    "emphasis_en": "Frames the statement as an official declaration backed by the symbols of the state.",
-    "emphasis_ar": "يؤطر التصريح إعلاناً رسمياً مدعوماً برموز الدولة.",
+    "description_en": "A man in a suit kisses the head of a smiling nun, with other nuns and a cleric standing nearby in front of the Iraqi state emblem.",
+    "description_ar": "رجل يرتدي بدلة يقبّل رأس راهبة مبتسمة، وإلى جانبه راهبات أخريات ورجل دين أمام شعار الدولة العراقية.",
+    "emphasis_en": "Puts the prime minister's warm, inclusive public image at the centre rather than the security threat.",
+    "emphasis_ar": "تضع الصورة الطابع الودّي والجامع لرئيس الوزراء في الواجهة بدلاً من التهديد الأمني.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

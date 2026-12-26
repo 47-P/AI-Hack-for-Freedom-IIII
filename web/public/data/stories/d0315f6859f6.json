@@ -1,16 +1,16 @@
 {
  "id": "d0315f6859f6",
- "headline_ar": "ليبرمان يطالب بتحقيق جنائي مع نتنياهو بشأن توجيه للاستعداد لضرب إيران",
- "headline_en": "Lieberman demands criminal probe of Netanyahu over directive to prepare an Iran strike",
- "summary_ar": "طالب وزير الدفاع الإسرائيلي أفيغدور ليبرمان المستشارة القانونية للحكومة بفحص توجيه أصدره رئيس الوزراء السابق نتنياهو للجيش بالاستعداد لعملية ضد إيران، تمهيدًا لفتح تحقيق جنائي. ووفق رسالة ليبرمان، صدر التوجيه في 9 ديسمبر، قبل يوم من أداء حكومة آيزنكوت اليمين، ودون قرار من الحكومة أو الكابينت.",
- "summary_en": "Israeli Defence Minister Avigdor Lieberman asked the attorney general to examine a directive by former PM Netanyahu ordering the army to prepare an operation against Iran, with a view to a criminal probe. According to Lieberman's letter, the order came on 9 December, a day before Eisenkot's government was sworn in, without a cabinet decision.",
+ "headline_ar": "ليبرمان يطالب بتحقيق جنائي مع نتنياهو بسبب توجيه للاستعداد لهجوم على إيران",
+ "headline_en": "Lieberman demands criminal probe into Netanyahu over directive to prepare an attack on Iran",
+ "summary_ar": "طالب وزير الدفاع الإسرائيلي أفيغدور ليبرمان بفتح تحقيق مع رئيس الوزراء السابق بنيامين نتنياهو بشأن عملية عسكرية مخططة ضد إيران. وتفيد التغطية الإماراتية بأن نتنياهو أمر الجيش بالاستعداد للهجوم عشية تسلّم حكومة جديدة السلطة، ومن دون موافقة الحكومة أو الكابينت.",
+ "summary_en": "Israeli Defence Minister Avigdor Lieberman demanded an investigation into former Prime Minister Benjamin Netanyahu over a planned military operation against Iran. Emirati coverage reports that Netanyahu ordered the army to prepare the attack on the eve of a new government taking power, without government or security cabinet approval.",
  "first_seen": "2026-12-25T15:29:12Z",
- "last_updated": "2026-12-25T19:59:11Z",
- "article_count": 3,
- "outlet_count": 3,
+ "last_updated": "2026-12-26T11:53:03Z",
+ "article_count": 4,
+ "outlet_count": 4,
  "coverage": {
-  "uae": 2,
-  "israel": 1
+  "israel": 2,
+  "uae": 2
  },
  "missing_camps": [
   "saudi-arabia",
@@ -31,8 +31,8 @@
  },
  "emotion_avg": 25,
  "emotion_by_camp": {
-  "uae": 32,
-  "israel": 10
+  "israel": 20,
+  "uae": 30
  },
  "tags": [
   "Israel",
@@ -51,39 +51,60 @@
  },
  "articles": [
   {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZbE5mem5uZkVzRG9nNzJnRWZ4LUlYZUF4V05VMlhNelI0aTZXTndranM2bmx4MVBQWDFUT2plZTdod1FFWXNmcDI1cmtGd0w4M3RVVVAxRmpGWE1QYWpHTmYxTVA2dFQwc1I3QWJ4Q0ZBbE0?oc=5",
+   "title": "ليبرمان يطالب بتحقيق: نتنياهو حاول جرّ إسرائيل لحرب مع إيران دون موافقة",
+   "title_en": "Lieberman demands probe: Netanyahu tried to drag Israel into war with Iran without approval",
+   "image": "",
+   "published_at": "2026-12-26T11:53:03Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "حاول جرّ إسرائيل لحرب",
+     "text_en": "tried to drag Israel into war",
+     "why_ar": "يتبنى صياغة الاتهام بفعل قسري في العنوان",
+     "why_en": "Adopts the accusation's coercive framing in the headline"
+    }
+   ],
+   "framing_ar": "يعرض القصة كاتهام لنتنياهو بمحاولة جرّ البلاد إلى حرب دون تفويض.",
+   "framing_en": "Frames the story as an accusation that Netanyahu tried to drag the country into war without authorisation."
+  },
+  {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVUVTWEV1a3BBN3gzUmJmRmg2TUFUYTFNYWctRkc1Rzl6Q3BTSUI0NmJNYXZJWGt4cTBwaHYtNHItWjBjSm9Vc1d3MmtsekVFbV90S1dJbFdZcjBObVI0LVBXUVpaWlQyaV9ZV1otMmtfZEcwREVXUU15aWFjN3hlRw?oc=5",
    "title": "ليبرمان يطالب بتحقيق جنائي مع نتنياهو.. حاول إشعال حرب لتعطيل التغيير",
-   "title_en": "Lieberman demands criminal probe of Netanyahu.. he tried to ignite a war to derail change",
+   "title_en": "Lieberman demands criminal probe into Netanyahu.. he tried to ignite a war to obstruct the change",
    "image": "",
    "publisher_url": "https://al-ain.com/article/lieberman-calls-criminal-investigation-netanyahu",
    "photo": "https://cdn.al-ain.com/images/2026/12/25/113-235910-lieberman-calls-criminal-investigation-netanyahu_700x400.jpg",
    "published_at": "2026-12-25T19:59:11Z",
    "via": "google_news",
-   "emotion": 45,
+   "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "حاول إشعال حرب لتعطيل التغيير",
-     "text_en": "tried to ignite a war to derail change",
-     "why_ar": "العنوان يتبنى اتهام ليبرمان كحقيقة دون نسبته",
-     "why_en": "The headline states Lieberman's accusation as fact without attribution"
+     "text_en": "tried to ignite a war to obstruct the change",
+     "why_ar": "ينسب دافعًا سياسيًا في العنوان دون إسناد",
+     "why_en": "Attributes a political motive in the headline without attribution"
     },
     {
-     "text": "جرّ البلاد إلى حرب عشية انتقال السلطة",
-     "text_en": "dragging the country into war on the eve of the transfer of power",
-     "why_ar": "اقتباس اتهامي بارز من رسالة ليبرمان",
-     "why_en": "Prominent accusatory quote from Lieberman's letter"
+     "text": "سلسلة من الأحداث بالغة الخطورة",
+     "text_en": "a series of extremely grave events",
+     "why_ar": "اقتباس يضخّم خطورة الأفعال",
+     "why_en": "Quoted language amplifying the gravity of the acts"
     }
    ],
-   "framing_ar": "يقدّم الحدث كمحاولة من نتنياهو لإشعال حرب لأغراض سياسية، معتمدًا أساسًا على رسالة ليبرمان.",
-   "framing_en": "Frames the event as Netanyahu trying to start a war for political ends, relying mainly on Lieberman's letter."
+   "framing_ar": "يقدّم رسالة ليبرمان بتفصيل ويؤطر تحرك نتنياهو كمحاولة لتعطيل انتقال السلطة.",
+   "framing_en": "Presents Lieberman's letter in detail and frames Netanyahu's move as an attempt to disrupt the transfer of power."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/world/1913708-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
    "title": "بسبب إيران.. ليبرمان يطالب بتحقيق جنائي مع نتنياهو",
-   "title_en": "Because of Iran.. Lieberman demands criminal probe of Netanyahu",
+   "title_en": "Over Iran.. Lieberman demands criminal probe into Netanyahu",
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/14/1911197/1200/630/1-1911197.JPG",
    "published_at": "2026-12-25T17:13:50Z",
    "via": "rss",
@@ -94,17 +115,17 @@
      "text": "مناورة سياسية",
      "text_en": "political manoeuvre",
      "why_ar": "وصف منسوب لمقربين من آيزنكوت يشكك في دوافع نتنياهو",
-     "why_en": "Attributed label from Eisenkot's associates questioning Netanyahu's motives"
+     "why_en": "Label attributed to Eisenkot's associates questioning Netanyahu's motives"
     }
    ],
-   "framing_ar": "يعرض الخلاف كسجال قانوني وسياسي متعدد الروايات، مع رد الجيش وموقف ترامب وواشنطن.",
-   "framing_en": "Presents a multi-sided legal and political dispute, including the army's response and Trump's view."
+   "framing_ar": "يعرض القصة كنزاع قانوني وسياسي مع روايات متعددة بما فيها موقف الجيش وواشنطن.",
+   "framing_en": "Presents the story as a legal-political dispute with multiple accounts, including the army's and Washington's positions."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlZ0WHc5VzlXaFJOMjFEZjZVOVdmYlhZbHdMTzI1U1l6WVA1YzlzNkhUbUFMU0lIRFp4eEhmc3RCYUFZVGVPcjVRS1BPVUZacjdHSFJ0UVR5RW1hOFQ5QWZKcnBtV1dHTmtncFJ1c2lCMXQyYllJM1VKc1pEeW1qbV9ZNTBqcHltV0E?oc=5",
    "title": "أفيغدور ليبرمان يطالب بفتح تحقيق جزائي ضد بنيامين نتنياهو حول موضوع العملية المتوخاة ضد إيران",
-   "title_en": "Avigdor Lieberman demands penal investigation of Benjamin Netanyahu over the envisaged operation against Iran",
+   "title_en": "Avigdor Lieberman demands opening a penal investigation against Benjamin Netanyahu over the envisaged operation against Iran",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-5be77424",
    "published_at": "2026-12-25T15:29:12Z",
@@ -112,42 +133,67 @@
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان إخباري محايد يذكر الطلب دون تفاصيل أو اتهامات.",
-   "framing_en": "A neutral news headline stating the request without details or accusations.",
-   "photo": "https://cdn.i24news.tv/uploads/d1/85/03/6c/d6/24/a9/c5/74/59/9b/60/a5/05/88/34/d185036cd624a9c574599b60a5058834.jpg",
+   "framing_ar": "يقدّم الخبر بلغة إجرائية محايدة ويصف الخطة بأنها عملية متوخاة لا حرب.",
+   "framing_en": "Reports in neutral procedural language, calling the plan an envisaged operation rather than a war.",
+   "photo": "",
    "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "طالب أفيغدور ليبرمان بفتح تحقيق جنائي مع بنيامين نتنياهو.",
-   "text_en": "Avigdor Lieberman demanded a criminal investigation of Benjamin Netanyahu.",
+   "text_ar": "طالب أفيغدور ليبرمان بفتح تحقيق مع بنيامين نتنياهو.",
+   "text_en": "Avigdor Lieberman demanded an investigation into Benjamin Netanyahu.",
    "highlights_ar": [
     "أفيغدور ليبرمان",
-    "تحقيق جنائي",
+    "تحقيق",
     "بنيامين نتنياهو"
    ],
    "highlights_en": [
     "Avigdor Lieberman",
-    "criminal investigation",
+    "investigation",
     "Benjamin Netanyahu"
    ]
   },
   {
-   "text_ar": "يتعلق الطلب بتوجيه أو عملية مزمعة ضد إيران.",
-   "text_en": "The request concerns a directive or planned operation against Iran.",
+   "text_ar": "يتعلق الطلب بـعملية عسكرية أو حرب مخططة ضد إيران.",
+   "text_en": "The demand concerns a planned military operation or war against Iran.",
    "highlights_ar": [
-    "ضد إيران"
+    "عملية عسكرية",
+    "إيران"
    ],
    "highlights_en": [
-    "against Iran"
+    "military operation",
+    "Iran"
+   ]
+  },
+  {
+   "text_ar": "يتهم ليبرمان نتنياهو بالتحرك دون موافقة الجهات المخولة.",
+   "text_en": "Lieberman accuses Netanyahu of acting without approval from the authorised bodies.",
+   "highlights_ar": [
+    "دون موافقة"
+   ],
+   "highlights_en": [
+    "without approval"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "نتنياهو حاول إشعال حرب لتعطيل تغيير الحكومة وفرض أمر واقع.",
-   "claim_en": "Netanyahu tried to ignite a war to derail the change of government and impose a fait accompli.",
+   "claim_ar": "هدف توجيه نتنياهو كان تعطيل تغيير الحكومة أو الضغط على الحكومة الجديدة (مناورة سياسية).",
+   "claim_en": "Netanyahu's directive aimed to obstruct the change of government or pressure the new government (a political manoeuvre).",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "يقول نتنياهو وكاتس إن الجيش تلقى تعليمات بالاستعداد وإن ليبرمان أحبط الخطة.",
+   "claim_en": "Netanyahu and Katz say the army was instructed to prepare and that Lieberman thwarted the plan.",
    "asserted_by": [
     "uae"
    ],
@@ -158,46 +204,26 @@
    "disputed_by_outlets": []
   },
   {
-   "claim_ar": "توقيت التوجيه كان مناورة سياسية لتحميل الحكومة الجديدة مسؤولية عدم الهجوم أو للضغط لإشراك الليكود.",
-   "claim_en": "The directive's timing was a political manoeuvre to blame the new government for not attacking or to press it to include Likud.",
+   "claim_ar": "نتنياهو كان مستعدًا للهجوم بمشاركة الولايات المتحدة أو من دونها، بينما قال ترامب إنه لا يعتقد أنه كان سيتحرك منفردًا.",
+   "claim_en": "Netanyahu was ready to attack with or without the US, while Trump said he did not believe Netanyahu would have acted alone.",
    "asserted_by": [
     "uae"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "uae"
+   ],
    "asserted_by_outlets": [
     "sky-news-arabia"
    ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "نتنياهو وكاتس يقولان إن ليبرمان أحبط خطة الهجوم وإن آيزنكوت منعها بإعلان حكومته.",
-   "claim_en": "Netanyahu and Katz say Lieberman thwarted the strike plan and Eisenkot blocked it by announcing his government.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-ain-news"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "ترامب لا يعتقد أن نتنياهو كان سيهاجم إيران دون مشاركة أمريكية.",
-   "claim_en": "Trump does not believe Netanyahu would have attacked Iran without US participation.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
+   "disputed_by_outlets": [
     "sky-news-arabia"
-   ],
-   "disputed_by_outlets": []
+   ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "التحقيق المطلوب",
-   "concept_en": "The requested investigation",
+   "concept_ar": "نوع التحقيق المطلوب",
+   "concept_en": "Type of investigation demanded",
    "terms": [
     {
      "term": "تحقيق جنائي",
@@ -219,13 +245,33 @@
      "outlets": [
       "i24news-arabic"
      ]
+    },
+    {
+     "term": "تحقيق",
+     "term_en": "investigation",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
     }
    ]
   },
   {
-   "concept_ar": "الخطة ضد إيران",
-   "concept_en": "The plan against Iran",
+   "concept_ar": "الخطوة العسكرية ضد إيران",
+   "concept_en": "The military move against Iran",
    "terms": [
+    {
+     "term": "جرّ إسرائيل لحرب",
+     "term_en": "dragging Israel into war",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
     {
      "term": "إشعال حرب",
      "term_en": "igniting a war",
@@ -237,8 +283,8 @@
      ]
     },
     {
-     "term": "عملية عسكرية ضد إيران",
-     "term_en": "military operation against Iran",
+     "term": "عملية عسكرية",
+     "term_en": "military operation",
      "camps": [
       "uae"
      ],
@@ -257,50 +303,24 @@
      ]
     }
    ]
-  },
-  {
-   "concept_ar": "منصب بهاراف-ميارا",
-   "concept_en": "Baharav-Miara's title",
-   "terms": [
-    {
-     "term": "النائبة العامة",
-     "term_en": "the public prosecutor",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
-     ]
-    },
-    {
-     "term": "المستشارة القانونية للحكومة",
-     "term_en": "the government's legal adviser",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    }
-   ]
   }
  ],
  "blame_map": [
+  {
+   "camp": "israel",
+   "villain_ar": "نتنياهو (وفق اتهام ليبرمان)",
+   "villain_en": "Netanyahu (as accused by Lieberman)",
+   "victim_ar": "إسرائيل التي قد تُجرّ إلى حرب",
+   "victim_en": "Israel, at risk of being dragged into war",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
   {
    "camp": "uae",
    "villain_ar": "نتنياهو",
    "villain_en": "Netanyahu",
    "victim_ar": "المواطنون والجنود الإسرائيليون والحكومة الجديدة",
-   "victim_en": "Israeli citizens, soldiers and the new government",
-   "hero_ar": "ليبرمان",
-   "hero_en": "Lieberman"
-  },
-  {
-   "camp": "israel",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
+   "victim_en": "Israeli citizens and soldiers, and the new government",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
@@ -308,37 +328,37 @@
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel's state and leaders are the parties to the dispute over an Iran strike).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الدولة الإسرائيلية وقادتها هم أطراف الخلاف حول الهجوم على إيران)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israeli officials are the parties to the dispute and the requested probe).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (المسؤولون الإسرائيليون هم أطراف الخلاف والتحقيق المطلوب)."
+  },
+  {
+   "outlet_id": "makan-33",
+   "reason_en": "Backed by the Israeli state, a party to this story (Israeli officials are the parties to the dispute and the requested probe).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (المسؤولون الإسرائيليون هم أطراف الخلاف والتحقيق المطلوب)."
   }
  ],
  "quiz": {
-  "article_index": 0,
+  "article_index": 1,
   "outlet_id": "al-ain-news",
   "camp": "uae",
   "headline": "ليبرمان يطالب بتحقيق جنائي مع نتنياهو.. حاول إشعال حرب لتعطيل التغيير",
-  "headline_en": "Lieberman demands criminal probe of Netanyahu.. he tried to ignite a war to derail change",
-  "why_en": "The headline adds the claim that Netanyahu \"tried to ignite a war to obstruct the change,\" attributing a political motive rather than only reporting Lieberman's request.",
-  "why_ar": "يضيف العنوان عبارة أن نتنياهو \"حاول إشعال حرب لتعطيل التغيير\"، فينسب إليه دافعاً سياسياً بدلاً من الاكتفاء بنقل طلب ليبرمان."
+  "headline_en": "Lieberman demands criminal probe into Netanyahu.. he tried to ignite a war to obstruct the change",
+  "why_en": "The headline attributes a motive, saying Netanyahu tried to ignite a war in order to block the change of government, rather than simply reporting the demand for an investigation.",
+  "why_ar": "ينسب العنوان دافعاً لنتنياهو، إذ يقول إنه حاول إشعال حرب لتعطيل تغيير الحكومة، بدلاً من الاكتفاء بنقل المطالبة بالتحقيق."
  },
  "visuals": {
-  "summary_en": "Both UAE-camp outlets illustrated the story with Netanyahu, the subject of the requested probe, while the Israeli outlet i24NEWS showed Lieberman, the minister making the demand; none of the photos show Iran or military action.",
-  "summary_ar": "اختارت وسيلتا المعسكر الإماراتي صورة نتنياهو، الشخص المطلوب التحقيق معه، بينما عرضت قناة i24NEWS الإسرائيلية صورة ليبرمان صاحب الطلب، ولا تُظهر أي صورة إيران أو عملاً عسكرياً.",
+  "summary_en": "Both photos come from Emirati outlets and both show Netanyahu alone. Al-Ain shows him speaking at a Knesset podium with Israeli flags, and Sky News Arabia shows him seated in a committee room. Neither shows Lieberman, Iran or any military scene.",
+  "summary_ar": "الصورتان من منفذين إماراتيين وكلتاهما تُظهر نتنياهو وحده. تعرضه «العين» متحدثاً على منصة الكنيست أمام الأعلام الإسرائيلية، وتعرضه «سكاي نيوز عربية» جالساً في قاعة لجنة. ولا تُظهر أيٌّ منهما ليبرمان أو إيران أو أي مشهد عسكري.",
   "by_camp": [
    {
     "camp": "uae",
-    "line_en": "Al-Ain and Sky News Arabia both put Netanyahu at the centre, one speaking animatedly at a podium and one seated in a meeting.",
-    "line_ar": "وضعت العين الإخبارية وسكاي نيوز عربية نتنياهو في الواجهة، الأولى وهو يخطب بانفعال على منصة والثانية وهو جالس في اجتماع."
-   },
-   {
-    "camp": "israel",
-    "line_en": "i24NEWS showed Lieberman gesturing in front of Israeli flags, centring the accuser rather than the accused.",
-    "line_ar": "عرضت i24NEWS ليبرمان يشير بيده أمام الأعلام الإسرائيلية، فركزت على صاحب الاتهام لا على المتهم."
+    "line_en": "Al-Ain News and Sky News Arabia both put Netanyahu, the subject of the probe demand, at the centre, in official parliamentary settings.",
+    "line_ar": "وضعت «العين الإخبارية» و«سكاي نيوز عربية» نتنياهو، المطلوب التحقيق معه، في صدارة الصورة ضمن أجواء برلمانية رسمية."
    }
   ],
   "images": [
    {
-    "article_index": 0,
+    "article_index": 1,
     "outlet_id": "al-ain-news",
     "camp": "uae",
     "url": "https://cdn.al-ain.com/images/2026/12/25/113-235910-lieberman-calls-criminal-investigation-netanyahu_700x400.jpg",
@@ -346,29 +366,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Netanyahu speaks with arms spread at a Knesset podium flanked by Israeli and Knesset flags.",
-    "description_ar": "نتنياهو يتحدث فاتحاً ذراعيه على منصة الكنيست بين أعلام إسرائيل والكنيست.",
-    "emphasis_en": "Puts the accused former prime minister forward in an animated, assertive pose.",
-    "emphasis_ar": "يبرز رئيس الوزراء السابق المتهم في وضعية خطابية حازمة ومنفعلة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 1,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/14/1911197/1200/630/1-1911197.JPG",
-    "article_url": "https://www.skynewsarabia.com/world/1913708-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Netanyahu sits at a table with a microphone in a Knesset meeting room (Reuters photo).",
-    "description_ar": "نتنياهو جالس إلى طاولة أمام ميكروفون في قاعة اجتماعات بالكنيست (صورة رويترز).",
-    "emphasis_en": "Shows the subject of the probe in a calm, close-up portrait.",
-    "emphasis_ar": "يقدّم الشخص المطلوب التحقيق معه في لقطة قريبة هادئة.",
+    "description_en": "Netanyahu speaks with outstretched arms at a Knesset podium, flanked by Israeli and Knesset flags.",
+    "description_ar": "نتنياهو يتحدث باسطاً ذراعيه على منصة الكنيست بين أعلام إسرائيل والكنيست.",
+    "emphasis_en": "Puts Netanyahu forward as an animated, assertive leader in a formal state setting.",
+    "emphasis_ar": "تُبرز نتنياهو قائداً منفعلاً وحازماً في إطار رسمي للدولة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -377,17 +378,17 @@
    },
    {
     "article_index": 2,
-    "outlet_id": "i24news-arabic",
-    "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/d1/85/03/6c/d6/24/a9/c5/74/59/9b/60/a5/05/88/34/d185036cd624a9c574599b60a5058834.jpg",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-5be77424",
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/14/1911197/1200/630/1-1911197.JPG",
+    "article_url": "https://www.skynewsarabia.com/world/1913708-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
     "depicts": [
      "officials"
     ],
-    "description_en": "Avigdor Lieberman speaks and raises his hand before Israeli flags at a press conference.",
-    "description_ar": "أفيغدور ليبرمان يتحدث رافعاً يده أمام الأعلام الإسرائيلية في مؤتمر صحفي.",
-    "emphasis_en": "Centres the minister demanding the probe as the story's main actor.",
-    "emphasis_ar": "يجعل الوزير المطالب بالتحقيق الفاعلَ الرئيسي في الخبر.",
+    "description_en": "Netanyahu sits at a microphone in a committee room, with a slight smile.",
+    "description_ar": "نتنياهو جالس أمام ميكروفون في قاعة لجنة وعلى وجهه ابتسامة خفيفة.",
+    "emphasis_en": "Shows Netanyahu as a composed politician in a parliamentary forum.",
+    "emphasis_ar": "تُظهر نتنياهو سياسياً هادئاً في محفل برلماني.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,

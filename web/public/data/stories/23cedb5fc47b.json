@@ -1,60 +1,227 @@
 {
  "id": "23cedb5fc47b",
- "headline_ar": "ضربات روسية على كييف بعد انتهاء هدنة عيد الميلاد بوساطة أمريكية",
- "headline_en": "Russian strikes hit Kyiv after US-brokered Christmas truce ends",
- "summary_ar": "بعد انتهاء هدنة عيد الميلاد التي استمرت 48 ساعة بين روسيا وأوكرانيا، دوت انفجارات في كييف إثر هجوم صاروخي روسي استهدف بنية تحتية. وتبادل الطرفان الاتهامات بانتهاك الهدنة، وهي الأولى من ثلاث هدن بوساطة أمريكية، فيما طالبت كييف وحلفاؤها الأوروبيون بتمديدها.",
- "summary_en": "After a 48-hour Christmas truce between Russia and Ukraine ended, explosions were heard in Kyiv following a Russian missile attack that hit infrastructure. Both sides accused each other of violating the truce, the first of three US-brokered pauses, while Kyiv and its European allies had called for an extension.",
+ "headline_ar": "روسيا تقصف كييف بعد ساعة من انتهاء هدنة عيد الميلاد بوساطة أميركية",
+ "headline_en": "Russia strikes Kyiv about an hour after the US-brokered Christmas truce ends",
+ "summary_ar": "دوّت انفجارات في كييف بعد نحو ساعة من انتهاء هدنة عيد الميلاد التي استمرت 48 ساعة بوساطة أميركية، وأفادت السلطات بإصابة منشأة للبنية التحتية. وتبادلت موسكو وكييف الاتهامات بخرق الهدنة، فيما لم تستجب روسيا لدعوات كييف والأوروبيين إلى تمديدها، مع بقاء هدنتين مقررتين لرأس السنة وعيد الميلاد الأرثوذكسي.",
+ "summary_en": "Explosions hit Kyiv about an hour after a 48-hour US-brokered Christmas truce ended, and officials said an infrastructure facility was struck. Moscow and Kyiv traded accusations of violations, and Russia did not take up calls from Kyiv and European leaders to extend the truce. Two more short truces are scheduled for New Year and Orthodox Christmas.",
  "first_seen": "2026-12-25T22:32:12Z",
- "last_updated": "2026-12-26T04:39:45Z",
- "article_count": 5,
- "outlet_count": 5,
+ "last_updated": "2026-12-26T12:46:30Z",
+ "article_count": 11,
+ "outlet_count": 8,
  "coverage": {
-  "european": 1,
-  "united-states": 1,
-  "qatar": 1,
-  "saudi-arabia": 1,
-  "uae": 1
+  "saudi-arabia": 2,
+  "european": 4,
+  "united-states": 2,
+  "iran-allies": 1,
+  "uae": 2
  },
  "missing_camps": [
-  "iran-allies",
+  "qatar",
   "israel",
   "independent"
  ],
  "blindspot": {
   "kind": "ignored",
   "camps": [
-   "iran-allies",
+   "qatar",
    "israel"
   ],
-  "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+  "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
  },
- "emotion_avg": 18,
+ "emotion_avg": 26,
  "emotion_by_camp": {
+  "saudi-arabia": 25,
   "european": 25,
-  "united-states": 15,
-  "qatar": 20,
-  "saudi-arabia": 15,
-  "uae": 15
+  "united-states": 35,
+  "iran-allies": 20,
+  "uae": 22
  },
  "tags": [
-  "Russia",
   "Ukraine",
+  "Russia",
   "Ceasefire",
-  "Kyiv"
+  "United States"
  ],
  "tags_ar": [
-  "روسيا",
   "أوكرانيا",
+  "روسيا",
   "وقف إطلاق النار",
-  "كييف"
+  "الولايات المتحدة"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2026/12/26/1913728/1200/630/1-1913728.jpg",
-  "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/world/1913729-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%83%D9%8A%D9%8A%D9%81-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF"
+  "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/d146/live/256cbe50-00de-11f2-9c71-3b06e19ceb88.jpg",
+  "outlet_id": "bbc-news-arabic",
+  "article_url": "https://www.bbc.com/arabic/articles/cq3990rljxr2o?at_medium=RSS&at_campaign=rss"
  },
  "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5357087",
+   "title": "روسيا تستأنف قصف كييف مع انتهاء هدنة عيد الميلاد",
+   "title_en": "Russia resumes bombing Kyiv as Christmas truce ends",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925582.jpeg.webp?VersionId=LTs96dXCJifW1TQEZ5Go4Ybcq5eWUM16",
+   "published_at": "2026-12-26T12:46:30Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "متجاهلةً الدعوات إلى تمديد وقف إطلاق النار",
+     "text_en": "ignoring calls to extend the ceasefire",
+     "why_ar": "تنسب إلى روسيا تعمّد الإعراض",
+     "why_en": "Attributes deliberate disregard to Russia"
+    }
+   ],
+   "framing_ar": "تقرير مفصّل يركز على الضحايا المدنيين ورفض روسيا التمديد والوساطة الأميركية.",
+   "framing_en": "Detailed report focusing on civilian casualties, Russia's refusal to extend and US mediation."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5356968",
+   "title": "صواريخ روسية تستهدف كييف بعد انتهاء هدنة عيد الميلاد",
+   "title_en": "Russian missiles target Kyiv after Christmas truce ends",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925349.jpeg.webp?VersionId=KPusvWFY2ZAuJldb4f1DRdhUApQwCysP",
+   "published_at": "2026-12-25T23:22:25Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "متجاهلةً الدعوات إلى تمديد وقف إطلاق النار",
+     "text_en": "ignoring calls to extend the ceasefire",
+     "why_ar": "تصوّر روسيا متجاهلة لمساعي السلام",
+     "why_en": "Casts Russia as disregarding peace efforts"
+    }
+   ],
+   "framing_ar": "يضع الضربات في سياق صراع دولي متعدد المستويات بين أوروبا وموسكو وواشنطن.",
+   "framing_en": "Places the strikes within a wider multi-level contest between Europe, Moscow and Washington."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%AA%D9%85%D8%B3%D9%91%D9%83-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D8%A8%D9%87%D8%AF%D9%86-%D9%82%D8%B5%D9%8A%D8%B1%D8%A9-%D9%88%D9%85%D8%A7-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%88%D8%B6",
+   "title": "لماذا تتمسّك موسكو بهدن قصيرة وما فرص التفاوض؟",
+   "title_en": "Why does Moscow insist on short truces, and what are the chances for talks?",
+   "image": "https://s.france24.com/media/display/a39fdd6a-0111-11f2-af20-c96e65c7c051/w:1024/p:16x9/AR-20261226-080323-081011-CS.jpg",
+   "published_at": "2026-12-26T12:15:43Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تحليل لأسباب تمسك موسكو بهدن قصيرة وانعدام الثقة ومخاوف اتساع الحرب.",
+   "framing_en": "Analysis of Moscow's preference for short truces, mutual distrust and fears of escalation."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
+   "title": "أوكرانيا: تجدد القصف الروسي بعد انتهاء هدنة عيد الميلاد",
+   "title_en": "Ukraine: Russian bombing resumes after Christmas truce ends",
+   "image": "https://s.france24.com/media/display/77e765bc-0111-11f2-a1c3-dda51d11c6f2/w:1024/p:16x9/AR-20261226-080132-080321-CS.jpg",
+   "published_at": "2026-12-26T10:40:15Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر موجز عن تجدد القصف والاتهامات المتبادلة ورفض موسكو التمديد.",
+   "framing_en": "Brief report on renewed shelling, mutual accusations and Moscow's refusal to extend."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbXZFZ3M1ZzRBR3o5M2tFUzd5alVfR1JUS2s0V0NpQ3FLQmhxRUIyVlpkVHNNdWVaZlNmWjV2aEF6MC1TandlYXUyYmRIUk1vcHJjNjczQzlmd3FfMTc5Zk9aeDZkcURGamdVWlVfSDIzRjR2V3dNRFluTTduMUZEYUhkcHowcGkzek5UMTVLV1U0V0JTdjFOMGltcVpDRTlwODFGbk45RDZSY2ltaXEza3FUZDdzY19KbzRZ?oc=5",
+   "title": "روسيا تستأنف هجماتها على أوكرانيا بعد ساعات من انتهاء هدنة عيد الميلاد",
+   "title_en": "Russia resumes attacks on Ukraine hours after Christmas truce ends",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/26/russia-restarts-attacks-on-ukraine-hours-after-christmas-ceasefire-ends",
+   "published_at": "2026-12-26T12:05:27Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان إخباري مباشر يحمّل روسيا استئناف الهجمات.",
+   "framing_en": "Straight headline presenting Russia as resuming attacks.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVFtLVN6aV9FaHd3ZjNJc2dlOTRNTVBfdVdwclNxaThkeklSNXdvaDk0NjhVNF9VbXV3VFhobWRJZU1IV0lhazRLZ1BobldjcHAxaGdUSTdIckJNczlSaTFQamhYbFUzeFBENW5JWS1TYkxjTGNZWldRN1h0clJnRjBORmhDNHJic0F0b21xaVNPS0I3SGV0d0k2X2JIX25LNXh2dkhpenRHbFBwNjJUZlZFRQ?oc=5",
+   "title": "روسيا تمطر أوكرانيا بوابل من الضربات مع انتهاء هدنة عيد الميلاد",
+   "title_en": "Russia rains a barrage of strikes on Ukraine as Christmas truce ends",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/26/russian-missiles-drones-pummel-ukraine-christmas-truce-ends",
+   "published_at": "2026-12-26T08:51:44Z",
+   "via": "google_news",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تمطر أوكرانيا بوابل من الضربات",
+     "text_en": "rains a barrage of strikes on Ukraine",
+     "why_ar": "صورة مجازية تضخّم حجم الهجوم",
+     "why_en": "Vivid imagery amplifying the attack's scale"
+    }
+   ],
+   "framing_ar": "يصوّر الهجوم الروسي كسيل كثيف من الضربات.",
+   "framing_en": "Frames the Russian attack as an overwhelming barrage.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxOakhWRGFyWHRXTVRuUUl4MXd5dWJCTWtpU1J6SndUbG9UbEtRR0c1emExX3RERlBJMWxhZ2trWFAxdmVsaGRVbmZwLUlOaG4yOFVBN0JZaGJ0clNwOExmR2dVbFlDNmZHcU5FaV8za1FfZjRhZzFGSzkxRHU0VWtINWhScUtWQi1EaEhVQ0dpNkkwTW1ibnBhZjc0SVVXckxlNFFhRFFIVnpwdWhSTnJsVllNdkRpcTd5M0EzOHFFbTVkdklxb25zRGkxTUhHUEJqQTBnV09jMXFNRG8wc1BJRGVVcWFUbG9NNHpaM3hNY3F4b0gxbk04amE2Mm14aGg5VzdKWFA4SVlOaVZaZ1J6OElSMHFmWFdHbndHUWFxT2xWREJjeEJXdjVsbmt2Z0E2NUV0c0h0RDlJX0lOd3hFSDhSM3FvNGgwTFpWUmdIb0oxSWxVWmhXeHBwTG5NU21yNlFKcXJpQlRJcXJUYTFtVkRvWG0tSmN1R0FGblVOaG9jVWhMZU9jUmI0WlBkdXJWNTRBeEg2ZlBnSHowQUUyeGYycjJUcXllUERsY0xscklMb3ZKTXUxTG1OT0pRN0labFdic3EtMTBXRlZBWFR3QUhqNlU3Y0dLZmFkSTBCMUR0a2ZIWkFHYldyeEQ0cGpENmdieVBqSFNza2pmdmRsRVQtNmszeUNBUWFJbHA5eVI?oc=5",
+   "title": "تجدد المعارك الأوكرانية الروسية بعد انتهاء هدنة عيد الميلاد + فيديو",
+   "title_en": "Ukrainian-Russian fighting resumes after Christmas truce ends + video",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7727498/%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%83-%D8%A7%D9%84%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF--%D9%81%D9%8A%D8%AF%D9%8A",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/26/179827819028192300.jpg",
+   "published_at": "2026-12-26T09:54:07Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تجدد المعارك الأوكرانية الروسية",
+     "text_en": "Ukrainian-Russian battles resume",
+     "why_ar": "يصوّر الحدث قتالاً متبادلاً لا قصفاً روسياً",
+     "why_en": "Frames it as mutual fighting rather than a Russian strike"
+    },
+    {
+     "text": "السفن البحرية المستخدمة لصالح الجيش الأوكراني",
+     "text_en": "naval vessels used for the Ukrainian army",
+     "why_ar": "يتبنى وصف وزارة الدفاع الروسية للأهداف",
+     "why_en": "Adopts the Russian Defence Ministry's description of targets"
+    }
+   ],
+   "framing_ar": "يعرض الحدث كتجدد للمعارك ويبرز رواية موسكو عن أهداف عسكرية وطاقوية.",
+   "framing_en": "Presents events as renewed fighting and foregrounds Moscow's account of military and energy targets."
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/مباشرة-بعد-انتهاء-الهدنة-صواريخ-باليستية-روسية-تشعل-سماء-كييف/a-80297328?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "مباشرة بعد انتهاء الهدنة.. صواريخ باليستية روسية تشعل سماء كييف",
+   "title_en": "Right after the truce ends.. Russian ballistic missiles set Kyiv's sky ablaze",
+   "image": "https://static.dw.com/image/80290199_6.jpg",
+   "published_at": "2026-12-26T09:03:00Z",
+   "via": "rss",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "صواريخ باليستية روسية تشعل سماء كييف",
+     "text_en": "Russian ballistic missiles set Kyiv's sky ablaze",
+     "why_ar": "عنوان مثير بصورة درامية",
+     "why_en": "Dramatic, vivid headline imagery"
+    },
+    {
+     "text": "متجاهلة دعوات لتمديد هدنة عيد الميلاد",
+     "text_en": "ignoring calls to extend the Christmas truce",
+     "why_ar": "تنسب إلى روسيا الإعراض عن السلام",
+     "why_en": "Attributes disregard for peace to Russia"
+    }
+   ],
+   "framing_ar": "يبرز معاناة سكان كييف وفشل الجهود الأوروبية لتمديد الهدنة.",
+   "framing_en": "Highlights Kyiv residents' hardship and the failure of European efforts to extend the truce."
+  },
   {
    "outlet_id": "bbc-news-arabic",
    "url": "https://www.bbc.com/arabic/articles/cq3990rljxr2o?at_medium=RSS&at_campaign=rss",
@@ -69,70 +236,47 @@
     {
      "text": "غزوها الشامل لأوكرانيا",
      "text_en": "its full-scale invasion of Ukraine",
-     "why_ar": "يصف الحرب صراحة بأنها غزو",
-     "why_en": "Explicitly labels the war an invasion"
+     "why_ar": "توصيف يحمّل روسيا مسؤولية الحرب",
+     "why_en": "Label assigning responsibility for the war to Russia"
     },
     {
      "text": "أهوالاً جديدة",
      "text_en": "new horrors",
-     "why_ar": "لغة وجدانية عن توقعات السكان",
-     "why_en": "Emotive language about residents' fears"
+     "why_ar": "لغة عاطفية تصف توقعات السكان",
+     "why_en": "Emotive language for residents' expectations"
     }
    ],
-   "framing_ar": "يقدم الهجوم كاستئناف روسي سريع للقصف بعد رفض موسكو تمديد الهدنة، مع التركيز على الأضرار والمصابين.",
-   "framing_en": "Frames the attack as a swift Russian resumption of strikes after Moscow refused an extension, focusing on damage and injuries."
+   "framing_ar": "يربط الهجوم بانتهاكات روسية للمجال الجوي الفنلندي ويركز على تجربة السكان.",
+   "framing_en": "Links the attack to Russian violations of Finnish airspace and focuses on residents' experience."
   },
   {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbXZFZ3M1ZzRBR3o5M2tFUzd5alVfR1JUS2s0V0NpQ3FLQmhxRUIyVlpkVHNNdWVaZlNmWjV2aEF6MC1TandlYXUyYmRIUk1vcHJjNjczQzlmd3FfMTc5Zk9aeDZkcURGamdVWlVfSDIzRjR2V3dNRFluTTduMUZEYUhkcHowcGkzek5UMTVLV1U0V0JTdjFOMGltcVpDRTlwODFGbk45RDZSY2ltaXEza3FUZDdzY19KbzRZ?oc=5",
-   "title": "روسيا تستأنف هجماتها على أوكرانيا بعد ساعات من انتهاء هدنة عيد الميلاد",
-   "title_en": "Russia resumes its attacks on Ukraine hours after Christmas truce ends",
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fU2ozYVRWRnZMdkItQVhFcGRZa1RWbmFYalRjd0dUdHkxeFU4SnROZlcxYlA0T29lcm5jclNQY3MxQ3puWXFOLVcxak5rRTQ1MER2ZW1vUTItbkZMb2REZHpGd294Zw?oc=5",
+   "title": "انتهاء هدنة الميلاد.. صواريخ في سماء كييف وموسكو تتمسك بموقفها",
+   "title_en": "Christmas truce ends.. missiles in Kyiv's sky and Moscow sticks to its position",
    "image": "",
-   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/26/russia-restarts-attacks-on-ukraine-hours-after-christmas-ceasefire-ends",
-   "published_at": "2026-12-26T00:19:24Z",
+   "publisher_url": "https://al-ain.com/article/america-russia-ukraine-truce",
+   "photo": "https://cdn.al-ain.com/images/2026/12/26/216-042250-america-russia-ukraine-truce_700x400.jpg",
+   "published_at": "2026-12-26T00:22:51Z",
    "via": "google_news",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "عنوان يصف روسيا بأنها الطرف الذي استأنف الهجمات.",
-   "framing_en": "Headline casts Russia as the party resuming attacks.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "al-jazeera-arabic",
-   "url": "https://www.aljazeera.net/news/2026/12/26/%d9%87%d8%ac%d9%88%d9%85-%d8%b5%d8%a7%d8%b1%d9%88%d8%ae%d9%8a-%d8%b9%d9%84%d9%89-%d9%83%d9%8a%d9%8a%d9%81-%d8%b9%d9%82%d8%a8-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%d8%a1-%d9%87%d8%af%d9%86%d8%a9?traffic_source=rss",
-   "title": "هجوم صاروخي على كييف عقب انتهاء هدنة رفضت موسكو تمديدها",
-   "title_en": "Missile attack on Kyiv after the end of a truce Moscow refused to extend",
-   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2d00e26a42-1798111458.jpg?resize=1200%2C630",
-   "published_at": "2026-12-26T00:16:26Z",
-   "via": "rss",
-   "emotion": 20,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "هدنة رفضت موسكو تمديدها",
-     "text_en": "a truce Moscow refused to extend",
-     "why_ar": "يحمّل موسكو مسؤولية انتهاء الهدنة في العنوان",
-     "why_en": "Places responsibility for the truce's end on Moscow in the headline"
+     "text": "موسكو تتمسك بموقفها",
+     "text_en": "Moscow sticks to its position",
+     "why_ar": "يصوّر موسكو متصلبة",
+     "why_en": "Portrays Moscow as intransigent"
+    },
+    {
+     "text": "يميل نحو تأييد الرئيس الروسي",
+     "text_en": "leans toward backing the Russian president",
+     "why_ar": "يلمّح إلى انحياز أميركي لموسكو",
+     "why_en": "Suggests US bias toward Moscow"
     }
    ],
-   "framing_ar": "يربط الهجوم برفض موسكو التمديد مع إبراز الوساطة الأمريكية وعرض الرواية الروسية.",
-   "framing_en": "Links the attack to Moscow's refusal to extend, highlighting US mediation while including Russia's version."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5356968",
-   "title": "صواريخ روسية تستهدف كييف بعد انتهاء هدنة عيد الميلاد",
-   "title_en": "Russian missiles target Kyiv after Christmas truce ends",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925349.jpeg.webp?VersionId=KPusvWFY2ZAuJldb4f1DRdhUApQwCysP",
-   "published_at": "2026-12-25T23:22:25Z",
-   "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تقرير إخباري يعتمد على وكالات الأنباء ويبرز الهدوء النسبي خلال الهدنة رغم الانتهاكات.",
-   "framing_en": "Wire-based report stressing the relative calm during the truce despite violations."
+   "framing_ar": "يضع الضربات في سياق جمود المفاوضات وتصلب موسكو وميل ترامب نحو بوتين.",
+   "framing_en": "Places the strikes amid stalled talks, Moscow's intransigence and Trump's tilt toward Putin."
   },
   {
    "outlet_id": "sky-news-arabia",
@@ -145,136 +289,180 @@
    "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يركز على انتهاء الهدنة وآمال السلام المحدودة، ويعرض رواية الكرملين بعدم تلقي مقترحات تمديد.",
-   "framing_en": "Focuses on the truce ending and limited hopes for peace, citing the Kremlin's claim of no concrete extension proposals."
+   "framing_ar": "تقرير هادئ يعرض انتهاء الهدنة والاتهامات المتبادلة ويشير إلى آمال محدودة.",
+   "framing_en": "Calm report on the truce's end and mutual accusations, noting limited hopes."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "انتهت هدنة عيد الميلاد بين روسيا وأوكرانيا التي استمرت 48 ساعة (يومين).",
-   "text_en": "The Christmas truce between Russia and Ukraine, lasting 48 hours (two days), ended.",
+   "text_ar": "استهدفت روسيا العاصمة كييف بضربات فور انتهاء هدنة عيد الميلاد.",
+   "text_en": "Russia struck Kyiv right after the Christmas truce ended.",
    "highlights_ar": [
-    "هدنة عيد الميلاد",
-    "48 ساعة"
+    "روسيا",
+    "كييف",
+    "هدنة عيد الميلاد"
    ],
    "highlights_en": [
-    "Christmas truce",
-    "48 hours"
+    "Russia",
+    "Kyiv",
+    "Christmas truce"
    ]
   },
   {
-   "text_ar": "وقعت هجمات أو انفجارات في كييف بعد وقت قصير من انتهاء الهدنة.",
-   "text_en": "Attacks or explosions hit Kyiv shortly after the truce ended.",
+   "text_ar": "استمرت الهدنة 48 ساعة وكانت الأولى من ثلاث هدن قصيرة بوساطة أميركية.",
+   "text_en": "The truce lasted 48 hours and was the first of three short truces brokered by the United States.",
    "highlights_ar": [
-    "هجمات أو انفجارات",
-    "كييف"
+    "48 ساعة",
+    "ثلاث هدن",
+    "أميركية"
    ],
    "highlights_en": [
-    "Attacks or explosions",
-    "Kyiv"
+    "48 hours",
+    "three short truces",
+    "United States"
    ]
   },
   {
-   "text_ar": "توسطت الولايات المتحدة في اتفاق على ثلاث هدن قصيرة خلال الأعياد.",
-   "text_en": "The United States brokered agreement on three short truces over the holidays.",
-   "highlights_ar": [
-    "الولايات المتحدة",
-    "ثلاث هدن"
-   ],
-   "highlights_en": [
-    "The United States",
-    "three short truces"
-   ]
-  },
-  {
-   "text_ar": "تبادل الطرفان الاتهامات بانتهاك الهدنة.",
+   "text_ar": "تبادل الطرفان الاتهامات بارتكاب خروقات للهدنة.",
    "text_en": "Both sides accused each other of violating the truce.",
    "highlights_ar": [
     "الطرفان",
-    "بانتهاك الهدنة"
+    "خروقات"
    ],
    "highlights_en": [
     "Both sides",
-    "violating the truce"
+    "violating"
    ]
   },
   {
-   "text_ar": "دعا زيلينسكي وحلفاؤه الأوروبيون إلى تمديد وقف إطلاق النار.",
-   "text_en": "Zelensky and his European allies called for the ceasefire to be extended.",
+   "text_ar": "لم تستجب موسكو لدعوات تمديد الهدنة بين الفترات المتفق عليها.",
+   "text_en": "Moscow did not accept calls to extend the truce beyond the agreed periods.",
    "highlights_ar": [
-    "زيلينسكي وحلفاؤه الأوروبيون",
-    "تمديد"
+    "موسكو",
+    "تمديد الهدنة"
    ],
    "highlights_en": [
-    "Zelensky and his European allies",
-    "extended"
+    "Moscow",
+    "extend the truce"
+   ]
+  },
+  {
+   "text_ar": "أفاد رئيس بلدية كييف كليتشكو بأن القصف طال منشأة للبنية التحتية.",
+   "text_en": "Kyiv mayor Klitschko said the strike hit an infrastructure facility.",
+   "highlights_ar": [
+    "كليتشكو",
+    "منشأة للبنية التحتية"
+   ],
+   "highlights_en": [
+    "Klitschko",
+    "infrastructure facility"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "روسيا رفضت تمديد الهدنة",
-   "claim_en": "Russia refused to extend the truce",
+   "claim_ar": "قُتل شخص على الأقل وأصيب 14 في هجوم كييف.",
+   "claim_en": "At least one person was killed and 14 injured in the Kyiv attack.",
    "asserted_by": [
-    "european",
-    "qatar"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "al-jazeera-arabic",
-    "bbc-news-arabic"
-   ],
-   "disputed_by_outlets": [
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "أوكرانيا انتهكت الهدنة 3556 مرة وفق وزارة الدفاع الروسية",
-   "claim_en": "Ukraine violated the truce 3,556 times, per the Russian Defence Ministry",
-   "asserted_by": [
-    "qatar",
-    "uae"
+    "saudi-arabia"
    ],
    "disputed_by": [
     "european"
    ],
    "asserted_by_outlets": [
-    "al-jazeera-arabic",
-    "sky-news-arabia"
+    "asharq-al-awsat"
    ],
    "disputed_by_outlets": [
     "bbc-news-arabic"
    ]
   },
   {
-   "claim_ar": "الهجوم على كييف وقع بعد لحظات من انتهاء الهدنة",
-   "claim_en": "The Kyiv attack came moments after the truce ended",
+   "claim_ar": "استهدفت الضربات الروسية منشآت صناعية وطاقة ومحطة دارنيتسكايا وسفينة تنقل إمدادات عسكرية إلى أوديسا.",
+   "claim_en": "Russian strikes targeted industrial and energy sites, the Darnytsia power plant and a ship carrying military supplies to Odesa.",
    "asserted_by": [
-    "qatar"
+    "iran-allies"
    ],
    "disputed_by": [
     "european",
     "saudi-arabia"
    ],
    "asserted_by_outlets": [
-    "al-jazeera-arabic"
+    "al-alam"
    ],
    "disputed_by_outlets": [
     "asharq-al-awsat",
+    "bbc-news-arabic",
+    "dw-arabic"
+   ]
+  },
+  {
+   "claim_ar": "سجّلت أوكرانيا أكثر من 7380 خرقاً روسياً للهدنة.",
+   "claim_en": "Ukraine recorded more than 7,380 Russian truce violations.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
     "bbc-news-arabic"
    ]
+  },
+  {
+   "claim_ar": "سجّلت روسيا 3556 خرقاً أوكرانياً للهدنة.",
+   "claim_en": "Russia recorded 3,556 Ukrainian truce violations.",
+   "asserted_by": [
+    "european",
+    "iran-allies",
+    "uae"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "al-alam",
+    "dw-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "يميل ترامب إلى تأييد بوتين ويتهم زيلينسكي بإطالة أمد الحرب.",
+   "claim_en": "Trump leans toward Putin and accuses Zelensky of prolonging the war.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-ain-news"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "ما حدث في كييف",
-   "concept_en": "What happened in Kyiv",
+   "concept_ar": "تسمية الحرب",
+   "concept_en": "Naming the war",
    "terms": [
     {
-     "term": "هجوم صاروخي باليستي روسي",
-     "term_en": "Russian ballistic missile attack",
+     "term": "العملية العسكرية الخاصة",
+     "term_en": "special military operation (quoting Russia)",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "غزوها الشامل",
+     "term_en": "its full-scale invasion",
      "camps": [
       "european"
      ],
@@ -283,8 +471,34 @@
      ]
     },
     {
-     "term": "تستأنف هجماتها",
-     "term_en": "resumes its attacks",
+     "term": "حربه الواسعة النطاق",
+     "term_en": "its large-scale war",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "المعارك الأوكرانية الروسية",
+     "term_en": "Ukrainian-Russian battles",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الضربات الروسية",
+   "concept_en": "Describing the Russian strikes",
+   "terms": [
+    {
+     "term": "تمطر أوكرانيا بوابل من الضربات",
+     "term_en": "rains a barrage of strikes on Ukraine",
      "camps": [
       "united-states"
      ],
@@ -293,18 +507,18 @@
      ]
     },
     {
-     "term": "هجوم صاروخي",
-     "term_en": "missile attack",
+     "term": "تشعل سماء كييف",
+     "term_en": "set Kyiv's sky ablaze",
      "camps": [
-      "qatar"
+      "european"
      ],
      "outlets": [
-      "al-jazeera-arabic"
+      "dw-arabic"
      ]
     },
     {
-     "term": "صواريخ روسية تستهدف",
-     "term_en": "Russian missiles target",
+     "term": "تستأنف قصف",
+     "term_en": "resumes bombing",
      "camps": [
       "saudi-arabia"
      ],
@@ -313,49 +527,51 @@
      ]
     },
     {
-     "term": "انفجارات",
-     "term_en": "explosions",
+     "term": "تجدد المعارك",
+     "term_en": "renewed fighting",
      "camps": [
-      "uae"
+      "iran-allies"
      ],
      "outlets": [
-      "sky-news-arabia"
+      "al-alam"
      ]
     }
    ]
   },
   {
-   "concept_ar": "طبيعة النزاع",
-   "concept_en": "Nature of the conflict",
+   "concept_ar": "موقف موسكو من التمديد",
+   "concept_en": "Moscow's stance on extension",
    "terms": [
     {
-     "term": "غزوها الشامل لأوكرانيا",
-     "term_en": "its full-scale invasion of Ukraine",
+     "term": "متجاهلةً الدعوات",
+     "term_en": "ignoring the calls",
      "camps": [
-      "european"
-     ],
-     "outlets": [
-      "bbc-news-arabic"
-     ]
-    },
-    {
-     "term": "الطرفان المتحاربان",
-     "term_en": "the two warring parties",
-     "camps": [
+      "european",
       "saudi-arabia"
      ],
      "outlets": [
-      "asharq-al-awsat"
+      "asharq-al-awsat",
+      "dw-arabic"
      ]
     },
     {
-     "term": "الحرب المروعة",
-     "term_en": "the horrific war",
+     "term": "موسكو تتمسك بموقفها",
+     "term_en": "Moscow sticks to its position",
      "camps": [
-      "qatar"
+      "uae"
      ],
      "outlets": [
-      "al-jazeera-arabic"
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "لم تتلق أي مقترح",
+     "term_en": "received no proposal",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam"
      ]
     }
    ]
@@ -363,11 +579,20 @@
  ],
  "blame_map": [
   {
+   "camp": "saudi-arabia",
+   "villain_ar": "روسيا التي تجاهلت دعوات التمديد",
+   "villain_en": "Russia, for ignoring extension calls",
+   "victim_ar": "سكان كييف والمدنيون الأوكرانيون",
+   "victim_en": "Kyiv residents and Ukrainian civilians",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
    "camp": "european",
    "villain_ar": "روسيا",
    "villain_en": "Russia",
-   "victim_ar": "سكان كييف",
-   "victim_en": "Kyiv residents",
+   "victim_ar": "سكان كييف المحرومون من التدفئة والمياه",
+   "victim_en": "Kyiv residents left without heating and water",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -381,89 +606,157 @@
    "hero_en": "none"
   },
   {
-   "camp": "qatar",
-   "villain_ar": "موسكو لرفضها التمديد",
-   "villain_en": "Moscow, for refusing an extension",
-   "victim_ar": "سكان كييف ودونيتسك",
-   "victim_en": "Residents of Kyiv and Donetsk",
-   "hero_ar": "الوساطة الأمريكية",
-   "hero_en": "US mediation"
-  },
-  {
-   "camp": "saudi-arabia",
-   "villain_ar": "روسيا",
-   "villain_en": "Russia",
-   "victim_ar": "المدنيون في دونيتسك وكييف",
-   "victim_en": "Civilians in Donetsk and Kyiv",
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد (اتهامات متبادلة)",
+   "villain_en": "none (mutual accusations)",
+   "victim_ar": "الأسر في كييف التي تعاني انقطاع التدفئة",
+   "victim_en": "Kyiv families suffering heating cuts",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "uae",
-   "villain_ar": "روسيا",
-   "villain_en": "Russia",
-   "victim_ar": "سكان كييف المحرومون من التدفئة",
-   "victim_en": "Kyiv residents left without heating",
+   "villain_ar": "روسيا المتمسكة بموقفها",
+   "villain_en": "Russia, sticking to its position",
+   "victim_ar": "المدنيون الأوكرانيون",
+   "victim_en": "Ukrainian civilians",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 2,
-  "outlet_id": "al-jazeera-arabic",
-  "camp": "qatar",
-  "headline": "هجوم صاروخي على كييف عقب انتهاء هدنة رفضت موسكو تمديدها",
-  "headline_en": "Missile attack on Kyiv after the end of a truce Moscow refused to extend",
-  "why_en": "The headline adds that Moscow refused to extend the truce, placing responsibility on Russia rather than simply reporting the attack's timing.",
-  "why_ar": "يضيف العنوان أن موسكو رفضت تمديد الهدنة، فيحمّل روسيا المسؤولية بدلاً من الاكتفاء بذكر توقيت الهجوم."
- },
- "blindspot_check": {
-  "checked": true,
-  "found": [],
-  "blindspot": {
-   "kind": "ignored",
-   "camps": [
-    "iran-allies",
-    "israel"
-   ],
-   "note_en": "Widely covered, but our search of outlets aligned with Iran and its allies and Israeli outlets we track found no report.",
-   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية التي نتابعها لم يعثر على أي تقرير عنها."
-  },
-  "missing_camps": [
-   "iran-allies",
-   "israel",
-   "independent"
-  ]
+  "article_index": 6,
+  "outlet_id": "al-alam",
+  "camp": "iran-allies",
+  "headline": "تجدد المعارك الأوكرانية الروسية بعد انتهاء هدنة عيد الميلاد + فيديو",
+  "headline_en": "Ukrainian-Russian fighting resumes after Christmas truce ends + video",
+  "why_en": "The headline describes renewed \"Ukrainian-Russian battles\", framing the event as mutual fighting rather than a Russian strike on Kyiv, and so does not name an attacker.",
+  "why_ar": "يصف العنوان ما جرى بأنه \"تجدد المعارك الأوكرانية الروسية\"، فيقدّمه قتالاً متبادلاً بدل قصف روسي على كييف، ولا يحدد طرفاً مهاجماً."
  },
  "visuals": {
-  "summary_en": "BBC News Arabic showed a mother and child sheltering in what appears to be an underground space, putting the human experience of the attacks at the centre, while Al Jazeera, Asharq Al-Awsat and Sky News Arabia showed burning buildings and firefighters at night, putting physical damage and the strike itself in front of the reader.",
-  "summary_ar": "عرضت بي بي سي عربي أمًّا وطفلها يحتميان في مكان يبدو تحت الأرض، فوضعت التجربة الإنسانية للهجمات في الواجهة، بينما عرضت الجزيرة والشرق الأوسط وسكاي نيوز عربية مباني مشتعلة ورجال إطفاء ليلًا، فقدّمت الأضرار المادية والضربة نفسها للقارئ.",
+  "summary_en": "The Saudi and UAE outlets used photos of physical damage, either burning buildings at night or debris-strewn streets by day. The European outlets showed a wider range: a burning building (DW), a mother and child sheltering (BBC), a Christmas crowd in Kyiv and a studio analyst (France 24).",
+  "summary_ar": "استخدمت المنافذ السعودية والإماراتية صوراً للأضرار المادية، إما مبانيَ مشتعلة ليلاً أو شوارع مليئة بالحطام نهاراً. أما المنافذ الأوروبية فعرضت طيفاً أوسع: مبنى مشتعلاً (DW)، وأماً وطفلها في ملجأ (BBC)، وحشداً في عيد الميلاد بكييف ومحللاً في الاستوديو (فرانس 24).",
   "by_camp": [
    {
-    "camp": "european",
-    "line_en": "BBC News Arabic showed a mother and young child sheltering in a tent, focusing on civilians seeking safety.",
-    "line_ar": "عرضت بي بي سي عربي أمًّا وطفلًا صغيرًا يحتميان في خيمة، مع التركيز على مدنيين يبحثون عن الأمان."
-   },
-   {
-    "camp": "qatar",
-    "line_en": "Al Jazeera Arabic showed firefighters spraying a burning, damaged apartment block, in a photo bearing the emblem of Zaporizhzhia's emergency service.",
-    "line_ar": "عرضت الجزيرة رجال إطفاء يرشّون الماء على مبنى سكني متضرر ومشتعل، في صورة تحمل شعار خدمة الطوارئ في زابوريجيا."
-   },
-   {
     "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed a large fire, rubble and a wrecked car outside a building, highlighting the scale of the destruction.",
-    "line_ar": "عرضت الشرق الأوسط حريقًا كبيرًا وركامًا وسيارة محطمة أمام مبنى، مبرزةً حجم الدمار."
+    "line_en": "Asharq Al-Awsat showed a damaged apartment block with debris and a building on fire with firefighters at work.",
+    "line_ar": "عرضت الشرق الأوسط مبنى سكنياً متضرراً تحيط به الأنقاض، ومبنى مشتعلاً يعمل فيه رجال الإطفاء."
+   },
+   {
+    "camp": "european",
+    "line_en": "European outlets mixed a burning building (DW), a mother and child in a shelter (BBC), and a Christmas crowd plus a studio analyst (France 24).",
+    "line_ar": "مزجت المنافذ الأوروبية بين مبنى مشتعل (DW)، وأم وطفلها في ملجأ (BBC)، وحشد في عيد الميلاد ومحلل في الاستوديو (فرانس 24)."
    },
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed a building in flames at night with firefighters at its base, focusing on the immediate aftermath of the strike.",
-    "line_ar": "عرضت سكاي نيوز عربية مبنى مشتعلًا ليلًا ورجال إطفاء عند أسفله، مركّزةً على اللحظات التالية للضربة مباشرة."
+    "line_en": "Al-Ain showed a debris-filled street and Sky News Arabia a building in flames at night.",
+    "line_ar": "عرضت العين الإخبارية شارعاً مليئاً بالحطام، وعرضت سكاي نيوز عربية مبنى مشتعلاً ليلاً."
    }
   ],
   "images": [
    {
     "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925582.jpeg.webp?VersionId=LTs96dXCJifW1TQEZ5Go4Ybcq5eWUM16",
+    "article_url": "https://aawsat.com/node/5357087",
+    "depicts": [
+     "destruction",
+     "everyday_life"
+    ],
+    "description_en": "Three people walk past a damaged apartment block, with debris scattered on the ground.",
+    "description_ar": "ثلاثة أشخاص يمرون بجانب مبنى سكني متضرر والحطام متناثر على الأرض.",
+    "emphasis_en": "Puts damage to residential housing and daily life amid ruins in front of the reader.",
+    "emphasis_ar": "يضع أمام القارئ الضرر الذي لحق بالمساكن واستمرار الحياة اليومية وسط الدمار.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925349.jpeg.webp?VersionId=KPusvWFY2ZAuJldb4f1DRdhUApQwCysP",
+    "article_url": "https://aawsat.com/node/5356968",
+    "depicts": [
+     "destruction",
+     "security_forces"
+    ],
+    "description_en": "A building burns at night as firefighters spray water, with a rubble-covered car in the foreground.",
+    "description_ar": "مبنى يحترق ليلاً ورجال الإطفاء يرشون المياه، وفي المقدمة سيارة مغطاة بالركام.",
+    "emphasis_en": "Centres the immediate destruction caused by the strike and the emergency response.",
+    "emphasis_ar": "يركز على الدمار الفوري الناتج عن الضربة وعلى استجابة فرق الطوارئ.",
+    "intensity": 2,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/a39fdd6a-0111-11f2-af20-c96e65c7c051/w:1024/p:16x9/AR-20261226-080323-081011-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%AA%D9%85%D8%B3%D9%91%D9%83-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D8%A8%D9%87%D8%AF%D9%86-%D9%82%D8%B5%D9%8A%D8%B1%D8%A9-%D9%88%D9%85%D8%A7-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%88%D8%B6",
+    "depicts": [
+     "other",
+     "fighters_weapons"
+    ],
+    "description_en": "A TV split screen shows an analyst in Berlin beside footage of uniformed men eating by candlelight.",
+    "description_ar": "شاشة تلفزيونية مقسومة تُظهر محللاً في برلين بجانب لقطات لرجال بزي عسكري يتناولون الطعام على ضوء الشموع.",
+    "emphasis_en": "Frames the story as analysis of the truce and negotiations rather than of damage.",
+    "emphasis_ar": "يقدّم القصة بوصفها تحليلاً للهدنة والمفاوضات لا عرضاً للأضرار.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/77e765bc-0111-11f2-a1c3-dda51d11c6f2/w:1024/p:16x9/AR-20261226-080132-080321-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
+    "depicts": [
+     "crowds_protest",
+     "everyday_life"
+    ],
+    "description_en": "A large crowd gathers around a Christmas tree in a Kyiv square.",
+    "description_ar": "حشد كبير يتجمع حول شجرة عيد الميلاد في إحدى ساحات كييف.",
+    "emphasis_en": "Shows the holiday period of the truce and civilian life rather than the strikes.",
+    "emphasis_ar": "يُبرز أجواء العيد خلال الهدنة والحياة المدنية بدلاً من الضربات.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 7,
+    "outlet_id": "dw-arabic",
+    "camp": "european",
+    "url": "https://static.dw.com/image/80290199_6.jpg",
+    "article_url": "https://www.dw.com/ar/مباشرة-بعد-انتهاء-الهدنة-صواريخ-باليستية-روسية-تشعل-سماء-كييف/a-80297328?maca=ara-rss-ar-all-1125-xml-mrss",
+    "depicts": [
+     "destruction",
+     "security_forces"
+    ],
+    "description_en": "Two firefighters stand in front of a burning building at night.",
+    "description_ar": "رجلا إطفاء يقفان أمام مبنى يحترق ليلاً.",
+    "emphasis_en": "Centres the visible destruction from the strike after the truce ended.",
+    "emphasis_ar": "يضع في الواجهة الدمار الظاهر الناتج عن الضربة بعد انتهاء الهدنة.",
+    "intensity": 2,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 8,
     "outlet_id": "bbc-news-arabic",
     "camp": "european",
     "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/d146/live/256cbe50-00de-11f2-9c71-3b06e19ceb88.jpg",
@@ -472,10 +765,10 @@
      "children",
      "everyday_life"
     ],
-    "description_en": "A woman kisses a young child as they sit in a tent inside what looks like an underground shelter or station, with a stroller and suitcase beside them.",
-    "description_ar": "امرأة تقبّل طفلًا صغيرًا وهما جالسان داخل خيمة في ما يبدو ملجأً أو محطة تحت الأرض، وبجانبهما عربة أطفال وحقيبة سفر.",
-    "emphasis_en": "Puts the civilian experience of sheltering from the attacks at the centre.",
-    "emphasis_ar": "يضع تجربة المدنيين في الاحتماء من الهجمات في الواجهة.",
+    "description_en": "A mother hugs a young child inside a tent set up in what appears to be a shelter.",
+    "description_ar": "أم تحتضن طفلاً صغيراً داخل خيمة منصوبة في ما يبدو أنه ملجأ.",
+    "emphasis_en": "Puts the experience of civilians and families taking shelter at the centre.",
+    "emphasis_ar": "يضع تجربة المدنيين والعائلات الذين يحتمون في الملاجئ في المركز.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -483,18 +776,18 @@
     "matches_story": "unclear"
    },
    {
-    "article_index": 2,
-    "outlet_id": "al-jazeera-arabic",
-    "camp": "qatar",
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2d00e26a42-1798111458.jpg?resize=1200%2C630",
-    "article_url": "https://www.aljazeera.net/news/2026/12/26/%d9%87%d8%ac%d9%88%d9%85-%d8%b5%d8%a7%d8%b1%d9%88%d8%ae%d9%8a-%d8%b9%d9%84%d9%89-%d9%83%d9%8a%d9%8a%d9%81-%d8%b9%d9%82%d8%a8-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%d8%a1-%d9%87%d8%af%d9%86%d8%a9?traffic_source=rss",
+    "article_index": 9,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/26/216-042250-america-russia-ukraine-truce_700x400.jpg",
+    "article_url": "https://al-ain.com/article/america-russia-ukraine-truce",
     "depicts": [
      "destruction"
     ],
-    "description_en": "Firefighters on a ladder truck spray water at a burning, damaged apartment block at night; the photo carries the emblem of Zaporizhzhia's emergency service.",
-    "description_ar": "رجال إطفاء على سلّم شاحنة يرشّون الماء على مبنى سكني متضرر ومشتعل ليلًا، وتحمل الصورة شعار خدمة الطوارئ في زابوريجيا.",
-    "emphasis_en": "Shows damage to a residential building and the emergency response, though the emblem points to Zaporizhzhia rather than Kyiv.",
-    "emphasis_ar": "يُظهر أضرارًا في مبنى سكني وجهود الطوارئ، لكن الشعار يشير إلى زابوريجيا لا إلى كييف.",
+    "description_en": "A person stands in a street strewn with debris and damaged cars.",
+    "description_ar": "شخص يقف في شارع مليء بالحطام والسيارات المتضررة.",
+    "emphasis_en": "Emphasises physical destruction in a residential area.",
+    "emphasis_ar": "يُبرز الدمار المادي في منطقة سكنية.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -502,38 +795,20 @@
     "matches_story": "unclear"
    },
    {
-    "article_index": 3,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925349.jpeg.webp?VersionId=KPusvWFY2ZAuJldb4f1DRdhUApQwCysP",
-    "article_url": "https://aawsat.com/node/5356968",
-    "depicts": [
-     "destruction"
-    ],
-    "description_en": "A large fire engulfs a building at night as firefighters work amid rubble, with a wrecked car in the foreground.",
-    "description_ar": "حريق كبير يلتهم مبنى ليلًا بينما يعمل رجال الإطفاء وسط الركام، وفي المقدمة سيارة محطمة.",
-    "emphasis_en": "Puts the scale of physical destruction from the strike in front of the reader.",
-    "emphasis_ar": "يضع حجم الدمار المادي الناجم عن الضربة أمام القارئ.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 4,
+    "article_index": 10,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2026/12/26/1913728/1200/630/1-1913728.jpg",
     "article_url": "https://www.skynewsarabia.com/world/1913729-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%83%D9%8A%D9%8A%D9%81-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
     "depicts": [
-     "destruction"
+     "destruction",
+     "security_forces"
     ],
-    "description_en": "A building burns at night with firefighters standing near debris at its base.",
-    "description_ar": "مبنى يحترق ليلًا ورجال إطفاء يقفون قرب الركام عند أسفله.",
-    "emphasis_en": "Focuses on the fire and the immediate aftermath of the strike.",
-    "emphasis_ar": "يركّز على الحريق واللحظات التالية للضربة مباشرة.",
-    "intensity": 1,
+    "description_en": "Flames pour from a building at night as firefighters work below.",
+    "description_ar": "ألسنة اللهب تخرج من مبنى ليلاً بينما يعمل رجال الإطفاء في الأسفل.",
+    "emphasis_en": "Centres the fire and damage caused by the explosions.",
+    "emphasis_ar": "يركز على الحريق والأضرار الناجمة عن الانفجارات.",
+    "intensity": 2,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
