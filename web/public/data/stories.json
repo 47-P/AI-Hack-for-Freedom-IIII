@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:05:31Z",
+ "generated_at": "2026-12-26T06:07:12Z",
  "window_hours": 48,
  "stories": [
   {
@@ -52,54 +52,168 @@
    }
   },
   {
-   "id": "e5e21eb3fbb9",
-   "headline_ar": "كتائب حزب الله العراقية تتبنى هجوماً بمسيّرات على الكويت وسط إدانات خليجية",
-   "headline_en": "Kataib Hezbollah claims drone attack on Kuwait amid Gulf condemnation",
-   "summary_ar": "أعلنت الكويت أن جماعات مسلحة شنت هجمات بطائرات مسيّرة عليها مساء الخميس انطلاقاً من الأراضي العراقية، وحثت بغداد على منع تكرارها. وتبنت كتائب حزب الله العراقية الهجوم قائلة إنها استهدفت قاعدة أمريكية رداً على ضربة في جنوب العراق، فيما أدانت السعودية والإمارات الهجمات.",
-   "summary_en": "Kuwait said armed groups launched drone attacks on it Thursday evening from Iraqi territory and urged Baghdad to prevent a repeat. Kataib Hezbollah claimed the attack, saying it targeted a US base in retaliation for a strike in southern Iraq, while Saudi Arabia and the UAE condemned the attacks.",
-   "first_seen": "2026-12-24T17:52:04Z",
-   "last_updated": "2026-12-25T21:52:53Z",
-   "article_count": 14,
-   "outlet_count": 9,
+   "id": "526df8ff2d76",
+   "headline_ar": "ترامب يدرس خيارات عسكرية ضد كوبا ويحسم قراره خلال أسابيع",
+   "headline_en": "Trump weighs military options against Cuba, decision expected within weeks",
+   "summary_ar": "قال الرئيس الأميركي دونالد ترامب إنه سيحسم خلال الأسابيع المقبلة قراره بشأن عمل عسكري محتمل ضد كوبا، وسط تدريبات أميركية قرب غوانتانامو ورصد سفن حربية قرب السواحل الكوبية. وردّ الرئيس الكوبي دياز كانيل بإعلان جاهزية قتالية متقدمة، بينما طالبت الصين بوقف التهديدات وأعربت الأمم المتحدة عن قلقها.",
+   "summary_en": "US President Donald Trump said he would decide within weeks on possible military action against Cuba, amid US exercises near Guantanamo and warships spotted off the Cuban coast. Cuban President Díaz-Canel declared an advanced level of combat readiness, while China demanded an end to the threats and the UN voiced concern.",
+   "first_seen": "2026-12-25T02:39:16Z",
+   "last_updated": "2026-12-26T04:34:25Z",
+   "article_count": 11,
+   "outlet_count": 8,
    "coverage": {
+    "united-states": 2,
+    "saudi-arabia": 2,
+    "iran-allies": 2,
+    "qatar": 2,
     "european": 1,
     "israel": 1,
-    "uae": 4,
-    "saudi-arabia": 4,
-    "iran-allies": 1,
-    "united-states": 2,
-    "qatar": 1
+    "uae": 1
    },
    "missing_camps": [
     "independent"
    ],
    "blindspot": null,
+   "emotion_avg": 28,
+   "emotion_by_camp": {
+    "united-states": 22,
+    "saudi-arabia": 22,
+    "iran-allies": 40,
+    "qatar": 42,
+    "european": 15,
+    "israel": 10,
+    "uae": 25
+   },
+   "tags": [
+    "Cuba",
+    "United States",
+    "Military",
+    "Latin America"
+   ],
+   "tags_ar": [
+    "كوبا",
+    "الولايات المتحدة",
+    "عسكري",
+    "أمريكا اللاتينية"
+   ],
+   "image": {
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b2f0c2c117c2-1798245420.jpg?resize=1920%2C1440",
+    "outlet_id": "al-jazeera-arabic",
+    "article_url": "https://www.aljazeera.net/politics/2026/12/26/%d9%83%d9%88%d8%a8%d8%a7-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%aa%d8%b1%d9%85%d8%a8-%d9%85%d8%a7%d8%b0%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%ad%d8%b5%d8%a7%d8%b1?traffic_source=rss"
+   }
+  },
+  {
+   "id": "e5e21eb3fbb9",
+   "headline_ar": "هجوم بمسيّرات من العراق على الكويت يثير إدانات خليجية وكتائب حزب الله تتبناه",
+   "headline_en": "Drone attack from Iraq on Kuwait draws Gulf condemnation as Kataib Hezbollah claims it",
+   "summary_ar": "أعلنت الكويت أن فصائل وجماعات مسلحة شنت هجوماً بطائرات مسيّرة عليها مساء الخميس انطلاقاً من الأراضي العراقية، وحثت بغداد على منع تكراره. وأدانت السعودية والإمارات الهجوم، فيما أعلنت كتائب حزب الله العراقية أنها استهدفت قاعدة أمريكية في الكويت رداً على ضربة في العراق.",
+   "summary_en": "Kuwait said armed factions launched a drone attack on it from Iraqi territory on Thursday evening and urged Baghdad to prevent a repeat. Saudi Arabia and the UAE condemned the attack, while Iraq's Kataib Hezbollah said it had targeted a US base in Kuwait in response to a strike in Iraq.",
+   "first_seen": "2026-12-24T17:52:04Z",
+   "last_updated": "2026-12-26T01:59:41Z",
+   "article_count": 13,
+   "outlet_count": 8,
+   "coverage": {
+    "saudi-arabia": 4,
+    "european": 1,
+    "israel": 1,
+    "uae": 4,
+    "iran-allies": 1,
+    "united-states": 2
+   },
+   "missing_camps": [
+    "qatar",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+   },
    "emotion_avg": 34,
    "emotion_by_camp": {
+    "saudi-arabia": 41,
     "european": 20,
     "israel": 25,
-    "uae": 39,
-    "saudi-arabia": 39,
-    "iran-allies": 50,
-    "united-states": 20,
-    "qatar": 30
+    "uae": 35,
+    "iran-allies": 55,
+    "united-states": 20
    },
    "tags": [
     "Kuwait",
     "Iraq",
-    "Drones",
-    "Gulf"
+    "Kataib Hezbollah",
+    "Gulf Security"
    ],
    "tags_ar": [
     "الكويت",
     "العراق",
-    "الطائرات المسيّرة",
-    "الخليج"
+    "كتائب حزب الله",
+    "أمن الخليج"
    ],
    "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925156.jpeg.webp?VersionId=AFXFdLJuZ06ycb8FMkTTRyVhN1NXZVxp",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5356887"
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/17/1911930/1200/630/1-1911930.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1913713-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82"
+   }
+  },
+  {
+   "id": "f0b0ff462eb7",
+   "headline_ar": "معارك عند معبر القلابات بعد هجوم للدعم السريع من جهة إثيوبيا، ومصر تدين",
+   "headline_en": "Fighting at Gallabat crossing after RSF attack from Ethiopian side; Egypt condemns",
+   "summary_ar": "اندلعت الجمعة معارك بين الجيش السوداني وقوات الدعم السريع عند معبر القلابات في ولاية القضارف، بعد هجوم قال الجيش إنه انطلق من الأراضي الإثيوبية. أعلن الجيش صد الهجوم، فيما أعلن تحالف تأسيس بقيادة الدعم السريع السيطرة على القلابات ومناطق مجاورة. حمّلت الخارجية السودانية إثيوبيا المسؤولية، وأفادت بعض العناوين بإدانة مصرية.",
+   "summary_en": "On Friday the Sudanese army and the RSF fought at the Gallabat crossing in Gedaref state, after an attack the army says came from Ethiopian territory. The army says it repelled the attack, while the RSF-led Tasis alliance claims control of Gallabat and nearby areas. Sudan's foreign ministry blamed Ethiopia, and some headlines report an Egyptian condemnation.",
+   "first_seen": "2026-12-25T14:10:22Z",
+   "last_updated": "2026-12-25T21:48:00Z",
+   "article_count": 9,
+   "outlet_count": 8,
+   "coverage": {
+    "european": 3,
+    "uae": 2,
+    "united-states": 2,
+    "iran-allies": 1,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "israel",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar",
+     "israel"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 27,
+   "emotion_by_camp": {
+    "european": 23,
+    "uae": 28,
+    "united-states": 28,
+    "iran-allies": 20,
+    "saudi-arabia": 45
+   },
+   "tags": [
+    "Sudan",
+    "Ethiopia",
+    "RSF",
+    "Egypt"
+   ],
+   "tags_ar": [
+    "السودان",
+    "إثيوبيا",
+    "الدعم السريع",
+    "مصر"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/0c56f1ba-a68a-11f0-81c1-005056bf30b7/w:1024/p:16x9/c026875359548b5d7a35d96270f9031638e6c588.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261225-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%B5%D8%AF-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%84%D9%80-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82%D8%A7%D9%8B-%D9%85%D9%86-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D9%85%D9%82%D8%AA%D9%84-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA"
    }
   },
   {
@@ -150,173 +264,20 @@
    }
   },
   {
-   "id": "f0b0ff462eb7",
-   "headline_ar": "هجوم للدعم السريع على القلابات في القضارف انطلاقاً من الحدود الإثيوبية وروايات متضاربة حول نتيجته",
-   "headline_en": "RSF attack on Gallabat in Gedaref from the Ethiopian border, with conflicting accounts of the outcome",
-   "summary_ar": "اندلعت الجمعة معارك بين الجيش السوداني وقوات الدعم السريع عند معبر القلابات في ولاية القضارف قرب الحدود الإثيوبية. أعلن الجيش صد الهجوم وإجبار المهاجمين على التراجع إلى إثيوبيا، فيما أعلن تحالف \"تأسيس\" بقيادة الدعم السريع السيطرة على القلابات ومناطق أخرى. حمّلت الخارجية السودانية إثيوبيا المسؤولية، وأدانت مصر انتهاك حدود السودان.",
-   "summary_en": "On Friday, fighting broke out between the Sudanese army and the RSF at the Gallabat crossing in Gedaref state near the Ethiopian border. The army said it repelled the attack and forced the attackers back into Ethiopia, while the RSF-led Tasis alliance said it had taken Gallabat and other areas. Sudan's foreign ministry blamed Ethiopia, and Egypt condemned the violation of Sudan's borders.",
-   "first_seen": "2026-12-25T14:10:22Z",
-   "last_updated": "2026-12-25T21:48:00Z",
-   "article_count": 8,
-   "outlet_count": 7,
-   "coverage": {
-    "european": 3,
-    "uae": 2,
-    "united-states": 2,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 23,
-   "emotion_by_camp": {
-    "european": 18,
-    "uae": 22,
-    "united-states": 25,
-    "saudi-arabia": 35
-   },
-   "tags": [
-    "Sudan",
-    "Ethiopia",
-    "RSF",
-    "Egypt"
-   ],
-   "tags_ar": [
-    "السودان",
-    "إثيوبيا",
-    "الدعم السريع",
-    "مصر"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/0c56f1ba-a68a-11f0-81c1-005056bf30b7/w:1024/p:16x9/c026875359548b5d7a35d96270f9031638e6c588.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261225-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%B5%D8%AF-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%84%D9%80-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82%D8%A7%D9%8B-%D9%85%D9%86-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D9%85%D9%82%D8%AA%D9%84-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA"
-   }
-  },
-  {
-   "id": "526df8ff2d76",
-   "headline_ar": "ترامب يقول إنه سيقرر خلال أسابيع بشأن عمل عسكري ضد كوبا",
-   "headline_en": "Trump says he will decide on military action against Cuba within weeks",
-   "summary_ar": "قال الرئيس الأمريكي دونالد ترامب إنه سيقرر خلال الأسابيع المقبلة ما إذا كانت بلاده ستشن عملاً عسكرياً ضد كوبا، دون تحديد جدول زمني واضح. وتزامن ذلك مع تدريبات أمريكية قرب غوانتانامو وتعزيز هافانا استعداداتها الدفاعية، فيما دعت الصين واشنطن إلى الكف عن تهديداتها.",
-   "summary_en": "US President Donald Trump said he would decide in the coming weeks whether the US will take military action against Cuba, without giving a clear timeline. This came amid US drills near Guantanamo and Havana bolstering its defences, while China urged Washington to stop its threats.",
-   "first_seen": "2026-12-25T02:39:16Z",
-   "last_updated": "2026-12-25T22:11:52Z",
-   "article_count": 7,
+   "id": "a63af90733c9",
+   "headline_ar": "توقيف نائب وزير الدفاع السوري الأسبق طلال طلاس ونجله",
+   "headline_en": "Syria arrests former deputy defense minister Talal Tlass and his son",
+   "summary_ar": "أعلنت قوى الأمن الداخلي السورية، الجمعة، القبض على العماد السابق طلال طلاس، نائب وزير الدفاع في عهد بشار الأسد، ونجله الضابط السابق في الفرقة الرابعة. وأحيل الموقوفان إلى الجهات المختصة لاستكمال التحقيقات، ضمن حملة السلطات الجديدة لملاحقة مسؤولي النظام السابق. وتذكّر التغطية بعقوبات أوروبية فُرضت عليه عام 2011 بتهمة استخدام العنف ضد المتظاهرين.",
+   "summary_en": "Syria's Internal Security Forces announced on Friday the arrest of retired General Talal Tlass, deputy defense minister under Bashar al-Assad, and his son, a former Fourth Division officer. Both were referred to the competent authorities for further investigation, as part of the new authorities' pursuit of former regime officials. Coverage recalls 2011 EU sanctions on him over violence against protesters.",
+   "first_seen": "2026-12-25T15:37:00Z",
+   "last_updated": "2026-12-26T05:05:30Z",
+   "article_count": 6,
    "outlet_count": 6,
    "coverage": {
     "united-states": 1,
-    "iran-allies": 2,
-    "qatar": 1,
     "european": 1,
-    "israel": 1,
-    "uae": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "saudi-arabia"
-    ],
-    "note_en": "Widely covered, but not by Saudi-backed outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية."
-   },
-   "emotion_avg": 29,
-   "emotion_by_camp": {
-    "united-states": 15,
-    "iran-allies": 38,
-    "qatar": 55,
-    "european": 20,
-    "israel": 10,
-    "uae": 25
-   },
-   "tags": [
-    "Cuba",
-    "United States",
-    "Military threats",
-    "Sanctions"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "تهديدات عسكرية",
-    "عقوبات"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/6697b6b2-004a-11f2-8768-b345180e84f4/w:1024/p:16x9/AR-20261225-081511-081648-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D9%83%D9%88%D8%A8%D8%A7-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AA%D8%AF%D8%AE%D9%91%D9%84-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A"
-   }
-  },
-  {
-   "id": "95069430826c",
-   "headline_ar": "الحوثيون يتقدمون في تعز ويعلنون السيطرة على قمة جبل العروس",
-   "headline_en": "Houthis advance in Taiz and claim control of Jabal al-Arous summit",
-   "summary_ar": "تشتد المعارك حول مدينة تعز، حيث أعلن الحوثيون السيطرة على قمة جبل العروس، أعلى قمة في جبل صبر المطلة على المدينة، وسط غارات جوية متواصلة. وتختلف التغطيات حول اكتمال السيطرة، وهوية القوات المقابلة، ومسؤولية الأطراف عن تدهور الوضع في المدينة المحاصرة.",
-   "summary_en": "Fighting is intensifying around Taiz, where the Houthis announced control of the Jabal al-Arous summit, the highest peak of Jabal Sabir overlooking the city, amid continuing airstrikes. Coverage differs on whether control is complete, who the opposing forces are, and who is responsible for the besieged city's plight.",
-   "first_seen": "2026-12-25T01:00:12Z",
-   "last_updated": "2026-12-25T19:27:44Z",
-   "article_count": 7,
-   "outlet_count": 6,
-   "coverage": {
     "uae": 2,
-    "qatar": 2,
-    "iran-allies": 1,
-    "european": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 34,
-   "emotion_by_camp": {
-    "uae": 52,
-    "qatar": 20,
-    "iran-allies": 60,
-    "european": 18
-   },
-   "tags": [
-    "Yemen",
-    "Taiz",
-    "Houthis",
-    "Humanitarian"
-   ],
-   "tags_ar": [
-    "اليمن",
-    "تعز",
-    "الحوثيون",
-    "الوضع الإنساني"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/b7a38174-0065-11f2-8af7-b345180e84f4/w:1024/p:16x9/AR-20261225-120153-120330-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%AA%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A3%D9%85%D9%85%D9%8A-%D9%85%D9%86-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9"
-   }
-  },
-  {
-   "id": "7fef19df352e",
-   "headline_ar": "فنلندا تستدعي السفير الروسي بعد إسقاط صاروخ كروز روسي اخترق مجالها الجوي",
-   "headline_en": "Finland summons Russian ambassador after downing a Russian cruise missile that entered its airspace",
-   "summary_ar": "أسقطت مقاتلات فنلندية يوم الأربعاء 23 ديسمبر جسماً طائراً عبر الحدود الشرقية من روسيا، وقال الرئيس ستوب إنه على الأرجح صاروخ كروز روسي، مع استبعاد أن يكون عملاً متعمداً ضد فنلندا. واستدعت هلسنكي السفير الروسي يوم الجمعة لطلب توضيحات، فيما أعلن حلف الناتو والاتحاد الأوروبي تضامنهما مع فنلندا.",
-   "summary_en": "On Wednesday 23 December, Finnish fighter jets shot down a flying object that had crossed the eastern border from Russia. President Stubb said it was highly likely a Russian cruise missile but saw no reason to think it was deliberately aimed at Finland. Helsinki summoned the Russian ambassador on Friday, and NATO and the EU voiced solidarity.",
-   "first_seen": "2026-12-25T13:45:31Z",
-   "last_updated": "2026-12-25T18:45:54Z",
-   "article_count": 7,
-   "outlet_count": 6,
-   "coverage": {
-    "uae": 2,
-    "european": 3,
-    "saudi-arabia": 1,
-    "united-states": 1
+    "saudi-arabia": 2
    },
    "missing_camps": [
     "qatar",
@@ -325,77 +286,75 @@
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 28,
+   "emotion_avg": 18,
    "emotion_by_camp": {
-    "uae": 30,
-    "european": 30,
-    "saudi-arabia": 30,
-    "united-states": 15
+    "united-states": 10,
+    "european": 15,
+    "uae": 18,
+    "saudi-arabia": 22
    },
    "tags": [
-    "Finland",
-    "Russia",
-    "NATO",
-    "Ukraine War"
+    "Syria",
+    "Transitional justice",
+    "Assad regime"
    ],
    "tags_ar": [
-    "فنلندا",
-    "روسيا",
-    "الناتو",
-    "الحرب في أوكرانيا"
+    "سوريا",
+    "العدالة الانتقالية",
+    "نظام الأسد"
    ],
    "image": {
-    "url": "https://static.dw.com/image/76890858_6.jpg",
-    "outlet_id": "dw-arabic",
-    "article_url": "https://www.dw.com/ar/تصعيد-على-حدود-الناتوـ-إدانة-أوروبية-لـ-استفزاز-روسيا-ضد-فنلندا/a-80295996?maca=ara-rss-ar-all-1125-xml-mrss"
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925251.jpeg.webp?VersionId=JApP9uJ9h5a7yYwUfivYuzxGTw_cVAJ2",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5356925"
    }
   },
   {
-   "id": "03a2940dfbfb",
-   "headline_ar": "عاصفة شتوية تعطل السفر وتلغي رحلات في الولايات المتحدة خلال موسم الأعياد",
-   "headline_en": "Winter storm disrupts US holiday travel and cancels flights",
-   "summary_ar": "ضربت عاصفة شتوية مصحوبة بثلوج وأمطار غزيرة وفيضانات مناطق واسعة من الولايات المتحدة تزامناً مع عيد الميلاد، فألغيت مئات الرحلات الجوية وتأخرت أخرى. وأفادت بعض التغطيات بانقطاع الكهرباء وإعلان حالة الطوارئ في ولايات عدة. أما نص مقال الشرق الأوسط فيتناول موضوعاً مختلفاً عن عنوانه.",
-   "summary_en": "A winter storm bringing snow, heavy rain and floods hit wide areas of the United States around Christmas, cancelling hundreds of flights and delaying others. Some coverage reported power outages and states of emergency in several states. Asharq Al-Awsat's article text covers a different topic from its headline.",
-   "first_seen": "2026-12-24T19:44:28Z",
-   "last_updated": "2026-12-25T18:17:32Z",
-   "article_count": 7,
+   "id": "8335fc7e97ac",
+   "headline_ar": "الزيدي يكشف عن تفكير جهات في اغتياله ويتعهد بإنهاء السلاح خارج الدولة",
+   "headline_en": "Al-Zaidi says some are contemplating his assassination, vows to end weapons outside state control",
+   "summary_ar": "أدلى رئيس الوزراء العراقي علي الزيدي يوم الجمعة بتصريحات أكد فيها مضي حكومته في إنهاء ملف السلاح خارج إطار الدولة. ركزت وسائل إعلام سعودية وقطرية على كشفه أن هناك من يفكر في اغتياله، بينما ركزت وسائل إعلام إماراتية وأمريكية على قوله إن الحكومة وقعت شهادة وفاة السلاح خارج الدولة.",
+   "summary_en": "Iraqi PM Ali al-Zaidi said on Friday that his government will press on with ending weapons outside state control. Saudi and Qatari outlets highlighted his remark that some are contemplating his assassination, while Emirati and US outlets focused on his line that the government had signed the death certificate of weapons outside the state.",
+   "first_seen": "2026-12-25T14:40:00Z",
+   "last_updated": "2026-12-26T01:54:26Z",
+   "article_count": 6,
    "outlet_count": 6,
    "coverage": {
     "saudi-arabia": 2,
-    "european": 2,
-    "united-states": 1,
-    "uae": 2
+    "uae": 2,
+    "qatar": 1,
+    "united-states": 1
    },
    "missing_camps": [
-    "qatar",
     "iran-allies",
     "israel",
+    "european",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 24,
+   "emotion_avg": 31,
    "emotion_by_camp": {
-    "saudi-arabia": 20,
-    "european": 22,
-    "united-states": 30,
-    "uae": 28
+    "saudi-arabia": 30,
+    "uae": 35,
+    "qatar": 25,
+    "united-states": 30
    },
    "tags": [
-    "United States",
-    "Weather",
-    "Travel",
-    "Floods"
+    "Iraq",
+    "Armed factions",
+    "Popular Mobilization Forces",
+    "Security"
    ],
    "tags_ar": [
-    "الولايات المتحدة",
-    "الطقس",
-    "السفر",
-    "فيضانات"
+    "العراق",
+    "الفصائل المسلحة",
+    "الحشد الشعبي",
+    "الأمن"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913613/1200/630/1-1913613.JPG",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/26/1913732/1200/630/1-1913732.jpg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1913615-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%B4%D8%AA%D9%88%D9%8A%D8%A9-%D8%AA%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%88%D8%AA%D9%84%D8%BA%D9%8A-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7"
+    "article_url": "https://www.skynewsarabia.com/middle-east/1913733-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%88%D9%82%D8%B9%D9%86%D8%A7-%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82"
    }
   },
   {
@@ -447,18 +406,18 @@
    }
   },
   {
-   "id": "3f24daff6066",
-   "headline_ar": "هدنة عيد الميلاد بين روسيا وأوكرانيا تصمد إلى حد كبير وسط اتهامات متبادلة بخرقها",
-   "headline_en": "Russia-Ukraine Christmas truce largely holds amid mutual violation claims",
-   "summary_ar": "صمدت هدنة عيد الميلاد التي توسطت فيها واشنطن بين روسيا وأوكرانيا إلى حد كبير، مع هدوء نسبي على الجبهات وغياب الضربات الكبيرة بعيدة المدى، رغم تبادل الطرفين الاتهامات بارتكاب انتهاكات. ودعا زيلينسكي وحلفاؤه الأوروبيون إلى تمديد الهدنة، بينما تمسكت موسكو بالفترات المتفق عليها.",
-   "summary_en": "The US-brokered Christmas truce between Russia and Ukraine largely held, with relative calm on the front lines and no major long-range strikes, though both sides accused each other of violations. Zelensky and European allies urged an extension, while Moscow stuck to the agreed periods.",
-   "first_seen": "2026-12-24T19:53:57Z",
-   "last_updated": "2026-12-25T22:32:12Z",
+   "id": "99af3f9795a9",
+   "headline_ar": "روسيا وأوكرانيا تتبادلان الاتهامات بخرق هدنة عيد الميلاد وسط هدوء نسبي على الجبهات",
+   "headline_en": "Russia and Ukraine trade accusations of violating the Christmas truce amid relative calm on the front",
+   "summary_ar": "دخلت أولى ثلاث هدن قصيرة اتُّفق عليها بوساطة أميركية حيز التنفيذ بمناسبة عيد الميلاد، وتبادلت موسكو وكييف الاتهامات بخرقها مع إقرار الطرفين بهدوء نسبي. دعا زيلينسكي وحلفاؤه الأوروبيون إلى تمديد الهدنة، فيما قالت موسكو إن التمديد لم يُطرح للبحث.",
+   "summary_en": "The first of three short US-brokered holiday truces took effect for Christmas, and Moscow and Kyiv accused each other of violations while both acknowledged relative calm. Zelensky and his European allies called for an extension, while Moscow said extension was not on the table.",
+   "first_seen": "2026-12-24T18:55:19Z",
+   "last_updated": "2026-12-25T17:16:53Z",
    "article_count": 9,
-   "outlet_count": 5,
+   "outlet_count": 6,
    "coverage": {
-    "uae": 4,
     "saudi-arabia": 1,
+    "uae": 4,
     "european": 2,
     "united-states": 2
    },
@@ -469,120 +428,377 @@
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 16,
+   "emotion_avg": 22,
    "emotion_by_camp": {
-    "uae": 16,
-    "saudi-arabia": 15,
-    "european": 15,
-    "united-states": 15
+    "saudi-arabia": 20,
+    "uae": 19,
+    "european": 18,
+    "united-states": 35
    },
    "tags": [
     "Russia",
     "Ukraine",
     "Ceasefire",
-    "United States"
+    "Diplomacy"
    ],
    "tags_ar": [
     "روسيا",
     "أوكرانيا",
     "وقف إطلاق النار",
-    "الولايات المتحدة"
+    "دبلوماسية"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913689/1200/630/1-1913689.JPG",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913610/1200/630/1-1913610.jpeg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1913691-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B2%D8%A7%D9%84-%D8%B5%D8%A7%D9%85%D8%AF%D8%A9"
+    "article_url": "https://www.skynewsarabia.com/world/1913624-%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B5%D9%85%D8%AF-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AE%D8%B1%D9%88%D9%82%D8%A7%D8%AA"
    }
   },
   {
-   "id": "a63af90733c9",
-   "headline_ar": "توقيف طلال طلاس نائب وزير الدفاع السوري الأسبق ونجله",
-   "headline_en": "Syria arrests former deputy defense minister Talal Tlass and his son",
-   "summary_ar": "أعلنت قوى الأمن الداخلي السورية يوم الجمعة توقيف العماد السابق طلال طلاس، نائب وزير الدفاع بين 2012 و2016 في عهد بشار الأسد، ونجله العقيد مصطفى الذي خدم في الفرقة الرابعة. وأُحيل الموقوفان إلى الجهات المختصة لاستكمال التحقيق، فيما تذكّر التغطية بعقوبات أوروبية فُرضت على طلاس عام 2011 بسبب العنف ضد المتظاهرين.",
-   "summary_en": "Syria's internal security forces announced on Friday the arrest of former General Talal Tlass, deputy defense minister from 2012 to 2016 under Bashar al-Assad, and his son Colonel Mustafa, who served in the Fourth Division. Both were referred to the competent authorities for investigation, and coverage recalls EU sanctions imposed on Tlass in 2011 over violence against protesters.",
-   "first_seen": "2026-12-25T15:37:00Z",
-   "last_updated": "2026-12-25T20:14:25Z",
+   "id": "23cedb5fc47b",
+   "headline_ar": "ضربات روسية على كييف بعد انتهاء هدنة عيد الميلاد بوساطة أمريكية",
+   "headline_en": "Russian strikes hit Kyiv after US-brokered Christmas truce ends",
+   "summary_ar": "بعد انتهاء هدنة عيد الميلاد التي استمرت 48 ساعة بين روسيا وأوكرانيا، دوت انفجارات في كييف إثر هجوم صاروخي روسي استهدف بنية تحتية. وتبادل الطرفان الاتهامات بانتهاك الهدنة، وهي الأولى من ثلاث هدن بوساطة أمريكية، فيما طالبت كييف وحلفاؤها الأوروبيون بتمديدها.",
+   "summary_en": "After a 48-hour Christmas truce between Russia and Ukraine ended, explosions were heard in Kyiv following a Russian missile attack that hit infrastructure. Both sides accused each other of violating the truce, the first of three US-brokered pauses, while Kyiv and its European allies had called for an extension.",
+   "first_seen": "2026-12-25T22:32:12Z",
+   "last_updated": "2026-12-26T04:39:45Z",
    "article_count": 5,
    "outlet_count": 5,
    "coverage": {
     "european": 1,
-    "uae": 1,
-    "saudi-arabia": 2,
+    "united-states": 1,
+    "qatar": 1,
+    "saudi-arabia": 1,
+    "uae": 1
+   },
+   "missing_camps": [
+    "iran-allies",
+    "israel",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "iran-allies",
+     "israel"
+    ],
+    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 18,
+   "emotion_by_camp": {
+    "european": 25,
+    "united-states": 15,
+    "qatar": 20,
+    "saudi-arabia": 15,
+    "uae": 15
+   },
+   "tags": [
+    "Russia",
+    "Ukraine",
+    "Ceasefire",
+    "Kyiv"
+   ],
+   "tags_ar": [
+    "روسيا",
+    "أوكرانيا",
+    "وقف إطلاق النار",
+    "كييف"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/26/1913728/1200/630/1-1913728.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1913729-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%83%D9%8A%D9%8A%D9%81-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF"
+   }
+  },
+  {
+   "id": "c32ba2508e9b",
+   "headline_ar": "ترامب يعتزم توقيع قانون تقييد صادرات الرقائق والصين تحذر من الرد",
+   "headline_en": "Trump to sign chip export restriction bill as China warns of retaliation",
+   "summary_ar": "أقر الكونغرس الأمريكي مشروع قانون يشدد القيود على صادرات الرقائق الإلكترونية ومعدات تصنيعها، وأعلن الرئيس ترامب أنه سيوقعه ولن يستخدم النقض ضده. وحذرت الصين من أن التشريع سيسبب فوضى في سلاسل الإمداد وتوعدت بإجراءات مضادة، فيما تثار تساؤلات حول مصير الهدنة التجارية بين البلدين.",
+   "summary_en": "The US Congress passed a bill tightening restrictions on exports of chips and chipmaking equipment, and President Trump said he would sign it rather than veto it. China warned the law would cause chaos in supply chains and vowed countermeasures, raising questions over the US-China trade truce.",
+   "first_seen": "2026-12-25T07:18:54Z",
+   "last_updated": "2026-12-26T02:07:36Z",
+   "article_count": 5,
+   "outlet_count": 5,
+   "coverage": {
+    "united-states": 1,
+    "european": 2,
+    "iran-allies": 1,
     "qatar": 1
    },
    "missing_camps": [
+    "saudi-arabia",
+    "uae",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 24,
+   "emotion_by_camp": {
+    "united-states": 40,
+    "european": 25,
+    "iran-allies": 10,
+    "qatar": 20
+   },
+   "tags": [
+    "US-China",
+    "Trade",
+    "Technology",
+    "Chips"
+   ],
+   "tags_ar": [
+    "أمريكا والصين",
+    "التجارة",
+    "التكنولوجيا",
+    "الرقائق"
+   ],
+   "image": {
+    "url": "https://static.dw.com/image/80293765_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/قيود-أمريكية-على-رقائق-الذكاء-الاصطناعي-تهدد-الهدنة-مع-الصين/a-80294633?maca=ara-rss-ar-all-1125-xml-mrss"
+   }
+  },
+  {
+   "id": "c62c760d867b",
+   "headline_ar": "فنلندا تستدعي السفير الروسي بعد اختراق صاروخ كروز روسي مجالها الجوي",
+   "headline_en": "Finland summons Russian ambassador after Russian cruise missile violates its airspace",
+   "summary_ar": "أسقطت مقاتلة فنلندية يوم 23 ديسمبر جسماً طائراً دخل من روسيا، وقال الرئيس ستوب إنه على الأرجح صاروخ كروز روسي من طراز KH-101 يحمل متفجرات، مع عدم وجود ما يشير إلى أنه استهدف فنلندا عمداً. استدعت هلسنكي السفير الروسي، وأعلن الاتحاد الأوروبي والناتو تضامنهما، فيما لم تعلق موسكو.",
+   "summary_en": "On 23 December a Finnish fighter jet shot down a flying object that entered from Russia; President Stubb said it was very likely a Russian KH-101 cruise missile carrying explosives, with no sign it deliberately targeted Finland. Helsinki summoned the Russian ambassador, the EU and NATO voiced solidarity, and Moscow did not comment.",
+   "first_seen": "2026-12-25T12:50:11Z",
+   "last_updated": "2026-12-26T01:25:23Z",
+   "article_count": 8,
+   "outlet_count": 5,
+   "coverage": {
+    "uae": 4,
+    "european": 3,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 26,
+   "emotion_by_camp": {
+    "uae": 28,
+    "european": 28,
+    "united-states": 15
+   },
+   "tags": [
+    "Finland",
+    "Russia",
+    "NATO",
+    "Ukraine War"
+   ],
+   "tags_ar": [
+    "فنلندا",
+    "روسيا",
+    "الناتو",
+    "حرب أوكرانيا"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913652/1200/630/1-1913652.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1913655-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%B1%D9%88%D8%B3%D9%8A-%D9%8A%D8%AE%D8%AA%D8%B1%D9%82-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D9%88%D9%87%D9%84%D8%B3%D9%86%D9%83%D9%8A-%D8%AA%D8%B3%D8%AA%D8%AF%D8%B9%D9%8A-%D8%B3%D9%81%D9%8A%D8%B1-%D9%85%D9%88%D8%B3%D9%83%D9%88"
+   }
+  },
+  {
+   "id": "cfdc9aeb36ac",
+   "headline_ar": "عاصفة شتوية تلغي مئات الرحلات وتربك السفر في الولايات المتحدة خلال عيد الميلاد",
+   "headline_en": "Winter storm cancels hundreds of flights and disrupts US Christmas travel",
+   "summary_ar": "ضربت عاصفة شتوية مصحوبة بثلوج وأمطار غزيرة ورياح قوية الولايات المتحدة خلال موسم الأعياد، ما أدى إلى إلغاء وتأخير مئات الرحلات وانقطاع الكهرباء عن مئات الآلاف. وأعلنت ولايات عدة حالة الطوارئ وسط تحذيرات من فيضانات. وتتفاوت الأرقام المنشورة بين وسائل الإعلام.",
+   "summary_en": "A winter storm with snow, heavy rain and strong winds hit the US during the holiday season, cancelling and delaying hundreds of flights and cutting power to hundreds of thousands. Several states declared emergencies amid flood warnings. Reported figures vary between outlets.",
+   "first_seen": "2026-12-25T10:31:09Z",
+   "last_updated": "2026-12-25T18:17:32Z",
+   "article_count": 6,
+   "outlet_count": 5,
+   "coverage": {
+    "saudi-arabia": 2,
+    "uae": 2,
+    "european": 2
+   },
+   "missing_camps": [
+    "qatar",
     "iran-allies",
     "israel",
     "united-states",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 23,
+   "emotion_avg": 20,
    "emotion_by_camp": {
-    "european": 15,
-    "uae": 25,
-    "saudi-arabia": 28,
-    "qatar": 20
+    "saudi-arabia": 20,
+    "uae": 18,
+    "european": 22
    },
    "tags": [
-    "Syria",
-    "Transitional Justice",
-    "Assad Regime",
-    "Arrests"
+    "United States",
+    "Weather",
+    "Air Travel",
+    "Christmas"
    ],
    "tags_ar": [
-    "سوريا",
-    "العدالة الانتقالية",
-    "نظام الأسد",
-    "اعتقالات"
+    "الولايات المتحدة",
+    "الطقس",
+    "السفر الجوي",
+    "عيد الميلاد"
    ],
    "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925251.jpeg.webp?VersionId=JApP9uJ9h5a7yYwUfivYuzxGTw_cVAJ2",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5356925"
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913613/1200/630/1-1913613.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1913615-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%B4%D8%AA%D9%88%D9%8A%D8%A9-%D8%AA%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%88%D8%AA%D9%84%D8%BA%D9%8A-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7"
    }
   },
   {
-   "id": "31dce59b11ce",
-   "headline_ar": "ليبرمان يطالب بتحقيق جنائي مع نتنياهو بشأن توجيه لمهاجمة إيران",
-   "headline_en": "Lieberman seeks criminal probe of Netanyahu over Iran attack directive",
-   "summary_ar": "طالب وزير الدفاع الإسرائيلي أفيغدور ليبرمان المستشارة القانونية للحكومة بفحص توجيه أصدره رئيس الوزراء السابق بنيامين نتنياهو للجيش بالاستعداد لمهاجمة إيران عشية تسلّم حكومة غادي آيزنكوت السلطة، تمهيدًا لفتح تحقيق جنائي. ويقول ليبرمان إن التوجيه صدر دون قرار من الحكومة أو الكابينت كما يقتضي القانون الأساسي. وتتباين التغطية بين من يصفه بمحاولة لجرّ البلاد إلى حرب ومن يصفه بمناورة أو مسرحية سياسية.",
-   "summary_en": "Israeli Defence Minister Avigdor Lieberman asked the attorney general to examine a directive by former PM Benjamin Netanyahu ordering the army to prepare an attack on Iran on the eve of Gadi Eisenkot's government taking office, with a view to a criminal probe. Lieberman says the order lacked the government or cabinet decision required by Basic Law. Coverage differs on whether it was an attempt to drag Israel into war or a political manoeuvre or 'theatre'.",
-   "first_seen": "2026-12-25T10:04:22Z",
-   "last_updated": "2026-12-25T19:59:11Z",
+   "id": "4b1c8baf69a0",
+   "headline_ar": "معارك عنيفة في تعز وسط تقدم للحوثيين وتحذيرات إنسانية",
+   "headline_en": "Heavy fighting in Taiz amid Houthi advance and humanitarian warnings",
+   "summary_ar": "تدور معارك عنيفة بين القوات الحكومية اليمنية والحوثيين في محيط تعز، لا سيما في جبل صبر، مع استمرار الغارات الجوية. وتتحدث تقارير عن سيطرة الحوثيين على قمة جبل العروس، فيما تحذر الأمم المتحدة من أزمة إنسانية حادة. ويأتي ذلك وسط تبادل للضربات بين الحوثيين والسعودية.",
+   "summary_en": "Heavy fighting is under way between Yemeni government forces and the Houthis around Taiz, especially in Jabal Sabr, as airstrikes continue. Reports say the Houthis took the Jabal al-Arous summit, while the UN warns of a severe humanitarian crisis. This comes amid an exchange of strikes between the Houthis and Saudi Arabia.",
+   "first_seen": "2026-12-25T15:14:43Z",
+   "last_updated": "2026-12-26T00:01:00Z",
    "article_count": 5,
-   "outlet_count": 5,
+   "outlet_count": 4,
    "coverage": {
-    "uae": 2,
+    "saudi-arabia": 1,
     "qatar": 1,
-    "israel": 1,
-    "iran-allies": 1
+    "iran-allies": 1,
+    "european": 2
    },
    "missing_camps": [
-    "saudi-arabia",
-    "european",
+    "uae",
+    "israel",
     "united-states",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 27,
+   "emotion_avg": 43,
+   "emotion_by_camp": {
+    "saudi-arabia": 75,
+    "qatar": 45,
+    "iran-allies": 60,
+    "european": 18
+   },
+   "tags": [
+    "Yemen",
+    "Taiz",
+    "Houthis",
+    "Humanitarian"
+   ],
+   "tags_ar": [
+    "اليمن",
+    "تعز",
+    "الحوثيون",
+    "الوضع الإنساني"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/b7a38174-0065-11f2-8af7-b345180e84f4/w:1024/p:16x9/AR-20261225-120153-120330-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%AA%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A3%D9%85%D9%85%D9%8A-%D9%85%D9%86-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9"
+   }
+  },
+  {
+   "id": "2f71beae279a",
+   "headline_ar": "آيزنكوت يجري محادثات مع زعيمي الديمقراطيين المقبلين في الكونغرس",
+   "headline_en": "Eisenkot holds talks with incoming Democratic congressional leaders",
+   "summary_ar": "أجرى رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت محادثات مع حكيم جيفريز وتشاك شومر، اللذين سيتوليان قيادة مجلسي الكونغرس. وتناولت المحادثات، وفق الإعلام الإسرائيلي العام، دعم إسرائيل وخطة غزة والأزمة الإنسانية وعنف المستوطنين. وقدّمت تغطيات أخرى الخطوة على أنها محاولة لإصلاح العلاقات مع الحزب الديمقراطي.",
+   "summary_en": "New Israeli Prime Minister Gadi Eisenkot held talks with Hakeem Jeffries and Chuck Schumer, who are set to lead the two chambers of Congress. According to Israeli public media, the talks covered US support for Israel, the Gaza plan, the humanitarian crisis and settler violence. Other coverage framed the move as an effort to repair ties with the Democratic Party.",
+   "first_seen": "2026-12-24T07:55:00Z",
+   "last_updated": "2026-12-25T22:39:27Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "israel": 2,
+    "european": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "uae",
+    "iran-allies",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "israel",
+     "european"
+    ],
+    "note_en": "Covered almost only by Israeli outlets and European public broadcasters.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام الإسرائيلية وهيئات البث العامة الأوروبية."
+   },
+   "emotion_avg": 20,
+   "emotion_by_camp": {
+    "israel": 22,
+    "european": 15
+   },
+   "tags": [
+    "Israel",
+    "United States",
+    "US Congress",
+    "West Bank"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "الولايات المتحدة",
+    "الكونغرس الأمريكي",
+    "الضفة الغربية"
+   ],
+   "image": {
+    "url": "https://static.dw.com/image/79247772_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/صفحة-جديدة-ـ-اتصالات-تجمع-زعيما-الكونغرس-المقبلين-بآيزنكوت/live-80290907?maca=ara-rss-ar-all-1125-xml-mrss"
+   }
+  },
+  {
+   "id": "d0315f6859f6",
+   "headline_ar": "ليبرمان يطالب بتحقيق جنائي مع نتنياهو بشأن توجيه للاستعداد لضرب إيران",
+   "headline_en": "Lieberman demands criminal probe of Netanyahu over directive to prepare an Iran strike",
+   "summary_ar": "طالب وزير الدفاع الإسرائيلي أفيغدور ليبرمان المستشارة القانونية للحكومة بفحص توجيه أصدره رئيس الوزراء السابق نتنياهو للجيش بالاستعداد لعملية ضد إيران، تمهيدًا لفتح تحقيق جنائي. ووفق رسالة ليبرمان، صدر التوجيه في 9 ديسمبر، قبل يوم من أداء حكومة آيزنكوت اليمين، ودون قرار من الحكومة أو الكابينت.",
+   "summary_en": "Israeli Defence Minister Avigdor Lieberman asked the attorney general to examine a directive by former PM Netanyahu ordering the army to prepare an operation against Iran, with a view to a criminal probe. According to Lieberman's letter, the order came on 9 December, a day before Eisenkot's government was sworn in, without a cabinet decision.",
+   "first_seen": "2026-12-25T15:29:12Z",
+   "last_updated": "2026-12-25T19:59:11Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 2,
+    "israel": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "israel"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 25,
    "emotion_by_camp": {
     "uae": 32,
-    "qatar": 20,
-    "israel": 10,
-    "iran-allies": 40
+    "israel": 10
    },
    "tags": [
     "Israel",
     "Iran",
-    "Israeli Politics",
-    "Netanyahu"
+    "Israeli Politics"
    ],
    "tags_ar": [
     "إسرائيل",
     "إيران",
-    "السياسة الإسرائيلية",
-    "نتنياهو"
+    "السياسة الإسرائيلية"
    ],
    "image": {
     "url": "https://www.skynewsarabia.com/images/v1/2026/12/14/1911197/1200/630/1-1911197.JPG",
@@ -591,107 +807,61 @@
    }
   },
   {
-   "id": "74ed487ef8dd",
-   "headline_ar": "آيزنكوت يطلع نتنياهو على نتائج لقائه ترامب ويعلن مراجعة أهداف الحرب",
-   "headline_en": "Eisenkot briefs Netanyahu on Trump talks and announces review of war aims",
-   "summary_ar": "عاد رئيس الوزراء الإسرائيلي غادي آيزنكوت من واشنطن بعد لقائه الرئيس الأميركي دونالد ترامب، ثم عقد اجتماع إحاطة مع زعيم المعارضة بنيامين نتنياهو. وتباينت التغطية بين التركيز على مراجعة أهداف الحرب، أو نية إغلاق الجبهات باستثناء إيران، أو ملف المساعدات العسكرية الأميركية.",
-   "summary_en": "Israeli Prime Minister Gadi Eisenkot returned from Washington after meeting US President Donald Trump, then held a briefing with opposition leader Benjamin Netanyahu. Coverage variously focused on a review of war aims, an intention to close fronts except Iran, or the future of US military aid.",
-   "first_seen": "2026-12-25T09:39:08Z",
-   "last_updated": "2026-12-25T16:35:39Z",
-   "article_count": 5,
-   "outlet_count": 4,
+   "id": "b5263b33e961",
+   "headline_ar": "متحدث الحرس الثوري: الحرب الأمريكية على إيران وصلت إلى طريق مسدود وزمن حاملات الطائرات انتهى",
+   "headline_en": "IRGC spokesman: US war on Iran has hit a dead end and the era of aircraft carriers is over",
+   "summary_ar": "قال المتحدث باسم الحرس الثوري الإيراني العميد حسين محبي إن الحرب الأمريكية على إيران وصلت إلى طريق مسدود، وإن أي عمل عسكري بري أو بحري أو جوي سيواجه مقاومة شديدة. وأضاف أن زمن حاملات الطائرات قد انتهى بفعل تطور الصواريخ والمسيّرات. وركزت التغطية الإسرائيلية على تهديده باستهداف المنشآت الأمريكية في المنطقة، فيما أبرزت التغطية الموالية لإيران قدرة الردع الإيرانية.",
+   "summary_en": "IRGC spokesman Brig. Gen. Hossein Mohebbi said the US war on Iran has reached a dead end and that any US land, sea or air operation would meet fierce resistance. He said the era of aircraft carriers is over due to advances in missiles and drones. Israeli-backed coverage highlighted his threat to US regional facilities, while Iran-aligned coverage emphasised Iranian deterrence.",
+   "first_seen": "2026-12-25T12:42:57Z",
+   "last_updated": "2026-12-25T17:39:23Z",
+   "article_count": 3,
+   "outlet_count": 3,
    "coverage": {
-    "qatar": 1,
-    "saudi-arabia": 1,
-    "uae": 1,
-    "israel": 2
+    "israel": 1,
+    "iran-allies": 2
    },
    "missing_camps": [
-    "iran-allies",
+    "saudi-arabia",
+    "qatar",
+    "uae",
     "european",
     "united-states",
     "independent"
    ],
-   "blindspot": null,
-   "emotion_avg": 20,
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "iran-allies",
+     "israel"
+    ],
+    "note_en": "Covered almost only by outlets aligned with Iran and its allies and Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 42,
    "emotion_by_camp": {
-    "qatar": 25,
-    "saudi-arabia": 45,
-    "uae": 15,
-    "israel": 8
+    "israel": 30,
+    "iran-allies": 48
    },
    "tags": [
-    "Israel",
+    "Iran",
     "United States",
-    "Israeli Politics",
-    "US Military Aid"
+    "IRGC",
+    "Military"
    ],
    "tags_ar": [
-    "إسرائيل",
+    "إيران",
     "الولايات المتحدة",
-    "السياسة الإسرائيلية",
-    "المساعدات العسكرية الأميركية"
+    "الحرس الثوري",
+    "عسكري"
    ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v2/2026/12/22/1912968/1200/630/1-1912968.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1913641-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88"
-   }
-  },
-  {
-   "id": "54852aeaf208",
-   "headline_ar": "ترامب يعلن أنه سيوقّع قانون تقييد صادرات رقائق الذكاء الاصطناعي إلى الصين رغم تحذيرات بكين",
-   "headline_en": "Trump says he will sign bill restricting AI chip exports to China despite Beijing's warnings",
-   "summary_ar": "أعلن الرئيس الأميركي دونالد ترامب أنه سيوقّع مشروع قانون أقره الكونغرس يشدد القيود على تصدير الرقائق المتطورة إلى الصين، رغم تحفظاته السابقة عليه. وحذرت الصين من أن التشريع يضر بالعلاقات الثنائية وتوعدت بإجراءات مضادة حازمة، فيما قلل ترامب من احتمال الرد مؤكداً علاقته الجيدة ببكين.",
-   "summary_en": "US President Donald Trump said he will sign a Congress-passed bill tightening export controls on advanced chips to China, despite earlier reservations. China warned the law harms bilateral ties and vowed firm countermeasures, while Trump played down the risk of retaliation, citing good relations with Beijing.",
-   "first_seen": "2026-12-25T03:00:03Z",
-   "last_updated": "2026-12-25T10:05:00Z",
-   "article_count": 5,
-   "outlet_count": 4,
-   "coverage": {
-    "european": 1,
-    "uae": 1,
-    "iran-allies": 1,
-    "qatar": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 13,
-   "emotion_by_camp": {
-    "european": 20,
-    "uae": 15,
-    "iran-allies": 5,
-    "qatar": 12
-   },
-   "tags": [
-    "United States",
-    "China",
-    "Technology",
-    "Trade"
-   ],
-   "tags_ar": [
-    "الولايات المتحدة",
-    "الصين",
-    "التكنولوجيا",
-    "التجارة"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913574/1200/630/1-1913574.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/business/1913575-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B3%D9%8A%D9%88%D9%82%D8%B9-%D9%85%D8%B6%D8%B6-%D9%82%D8%A7%D9%86%D9%88%D9%86%D8%A7-%D9%8A%D9%82%D9%8A%D8%AF-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A"
-   }
+   "image": null
   },
   {
    "id": "f292474c411d",
-   "headline_ar": "تحركات الولايات الألمانية لحظر حزب البديل ورفض ميرتس تشكيل مجموعة عمل",
-   "headline_en": "German states push to ban the AfD as Merz rejects a joint working group",
-   "summary_ar": "تدرس ولايات ألمانية خيارات قانونية لحظر حزب البديل من أجل ألمانيا بعد انتخاب أحد أعضائه رئيسا لحكومة سكسونيا-أنهالت. ورفض المستشار ميرتس تشكيل مجموعة عمل اتحادية مشتركة مفضلا هزيمة الحزب في الانتخابات، فيما يناقش خبراء صلاحية وزير الداخلية الجديد في الولاية لمراجعة تصنيف الحزب متطرفا.",
-   "summary_en": "German states are weighing legal options to ban the Alternative for Germany (AfD) after one of its members became premier of Saxony-Anhalt. Chancellor Merz rejected a joint federal-state working group, preferring to defeat the party at the ballot box, while experts debate whether the state's new interior minister can revise the party's extremist classification.",
+   "headline_ar": "ولايات ألمانية تدفع نحو دراسة حظر حزب البديل وميرتس يرفض مجموعة عمل مشتركة",
+   "headline_en": "German states push to study an AfD ban as Merz rejects a joint working group",
+   "summary_ar": "دعت غالبية الولايات الألمانية عبر مجلس الولايات إلى تشكيل مجموعة عمل لدراسة إمكانية حظر حزب البديل من أجل ألمانيا أمام المحكمة الدستورية الاتحادية. ورفض المستشار ميرتس مشاركة الحكومة الاتحادية في مجموعة مشتركة، فيما يراجع وزير داخلية ساكسونيا-أنهالت المنتمي للحزب تصنيف فرع حزبه كتنظيم يميني متطرف.",
+   "summary_en": "Most German states, via the Bundesrat, called for a working group to examine whether an AfD ban could succeed before the Federal Constitutional Court. Chancellor Merz refused federal participation in a joint group, while Saxony-Anhalt's AfD interior minister is reviewing his party branch's extremist classification.",
    "first_seen": "2026-12-25T07:54:15Z",
    "last_updated": "2026-12-25T15:35:48Z",
    "article_count": 4,
@@ -717,182 +887,28 @@
     "note_en": "Covered almost only by Emirati-backed outlets and European public broadcasters.",
     "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات وهيئات البث العامة الأوروبية."
    },
-   "emotion_avg": 21,
+   "emotion_avg": 26,
    "emotion_by_camp": {
-    "uae": 23,
-    "european": 15
+    "uae": 28,
+    "european": 20
    },
    "tags": [
     "Germany",
     "AfD",
     "Far right",
-    "European politics"
+    "Europe"
    ],
    "tags_ar": [
     "ألمانيا",
     "حزب البديل",
     "اليمين المتطرف",
-    "السياسة الأوروبية"
+    "أوروبا"
    ],
    "image": {
     "url": "https://static.dw.com/image/80177168_6.jpg",
     "outlet_id": "dw-arabic",
     "article_url": "https://www.dw.com/ar/خبراء-يوضحون-حدود-صلاحية-وزير-داخلية-سكسونيا-أنهالت-تجاه-البديل/a-80295211?maca=ara-rss-ar-all-1125-xml-mrss"
    }
-  },
-  {
-   "id": "227215db20cb",
-   "headline_ar": "الشيخة حسينة تعلن عودتها إلى بنغلادش رغم حكم الإعدام الغيابي",
-   "headline_en": "Sheikh Hasina announces return to Bangladesh despite death sentence in absentia",
-   "summary_ar": "أعلنت رئيسة وزراء بنغلادش السابقة الشيخة حسينة عزمها العودة من الهند الإثنين المقبل، رغم صدور حكم غيابي بإعدامها في نوفمبر 2025 بتهمة ارتكاب جرائم ضد الإنسانية خلال قمع احتجاجات 2024. وشددت السلطات الإجراءات الأمنية على الحدود مع الهند وسط مخاوف من تجدد المواجهات، فيما دعا حزبها المحظور أنصاره إلى التجمع لاستقبالها.",
-   "summary_en": "Former Bangladeshi Prime Minister Sheikh Hasina announced she will return from India next Monday, despite a November 2025 death sentence in absentia for crimes against humanity over the 2024 protest crackdown. Authorities tightened security on the Indian border amid fears of renewed clashes, while her banned party urged supporters to rally to receive her.",
-   "first_seen": "2026-12-25T12:38:07Z",
-   "last_updated": "2026-12-25T18:14:36Z",
-   "article_count": 3,
-   "outlet_count": 2,
-   "coverage": {
-    "european": 2,
-    "uae": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "iran-allies",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "uae",
-     "european"
-    ],
-    "note_en": "Covered almost only by Emirati-backed outlets and European public broadcasters.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات وهيئات البث العامة الأوروبية."
-   },
-   "emotion_avg": 22,
-   "emotion_by_camp": {
-    "european": 22,
-    "uae": 20
-   },
-   "tags": [
-    "Bangladesh",
-    "India",
-    "Politics",
-    "Security"
-   ],
-   "tags_ar": [
-    "بنغلادش",
-    "الهند",
-    "سياسة",
-    "أمن"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/f7143634-004a-11f2-aca4-b345180e84f4/w:1024/p:16x9/AR-20261225-081715-081928-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261225-%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D9%8A%D8%B4-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D9%85%D9%86-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D9%84%D9%89-%D8%AD%D9%83%D9%85-%D8%A8%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D8%BA%D9%8A%D8%A7%D8%A8%D9%8A%D9%8B%D8%A7"
-   }
-  },
-  {
-   "id": "9000422d1a0b",
-   "headline_ar": "انفجار ناقلات نفط قرب مضيق هرمز والحرس الثوري يحذّر شركات الملاحة",
-   "headline_en": "Oil tankers explode near the Strait of Hormuz as the IRGC warns shipping companies",
-   "summary_ar": "أفادت التغطية بتعرض ناقلات نفط لانفجارات أو حرائق قرب مضيق هرمز. ونقلت الميادين عن الجيش الإيراني أن أربع ناقلات اصطدمت بألغام. وأوردت الميادين وسي إن إن بالعربية أن الحرس الثوري أعلن انفجار ناقلتين، محذراً من أن تحركه لن يقتصر على المضيق.",
-   "summary_en": "Coverage reports oil tankers hit by explosions or fires near the Strait of Hormuz. Al-Mayadeen cites Iran's army as saying four tankers struck mines. Al-Mayadeen and CNN Arabic report the IRGC announcing that two tankers exploded and warning that its action will not be limited to the strait.",
-   "first_seen": "2026-12-25T09:20:36Z",
-   "last_updated": "2026-12-25T14:19:55Z",
-   "article_count": 3,
-   "outlet_count": 2,
-   "coverage": {
-    "iran-allies": 2,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "uae",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "iran-allies",
-     "united-states"
-    ],
-    "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 26,
-   "emotion_by_camp": {
-    "iran-allies": 25,
-    "united-states": 28
-   },
-   "tags": [
-    "Iran",
-    "Strait of Hormuz",
-    "Shipping",
-    "Oil"
-   ],
-   "tags_ar": [
-    "إيران",
-    "مضيق هرمز",
-    "الملاحة",
-    "النفط"
-   ],
-   "image": null
-  },
-  {
-   "id": "f2d9b2488f6b",
-   "headline_ar": "اتصال هاتفي بين بزشكيان وماكرون: روايتان لمضمون المحادثة",
-   "headline_en": "Pezeshkian–Macron phone call: two accounts of what was said",
-   "summary_ar": "أجرى الرئيس الإيراني مسعود بزشكيان والرئيس الفرنسي إيمانويل ماكرون اتصالاً هاتفياً. تبرز سي إن إن بالعربية رواية ماكرون حول الملف النووي ومضيق هرمز. أما قناة العالم فتركز على تصريحات بزشكيان بشأن رفض الدبلوماسية تحت التهديد والحظر، وعلى دعم فرنسا لاجتماعات على مستوى الخبراء.",
-   "summary_en": "Iranian President Masoud Pezeshkian and French President Emmanuel Macron held a phone call. CNN Arabic highlights Macron's account on the nuclear issue and the Strait of Hormuz. Al-Alam focuses on Pezeshkian's rejection of diplomacy under threat and sanctions, and on France's support for expert-level meetings.",
-   "first_seen": "2026-12-24T14:09:17Z",
-   "last_updated": "2026-12-25T07:04:21Z",
-   "article_count": 3,
-   "outlet_count": 2,
-   "coverage": {
-    "united-states": 1,
-    "iran-allies": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "uae",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "iran-allies",
-     "united-states"
-    ],
-    "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 18,
-   "emotion_by_camp": {
-    "united-states": 10,
-    "iran-allies": 22
-   },
-   "tags": [
-    "Iran",
-    "France",
-    "Nuclear",
-    "Diplomacy"
-   ],
-   "tags_ar": [
-    "إيران",
-    "فرنسا",
-    "النووي",
-    "الدبلوماسية"
-   ],
-   "image": null
   }
  ],
  "merged": {

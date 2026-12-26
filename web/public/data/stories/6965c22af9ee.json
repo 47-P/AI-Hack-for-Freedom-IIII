@@ -419,6 +419,31 @@
   "why_en": "The headline foregrounds the Pope's warning about artificial intelligence and attempts to control humanity rather than the war victims, a distinct angle that sets it apart from the other camps' coverage.",
   "why_ar": "يبرز العنوان تحذير البابا من الذكاء الاصطناعي والسعي للسيطرة على البشرية بدلاً من ضحايا الحروب، وهي زاوية مختلفة تميزه عن تغطيات المعسكرات الأخرى."
  },
+ "blindspot_check": {
+  "checked": true,
+  "found": [
+   {
+    "camp": "iran-allies",
+    "outlet_id": "al-mayadeen",
+    "title": "بابا الفاتيكان يندّد بمعاناة المدنيين في غزة والسودان وأوكرانيا ويحذّر من مخاطر الذكاء الاصطناعي",
+    "url": "https://instance1.almayadeen.net/news/politics/%D8%A8%D8%A7%D8%A8%D8%A7-%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D9%8A%D9%83%D8%A7%D9%86-%D9%8A%D9%86%D8%AF%D8%AF-%D8%A8%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%88%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85"
+   }
+  ],
+  "blindspot": {
+   "kind": "ignored",
+   "camps": [
+    "uae",
+    "israel"
+   ],
+   "note_en": "Widely covered, but our search of Emirati-backed outlets and Israeli outlets we track found no report.",
+   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية التي نتابعها لم يعثر على أي تقرير عنها."
+  },
+  "missing_camps": [
+   "uae",
+   "israel",
+   "independent"
+  ]
+ },
  "visuals": {
   "summary_en": "All three European-camp photos show the Pope in ceremonial settings: DW and France 24 used near-identical shots of the Christmas blessing from the balcony, while BBC showed him at Christmas Mass inside the basilica. None of these photos shows the conflicts mentioned in the prayer.",
   "summary_ar": "تُظهر صور المعسكر الأوروبي الثلاث البابا في أجواء احتفالية: استخدمت DW وفرانس 24 لقطتين متقاربتين جداً للبركة من الشرفة، بينما عرضت بي بي سي البابا في قداس الميلاد داخل الكاتدرائية. ولا تُظهر أيٌّ من هذه الصور النزاعات المذكورة في الصلاة.",

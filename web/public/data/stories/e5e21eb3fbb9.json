@@ -1,54 +1,102 @@
 {
  "id": "e5e21eb3fbb9",
- "headline_ar": "كتائب حزب الله العراقية تتبنى هجوماً بمسيّرات على الكويت وسط إدانات خليجية",
- "headline_en": "Kataib Hezbollah claims drone attack on Kuwait amid Gulf condemnation",
- "summary_ar": "أعلنت الكويت أن جماعات مسلحة شنت هجمات بطائرات مسيّرة عليها مساء الخميس انطلاقاً من الأراضي العراقية، وحثت بغداد على منع تكرارها. وتبنت كتائب حزب الله العراقية الهجوم قائلة إنها استهدفت قاعدة أمريكية رداً على ضربة في جنوب العراق، فيما أدانت السعودية والإمارات الهجمات.",
- "summary_en": "Kuwait said armed groups launched drone attacks on it Thursday evening from Iraqi territory and urged Baghdad to prevent a repeat. Kataib Hezbollah claimed the attack, saying it targeted a US base in retaliation for a strike in southern Iraq, while Saudi Arabia and the UAE condemned the attacks.",
+ "headline_ar": "هجوم بمسيّرات من العراق على الكويت يثير إدانات خليجية وكتائب حزب الله تتبناه",
+ "headline_en": "Drone attack from Iraq on Kuwait draws Gulf condemnation as Kataib Hezbollah claims it",
+ "summary_ar": "أعلنت الكويت أن فصائل وجماعات مسلحة شنت هجوماً بطائرات مسيّرة عليها مساء الخميس انطلاقاً من الأراضي العراقية، وحثت بغداد على منع تكراره. وأدانت السعودية والإمارات الهجوم، فيما أعلنت كتائب حزب الله العراقية أنها استهدفت قاعدة أمريكية في الكويت رداً على ضربة في العراق.",
+ "summary_en": "Kuwait said armed factions launched a drone attack on it from Iraqi territory on Thursday evening and urged Baghdad to prevent a repeat. Saudi Arabia and the UAE condemned the attack, while Iraq's Kataib Hezbollah said it had targeted a US base in Kuwait in response to a strike in Iraq.",
  "first_seen": "2026-12-24T17:52:04Z",
- "last_updated": "2026-12-25T21:52:53Z",
- "article_count": 14,
- "outlet_count": 9,
+ "last_updated": "2026-12-26T01:59:41Z",
+ "article_count": 13,
+ "outlet_count": 8,
  "coverage": {
+  "saudi-arabia": 4,
   "european": 1,
   "israel": 1,
   "uae": 4,
-  "saudi-arabia": 4,
   "iran-allies": 1,
-  "united-states": 2,
-  "qatar": 1
+  "united-states": 2
  },
  "missing_camps": [
+  "qatar",
   "independent"
  ],
- "blindspot": null,
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+ },
  "emotion_avg": 34,
  "emotion_by_camp": {
+  "saudi-arabia": 41,
   "european": 20,
   "israel": 25,
-  "uae": 39,
-  "saudi-arabia": 39,
-  "iran-allies": 50,
-  "united-states": 20,
-  "qatar": 30
+  "uae": 35,
+  "iran-allies": 55,
+  "united-states": 20
  },
  "tags": [
   "Kuwait",
   "Iraq",
-  "Drones",
-  "Gulf"
+  "Kataib Hezbollah",
+  "Gulf Security"
  ],
  "tags_ar": [
   "الكويت",
   "العراق",
-  "الطائرات المسيّرة",
-  "الخليج"
+  "كتائب حزب الله",
+  "أمن الخليج"
  ],
  "image": {
-  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925156.jpeg.webp?VersionId=AFXFdLJuZ06ycb8FMkTTRyVhN1NXZVxp",
-  "outlet_id": "asharq-al-awsat",
-  "article_url": "https://aawsat.com/node/5356887"
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/17/1911930/1200/630/1-1911930.jpg",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1913713-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82"
  },
  "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5356982",
+   "title": "تنديد كويتي باعتداءات فصائل عراقية",
+   "title_en": "Kuwaiti denunciation of Iraqi factions' aggressions",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925354_0.jpeg.webp?VersionId=OQwPq4Lpilfmgvu55q8lf5f5wmZNISSh",
+   "published_at": "2026-12-26T01:59:41Z",
+   "via": "rss",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "اعتداءات فصائل عراقية",
+     "text_en": "aggressions of Iraqi factions",
+     "why_ar": "يصف الهجوم بالاعتداء وينسبه لفصائل عراقية عامة",
+     "why_en": "Labels the attack aggression and attributes it broadly to Iraqi factions"
+    }
+   ],
+   "framing_ar": "يقدم الهجوم انتهاكاً لسيادة الكويت مع التركيز على بيانها ومطالبتها لبغداد.",
+   "framing_en": "Frames the attack as a violation of Kuwaiti sovereignty, centred on Kuwait's statement and demands on Baghdad."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5356954",
+   "title": "السعودية: استهداف الكويت تصعيد خطير يقوض أمن المنطقة",
+   "title_en": "Saudi Arabia: Targeting Kuwait is a dangerous escalation undermining regional security",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925303.jpeg.webp?VersionId=mVeQJSrJgEaXI3_naY2coJzooDL_u1gZ",
+   "published_at": "2026-12-25T20:17:51Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "أمن الكويت ودول الخليج جزء لا يتجزأ",
+     "text_en": "the security of Kuwait and the Gulf states is indivisible",
+     "why_ar": "يربط الهجوم بأمن الخليج كله",
+     "why_en": "Ties the attack to the security of the whole Gulf"
+    }
+   ],
+   "framing_ar": "يبرز التضامن السعودي الخليجي مع الكويت في مواجهة تصعيد خطير.",
+   "framing_en": "Highlights Saudi and Gulf solidarity with Kuwait against a dangerous escalation."
+  },
   {
    "outlet_id": "bbc-news-arabic",
    "url": "https://www.bbc.com/arabic/articles/cw244nqqnqn6o?at_medium=RSS&at_campaign=rss",
@@ -63,12 +111,18 @@
     {
      "text": "نفّذ مجاهدونا",
      "text_en": "our mujahideen carried out",
-     "why_ar": "لغة دينية تمجيدية من بيان الكتائب المقتبس",
-     "why_en": "Glorifying religious language quoted from the group's statement"
+     "why_ar": "اقتباس من الكتائب يضفي طابعاً جهادياً",
+     "why_en": "Quoted Kataib wording giving a holy-warrior gloss"
+    },
+    {
+     "text": "الاعتداءات الآثمة",
+     "text_en": "the sinful aggressions",
+     "why_ar": "اقتباس من الخارجية الكويتية ذو حمولة أخلاقية",
+     "why_en": "Quoted Kuwaiti wording with moral condemnation"
     }
    ],
-   "framing_ar": "يقدم الهجوم كرد انتقامي ضمن صراع أمريكي إيراني وضغوط بغداد على الفصائل.",
-   "framing_en": "Frames the attack as retaliation within a US-Iran conflict and Baghdad's pressure on factions."
+   "framing_ar": "يضع الهجوم في سياق الرد على ضربة في العراق والحرب الأمريكية الإيرانية وضغوط بغداد على الفصائل.",
+   "framing_en": "Places the attack in the context of retaliation for a strike in Iraq, the US-Iran war and Baghdad's pressure on factions."
   },
   {
    "outlet_id": "i24news-arabic",
@@ -86,12 +140,12 @@
     {
      "text": "الميليشيا المدعومة من إيران",
      "text_en": "the Iran-backed militia",
-     "why_ar": "يربط الجماعة بإيران ويصفها بالميليشيا",
-     "why_en": "Labels the group a militia and ties it to Iran"
+     "why_ar": "يصف الكتائب بالميليشيا ويبرز ارتباطها بإيران",
+     "why_en": "Calls the group a militia and stresses its Iran link"
     }
    ],
-   "framing_ar": "يركز على تبني ميليشيا مدعومة من إيران وعلى نمط هجمات متكررة من العراق.",
-   "framing_en": "Focuses on an Iran-backed militia's claim and a pattern of repeated attacks from Iraq."
+   "framing_ar": "يقدم الهجوم ضمن سلسلة هجمات من العراق منذ الحرب على إيران مع إبراز الدعم الإيراني للكتائب.",
+   "framing_en": "Presents the attack as part of a series from Iraq since the war on Iran, stressing Iranian backing."
   },
   {
    "outlet_id": "sky-news-arabia",
@@ -105,14 +159,14 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "تصعيدا خطيرا يقوض أمن واستقرار المنطقة",
-     "text_en": "a dangerous escalation undermining regional security and stability",
-     "why_ar": "اقتباس مطول للغة الإدانة الكويتية",
-     "why_en": "Extensive quoting of Kuwait's condemnatory language"
+     "text": "العدوان الأميركي الأخير على العراق",
+     "text_en": "the latest American aggression on Iraq",
+     "why_ar": "اقتباس من بيان الكتائب يصف الضربة بالعدوان",
+     "why_en": "Quoted Kataib statement calling the strike aggression"
     }
    ],
-   "framing_ar": "يعرض تبني الكتائب ثم يفرد مساحة واسعة لموقف الكويت القانوني وحقها في الدفاع.",
-   "framing_en": "Reports the claim then gives wide space to Kuwait's legal stance and right to self-defence."
+   "framing_ar": "يعرض تبني الكتائب ودوافعها ثم يفصّل الإدانة الكويتية وتصدي الدفاعات الجوية.",
+   "framing_en": "Reports the Kataib claim and motive, then details Kuwait's condemnation and air-defence interception."
   },
   {
    "outlet_id": "sky-news-arabia",
@@ -122,72 +176,24 @@
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/17/1911930/1200/630/1-1911930.jpg",
    "published_at": "2026-12-25T19:04:45Z",
    "via": "rss",
-   "emotion": 45,
+   "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "الهجمات العدوانية",
      "text_en": "the aggressive attacks",
-     "why_ar": "وصف إدانة رسمي يتبناه الخبر",
-     "why_en": "Official condemnatory label carried uncritically"
+     "why_ar": "وصف إدانة قوي من البيان الإماراتي",
+     "why_en": "Strong condemnatory term from the UAE statement"
     },
     {
      "text": "دولة الكويت الشقيقة",
      "text_en": "the sisterly State of Kuwait",
-     "why_ar": "لغة تضامن أخوية",
-     "why_en": "Fraternal solidarity language"
+     "why_ar": "يؤكد رابطة الأخوة والتضامن",
+     "why_en": "Emphasises fraternal bonds and solidarity"
     }
    ],
-   "framing_ar": "خبر يقتصر على بيان التضامن الإماراتي مع الكويت.",
-   "framing_en": "Limited to the UAE's statement of solidarity with Kuwait."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5356954",
-   "title": "السعودية: استهداف الكويت تصعيد خطير يقوض أمن المنطقة",
-   "title_en": "Saudi Arabia: Targeting Kuwait is a dangerous escalation undermining regional security",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925303.jpeg.webp?VersionId=mVeQJSrJgEaXI3_naY2coJzooDL_u1gZ",
-   "published_at": "2026-12-25T20:17:51Z",
-   "via": "rss",
-   "emotion": 35,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "انتهاكاً صارخاً لسيادة دولة الكويت",
-     "text_en": "a flagrant violation of Kuwait's sovereignty",
-     "why_ar": "لغة إدانة رسمية مقتبسة",
-     "why_en": "Quoted official condemnatory language"
-    }
-   ],
-   "framing_ar": "يقدم الحدث من زاوية التضامن السعودي وأمن الخليج الموحد دون ذكر المتبني.",
-   "framing_en": "Frames the event through Saudi solidarity and unified Gulf security, without naming the claimant."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5356887",
-   "title": "الكويت تدين اعتداءات فصائل عراقية وتحث بغداد على اتخاذ ما يلزم لعدم تكرارها",
-   "title_en": "Kuwait condemns attacks by Iraqi factions and urges Baghdad to prevent a repeat",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925156.jpeg.webp?VersionId=AFXFdLJuZ06ycb8FMkTTRyVhN1NXZVxp",
-   "published_at": "2026-12-25T17:00:15Z",
-   "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "أقوى حليف مسلح لإيران في العراق",
-     "text_en": "Iran's strongest armed ally in Iraq",
-     "why_ar": "يبرز ارتباط الجماعة بإيران",
-     "why_en": "Highlights the group's link to Iran"
-    },
-    {
-     "text": "أبدت الجماعة تحدياً",
-     "text_en": "the group showed defiance",
-     "why_ar": "يصور الجماعة متمردة على الدولة",
-     "why_en": "Casts the group as defying the state"
-    }
-   ],
-   "framing_ar": "يعرض موقف الكويت وتبني الكتائب ضمن صراع النفوذ الأمريكي الإيراني وجهود نزع السلاح.",
-   "framing_en": "Presents Kuwait's position and the claim within US-Iran rivalry and disarmament efforts."
+   "framing_ar": "يقدم الهجوم اعتداءً على دولة شقيقة ويبرز التضامن الإماراتي.",
+   "framing_en": "Frames the attack as aggression on a sisterly state, highlighting Emirati solidarity."
   },
   {
    "outlet_id": "al-mayadeen",
@@ -198,18 +204,18 @@
    "publisher_url": "https://www.almayadeen.net/news/politics/%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D9%86%D8%A7-%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%B1%D8%AF%D8%A7-%D8%B9%D9%84%D9%89",
    "published_at": "2026-12-25T20:03:23Z",
    "via": "google_news",
-   "emotion": 50,
+   "emotion": 55,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "العدوان على العراق",
      "text_en": "the aggression on Iraq",
-     "why_ar": "يتبنى رواية الكتائب ويصف الضربة الأمريكية بالعدوان",
-     "why_en": "Adopts the group's narrative, calling the US strike aggression"
+     "why_ar": "يقدم الهجوم رداً مشروعاً على عدوان",
+     "why_en": "Presents the attack as a response to aggression"
     }
    ],
-   "framing_ar": "يقدم الهجوم بصوت الكتائب كرد مشروع على عدوان أمريكي.",
-   "framing_en": "Presents the attack in the group's voice as a response to US aggression.",
+   "framing_ar": "يتبنى رواية الكتائب بأن الهدف قاعدة أمريكية والدافع الرد على عدوان.",
+   "framing_en": "Carries the Kataib version that a US base was targeted in response to aggression.",
    "photo": "",
    "photo_tries": 1
   },
@@ -217,7 +223,7 @@
    "outlet_id": "al-arabiya",
    "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxQS3Qzb0pWWjdnUXJySktvWGI5dF9TSXZuQnBmRmZDYnFJbG1mbFhhWFBhOW5IMXphUmJYcWlQVi1TVnZ1NmRITVgxbWthZ2ZNaVdqandJUHZma0dkUmxtNFY0eXFJNl9ZaF9HU0lOOGJiYW1HVDRjbnIxNUtMT09TcGRady0zdlBPUVE1UmdIa2dkYW1sM2FkV1phaFpHNVdXbnRXeDQtWkxXYVZ3dXhMUWZIa0x2M0VSeFdCZFp0TmYzM2p4RXpISUFsZWczMVVSUnhkeFhBQnVZZ1ZjT2tfM05TSExuelh4bnM4dW0tUDJ0UEZKY2VIZWtuY2U3R3VuakZ4anIxY0k5NXV0ZWUzQndld2dYdDVPRnZLMDhUSWJDalF4Y1hPaDlJQ0s3UUdMX1Q0WHdKb1o1Tl91djNLNEQtS1dlenFlbFVkNEZ6NWpCa3Jlb24ybkVMNTZVamc3UExHdmpiMWk0eXpwRjIxZG9wRjg3N0lHSlVXaV9USmc3ZGNWNDBwVU9ZUVJscWFFZ3R0Q2VCdzVqUXM3b3hhSWEtV1E2c2hCTzExWWtRSTdCNFJ5akprX2NPMFBpWUJ0Yk9VZVpkN3Q3MzloeWdISnZxeVpSUU02S3QzR3lzbUhBb1VMVkRuMmZGUktRMzlzczNxMmVJUHhzNTZyakZfTk0xUWlnTl81VDJWQUtGdWRrNVprS2EzXzFwQ3pUTVBuSkFPam42eUgwb1BWZnVJLWtlYzB4eTE2eUF0MzRBalBaSGFSZDc4eVoxbFQ0M2wxb2g3YWRDNm4wMURDb1Zla2xjcU04Y2sxclVZeNIB8gRBVV95cUxQS2dGS29zVWxzcXhMamZma3hWdnhpN1R5V2tCRWsybDh1YU1WVHhtVmRnYm91MlhJTXFvU1JFM1pGLWFqemEwWnl0ZDBfamVOeU9tal8tMGx5eTRvbkdMdHdQYTEyRXdUTEdiX0F0cGROMVd2QkoySjVuNFllM2xBbDV1Tmc1YzA4eGx3Z0k5NVFNN3Z5TTRrU3Q3N25HZ05fWkJIOXVnWHJzb0RMY2tUdzNyckg3TGtpekRuZTNPUG85TW9USkQ4bEhuUE5YOTNBZzJFVDBhMXQtUjBIaTFHUWJfa0t6MTM4a3ZVT3kxN0RpNzVRLVR0Z2lSMGc4cWUwNGRIcl90SDRTb1J0bkJHMy1BaG9sYUpaSlJRUVZJU29LTFF4M2phcHF0RGtKWmNwbFdSYkc3TkJRcHllVUNtNWtsUDl6QXFDM1BRbmd5TzZSaWhreUg4Q3RoSlQxVnF2cHdRZXYwQ0lNcXNqVmtnOXJKenpJMTVZTzE1X2hQbGJpMThwTlhmbzUwYkwxZEdDb214MHE2aWpNNXA2X0taR0djSWlwb09odEtxZkFvMHhrVHp1aGZHNnJaYWFNSjBzVTdYajZJMmQtN3hYYzV6UXNIcEFCdmpXSnJxRjNhZHpjallXUndqSmFjampKM3JUM0RCOEU4WWctTFB0Y09lb3NsS3Zlei05NThmbnRWVFJBcjNxTTh1eWpHRXpPclRfczIyX1dKdm1ybEdxaHdONE9ETWg2UFhoN1hKTkxpbnQzYy0tSU1xMW0tZWh4aTRCeFlwcG5JYWJYajZUUFVpWG5SLXpwMjJHMHhXdFMzaW90Zw?oc=5",
    "title": "السعودية: الاعتداء على الكويت انتهاك صارخ للسيادة وتصعيد يقوض أمن المنطقة",
-   "title_en": "Saudi Arabia: Attack on Kuwait a flagrant violation of sovereignty and escalation undermining regional security",
+   "title_en": "Saudi Arabia: The aggression on Kuwait is a flagrant violation of sovereignty and an escalation undermining regional security",
    "image": "",
    "publisher_url": "https://www.alarabiya.net/saudi-today/2026/12/26/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7-%D8%B5%D8%A7%D8%B1%D8%AE%D8%A7-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%8A%D9%82%D9%88%D8%B6-%D8%A7%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-",
    "published_at": "2026-12-25T20:02:00Z",
@@ -227,13 +233,13 @@
    "loaded_phrases": [
     {
      "text": "انتهاك صارخ للسيادة",
-     "text_en": "a flagrant violation of sovereignty",
-     "why_ar": "لغة إدانة رسمية في العنوان",
-     "why_en": "Official condemnatory language in the headline"
+     "text_en": "flagrant violation of sovereignty",
+     "why_ar": "لغة إدانة حادة",
+     "why_en": "Sharp condemnatory language"
     }
    ],
-   "framing_ar": "يبرز الإدانة السعودية للهجوم.",
-   "framing_en": "Highlights Saudi condemnation of the attack.",
+   "framing_ar": "يبرز الموقف السعودي المدين للهجوم تصعيداً إقليمياً.",
+   "framing_en": "Highlights the Saudi condemnation of the attack as regional escalation.",
    "photo": "",
    "photo_tries": 1
   },
@@ -241,7 +247,7 @@
    "outlet_id": "al-arabiya",
    "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxQNTJqUEdBelJ0dE4xWFp4NjBzUExhRm5WNDhLVzQ1Uk01TUlNTnAyM3pWOENBWXdwbGl1VVEzaV90R056WXFPNG8tdU5GcFoydmo2TkRLenhPTkxQVlN2MnpycF9aUHVnUVY3V1dDYkRZN0Q1LU5LZ3JpckIxeUpldG56OHYwV2l3cXdmUmdyRVJZWnJWZnUySDRVMW9vOUVBRmFEcXVoOWY0cjQxWDdUQi1VVU1xeVNvRmF4VHZoRGZ2cERSREQzdXFPdmdsYzIzYW9seGl5OFFZSFd4aXdOcHVFdGl1NUpsaXZGMklqSlNKOGxRcVNWYmxnVlUtUzhiZnRldzJhLTdqY3VBQkVySDlVc0R0Z3VGT1VseDh6eEhLM1V6bVBxMjZ5MDdrSktxLTJCTUhLdVl6U0M4OHNPZGVjSlVndG9pMlFBWC0zTzc5bTZLXzhmc3VGQVZ4cllXRVoycHd6OUV4eWlVRlh6MzVadzBPVWtvcERTX1R6ZGp0amJTWFlUNjJuRnNZNVctQ1czb2VNc1BseTBkV2xkblBrTzJfd2R4MGxMWjhqSkRpTUM2cjlFbnpXZ2YwbGlHNUl4Y1FQY0NqcmI1Q3JVd2MxVEN2VEJLWGFVOGVFT2tCZHNObEdYcHE0dFVmaGt5TjVNdkRyMllPOW12MV9Qc1pKek1qUHBBVW1wamlaVWN0TWtrSTR0RDY4RzBGeDVfalhheEs1bnB2d01FM1JQandkTy1kWGJfdnVuajlSZWotMXg3VUF0SHJRQVY3QVR0QTk4UWFtM3AtYmZGU2J4S2tqb3JwY0NGLW5LSkQ5eHRZd0ZSUE53X2NCcWo5VTV5dndiNEFLTGp5bUUwLWo1UXAxb3RMdlVZc0gycm930gGjBUFVX3lxTE9yRXlQVlZXMXlJeEN4WEozVFM4X3AybmFxeWtMNUdqRnVVdjl4N0xTUUk1amNzc19SLUNTZE9CX2tkUGlFZ2FCcjBVTUNDa24wQUZtSDN1NHZsR0VqcTJ1bTMwZ0J1d3RkZVRKVlRVZ091Y0ZYbXQxQnJPYlloUldJTmxfcVJYVk5XU0VqdDVqQ1BBUTJXd0ROZVRON3lvLWhhMEVIblBrZXE2Q3lhMjZxbko5SnZRS1ZsTXpOdVdVdFlWaVJxWTU2dlpXb0pweVR1dWRPdnZlUEhSNmhDeXFRcVk5Z0xCOFFZNVowYm9hNFM1V3BlYWViQ1g5QmhLdnYzTExfSVQwMGdoaUY1Y3RwdFpQUEppRzdvYTBMNG11SW1YWUhZTFJ3SGw2N2VyY255RHRfSEI4MnNtY2ZhbHBEeVNacGRrQkdmbXZpVWpnbGdDNllESld2dExfXzAwZDVDYUtfWUQ5X0NLN2tSZFpnRU9Xcy1Cdi02bVdaOHdXTjREOFU5VHBzTU5oejNuckhRSjBybXNxLTkwM3VmVGZRN1ZDLVNWNmlobFBFWG5BaHlRWmF4cWh0cGhrdHI2MlR6a1JjaW95am9rcGFTWFUyZDdwbGVXWGdzY2xNelk2V29odzFFOF9GUXc0MnRMc0ZwTWpXVWNRYi05WUY0R2o1OHJ5VHdMaGZ2eGJCbUl6X2VrV0FqRVdRRmJ6SGthck42Rm85YVNsZGVTWGNMMzg5U0kzNXlDeXRVMnhKU1QtRjBKOU96QVA3VlBIOEZxTE1wSWM0dWV5QVhKTVVVOHRIM2dCQUFiUE9LUHVsai03OFZlc3diX2JJaUhGQ2Q1WFEwajdoUDhGNVdiY3ZCTmdvaUVqV2Rwdi1UQjk5el9CWFoxQQ?oc=5",
    "title": "الكويت تدين اعتداءات ميليشيا عراقية استهدفت أراضيها وتعتبره انتهاكاً صارخاً للسيادة",
-   "title_en": "Kuwait condemns Iraqi militia attacks on its territory, calls it a flagrant violation of sovereignty",
+   "title_en": "Kuwait condemns Iraqi militia aggressions that targeted its territory, deeming it a flagrant violation of sovereignty",
    "image": "",
    "publisher_url": "https://www.alarabiya.net/arab-and-world/gulf/2026/12/25/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%A7%D8%B1%D8%A7%D8%B6%D9%8A%D9%87%D8%A7-%D9%88%D8%AA%D8%B9%D8%AA%D8%A8%D8%B1%D9%87-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D8%B5%D8%A7%D8%B1%D8%AE-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9",
    "published_at": "2026-12-25T16:43:00Z",
@@ -250,14 +256,14 @@
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "ميليشيا عراقية",
-     "text_en": "Iraqi militia",
-     "why_ar": "تسمية سلبية للفاعل",
-     "why_en": "Negative label for the perpetrator"
+     "text": "اعتداءات ميليشيا عراقية",
+     "text_en": "aggressions of an Iraqi militia",
+     "why_ar": "يصف المنفذين بالميليشيا والهجوم بالاعتداء",
+     "why_en": "Labels the perpetrators a militia and the attack aggression"
     }
    ],
-   "framing_ar": "يقدم الهجوم اعتداء ميليشياوياً على سيادة الكويت.",
-   "framing_en": "Frames the attack as a militia assault on Kuwaiti sovereignty.",
+   "framing_ar": "يقدم الهجوم اعتداءً من ميليشيا عراقية على سيادة الكويت.",
+   "framing_en": "Frames the attack as an Iraqi militia's assault on Kuwaiti sovereignty.",
    "photo": "",
    "photo_tries": 1
   },
@@ -271,62 +277,62 @@
    "photo": "https://cdn.al-ain.com/images/2026/12/25/113-224537-uae-kuwait-condemn-attack_700x400.jpg",
    "published_at": "2026-12-25T18:45:37Z",
    "via": "google_news",
-   "emotion": 45,
+   "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "الاعتداءات الآثمة",
-     "text_en": "the sinful aggressions",
-     "why_ar": "وصف أخلاقي مقتبس من البيان الكويتي",
-     "why_en": "Moralising label quoted from Kuwait's statement"
-    },
-    {
      "text": "الهجمات العدوانية",
      "text_en": "the aggressive attacks",
-     "why_ar": "لغة إدانة رسمية",
-     "why_en": "Official condemnatory language"
+     "why_ar": "وصف إدانة من البيان الإماراتي",
+     "why_en": "Condemnatory term from the UAE statement"
+    },
+    {
+     "text": "الاعتداءات الآثمة",
+     "text_en": "the sinful aggressions",
+     "why_ar": "اقتباس كويتي بحمولة أخلاقية",
+     "why_en": "Quoted Kuwaiti wording with moral weight"
     }
    ],
-   "framing_ar": "يركز على الإدانة الإماراتية والكويتية دون ذكر المتبني.",
-   "framing_en": "Focuses on Emirati and Kuwaiti condemnation without naming the claimant."
+   "framing_ar": "يركز على الإدانة الإماراتية والكويتية دون ذكر دوافع المنفذين.",
+   "framing_en": "Focuses on UAE and Kuwaiti condemnation without mentioning the attackers' motives."
   },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zeXJJY1JKYTV2eE5wYW1obzlBSXBmZm1SRmppTVd6UDBwaVhKUkhJQUhWZDBad2stc3AzSkhidTRDM2VRTWhIUWpldzAyX2Zzc05yOU1XS2ZFbk5jS1E?oc=5",
-   "title": "الكويت تكشف نقطة انطلاق أحدث هجوم على أراضيها",
+   "title": "الكويت تكشف عن نقطة انطلاق أحدث هجوم على أراضيها",
    "title_en": "Kuwait reveals launch point of latest attack on its territory",
    "image": "",
    "publisher_url": "https://al-ain.com/article/new-kuwait-attack-iraq",
    "photo": "https://cdn.al-ain.com/images/2026/12/25/113-213134-new-kuwait-attack-iraq_700x400.jpg",
    "published_at": "2026-12-25T17:31:34Z",
    "via": "google_news",
-   "emotion": 35,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "الاعتداءات الآثمة",
      "text_en": "the sinful aggressions",
-     "why_ar": "وصف أخلاقي مقتبس",
-     "why_en": "Quoted moralising label"
+     "why_ar": "اقتباس كويتي بحمولة أخلاقية",
+     "why_en": "Quoted Kuwaiti wording with moral weight"
     }
    ],
-   "framing_ar": "يبرز اتهام الكويت للعراق كمنطلق للهجوم ويذكر التبني باقتضاب.",
-   "framing_en": "Stresses Kuwait pointing to Iraq as launch point, mentioning the claim briefly."
+   "framing_ar": "يبرز اتهام الكويت للعراق منطلقاً للهجوم ويذكر تبني الكتائب في سطر أخير.",
+   "framing_en": "Highlights Kuwait pointing to Iraq as launch point, mentioning the Kataib claim only briefly."
   },
   {
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0JMelo5ZUFCSThKRXZXbjZBWEJPek5KQUNGWDVDalVuV3dVdlV6MlFWRXhoWW1EYkFLbzNJMEVmLVphTW1ETVZtYXJQSktFejFPZ2pLOGtVOUdpbXgwc2VKcVRuTk5iNWVYSFdPeDR0YVhrVW50Y3BRUU1DT3lzR2hMZ0Q1RjAwVWpzQnh6aTVyZ3p1SGpheUpSdVFNeGpmb3Ytc3pRNHczWXRXR3o1Unk3NVRaYVZSSjBtTGxTZ1JpR3gy?oc=5",
    "title": "الكويت تتهم فصائل وميليشيات بشن هجمات بمسيّرات من الأراضي العراقية.. ماذا طلبت من بغداد؟",
-   "title_en": "Kuwait accuses factions and militias of drone attacks from Iraqi territory.. What did it ask of Baghdad?",
+   "title_en": "Kuwait accuses factions and militias of launching drone attacks from Iraqi territory.. What did it ask of Baghdad?",
    "image": "",
    "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/25/kuwait-accuses-factions-militias-launching-drone-attacks-iraqi-territory",
    "published_at": "2026-12-25T18:03:11Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يقدم الخبر كاتهام كويتي ومطالب موجهة إلى بغداد.",
-   "framing_en": "Frames the story as a Kuwaiti accusation and demands on Baghdad.",
+   "framing_ar": "ينقل الاتهام الكويتي ومطالبها لبغداد بصيغة إخبارية.",
+   "framing_en": "Relays Kuwait's accusation and its demands on Baghdad in news style.",
    "photo": "",
    "photo_tries": 1
   },
@@ -334,45 +340,31 @@
    "outlet_id": "cnn-arabic",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVnZCc1VuSWZ2N3hZYm9UaXBQVnN5bUxYNzdwdFZuazhHR0loalpWY2JGYzlhczBVeVhadUxLSW5KX090Y1FtXzVUM3ZmenczX2JYWWx6Mm5pbkhFMGIzaTBINkpPeTVXbktIT2Q2NnFjakN6NWU4X1owT1VBNG9nc21FV0xlMHlDeUFRSVV1OE8xeUZSd1M2TFRvVUliN0pwak55TG55YUZ4Z1dGeElmb1FYWVRQc1ZieG1IMQ?oc=5",
    "title": "الجيش الكويتي يعلن التصدي لهجمات بمسيّرات \"معادية\" ويوجّه تنبيهًا",
-   "title_en": "Kuwaiti army announces repelling \"hostile\" drone attacks and issues an alert",
+   "title_en": "Kuwaiti army announces countering \"hostile\" drone attacks and issues an alert",
    "image": "",
    "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/24/kuwaiti-army-intercepted-attacks-hostile-drones-and-issues-warning",
    "published_at": "2026-12-24T17:52:04Z",
    "via": "google_news",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يركز على الجانب الدفاعي العسكري الكويتي.",
-   "framing_en": "Focuses on Kuwait's military defensive response.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "al-jazeera-arabic",
-   "url": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa-%d8%aa%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a%d9%87%d8%a7?traffic_source=rss",
-   "title": "الكويت تدين الهجمات على أراضيها وكتائب حزب الله العراقية تتبناها",
-   "title_en": "Kuwait condemns attacks on its territory and Iraq's Kataib Hezbollah claims them",
-   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/kuw-1798227734.jpg?resize=1920%2C1280&quality=80",
-   "published_at": "2026-12-25T17:43:09Z",
-   "via": "rss",
-   "emotion": 30,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "آثمة",
-     "text_en": "sinful",
-     "why_ar": "وصف أخلاقي مقتبس من البيان الكويتي",
-     "why_en": "Moralising term quoted from Kuwait's statement"
+     "text": "معادية",
+     "text_en": "hostile",
+     "why_ar": "وصف الجيش الكويتي موضوع بين علامتي تنصيص",
+     "why_en": "Kuwaiti army's term, set in quotation marks"
     }
    ],
-   "framing_ar": "يعرض الإدانة الكويتية والسعودية وبيان الكتائب جنباً إلى جنب.",
-   "framing_en": "Sets Kuwaiti and Saudi condemnation alongside the group's claim."
+   "framing_ar": "يركز على الجانب الدفاعي وتحذير السكان.",
+   "framing_en": "Focuses on the defensive response and the alert to residents.",
+   "photo": "",
+   "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "تعرضت الكويت لهجمات بطائرات مسيّرة مساء الخميس انطلاقاً من الأراضي العراقية",
-   "text_en": "Kuwait was hit by drone attacks on Thursday evening launched from Iraqi territory",
+   "text_ar": "تعرضت الكويت لهجوم بطائرات مسيّرة مساء الخميس.",
+   "text_en": "Kuwait was hit by a drone attack on Thursday evening.",
    "highlights_ar": [
     "الكويت",
     "بطائرات مسيّرة",
@@ -380,59 +372,55 @@
    ],
    "highlights_en": [
     "Kuwait",
-    "drone attacks",
+    "drone attack",
     "Thursday"
    ]
   },
   {
-   "text_ar": "أعلنت كتائب حزب الله العراقية الجمعة مسؤوليتها عن الهجوم",
-   "text_en": "Kataib Hezbollah claimed responsibility for the attack on Friday",
+   "text_ar": "انطلق الهجوم من الأراضي العراقية بحسب الخارجية الكويتية.",
+   "text_en": "According to Kuwait's foreign ministry, the attack was launched from Iraqi territory.",
    "highlights_ar": [
-    "كتائب حزب الله العراقية",
-    "مسؤوليتها"
-   ],
-   "highlights_en": [
-    "Kataib Hezbollah",
-    "responsibility"
-   ]
-  },
-  {
-   "text_ar": "حثت الخارجية الكويتية الحكومة العراقية على وقف الهجمات ومنع تكرارها",
-   "text_en": "Kuwait's foreign ministry urged the Iraqi government to stop the attacks and prevent a repeat",
-   "highlights_ar": [
-    "الخارجية الكويتية",
-    "الحكومة العراقية"
+    "الأراضي العراقية",
+    "الخارجية الكويتية"
    ],
    "highlights_en": [
     "Kuwait's foreign ministry",
-    "Iraqi government"
+    "Iraqi territory"
    ]
   },
   {
-   "text_ar": "أدانت السعودية والإمارات الهجمات واعتبرتاها انتهاكاً صارخاً لسيادة الكويت",
-   "text_en": "Saudi Arabia and the UAE condemned the attacks as a flagrant violation of Kuwait's sovereignty",
+   "text_ar": "حثت الكويت الحكومة العراقية على وقف الاعتداءات ومنع تكرارها.",
+   "text_en": "Kuwait urged the Iraqi government to stop the attacks and prevent their repetition.",
    "highlights_ar": [
-    "السعودية",
-    "الإمارات",
-    "انتهاكاً صارخاً"
+    "الحكومة العراقية",
+    "وقف الاعتداءات"
    ],
    "highlights_en": [
-    "Saudi Arabia",
-    "UAE",
-    "flagrant violation"
+    "Iraqi government",
+    "stop the attacks"
+   ]
+  },
+  {
+   "text_ar": "أعلنت كتائب حزب الله العراقية يوم الجمعة مسؤوليتها عن الهجوم، ولم تنفِ أي وسيلة ذلك.",
+   "text_en": "Kataib Hezbollah claimed responsibility on Friday; no outlet contested this.",
+   "highlights_ar": [
+    "كتائب حزب الله العراقية",
+    "الجمعة"
+   ],
+   "highlights_en": [
+    "Kataib Hezbollah",
+    "Friday"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الهجوم استهدف قاعدة أمريكية في الكويت رداً على عدوان أمريكي انطلق منها",
-   "claim_en": "The attack targeted a US base in Kuwait in response to US aggression launched from it",
+   "claim_ar": "الهجوم استهدف قاعدة أمريكية في الكويت رداً على عدوان أمريكي على العراق انطلق منها",
+   "claim_en": "The attack targeted a US base in Kuwait in response to US aggression on Iraq launched from there",
    "asserted_by": [
     "european",
     "iran-allies",
     "israel",
-    "qatar",
-    "saudi-arabia",
     "uae"
    ],
    "disputed_by": [
@@ -441,9 +429,7 @@
     "united-states"
    ],
    "asserted_by_outlets": [
-    "al-jazeera-arabic",
     "al-mayadeen",
-    "asharq-al-awsat",
     "bbc-news-arabic",
     "i24news-arabic",
     "sky-news-arabia"
@@ -451,93 +437,32 @@
    "disputed_by_outlets": [
     "al-ain-news",
     "al-arabiya",
+    "asharq-al-awsat",
     "cnn-arabic"
    ]
   },
   {
-   "claim_ar": "ضربة الإثنين في جنوب العراق قتلت قيادياً في الكتائب وثلاثة إيرانيين",
-   "claim_en": "Monday's strike in southern Iraq killed a Kataib commander and three Iranians",
+   "claim_ar": "جاء الهجوم رداً على ضربة قتلت قيادياً في الكتائب وثلاثة إيرانيين واتهمت إيران واشنطن بها",
+   "claim_en": "The attack answered a strike that killed a Kataib commander and three Iranians, which Iran blamed on Washington",
    "asserted_by": [
     "european",
     "uae"
    ],
    "disputed_by": [
-    "saudi-arabia"
+    "saudi-arabia",
+    "uae"
    ],
    "asserted_by_outlets": [
     "bbc-news-arabic",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": [
-    "asharq-al-awsat"
-   ]
-  },
-  {
-   "claim_ar": "أربعة آلاف عنصر من الكتائب التزموا أمر الحكومة العراقية",
-   "claim_en": "Four thousand Kataib members complied with the Iraqi government's order",
-   "asserted_by": [
-    "european"
-   ],
-   "disputed_by": [
-    "saudi-arabia"
-   ],
-   "asserted_by_outlets": [
-    "bbc-news-arabic"
-   ],
-   "disputed_by_outlets": [
+    "al-ain-news",
     "asharq-al-awsat"
    ]
   }
  ],
  "word_choices": [
-  {
-   "concept_ar": "منفذو الهجوم",
-   "concept_en": "The attackers",
-   "terms": [
-    {
-     "term": "ميليشيات",
-     "term_en": "militias",
-     "camps": [
-      "israel",
-      "saudi-arabia",
-      "uae",
-      "united-states"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "al-arabiya",
-      "asharq-al-awsat",
-      "cnn-arabic",
-      "i24news-arabic",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "جماعات مسلحة",
-     "term_en": "armed groups",
-     "camps": [
-      "european",
-      "qatar",
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "al-jazeera-arabic",
-      "bbc-news-arabic"
-     ]
-    },
-    {
-     "term": "مجاهدونا",
-     "term_en": "our mujahideen",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "bbc-news-arabic"
-     ]
-    }
-   ]
-  },
   {
    "concept_ar": "الهجوم على الكويت",
    "concept_en": "The attack on Kuwait",
@@ -546,12 +471,12 @@
      "term": "الاعتداءات الآثمة",
      "term_en": "the sinful aggressions",
      "camps": [
-      "qatar",
+      "european",
       "uae"
      ],
      "outlets": [
       "al-ain-news",
-      "al-jazeera-arabic"
+      "bbc-news-arabic"
      ]
     },
     {
@@ -570,10 +495,79 @@
      "term_en": "operation",
      "camps": [
       "european",
+      "iran-allies",
       "uae"
      ],
      "outlets": [
+      "al-mayadeen",
       "bbc-news-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "هجوم بمسيّرات",
+     "term_en": "drone attack",
+     "camps": [
+      "european",
+      "israel",
+      "united-states"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "cnn-arabic",
+      "i24news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الجماعة المنفذة",
+   "concept_en": "The perpetrating group",
+   "terms": [
+    {
+     "term": "ميليشيا عراقية",
+     "term_en": "Iraqi militia",
+     "camps": [
+      "israel",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "فصائل عراقية",
+     "term_en": "Iraqi factions",
+     "camps": [
+      "saudi-arabia",
+      "united-states"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "مجاهدونا",
+     "term_en": "our mujahideen",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "كتائب حزب الله",
+     "term_en": "Kataib Hezbollah",
+     "camps": [
+      "iran-allies",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "al-mayadeen",
       "sky-news-arabia"
      ]
     }
@@ -585,12 +579,16 @@
    "terms": [
     {
      "term": "العدوان الأميركي",
-     "term_en": "American aggression",
+     "term_en": "the American aggression",
      "camps": [
-      "iran-allies"
+      "european",
+      "iran-allies",
+      "uae"
      ],
      "outlets": [
-      "al-mayadeen"
+      "al-mayadeen",
+      "bbc-news-arabic",
+      "sky-news-arabia"
      ]
     },
     {
@@ -604,34 +602,33 @@
       "bbc-news-arabic",
       "sky-news-arabia"
      ]
-    },
-    {
-     "term": "هجوم",
-     "term_en": "attack",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
     }
    ]
   }
  ],
  "blame_map": [
   {
+   "camp": "saudi-arabia",
+   "villain_ar": "فصائل وميليشيات مسلحة في العراق",
+   "villain_en": "Armed factions and militias in Iraq",
+   "victim_ar": "الكويت وأمن الخليج",
+   "victim_en": "Kuwait and Gulf security",
+   "hero_ar": "الدفاعات الكويتية والتضامن السعودي",
+   "hero_en": "Kuwaiti air defences and Saudi solidarity"
+  },
+  {
    "camp": "european",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
+   "victim_ar": "الكويت",
+   "victim_en": "Kuwait",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "israel",
    "villain_ar": "الميليشيا المدعومة من إيران",
-   "villain_en": "Iran-backed militia",
+   "villain_en": "The Iran-backed militia",
    "victim_ar": "الكويت",
    "victim_en": "Kuwait",
    "hero_ar": "لا أحد",
@@ -639,21 +636,12 @@
   },
   {
    "camp": "uae",
-   "villain_ar": "الفصائل والميليشيات المسلحة من العراق",
-   "villain_en": "Armed factions and militias from Iraq",
-   "victim_ar": "الكويت",
-   "victim_en": "Kuwait",
-   "hero_ar": "الدفاعات الجوية الكويتية",
-   "hero_en": "Kuwaiti air defences"
-  },
-  {
-   "camp": "saudi-arabia",
-   "villain_ar": "ميليشيات عراقية",
-   "villain_en": "Iraqi militias",
-   "victim_ar": "الكويت وأمن الخليج",
-   "victim_en": "Kuwait and Gulf security",
-   "hero_ar": "التضامن الخليجي بقيادة السعودية",
-   "hero_en": "Gulf solidarity led by Saudi Arabia"
+   "villain_ar": "جماعات مسلحة من العراق",
+   "villain_en": "Armed groups from Iraq",
+   "victim_ar": "الكويت الشقيقة",
+   "victim_en": "Sisterly Kuwait",
+   "hero_ar": "الدفاعات الكويتية والتضامن الإماراتي",
+   "hero_en": "Kuwaiti air defences and Emirati solidarity"
   },
   {
    "camp": "iran-allies",
@@ -672,22 +660,13 @@
    "victim_en": "Kuwait",
    "hero_ar": "الجيش الكويتي",
    "hero_en": "The Kuwaiti army"
-  },
-  {
-   "camp": "qatar",
-   "villain_ar": "جماعات مسلحة من العراق",
-   "villain_en": "Armed groups from Iraq",
-   "victim_ar": "الكويت",
-   "victim_en": "Kuwait",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "al-mayadeen",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Iran-backed Kataib Hezbollah claimed the attack; Iranians were killed in the prior strike).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (كتائب حزب الله المدعومة من إيران تبنت الهجوم، وقُتل إيرانيون في الضربة السابقة)."
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran-backed Kataib Hezbollah claimed the attack).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (كتائب حزب الله المدعومة من إيران تبنت الهجوم)."
   }
  ],
  "quiz": {
@@ -696,113 +675,64 @@
   "camp": "iran-allies",
   "headline": "كتائب حزب الله: استهدفنا القاعدة الأميركية في الكويت رداً على العدوان على العراق",
   "headline_en": "Kataib Hezbollah: We targeted the American base in Kuwait in response to the aggression on Iraq",
-  "why_en": "The headline quotes the group in first person (\"we targeted\") and describes the attack as a response to \"the aggression on Iraq,\" presenting it as retaliation against a US base rather than an attack on Kuwait.",
-  "why_ar": "ينقل العنوان كلام الفصيل بصيغة المتكلم (\"استهدفنا\") ويصف الهجوم بأنه \"رد على العدوان على العراق\"، فيقدّمه رداً على قاعدة أميركية لا هجوماً على الكويت."
+  "why_en": "The headline quotes the group in the first person (\"we targeted\") and frames the attack as a response to \"the aggression on Iraq\", without mentioning Kuwaiti condemnation.",
+  "why_ar": "يقتبس العنوان الفصيل بصيغة المتكلم \"استهدفنا\" ويقدّم الهجوم \"رداً على العدوان على العراق\" دون ذكر الإدانة الكويتية."
+ },
+ "blindspot_check": {
+  "checked": true,
+  "found": [
+   {
+    "camp": "qatar",
+    "outlet_id": "al-jazeera-arabic",
+    "title": "الكويت تدين الهجمات على أراضيها وكتائب حزب الله العراقية تتبناها",
+    "url": "https://www.aljazeera.net/news/2026/12/25/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87%D8%A7"
+   }
+  ],
+  "blindspot": null,
+  "missing_camps": [
+   "independent"
+  ]
  },
  "visuals": {
-  "summary_en": "BBC News Arabic and Sky News Arabia showed Kataib Hezbollah itself, through flag-waving supporters or masked armed men, and i24NEWS showed a night-time blast. Asharq Al-Awsat, Al-Ain and Sky News Arabia's condemnation stories used flags, ministry emblems and a government building, and Al Jazeera used a map of Kuwait.",
-  "summary_ar": "عرضت بي بي سي عربي وسكاي نيوز عربية كتائب حزب الله نفسها عبر أنصار يلوّحون بالرايات أو مسلحين ملثمين، فيما عرضت i24NEWS انفجاراً ليلياً. أما الشرق الأوسط والعين الإخبارية وأخبار الإدانة في سكاي نيوز عربية فاستخدمت أعلاماً وشعارات وزارات ومبنى حكومياً، واستخدمت الجزيرة خريطة للكويت.",
+  "summary_en": "The Saudi and UAE outlets mostly showed state symbols — a Kuwaiti government building, national flags and the UAE foreign ministry emblem — while Sky News Arabia also showed masked armed Kataib Hezbollah fighters. BBC Arabic showed supporters waving the group's flags at night, and i24NEWS showed a blurry night-time launch or explosion.",
+  "summary_ar": "ركّزت المنابر السعودية والإماراتية في الغالب على رموز الدولة، من مبنى حكومي كويتي وأعلام وطنية وشعار وزارة الخارجية الإماراتية، بينما عرضت سكاي نيوز عربية أيضاً مقاتلين ملثمين مسلحين من كتائب حزب الله. وأظهرت بي بي سي عربي أنصاراً يلوّحون برايات الجماعة ليلاً، وعرضت i24NEWS لقطة ليلية ضبابية لإطلاق أو انفجار.",
   "by_camp": [
    {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed a Kuwaiti government building with the emir's portrait and the Saudi and Kuwaiti flags side by side, putting state solidarity in front.",
+    "line_ar": "عرضت الشرق الأوسط مبنى حكومياً كويتياً عليه صورة الأمير، وعلمي السعودية والكويت جنباً إلى جنب، مبرزةً التضامن بين الدولتين."
+   },
+   {
     "camp": "european",
-    "line_en": "BBC News Arabic showed Kataib Hezbollah supporters waving the group's flags at a night gathering.",
-    "line_ar": "عرضت بي بي سي عربي أنصاراً لكتائب حزب الله يلوّحون براياتها في تجمع ليلي."
+    "line_en": "BBC News Arabic showed Kataib Hezbollah supporters waving the group's flags at night, putting the claimant group in front.",
+    "line_ar": "عرضت بي بي سي عربي أنصار كتائب حزب الله يلوّحون براياتها ليلاً، مبرزةً الجهة المتبنية للهجوم."
    },
    {
     "camp": "israel",
-    "line_en": "i24NEWS Arabic showed a blurry night-time image of a fiery blast or launch.",
-    "line_ar": "عرضت i24NEWS عربي صورة ليلية ضبابية لانفجار أو إطلاق ناري."
+    "line_en": "i24NEWS Arabic showed a blurry night-time flash of a launch or explosion, putting the attack itself in front.",
+    "line_ar": "عرضت i24NEWS لقطة ليلية ضبابية لوميض إطلاق أو انفجار، مبرزةً الهجوم نفسه."
    },
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed masked armed Kataib Hezbollah fighters, while the condemnation stories from it and Al-Ain used the UAE Foreign Ministry emblem and the Kuwaiti flag.",
-    "line_ar": "عرضت سكاي نيوز عربية مسلحين ملثمين من كتائب حزب الله، فيما استخدمت أخبار الإدانة فيها وفي العين الإخبارية شعار وزارة الخارجية الإماراتية والعلم الكويتي."
-   },
-   {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat used the Saudi and Kuwaiti flags together and a Kuwaiti government building bearing the Emir's portrait.",
-    "line_ar": "استخدمت الشرق الأوسط العلمين السعودي والكويتي معاً ومبنى حكومياً كويتياً يحمل صورة الأمير."
-   },
-   {
-    "camp": "qatar",
-    "line_en": "Al Jazeera Arabic used a map locating Kuwait between Iraq, Saudi Arabia and the Gulf.",
-    "line_ar": "استخدمت الجزيرة خريطة تحدد موقع الكويت بين العراق والسعودية والخليج."
+    "line_en": "UAE outlets showed the UAE foreign ministry emblem and the Kuwaiti flag, while Sky News Arabia also showed masked armed Kataib Hezbollah fighters.",
+    "line_ar": "عرضت المنابر الإماراتية شعار وزارة الخارجية الإماراتية والعلم الكويتي، كما عرضت سكاي نيوز عربية مقاتلين ملثمين مسلحين من كتائب حزب الله."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/08a7/live/3ac4b9a0-00ad-11f2-857b-116d6e26972c.jpg",
-    "article_url": "https://www.bbc.com/arabic/articles/cw244nqqnqn6o?at_medium=RSS&at_campaign=rss",
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925354_0.jpeg.webp?VersionId=OQwPq4Lpilfmgvu55q8lf5f5wmZNISSh",
+    "article_url": "https://aawsat.com/node/5356982",
     "depicts": [
-     "crowds_protest",
-     "fighters_weapons"
-    ],
-    "description_en": "Men at night stand on a brick building with a minaret, waving yellow-and-green Kataib Hezbollah flags.",
-    "description_ar": "رجال يقفون ليلاً على مبنى من الطوب بجانب مئذنة ويلوّحون برايات كتائب حزب الله الصفراء والخضراء.",
-    "emphasis_en": "Puts the claiming group and its public support at the centre.",
-    "emphasis_ar": "تضع الجماعة المتبنية والتأييد الشعبي لها في الواجهة.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 1,
-    "outlet_id": "i24news-arabic",
-    "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/44/76/c6/ac/64/f6/1d/4b/a3/b7/63/b7/3d/b1/6e/b1/4476c6ac64f61d4ba3b763b73db16eb1.png",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-328750d0",
-    "depicts": [
-     "destruction",
+     "officials",
      "other"
     ],
-    "description_en": "A dark, blurry night video still showing a burst of fire, possibly a blast or launch.",
-    "description_ar": "لقطة فيديو ليلية ضبابية تظهر وهجاً نارياً قد يكون انفجاراً أو إطلاقاً.",
-    "emphasis_en": "Shows the attack as a military strike seen from a distance.",
-    "emphasis_ar": "تُظهر الهجوم كضربة عسكرية مرئية من بعيد.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 2,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v3/2026/12/16/1911678/1200/630/1-1911678.jpeg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913726-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%AA%D8%A8%D9%86%D9%89-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
-    "depicts": [
-     "fighters_weapons",
-     "military_hardware"
-    ],
-    "description_en": "Masked fighters with rifles stand by a pickup mounted with a heavy gun and a Kataib Hezbollah flag.",
-    "description_ar": "مسلحون ملثمون يحملون بنادق بجانب شاحنة مزودة برشاش ثقيل وراية كتائب حزب الله.",
-    "emphasis_en": "Shows the claiming group as armed, masked men.",
-    "emphasis_ar": "تُظهر الجماعة المتبنية كمسلحين ملثمين.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 3,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/17/1911930/1200/630/1-1911930.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913713-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-    "depicts": [
-     "other"
-    ],
-    "description_en": "The emblem of the UAE Ministry of Foreign Affairs.",
-    "description_ar": "شعار وزارة الخارجية الإماراتية.",
-    "emphasis_en": "Puts the official UAE condemnation in front of the reader.",
-    "emphasis_ar": "تضع الإدانة الرسمية الإماراتية أمام القارئ.",
+    "description_en": "A Kuwaiti government building with a large portrait of the emir above its entrance.",
+    "description_ar": "مبنى حكومي كويتي تعلو مدخله صورة كبيرة للأمير.",
+    "emphasis_en": "Puts the Kuwaiti state and its leadership at the centre.",
+    "emphasis_ar": "يضع الدولة الكويتية وقيادتها في الواجهة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -810,7 +740,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 4,
+    "article_index": 1,
     "outlet_id": "asharq-al-awsat",
     "camp": "saudi-arabia",
     "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925303.jpeg.webp?VersionId=mVeQJSrJgEaXI3_naY2coJzooDL_u1gZ",
@@ -819,9 +749,9 @@
      "other"
     ],
     "description_en": "The Saudi and Kuwaiti flags flying side by side.",
-    "description_ar": "العلمان السعودي والكويتي يرفرفان جنباً إلى جنب.",
-    "emphasis_en": "Emphasises Saudi solidarity with Kuwait.",
-    "emphasis_ar": "تبرز التضامن السعودي مع الكويت.",
+    "description_ar": "علما السعودية والكويت يرفرفان جنباً إلى جنب.",
+    "emphasis_en": "Puts Saudi–Kuwaiti solidarity in front of the reader.",
+    "emphasis_ar": "يبرز التضامن السعودي الكويتي.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -829,19 +759,75 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 5,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925156.jpeg.webp?VersionId=AFXFdLJuZ06ycb8FMkTTRyVhN1NXZVxp",
-    "article_url": "https://aawsat.com/node/5356887",
+    "article_index": 2,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/08a7/live/3ac4b9a0-00ad-11f2-857b-116d6e26972c.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cw244nqqnqn6o?at_medium=RSS&at_campaign=rss",
     "depicts": [
-     "officials",
+     "crowds_protest"
+    ],
+    "description_en": "People on a building at night waving yellow Kataib Hezbollah flags.",
+    "description_ar": "أشخاص على مبنى ليلاً يلوّحون برايات كتائب حزب الله الصفراء.",
+    "emphasis_en": "Shows the claimant group through its supporters and flags.",
+    "emphasis_ar": "يقدّم الجهة المتبنية عبر أنصارها وراياتها.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/44/76/c6/ac/64/f6/1d/4b/a3/b7/63/b7/3d/b1/6e/b1/4476c6ac64f61d4ba3b763b73db16eb1.png",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-328750d0",
+    "depicts": [
+     "military_hardware"
+    ],
+    "description_en": "A blurry night-time image of a bright flash, likely a launch or explosion.",
+    "description_ar": "صورة ليلية ضبابية لوميض ساطع، يُرجّح أنه إطلاق أو انفجار.",
+    "emphasis_en": "Puts the act of attack itself in front of the reader.",
+    "emphasis_ar": "يضع فعل الهجوم نفسه أمام القارئ.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v3/2026/12/16/1911678/1200/630/1-1911678.jpeg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1913726-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%AA%D8%A8%D9%86%D9%89-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
+    "depicts": [
+     "fighters_weapons"
+    ],
+    "description_en": "Masked armed fighters in camouflage beside a pickup with a mounted gun and a Kataib Hezbollah flag.",
+    "description_ar": "مقاتلون ملثمون مسلحون بزي مموّه قرب شاحنة عليها رشاش وراية كتائب حزب الله.",
+    "emphasis_en": "Shows the claimant group as armed men.",
+    "emphasis_ar": "يُظهر الجهة المتبنية كرجال مسلحين.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/17/1911930/1200/630/1-1911930.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1913713-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+    "depicts": [
      "other"
     ],
-    "description_en": "A Kuwaiti government building with a large portrait of the Emir above the entrance.",
-    "description_ar": "مبنى حكومي كويتي تعلو مدخله صورة كبيرة لأمير البلاد.",
-    "emphasis_en": "Puts Kuwaiti state authority and its official response at the centre.",
-    "emphasis_ar": "تضع سلطة الدولة الكويتية وموقفها الرسمي في الواجهة.",
+    "description_en": "The UAE Ministry of Foreign Affairs emblem.",
+    "description_ar": "شعار وزارة الخارجية الإماراتية.",
+    "emphasis_en": "Puts the UAE's official condemnation at the centre.",
+    "emphasis_ar": "يضع الإدانة الرسمية الإماراتية في الواجهة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -857,10 +843,10 @@
     "depicts": [
      "other"
     ],
-    "description_en": "The emblem of the UAE Ministry of Foreign Affairs.",
+    "description_en": "The UAE Ministry of Foreign Affairs emblem.",
     "description_ar": "شعار وزارة الخارجية الإماراتية.",
-    "emphasis_en": "Puts the official UAE condemnation in front of the reader.",
-    "emphasis_ar": "تضع الإدانة الرسمية الإماراتية أمام القارئ.",
+    "emphasis_en": "Puts the UAE's official condemnation at the centre.",
+    "emphasis_ar": "يضع الإدانة الرسمية الإماراتية في الواجهة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -877,28 +863,9 @@
      "other"
     ],
     "description_en": "The Kuwaiti flag flying against a blue sky.",
-    "description_ar": "العلم الكويتي يرفرف في سماء زرقاء.",
-    "emphasis_en": "Centres Kuwait as the state that was targeted.",
-    "emphasis_ar": "تجعل الكويت، الدولة المستهدفة، محور الصورة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 13,
-    "outlet_id": "al-jazeera-arabic",
-    "camp": "qatar",
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/kuw-1798227734.jpg?resize=1920%2C1280&quality=80",
-    "article_url": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa-%d8%aa%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a%d9%87%d8%a7?traffic_source=rss",
-    "depicts": [
-     "map_graphic"
-    ],
-    "description_en": "A map of Kuwait marking Kuwait City, bordered by Iraq, Saudi Arabia and the Gulf.",
-    "description_ar": "خريطة للكويت تحدد مدينة الكويت وتحيط بها العراق والسعودية والخليج.",
-    "emphasis_en": "Presents the story geographically, showing Kuwait's border with Iraq.",
-    "emphasis_ar": "تقدم الخبر جغرافياً وتُظهر حدود الكويت مع العراق.",
+    "description_ar": "العلم الكويتي يرفرف أمام سماء زرقاء.",
+    "emphasis_en": "Puts Kuwaiti sovereignty in front of the reader.",
+    "emphasis_ar": "يبرز السيادة الكويتية.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
