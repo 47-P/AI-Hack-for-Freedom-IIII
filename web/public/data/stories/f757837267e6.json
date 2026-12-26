@@ -1,0 +1,893 @@
+{
+ "id": "f757837267e6",
+ "headline_ar": "مواجهات القلابات على حدود السودان وإثيوبيا: الخرطوم تتهم أديس أبابا بدعم هجوم الدعم السريع وإثيوبيا تنفي",
+ "headline_en": "Gallabat clashes on Sudan-Ethiopia border: Khartoum accuses Addis Ababa of backing RSF attack, Ethiopia denies",
+ "summary_ar": "شنت قوات الدعم السريع هجوماً على منطقة القلابات في ولاية القضارف شرقي السودان قرب الحدود الإثيوبية، وتتضارب روايات الطرفين حول السيطرة عليها. واتهمت الحكومة السودانية إثيوبيا بدعم الهجوم واعتبره وزير خارجيتها «إعلان حرب»، فيما نفت أديس أبابا ذلك واتهمت الجيش السوداني بدعم جماعات مسلحة معادية لها. ويستعد مجلس الأمن لعقد جلسة طارئة.",
+ "summary_en": "The RSF attacked the Gallabat area in Sudan's eastern Gedaref state near the Ethiopian border, with rival claims over who controls it. Sudan's government accused Ethiopia of backing the attack, its foreign minister calling it a \"declaration of war\", while Addis Ababa denied this and accused the Sudanese army of backing armed groups against it. The UN Security Council is set to hold an emergency session.",
+ "first_seen": "2026-12-25T17:07:51Z",
+ "last_updated": "2026-12-26T18:07:19Z",
+ "article_count": 14,
+ "outlet_count": 11,
+ "coverage": {
+  "saudi-arabia": 1,
+  "qatar": 3,
+  "european": 4,
+  "united-states": 2,
+  "independent": 1,
+  "uae": 2,
+  "iran-allies": 1
+ },
+ "missing_camps": [
+  "israel"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 27,
+ "emotion_by_camp": {
+  "saudi-arabia": 30,
+  "qatar": 20,
+  "european": 21,
+  "united-states": 12,
+  "independent": 30,
+  "uae": 48,
+  "iran-allies": 50
+ },
+ "tags": [
+  "Sudan",
+  "Ethiopia",
+  "RSF",
+  "Horn of Africa"
+ ],
+ "tags_ar": [
+  "السودان",
+  "إثيوبيا",
+  "الدعم السريع",
+  "القرن الأفريقي"
+ ],
+ "image": {
+  "url": "https://static.dw.com/image/80230368_6.jpg",
+  "outlet_id": "dw-arabic",
+  "article_url": "https://www.dw.com/ar/الجيش-السوداني-يتهم-قوات-الدعم-السريع-بشن-هجوم-انطلاقا-من-إثيوبيا/a-80296500?maca=ara-rss-ar-all-1125-xml-mrss"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5357179",
+   "title": "أزمة «القلابات» تفاقم التوتر بين السودان وإثيوبيا",
+   "title_en": "The \"Gallabat\" crisis aggravates Sudan-Ethiopia tension",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926069_0.jpeg.webp?VersionId=w4I_izjFaw2.9v4vLpt0MJa.jr8Nazx7",
+   "published_at": "2026-12-26T18:07:19Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "إعلان حرب على السودان",
+     "text_en": "a declaration of war on Sudan",
+     "why_ar": "اقتباس تصعيدي من وزير الخارجية",
+     "why_en": "Escalatory quote from the foreign minister"
+    }
+   ],
+   "framing_ar": "أزمة ثنائية متشعبة تعرض اتهامات الطرفين وملفات سد النهضة ومصر.",
+   "framing_en": "A multi-layered bilateral crisis, airing both sides' accusations plus the dam and Egypt files."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/video/niqash-alsaaea/2026/12/26/%d9%86%d9%82%d8%a7%d8%b4-%d8%a7%d9%84%d8%b3%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%88%d9%84%d8%a8%d9%86%d8%a7%d9%86?traffic_source=rss",
+   "title": "نقاش الساعة.. تصعيد في العراق ولبنان ومخاوف من حرب بين السودان وإثيوبيا",
+   "title_en": "Debate of the hour: escalation in Iraq and Lebanon and fears of war between Sudan and Ethiopia",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798316345.jpg?resize=1920%2C1080&quality=80",
+   "published_at": "2026-12-26T17:24:55Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خطر حرب إقليمية ضمن جولة على أزمات المنطقة.",
+   "framing_en": "Risk of interstate war, as one item in a regional crisis roundup."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d9%88%d9%86%d9%81%d9%8a-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a-%d9%85%d9%86-%d8%a3%d9%8a%d9%86?traffic_source=rss",
+   "title": "اتهامات سودانية ونفي إثيوبي.. من أين جاءت مسيّرات الدعم السريع؟",
+   "title_en": "Sudanese accusations and Ethiopian denial.. where did the RSF drones come from?",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2019/06/321b6790-0f62-43a7-aed3-2bc2b523b503.jpeg?resize=1200%2C630",
+   "published_at": "2026-12-26T16:59:55Z",
+   "via": "rss",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "لا دليل على تورط إثيوبيا أكبر من وقوع الهجوم",
+     "text_en": "there is no greater proof of Ethiopia's involvement than the attack itself",
+     "why_ar": "رأي محلل يعتبر التورط مسلماً به",
+     "why_en": "Analyst treats involvement as self-evident"
+    }
+   ],
+   "framing_ar": "نقاش بين محللين متعارضين حول مصدر الهجوم مع ميل لتساؤلات حول الدور الإثيوبي.",
+   "framing_en": "Opposing analysts debate the attack's origin, with pointed questions about Ethiopia's role."
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPcEZLX0dsTU9QaGZNQ0VKMjFYeV92azVWRUhIOHIyNEpZdXdLSXAxa0Y1blg5dTRvQTRmTUNOemdLVWoxTjh0aFRPUXFEVVdFeHlFcVdJTGNxdElLRTlhaGVDLUhpeG5tMFhjcFhBZUhta0Nlei1SZkhKZlRIb293MWI0ckllYmx4bzJ3MXpQY2VTU2xRSm9wRjI1MUdiZnRQSXRuTGxqRUtXQ1NQRUw3ZUFWUzJXSkhhZW9SbHd5d3RqMDE5S29HVTNaa0hTSnFPdDBoUGNLLURiWjd2X1RscEQ4TXlScVk3bmZGTzg4aU85bzMwOE1lUzE5MHpwTU90UlFPUHFuNERLVzEyNmJJY1U0WEdIZlNJX0l5TmRqZEMxV1pJc3lrSG5Ec3phWUJRNWYzQXFyQlRYcEY5ZU1uckphNl90a3ZheEh0emdvYldzV2xwdGdPOVhxaEhnTlJhSUYwaEd1ODRReEZ2dV82bDN0QzRza08ya2M5aDhwaXB0YjI0RjFDS3EwN2Fid2FKbDFWTWFqbkowNU5zVFppN2ozOWxINTNITzk5dVVZNkJGeUVfY1dLbUlGXzNhVUx0ZXpiWms1U3hkakVEM3BQanFwT2TSAdoDQVVfeXFMTXRhZl9CZUJYdmdJUE5IOHRoekgxR3FkaDZSTXFGWW9ORS0yb1o2eExTTUJmbWQ1VWozWXIyRXZfVUNaUnVwdFBpaFh1bFE2REUwTmd1Rk01eUdXUjBhb2tfVzVZMW5UT2VvX3VqZkJ4N1JRZkJWN1BZaU1reTA0clU0ZkdwZERNWE5udEIxWDNKbHZLeUxQV2lwOEtkb2NMa3E3WVpJdkZtYVh1Ul9xN3FoOXYzb1F0TE5kZkc5MG1DVnlWOE9hYlh6M29KMmRucnNsVnFGUlpDNlJNWExRbTVtMHN6YlFpTmJqSHRIQzR5eDMyalllbFkta2RPOTlMRkhKNVhpWGdLVUdRd21STlBWeG9xRndkRnh1Q0pvQ2x5aGhnYmVsU216MVh0eVViczlYdlBXZGFuLThKYTNoTjV0YnJYSUNGSFhDaXlCZzR5MXRXQkFkcEFFN1BkanNXbnJLMlFYaW9vNDRyYk0xSVV3WFRJakI5cmtNUGJBdGR3cEpHX0NXUnh4QW53UEItamI1R2JBUzZwUVBtWmlmRFdaNFJvLXItdkZsN05QTXJXMUl6YTlHNmRPeGNHNEFSanFGeTFSODhIOF9Pcnh3QVQzcjZ6dUtITndR?oc=5",
+   "title": "الصحة السودانية ترفع درجة الاستعداد القصوى في شرق البلاد",
+   "title_en": "Sudanese health ministry raises maximum alert in the east of the country",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/society/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B1%D9%81%D8%B9-%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D9%82%D8%B5%D9%88%D9%89-%D9%81%D9%8A-%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF",
+   "published_at": "2026-12-26T14:46:10Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تداعيات صحية وإنسانية للتصعيد.",
+   "framing_en": "Health and humanitarian fallout of the escalation.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%87%D9%84-%D9%8A%D9%86%D8%B0%D8%B1-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D9%85%D8%B9-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%A8%D8%A7%D8%AA%D9%91%D8%B3%D8%A7%D8%B9-%D8%B1%D9%82%D8%B9%D8%A9-%D8%A7%D9%84%D8%B5%D8%B1%D8%A7%D8%B9",
+   "title": "حرب السودان: هل ينذر التوتر مع إثيوبيا باتّساع رقعة الصراع؟",
+   "title_en": "Sudan war: does tension with Ethiopia herald a widening of the conflict?",
+   "image": "https://s.france24.com/media/display/190f4558-012c-11f2-b917-c96e65c7c051/w:1024/p:16x9/AR-20261226-131544-132112-CS.jpg",
+   "published_at": "2026-12-26T14:39:18Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خطر امتداد النزاع ودور المؤسسات الدولية في تقصي الحقائق.",
+   "framing_en": "Risk of spillover and the role of international bodies in fact-finding."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83%D8%A7%D8%AA-%D9%82%D8%B1%D8%A8-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D9%85%D8%B9-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7",
+   "title": "السودان: اشتباكات قرب الحدود مع إثيوبيا",
+   "title_en": "Sudan: clashes near the border with Ethiopia",
+   "image": "https://s.france24.com/media/display/a60bb6c2-0112-11f2-b994-93f4f5b28d02/w:1024/p:16x9/AR-20261226-081250-081443-CS.jpg",
+   "published_at": "2026-12-26T11:07:03Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب ينسب الاتهامات لمصادرها ويبرز نزوح المدنيين.",
+   "framing_en": "Brief report attributing claims and noting civilian displacement."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMnRQZjVCS041MnBJX3U3VmZYMHpTelhZR1g1NTZRUUQwTGsyQzFZT2RyZ3E1T3k1cHljY0dZa0tobWlJb21LTmpxUndDMzhBcWN2dzNOd2pZREpHZ1Jqa0UwRV9NTWg0UHM2b3NFSExULXAwNjJvUUhVNk5JWFpaV19UNGUxbEp4OEc5c3VfTWUzM1pleXlGZ21lQUREMTg2ckV1QWFKUjNjRktVZ0ctWnd5YThsUGZkUS0wdFVFTU5VYTA?oc=5",
+   "title": "تصريحات إثيوبية جديدة عن سد النهضة ومياه النيل ومعارك السودان",
+   "title_en": "New Ethiopian statements on the Renaissance Dam, Nile waters and Sudan's battles",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/26/ethiopian-official-grand-ethiopian-renaissance-dam-nile-conflicts-sudan",
+   "published_at": "2026-12-26T14:36:08Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تركيز على الموقف الإثيوبي.",
+   "framing_en": "Focus on Ethiopia's position.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0NGeXpJZ3g1QUVuUmVwNVkxUmstSVVWRXhUTWZnTS1JUUNTbmhNR0lXRVZVRWxkRTBVcE1DbDY1bVBsc29VLXVneThtczhXNDlBT1paUFFGQWJ6aExFUmVQWDhETTBRVXYxbzVFVlVjMEszYi1FazVqVDR4aDZleDhyV2ZHT3VOWlZYQTQ2XzB6bG01bFRaOG0tSWRrVWwydU9FWlo3R2pLdkRjWmdiU0RiNA?oc=5",
+   "title": "بعد اتهامات الخرطوم.. إثيوبيا تصدر بيانا جديدا حول المواجهات بين الجيش السوداني والدعم السريع",
+   "title_en": "After Khartoum's accusations.. Ethiopia issues new statement on clashes between Sudanese army and RSF",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/26/ethiopia-clashes-between-sudanese-army-rapid-support-forces",
+   "published_at": "2026-12-26T13:10:56Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "رد إثيوبيا على اتهامات الخرطوم.",
+   "framing_en": "Ethiopia's response to Khartoum's accusations.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "mada-masr",
+   "url": "https://www.madamasr.com/2026/12/26/news/u/%d9%87%d8%ac%d9%88%d9%85-%d8%a8%d8%b1%d9%8a-%d9%84%d9%80%d8%a7%d9%84%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81/",
+   "title": "هجوم بري لـ«الدعم السريع» على القضارف.. وانقسامات داخل الكتلة الديمقراطية وحزب الأمة.. و«الدعم السريع» يسيطر على مناجم ذهب بالنيل الأزرق… وكباشي يجدد شروط إنهاء الحرب",
+   "title_en": "RSF ground offensive on Gedaref.. splits in the Democratic Bloc and Umma Party.. RSF seizes gold mines in Blue Nile… Kabbashi renews conditions to end the war",
+   "image": "https://www.madamasr.com/wp-content/uploads/2026/03/نشرة-السودان-1.jpg",
+   "published_at": "2026-12-26T12:23:41Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "انطلاقًا من الأراضي الإثيوبية",
+     "text_en": "launched from Ethiopian territory",
+     "why_ar": "يقدم انطلاق الهجوم من إثيوبيا كحقيقة",
+     "why_en": "States the Ethiopian launch point as fact"
+    }
+   ],
+   "framing_ar": "سرد ميداني مفصل لهجوم انطلق من إثيوبيا وصده الجيش.",
+   "framing_en": "Detailed field account of an attack from Ethiopia that the army repelled."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cq3ddxedp22ko?at_medium=RSS&at_campaign=rss",
+   "title": "إثيوبيا تنفي انطلاق هجمات على السودان من أراضيها، والخارجية السودانية تعتبر ما جرى \"إعلان حرب\"",
+   "title_en": "Ethiopia denies attacks on Sudan launched from its territory; Sudanese foreign ministry deems it a \"declaration of war\"",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/df65/live/ce4be5b0-0079-11f2-b439-bdddd3825726.jpg",
+   "published_at": "2026-12-26T10:32:01Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "لقّن من وصفهم بالمعتدين درساً لن ينسوه",
+     "text_en": "taught those he called aggressors a lesson they won't forget",
+     "why_ar": "اقتباس حماسي من الوزير",
+     "why_en": "Bellicose ministerial quote"
+    }
+   ],
+   "framing_ar": "تقرير متوازن يعرض روايات متضاربة ويبرز تعذر التحقق.",
+   "framing_en": "Balanced report of conflicting accounts, stressing they can't be verified."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1913800-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%A8%D9%88%D9%82%D9%81-%D8%AF%D8%B9%D9%85-%D8%AC%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D8%AA%D9%86%D8%B4%D8%B7-%D8%B6%D8%AF%D9%87%D8%A7",
+   "title": "إثيوبيا تطالب الجيش السوداني بوقف دعم جماعات مسلحة تنشط ضدها",
+   "title_en": "Ethiopia demands Sudanese army stop backing armed groups active against it",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/26/1913798/1200/630/1-1913798.jpeg",
+   "published_at": "2026-12-26T09:55:06Z",
+   "via": "rss",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "سلطة بورتسودان",
+     "text_en": "the Port Sudan authority",
+     "why_ar": "ينزع صفة الحكومة عن السلطة السودانية",
+     "why_en": "Denies the Sudanese authorities government status"
+    },
+    {
+     "text": "الاتهامات التحريضية",
+     "text_en": "inciting accusations",
+     "why_ar": "يصف اتهامات الخرطوم بالتحريض",
+     "why_en": "Casts Khartoum's charges as incitement"
+    }
+   ],
+   "framing_ar": "يقدم إثيوبيا كطرف مُتهم ظلماً والجيش السوداني كمصدر للتصعيد.",
+   "framing_en": "Presents Ethiopia as wrongly accused and the Sudanese army as the source of escalation."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vOHhmb3ZDVDZLWk5vTTUybDV5VTI5T3IyUXlvUTZKclQwa1VELUt1ejRmbGpnMERCY0VXdm9JbWFIazJPNWpGV2lTaEM3SDBBZ0Y0YjNIYlFoS1JVVW1ySVB3?oc=5",
+   "title": "بوابة شرق السودان.. «تأسيس» تؤكد السيطرة على القلابات",
+   "title_en": "Gateway to eastern Sudan.. \"Tasis\" confirms control of Gallabat",
+   "image": "",
+   "publisher_url": "https://al-ain.com/article/al-qallabat-eastern-sudan",
+   "photo": "https://cdn.al-ain.com/images/2026/12/26/216-054415-al-qallabat-eastern-sudan_700x400.jpg",
+   "published_at": "2026-12-26T01:44:16Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "ادعت وزارة خارجية حكومة بورتسودان",
+     "text_en": "the Port Sudan government's foreign ministry claimed",
+     "why_ar": "فعل «ادعت» يشكك في الاتهام",
+     "why_en": "\"Claimed\" casts doubt on the accusation"
+    }
+   ],
+   "framing_ar": "يبرز سيطرة «تأسيس» على موقع استراتيجي ويشكك في اتهام إثيوبيا.",
+   "framing_en": "Highlights Tasis seizing a strategic site and doubts the charge against Ethiopia."
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/الجيش-السوداني-يتهم-قوات-الدعم-السريع-بشن-هجوم-انطلاقا-من-إثيوبيا/a-80296500?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "الجيش السوداني يتهم قوات الدعم السريع بشن هجوم انطلاقا من إثيوبيا",
+   "title_en": "Sudanese army accuses RSF of launching attack from Ethiopia",
+   "image": "https://static.dw.com/image/80230368_6.jpg",
+   "published_at": "2026-12-25T21:48:00Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "هزيمة مذلة",
+     "text_en": "a humiliating defeat",
+     "why_ar": "اقتباس دعائي من «تأسيس»",
+     "why_en": "Propaganda quote from Tasis"
+    }
+   ],
+   "framing_ar": "ادعاءات نصر متبادلة في غياب تقارير محايدة.",
+   "framing_en": "Rival victory claims amid absence of neutral reporting."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxQMzlCWjN3b1J6VDhzN0tlWXc5RTJHMjRrOTF0THpSZ0VSWFNhcFZzbWIxSDF5bDN1ZmRiTTl6Q0lwb1ZoMXliaEpLdVBXY0FiUl9iWkMySXJhVkxXWGNFZHVva3F3M3kwdzZEOW54S3NZS2JYbENuWVRWWGlwYmVEYWRUTFg4d2NBbVY3TmNYZGhoNGNCTjhuRVIydURIZ1RuTG9rRVlzRllRcmN6Z3BrRmdxVlQzMkg0RnNvN0hlSVhjVjlWQ3ItaTdXQjMwVVZKaFBqV1RNTmpObWQwcEhtYTVyRFZXa1VDdzdNcWwtYVIwLVBscnNtblIxQzB2NHNiRXQ5V3JXU1RGRl9GbU5TRkxibzhSdlF2aWlZNkJ1bnZ6VTB4TDVvZXVBcnE5R3JaUTJwaDNManVEMG1jVkkxM3dkTTRSUU15Q3VEcFZlQkszbGxmenNtbWpyT0I0Wnp4MXM5cGxxdmtoSkpxLWVwTGJnMlJYYUh4cGVvM0dmZFVwaTBia0daM1U2VWNEQ05JNHdrakVXOU5QRTZlbDZZVXpndXpJZDc1MDRsLTdyRU0wd0pCN1RCWEFlajRETlpMM3BHdA?oc=5",
+   "title": "السودان يتهم إثيوبيا بالعدوان ويطالب بتحرك عربي ودولي",
+   "title_en": "Sudan accuses Ethiopia of aggression and demands Arab and international action",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7727043/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%AA%D9%87%D9%85-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%A8%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D8%A7%D9%86-%D9%88%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D8%AD%D8%B1%D9%83-%D8%B9%D8%B1%D8%A8%D9%8A-%D9%88%D8%AF%D9%88%D9%84%D9%8A",
+   "photo": "https://media.alalam.ir/uploads/855x495/2026/12/25/179821794991110400.jpg",
+   "published_at": "2026-12-25T17:07:51Z",
+   "via": "google_news",
+   "emotion": 50,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "عدوان وتعدٍ",
+     "text_en": "aggression and transgression",
+     "why_ar": "يتبنى وصف الجيش دون رأي مقابل",
+     "why_en": "Adopts the army's wording with no counter-view"
+    }
+   ],
+   "framing_ar": "ينقل رواية الجيش السوداني عن عدوان من الأراضي الإثيوبية دون الرد الإثيوبي.",
+   "framing_en": "Relays the Sudanese army's account of aggression from Ethiopia without Ethiopia's reply."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "شنت قوات الدعم السريع هجوماً يوم الجمعة على القلابات في ولاية القضارف المتاخمة لإثيوبيا.",
+   "text_en": "The RSF launched an attack on Friday on Gallabat in Gedaref state, bordering Ethiopia.",
+   "highlights_ar": [
+    "قوات الدعم السريع",
+    "القلابات",
+    "ولاية القضارف"
+   ],
+   "highlights_en": [
+    "RSF",
+    "Gallabat",
+    "Gedaref state"
+   ]
+  },
+  {
+   "text_ar": "اتهمت الحكومة السودانية إثيوبيا بدعم الهجوم أو السماح بانطلاقه من أراضيها، ونفت أديس أبابا ذلك.",
+   "text_en": "Sudan's government accused Ethiopia of backing the attack or letting it be launched from its soil, and Addis Ababa denied it.",
+   "highlights_ar": [
+    "الحكومة السودانية",
+    "نفت أديس أبابا"
+   ],
+   "highlights_en": [
+    "Sudan's government",
+    "Addis Ababa denied"
+   ]
+  },
+  {
+   "text_ar": "كان آبي أحمد قد تعهد قبل يوم بمنع شن هجمات على السودان من أراضي إثيوبيا.",
+   "text_en": "A day earlier Abiy Ahmed had pledged to prevent attacks on Sudan from Ethiopian territory.",
+   "highlights_ar": [
+    "آبي أحمد"
+   ],
+   "highlights_en": [
+    "Abiy Ahmed"
+   ]
+  },
+  {
+   "text_ar": "يستعد مجلس الأمن الدولي لعقد جلسة طارئة بشأن التوتر الحدودي.",
+   "text_en": "The UN Security Council is preparing an emergency session on the border tensions.",
+   "highlights_ar": [
+    "مجلس الأمن الدولي",
+    "جلسة طارئة"
+   ],
+   "highlights_en": [
+    "UN Security Council",
+    "emergency session"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الهجوم انطلق من داخل الأراضي الإثيوبية",
+   "claim_en": "The attack was launched from inside Ethiopian territory",
+   "asserted_by": [
+    "independent",
+    "iran-allies",
+    "qatar"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-alam",
+    "al-jazeera-arabic",
+    "mada-masr"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "قوات الدعم السريع/«تأسيس» سيطرت على القلابات",
+   "claim_en": "The RSF/Tasis took control of Gallabat",
+   "asserted_by": [
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "european",
+    "independent",
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "asharq-al-awsat",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-alam",
+    "bbc-news-arabic",
+    "dw-arabic",
+    "france-24-arabic",
+    "mada-masr"
+   ]
+  },
+  {
+   "claim_ar": "الجيش السوداني يهاجم الأراضي الإثيوبية ويدعم جماعات مسلحة إثيوبية",
+   "claim_en": "The Sudanese army attacks Ethiopian territory and backs Ethiopian armed groups",
+   "asserted_by": [
+    "qatar",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "asharq-al-awsat",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "dw-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الحكومة السودانية",
+   "concept_en": "Sudan's government",
+   "terms": [
+    {
+     "term": "الحكومة السودانية",
+     "term_en": "the Sudanese government",
+     "camps": [
+      "european",
+      "qatar",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "asharq-al-awsat",
+      "bbc-news-arabic",
+      "dw-arabic"
+     ]
+    },
+    {
+     "term": "سلطة بورتسودان",
+     "term_en": "the Port Sudan authority",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "حكومة بورتسودان",
+     "term_en": "the Port Sudan government",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "القوة المهاجمة",
+   "concept_en": "The attacking force",
+   "terms": [
+    {
+     "term": "قوات الدعم السريع",
+     "term_en": "Rapid Support Forces",
+     "camps": [
+      "european",
+      "independent",
+      "iran-allies",
+      "qatar",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-jazeera-arabic",
+      "asharq-al-awsat",
+      "dw-arabic",
+      "france-24-arabic",
+      "mada-masr"
+     ]
+    },
+    {
+     "term": "قوات الدعم السريع شبه العسكرية",
+     "term_en": "the paramilitary Rapid Support Forces",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "تحالف السودان التأسيسي «تأسيس»",
+     "term_en": "the Sudan Founding Alliance \"Tasis\"",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الهجوم",
+   "concept_en": "Describing the attack",
+   "terms": [
+    {
+     "term": "عدوان",
+     "term_en": "aggression",
+     "camps": [
+      "european",
+      "iran-allies",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-alam",
+      "asharq-al-awsat",
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "هجوم",
+     "term_en": "attack",
+     "camps": [
+      "european",
+      "independent",
+      "qatar",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "al-jazeera-arabic",
+      "france-24-arabic",
+      "mada-masr"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "الدعم السريع، ووفق الخرطوم إثيوبيا",
+   "villain_en": "The RSF and, per Khartoum, Ethiopia",
+   "victim_ar": "السودان وحدوده الشرقية",
+   "victim_en": "Sudan and its eastern border",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "إثيوبيا وفق اتهامات الخرطوم",
+   "villain_en": "Ethiopia, per Khartoum's accusations",
+   "victim_ar": "السودان",
+   "victim_en": "Sudan",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "الدعم السريع المهاجمة",
+   "villain_en": "The attacking RSF",
+   "victim_ar": "المدنيون النازحون من القلابات",
+   "victim_en": "Civilians displaced from Gallabat",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "independent",
+   "villain_ar": "الدعم السريع المهاجمة من إثيوبيا",
+   "villain_en": "The RSF attacking from Ethiopia",
+   "victim_ar": "المجتمعات الحدودية",
+   "victim_en": "Border communities",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "سلطة بورتسودان والجيش السوداني",
+   "villain_en": "The Port Sudan authority and Sudanese army",
+   "victim_ar": "المدنيون بمن فيهم سكان الحدود الإثيوبية",
+   "victim_en": "Civilians, including Ethiopian border residents",
+   "hero_ar": "إثيوبيا الداعية للحوار",
+   "hero_en": "Ethiopia, offering dialogue"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الدعم السريع وإثيوبيا",
+   "villain_en": "The RSF and Ethiopia",
+   "victim_ar": "السودان وسيادته",
+   "victim_en": "Sudan and its sovereignty",
+   "hero_ar": "الجيش السوداني",
+   "hero_en": "The Sudanese army"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-ain-news",
+   "reason_en": "Backed by the UAE, a party to this story (Named by an analyst on Al Jazeera as a regional backer of one side).",
+   "reason_ar": "مدعومة من الإمارات، وهي طرف في هذه القصة (ذكرها محلل على الجزيرة كطرف إقليمي يدعم أحد طرفي الحرب)."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "reason_en": "Backed by the UAE, a party to this story (Named by an analyst on Al Jazeera as a regional backer of one side).",
+   "reason_ar": "مدعومة من الإمارات، وهي طرف في هذه القصة (ذكرها محلل على الجزيرة كطرف إقليمي يدعم أحد طرفي الحرب)."
+  }
+ ],
+ "quiz": {
+  "article_index": 11,
+  "outlet_id": "al-ain-news",
+  "camp": "uae",
+  "headline": "بوابة شرق السودان.. «تأسيس» تؤكد السيطرة على القلابات",
+  "headline_en": "Gateway to eastern Sudan.. \"Tasis\" confirms control of Gallabat",
+  "why_en": "The headline calls the RSF-led coalition by its own name «تأسيس» and presents its claim of controlling Gallabat as confirmed fact, describing the town as the \"gateway to eastern Sudan\".",
+  "why_ar": "يستخدم العنوان اسم «تأسيس» الذي يطلقه التحالف بقيادة الدعم السريع على نفسه، ويقدّم إعلانه السيطرة على القلابات بصيغة التأكيد، واصفاً البلدة بأنها «بوابة شرق السودان»."
+ },
+ "visuals": {
+  "summary_en": "Most photos put armed men and military vehicles at the centre, either army troops or fighters in RSF-style gear, while others show leaders or TV studios; only Mada Masr's banner foregrounds civilians, with a woman and child against smoke and ruins.",
+  "summary_ar": "تضع معظم الصور المسلحين والمركبات العسكرية في الواجهة، سواء جنود الجيش أو مقاتلين بزي يشبه زي الدعم السريع، فيما تُظهر صور أخرى قادة أو استوديوهات تلفزيونية، ولا يُبرز المدنيين سوى شعار مدى مصر بصورة امرأة وطفل أمام دخان وأنقاض.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed fighters with rifles on pickup trucks cheered by a crowd of men.",
+    "line_ar": "عرضت الشرق الأوسط مقاتلين يحملون بنادق على سيارات رباعية الدفع وسط حشد من الرجال يهتفون."
+   },
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera showed a studio debate panel and a file photo of Abiy Ahmed seated beside Abdel Fattah al-Burhan.",
+    "line_ar": "عرضت الجزيرة حلقة نقاش في الاستوديو وصورة أرشيفية لآبي أحمد جالساً إلى جانب عبد الفتاح البرهان."
+   },
+   {
+    "camp": "european",
+    "line_en": "France 24, BBC and DW showed soldiers and armed men, Burhan with officers, and a UN Security Council session.",
+    "line_ar": "عرضت فرانس 24 وبي بي سي ودويتشه فيله جنوداً ومسلحين، والبرهان مع ضباطه، وجلسة لمجلس الأمن."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed Abiy Ahmed before Ethiopian flags, and Al-Ain showed uniformed men by armed pickup trucks.",
+    "line_ar": "عرضت سكاي نيوز عربية آبي أحمد أمام الأعلام الإثيوبية، وعرضت العين رجالاً بزي عسكري قرب سيارات مسلحة."
+   },
+   {
+    "camp": "independent",
+    "line_en": "Mada Masr used its generic Sudan newsletter banner showing a woman and child against smoke and ruins.",
+    "line_ar": "استخدمت مدى مصر شعار نشرتها الخاصة بالسودان، ويظهر فيه امرأة وطفل أمام دخان وأنقاض."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926069_0.jpeg.webp?VersionId=w4I_izjFaw2.9v4vLpt0MJa.jr8Nazx7",
+    "article_url": "https://aawsat.com/node/5357179",
+    "depicts": [
+     "fighters_weapons",
+     "crowds_protest",
+     "military_hardware"
+    ],
+    "description_en": "Fighters in camouflage with red headbands hold rifles on pickup trucks while men in the street raise their fists.",
+    "description_ar": "مقاتلون بزي مموه وعصابات حمراء يحملون بنادق فوق سيارات رباعية الدفع، ورجال في الشارع يرفعون قبضاتهم.",
+    "emphasis_en": "Shows armed fighters on the move, greeted with apparent public support.",
+    "emphasis_ar": "يُظهر مقاتلين مسلحين في تحرك يحظى بتأييد شعبي ظاهر.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798316345.jpg?resize=1920%2C1080&quality=80",
+    "article_url": "https://www.aljazeera.net/video/niqash-alsaaea/2026/12/26/%d9%86%d9%82%d8%a7%d8%b4-%d8%a7%d9%84%d8%b3%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%88%d9%84%d8%a8%d9%86%d8%a7%d9%86?traffic_source=rss",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "A TV studio with a panel of men seated around a large desk.",
+    "description_ar": "استوديو تلفزيوني يجلس فيه عدد من الرجال حول طاولة كبيرة.",
+    "emphasis_en": "Presents the story as a topic of studio analysis rather than an event on the ground.",
+    "emphasis_ar": "يقدّم القصة موضوعاً للتحليل في الاستوديو لا حدثاً ميدانياً.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2019/06/321b6790-0f62-43a7-aed3-2bc2b523b503.jpeg?resize=1200%2C630",
+    "article_url": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d9%88%d9%86%d9%81%d9%8a-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a-%d9%85%d9%86-%d8%a3%d9%8a%d9%86?traffic_source=rss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Ethiopian PM Abiy Ahmed and Sudan's army chief al-Burhan sit side by side in a formal reception room.",
+    "description_ar": "رئيس الوزراء الإثيوبي آبي أحمد وقائد الجيش السوداني البرهان يجلسان جنباً إلى جنب في قاعة استقبال رسمية.",
+    "emphasis_en": "Frames the story as a dispute between the two countries' leaders.",
+    "emphasis_ar": "يؤطر القصة خلافاً بين قائدي البلدين.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": {
+     "month": "2019-06"
+    },
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/190f4558-012c-11f2-b917-c96e65c7c051/w:1024/p:16x9/AR-20261226-131544-132112-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%87%D9%84-%D9%8A%D9%86%D8%B0%D8%B1-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D9%85%D8%B9-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%A8%D8%A7%D8%AA%D9%91%D8%B3%D8%A7%D8%B9-%D8%B1%D9%82%D8%B9%D8%A9-%D8%A7%D9%84%D8%B5%D8%B1%D8%A7%D8%B9",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A TV screen showing a UN Security Council session beside a commentating journalist, with a ticker about three killed in Gedaref.",
+    "description_ar": "شاشة تلفزيونية تعرض جلسة لمجلس الأمن إلى جانب صحفية تعلّق، مع شريط عن مقتل ثلاثة في القضارف.",
+    "emphasis_en": "Puts the diplomatic and international angle in front of the reader.",
+    "emphasis_ar": "يضع البعد الدبلوماسي والدولي أمام القارئ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/a60bb6c2-0112-11f2-b994-93f4f5b28d02/w:1024/p:16x9/AR-20261226-081250-081443-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83%D8%A7%D8%AA-%D9%82%D8%B1%D8%A8-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D9%85%D8%B9-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7",
+    "depicts": [
+     "security_forces",
+     "officials"
+    ],
+    "description_en": "Archive footage of al-Burhan pointing as he speaks among uniformed army officers outdoors.",
+    "description_ar": "لقطة أرشيفية للبرهان يشير بيده أثناء حديثه بين ضباط الجيش في الميدان.",
+    "emphasis_en": "Puts the Sudanese army leadership at the centre.",
+    "emphasis_ar": "يضع قيادة الجيش السوداني في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 8,
+    "outlet_id": "mada-masr",
+    "camp": "independent",
+    "url": "https://www.madamasr.com/wp-content/uploads/2026/03/نشرة-السودان-1.jpg",
+    "article_url": "https://www.madamasr.com/2026/12/26/news/u/%d9%87%d8%ac%d9%88%d9%85-%d8%a8%d8%b1%d9%8a-%d9%84%d9%80%d8%a7%d9%84%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81/",
+    "depicts": [
+     "children",
+     "destruction"
+    ],
+    "description_en": "A generic newsletter banner showing a woman and child, a Sudanese flag, smoke and ruins.",
+    "description_ar": "شعار عام لنشرة إخبارية يظهر فيه امرأة وطفل وعلم سوداني ودخان وأنقاض.",
+    "emphasis_en": "An outlet banner that foregrounds civilians and war damage in general, not this event.",
+    "emphasis_ar": "شعار خاص بالموقع يُبرز المدنيين ودمار الحرب عموماً لا هذا الحدث تحديداً.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": {
+     "month": "2026-03"
+    },
+    "matches_story": "no"
+   },
+   {
+    "article_index": 9,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/df65/live/ce4be5b0-0079-11f2-b439-bdddd3825726.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cq3ddxedp22ko?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "security_forces",
+     "military_hardware"
+    ],
+    "description_en": "Sudanese soldiers stand on an armoured vehicle carrying a Sudanese flag.",
+    "description_ar": "جنود سودانيون يقفون على مدرعة يرفرف عليها العلم السوداني.",
+    "emphasis_en": "Shows Sudanese army forces ready and in position.",
+    "emphasis_ar": "يُظهر قوات الجيش السوداني متأهبة في مواقعها.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 10,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/26/1913798/1200/630/1-1913798.jpeg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1913800-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%A8%D9%88%D9%82%D9%81-%D8%AF%D8%B9%D9%85-%D8%AC%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D8%AA%D9%86%D8%B4%D8%B7-%D8%B6%D8%AF%D9%87%D8%A7",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Abiy Ahmed speaks at a microphone in front of Ethiopian flags.",
+    "description_ar": "آبي أحمد يتحدث أمام ميكروفون وخلفه الأعلام الإثيوبية.",
+    "emphasis_en": "Puts the Ethiopian official position at the centre.",
+    "emphasis_ar": "يضع الموقف الإثيوبي الرسمي في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 11,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/26/216-054415-al-qallabat-eastern-sudan_700x400.jpg",
+    "article_url": "https://al-ain.com/article/al-qallabat-eastern-sudan",
+    "depicts": [
+     "security_forces",
+     "military_hardware"
+    ],
+    "description_en": "Men in uniform and red berets rest beside pickup trucks fitted with machine guns in a desert area.",
+    "description_ar": "رجال بزي عسكري وقبعات حمراء يستريحون قرب سيارات مزودة برشاشات في منطقة صحراوية.",
+    "emphasis_en": "Shows a force with armed vehicles, in line with a headline on claimed control of Gallabat.",
+    "emphasis_ar": "يُظهر قوة بآليات مسلحة، بما يتماشى مع عنوان يتحدث عن إعلان السيطرة على القلابات.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 12,
+    "outlet_id": "dw-arabic",
+    "camp": "european",
+    "url": "https://static.dw.com/image/80230368_6.jpg",
+    "article_url": "https://www.dw.com/ar/الجيش-السوداني-يتهم-قوات-الدعم-السريع-بشن-هجوم-انطلاقا-من-إثيوبيا/a-80296500?maca=ara-rss-ar-all-1125-xml-mrss",
+    "depicts": [
+     "fighters_weapons"
+    ],
+    "description_en": "File photo of armed men in desert uniforms and red berets holding rifles on a vehicle.",
+    "description_ar": "صورة أرشيفية لمسلحين بزي صحراوي وقبعات حمراء يحملون بنادق فوق مركبة.",
+    "emphasis_en": "Shows the accused force as armed men.",
+    "emphasis_ar": "يُظهر القوة المتهمة رجالاً مسلحين.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}
