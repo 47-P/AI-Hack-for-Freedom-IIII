@@ -1,0 +1,563 @@
+{
+ "id": "6a5767f8d707",
+ "headline_ar": "الحوثيون يعلنون أربع عمليات ضد السعودية بينها محطة كهرباء في جدة",
+ "headline_en": "Houthis announce four operations against Saudi Arabia, including a Jeddah power station",
+ "summary_ar": "أعلن الحوثيون الأحد تنفيذ أربع عمليات استهدفت مواقع في الرياض وجدة وجيزان، بينها محطة كهرباء في جدة. وأكدت السعودية والتحالف تعرض محول كهربائي في محطة نقل بجدة لهجوم حوثي واعتراض مسيّرتين. وتزامن ذلك مع تصعيد القتال حول مدينة تعز المحاصرة.",
+ "summary_en": "On Sunday the Houthis announced four operations against sites in Riyadh, Jeddah and Jizan, including a power station in Jeddah. Saudi Arabia and the coalition confirmed that a transformer at a Jeddah transmission station was hit in a Houthi attack and said two drones were intercepted. This came as fighting escalated around the besieged city of Taiz.",
+ "first_seen": "2026-12-27T08:45:59Z",
+ "last_updated": "2026-12-27T21:03:05Z",
+ "article_count": 5,
+ "outlet_count": 5,
+ "coverage": {
+  "european": 1,
+  "iran-allies": 1,
+  "qatar": 1,
+  "uae": 1,
+  "united-states": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "israel",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "saudi-arabia",
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by Saudi-backed outlets and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 32,
+ "emotion_by_camp": {
+  "european": 15,
+  "iran-allies": 65,
+  "qatar": 20,
+  "uae": 40,
+  "united-states": 20
+ },
+ "tags": [
+  "Yemen",
+  "Saudi Arabia",
+  "Houthis",
+  "Taiz"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "السعودية",
+  "الحوثيون",
+  "تعز"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v8/2026/03/09/1857595/1200/630/1-1857595.jpg",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1913957-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85%D8%AD%D8%B7%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%AC%D8%AF%D8%A9-%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AD%D9%88%D8%AB%D9%8A"
+ },
+ "articles": [
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cw233np150vmo?at_medium=RSS&at_campaign=rss",
+   "title": "الحوثيون يعلنون مسؤوليتهم عن هجوم في جدّة",
+   "title_en": "Houthis claim responsibility for attack in Jeddah",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2358/live/3a7113e0-0238-11f2-bac9-dbd0300bebc7.png",
+   "published_at": "2026-12-27T21:03:05Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يضع إعلان الحوثيين في سياق الحرب في تعز ويعرض روايات متضاربة للطرفين.",
+   "framing_en": "Places the Houthi claim within the Taiz war context and presents both sides' conflicting accounts."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByQlhsYkhhQTkxWWN0UVVRQWdRMlZkZ2I0SDRmX2xBRFdyZGJRX09qckJfblBTN2xmUlNvSk1oZnhrbVBxUnJlVA?oc=5",
+   "title": "القوات المسلحة تستهدف العمق السعودي بأربع عمليات نوعية وتكبد العدو خسائر بشرية ومادية كبيرة",
+   "title_en": "The Armed Forces strike deep into Saudi territory with four qualitative operations, inflicting heavy human and material losses on the enemy",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/317214",
+   "published_at": "2026-12-27T19:21:50Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تكبد العدو خسائر بشرية ومادية كبيرة",
+     "text_en": "inflicting heavy human and material losses on the enemy",
+     "why_ar": "يصف السعودية بالعدو ويؤكد خسائر دون تفاصيل.",
+     "why_en": "Calls Saudi Arabia the enemy and asserts losses without detail."
+    },
+    {
+     "text": "عمليات نوعية",
+     "text_en": "qualitative operations",
+     "why_ar": "صياغة تمجيدية للهجمات.",
+     "why_en": "Glorifying label for the attacks."
+    },
+    {
+     "text": "العمق السعودي",
+     "text_en": "the Saudi depth",
+     "why_ar": "يوحي باختراق وقدرة عسكرية.",
+     "why_en": "Suggests penetration and military prowess."
+    }
+   ],
+   "framing_ar": "يقدم الهجمات كانتصار عسكري للقوات المسلحة ضد عدو.",
+   "framing_en": "Presents the attacks as a military victory by the armed forces against an enemy.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/liveblog/2026/12/28/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-6?traffic_source=rss",
+   "title": "اليمن مباشر.. القوات الحكومية تستهدف مواقع في تعز والحوثيون يعلنون تنفيذ عمليات ضد السعودية",
+   "title_en": "Yemen live: government forces target positions in Taiz and Houthis announce operations against Saudi Arabia",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b30fbce48eb-1798372302.jpg?resize=1920%2C1440",
+   "published_at": "2026-12-27T18:03:16Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "اعتداء",
+     "text_en": "aggression",
+     "why_ar": "نقل لوصف التحالف للهجوم.",
+     "why_en": "Relays the coalition's term for the attack."
+    }
+   ],
+   "framing_ar": "تغطية حية تضع الهجوم ضمن مستجدات ميدانية متعددة مع نسب كل رواية لمصدرها.",
+   "framing_en": "Live coverage folding the attack into wider battlefield updates, attributing each account to its source."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1913957-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85%D8%AD%D8%B7%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%AC%D8%AF%D8%A9-%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AD%D9%88%D8%AB%D9%8A",
+   "title": "السعودية تعلن تعرض محطة كهرباء في جدة لاعتداء حوثي",
+   "title_en": "Saudi Arabia announces a Jeddah power station was subjected to Houthi aggression",
+   "image": "https://www.skynewsarabia.com/images/v8/2026/03/09/1857595/1200/630/1-1857595.jpg",
+   "published_at": "2026-12-27T14:17:25Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الميليشيا الحوثية الإرهابية",
+     "text_en": "the terrorist Houthi militia",
+     "why_ar": "وصف يجرّم الجماعة بنقل عن المسؤول السعودي.",
+     "why_en": "Criminalising label quoted from the Saudi official."
+    },
+    {
+     "text": "سيتم الرد عليها بحزم",
+     "text_en": "will be met with firmness",
+     "why_ar": "لغة تهديد ووعيد.",
+     "why_en": "Threatening language."
+    },
+    {
+     "text": "الاعتداءات الحوثية الممنهجة",
+     "text_en": "systematic Houthi aggressions",
+     "why_ar": "يوحي بنمط متعمد ضد المدنيين.",
+     "why_en": "Implies a deliberate pattern against civilians."
+    }
+   ],
+   "framing_ar": "يعتمد الرواية السعودية ويقدم الهجوم كاعتداء على المدنيين.",
+   "framing_en": "Adopts the Saudi account and frames the attack as aggression against civilians."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRlpUU2c2aVJQUXdTOVZlVmRFUFdtai04ODRJT2ZKRWhFX1g1NlFxRlFaVVMxbi1sUExYMlhZMUJ4bWNLWmxpVk9XQ244MnhqTkppd0xrOHozbUszZDRpMjlWTjM3MVgxcjR3YjhyNmVJSWd1WGJtcF9VZlBpa3FpTXgxSFd0ZnpXMVV3dVdxcEFVVVRKWVRYRDNn?oc=5",
+   "title": "بعد تعامله مع 4 سفن.. \"التحالف\" يعلن التصدي لهجوم حوثي بمسيرتين على غرب السعودية",
+   "title_en": "After dealing with 4 ships, \"the coalition\" announces repelling a Houthi two-drone attack on western Saudi Arabia",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/27/cjfcspox-two-houthi-drones-destroyed-ksa",
+   "published_at": "2026-12-27T08:45:59Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على تصدي التحالف للهجوم وإجراءاته البحرية.",
+   "framing_en": "Focuses on the coalition repelling the attack and its naval measures.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "استهدف هجوم حوثي يوم الأحد منشأة كهرباء في جدة.",
+   "text_en": "A Houthi attack on Sunday targeted a power facility in Jeddah.",
+   "highlights_ar": [
+    "هجوم حوثي",
+    "الأحد",
+    "جدة"
+   ],
+   "highlights_en": [
+    "Houthi attack",
+    "Sunday",
+    "Jeddah"
+   ]
+  },
+  {
+   "text_ar": "أعلن الحوثيون مسؤوليتهم عن عمليات ضد السعودية.",
+   "text_en": "The Houthis claimed responsibility for operations against Saudi Arabia.",
+   "highlights_ar": [
+    "الحوثيون",
+    "عمليات ضد السعودية"
+   ],
+   "highlights_en": [
+    "Houthis",
+    "operations against Saudi Arabia"
+   ]
+  },
+  {
+   "text_ar": "الهجمات جزء من تصعيد متبادل بين السعودية والحوثيين.",
+   "text_en": "The attacks are part of a mutual escalation between Saudi Arabia and the Houthis.",
+   "highlights_ar": [
+    "تصعيد",
+    "السعودية والحوثيين"
+   ],
+   "highlights_en": [
+    "escalation",
+    "Saudi Arabia and the Houthis"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "العمليات الحوثية كبّدت السعودية خسائر بشرية ومادية كبيرة",
+   "claim_en": "The Houthi operations inflicted heavy human and material losses on Saudi Arabia",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "qatar",
+    "uae",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic",
+    "cnn-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "التحالف اعترض مسيّرتين أُطلقتا باتجاه غرب السعودية",
+   "claim_en": "The coalition intercepted two drones launched toward western Saudi Arabia",
+   "asserted_by": [
+    "qatar",
+    "united-states"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "cnn-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah"
+   ]
+  },
+  {
+   "claim_ar": "غارة جوية سعودية قتلت 18 شخصاً في سوق قرب تعز",
+   "claim_en": "A Saudi airstrike killed 18 people at a market near Taiz",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الحوثيون",
+   "concept_en": "The Houthis",
+   "terms": [
+    {
+     "term": "القوات المسلحة",
+     "term_en": "the Armed Forces",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "جماعة أنصار الله الحوثي",
+     "term_en": "the Ansarallah Houthi group",
+     "camps": [
+      "european",
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "الميليشيا الحوثية الإرهابية",
+     "term_en": "the terrorist Houthi militia",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الهجمات على السعودية",
+   "concept_en": "The attacks on Saudi Arabia",
+   "terms": [
+    {
+     "term": "عمليات نوعية",
+     "term_en": "qualitative operations",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "اعتداء",
+     "term_en": "aggression",
+     "camps": [
+      "qatar",
+      "uae"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "هجوم",
+     "term_en": "attack",
+     "camps": [
+      "european",
+      "united-states"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "السعودية",
+   "concept_en": "Saudi Arabia",
+   "terms": [
+    {
+     "term": "العدو",
+     "term_en": "the enemy",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "السعودية",
+     "term_en": "Saudi Arabia",
+     "camps": [
+      "european",
+      "qatar",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "bbc-news-arabic",
+      "cnn-arabic",
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "سكان تعز المحاصرون",
+   "victim_en": "Besieged residents of Taiz",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "السعودية (العدو)",
+   "villain_en": "Saudi Arabia (the enemy)",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "القوات المسلحة التابعة للحوثيين",
+   "hero_en": "The Houthi-run armed forces"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "تعز المحاصرة",
+   "victim_en": "Besieged Taiz",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "الميليشيا الحوثية",
+   "villain_en": "The Houthi militia",
+   "victim_ar": "المدنيون والأعيان المدنية في السعودية",
+   "victim_en": "Civilians and civilian sites in Saudi Arabia",
+   "hero_ar": "وزارة الدفاع السعودية",
+   "hero_en": "The Saudi Defence Ministry"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "الحوثيون",
+   "villain_en": "The Houthis",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "التحالف",
+   "hero_en": "The coalition"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthis, owners of Al-Masirah, carried out the attacks).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون مالكو قناة المسيرة هم منفذو الهجمات)."
+  }
+ ],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "القوات المسلحة تستهدف العمق السعودي بأربع عمليات نوعية وتكبد العدو خسائر بشرية ومادية كبيرة",
+  "headline_en": "The Armed Forces strike deep into Saudi territory with four qualitative operations, inflicting heavy human and material losses on the enemy",
+  "why_en": "The headline calls the Houthis \"the armed forces,\" describes Saudi Arabia as \"the enemy\" and its \"depth,\" and labels the attacks \"qualitative operations\" with heavy losses, which is the Houthi side's own vocabulary.",
+  "why_ar": "يصف العنوان الحوثيين بـ\"القوات المسلحة\"، ويسمي السعودية \"العدو\" و\"العمق السعودي\"، ويصف الهجمات بأنها \"عمليات نوعية\" أوقعت خسائر كبيرة، وهي المفردات التي يستخدمها الطرف الحوثي نفسه."
+ },
+ "blindspot_check": {
+  "checked": true,
+  "found": [
+   {
+    "camp": "saudi-arabia",
+    "outlet_id": "asharq-al-awsat",
+    "title": "التحالف: اعتداء حوثي على محول كهربائي في جدة... واعتراض مسيّرتين غرب السعودية",
+    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5357283-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AD%D9%88%D8%AB%D9%8A-%D8%B9%D9%84%D9%89-%D9%85%D8%AD%D9%88%D9%84-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A-%D9%81%D9%8A-%D8%AC%D8%AF%D8%A9-%D9%88%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%AA%D9%8A%D9%86-%D8%BA%D8%B1%D8%A8"
+   },
+   {
+    "camp": "saudi-arabia",
+    "outlet_id": "al-arabiya",
+    "title": "اعتداء حوثي على محول كهربائي في جدة.. والتحالف يتوعد بالرد",
+    "url": "https://www.alarabiya.net/saudi-today/2026/12/27/%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AD%D9%88%D8%AB%D9%8A-%D8%B9%D9%84%D9%89-%D9%85%D8%AD%D9%88%D9%84-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A-%D9%81%D9%8A-%D8%AC%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF"
+   }
+  ],
+  "blindspot": {
+   "kind": "ignored",
+   "camps": [
+    "israel"
+   ],
+   "note_en": "Widely covered, but our search of Israeli outlets we track found no report.",
+   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام الإسرائيلية التي نتابعها لم يعثر على أي تقرير عنها."
+  },
+  "missing_camps": [
+   "israel",
+   "independent"
+  ]
+ },
+ "visuals": {
+  "summary_en": "BBC News Arabic showed silhouetted armed men with a rocket launcher, putting the Houthis as an armed force at the centre; Al Jazeera showed a loaded vehicle in a Yemeni street, foregrounding displacement; Sky News Arabia used the Saudi Ministry of Defense emblem, putting the official Saudi statement in front of the reader.",
+  "summary_ar": "عرضت بي بي سي عربي رجالاً مسلحين بقاذف صواريخ في ظل الشمس، فوضعت الحوثيين كقوة مسلحة في الواجهة؛ وعرضت الجزيرة سيارة محمّلة بالأمتعة في شارع يمني، مبرزةً النزوح؛ واستخدمت سكاي نيوز عربية شعار وزارة الدفاع السعودية، مقدّمةً الرواية الرسمية السعودية.",
+  "by_camp": [
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic showed armed men silhouetted with a rocket-propelled grenade launcher, presenting the Houthis as fighters.",
+    "line_ar": "عرضت بي بي سي عربي رجالاً مسلحين بقاذف آر بي جي في ظل الشمس، مقدّمةً الحوثيين كمقاتلين."
+   },
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera Arabic showed a vehicle piled with belongings in a Yemeni street, highlighting civilians on the move amid fighting.",
+    "line_ar": "عرضت الجزيرة سيارة مكدّسة بالأمتعة في شارع يمني، مبرزةً تنقّل المدنيين وسط القتال."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia used the Saudi Ministry of Defense emblem, framing the story through the official Saudi announcement.",
+    "line_ar": "استخدمت سكاي نيوز عربية شعار وزارة الدفاع السعودية، مؤطّرةً الخبر عبر الإعلان الرسمي السعودي."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2358/live/3a7113e0-0238-11f2-bac9-dbd0300bebc7.png",
+    "article_url": "https://www.bbc.com/arabic/articles/cw233np150vmo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "fighters_weapons",
+     "crowds_protest"
+    ],
+    "description_en": "Silhouetted men against a blue sky, one shouldering an RPG launcher, with a missile model and rifles behind.",
+    "description_ar": "رجال في ظل الشمس أمام سماء زرقاء، أحدهم يحمل قاذف آر بي جي على كتفه، وخلفه مجسّم صاروخ وبنادق.",
+    "emphasis_en": "Shows the Houthis as an armed, mobilised force; likely a file rally photo rather than the attack itself.",
+    "emphasis_ar": "يُظهر الحوثيين قوةً مسلحة معبّأة؛ وهي على الأرجح صورة أرشيفية لتجمّع لا للهجوم نفسه.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b30fbce48eb-1798372302.jpg?resize=1920%2C1440",
+    "article_url": "https://www.aljazeera.net/news/liveblog/2026/12/28/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-6?traffic_source=rss",
+    "depicts": [
+     "everyday_life"
+    ],
+    "description_en": "A van with bags and blankets tied to its roof rack on a city street, men standing beside it.",
+    "description_ar": "سيارة على سطحها أكياس وبطانيات مربوطة في شارع بمدينة، ورجال يقفون بجانبها.",
+    "emphasis_en": "Puts civilian displacement in Yemen, such as around Taiz, in front of the reader rather than the strikes on Saudi Arabia.",
+    "emphasis_ar": "يضع نزوح المدنيين في اليمن، كما حول تعز، أمام القارئ بدلاً من الهجمات على السعودية.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v8/2026/03/09/1857595/1200/630/1-1857595.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1913957-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85%D8%AD%D8%B7%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%AC%D8%AF%D8%A9-%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AD%D9%88%D8%AB%D9%8A",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "The emblem of the Saudi Ministry of Defense on a white background.",
+    "description_ar": "شعار وزارة الدفاع السعودية على خلفية بيضاء.",
+    "emphasis_en": "Foregrounds the Saudi official source confirming the attack.",
+    "emphasis_ar": "يُبرز المصدر الرسمي السعودي الذي أكّد الهجوم.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": {
+     "month": "2026-03"
+    },
+    "matches_story": "yes"
+   }
+  ]
+ }
+}
