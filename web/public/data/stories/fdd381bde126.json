@@ -1,40 +1,40 @@
 {
  "id": "fdd381bde126",
- "headline_ar": "مناصرو حزب الله يقطعون طرق مطار بيروت وتعليق الرحلات صباح الأحد",
- "headline_en": "Hezbollah supporters block roads to Beirut airport, flights suspended Sunday morning",
- "summary_ar": "قطع مناصرو حزب الله السبت جميع الطرق المؤدية إلى مطار رفيق الحريري الدولي، مستأنفين احتجاجاتهم ضد قرارات الحكومة بعد توقف يومين بمناسبة عيد الميلاد. وأعلنت إدارة المطار تعليق الرحلات صباح الأحد وألغت طيران الشرق الأوسط عشرات الرحلات، فيما سُمع إطلاق نار في خلدة. وتزامن ذلك مع مقتل قيادي عسكري في الحزب بغارة إسرائيلية جنوب بيروت.",
- "summary_en": "Hezbollah supporters blocked all roads to Rafic Hariri International Airport on Saturday, resuming protests against government decisions after a two-day Christmas pause. The airport suspended flights on Sunday morning and Middle East Airlines cancelled dozens of flights, while gunfire was heard in Khaldeh. This coincided with the killing of a senior Hezbollah military commander in an Israeli strike south of Beirut.",
+ "headline_ar": "أنصار حزب الله يقطعون طريق مطار بيروت، فتُعلَّق الرحلات ثم تُستأنف",
+ "headline_en": "Hezbollah supporters block Beirut airport road; flights suspended, then resumed",
+ "summary_ar": "قطع أنصار حزب الله السبت الطرق المؤدية إلى مطار بيروت بعد استئناف احتجاجاتهم إثر هدنة عيد الميلاد، فأُلغيت رحلات واضطر مسافرون للسير على الأقدام. وصباح الأحد علّقت الهيئة المنظمة التابعة للحزب اعتصامها لإتاحة المشاركة في تشييع قائده العسكري محمد علي شرف الذي قُتل في غارة إسرائيلية، فاستأنف المطار رحلاته.",
+ "summary_en": "On Saturday Hezbollah supporters blocked roads to Beirut airport after resuming protests following a Christmas pause, causing flight cancellations and forcing travellers to walk. On Sunday the party's organising body suspended its sit-in so supporters could attend the funeral of military commander Mohammed Ali Sharaf, killed in an Israeli strike, and the airport resumed flights.",
  "first_seen": "2026-12-26T13:26:32Z",
- "last_updated": "2026-12-27T05:35:27Z",
- "article_count": 11,
+ "last_updated": "2026-12-27T11:00:54Z",
+ "article_count": 10,
  "outlet_count": 7,
  "coverage": {
-  "uae": 3,
-  "saudi-arabia": 2,
   "european": 3,
+  "united-states": 1,
+  "uae": 3,
   "iran-allies": 2,
   "israel": 1
  },
  "missing_camps": [
+  "saudi-arabia",
   "qatar",
-  "united-states",
   "independent"
  ],
  "blindspot": {
   "kind": "ignored",
   "camps": [
-   "qatar",
-   "united-states"
+   "saudi-arabia",
+   "qatar"
   ],
-  "note_en": "Widely covered, but not by Qatari-backed outlets and US-based outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الأمريكية."
+  "note_en": "Widely covered, but not by Saudi-backed outlets and Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
  },
- "emotion_avg": 28,
+ "emotion_avg": 22,
  "emotion_by_camp": {
-  "uae": 22,
-  "saudi-arabia": 42,
-  "european": 12,
-  "iran-allies": 50,
+  "european": 14,
+  "united-states": 12,
+  "uae": 34,
+  "iran-allies": 20,
   "israel": 25
  },
  "tags": [
@@ -50,11 +50,97 @@
   "احتجاجات"
  ],
  "image": {
-  "url": "https://s.france24.com/media/display/b0556788-0147-11f2-988b-dda51d11c6f2/w:1024/p:16x9/AR-20261226-160145-160314-CS.jpg",
+  "url": "https://s.france24.com/media/display/6ffe65fe-0147-11f2-bee5-93f4f5b28d02/w:1024/p:16x9/AP26360445621965.jpg",
   "outlet_id": "france-24-arabic",
-  "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%82%D8%B7%D8%B9%D9%88%D9%86-%D8%B7%D8%B1%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7-%D8%B9%D9%84%D9%89-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D9%85%D9%84%D9%81-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1-%D9%84%D9%84%D9%82%D8%B6%D8%A7%D8%A1"
+  "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D9%85%D8%A4%D8%AF%D9%8A%D8%A9-%D8%B9%D9%86%D9%81-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
  },
  "articles": [
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/ck1lln9230rzo?at_medium=RSS&at_campaign=rss",
+   "title": "مطار بيروت يستأنف رحلاته بعد تعليق أنصار حزب الله قطع الطرقات المؤدية إليه",
+   "title_en": "Beirut airport resumes flights after Hezbollah supporters suspend blocking roads leading to it",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1b82/live/1d6d4970-01d5-11f2-bab8-0fdc5587e817.jpg",
+   "published_at": "2026-12-27T11:00:54Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "اعتداء على حق المواطنين في التنقل",
+     "text_en": "an assault on citizens' right to move",
+     "why_ar": "اقتباس رئاسي يصف قطع الطرق بالاعتداء",
+     "why_en": "Presidential quote framing the closures as an assault"
+    },
+    {
+     "text": "مثيري الشغب",
+     "text_en": "rioters",
+     "why_ar": "وصف جعجع للمحتجين بلفظ سلبي",
+     "why_en": "Geagea's pejorative label for protesters"
+    }
+   ],
+   "framing_ar": "يقدّم الحدث كأزمة مدنية تحمّل فيها السلطات حزب الله المسؤولية مع عرض موقف المنظمين.",
+   "framing_en": "Frames it as a civic crisis where authorities blame Hezbollah, while citing the organisers' view."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D9%84%D9%82-%D8%A7%D8%B9%D8%AA%D8%B5%D8%A7%D9%85-%D8%B7%D8%B1%D9%8A%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%82%D8%A8%D9%8A%D9%84-%D8%AA%D8%B4%D9%8A%D9%8A%D8%B9-%D9%82%D8%A7%D8%A6%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
+   "title": "لبنان: حزب الله يعلق اعتصام طريق مطار بيروت قبيل تشييع قائد عسكري",
+   "title_en": "Lebanon: Hezbollah suspends Beirut airport road sit-in ahead of military commander's funeral",
+   "image": "https://s.france24.com/media/display/44650a4e-01db-11f2-b9fc-216aed18483f/w:1024/p:16x9/AR-20261227-080115-080312-CS.jpg",
+   "published_at": "2026-12-27T10:39:02Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على تعليق الاعتصام بسبب التشييع وعدد الرحلات الملغاة.",
+   "framing_en": "Focuses on the sit-in suspension for the funeral and the number of cancelled flights."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D9%85%D8%A4%D8%AF%D9%8A%D8%A9-%D8%B9%D9%86%D9%81-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+   "title": "مناصرو حزب الله يستأنفون احتجاجاتهم ضد السلطات اللبنانية ويقطعون الطرق المؤدية إلى مطار بيروت",
+   "title_en": "Hezbollah supporters resume protests against Lebanese authorities and block roads leading to Beirut airport",
+   "image": "https://s.france24.com/media/display/6ffe65fe-0147-11f2-bee5-93f4f5b28d02/w:1024/p:16x9/AP26360445621965.jpg",
+   "published_at": "2026-12-26T16:48:45Z",
+   "via": "rss",
+   "emotion": 12,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يصف استئناف الاحتجاجات بلغة إخبارية مقتضبة ضمن سياق أسابيع من المواجهات.",
+   "framing_en": "Briefly reports the resumed protests within weeks of clashes, in wire-style language."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTkJMMDhkaWt4QnBUTE52RndDbTllOVpKSUtselVtVUNSVnk4YmxGXzN0YXVmRTBfTlhLUHZ0NWdNVVFXRnV6X1BjWXU2SHVKWTNMTW1BcGtrWDJoOWhzeXpkZUNtUmhjWU9mY2hURDVnLVh1Y0hrN1NsQkk5N2xwd0tucmxBTHJfSWtfMHlYNDBvTVdYeEMtYnh3UEh4MzhmUktISjd1RlhWWTNuOXVvQjRTSTNDaF9ZZ2pJVHpR?oc=5",
+   "title": "بعد مقتل \"أبو عيسى\".. حزب الله يعلق اعتصامه واستئناف الملاحة بمطار بيروت",
+   "title_en": "After the killing of 'Abu Issa'.. Hezbollah suspends its sit-in and navigation resumes at Beirut airport",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/27/hezbollah-suspends-its-sit-in-air-traffic-resumes-at-beirut-airport",
+   "published_at": "2026-12-27T09:22:09Z",
+   "via": "google_news",
+   "emotion": 12,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يربط تعليق الاعتصام واستئناف الملاحة بمقتل القائد العسكري.",
+   "framing_en": "Links the suspension and resumed flights to the commander's killing.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1913898-18-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%8A%D8%B3%D8%AA%D8%A3%D9%86%D9%81-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA%D9%87",
+   "title": "بعد 18 ساعة من إغلاق الطرق.. مطار بيروت يستأنف رحلاته",
+   "title_en": "After 18 hours of road closures.. Beirut airport resumes its flights",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/10/16/1898730/95/53/1-1898730.jpg",
+   "published_at": "2026-12-27T08:22:07Z",
+   "via": "rss",
+   "emotion": 12,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يبرز مدة الإغلاق قبل استئناف الرحلات (العنوان فقط متاح).",
+   "framing_en": "Highlights the length of the closure before flights resumed (headline only available)."
+  },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1913887-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D9%84%D9%86-%D9%88%D9%82%D9%81-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%B7%D8%B1%D9%8A%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
@@ -63,7 +149,7 @@
    "image": "https://www.skynewsarabia.com/images/v1/2025/02/16/1777391/1200/630/1-1777391.JPG",
    "published_at": "2026-12-27T05:35:27Z",
    "via": "rss",
-   "emotion": 20,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
@@ -71,227 +157,98 @@
      "text_en": "the Iran-backed party",
      "why_ar": "يربط الحزب بإيران في سياق محلي",
      "why_en": "Ties the party to Iran in a domestic story"
+    },
+    {
+     "text": "تهديد السلم الأهلي",
+     "text_en": "threat to civil peace",
+     "why_ar": "يضع التحركات في إطار الخطر الطائفي",
+     "why_en": "Frames the protests as a sectarian danger"
     }
    ],
-   "framing_ar": "يقدّم تعليق الاعتصام للتشييع بعد تعطيل المطار، مع التركيز على مخاوف الفتنة.",
-   "framing_en": "Frames the sit-in pause for the funeral after disrupting the airport, stressing fears of sectarian strife."
+   "framing_ar": "يعرض التحركات كضغط من حزب الله على الحكومة يهدد السلم الأهلي ويعطل المطار.",
+   "framing_en": "Presents the protests as Hezbollah pressure on the government that threatens civil peace and disrupts the airport."
   },
   {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1913873-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%82-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D9%82%D8%B7%D8%B9-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A5%D9%84%D9%8A%D9%87",
-   "title": "مطار بيروت يعلق الرحلات بعد قطع مناصري حزب الله الطرق إليه",
-   "title_en": "Beirut airport suspends flights after Hezbollah supporters cut roads to it",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913872/1200/630/1-1913872.jpg",
-   "published_at": "2026-12-27T00:56:04Z",
-   "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تقرير مفصل عن تعطيل الملاحة يوازن بين موقف الرئيس عون ومطالب الحزب.",
-   "framing_en": "Detailed report on air disruption, balancing Aoun's stance with Hezbollah's demands."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5357253",
-   "title": "«حزب الله» يطوق مطار بيروت... بالشغب",
-   "title_en": "'Hezbollah' besieges Beirut airport... with rioting",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926258_0.jpeg.webp?VersionId=ZKDmowjAEjw97QY7jNw1Fik2_A.zGHY3",
-   "published_at": "2026-12-27T01:16:25Z",
-   "via": "rss",
-   "emotion": 60,
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40TWkwbUQxOVNBS1cta1lTWGNlTUUwR1JBOWE1LW9MSW9KeVlyN3NYdWZxa2ZjMTVhQ2M5eEkwa2pJSjNqSnNseXFVdW05anhad2ZvUDZ6d2gyMTdB?oc=5",
+   "title": "حصار جوي.. \"حزب الله\" يخطط لإغلاق شرايين التشغيل في مطار بيروت",
+   "title_en": "Air blockade.. 'Hezbollah' plans to shut the operating arteries of Beirut airport",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/arab-world/jzykqtt",
+   "photo": "https://cdn.eremnews.com/media/b3ee3fc5-fe6e-4e1c-a618-140e6e547352_v3",
+   "published_at": "2026-12-27T07:46:01Z",
+   "via": "google_news",
+   "emotion": 65,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "يطوق مطار بيروت... بالشغب",
-     "text_en": "besieges Beirut airport... with rioting",
-     "why_ar": "يصف الاحتجاج بالشغب والحصار",
-     "why_en": "Casts the protest as rioting and siege"
+     "text": "ميليشيا حزب الله",
+     "text_en": "Hezbollah militia",
+     "why_ar": "تسمية تنزع الشرعية عن الحزب",
+     "why_en": "A label that delegitimises the party"
     },
     {
-     "text": "مناصرين ملثمين",
-     "text_en": "masked supporters",
-     "why_ar": "يوحي بالتهديد والعنف",
-     "why_en": "Suggests menace and violence"
+     "text": "حصار جوي",
+     "text_en": "air blockade",
+     "why_ar": "تهويل يشبّه الاحتجاج بحصار",
+     "why_en": "Dramatises the protest as a siege"
     },
     {
-     "text": "شارع مقابل شارع",
-     "text_en": "street against street",
-     "why_ar": "يستحضر شبح الاقتتال الأهلي",
-     "why_en": "Evokes the spectre of civil strife"
+     "text": "شبح الشلل الكامل",
+     "text_en": "the spectre of total paralysis",
+     "why_ar": "لغة تخويف من تداعيات مقبلة",
+     "why_en": "Alarmist language about future impact"
     }
    ],
-   "framing_ar": "يصور الحزب مصعّداً يحاصر المطار ويدفع البلاد نحو مواجهة أهلية.",
-   "framing_en": "Portrays Hezbollah as escalating, besieging the airport and pushing the country toward civil confrontation."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5357222",
-   "title": "مطار بيروت يعلّق الرحلات صباح الأحد إثر أطول اعتصام لمناصري «حزب الله»",
-   "title_en": "Beirut airport suspends flights Sunday morning after longest sit-in by 'Hezbollah' supporters",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926185.jpeg.webp?VersionId=ov3b.VOhPyqfg9dhDqlbnmxmiTHDqr_G",
-   "published_at": "2026-12-26T21:12:40Z",
-   "via": "rss",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "ارتقى شهيداً فداءً للبنان",
-     "text_en": "rose as a martyr in sacrifice for Lebanon",
-     "why_ar": "اقتباس من بيان الحزب بلغة تمجيدية",
-     "why_en": "Quoted Hezbollah statement in glorifying language"
-    }
-   ],
-   "framing_ar": "يركز على حجم التعطيل غير المسبوق بوصفه أطول اعتصام.",
-   "framing_en": "Focuses on the unprecedented disruption as the longest sit-in yet."
-  },
-  {
-   "outlet_id": "bbc-news-arabic",
-   "url": "https://www.bbc.com/arabic/articles/ck1lln9230rzo?at_medium=RSS&at_campaign=rss",
-   "title": "تعليق الرحلات الجوية في مطار بيروت صباح الأحد عقب إغلاق أنصار حزب الله الطرق المؤدية إليه",
-   "title_en": "Flights suspended at Beirut airport Sunday morning after Hezbollah supporters close roads to it",
-   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/9c25/live/c555e890-0180-11f2-801f-8b3046e91ab3.jpg",
-   "published_at": "2026-12-26T23:35:27Z",
-   "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "مثيري الشغب",
-     "text_en": "rioters",
-     "why_ar": "وصف منقول عن جعجع خصم الحزب",
-     "why_en": "Label quoted from Geagea, a Hezbollah opponent"
-    }
-   ],
-   "framing_ar": "تغطية إخبارية تنقل مواقف المنظمين وخصومهم وأثر ذلك على المسافرين.",
-   "framing_en": "News coverage relaying organisers, opponents and the impact on travellers."
+   "framing_ar": "يصوّر حزب الله كميليشيا تصعّد نحو شلّ المطار وتواجه الدولة مباشرة.",
+   "framing_en": "Portrays Hezbollah as a militia escalating toward paralysing the airport and confronting the state."
   },
   {
    "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPQ0dQN3hQQmp2NkFQYzRfdG9lRHplckVOdzR2UXdpdjU5R0o1QmNvc1g2Y2otYkRkVFFRMEFOb1d3a252VDlXX0FfTE1rRGxOenNYQXpqSTVnMl8ycDZOLUFhU2lYYVBwLVl4QnBhdGtyOVNqTkxBSUt4a2NLUVRmOWctbzlHRGJ4TmhTRDkzX2NaT2dURk4xdHhVUGVWY1Y2Y2NGdzhXNXZBdW9keVhiV2R4anlxbWRTb293TkE2ZVllWjRlNk9OcFJmYnBPN3dkWFp2OE5Mc0dHQjlpS0RyN1NmZDItVzZ0dUNhUklrQUdnX2doS3FDallnRUhYcERxc1FtRkhjc1lyT3F3MUM4bmNsdHFPQnBLQ2lvSUpKMjVac2FjT1hoMVE0QXB2WE00aFJHOUNna1ZCdVZXQXBJdmtJMVJaaW5nYUFtUG1LMWE3SjJYaDdaS2tXazBoVV9jcTJVS0pPd3M2ZHZiRU1Fdk1rS041a3dFd0djZzdGVko3ZzJMMUduSk4xeHB3Q2lLbnZoOGg1VS1rZ19Dd1oxZ0pGZXRMSTZ1aTduX0x3N3NmVzZUSXBnOUl4TWg2VW9tMXVweVlJTWhIa0lPVm53Tm82YlVWTUNiQXdqS0xxS0labkh1N0IxSkRB?oc=5",
-   "title": "إغلاق طريق المطار في بيروت مستمر.. وعمار: لم يتبقَّ أمام السلطة إلاّ القليل للإفراج عن أسرانا",
-   "title_en": "Airport road closure in Beirut continues.. Ammar: Little time left for the authority to free our prisoners",
+   "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxNYjV3bDViOVdzdHl4X2toRHB1TWxvNnE2SGVHNDB1X0RQbUNUZzdIN0R3MTRLbDNlNzVLTU1LbnJYVDdBMlZpSnZRUVBIRW1Xeng0X3B5VThjTDFtcHZCdVlOSXg0LUNfTmJ6cHhpSjV4cm84QmJVNWtKT1o5dm1hOTFCa1dRVjFPbW1Uc1dvLUpHbjljN1Z6Skd1eVU5ZU15R0xzU3ZxRl9fdVVRUGJFUTN6aEdPTzNOZHpYWUdVNWttZ3hZLWVhdVpOV1ZQd2VrTjZMeGNRYkNJR19KcEVxX0NkQnZaV2JkS0pnMHUwWGtsVmtuNV8tSHRKX0hrQUR4YlUxWm9JRVYxVVpRMEZCYkJrVkRZUGQ0cU9LVGVSTmZTMG9sNWFXQ2VGY3RFLS1od3RMbmJLU0pkX2R6ZUNzZXE4WVVBaUFJelQtYkNEeTV5NUJKMGtNWmJMeUFmc3dMRGZQZnJOcVY4eHhTaUZ0MDFyamdMa3lvM18wS0VZYUpHSE56NzNwaUhOVHF0WmdzZE1Nb3Ricmh4ZlRVdVBvQ19lc21vV005czVhRmtQVUs0SmtTTE4xamhENzhlVV9ZWXljNGpOMHFVNkp0YlRaU1N6ZHVianZyYnhka3ZTeEc1OU1qT0ZNZjZ3aWpYbFVTRXlIcE9oZkZ6MTljQkg3SA?oc=5",
+   "title": "لبنان: شركة طيران الشرق الأوسط - الخطوط الجوية اللبنانية: إلغاء الرحلات المقررة غداً الأحد من الساعة 6:00 صباحاً حتى الساعة 12:00 ظهراً",
+   "title_en": "Lebanon: Middle East Airlines - Lebanese Airlines: flights scheduled tomorrow Sunday from 6:00 am to 12:00 noon cancelled",
    "image": "",
-   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%85%D8%B3%D8%AA%D9%85%D8%B1-%D9%88%D8%B9%D9%85%D8%A7%D8%B1-%D9%84%D9%85-%D9%8A%D8%AA%D8%A8%D9%82-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A5",
-   "published_at": "2026-12-26T17:55:32Z",
+   "publisher_url": "https://www.almayadeen.net/latestnews/2026/12/26/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%B4%D8%B1%D9%83%D8%A9-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%B7-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%A5%D9%84%D8%BA%D8%A7%D8%A1",
+   "published_at": "2026-12-26T21:56:41Z",
    "via": "google_news",
-   "emotion": 45,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "أسرانا",
-     "text_en": "our prisoners",
-     "why_ar": "يصف الموقوفين بالأسرى كأن الدولة عدو",
-     "why_en": "Calls detainees 'prisoners', as if held by an enemy"
-    },
-    {
-     "text": "لم يتبقَّ أمام السلطة إلاّ القليل",
-     "text_en": "little time left for the authority",
-     "why_ar": "صيغة إنذار للحكومة",
-     "why_en": "Ultimatum-style wording toward the government"
-    }
-   ],
-   "framing_ar": "يقدّم الإغلاق كورقة ضغط مشروعة للإفراج عن الموقوفين.",
-   "framing_en": "Presents the closure as legitimate pressure to free detainees.",
+   "emotion": 5,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل إعلان الإلغاء دون ذكر السبب أو الجهة المسؤولة.",
+   "framing_en": "Relays the cancellation notice without naming a cause or responsible party.",
    "photo": "",
    "photo_tries": 1
   },
   {
    "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQS2QtcWZlMEhFWEdNb28xOTc4MjF2ZUpqT1ZxQ25TYUN6dlFHMkJKNG02M2thNkkyd3FmRE4xOGQ4LTFkVWFTbmt3MjhLaXRTS1BheUF0RjVTc3lId0MybnNoMHdLelFfOV9IYkQ5QmtYUGVtbmprYVVMZFNTR2l1Mm1UeXRHVlR1R0FvYjRkOWQ4RzJneVNyVG9lVklaTVBmLVNkdTRmWlZ1VVZTb3RvWnBWMzhoeS1KUmJZWFZiX1lEMDdoVEZYTjVTeEE3b0FWa2swcGFnQXJaTmF1MUhmNHlIVUtUZ1hZUGlOT3ZVXzZvSFpOSTI3UlZiSU5qcUFTUVdBVkNJX0c3ZU1qX1AyYmg2eFVGRzBaYnpYMW9JOG0tYU5yQXlGN3haWmRJSU1qQ2NSQWwyZW1vbWZ0dm85YWFsSjlkdG9hOENTNVE0RWFvQl9wQXNZUjA5TEctTlJfa0d0eDlKTjhQaFpoR2lDdm5HaTJMeUd3eFpZS29yaGU3MVpNdXc3ZzlMNHFUZjRVdGFsMmI3R0loWC1JSWZmN244eW5qRnoyMUZQUjNFVnVEbU5aTVVGNnVNWWhlN0ttRVBUVU9yU3N4WjJrblZ3a3F1Y1llX0hBNXludEdhaTlFT2dQSkM3bkZDMjU?oc=5",
-   "title": "الحراك الشعبي في يومه الـ26.. قطع طريق المطار احتجاجاً على قرارات الحكومة",
-   "title_en": "The popular movement on its 26th day.. airport road cut in protest at government decisions",
+   "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPQ0dQN3hQQmp2NkFQYzRfdG9lRHplckVOdzR2UXdpdjU5R0o1QmNvc1g2Y2otYkRkVFFRMEFOb1d3a252VDlXX0FfTE1rRGxOenNYQXpqSTVnMl8ycDZOLUFhU2lYYVBwLVl4QnBhdGtyOVNqTkxBSUt4a2NLUVRmOWctbzlHRGJ4TmhTRDkzX2NaT2dURk4xdHhVUGVWY1Y2Y2NGdzhXNXZBdW9keVhiV2R4anlxbWRTb293TkE2ZVllWjRlNk9OcFJmYnBPN3dkWFp2OE5Mc0dHQjlpS0RyN1NmZDItVzZ0dUNhUklrQUdnX2doS3FDallnRUhYcERxc1FtRkhjc1lyT3F3MUM4bmNsdHFPQnBLQ2lvSUpKMjVac2FjT1hoMVE0QXB2WE00aFJHOUNna1ZCdVZXQXBJdmtJMVJaaW5nYUFtUG1LMWE3SjJYaDdaS2tXazBoVV9jcTJVS0pPd3M2ZHZiRU1Fdk1rS041a3dFd0djZzdGVko3ZzJMMUduSk4xeHB3Q2lLbnZoOGg1VS1rZ19Dd1oxZ0pGZXRMSTZ1aTduX0x3N3NmVzZUSXBnOUl4TWg2VW9tMXVweVlJTWhIa0lPVm53Tm82YlVWTUNiQXdqS0xxS0labkh1N0IxSkRB?oc=5",
+   "title": "إغلاق طريق المطار في بيروت مستمر.. وعمار: لم يتبقَّ أمام السلطة إلاّ القليل للإفراج عن أسرانا",
+   "title_en": "Beirut airport road closure continues.. and Ammar: little time left for the authorities to release our prisoners",
    "image": "",
-   "publisher_url": "https://staging-ar.almayadeen.net/news/politics/%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%83-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%81%D9%8A-%D9%8A%D9%88%D9%85%D9%87-%D8%A7%D9%84%D9%8026-%D9%82%D8%B7%D8%B9-%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7-%D8%B9%D9%84%D9%89-%D9%82%D8%B1%D8%A7%D8%B1",
-   "photo": "https://media-front.almayadeen.net/media/image/2026/12/26/f70ba3dc-2025-42a3-8ea3-51bc0b3e4213.jpg?v=3&width=1000",
-   "published_at": "2026-12-26T15:43:15Z",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%85%D8%B3%D8%AA%D9%85%D8%B1-%D9%88%D8%B9%D9%85%D8%A7%D8%B1-%D9%84%D9%85-%D9%8A%D8%AA%D8%A8%D9%82-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A5",
+   "published_at": "2026-12-26T17:55:32Z",
    "via": "google_news",
-   "emotion": 55,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "مناصرو المقاومة",
-     "text_en": "supporters of the resistance",
-     "why_ar": "يستبدل اسم الحزب بصفة المقاومة",
-     "why_en": "Replaces the party's name with 'resistance'"
-    },
-    {
-     "text": "للدفاع عن الوجود",
-     "text_en": "to defend existence",
-     "why_ar": "يصور الاحتجاج معركة وجودية",
-     "why_en": "Frames the protest as an existential fight"
-    },
-    {
-     "text": "ارتهانها للإملاءات الخارجية",
-     "text_en": "its subservience to foreign dictates",
-     "why_ar": "يتهم الحكومة بالتبعية للخارج",
-     "why_en": "Accuses the government of foreign subservience"
-    }
-   ],
-   "framing_ar": "يصور التحركات حراكاً شعبياً يدافع عن المقاومة ضد سلطة تابعة للخارج.",
-   "framing_en": "Frames the action as a popular movement defending the resistance against a foreign-beholden authority."
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D9%85%D8%A4%D8%AF%D9%8A%D8%A9-%D8%B9%D9%86%D9%81-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
-   "title": "مناصرو حزب الله يستأنفون احتجاجاتهم ضد السلطات اللبنانية ويقطعون الطرق المؤدية إلى مطار بيروت",
-   "title_en": "Hezbollah supporters resume protests against Lebanese authorities and cut roads to Beirut airport",
-   "image": "https://s.france24.com/media/display/6ffe65fe-0147-11f2-bee5-93f4f5b28d02/w:1024/p:16x9/AP26360445621965.jpg",
-   "published_at": "2026-12-26T16:48:45Z",
-   "via": "rss",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "خبر مقتضب عن استئناف الاحتجاجات ودعوة تأجيل السفر.",
-   "framing_en": "Brief report on resumed protests and the call to postpone travel."
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%82%D8%B7%D8%B9%D9%88%D9%86-%D8%B7%D8%B1%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7-%D8%B9%D9%84%D9%89-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D9%85%D9%84%D9%81-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1-%D9%84%D9%84%D9%82%D8%B6%D8%A7%D8%A1",
-   "title": "لبنان: مناصرو حزب الله يقطعون طرق مطار بيروت احتجاجا على إحالة ملف ضهر البيدر للقضاء",
-   "title_en": "Lebanon: Hezbollah supporters cut Beirut airport roads protesting referral of Dahr al-Baidar file to the judiciary",
-   "image": "https://s.france24.com/media/display/b0556788-0147-11f2-988b-dda51d11c6f2/w:1024/p:16x9/AR-20261226-160145-160314-CS.jpg",
-   "published_at": "2026-12-26T16:46:34Z",
-   "via": "rss",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يربط الاحتجاج بالمسار القضائي ويشير إلى مخاوف التصعيد.",
-   "framing_en": "Links the protest to the judicial process and notes fears of escalation."
-  },
-  {
-   "outlet_id": "al-ain-news",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTZjVkpQUnROY1EtZENLd3FSamNuUU5uT3hRb3ZHV1RleE92cFdaY1dXV0g0U0FTZ3owMy14VVg4NElOcHFNNndkb2Z2NmVVUUE3N2VaWVE5b2VfY1pQamN1bkJSWklWb0Rfd1JnVlczV09sRWxIWUVEUVltMkVxLW9CRQ?oc=5",
-   "title": "ضغط بورقة «مطار بيروت».. حزب الله يصعّد احتجاجاته ضد حكومة لبنان",
-   "title_en": "Pressure with the 'Beirut airport' card.. Hezbollah escalates protests against Lebanon's government",
-   "image": "",
-   "publisher_url": "https://al-ain.com/article/hezbollah-lebanese-government-beirut-airport-issue",
-   "photo": "https://cdn.al-ain.com/images/2026/12/26/162-200516-hezbollah-lebanese-government-beirut-airport-issue_700x400.jpg",
-   "published_at": "2026-12-26T16:05:17Z",
-   "via": "google_news",
-   "emotion": 30,
+   "emotion": 35,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "ضغط بورقة «مطار بيروت»",
-     "text_en": "pressure with the 'Beirut airport' card",
-     "why_ar": "يصور المطار أداة ابتزاز سياسي",
-     "why_en": "Casts the airport as a bargaining chip"
-    },
-    {
-     "text": "بسط سلطة الدولة",
-     "text_en": "extending state authority",
-     "why_ar": "يتبنى خطاب الحكومة إيجابياً",
-     "why_en": "Adopts the government's framing positively"
+     "text": "أسرانا",
+     "text_en": "our prisoners",
+     "why_ar": "يصف الموقوفين كأسرى ويتبنى منظور الحزب",
+     "why_en": "Casts detainees as prisoners, adopting the party's view"
     }
    ],
-   "framing_ar": "يشرح الأزمة كتصعيد من الحزب في مواجهة دولة تسعى لحصر السلاح.",
-   "framing_en": "Explains the crisis as Hezbollah escalation against a state seeking an arms monopoly."
+   "framing_ar": "يقدّم الإغلاق كورقة ضغط على السلطة للإفراج عن موقوفين يصفهم بالأسرى.",
+   "framing_en": "Presents the closure as leverage on the authorities to free detainees it calls prisoners.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "makan-33",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FT0FvS3EtRzNNdkRid0h6SEZWLVFZQlFEZVZfNDlPUVdZUk1yTEkwMHI1eTRWVjBZS0lIbTVzUkpScUEwSzlreGU1X21IZkhTRzVobldGV1VrY3g0ckw5YU0xNHJ4a0UxU1BxMFRJdlNFekdyOHc?oc=5",
    "title": "أنصار حزب الله يقطعون طريق مطار بيروت بالردم",
-   "title_en": "Hezbollah supporters cut Beirut airport road with rubble",
+   "title_en": "Hezbollah supporters block Beirut airport road with rubble",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/makannews/1133995/",
    "photo": "https://www.kan.org.il/media/22qnzfkl/%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%84%d9%87.jpg?rmode=pad&width=1200&height=630",
@@ -303,28 +260,28 @@
     {
      "text": "حزب الله المدعوم من إيران",
      "text_en": "Iran-backed Hezbollah",
-     "why_ar": "يبرز الارتباط الإيراني",
-     "why_en": "Highlights the Iranian link"
+     "why_ar": "يربط الحزب بإيران",
+     "why_en": "Ties the party to Iran"
     },
     {
-     "text": "تعيد أذهان الحرب الأهلية",
-     "text_en": "bringing back memories of the civil war",
-     "why_ar": "يستحضر الحرب الأهلية",
-     "why_en": "Invokes the civil war"
+     "text": "بذور الفتنة",
+     "text_en": "seeds of strife",
+     "why_ar": "اقتباس يحذّر من فتنة طائفية",
+     "why_en": "Quote warning of sectarian strife"
     }
    ],
-   "framing_ar": "يصور الحزب فصيلاً مسلحاً يرفض نزع سلاحه ويهدد بفتنة طائفية.",
-   "framing_en": "Portrays Hezbollah as an armed faction refusing disarmament and risking sectarian strife."
+   "framing_ar": "يضع التحركات في سياق رفض حزب الله نزع سلاحه ومخاوف من حرب أهلية.",
+   "framing_en": "Places the protests in the context of Hezbollah refusing disarmament and fears of civil war."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "قطع مناصرو حزب الله يوم السبت الطرق المؤدية إلى مطار بيروت.",
-   "text_en": "Hezbollah supporters blocked the roads leading to Beirut airport on Saturday.",
+   "text_ar": "قطع أنصار حزب الله الطرق المؤدية إلى مطار بيروت يوم السبت.",
+   "text_en": "Hezbollah supporters blocked roads leading to Beirut airport on Saturday.",
    "highlights_ar": [
-    "مناصرو حزب الله",
-    "السبت",
-    "مطار بيروت"
+    "أنصار حزب الله",
+    "مطار بيروت",
+    "السبت"
    ],
    "highlights_en": [
     "Hezbollah supporters",
@@ -333,243 +290,228 @@
    ]
   },
   {
-   "text_ar": "استؤنفت الاحتجاجات بعد تعليقها يومين بمناسبة عيد الميلاد.",
-   "text_en": "The protests resumed after a two-day pause for Christmas.",
+   "text_ar": "أعلنت شركة طيران الشرق الأوسط إلغاء رحلات بسبب إغلاق الطرق.",
+   "text_en": "Middle East Airlines announced flight cancellations due to the road closures.",
    "highlights_ar": [
-    "تعليقها يومين",
-    "عيد الميلاد"
+    "شركة طيران الشرق الأوسط",
+    "إلغاء رحلات"
    ],
    "highlights_en": [
-    "two-day pause",
-    "Christmas"
+    "Middle East Airlines",
+    "flight cancellations"
    ]
   },
   {
-   "text_ar": "تأتي التحركات احتجاجاً على قرارات الحكومة ومنها إحالة قضية المتفجرات إلى المجلس العدلي.",
-   "text_en": "The protests oppose government decisions, including referring the explosives case to the Judicial Council.",
+   "text_ar": "علّق حزب الله اعتصامه صباح الأحد للمشاركة في تشييع محمد علي شرف (أبو عيسى) الذي قُتل في غارة إسرائيلية.",
+   "text_en": "Hezbollah suspended its sit-in on Sunday to attend the funeral of Mohammed Ali Sharaf (Abu Issa), killed in an Israeli strike.",
    "highlights_ar": [
-    "قرارات الحكومة",
-    "قضية المتفجرات",
-    "المجلس العدلي"
+    "اعتصامه",
+    "تشييع محمد علي شرف (أبو عيسى)",
+    "غارة إسرائيلية"
    ],
    "highlights_en": [
-    "government decisions",
-    "explosives case",
-    "Judicial Council"
+    "sit-in",
+    "funeral of Mohammed Ali Sharaf (Abu Issa)",
+    "Israeli strike"
    ]
   },
   {
-   "text_ar": "دعت الهيئة المنظمة للتحركات الشعبية إلى الاعتصام على طريق المطار.",
-   "text_en": "The organising committee for popular action called for a sit-in on the airport road.",
+   "text_ar": "استؤنفت الاحتجاجات بعد تعليقها لمناسبة عيد الميلاد، واضطر مسافرون للسير على الأقدام.",
+   "text_en": "Protests resumed after a Christmas pause, and travellers had to walk to the airport.",
    "highlights_ar": [
-    "الهيئة المنظمة للتحركات الشعبية",
-    "طريق المطار"
+    "تعليقها لمناسبة عيد الميلاد",
+    "مسافرون للسير على الأقدام"
    ],
    "highlights_en": [
-    "organising committee for popular action",
-    "airport road"
-   ]
-  },
-  {
-   "text_ar": "اضطر مسافرون إلى السير على الأقدام للوصول إلى المطار.",
-   "text_en": "Travellers had to walk on foot to reach the airport.",
-   "highlights_ar": [
-    "مسافرون",
-    "السير على الأقدام"
-   ],
-   "highlights_en": [
-    "Travellers",
-    "walk on foot"
+    "Christmas pause",
+    "travellers had to walk"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "التحركات حراك شعبي مشروع للدفاع عن الوجود ضد سلطة مرتهنة للإملاءات الخارجية.",
-   "claim_en": "The protests are a legitimate popular movement defending existence against an authority subservient to foreign dictates.",
+   "claim_ar": "منظمو الاحتجاجات يدرسون تصعيداً بتطويق مرافق طيران الشرق الأوسط ومنع وصول الوقود والصيانة",
+   "claim_en": "Organisers are weighing escalation by encircling MEA facilities and blocking fuel and maintenance access",
    "asserted_by": [
-    "iran-allies"
-   ],
-   "disputed_by": [
-    "israel",
-    "saudi-arabia",
     "uae"
    ],
+   "disputed_by": [],
    "asserted_by_outlets": [
-    "al-mayadeen"
+    "erem-news"
    ],
-   "disputed_by_outlets": [
-    "al-ain-news",
-    "asharq-al-awsat",
-    "makan-33",
-    "sky-news-arabia"
-   ]
+   "disputed_by_outlets": []
   },
   {
-   "claim_ar": "حزب الله يطوق المطار بالشغب وينذر بمواجهة «شارع مقابل شارع».",
-   "claim_en": "Hezbollah is besieging the airport with rioting, threatening a 'street against street' confrontation.",
+   "claim_ar": "الاحتجاجات تهدف إلى دفع الحكومة للتراجع عن حظر أنشطة الحزب العسكرية وملاحقة متهمين بتهريب السلاح",
+   "claim_en": "The protests aim to make the government reverse its ban on the party's military activity and prosecution of alleged arms smugglers",
    "asserted_by": [
-    "saudi-arabia"
-   ],
-   "disputed_by": [
-    "iran-allies"
-   ],
-   "asserted_by_outlets": [
-    "asharq-al-awsat"
-   ],
-   "disputed_by_outlets": [
-    "al-mayadeen"
-   ]
-  },
-  {
-   "claim_ar": "انتشار مناصرين ملثمين لحزب الله في خلدة سبق إطلاق النار الكثيف.",
-   "claim_en": "Masked Hezbollah supporters deployed in Khaldeh before heavy gunfire was heard.",
-   "asserted_by": [
-    "saudi-arabia"
+    "israel",
+    "uae"
    ],
    "disputed_by": [
     "european",
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "asharq-al-awsat"
-   ],
-   "disputed_by_outlets": [
-    "al-ain-news",
-    "bbc-news-arabic",
-    "france-24-arabic"
-   ]
-  },
-  {
-   "claim_ar": "حزب الله علّق اعتصام طريق المطار صباح الأحد للمشاركة في تشييع قائده.",
-   "claim_en": "Hezbollah suspended the airport-road sit-in on Sunday morning to attend its commander's funeral.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
     "iran-allies",
-    "saudi-arabia"
+    "uae"
    ],
    "asserted_by_outlets": [
+    "makan-33",
     "sky-news-arabia"
    ],
    "disputed_by_outlets": [
     "al-mayadeen",
-    "asharq-al-awsat"
+    "bbc-news-arabic",
+    "erem-news"
    ]
+  },
+  {
+   "claim_ar": "المسؤولية عن تداعيات إغلاق الطرق تقع على حزب الله، بحسب عون وسلام، فيما تحمّلها اللجنة المنظمة للسلطات",
+   "claim_en": "Responsibility for the closures lies with Hezbollah per Aoun and Salam, while the organising committee blames the authorities",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-mayadeen"
+   ]
+  },
+  {
+   "claim_ar": "ألغيت أكثر من 30 رحلة بسبب الاحتجاجات",
+   "claim_en": "More than 30 flights were cancelled due to the protests",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "france-24-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "أنصار حركة أمل لم يشاركوا في التحركات",
+   "claim_en": "Amal Movement supporters did not take part in the protests",
+   "asserted_by": [
+    "israel",
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "makan-33",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "المحتجون",
-   "concept_en": "The protesters",
+   "concept_ar": "وصف حزب الله",
+   "concept_en": "Describing Hezbollah",
    "terms": [
     {
-     "term": "مناصرو حزب الله",
-     "term_en": "Hezbollah supporters",
+     "term": "ميليشيا حزب الله",
+     "term_en": "Hezbollah militia",
      "camps": [
-      "european",
-      "saudi-arabia",
       "uae"
      ],
      "outlets": [
-      "asharq-al-awsat",
-      "france-24-arabic",
+      "erem-news"
+     ]
+    },
+    {
+     "term": "حزب الله المدعوم من إيران",
+     "term_en": "Iran-backed Hezbollah",
+     "camps": [
+      "israel",
+      "uae"
+     ],
+     "outlets": [
+      "makan-33",
       "sky-news-arabia"
      ]
     },
     {
-     "term": "أنصار حزب الله",
-     "term_en": "Hezbollah partisans",
-     "camps": [
-      "european",
-      "israel"
-     ],
-     "outlets": [
-      "bbc-news-arabic",
-      "makan-33"
-     ]
-    },
-    {
-     "term": "مناصرو المقاومة",
-     "term_en": "supporters of the resistance",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen"
-     ]
-    },
-    {
-     "term": "مثيري الشغب",
-     "term_en": "rioters",
+     "term": "المقاومة وجمهورها",
+     "term_en": "the resistance and its public",
      "camps": [
       "european"
      ],
      "outlets": [
       "bbc-news-arabic"
      ]
+    },
+    {
+     "term": "حزب الله",
+     "term_en": "Hezbollah",
+     "camps": [
+      "european",
+      "iran-allies",
+      "united-states"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "cnn-arabic",
+      "france-24-arabic"
+     ]
     }
    ]
   },
   {
-   "concept_ar": "طبيعة التحركات",
-   "concept_en": "Nature of the protests",
+   "concept_ar": "تحرك أنصار الحزب على طريق المطار",
+   "concept_en": "The supporters' action on the airport road",
    "terms": [
     {
-     "term": "الحراك الشعبي",
-     "term_en": "the popular movement",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen"
-     ]
-    },
-    {
-     "term": "الشغب",
-     "term_en": "rioting",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    },
-    {
-     "term": "احتجاجات",
-     "term_en": "protests",
+     "term": "اعتصام",
+     "term_en": "sit-in",
      "camps": [
       "european",
-      "uae"
+      "uae",
+      "united-states"
      ],
      "outlets": [
       "bbc-news-arabic",
+      "cnn-arabic",
       "france-24-arabic",
       "sky-news-arabia"
      ]
     },
     {
-     "term": "تصعيد",
-     "term_en": "escalation",
+     "term": "حصار جوي",
+     "term_en": "air blockade",
      "camps": [
-      "saudi-arabia",
       "uae"
      ],
      "outlets": [
-      "al-ain-news",
-      "asharq-al-awsat"
+      "erem-news"
+     ]
+    },
+    {
+     "term": "قطع الطرق",
+     "term_en": "road blocking",
+     "camps": [
+      "european",
+      "israel",
+      "uae"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "france-24-arabic",
+      "makan-33",
+      "sky-news-arabia"
      ]
     }
    ]
   },
   {
-   "concept_ar": "وصف حزب الله",
-   "concept_en": "Describing Hezbollah",
+   "concept_ar": "الموقوفون المرتبطون بالحزب",
+   "concept_en": "Detainees linked to the party",
    "terms": [
     {
-     "term": "المقاومة",
-     "term_en": "the resistance",
+     "term": "أسرانا",
+     "term_en": "our prisoners",
      "camps": [
       "iran-allies"
      ],
@@ -578,8 +520,8 @@
      ]
     },
     {
-     "term": "الحزب المدعوم من إيران",
-     "term_en": "the Iran-backed party",
+     "term": "متهمين بتهريب السلاح",
+     "term_en": "people accused of smuggling weapons",
      "camps": [
       "israel",
       "uae"
@@ -588,79 +530,34 @@
       "makan-33",
       "sky-news-arabia"
      ]
-    },
-    {
-     "term": "تنظيم حزب الله الإرهابي",
-     "term_en": "the terrorist organisation Hezbollah",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
     }
    ]
   },
   {
-   "concept_ar": "مقتل القيادي",
+   "concept_ar": "وفاة القائد العسكري",
    "concept_en": "The commander's death",
    "terms": [
     {
-     "term": "قتل في غارة إسرائيلية",
-     "term_en": "killed in an Israeli strike",
+     "term": "اغتيال",
+     "term_en": "assassination",
      "camps": [
-      "uae"
+      "european"
      ],
      "outlets": [
-      "sky-news-arabia"
+      "bbc-news-arabic"
      ]
     },
     {
-     "term": "عملية اغتيال",
-     "term_en": "assassination operation",
+     "term": "مقتل / قُتل",
+     "term_en": "killing / was killed",
      "camps": [
-      "saudi-arabia"
+      "european",
+      "uae",
+      "united-states"
      ],
      "outlets": [
-      "asharq-al-awsat"
-     ]
-    },
-    {
-     "term": "ارتقى شهيداً",
-     "term_en": "rose as a martyr",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "الدولة اللبنانية",
-   "concept_en": "The Lebanese state",
-   "terms": [
-    {
-     "term": "السلطة",
-     "term_en": "the regime/authority",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen"
-     ]
-    },
-    {
-     "term": "الحكومة اللبنانية",
-     "term_en": "the Lebanese government",
-     "camps": [
-      "israel",
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "makan-33",
+      "cnn-arabic",
+      "france-24-arabic",
       "sky-news-arabia"
      ]
     }
@@ -669,134 +566,195 @@
  ],
  "blame_map": [
   {
-   "camp": "uae",
-   "villain_ar": "حزب الله الذي يضغط بالشارع وبورقة المطار",
-   "villain_en": "Hezbollah, pressuring via the street and the airport",
-   "victim_ar": "المسافرون والسلم الأهلي",
-   "victim_en": "Travellers and civil peace",
-   "hero_ar": "الدولة اللبنانية والرئيس عون",
-   "hero_en": "The Lebanese state and President Aoun"
-  },
-  {
-   "camp": "saudi-arabia",
-   "villain_ar": "حزب الله ومناصروه الملثمون",
-   "villain_en": "Hezbollah and its masked supporters",
-   "victim_ar": "العائلات والمسافرون",
-   "victim_en": "Families and travellers",
-   "hero_ar": "الجيش اللبناني",
-   "hero_en": "The Lebanese army"
-  },
-  {
    "camp": "european",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "المسافرون",
-   "victim_en": "Travellers",
+   "villain_ar": "قطع أنصار حزب الله للطرق (بحسب عون وسلام)",
+   "villain_en": "Hezbollah supporters' road closures (per Aoun and Salam)",
+   "victim_ar": "المسافرون والمواطنون",
+   "victim_en": "Travellers and citizens",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "ميليشيا حزب الله",
+   "villain_en": "Hezbollah militia",
+   "victim_ar": "المسافرون وحركة الملاحة في لبنان",
+   "victim_en": "Travellers and Lebanon's air traffic",
+   "hero_ar": "الجيش اللبناني الذي ساعد المسافرين",
+   "hero_en": "Lebanese army helping travellers"
+  },
+  {
    "camp": "iran-allies",
-   "villain_ar": "السلطة اللبنانية المرتهنة للخارج",
-   "villain_en": "The Lebanese authority, beholden to foreign powers",
-   "victim_ar": "المقاومة وجمهورها والموقوفون",
-   "victim_en": "The resistance, its base and the detainees",
-   "hero_ar": "المحتجون مناصرو المقاومة",
-   "hero_en": "The protesting supporters of the resistance"
+   "villain_ar": "السلطة اللبنانية (ضمنياً)",
+   "villain_en": "The Lebanese authorities (implied)",
+   "victim_ar": "الموقوفون (أسرانا)",
+   "victim_en": "Detainees ('our prisoners')",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
   },
   {
    "camp": "israel",
    "villain_ar": "حزب الله المدعوم من إيران",
    "villain_en": "Iran-backed Hezbollah",
-   "victim_ar": "المسافرون ولبنان المهدد بالفتنة",
-   "victim_en": "Travellers and Lebanon threatened by strife",
-   "hero_ar": "الجيش اللبناني والحكومة الملتزمة بحصر السلاح",
-   "hero_en": "The Lebanese army and the government committed to a state arms monopoly"
+   "victim_ar": "المسافرون",
+   "victim_en": "Travellers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "al-mayadeen",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, Iran's ally, organises the protests and road closures).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف إيران، ينظم الاحتجاجات وقطع الطرق)."
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah and its supporters organised the airport road blockade).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله وأنصاره هم من نظّموا قطع طريق المطار)."
   },
   {
    "outlet_id": "makan-33",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel carried out the strike that killed a senior Hezbollah commander).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (نفذت إسرائيل غارة قتلت قيادياً عسكرياً في حزب الله)."
+   "reason_en": "Backed by the Israeli state, a party to this story (An Israeli strike killed the Hezbollah commander whose funeral prompted the suspension).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (غارة إسرائيلية قتلت القائد العسكري للحزب الذي عُلّق الاعتصام لتشييعه)."
   }
  ],
  "quiz": {
   "article_index": 6,
-  "outlet_id": "al-mayadeen",
-  "camp": "iran-allies",
-  "headline": "الحراك الشعبي في يومه الـ26.. قطع طريق المطار احتجاجاً على قرارات الحكومة",
-  "headline_en": "The popular movement on its 26th day.. airport road cut in protest at government decisions",
-  "why_en": "The headline calls the blockade a \"popular movement\" on its 26th day and omits Hezbollah's name, describing the road closure as a protest against government decisions.",
-  "why_ar": "يصف العنوان قطع الطريق بأنه \"حراك شعبي\" في يومه السادس والعشرين دون ذكر اسم حزب الله، ويقدّمه احتجاجاً على قرارات الحكومة."
+  "outlet_id": "erem-news",
+  "camp": "uae",
+  "headline": "حصار جوي.. \"حزب الله\" يخطط لإغلاق شرايين التشغيل في مطار بيروت",
+  "headline_en": "Air blockade.. 'Hezbollah' plans to shut the operating arteries of Beirut airport",
+  "why_en": "The headline uses dramatic terms like \"air siege\" and \"plans to close the operating arteries,\" framing the protest as a deliberate Hezbollah scheme rather than a supporters' sit-in.",
+  "why_ar": "يستخدم العنوان تعابير درامية مثل \"حصار جوي\" و\"يخطط لإغلاق شرايين التشغيل\"، فيقدّم الاحتجاج على أنه خطة متعمدة من حزب الله لا اعتصاماً لمناصريه."
  },
  "blindspot_check": {
   "checked": true,
   "found": [
    {
-    "camp": "united-states",
-    "outlet_id": "alhurra",
-    "title": "حزب الله يستأنف احتجاجاته بإغلاق مداخل مطار بيروت",
-    "url": "https://alhurra.com/64438"
+    "camp": "saudi-arabia",
+    "outlet_id": "asharq-al-awsat",
+    "title": "«حزب الله» يصعّد تحركاته ضد القرارات الحكومية من بوابة مطار بيروت",
+    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5357144-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B5%D8%B9%D9%91%D8%AF-%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA%D9%87-%D8%B6%D8%AF-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D9%85%D9%86-%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
    },
    {
-    "camp": "united-states",
-    "outlet_id": "alhurra",
-    "title": "حزب الله يستأنف احتجاجاته بإغلاق مداخل مطار بيروت",
-    "url": "https://alhurra.com/64419"
+    "camp": "saudi-arabia",
+    "outlet_id": "asharq-al-awsat",
+    "title": "مطار بيروت يعلّق الرحلات صباح الأحد إثر أطول اعتصام لمناصري «حزب الله»",
+    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5357222-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%91%D9%82-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%B5%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D8%A5%D8%AB%D8%B1-%D8%A3%D8%B7%D9%88%D9%84-%D8%A7%D8%B9%D8%AA%D8%B5%D8%A7%D9%85-%D9%84%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8"
+   },
+   {
+    "camp": "saudi-arabia",
+    "outlet_id": "al-arabiya",
+    "title": "لبنان.. الجيش يستنفر في بيروت وأنصار حزب الله يغلقون طريق المطار",
+    "url": "https://www.alarabiya.net/arab-and-world/2026/12/26/%D8%AA%D8%B4%D8%AF%D9%8A%D8%AF-%D8%A7%D9%85%D9%86%D9%8A-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AA%D8%AD%D8%B3%D8%A8%D8%A7-%D9%84%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87"
+   },
+   {
+    "camp": "saudi-arabia",
+    "outlet_id": "al-arabiya",
+    "title": "\"طيران الشرق الأوسط\" اللبنانية تلغي أكثر من 30 رحلة بسبب احتجاجات حزب الله",
+    "url": "https://www.alarabiya.net/aswaq/travel-and-tourism/2026/12/27/%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A7%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%84%D8%BA%D9%8A-%D8%A7%D9%83%D8%AB%D8%B1-%D9%85%D9%86-30-%D8%B1%D8%AD%D9%84%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87"
+   },
+   {
+    "camp": "qatar",
+    "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+    "title": "استئناف الرحلات في مطار بيروت الدولي بعد تعليق حزب الله قطع الطرق",
+    "url": "https://www.alaraby.co.uk/economy/%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82"
    }
   ],
-  "blindspot": {
-   "kind": "ignored",
-   "camps": [
-    "qatar"
-   ],
-   "note_en": "Widely covered, but our search of Qatari-backed outlets we track found no report.",
-   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام المدعومة من قطر التي نتابعها لم يعثر على أي تقرير عنها."
-  },
+  "blindspot": null,
   "missing_camps": [
-   "qatar",
    "independent"
   ]
  },
  "visuals": {
-  "summary_en": "Gulf and European outlets mostly showed burning tyres, smoke and travellers dragging luggage past roadblocks, putting disruption at the centre; Al-Mayadeen showed a large, calm crowd of protesters in white suits; Makan 33 used an older rally photo with a Nasrallah portrait.",
-  "summary_ar": "ركزت المنابر الخليجية والأوروبية غالباً على الإطارات المشتعلة والدخان والمسافرين الذين يجرّون حقائبهم قرب الحواجز، فوضعت تعطّل الحياة في الواجهة؛ بينما أظهرت الميادين حشداً كبيراً هادئاً من المحتجين بثياب بيضاء، واستخدم مكان 33 صورة قديمة لتجمع يرفع صورة نصر الله.",
+  "summary_en": "European outlets showed the disruption's effect on travellers and the road, using soldiers, rubble and a burning tyre beside people with suitcases. Sky News Arabia and Erem News (UAE) showed a large flag-waving crowd and the same burning-tyre scene, while Makan 33 (Israel) used a rally photo centred on a portrait of Hassan Nasrallah rather than the road blockade itself.",
+  "summary_ar": "عرضت المنابر الأوروبية أثر التعطيل على المسافرين والطريق، عبر جنود وركام وإطار مشتعل قرب أشخاص يجرّون حقائبهم. وعرضت سكاي نيوز عربية وإرم نيوز (الإمارات) حشداً يرفع الأعلام والمشهد نفسه للإطار المشتعل، بينما استخدمت مكان 33 (إسرائيل) صورة تجمّع تتوسطها صورة حسن نصر الله بدلاً من قطع الطريق نفسه.",
   "by_camp": [
    {
-    "camp": "uae",
-    "line_en": "Sky News Arabia and Al-Ain showed flag-waving crowds, smoke over the airport road and a masked man among burning tyres.",
-    "line_ar": "أظهرت سكاي نيوز عربية والعين حشوداً ترفع الرايات ودخاناً فوق طريق المطار وملثماً بين إطارات مشتعلة."
-   },
-   {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed travellers walking with suitcases past burning tyres and an army vehicle, centring stranded passengers.",
-    "line_ar": "أظهرت الشرق الأوسط مسافرين يسيرون بحقائبهم قرب إطارات مشتعلة وآلية للجيش، فوضعت المسافرين العالقين في الواجهة."
-   },
-   {
     "camp": "european",
-    "line_en": "BBC and France 24 showed wide shots of large crowds and smoke near the airport, plus travellers beside a burning tyre.",
-    "line_ar": "أظهرت بي بي سي وفرانس 24 لقطات واسعة لحشود كبيرة ودخان قرب المطار، ومسافرين بجانب إطار مشتعل."
+    "line_en": "BBC and France 24 showed stranded travellers, soldiers, rubble and a burning tyre on the airport road, centring the disruption to passengers.",
+    "line_ar": "عرضت بي بي سي وفرانس 24 مسافرين عالقين وجنوداً وركاماً وإطاراً مشتعلاً على طريق المطار، فوضعتا تعطّل حركة المسافرين في الواجهة."
    },
    {
-    "camp": "iran-allies",
-    "line_en": "Al-Mayadeen showed a large crowd of protesters in white suits gathered without visible fire or smoke.",
-    "line_ar": "أظهرت الميادين حشداً كبيراً من المحتجين بثياب بيضاء دون نيران أو دخان ظاهر."
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed a dense crowd with Hezbollah flags, and Erem News showed travellers beside a burning tyre, putting the protesters and the blockade in front of the reader.",
+    "line_ar": "عرضت سكاي نيوز عربية حشداً كثيفاً يرفع أعلام حزب الله، وعرضت إرم نيوز مسافرين قرب إطار مشتعل، فوضعتا المحتجين وقطع الطريق أمام القارئ."
    },
    {
     "camp": "israel",
-    "line_en": "Makan 33 used a file photo of a Hezbollah rally with a Nasrallah portrait, not the airport protest.",
-    "line_ar": "استخدم مكان 33 صورة أرشيفية لتجمع لحزب الله مع صورة لنصر الله، لا لاحتجاج المطار."
+    "line_en": "Makan 33 used a rally photo dominated by a Hassan Nasrallah portrait and yellow flags, not the road blockade itself.",
+    "line_ar": "استخدمت مكان 33 صورة تجمّع تهيمن عليها صورة حسن نصر الله والأعلام الصفراء، لا مشهد قطع الطريق نفسه."
    }
   ],
   "images": [
    {
     "article_index": 0,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1b82/live/1d6d4970-01d5-11f2-bab8-0fdc5587e817.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/ck1lln9230rzo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "security_forces",
+     "everyday_life",
+     "destruction"
+    ],
+    "description_en": "Travellers pull suitcases past dirt mounds as an armed Lebanese soldier walks alongside; a banner with Hezbollah leaders hangs above.",
+    "description_ar": "مسافرون يجرّون حقائبهم قرب أكوام تراب بينما يسير جندي لبناني مسلّح بجانبهم، وفوقهم لافتة تحمل صور قادة حزب الله.",
+    "emphasis_en": "Puts travellers on foot and the army's presence on the reopened road at the centre.",
+    "emphasis_ar": "يضع المسافرين السائرين على الأقدام ووجود الجيش على الطريق المعاد فتحه في الواجهة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/44650a4e-01db-11f2-b9fc-216aed18483f/w:1024/p:16x9/AR-20261227-080115-080312-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D9%84%D9%82-%D8%A7%D8%B9%D8%AA%D8%B5%D8%A7%D9%85-%D8%B7%D8%B1%D9%8A%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%82%D8%A8%D9%8A%D9%84-%D8%AA%D8%B4%D9%8A%D9%8A%D8%B9-%D9%82%D8%A7%D8%A6%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
+    "depicts": [
+     "destruction",
+     "other"
+    ],
+    "description_en": "TV screengrab of a correspondent beside footage of smoking rubble on the airport road.",
+    "description_ar": "لقطة تلفزيونية لمراسل بجانب مشاهد ركام يتصاعد منه الدخان على طريق المطار.",
+    "emphasis_en": "Frames the story as live reporting of the road closure being lifted.",
+    "emphasis_ar": "يقدّم القصة كتغطية مباشرة لتعليق إغلاق طريق المطار.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/6ffe65fe-0147-11f2-bee5-93f4f5b28d02/w:1024/p:16x9/AP26360445621965.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D9%85%D8%A4%D8%AF%D9%8A%D8%A9-%D8%B9%D9%86%D9%81-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+    "depicts": [
+     "crowds_protest",
+     "everyday_life"
+    ],
+    "description_en": "A tyre burns on the road as travellers with suitcases wait and walk by a fence.",
+    "description_ar": "إطار يشتعل على الطريق بينما ينتظر مسافرون بحقائبهم ويمرّون قرب سياج.",
+    "emphasis_en": "Shows the blockade's direct effect on travellers.",
+    "emphasis_ar": "يُظهر الأثر المباشر لقطع الطريق على المسافرين.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2025/02/16/1777391/1200/630/1-1777391.JPG",
@@ -804,10 +762,10 @@
     "depicts": [
      "crowds_protest"
     ],
-    "description_en": "A dense crowd with Hezbollah and Lebanese flags on a road, with smoke in the background.",
-    "description_ar": "حشد كثيف يرفع رايات حزب الله والأعلام اللبنانية على طريق، مع دخان في الخلفية.",
-    "emphasis_en": "Puts the size and partisan identity of the protest in front of the reader.",
-    "emphasis_ar": "يضع حجم الاحتجاج وهويته الحزبية أمام القارئ.",
+    "description_en": "A large crowd waving yellow Hezbollah flags gathers on a road, with smoke behind.",
+    "description_ar": "حشد كبير يلوّح بأعلام حزب الله الصفراء على طريق، والدخان خلفه.",
+    "emphasis_en": "Puts the mass of Hezbollah supporters at the centre.",
+    "emphasis_ar": "يضع حشود مناصري حزب الله في الواجهة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -817,139 +775,19 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 1,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913872/1200/630/1-1913872.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913873-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%82-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D9%82%D8%B7%D8%B9-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A5%D9%84%D9%8A%D9%87",
-    "depicts": [
-     "destruction",
-     "crowds_protest"
-    ],
-    "description_en": "Black smoke and dirt mounds block a highway under signs pointing to the airport.",
-    "description_ar": "دخان أسود وأكوام تراب تغلق طريقاً سريعاً تحت لافتات تشير إلى المطار.",
-    "emphasis_en": "Highlights the physical blockade of the airport road.",
-    "emphasis_ar": "يبرز الإغلاق المادي لطريق المطار.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 2,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926258_0.jpeg.webp?VersionId=ZKDmowjAEjw97QY7jNw1Fik2_A.zGHY3",
-    "article_url": "https://aawsat.com/node/5357253",
-    "depicts": [
-     "everyday_life",
-     "crowds_protest",
-     "children"
-    ],
-    "description_en": "Travellers pull suitcases and a stroller along a road away from burning tyres and thick smoke.",
-    "description_ar": "مسافرون يجرّون حقائب وعربة أطفال على طريق مبتعدين عن إطارات مشتعلة ودخان كثيف.",
-    "emphasis_en": "Centres ordinary travellers disrupted by the blockade.",
-    "emphasis_ar": "يضع المسافرين العاديين المتضررين من الإغلاق في الواجهة.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 3,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926185.jpeg.webp?VersionId=ov3b.VOhPyqfg9dhDqlbnmxmiTHDqr_G",
-    "article_url": "https://aawsat.com/node/5357222",
-    "depicts": [
-     "everyday_life",
-     "security_forces",
-     "military_hardware"
-    ],
-    "description_en": "Travellers with luggage walk past an army armoured vehicle and razor wire near the MEA building.",
-    "description_ar": "مسافرون بحقائبهم يمرون قرب آلية مدرعة للجيش وأسلاك شائكة قرب مبنى طيران الشرق الأوسط.",
-    "emphasis_en": "Shows passengers and an army presence securing the airport area.",
-    "emphasis_ar": "يُظهر المسافرين وانتشار الجيش لتأمين محيط المطار.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 4,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/9c25/live/c555e890-0180-11f2-801f-8b3046e91ab3.jpg",
-    "article_url": "https://www.bbc.com/arabic/articles/ck1lln9230rzo?at_medium=RSS&at_campaign=rss",
-    "depicts": [
-     "crowds_protest",
-     "security_forces"
-    ],
-    "description_en": "Aerial view of a large crowd with yellow flags and smoke on the airport road, facing a line of soldiers.",
-    "description_ar": "لقطة علوية لحشد كبير برايات صفراء ودخان على طريق المطار قبالة صف من الجنود.",
-    "emphasis_en": "Shows the scale of the protest and its standoff with security forces.",
-    "emphasis_ar": "يُظهر حجم الاحتجاج ومواجهته مع القوى الأمنية.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
     "article_index": 6,
-    "outlet_id": "al-mayadeen",
-    "camp": "iran-allies",
-    "url": "https://media-front.almayadeen.net/media/image/2026/12/26/f70ba3dc-2025-42a3-8ea3-51bc0b3e4213.jpg?v=3&width=1000",
-    "article_url": "https://staging-ar.almayadeen.net/news/politics/%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%83-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%81%D9%8A-%D9%8A%D9%88%D9%85%D9%87-%D8%A7%D9%84%D9%8026-%D9%82%D8%B7%D8%B9-%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7-%D8%B9%D9%84%D9%89-%D9%82%D8%B1%D8%A7%D8%B1",
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/b3ee3fc5-fe6e-4e1c-a618-140e6e547352_v3",
+    "article_url": "https://www.eremnews.com/news/arab-world/jzykqtt",
     "depicts": [
-     "crowds_protest"
+     "crowds_protest",
+     "everyday_life"
     ],
-    "description_en": "A large crowd of protesters in white suits stands among motorbikes near a glass building.",
-    "description_ar": "حشد كبير من المحتجين بثياب بيضاء يقف بين دراجات نارية قرب مبنى زجاجي.",
-    "emphasis_en": "Presents the protest as a large, orderly gathering without fire.",
-    "emphasis_ar": "يقدّم الاحتجاج كتجمع كبير منظم بلا نيران.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 7,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/6ffe65fe-0147-11f2-bee5-93f4f5b28d02/w:1024/p:16x9/AP26360445621965.jpg",
-    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D9%85%D8%A4%D8%AF%D9%8A%D8%A9-%D8%B9%D9%86%D9%81-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
-    "depicts": [
-     "everyday_life",
-     "destruction"
-    ],
-    "description_en": "A burning tyre in the foreground as travellers with suitcases wait by a fence.",
-    "description_ar": "إطار مشتعل في المقدمة بينما ينتظر مسافرون بحقائبهم قرب سياج.",
-    "emphasis_en": "Juxtaposes the fire with stranded passengers.",
-    "emphasis_ar": "يضع النار بجوار المسافرين العالقين.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 8,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/b0556788-0147-11f2-988b-dda51d11c6f2/w:1024/p:16x9/AR-20261226-160145-160314-CS.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%82%D8%B7%D8%B9%D9%88%D9%86-%D8%B7%D8%B1%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7-%D8%B9%D9%84%D9%89-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D9%85%D9%84%D9%81-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1-%D9%84%D9%84%D9%82%D8%B6%D8%A7%D8%A1",
-    "depicts": [
-     "crowds_protest"
-    ],
-    "description_en": "Video still of a crowd and motorbikes filling the airport road under smoke.",
-    "description_ar": "لقطة فيديو لحشد ودراجات نارية تملأ طريق المطار تحت الدخان.",
-    "emphasis_en": "Shows the road fully occupied by protesters.",
-    "emphasis_ar": "يُظهر الطريق مشغولاً بالكامل بالمحتجين.",
+    "description_en": "The same scene of a burning tyre with travellers and suitcases nearby.",
+    "description_ar": "المشهد نفسه لإطار مشتعل وقربه مسافرون بحقائبهم.",
+    "emphasis_en": "Highlights fire and disruption to illustrate a plan to choke the airport.",
+    "emphasis_ar": "يبرز النار والتعطيل لتوضيح خطة لخنق المطار.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -958,26 +796,6 @@
    },
    {
     "article_index": 9,
-    "outlet_id": "al-ain-news",
-    "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/26/162-200516-hezbollah-lebanese-government-beirut-airport-issue_700x400.jpg",
-    "article_url": "https://al-ain.com/article/hezbollah-lebanese-government-beirut-airport-issue",
-    "depicts": [
-     "crowds_protest",
-     "destruction"
-    ],
-    "description_en": "A masked man in a white suit kicks a tyre between burning tyres under the airport sign.",
-    "description_ar": "رجل ملثم بثياب بيضاء يركل إطاراً بين إطارات مشتعلة تحت لافتة المطار.",
-    "emphasis_en": "Frames the protest through a single masked figure and fire.",
-    "emphasis_ar": "يقدّم الاحتجاج عبر شخص ملثم والنيران.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 10,
     "outlet_id": "makan-33",
     "camp": "israel",
     "url": "https://www.kan.org.il/media/22qnzfkl/%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%84%d9%87.jpg?rmode=pad&width=1200&height=630",
@@ -986,15 +804,15 @@
      "crowds_protest",
      "officials"
     ],
-    "description_en": "A rally with Hezbollah flags and a large portrait of Hassan Nasrallah.",
-    "description_ar": "تجمع يرفع رايات حزب الله وصورة كبيرة لحسن نصر الله.",
-    "emphasis_en": "A file rally photo that ties the story to Hezbollah's leadership rather than the airport blockade.",
-    "emphasis_ar": "صورة أرشيفية لتجمع تربط الخبر بقيادة حزب الله لا بإغلاق المطار.",
+    "description_en": "Supporters at a rally hold a large portrait of Hassan Nasrallah amid Hezbollah flags.",
+    "description_ar": "مناصرون في تجمّع يرفعون صورة كبيرة لحسن نصر الله وسط أعلام حزب الله.",
+    "emphasis_en": "Shows the protesters through the party's leadership and symbols rather than the blockade.",
+    "emphasis_ar": "يُظهر المحتجين من خلال قيادة الحزب ورموزه لا من خلال قطع الطريق.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "no"
+    "matches_story": "unclear"
    }
   ]
  }
