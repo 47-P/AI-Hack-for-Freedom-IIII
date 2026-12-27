@@ -1,152 +1,80 @@
 {
  "id": "549b331308ac",
- "headline_ar": "العراق يرفع التأهب إلى أقصى درجاته بعد تهديدات كتائب حزب الله للسفارة الأميركية ولرئيس الوزراء",
- "headline_en": "Iraq raises alert to maximum after Kataib Hezbollah threatens US embassy and the prime minister",
- "summary_ar": "دعت كتائب حزب الله السكان إلى الابتعاد 250 متراً عن السفارة الأميركية في بغداد، وهددت مصرفاً وشركات تابعة لرئيس الوزراء علي الزيدي، بعد حملة اعتقالات طالت عناصرها. وردت الحكومة العراقية برفع الإنذار والاستعداد القتالي إلى أقصى مستوياته ونشر القوات في بغداد، متوعدة بالضرب بيد من حديد.",
- "summary_en": "Kataib Hezbollah told residents to stay 250 metres from the US embassy in Baghdad and threatened a bank and companies linked to Prime Minister Ali al-Zaidi, after arrests of its members. The Iraqi government raised combat readiness to the maximum, deployed forces across Baghdad and vowed to strike 'with an iron fist'.",
+ "headline_ar": "العراق يرفع التأهب إلى أقصى درجاته بعد تهديدات كتائب حزب الله للسفارة الأميركية",
+ "headline_en": "Iraq raises maximum alert after Kataib Hezbollah threats against US embassy",
+ "summary_ar": "رفعت السلطات العراقية السبت درجة الإنذار والاستعداد القتالي إلى أقصى مستوياتها، بعد أن دعا المسؤول الأمني في كتائب حزب الله أبو مجاهد العساف سكان محيط السفارة الأميركية في بغداد إلى الابتعاد 250 متراً، وهدد مصرفاً وشركات تابعة لرئيس الوزراء علي الزيدي. وربطت معظم التغطيات التهديد بحملة اعتقالات طالت عناصر الفصيل ضمن مساعي الحكومة لحصر السلاح، فيما دعت إيران إلى ضبط النفس.",
+ "summary_en": "Iraqi authorities on Saturday raised alert and combat readiness to the highest level after Kataib Hezbollah security official Abu Mujahid al-Assaf told residents near the US embassy in Baghdad to stay 250 metres away and threatened a bank and companies linked to Prime Minister Ali al-Zaidi. Most coverage tied the threat to an arrest campaign against the faction as part of government disarmament efforts, while Iran urged restraint.",
  "first_seen": "2026-12-26T11:52:00Z",
- "last_updated": "2026-12-26T21:35:28Z",
- "article_count": 12,
- "outlet_count": 9,
+ "last_updated": "2026-12-27T03:22:56Z",
+ "article_count": 14,
+ "outlet_count": 10,
  "coverage": {
-  "european": 2,
   "uae": 5,
-  "saudi-arabia": 3,
+  "saudi-arabia": 4,
+  "qatar": 1,
+  "european": 2,
   "israel": 1,
   "united-states": 1
  },
  "missing_camps": [
-  "qatar",
   "iran-allies",
   "independent"
  ],
  "blindspot": {
   "kind": "ignored",
   "camps": [
-   "qatar",
    "iran-allies"
   ],
-  "note_en": "Widely covered, but not by Qatari-backed outlets and outlets aligned with Iran and its allies.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
+  "note_en": "Widely covered, but not by outlets aligned with Iran and its allies.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها."
  },
- "emotion_avg": 28,
+ "emotion_avg": 35,
  "emotion_by_camp": {
+  "uae": 42,
+  "saudi-arabia": 36,
+  "qatar": 45,
   "european": 22,
-  "uae": 36,
-  "saudi-arabia": 25,
-  "israel": 15,
+  "israel": 30,
   "united-states": 15
  },
  "tags": [
   "Iraq",
   "Kataib Hezbollah",
   "US Embassy",
-  "Armed Factions"
+  "Iran"
  ],
  "tags_ar": [
   "العراق",
   "كتائب حزب الله",
   "السفارة الأميركية",
-  "الفصائل المسلحة"
+  "إيران"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2022/01/14/1493433/1200/630/1-1493433.jpg",
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/26/1913831/1200/630/1-1913831.jpg",
   "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/middle-east/1913825-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D8%A8-%D8%A7%D9%84%D9%82%D8%AA%D8%A7%D9%84%D9%8A-%D9%88%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A5%D8%AB%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%81%D9%88%D8%B6%D9%89"
+  "article_url": "https://www.skynewsarabia.com/middle-east/1913832-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D8%AA%D8%B1%D9%88%D9%8A%D8%AC-%D9%84%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9"
  },
  "articles": [
   {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA",
-   "title": "كتائب حزب الله تحذر سكان محيط السفارة الأمريكية ببغداد والسلطات العراقية تتوعد بـ\"الضرب بيد من حديد\"",
-   "title_en": "Kataib Hezbollah warns residents around the US embassy in Baghdad, and Iraqi authorities vow to 'strike with an iron fist'",
-   "image": "https://s.france24.com/media/display/a510c464-0168-11f2-a56f-216aed18483f/w:1024/p:16x9/AP26352459227873.jpg",
-   "published_at": "2026-12-26T21:35:28Z",
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1913882-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%A3%D9%87%D8%A8-%D8%A3%D9%85%D9%86%D9%8A-%D9%83%D8%A8%D9%8A%D8%B1-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%84%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9",
+   "title": "العراق.. تأهب أمني كبير بعد تهديد حزب الله للسفارة الأميركية",
+   "title_en": "Iraq.. major security alert after Hezbollah threat to the US embassy",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913881/1200/630/1-1913881.jpg",
+   "published_at": "2026-12-27T03:22:56Z",
    "via": "rss",
    "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "الضرب بيد من حديد",
-     "text_en": "strike with an iron fist",
-     "why_ar": "عبارة حكومية حادة مقتبسة في العنوان",
-     "why_en": "Harsh official phrase quoted in the headline"
+     "text": "سيضرب بيد من حديد",
+     "text_en": "will strike with an iron fist",
+     "why_ar": "عبارة وعيد رسمية منقولة",
+     "why_en": "Quoted official language of menace"
     }
    ],
-   "framing_ar": "تعرض الحدث كتبادل تهديدات بين فصيل تصنفه واشنطن إرهابياً والحكومة مع دعوة إيرانية للتهدئة.",
-   "framing_en": "Frames the event as an exchange of threats between a US-designated terrorist group and the government, with Iran urging calm."
-  },
-  {
-   "outlet_id": "bbc-news-arabic",
-   "url": "https://www.bbc.com/arabic/articles/c6d99xvn94l9o?at_medium=RSS&at_campaign=rss",
-   "title": "العراق يرفع درجة التأهب الأمني بعد تهديدات من \"كتائب حزب الله\"",
-   "title_en": "Iraq raises security alert after threats from 'Kataib Hezbollah'",
-   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/575e/live/578d5dc0-013a-11f2-a84a-8b8cbb0ee789.jpg",
-   "published_at": "2026-12-26T18:38:13Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تربط التصعيد بحملة نزع سلاح الفصائل الموالية لإيران وتنقل أقوال الطرفين بتوازن.",
-   "framing_en": "Links the escalation to the drive to disarm Iran-backed factions, quoting both sides evenly."
-  },
-  {
-   "outlet_id": "erem-news",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OZEFJQ1lrWnVxTlU1Z3ZSanFRQXVNbkJwdG9NbGxxdzBmd0gyT0dCVHczeVVhaGx5SUFGTk4zXzVhMUF0NFdiV05GaEhiRDFPRGZrUVNVODhOZmZX?oc=5",
-   "title": "صاروخ قد ينهي وجود كتائب حزب الله.. العراق يقترب من \"المواجهة الكبرى\"",
-   "title_en": "A missile that could end Kataib Hezbollah's existence.. Iraq nears the 'big showdown'",
-   "image": "",
-   "publisher_url": "https://www.eremnews.com/news/arab-world/6j0kdwu",
-   "photo": "https://cdn.eremnews.com/media/74eed037-0d73-4680-9978-dc9ce758f854",
-   "published_at": "2026-12-26T17:10:15Z",
-   "via": "google_news",
-   "emotion": 65,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "التمرد المسلح",
-     "text_en": "armed rebellion",
-     "why_ar": "يصف الفصيل بالمتمرد على الدولة",
-     "why_en": "Casts the group as rebels against the state"
-    },
-    {
-     "text": "خطة ابتزاز",
-     "text_en": "blackmail plan",
-     "why_ar": "ينسب نية إجرامية لبيان الكتائب",
-     "why_en": "Attributes criminal intent to the group's statement"
-    },
-    {
-     "text": "كسر العظم",
-     "text_en": "bone-breaking",
-     "why_ar": "تعبير عنيف عن مواجهة حاسمة",
-     "why_en": "Violent idiom for a decisive showdown"
-    }
-   ],
-   "framing_ar": "تصور الحكومة في اختبار لفرض هيبة الدولة أمام فصيل خارج عن القانون يمارس الابتزاز.",
-   "framing_en": "Portrays the government asserting state authority against an outlaw faction engaged in blackmail."
-  },
-  {
-   "outlet_id": "erem-news",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ucGlZZDM2MWhoSGxNeFo4aHNLanVEZmhtbW9lQjBJM1o3Q0NNQjR2cU9SQ3BwUmQwT3pVOWtPWDFzZ1RCLWEyM2pDazRqa3ZKMUJHbF9DVkxBZ2Q5?oc=5",
-   "title": "250 متراً.. \"كتائب حزب الله\" تدعو للابتعاد عن السفارة الأمريكية في بغداد",
-   "title_en": "250 metres.. 'Kataib Hezbollah' calls for keeping away from the US embassy in Baghdad",
-   "image": "",
-   "publisher_url": "https://www.eremnews.com/news/arab-world/1azpgzo",
-   "photo": "https://cdn.eremnews.com/media/1bfe4935-571b-43c5-8145-cb9e152c1ea9_v3",
-   "published_at": "2026-12-26T12:22:56Z",
-   "via": "google_news",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "ميليشيا كتائب حزب الله",
-     "text_en": "Kataib Hezbollah militia",
-     "why_ar": "وصف سلبي للفصيل",
-     "why_en": "Pejorative label for the group"
-    }
-   ],
-   "framing_ar": "تعرض تفاصيل بيان الكتائب وتهديداته مع الإشارة إلى غموض طبيعتها.",
-   "framing_en": "Details the group's statement and threats, noting their vague nature."
+   "framing_ar": "يقدم الحدث كتحدٍّ لمساعي الزيدي المدعومة أميركياً لنزع سلاح الفصائل ووقف تهريب النفط.",
+   "framing_en": "Frames the event as a challenge to Zaidi's US-backed drive to disarm factions and stop oil smuggling."
   },
   {
    "outlet_id": "sky-news-arabia",
@@ -159,58 +87,189 @@
    "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تركز على تحذير الهيئة الرسمية من ترويج بيانات الفصائل ودعم حصر السلاح بيد الدولة.",
-   "framing_en": "Focuses on the regulator's warning against spreading faction statements and support for state monopoly on arms."
+   "framing_ar": "يركز على تحذير هيئة الإعلام من نشر بيانات الفصائل ودعم حصر السلاح بيد الدولة.",
+   "framing_en": "Focuses on the media regulator's warning against spreading faction statements and backing state arms control."
   },
   {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/middle-east/1913825-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D8%A8-%D8%A7%D9%84%D9%82%D8%AA%D8%A7%D9%84%D9%8A-%D9%88%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A5%D8%AB%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%81%D9%88%D8%B6%D9%89",
-   "title": "العراق يرفع التأهب القتالي.. ويحذر من محاولات إثارة الفوضى",
-   "title_en": "Iraq raises combat readiness.. and warns against attempts to stir chaos",
-   "image": "https://www.skynewsarabia.com/images/v1/2022/01/14/1493433/1200/630/1-1493433.jpg",
-   "published_at": "2026-12-26T15:00:34Z",
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5357254",
+   "title": "الزيدي يحاصر «الكتائب» بالاعتقالات",
+   "title_en": "Zaidi besieges the 'Brigades' with arrests",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926261_0.jpeg.webp?VersionId=aZ8BaxW6RlVof7COdLcfk1JEUgrWOkhQ",
+   "published_at": "2026-12-27T01:20:21Z",
    "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تنقل بيان القيادة العسكرية دون ذكر مصدر التهديد.",
-   "framing_en": "Relays the military command's statement without naming the threat's source."
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "يحاصر «الكتائب»",
+     "text_en": "besieges the Brigades",
+     "why_ar": "صورة عسكرية تبرز الحكومة طرفاً مهاجماً قوياً",
+     "why_en": "Military imagery casting the government as the forceful aggressor"
+    }
+   ],
+   "framing_ar": "يصور الزيدي ممسكاً بزمام المبادرة عبر الاعتقالات مع وساطات سياسية وإيرانية للتهدئة.",
+   "framing_en": "Portrays Zaidi seizing the initiative through arrests amid political and Iranian mediation."
   },
   {
    "outlet_id": "asharq-al-awsat",
    "url": "https://aawsat.com/node/5357143",
    "title": "مخاوف من صدام وشيك بين الأمن العراقي و«الكتائب»",
-   "title_en": "Fears of an imminent clash between Iraqi security forces and 'the Brigades'",
+   "title_en": "Fears of an imminent clash between Iraqi security and the 'Brigades'",
    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925910.jpeg.webp?VersionId=KiIEQCbAY_hx4XuwM60RE6s4.DrgI6xV",
    "published_at": "2026-12-26T16:02:31Z",
    "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
+   "emotion": 40,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "خطة لشل حركة العاصمة",
      "text_en": "a plan to paralyse the capital",
-     "why_ar": "ينسب للكتائب نية تعطيل بغداد",
-     "why_en": "Attributes to the group an intent to paralyse Baghdad"
+     "why_ar": "ينسب للفصيل نية تخريبية عبر مصادر",
+     "why_en": "Attributes sabotage intent to the faction via sources"
     }
    ],
-   "framing_ar": "تركز على خطر الصدام ومساعي قوى الإطار والوساطة الإيرانية لتجنبه.",
-   "framing_en": "Centres on the risk of a clash and efforts by the ruling coalition and Iran to avert it."
+   "framing_ar": "يقدم الأزمة كمواجهة متصاعدة تثير قلق الإطار التنسيقي من صدام دموي.",
+   "framing_en": "Frames the crisis as an escalating standoff worrying the Coordination Framework about bloodshed."
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTjExdWJZZ3JEaHZUdWdYeDlGMTE3eGtFOHhjNzk1YVltTGpjaUp4bVNVcEVWMmdsd25aWk1jeU9YSnhDUWNCd21DUjJUeEVmdGZPUmF6V2ZZenhVa1VCNTladV9nM3l1WngzeURkM1pvbUh0a0ZTdWtOa0VZOUkwdmROZmNDekV6VVgzMmNlbnpkYzg?oc=5",
+   "title": "نذر مواجهة في العراق بين الحكومة وكتائب حزب اهلل",
+   "title_en": "Portents of confrontation in Iraq between the government and Kataib Hezbollah",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/sites/default/files/pdf-imports/27-12-2026/global-Fullpaper.pdf",
+   "published_at": "2026-12-27T01:00:41Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "نذر مواجهة",
+     "text_en": "portents of confrontation",
+     "why_ar": "يوحي بصدام وشيك",
+     "why_en": "Suggests an impending clash"
+    }
+   ],
+   "framing_ar": "عنوان فقط يقدم الحدث كمواجهة محتملة بين طرفين.",
+   "framing_en": "Headline only, framing the event as a looming two-sided confrontation.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA",
+   "title": "كتائب حزب الله تحذر سكان محيط السفارة الأمريكية ببغداد والسلطات العراقية تتوعد بـ\"الضرب بيد من حديد\"",
+   "title_en": "Kataib Hezbollah warns residents around US embassy in Baghdad, Iraqi authorities vow to 'strike with an iron fist'",
+   "image": "https://s.france24.com/media/display/a510c464-0168-11f2-a56f-216aed18483f/w:1024/p:16x9/AP26352459227873.jpg",
+   "published_at": "2026-12-26T21:35:28Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الضرب بيد من حديد",
+     "text_en": "strike with an iron fist",
+     "why_ar": "وعيد رسمي منقول بين علامتي تنصيص",
+     "why_en": "Quoted official threat"
+    }
+   ],
+   "framing_ar": "تقرير موجز يعرض التحذير والرد الرسمي والدعوة الإيرانية لضبط النفس.",
+   "framing_en": "Brief report presenting the warning, the official response and Iran's call for restraint."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6d99xvn94l9o?at_medium=RSS&at_campaign=rss",
+   "title": "العراق يرفع درجة التأهب الأمني بعد تهديدات من \"كتائب حزب الله\"",
+   "title_en": "Iraq raises security alert after threats from 'Kataib Hezbollah'",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/575e/live/578d5dc0-013a-11f2-a84a-8b8cbb0ee789.jpg",
+   "published_at": "2026-12-26T18:38:13Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "خطوط الدم",
+     "text_en": "lines of blood",
+     "why_ar": "تعبير الفصيل المنقول يحمل نبرة تهديد",
+     "why_en": "The faction's quoted phrase carries a threatening tone"
+    }
+   ],
+   "framing_ar": "يعرض الأزمة كتصعيد متبادل بعد الاعتقالات ضمن توتر أوسع بين بغداد وطهران.",
+   "framing_en": "Presents the crisis as tit-for-tat after arrests, within wider Baghdad-Tehran tension."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OZEFJQ1lrWnVxTlU1Z3ZSanFRQXVNbkJwdG9NbGxxdzBmd0gyT0dCVHczeVVhaGx5SUFGTk4zXzVhMUF0NFdiV05GaEhiRDFPRGZrUVNVODhOZmZX?oc=5",
+   "title": "صاروخ قد ينهي وجود كتائب حزب الله.. العراق يقترب من \"المواجهة الكبرى\"",
+   "title_en": "A missile could end Kataib Hezbollah's existence.. Iraq nears the 'great confrontation'",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/arab-world/6j0kdwu",
+   "photo": "https://cdn.eremnews.com/media/74eed037-0d73-4680-9978-dc9ce758f854",
+   "published_at": "2026-12-26T17:10:15Z",
+   "via": "google_news",
+   "emotion": 75,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "التمرد المسلح",
+     "text_en": "armed rebellion",
+     "why_ar": "يصف الفصيل كمتمرد على الدولة",
+     "why_en": "Casts the faction as rebels against the state"
+    },
+    {
+     "text": "خطة ابتزاز",
+     "text_en": "blackmail plan",
+     "why_ar": "ينسب نية إجرامية للفصيل",
+     "why_en": "Attributes criminal intent to the faction"
+    },
+    {
+     "text": "كسر العظم",
+     "text_en": "bone-breaking",
+     "why_ar": "صورة عنيفة للمواجهة",
+     "why_en": "Violent imagery for the showdown"
+    }
+   ],
+   "framing_ar": "يصور الحكومة تفرض هيبة الدولة أمام فصيل خارج عن القانون يقترب من التصفية.",
+   "framing_en": "Depicts the government asserting state authority against an outlaw faction facing possible elimination."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ucGlZZDM2MWhoSGxNeFo4aHNLanVEZmhtbW9lQjBJM1o3Q0NNQjR2cU9SQ3BwUmQwT3pVOWtPWDFzZ1RCLWEyM2pDazRqa3ZKMUJHbF9DVkxBZ2Q5?oc=5",
+   "title": "250 متراً.. \"كتائب حزب الله\" تدعو للابتعاد عن السفارة الأمريكية في بغداد",
+   "title_en": "250 metres.. 'Kataib Hezbollah' calls for distance from US embassy in Baghdad",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/arab-world/1azpgzo",
+   "photo": "https://cdn.eremnews.com/media/1bfe4935-571b-43c5-8145-cb9e152c1ea9_v3",
+   "published_at": "2026-12-26T12:22:56Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "ميليشيا كتائب حزب الله",
+     "text_en": "Kataib Hezbollah militia",
+     "why_ar": "تسمية سلبية للفصيل",
+     "why_en": "Pejorative label for the faction"
+    }
+   ],
+   "framing_ar": "يركز على مضمون بيان العساف وتهديداته مع إبراز غموضه.",
+   "framing_en": "Focuses on Assaf's statement and threats, noting their vagueness."
   },
   {
    "outlet_id": "al-arabiya",
-   "url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPQ0ZLbzFTOHZ6MVRjcmVOMUF5RVZmXzVUOTdHNzBSSTBoX19xRHBfd0FzSGk2N3hleUtNMzNYYm85c2N4UTFUZXQ2bXBjY2xpZm9UQWN1Mm1VQkVURkN3cUptQUd6RkgybWZKUlR6SkQtVVd5QjlVV1p6WU9ZOHJPRWdQbmxObm5jMTViRGZCcndscUtFT0JYYUFiRVczTGFtc3kyYUdkMnYzNDM4OEpoaFlLdkh5Rkw1SkRaUU41ZXpsZEZTQy1ienVOMjdRNVQ2aHJ1WlBVcWJmWUdwTjlJMUVwckY0YjRwMGk4NndyY2J6UnhGcmduSGJiaExmY096WDVnenBBNURMT2MzMjZYTGZUOThCOUJDS2hjWU10S2wxX2FNNmR5aGd6RjRDZkxQcVV0VnA4NE8tZUtyc3hXR0dvYmxWUHpGLUNzdFRUenl5el8tNzlCVi0xbkltY1VjUU03VnB1QzRRM0Mwc2liUU5Hd1VneFRMcGJoT2dyZkVVY3pzNVB3dUktbUJObUVvLVhQVmhhajc1LWxad01vSzB2bE9OclZyLXhicjVZMEgtTW56cFZKMDdVbmNsOVE4ekpkdEhwbDlSMDBWNVUxYzZLRHhjYVc2OGM4OE84VmlWX0hCaEJ0eTFWZ0tkZ2szeVktQ0FrQmo5R2Nody1LaE5WQ2c3U3o5SjJBYjZGSV9HVEl4M3BJNmNqaEtlRWlSTmF0elg2R2VhSGpMaEFPUlJGblp1czctVlNHTlhCZmR0dTdDU1VZR1ZaV1QyTjhUbk52TnFqaFJGdE9FSVRxQzAwSG1kVGx6MHFlRE1qMnJFTGppUHZrZGVkNVBLekpQWHfSAYcFQVVfeXFMTW5sVGMyQWQxc0NTaktBZFRpNlVVdlhZbGxfeFQ4T1FLXzZFVVY3eFNzMHZfenNYcG1oMFpnaW8yNnBWOXc5NGlDaGtCUUxPLURtdEY3NkFsX0xpakFKWmF4WTlnWHhXazNMOFlTcld3N2hYRVpmeGluQ0lCNWZYYUlJYS14Vjg3SzhOQ01BR2Z0NDc3WExHaTIza19OLWlRRkRhQ3pXWkI5Z2tQdEEzVUQ4MWIyNHdTSHBhd0dNQ0g1ZURYMHFNLTVOaHg1VzFOOVJ4YmlIOFBhb21kblJ0OU94dzREa1pXTVZlUEpRS1Z6WU9FVDJHX3BqVmZiellsXzlWZkxFOVJMYmtFY0lKcWpTZ3dUaHY0UVh1SHpKQXNQRkktUWFKT3V3WmdrOWs4N05MQ0R5UTd4aUc1d2QxY3I0UmtDeXlrWjJwa0RKMkZ0VC1VcHFvd21FV0ZxUlh5cnFsMmRqaXJpSl9HMEVqZ0c3azR2LWhJM25SZG1aUkxIREM5X01JeS1SQlZGUjA3SkgxS0J2emFvTlBnY0U5QmgxOTFacjJRRWdVbkhCTmc5N25VZjB5cl9JLXhpZUhsd1gwd2xyXzNRV3hZY253bUxua2ZxRW9jcVk2WWx2TmwtNHhkbk15WmhNdEtrUll5YTFlUGJvUkE1ckxYU204TUVnMG9vcVZrcnZBWklqWFlmRW1iZ3lfbjRTT0QxRi01ZEVsR0JRUlhndzFadzlhSF9HUzNta3JZZmNQYnBERGhYRFhRWnlnems1em5iR1NjSmVNOHRoNzFiQmZOQnd1dTNtSXR1WG93aTFPNzJlLTlCaTl5MlA1SDY4ajVUcTVLLUFUWVZJSU0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPQ0ZLbzFTOHZ6MVRjcmVOMUF5RVZmXzVUOTdHNzBSSTBoX19xRHBfd0FzSGk2N3hleUtNMzNYYm85c2N4UTFUZXQ2bXBjY2xpZm9UQWN1Mm1VQkVURkN3cUptQUd6RkgybWZKUlR6SkQtVVd5QjlVV1p6WU9ZOHJPRWdQbmxObm5jMTViRGZCcndscUtFT0JYYUFiRVczTGFtc3kyYUdkMnYzNDM4OEpoaFlLdkh5Rkw1SkRaUU41ZXpsZEZTQy1ienVOMjdRNVQ2aHJ1WlBVcWJmWUdwTjlJMUVwckY0YjRwMGk4NndyY2J6UnhGcmduSGJiaExmY096WDVnenBBNURMT2MzMjZYTGZUOThCOUJDS2hjWU10S2wxX2FNNmR5aGd6RjRDZkxQcVV0VnA4NE8tZUtyc3hXR0dvYmxWUHpGLUNzdFRUenl5el8tNzlCVi0xbkltY1VjUU03VnB1QzRRM0Mwc2liUU5Hd1VneFRMcGJoT2dyZkVVY3pzNVB3dUktbUJObUVvLVhQVmhhajc1LWxad01vSzB2bE9OclZyLXhicjVZMEgtTW56cFZKMDdVbmNsOVE4ekpkdEhwbDlSMDBWNVUxYzZLRHhjYVc2OGM4OE84VmlWX0hCaEJ0eTFWZ0tkZ2szeVktQ0FrQmo5R2Nody1LaE5WQ2c3U3o5SjJBYjZGSV9HVEl4M3BJNmNqaEtlRWlSTmF0elg2R2VhSGpMaEFPUlJGblp1czctVlNHTlhCZmR0dTdDU1VZR1ZaV1QyTjhUbk52TnFqaFJGdE9FSVRxQzAwSG1kVGx6MHFlRE1qMnJFTGppUHZrZGVkNVBLekpQWHc?oc=5",
    "title": "الجيش العراقي يرفع درجة التأهب ويطلق حملة اعتقالات بعد تهديدات كتائب حزب الله",
-   "title_en": "Iraqi army raises alert level and launches arrest campaign after Kataib Hezbollah threats",
+   "title_en": "Iraqi army raises alert and launches arrest campaign after Kataib Hezbollah threats",
    "image": "",
    "publisher_url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/26/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%8A%D8%B1%D9%81%D8%B9-%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D9%87%D8%A8-%D9%88%D9%8A%D8%B7%D9%84%D9%82-%D8%AD%D9%85%D9%84%D8%A9-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-",
    "published_at": "2026-12-26T14:42:00Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تقدم رد الجيش والاعتقالات كنتيجة لتهديدات الكتائب.",
-   "framing_en": "Presents the army response and arrests as a result of the group's threats.",
+   "framing_ar": "عنوان فقط يقدم الاعتقالات كرد على التهديدات.",
+   "framing_en": "Headline only, presenting arrests as a response to the threats.",
    "photo": "",
    "photo_tries": 1
   },
@@ -218,16 +277,16 @@
    "outlet_id": "al-arabiya",
    "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxQNnp3N184WUU4aWZsYVh4cGtfSGFmT3lhVWljMmY3eG0tMGFybTBPMEtDNUVxLTN1MWN1OURkcHJIRzRNSzBMRlQyTEx3TjU1Wm5ISjhyREN4dl9vNU9UckRVZ2l2OW1lRW1QUzNCNEJpaFlyRzE4bFJQOWNnRDYwVlVfODQwWFJEODB3TDFHalh2dDUtUUx6WmR5VjdZUW0zRGcyd1k3dHpnVEZYV0pyRlNYS1BaN3IybGNVVGJJWTlIazllVWFkdjN4SW8tNVY1dWRQUWlkSkxTWHMwaHMyYkdZS1lqdFdIN1pMNmZPRVNLUjBwaFhSNnliQ2pxRzRITUNoa1hzUHBBQVRkTFkzbjR4VUtSMHM1WUxuUzJmQXR1NDZBMnplVXB4S2ZsYnE1ay1wdHVNcWItUU9iRko5UWhoU2hoODlUZ1FqV2ZXUDc1ZXVJWEVDWkx2LUhDMlhqR0hFbGNuYXlRMl9STjdteHZvYnQyMGlhZjRiTk85M0Zfb0V1eHE4V3lqTFhVTGgxT0xRRHBXNE1fUXNGV1pMSHhvclZLMm9GVGNZRzdkdmZFczd6YTBQZ1hEcW5SOXkzUG5hdXVBRFZvUFBCb1daX0hiZUgwUTJlb2dCNVBVeHJLWi1DSTdaeTFmWjVzSzB5dmpGV3c0dXRYZ0xydkNpVDhsNWRvRnRVdm5lbzFXNVAzaVVvRW1SZWJheDk0Z1ZXeVUxY09HcHJpdG9wcVRKc2RMbHZuSjlGcmM3Rm1PUXJRY01jSHcyYjY0QURtWFlndFVwc3YzcTY5WVI1V2lLVHV3RkRILWVEYTNNN0o5ZW5odHFaZlHSAfsEQVVfeXFMTmdBekQ5WjY0dkNJUVdYRFlwelpQS0s5UjZvUEpkSFcxNlo3RVhwYmtYQ0R5czZ0aVhad0xESks2a3Rzc3U2SV91ZFJIVmpTckk3NXhZX0JrTHlrSXZJNlhvcEF0U3llaExNdGhudjhpWlc2bUhjQy1FYVdBS3NiMGtrSGY1VUlHOThibXRBdkxXb2UtakZ2djRISjk0RFVvQkhaV3N1VVZ6QkdFclk0ZXlMVlZKclE3aU9UaGNaSnUySWNQSy13dFpFRUNoSzdraFg4S3J3RVFJNGFhVUxxLWp0ZkNBano3aVdPNzRXV3VmcldfNzJ6Mng3V0NzQkI0WUVaN0F3OTdfX1FMbXVYR2tQMUFrbXFrS3pMXy1HQ0c2RjQ5WlltUFE0UjRMZE5nQVBFMGJiOG9qM19UX3ZYbXhfa0hrYWF0eHVyRDA4UERtcmpFd1dKWUIzQjJUMWJQY19Dem1WLWNzM2M0ZXJfNC1VM0ZyNVhMV004a202Mlc0OXpHS3ZzQms1S1Bpc2FFcWI1VWdMblRWNlNFa0dCWGdTSlZzLXRpQ0xZVlpBdGs2UXRWekkzSGE4SmJHS2swSzV5S25PakFKaGFsY0JLMDRqbkRKNGVBOGM0NFotX3NORmRGRTR0eEJmbEFPY3dGN240ZjVMN0NUVkZRQVJ0OExnVWY2MU10WGl3REFlRnl6VmhEUW9xWVBHU1J0LTIwYWt6bldFWkFoaGVkSTJKcldDZkNmSlAtc2xkMHViTHVkM2hQNlBCZHg2MUVsVThQSVh5LVhyX05NQWR4cThFV2pEdzZLWG9lNVc0ZkVxb3V6M0VoSkk5U2ZoWDg?oc=5",
    "title": "كتائب حزب الله تهدد الزيدي والسفارة الأميركية.. والعراق يعلن أقصى درجات الإنذار",
-   "title_en": "Kataib Hezbollah threatens al-Zaidi and the US embassy.. and Iraq declares highest alert",
+   "title_en": "Kataib Hezbollah threatens Zaidi and the US embassy.. Iraq declares maximum alert",
    "image": "",
    "publisher_url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/26/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D9%87%D8%AF%D8%AF-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%88%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
    "published_at": "2026-12-26T11:52:00Z",
    "via": "google_news",
-   "emotion": 25,
-   "emotion_label": "calm",
+   "emotion": 35,
+   "emotion_label": "charged",
    "loaded_phrases": [],
-   "framing_ar": "تضع تهديدات الكتائب أولاً ثم رد الدولة.",
-   "framing_en": "Leads with the group's threats, then the state's response.",
+   "framing_ar": "عنوان فقط يبرز تهديد الفصيل لرئيس الوزراء والسفارة.",
+   "framing_en": "Headline only, highlighting the faction's threat to the PM and embassy.",
    "photo": "",
    "photo_tries": 1
   },
@@ -235,47 +294,59 @@
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wU0VQTkhONG0tTDRHV0VYdi1KaW9ZLXVFbEp2Zms1V0RMVGZ1LWZCNGxaSmQyeVpCSVRVRmtXTWl1VlVVVmh0MU1sVnpROVNNQWRsWEVmV0owZUEzc1E?oc=5",
    "title": "حرب النفوذ في بغداد.. «كتائب حزب الله» تصعّد والزيدي يلاحق أذرعها",
-   "title_en": "Influence war in Baghdad.. 'Kataib Hezbollah' escalates and al-Zaidi pursues its arms",
+   "title_en": "War of influence in Baghdad.. 'Kataib Hezbollah' escalates and Zaidi pursues its arms",
    "image": "",
    "publisher_url": "https://al-ain.com/article/iraq-threat-us-embassy",
    "photo": "https://cdn.al-ain.com/images/2026/12/26/204-182746-iraq-threat-us-embassy_700x400.jpg",
    "published_at": "2026-12-26T14:27:46Z",
    "via": "google_news",
-   "emotion": 45,
+   "emotion": 55,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "حرب النفوذ",
-     "text_en": "influence war",
-     "why_ar": "يصور الأزمة كصراع نفوذ",
-     "why_en": "Frames the crisis as a power struggle"
-    },
-    {
      "text": "مليشيات كتائب حزب الله",
      "text_en": "Kataib Hezbollah militias",
-     "why_ar": "وصف سلبي للفصيل",
-     "why_en": "Pejorative label for the group"
+     "why_ar": "تسمية سلبية للفصيل",
+     "why_en": "Pejorative label"
+    },
+    {
+     "text": "حرب النفوذ",
+     "text_en": "war of influence",
+     "why_ar": "يصور الأزمة كصراع شامل",
+     "why_en": "Frames the crisis as all-out struggle"
+    },
+    {
+     "text": "أذرعها",
+     "text_en": "its arms (tentacles)",
+     "why_ar": "يوحي بشبكة نفوذ متشعبة",
+     "why_en": "Suggests a sprawling network of influence"
     }
    ],
-   "framing_ar": "تصور الحكومة تلاحق شبكة نفوذ الكتائب الاقتصادية والعسكرية مع التحفظ على اتهامات الكتائب.",
-   "framing_en": "Depicts the government pursuing the group's economic and military network, while cautioning about the group's accusations."
+   "framing_ar": "يصور الاعتقالات استهدافاً لشبكة الكتائب الاقتصادية والعسكرية مع التحفظ على اتهامات الفصيل.",
+   "framing_en": "Portrays arrests as targeting the faction's economic and military network, while discounting its accusations."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLXRPbjJid0NMT3pHd01rbjBjOVVEWkRSSF91NVBVSlU3NXJ3TlhkS25MMUkxZEdtblhXT1AtZzBKdzJfVUhISHV5RE13b3BfMmMxOVFqcjNJSTVyeHhlZ1FDcklfMndtNXhwUzdIVVIzNHFsQ052RVRuWnU5OG9keGw4N1VOQWZtTXc?oc=5",
    "title": "العراق يأمر قواته برفع الجاهزية القتالية إلى أعلى مستوياتها تزامناً مع تهديدات تستهدف السفارة الأمريكية",
-   "title_en": "Iraq orders its forces to raise combat readiness to the highest level amid threats targeting the US embassy",
+   "title_en": "Iraq orders forces to raise combat readiness to highest level amid threats targeting the US embassy",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-3d34830c",
+   "photo": "https://cdn.i24news.tv/uploads/a8/49/5d/32/81/9e/52/20/5a/c0/4f/19/c7/3d/a1/bb/a8495d32819e52205ac04f19c73da1bb.jpg",
    "published_at": "2026-12-26T14:19:36Z",
    "via": "google_news",
-   "emotion": 15,
+   "emotion": 30,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "تبرز التهديدات للسفارة الأميركية دون تسمية الفاعل.",
-   "framing_en": "Highlights threats to the US embassy without naming the actor.",
-   "photo": "https://cdn.i24news.tv/uploads/a8/49/5d/32/81/9e/52/20/5a/c0/4f/19/c7/3d/a1/bb/a8495d32819e52205ac04f19c73da1bb.jpg",
-   "photo_tries": 1
+   "loaded_phrases": [
+    {
+     "text": "مدعوم من إيران",
+     "text_en": "Iran-backed",
+     "why_ar": "يربط الفصيل بإيران مباشرة",
+     "why_en": "Directly ties the faction to Iran"
+    }
+   ],
+   "framing_ar": "يقدم الكتائب ذراعاً إيرانية تقاتل دفاعاً عن طهران في سياق مواجهة أميركية إيرانية.",
+   "framing_en": "Presents the faction as an Iranian proxy fighting for Tehran within a US-Iran confrontation."
   },
   {
    "outlet_id": "cnn-arabic",
@@ -289,16 +360,28 @@
    "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تركز على تحذير الكتائب بشأن السفارة الأميركية فقط.",
-   "framing_en": "Focuses solely on the group's warning about the US embassy.",
+   "framing_ar": "عنوان فقط ينقل تحذير الفصيل بلغة محايدة.",
+   "framing_en": "Headline only, relaying the faction's warning in neutral terms.",
    "photo": "",
    "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "دعت كتائب حزب الله سكان محيط السفارة الأميركية في بغداد إلى الابتعاد عنها مسافة 250 متراً اعتباراً من السادسة مساءً.",
-   "text_en": "Kataib Hezbollah told residents near the US embassy in Baghdad to stay at least 250 metres away from 6 pm.",
+   "text_ar": "رفع العراق حالة التأهب الأمني والعسكري إلى أعلى درجاتها يوم السبت.",
+   "text_en": "Iraq raised its security and military alert to the highest level on Saturday.",
+   "highlights_ar": [
+    "العراق",
+    "أعلى درجاتها"
+   ],
+   "highlights_en": [
+    "Iraq",
+    "highest level"
+   ]
+  },
+  {
+   "text_ar": "دعت كتائب حزب الله سكان محيط السفارة الأميركية في بغداد إلى الابتعاد عنها 250 متراً.",
+   "text_en": "Kataib Hezbollah told residents near the US embassy in Baghdad to stay at least 250 metres away.",
    "highlights_ar": [
     "كتائب حزب الله",
     "السفارة الأميركية",
@@ -311,90 +394,70 @@
    ]
   },
   {
-   "text_ar": "هددت الكتائب مصالح اقتصادية لرئيس الوزراء علي الزيدي، منها مصرف وشركات تابعة له.",
-   "text_en": "The group threatened economic interests of Prime Minister Ali al-Zaidi, including a bank and companies linked to him.",
+   "text_ar": "شملت التهديدات مصالح اقتصادية وشركاء تجاريين لرئيس الوزراء علي الزيدي.",
+   "text_en": "The threats also targeted business interests and commercial partners of Prime Minister Ali al-Zaidi.",
    "highlights_ar": [
-    "علي الزيدي",
-    "مصرف"
+    "مصالح اقتصادية",
+    "شركاء تجاريين",
+    "علي الزيدي"
    ],
    "highlights_en": [
-    "Ali al-Zaidi",
-    "bank"
+    "business interests",
+    "commercial partners",
+    "Ali al-Zaidi"
    ]
   },
   {
-   "text_ar": "رفعت السلطات العراقية درجة الإنذار والاستعداد القتالي إلى أقصى مستوياتها.",
-   "text_en": "Iraqi authorities raised alert and combat readiness to the maximum level.",
-   "highlights_ar": [
-    "درجة الإنذار والاستعداد القتالي",
-    "أقصى مستوياتها"
-   ],
-   "highlights_en": [
-    "alert and combat readiness",
-    "maximum level"
-   ]
-  },
-  {
-   "text_ar": "وجّه وزير الداخلية ياسر المالكي القوات بالانتشار في عموم بغداد، وتوعدت الأجهزة الأمنية بالتصدي بحزم.",
-   "text_en": "Interior Minister Yasser al-Maliki ordered forces deployed across Baghdad, and security bodies vowed a firm response.",
+   "text_ar": "وجّه وزير الداخلية ياسر المالكي القوات الأمنية بـالانتشار في عموم بغداد.",
+   "text_en": "Interior Minister Yasser al-Maliki ordered security forces to deploy across Baghdad.",
    "highlights_ar": [
     "ياسر المالكي",
-    "عموم بغداد"
+    "الانتشار في عموم بغداد"
    ],
    "highlights_en": [
     "Yasser al-Maliki",
-    "across Baghdad"
+    "deploy across Baghdad"
    ]
   },
   {
-   "text_ar": "جاءت التهديدات على خلفية حملة اعتقالات طالت عناصر من الكتائب.",
-   "text_en": "The threats followed an arrest campaign targeting members of the group.",
+   "text_ar": "تأتي الأزمة في سياق مساعي حكومة الزيدي لـنزع سلاح الفصائل المدعومة من إيران.",
+   "text_en": "The crisis comes amid the Zaidi government's push to disarm factions backed by Iran.",
    "highlights_ar": [
-    "حملة اعتقالات",
-    "عناصر من الكتائب"
+    "نزع سلاح الفصائل",
+    "إيران"
    ],
    "highlights_en": [
-    "arrest campaign",
-    "members of the group"
+    "disarm factions",
+    "Iran"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "اعتُقل نحو 30 عنصراً من الكتائب، بينهم سعيد السراي.",
-   "claim_en": "About 30 group members were arrested, including Saeed al-Saray.",
+   "claim_ar": "جاءت تهديدات الكتائب رداً على حملة اعتقالات طالت قياداتها وعناصرها.",
+   "claim_en": "The faction's threats came in response to an arrest campaign against its leaders and members.",
    "asserted_by": [
+    "european",
+    "saudi-arabia",
     "uae"
-   ],
-   "disputed_by": [
-    "saudi-arabia"
-   ],
-   "asserted_by_outlets": [
-    "erem-news"
-   ],
-   "disputed_by_outlets": [
-    "asharq-al-awsat"
-   ]
-  },
-  {
-   "claim_ar": "اعتُقل ثلاثة قادة من الكتائب في مداهمة لقوة خاصة.",
-   "claim_en": "Three of the group's leaders were arrested in a special-forces raid.",
-   "asserted_by": [
-    "saudi-arabia"
    ],
    "disputed_by": [
     "uae"
    ],
    "asserted_by_outlets": [
-    "asharq-al-awsat"
+    "al-ain-news",
+    "al-arabiya",
+    "asharq-al-awsat",
+    "bbc-news-arabic",
+    "erem-news"
    ],
    "disputed_by_outlets": [
-    "erem-news"
+    "sky-news-arabia"
    ]
   },
   {
-   "claim_ar": "ترتبط الاعتقالات بهجمات على الكويت.",
-   "claim_en": "The arrests are linked to attacks on Kuwait.",
+   "claim_ar": "حجم الاعتقالات: أكثر من 10 قيادات أو ثلاثة قادة بحسب الشرق الأوسط، ونحو 30 عنصراً بحسب إرم نيوز.",
+   "claim_en": "Scale of arrests: over 10 leaders or three commanders per Asharq Al-Awsat, about 30 members per Erem News.",
    "asserted_by": [
     "saudi-arabia",
     "uae"
@@ -407,8 +470,48 @@
    "disputed_by_outlets": []
   },
   {
-   "claim_ar": "تهديد الكتائب جزء من خطة ابتزاز لإحراج الحكومة.",
-   "claim_en": "The group's threat is part of a blackmail plan to embarrass the government.",
+   "claim_ar": "بعض المعتقلين متورطون في هجمات على الكويت، وقد تبنت الكتائب هجوماً بمسيّرة على قاعدة أميركية هناك.",
+   "claim_en": "Some detainees were involved in attacks on Kuwait; the faction claimed a drone attack on a US base there.",
+   "asserted_by": [
+    "israel",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "asharq-al-awsat",
+    "erem-news",
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "هجوم الكويت جاء رداً على ضربة أميركية قتلت ثلاثة إيرانيين وأحد قادة الكتائب.",
+   "claim_en": "The Kuwait attack was retaliation for a US strike that killed three Iranians and a faction commander.",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "تستخدم الكتائب جرف الصخر لإخفاء عملية تهريب نفط ضخمة، وهو ما تنفيه الجماعة.",
+   "claim_en": "The faction uses Jurf al-Sakhar to hide a large oil-smuggling operation, which the group denies.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "تهديد الكتائب جزء من خطة ابتزاز لإحراج الحكومة، وشرارته تصريحات الزيدي التلفزيونية.",
+   "claim_en": "The threat is part of a blackmail plan to embarrass the government, sparked by Zaidi's TV remarks.",
    "asserted_by": [
     "uae"
    ],
@@ -419,28 +522,19 @@
    "disputed_by_outlets": []
   },
   {
-   "claim_ar": "تراجعت الكتائب عن حشد نحو ألفي سيارة في بغداد بعد الاعتقالات.",
-   "claim_en": "The group backed off a plan to mobilise some 2,000 cars in Baghdad after the arrests.",
-   "asserted_by": [
-    "saudi-arabia"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "asharq-al-awsat"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "استهدفت الاعتقالات الذراعين الاقتصادية والعسكرية للكتائب.",
-   "claim_en": "The arrests targeted the group's economic and military arms.",
-   "asserted_by": [
+   "claim_ar": "المعتقلون مقاتلون شاركوا في مواجهة الوجود الأميركي وداعش، لا خارجون على القانون.",
+   "claim_en": "The detainees are fighters who fought the US presence and ISIS, not outlaws.",
+   "asserted_by": [],
+   "disputed_by": [
+    "european",
     "uae"
    ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-ain-news"
-   ],
-   "disputed_by_outlets": []
+   "asserted_by_outlets": [],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "bbc-news-arabic",
+    "erem-news"
+   ]
   }
  ],
  "word_choices": [
@@ -449,33 +543,8 @@
    "concept_en": "Describing Kataib Hezbollah",
    "terms": [
     {
-     "term": "كتائب حزب الله",
-     "term_en": "Kataib Hezbollah",
-     "camps": [
-      "european",
-      "saudi-arabia",
-      "united-states"
-     ],
-     "outlets": [
-      "al-arabiya",
-      "asharq-al-awsat",
-      "bbc-news-arabic",
-      "cnn-arabic"
-     ]
-    },
-    {
-     "term": "التي تصنّفها واشنطن منظمة إرهابية",
-     "term_en": "which Washington designates a terrorist organisation",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "france-24-arabic"
-     ]
-    },
-    {
-     "term": "ميليشيا كتائب حزب الله",
-     "term_en": "Kataib Hezbollah militia",
+     "term": "ميليشيا",
+     "term_en": "militia",
      "camps": [
       "uae"
      ],
@@ -495,47 +564,111 @@
      ]
     },
     {
-     "term": "الفصائل المسلحة",
-     "term_en": "armed factions",
+     "term": "فصيل مسلح مدعوم من إيران",
+     "term_en": "Iran-backed armed faction",
      "camps": [
-      "uae"
+      "israel"
      ],
      "outlets": [
-      "sky-news-arabia"
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "تصنّفها واشنطن منظمة إرهابية",
+     "term_en": "designated a terrorist organisation by Washington",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "الفصيل",
+     "term_en": "the faction",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "bbc-news-arabic"
      ]
     }
    ]
   },
   {
-   "concept_ar": "وصف بيان الكتائب",
-   "concept_en": "Describing the group's statement",
+   "concept_ar": "وصف المواجهة بين الحكومة والكتائب",
+   "concept_en": "Describing the government-faction standoff",
    "terms": [
     {
-     "term": "تهديدات",
-     "term_en": "threats",
+     "term": "حرب النفوذ",
+     "term_en": "war of influence",
      "camps": [
-      "european",
-      "israel",
-      "saudi-arabia",
       "uae"
      ],
      "outlets": [
-      "al-ain-news",
-      "al-arabiya",
-      "asharq-al-awsat",
-      "bbc-news-arabic",
-      "i24news-arabic",
-      "sky-news-arabia"
+      "al-ain-news"
      ]
     },
     {
-     "term": "خطة ابتزاز",
-     "term_en": "blackmail plan",
+     "term": "المواجهة الكبرى",
+     "term_en": "the great confrontation",
      "camps": [
       "uae"
      ],
      "outlets": [
       "erem-news"
+     ]
+    },
+    {
+     "term": "صدام وشيك",
+     "term_en": "imminent clash",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "نذر مواجهة",
+     "term_en": "portents of confrontation",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-araby-tv-al-araby-al-jadeed"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "تحرك الكتائب",
+   "concept_en": "The faction's action",
+   "terms": [
+    {
+     "term": "التمرد المسلح",
+     "term_en": "armed rebellion",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "تهديدات",
+     "term_en": "threats",
+     "camps": [
+      "european",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "bbc-news-arabic",
+      "sky-news-arabia"
      ]
     },
     {
@@ -555,45 +688,54 @@
  ],
  "blame_map": [
   {
-   "camp": "european",
-   "villain_ar": "كتائب حزب الله",
-   "villain_en": "Kataib Hezbollah",
-   "victim_ar": "سكان محيط السفارة ومصالح رئيس الوزراء",
-   "victim_en": "Residents near the embassy and the PM's businesses",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
    "camp": "uae",
-   "villain_ar": "ميليشيا كتائب حزب الله الخارجة عن القانون",
-   "villain_en": "The outlaw Kataib Hezbollah militia",
+   "villain_ar": "كتائب حزب الله الخارجة عن القانون",
+   "villain_en": "Outlaw Kataib Hezbollah",
    "victim_ar": "الدولة العراقية ومواطنوها",
    "victim_en": "The Iraqi state and its citizens",
-   "hero_ar": "حكومة الزيدي والأجهزة الأمنية",
-   "hero_en": "Al-Zaidi's government and security forces"
+   "hero_ar": "حكومة الزيدي وأجهزتها الأمنية",
+   "hero_en": "Zaidi's government and security forces"
   },
   {
    "camp": "saudi-arabia",
    "villain_ar": "كتائب حزب الله",
    "villain_en": "Kataib Hezbollah",
-   "victim_ar": "بغداد المهددة بالصدام",
-   "victim_en": "Baghdad, facing a possible clash",
+   "victim_ar": "أمن بغداد وسكانها",
+   "victim_en": "Baghdad's security and residents",
+   "hero_ar": "الزيدي والأجهزة الأمنية",
+   "hero_en": "Zaidi and the security services"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد صراحة؛ تُنقل تهديدات الكتائب",
+   "villain_en": "none explicitly; faction threats reported",
+   "victim_ar": "سكان محيط السفارة",
+   "victim_en": "Residents near the embassy",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "israel",
-   "villain_ar": "الجهات المهددة للسفارة",
-   "villain_en": "Those threatening the embassy",
-   "victim_ar": "السفارة الأميركية",
-   "victim_en": "The US embassy",
+   "villain_ar": "كتائب حزب الله المدعومة من إيران",
+   "villain_en": "Iran-backed Kataib Hezbollah",
+   "victim_ar": "السفارة الأميركية والدولة العراقية",
+   "victim_en": "The US embassy and the Iraqi state",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "united-states",
-   "villain_ar": "كتائب حزب الله",
-   "villain_en": "Kataib Hezbollah",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
    "victim_ar": "لا أحد",
    "victim_en": "none",
    "hero_ar": "لا أحد",
@@ -602,120 +744,89 @@
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 2,
+  "article_index": 7,
   "outlet_id": "erem-news",
   "camp": "uae",
   "headline": "صاروخ قد ينهي وجود كتائب حزب الله.. العراق يقترب من \"المواجهة الكبرى\"",
-  "headline_en": "A missile that could end Kataib Hezbollah's existence.. Iraq nears the 'big showdown'",
-  "why_en": "The headline uses dramatic speculative wording such as \"a missile that may end the existence\" of the group and an approaching \"grand confrontation,\" framing the story around the militia's possible demise rather than the threats themselves.",
-  "why_ar": "يستخدم العنوان صياغة درامية تخمينية مثل \"صاروخ قد ينهي وجود\" الكتائب و\"المواجهة الكبرى\"، فيؤطر الخبر حول احتمال نهاية الفصيل بدلاً من التهديدات ذاتها."
+  "headline_en": "A missile could end Kataib Hezbollah's existence.. Iraq nears the 'great confrontation'",
+  "why_en": "The headline uses dramatic, predictive language—a missile that \"may end the existence\" of Kataib Hezbollah and an approaching \"great confrontation\"—framing the faction as nearing its demise rather than simply reporting the alert.",
+  "why_ar": "يستخدم العنوان لغة درامية واستشرافية مثل صاروخ «قد ينهي وجود» كتائب حزب الله و«المواجهة الكبرى»، فيصوّر الفصيل على أنه يقترب من نهايته بدلاً من الاكتفاء بنقل خبر رفع التأهب."
  },
- "visuals": {
-  "summary_en": "European outlets showed either an armed checkpoint near a militia-linked gate or the US embassy itself, while UAE outlets split between Kataib Hezbollah fighters on parade and Iraqi counter-terror forces on alert. Asharq Al-Awsat showed flag-waving supporters in cars, and i24NEWS used an older-looking field scene of armoured vehicles.",
-  "summary_ar": "عرضت المنافذ الأوروبية حاجزاً مسلحاً قرب بوابة مرتبطة بالفصائل أو مبنى السفارة الأميركية نفسه، بينما توزعت صور المنافذ الإماراتية بين مقاتلي كتائب حزب الله في استعراض وقوات مكافحة الإرهاب العراقية في حالة تأهب. وعرضت الشرق الأوسط أنصاراً يلوحون بالرايات من السيارات، واستخدمت i24NEWS مشهداً ميدانياً يبدو قديماً لآليات مدرعة.",
-  "by_camp": [
+ "blindspot_check": {
+  "checked": true,
+  "found": [
    {
-    "camp": "european",
-    "line_en": "France 24 showed armed men at a gate bearing militia leaders' portraits, and BBC showed the US embassy building under its flag.",
-    "line_ar": "عرضت فرانس 24 مسلحين عند بوابة تحمل صور قادة فصائل، وعرضت بي بي سي مبنى السفارة الأميركية تحت علمها."
+    "camp": "iran-allies",
+    "outlet_id": "al-mayadeen",
+    "title": "العراق: كتائب حزب الله: على الساكنين قرب السفارة الأميركية في بغداد الابتعاد بمسافة لا تقل عن 250 متراً ابتداء من الساعة السادسة مساءً",
+    "url": "https://www.almayadeen.net/latestnews/2026/12/26/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%A7%D9%83%D9%86%D9%8A%D9%86-%D9%82%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%81%D9%8A"
    },
    {
+    "camp": "iran-allies",
+    "outlet_id": "al-mayadeen",
+    "title": "العراق: كتائب حزب الله تحذّر سكان محيط السفارة الأميركية في بغداد",
+    "url": "https://www.almayadeen.net/news/politics/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%B3%D9%83%D8%A7%D9%86-%D9%85%D8%AD%D9%8A%D8%B7-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D8%BA"
+   },
+   {
+    "camp": "iran-allies",
+    "outlet_id": "al-masirah",
+    "title": "كتائب حزب الله تُمهل سكان محيط السفارة الأمريكية ببغداد للإخلاء",
+    "url": "https://masirahtv.net/post/317132"
+   }
+  ],
+  "blindspot": null,
+  "missing_camps": [
+   "independent"
+  ]
+ },
+ "visuals": {
+  "summary_en": "UAE outlets mixed Iraqi security-force convoys with images of Kataib Hezbollah fighters and the US embassy; Asharq Al-Awsat showed a smiling prime minister and faction supporters with flags; European outlets showed a security checkpoint and the embassy building; i24NEWS used a field photo of Iraqi troops and armour. None of the photos is graphic.",
+  "summary_ar": "مزجت المنافذ الإماراتية بين قوافل القوات الأمنية العراقية وصور مقاتلي كتائب حزب الله ومبنى السفارة الأميركية، فيما عرضت الشرق الأوسط رئيس الوزراء مبتسماً وأنصار الفصيل برايات، وعرضت المنافذ الأوروبية نقطة تفتيش أمنية ومبنى السفارة، واستخدمت i24NEWS صورة ميدانية لقوات ومدرعات عراقية. لا تتضمن أي صورة مشاهد صادمة.",
+  "by_camp": [
+   {
     "camp": "uae",
-    "line_en": "Erem News showed Kataib Hezbollah fighters in formation and an armed march, Sky News Arabia showed Iraqi state forces on alert, and Al-Ain showed the US embassy.",
-    "line_ar": "عرض موقع إرم مقاتلي كتائب حزب الله في استعراض ومسيرة مسلحة، وعرضت سكاي نيوز عربية قوات الدولة العراقية في حالة تأهب، وعرضت العين السفارة الأميركية."
+    "line_en": "UAE outlets showed Iraqi security vehicles, uniformed Kataib Hezbollah fighters and marchers, and the US embassy compound.",
+    "line_ar": "عرضت المنافذ الإماراتية مركبات أمنية عراقية ومقاتلين ومسيرات لكتائب حزب الله بالزي العسكري ومجمع السفارة الأميركية."
    },
    {
     "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed Kataib Hezbollah supporters waving flags from cars at night.",
-    "line_ar": "عرضت الشرق الأوسط أنصار كتائب حزب الله يلوحون برايات من السيارات ليلاً."
+    "line_en": "Asharq Al-Awsat showed Prime Minister al-Zaidi smiling at a formal event and Kataib Hezbollah supporters waving flags on a car at night.",
+    "line_ar": "عرضت الشرق الأوسط رئيس الوزراء الزيدي مبتسماً في مناسبة رسمية وأنصاراً لكتائب حزب الله يلوّحون برايات فوق سيارة ليلاً."
+   },
+   {
+    "camp": "european",
+    "line_en": "France 24 showed armed security personnel at a checkpoint and BBC showed the US embassy building with its flag.",
+    "line_ar": "عرضت فرانس 24 عناصر أمن مسلحين عند نقطة تفتيش، وعرضت بي بي سي مبنى السفارة الأميركية وعلمها."
    },
    {
     "camp": "israel",
-    "line_en": "i24NEWS showed armoured vehicles flying Iraqi and religious flags in an open field, apparently not from this event.",
-    "line_ar": "عرضت i24NEWS آليات مدرعة ترفع أعلاماً عراقية ودينية في أرض مفتوحة، ولا يبدو أنها من هذا الحدث."
+    "line_en": "i24NEWS showed Iraqi troops with a Humvee and a tank in an open field, apparently a file image.",
+    "line_ar": "عرضت i24NEWS جنوداً عراقيين مع عربة همفي ودبابة في أرض مفتوحة، ويبدو أنها صورة أرشيفية."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/a510c464-0168-11f2-a56f-216aed18483f/w:1024/p:16x9/AP26352459227873.jpg",
-    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA",
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913881/1200/630/1-1913881.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1913882-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%A3%D9%87%D8%A8-%D8%A3%D9%85%D9%86%D9%8A-%D9%83%D8%A8%D9%8A%D8%B1-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%84%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9",
     "depicts": [
      "security_forces",
-     "fighters_weapons"
+     "military_hardware"
     ],
-    "description_en": "Armed, masked men stand at a gate decorated with portraits of militia leaders as black cars pass.",
-    "description_ar": "مسلحون ملثمون يقفون عند بوابة مزينة بصور قادة فصائل بينما تمر سيارات سوداء.",
-    "emphasis_en": "Puts armed men and militia iconography at a Baghdad checkpoint in front of the reader.",
-    "emphasis_ar": "تضع المسلحين ورموز الفصائل عند حاجز في بغداد أمام القارئ.",
+    "description_en": "A convoy of armoured vehicles with helmeted Iraqi security personnel and an Iraqi flag.",
+    "description_ar": "رتل من المدرعات يقلّ عناصر أمن عراقيين بخوذ مع علم عراقي.",
+    "emphasis_en": "Puts the state's armed security deployment at the centre.",
+    "emphasis_ar": "يضع الانتشار الأمني المسلح للدولة في الواجهة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "unclear"
+    "matches_story": "yes"
    },
    {
     "article_index": 1,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/575e/live/578d5dc0-013a-11f2-a84a-8b8cbb0ee789.jpg",
-    "article_url": "https://www.bbc.com/arabic/articles/c6d99xvn94l9o?at_medium=RSS&at_campaign=rss",
-    "depicts": [
-     "other"
-    ],
-    "description_en": "The US embassy compound in Baghdad with the American flag flying.",
-    "description_ar": "مجمع السفارة الأميركية في بغداد مع العلم الأميركي مرفوعاً.",
-    "emphasis_en": "Centres the embassy as the threatened site.",
-    "emphasis_ar": "تجعل السفارة محور الصورة بوصفها الموقع المهدَّد.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 2,
-    "outlet_id": "erem-news",
-    "camp": "uae",
-    "url": "https://cdn.eremnews.com/media/74eed037-0d73-4680-9978-dc9ce758f854",
-    "article_url": "https://www.eremnews.com/news/arab-world/6j0kdwu",
-    "depicts": [
-     "fighters_weapons"
-    ],
-    "description_en": "Uniformed, masked Kataib Hezbollah members in a line holding yellow flags at a parade.",
-    "description_ar": "عناصر من كتائب حزب الله بزي عسكري وأقنعة يصطفون حاملين رايات صفراء في استعراض.",
-    "emphasis_en": "Shows the group as an organised, disciplined armed force.",
-    "emphasis_ar": "تُظهر الجماعة قوة مسلحة منظمة ومنضبطة.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 3,
-    "outlet_id": "erem-news",
-    "camp": "uae",
-    "url": "https://cdn.eremnews.com/media/1bfe4935-571b-43c5-8145-cb9e152c1ea9_v3",
-    "article_url": "https://www.eremnews.com/news/arab-world/1azpgzo",
-    "depicts": [
-     "fighters_weapons",
-     "crowds_protest"
-    ],
-    "description_en": "Armed men in camouflage lead a march with militia flags and a portrait of a dead fighter.",
-    "description_ar": "رجال مسلحون بزي مموه يتقدمون مسيرة برايات الفصائل وصورة لمقاتل قتيل.",
-    "emphasis_en": "Puts the faction's armed presence and street mobilisation at the centre.",
-    "emphasis_ar": "تضع الحضور المسلح للفصيل وتعبئته في الشارع في الواجهة.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 4,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2026/12/26/1913831/1200/630/1-1913831.jpg",
@@ -724,10 +835,48 @@
      "security_forces",
      "military_hardware"
     ],
-    "description_en": "Iraqi counter-terrorism soldiers with rifles beside an armoured Humvee.",
-    "description_ar": "جنود من جهاز مكافحة الإرهاب العراقي بأسلحتهم قرب مدرعة همفي.",
-    "emphasis_en": "Shows the Iraqi state's armed readiness.",
-    "emphasis_ar": "تُظهر جاهزية الدولة العراقية المسلحة.",
+    "description_en": "A masked counter-terrorism officer with a rifle beside an armoured ICTF Humvee.",
+    "description_ar": "عنصر ملثم من قوات مكافحة الإرهاب يحمل بندقية بجانب همفي مدرّعة.",
+    "emphasis_en": "Presents the government's elite forces as ready and in control.",
+    "emphasis_ar": "يقدّم قوات النخبة الحكومية في حالة جاهزية وسيطرة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926261_0.jpeg.webp?VersionId=aZ8BaxW6RlVof7COdLcfk1JEUgrWOkhQ",
+    "article_url": "https://aawsat.com/node/5357254",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Prime Minister al-Zaidi smiling among suited officials at a formal event.",
+    "description_ar": "رئيس الوزراء الزيدي مبتسماً بين مسؤولين ببدلات رسمية في مناسبة.",
+    "emphasis_en": "Centres the prime minister as a calm, confident figure.",
+    "emphasis_ar": "يبرز رئيس الوزراء شخصيةً هادئة وواثقة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925910.jpeg.webp?VersionId=KiIEQCbAY_hx4XuwM60RE6s4.DrgI6xV",
+    "article_url": "https://aawsat.com/node/5357143",
+    "depicts": [
+     "crowds_protest"
+    ],
+    "description_en": "Men waving Kataib Hezbollah flags from a car on a Baghdad street at night.",
+    "description_ar": "رجال يلوّحون برايات كتائب حزب الله من سيارة في شارع ببغداد ليلاً.",
+    "emphasis_en": "Shows the faction's public support base on the street.",
+    "emphasis_ar": "يُظهر القاعدة الشعبية للفصيل في الشارع.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -736,38 +885,36 @@
    },
    {
     "article_index": 5,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2022/01/14/1493433/1200/630/1-1493433.jpg",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913825-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D8%A8-%D8%A7%D9%84%D9%82%D8%AA%D8%A7%D9%84%D9%8A-%D9%88%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A5%D8%AB%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%81%D9%88%D8%B6%D9%89",
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/a510c464-0168-11f2-a56f-216aed18483f/w:1024/p:16x9/AP26352459227873.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA",
     "depicts": [
      "security_forces"
     ],
-    "description_en": "An Iraqi federal police officer in a helmet in front of the Iraqi flag; likely a file photo.",
-    "description_ar": "عنصر من الشرطة الاتحادية العراقية بخوذة أمام العلم العراقي؛ يرجح أنها صورة أرشيفية.",
-    "emphasis_en": "Frames the story around state authority and national symbols.",
-    "emphasis_ar": "تؤطر القصة حول سلطة الدولة ورموزها الوطنية.",
-    "intensity": 0,
+    "description_en": "Armed, masked security personnel at a checkpoint as a sedan passes, with portraits of commanders overhead.",
+    "description_ar": "عناصر أمن مسلحون ملثمون عند نقطة تفتيش أثناء مرور سيارة، وفوقهم صور لقادة.",
+    "emphasis_en": "Puts armed control of a guarded entry point in front of the reader.",
+    "emphasis_ar": "يضع السيطرة المسلحة على مدخل محروس أمام القارئ.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
-    "older_photo": {
-     "month": "2022-01"
-    },
+    "older_photo": null,
     "matches_story": "yes"
    },
    {
     "article_index": 6,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1925910.jpeg.webp?VersionId=KiIEQCbAY_hx4XuwM60RE6s4.DrgI6xV",
-    "article_url": "https://aawsat.com/node/5357143",
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/575e/live/578d5dc0-013a-11f2-a84a-8b8cbb0ee789.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c6d99xvn94l9o?at_medium=RSS&at_campaign=rss",
     "depicts": [
-     "crowds_protest"
+     "other"
     ],
-    "description_en": "Men wave Kataib Hezbollah flags from a car on a lit city street at night.",
-    "description_ar": "رجال يلوحون برايات كتائب حزب الله من سيارة في شارع مضاء ليلاً.",
-    "emphasis_en": "Shows the group's public support base celebrating in the street.",
-    "emphasis_ar": "تُظهر قاعدة التأييد الشعبي للجماعة وهي تحتفل في الشارع.",
+    "description_en": "The US embassy building in Baghdad with the American flag.",
+    "description_ar": "مبنى السفارة الأميركية في بغداد مع العلم الأميركي.",
+    "emphasis_en": "Centres the threatened target, the embassy itself.",
+    "emphasis_ar": "يركّز على الهدف المهدَّد، أي السفارة نفسها.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -775,7 +922,46 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 9,
+    "article_index": 7,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/74eed037-0d73-4680-9978-dc9ce758f854",
+    "article_url": "https://www.eremnews.com/news/arab-world/6j0kdwu",
+    "depicts": [
+     "fighters_weapons"
+    ],
+    "description_en": "Masked Kataib Hezbollah members in uniform holding flags in a parade line.",
+    "description_ar": "عناصر ملثمون من كتائب حزب الله بالزي العسكري يحملون رايات في صف استعراضي.",
+    "emphasis_en": "Shows the faction as an organised, uniformed armed force.",
+    "emphasis_ar": "يُظهر الفصيل قوةً مسلحة منظمة بزي موحد.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 8,
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/1bfe4935-571b-43c5-8145-cb9e152c1ea9_v3",
+    "article_url": "https://www.eremnews.com/news/arab-world/1azpgzo",
+    "depicts": [
+     "fighters_weapons",
+     "crowds_protest"
+    ],
+    "description_en": "Uniformed fighters, some armed, march with PMF and faction flags and a portrait.",
+    "description_ar": "مقاتلون بالزي العسكري، بعضهم مسلح، يسيرون برايات الحشد والفصيل وصورة لشخص.",
+    "emphasis_en": "Puts armed faction members and their mobilisation at the centre.",
+    "emphasis_ar": "يضع عناصر الفصيل المسلحين وتعبئتهم في الواجهة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 11,
     "outlet_id": "al-ain-news",
     "camp": "uae",
     "url": "https://cdn.al-ain.com/images/2026/12/26/204-182746-iraq-threat-us-embassy_700x400.jpg",
@@ -785,8 +971,8 @@
     ],
     "description_en": "The US embassy compound in Baghdad with the American flag.",
     "description_ar": "مجمع السفارة الأميركية في بغداد مع العلم الأميركي.",
-    "emphasis_en": "Centres the embassy as the target of the threats.",
-    "emphasis_ar": "تجعل السفارة محور الصورة بوصفها هدف التهديدات.",
+    "emphasis_en": "Focuses on the embassy as the site under threat.",
+    "emphasis_ar": "يركّز على السفارة بوصفها الموقع المهدَّد.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -794,24 +980,24 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 10,
+    "article_index": 12,
     "outlet_id": "i24news-arabic",
     "camp": "israel",
     "url": "https://cdn.i24news.tv/uploads/a8/49/5d/32/81/9e/52/20/5a/c0/4f/19/c7/3d/a1/bb/a8495d32819e52205ac04f19c73da1bb.jpg",
     "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-3d34830c",
     "depicts": [
-     "military_hardware",
-     "security_forces"
+     "security_forces",
+     "military_hardware"
     ],
-    "description_en": "Armoured vehicles flying Iraqi and religious flags in an open field; appears to be an older file photo.",
-    "description_ar": "آليات مدرعة ترفع أعلاماً عراقية ودينية في أرض مفتوحة؛ يبدو أنها صورة أرشيفية قديمة.",
-    "emphasis_en": "Presents the story through military hardware and battlefield imagery rather than Baghdad itself.",
-    "emphasis_ar": "تقدم القصة عبر العتاد العسكري وصور الميدان بدلاً من بغداد نفسها.",
+    "description_en": "Iraqi troops with a Humvee and a tank in an open field, likely a file photo from an earlier campaign.",
+    "description_ar": "جنود عراقيون مع همفي ودبابة في أرض مفتوحة، وهي على الأرجح صورة أرشيفية من حملة سابقة.",
+    "emphasis_en": "Frames the alert as military combat readiness.",
+    "emphasis_ar": "يؤطّر التأهب بوصفه جاهزية قتالية عسكرية.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "no"
+    "matches_story": "unclear"
    }
   ]
  }

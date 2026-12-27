@@ -1,0 +1,304 @@
+{
+ "id": "b729f0093a2c",
+ "headline_ar": "ناقلات نفط تنفجر بألغام في مضيق هرمز وفق إعلانات إيرانية",
+ "headline_en": "Oil tankers hit by mines in the Strait of Hormuz, according to Iranian announcements",
+ "summary_ar": "أفادت التغطية بأن ناقلات نفط انفجرت أو احترقت في مضيق هرمز، استناداً إلى إعلانات من الحرس الثوري وبحرية الجيش الإيراني. وتباينت الأعداد المذكورة بين ناقلتين وثلاث وأربع، فيما ربطت وسيلتان الحوادث بألغام بحرية.",
+ "summary_en": "Coverage reports that oil tankers exploded or caught fire in the Strait of Hormuz, citing announcements by Iran's Revolutionary Guard and the Iranian army's navy. The reported number ranges from two to three to four, and two outlets link the incidents to naval mines.",
+ "first_seen": "2026-12-25T21:14:01Z",
+ "last_updated": "2026-12-26T16:00:20Z",
+ "article_count": 3,
+ "outlet_count": 3,
+ "coverage": {
+  "united-states": 1,
+  "iran-allies": 2
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "uae",
+  "israel",
+  "european",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "iran-allies",
+   "united-states"
+  ],
+  "note_en": "Covered almost only by outlets aligned with Iran and its allies and US-based outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 20,
+ "emotion_by_camp": {
+  "united-states": 10,
+  "iran-allies": 25
+ },
+ "tags": [
+  "Iran",
+  "Strait of Hormuz",
+  "Oil",
+  "Shipping"
+ ],
+ "tags_ar": [
+  "إيران",
+  "مضيق هرمز",
+  "النفط",
+  "الملاحة"
+ ],
+ "image": null,
+ "articles": [
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS1VPVDVGT2pQQ2VmUmFqeGpoTzQwTUhORmFITjJvY2t5RER0V0Q1S09lbGpjZTVGbElPS05VYmxwWlpZVnlyazFxb0lBVm5aODFGYW1zQTFITGZyVzVLeGI2VmxpV0JZM1VRMzR3YWtBSnFNZnhnZkh3djNWeWFrTmhlT1psSjJYRVhDRGdhVlJQTGRFRUtwYW5hczBsN01V?oc=5",
+   "title": "الحرس الثوري يُعلن انفجار ناقلتي نفط بمضيق هرمز السبت",
+   "title_en": "Revolutionary Guard announces explosion of two oil tankers in Strait of Hormuz on Saturday",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/26/irgc-two-oil-tankers-explode-strait-of-hormuz",
+   "published_at": "2026-12-26T16:00:20Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب ينسب الإعلان إلى الحرس الثوري دون ذكر سبب الانفجار.",
+   "framing_en": "A brief report attributing the announcement to the IRGC without stating the cause.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CVllXbFBoeklHVEpSWVRya1FOM2laSG5PLV9TcTlNWFcxVS0yU3o1SkNlUFFwaFhIZ2ZJVHVlRmZMdkdDbmpqVw?oc=5",
+   "title": "بحرية الجيش الإيراني تعلن احتراق ناقلة نفط ثالثة إثر اصطدامها بلغم بحري شرق مضيق هرمز",
+   "title_en": "Iranian army navy announces a third oil tanker on fire after hitting a naval mine east of the Strait of Hormuz",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/317111",
+   "published_at": "2026-12-26T14:58:05Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل إعلان البحرية الإيرانية ويقدّم الحادث كسلسلة متصاعدة سببها ألغام بحرية.",
+   "framing_en": "Relays the Iranian navy's announcement, presenting an escalating series caused by naval mines.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxOQ2lQVlk1UU5jTGdvWkxFMHEyTFJ4SXd0WmRzSkcwTVlkUmZHMWdXTEs4dDFoVjVnQ2tmZlQ2YzNDTW1UV2hjNV9uV2J0cWVFd09USVdrWkx3bHlVd2ZNbHNoRHJwWXVXSnJiR0VaMU1kOGQyRHh2Y2tqSVVvaXprZm5QaS14bTVkVW1pOUtZOHdlcFVKbUZQTXIxU2I0eHRZdEdpbUhFSUkzUmlHb2hTUk9Nc20tNlpnNVhBVGY5N1BVY1VFMGJvSUtTWFk2WklfV2ZYUnRHTUE3ZDMyTDdvRnJtckZXS3hzdDZfdWVKbHZ5Z2lTLXhqaTV0SEQxWW03YldyR2ZIdzNnQW80UzkwSjZEa194dS0xWjcxdWN2azY2bFhDSXdnMHZ2QTQzaTd0V09lbHREeGFFdmdpMWhmaGdDNDVUWEpNSy1LS2hBbXIxeTZCTVl5QTdxSWFkRDZCeHlhRkI1UDVvWEwzME1Qbml4dlkwcEVoaElmQXVJNXQteTRHM3JtdVB3TllCajVwRkRZNXhUU09Za2RVWXQ2Y09GNkJMSmQwaXNZZWowRFR3NWhucGhJeGtRMTFyTFhJbzRzV2dnTmxRdTlRckVXSjZmVFZYSzNSa1JZeTFfTWd1ODZpT29GS1pQemNweGtaaWNrZGdsOA?oc=5",
+   "title": "حرس الثورة: عدد ناقلات النفط المخالفة التي اصطدمت بألغام بمضيق هرمز اليوم يرتفع إلى 4",
+   "title_en": "Revolutionary Guard: number of violating oil tankers that hit mines in the Strait of Hormuz today rises to 4",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%B9%D8%AF%D8%AF-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%A7%D8%B5%D8%B7%D8%AF%D9%85%D8%AA-%D8%A8%D8%A3%D9%84%D8%BA%D8%A7%D9%85-%D8%A8%D9%85%D8%B6%D9%8A",
+   "published_at": "2026-12-25T21:14:01Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ناقلات النفط المخالفة",
+     "text_en": "violating oil tankers",
+     "why_ar": "يصف الناقلات بالمخالفة، ما يوحي بأنها تتحمل مسؤولية ما أصابها.",
+     "why_en": "Labels the tankers as violators, implying they bear responsibility for what hit them."
+    }
+   ],
+   "framing_ar": "يتبنى رواية الحرس الثوري ويصوّر الناقلات المصابة كمخالفة.",
+   "framing_en": "Adopts the IRGC narrative and portrays the struck tankers as rule-breakers.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "تعرّضت ناقلات نفط لانفجارات أو حرائق في مضيق هرمز.",
+   "text_en": "Oil tankers suffered explosions or fires in the Strait of Hormuz.",
+   "highlights_ar": [
+    "ناقلات نفط",
+    "مضيق هرمز"
+   ],
+   "highlights_en": [
+    "Oil tankers",
+    "Strait of Hormuz"
+   ]
+  },
+  {
+   "text_ar": "صدرت الأنباء عن جهات عسكرية إيرانية (الحرس الثوري أو بحرية الجيش).",
+   "text_en": "The news came from Iranian military bodies (the Revolutionary Guard or the army's navy).",
+   "highlights_ar": [
+    "جهات عسكرية إيرانية"
+   ],
+   "highlights_en": [
+    "Iranian military bodies"
+   ]
+  },
+  {
+   "text_ar": "تأثرت أكثر من ناقلة واحدة.",
+   "text_en": "More than one tanker was affected.",
+   "highlights_ar": [
+    "أكثر من ناقلة"
+   ],
+   "highlights_en": [
+    "More than one tanker"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "عدد الناقلات المتضررة بلغ أربعاً",
+   "claim_en": "The number of affected tankers reached four",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah",
+    "cnn-arabic"
+   ]
+  },
+  {
+   "claim_ar": "سبب الحوادث الاصطدام بألغام بحرية",
+   "claim_en": "The incidents were caused by collisions with naval mines",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "الناقلات المصابة كانت مخالفة",
+   "claim_en": "The struck tankers were in violation",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف الناقلات",
+   "concept_en": "Description of the tankers",
+   "terms": [
+    {
+     "term": "ناقلات النفط المخالفة",
+     "term_en": "violating oil tankers",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "ناقلتي نفط",
+     "term_en": "two oil tankers",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "ناقلة نفط ثالثة",
+     "term_en": "a third oil tanker",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "ما حدث للناقلات",
+   "concept_en": "What happened to the tankers",
+   "terms": [
+    {
+     "term": "انفجار",
+     "term_en": "explosion",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "احتراق",
+     "term_en": "burning",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "اصطدمت بألغام",
+     "term_en": "struck mines",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الناقلات المخالفة (الميادين)",
+   "villain_en": "The violating tankers (Al-Mayadeen)",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iranian forces, allied with this camp's backers, are the source of the announcements and operate in the strait).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (القوات الإيرانية، حليفة جهات هذا المعسكر، هي مصدر الإعلان وتعمل في المضيق)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iranian forces, allied with this camp's backers, are the source of the announcements and operate in the strait).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (القوات الإيرانية، حليفة جهات هذا المعسكر، هي مصدر الإعلان وتعمل في المضيق)."
+  }
+ ],
+ "quiz": {
+  "article_index": 2,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "حرس الثورة: عدد ناقلات النفط المخالفة التي اصطدمت بألغام بمضيق هرمز اليوم يرتفع إلى 4",
+  "headline_en": "Revolutionary Guard: number of violating oil tankers that hit mines in the Strait of Hormuz today rises to 4",
+  "why_en": "The headline calls the tankers \"violating\" (المخالفة) and uses the Iranian-official term \"حرس الثورة\", adopting the Revolutionary Guard's own framing of the ships.",
+  "why_ar": "يصف العنوان الناقلات بـ\"المخالفة\" ويستخدم تسمية \"حرس الثورة\" الرسمية الإيرانية، متبنياً توصيف الحرس الثوري نفسه للسفن."
+ }
+}

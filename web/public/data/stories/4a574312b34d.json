@@ -1,44 +1,50 @@
 {
  "id": "4a574312b34d",
- "headline_ar": "هجمات من الأراضي العراقية على الكويت وكتائب حزب الله تعلن استهداف قاعدة أميركية",
- "headline_en": "Attacks from Iraqi territory hit Kuwait as Kataib Hezbollah claims strike on US base",
- "summary_ar": "تعرضت الكويت لهجمات انطلقت من الأراضي العراقية، وأعلنت كتائب حزب الله العراقية استهداف قاعدة أميركية في الكويت. ودان مجلس التعاون الخليجي الهجمات وعلّقت السعودية عليها، فيما طالبت الكويت بغداد باتخاذ إجراءات.",
- "summary_en": "Kuwait came under attacks launched from Iraqi territory, and Iraq's Kataib Hezbollah claimed it targeted a US base in Kuwait. The Gulf Cooperation Council condemned the attacks and Saudi Arabia commented, while Kuwait made demands of Baghdad.",
+ "headline_ar": "دول الخليج تدين هجمات منطلقة من الأراضي العراقية ضد الكويت",
+ "headline_en": "Gulf states condemn attacks on Kuwait launched from Iraqi territory",
+ "summary_ar": "تعرضت الكويت لهجمات انطلقت من الأراضي العراقية، فأدانها مجلس التعاون الخليجي وعلّقت عليها السعودية. وبحسب سي إن إن بالعربية، اتهمت الكويت فصائل وميليشيات بشن الهجمات بطائرات مسيّرة، وقدمت مطالب إلى بغداد.",
+ "summary_en": "Kuwait was hit by attacks launched from Iraqi territory, drawing condemnation from the Gulf Cooperation Council and a response from Saudi Arabia. According to CNN Arabic, Kuwait accused factions and militias of carrying out the attacks with drones and made demands of Baghdad.",
  "first_seen": "2026-12-25T18:03:11Z",
  "last_updated": "2026-12-26T13:25:00Z",
- "article_count": 6,
- "outlet_count": 5,
+ "article_count": 3,
+ "outlet_count": 2,
  "coverage": {
   "saudi-arabia": 1,
-  "iran-allies": 2,
-  "united-states": 2,
-  "israel": 1
+  "united-states": 2
  },
  "missing_camps": [
   "qatar",
   "uae",
+  "iran-allies",
+  "israel",
   "european",
   "independent"
  ],
- "blindspot": null,
- "emotion_avg": 27,
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "saudi-arabia",
+   "united-states"
+  ],
+  "note_en": "Covered almost only by Saudi-backed outlets and US-based outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 25,
  "emotion_by_camp": {
-  "saudi-arabia": 55,
-  "iran-allies": 28,
-  "united-states": 20,
-  "israel": 10
+  "saudi-arabia": 45,
+  "united-states": 15
  },
  "tags": [
   "Kuwait",
   "Iraq",
-  "Gulf Security",
-  "US Military"
+  "GCC",
+  "Drones"
  ],
  "tags_ar": [
   "الكويت",
   "العراق",
-  "أمن الخليج",
-  "الجيش الأميركي"
+  "مجلس التعاون",
+  "المسيّرات"
  ],
  "image": null,
  "articles": [
@@ -46,40 +52,23 @@
    "outlet_id": "al-arabiya",
    "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPbnBfd0NTSENiMXFGMXR5SDMwWlRYWmhseVJYbmJ4TlNhRE1mRkdKcEZaV09vSG4zMEtTdzlGUmNiVWNtdGFZNXJkTEVZMkRLRUZiLTJSRWJnVkM3SGZLenFXcFZSU1o4Ml9PcnBySHpSQ2RabDc1SXdBN2UtbUFNUklWd3FGS1hta3hPTUZ4a1BYb3ZZYUExbU9vZTdUeWNkNVZVTUp5Y1BPeG1HcWxRaC12VkNFMUZPMjR3SlF0bmVHZVRueklRVnoydXZRbGMtbkdKZHlxb1lvZnd4OWJTZzcyejdTUmNGQTFRYUxTMTNTVGc3ZkMyRWxjTHEtRE5iQ2w2QW9hZHNOLTg5Vm9ZZkhvMGMzVV93b0RadVl3eU1lUmI4T3N5bmVLSWo3VXVBcTZCdU8tdUVYUGxIUVdmZU12VTdocmFaZjI5UE9ZbnRnQTlRS05ISE9SbWxrSG1qcmpkbzB3dzhnZ3hraUIyRmdLYWlLeEt0d2lsdkJ5Qk1FNzhleFY1NEhmTGlSRHFpMHNBSDRYWkVLaUw3ZFQxUjdYaktpZUxuSUMydUFEYXBzV0s2dDFiV2h2RlY4OWFyRVU2YzhiSjd3eEFGeFFBM2hRRG5OdXVfWUxkTUhVdFNGbGFnS1ljNlJDTmZVb3ZtV1VkU09oTWJ4TVMzMmp0MnQzanlGMVdjbXN0aU5SbTRXZzBCWXQtR0hNc3N4RVEzaUh6UnE3WHFyNHMyeUxnNDRfOEV5TEtHbWJHSDZ3Y0VWWnhwY1Q5UzI0SGwwUXYxRjlZYy02RdIB3ARBVV95cUxNVURfbVQ1dmc1V0xjYjVNVmp1cVFFaFR4N1pUVllFTEpEcnFJem52VUdLN1JyX2hBZTB2bWdFVmN0QW90X1VJUEZNc2RVWWNUZkRCLTRWUXdwZDc3ZFJNVmd2WjRYWldkOXBUY1JFY1lhNFpSbzZzRlU5VUtLMzRqWVhjX3VFTk1kc2M0THg0TmJIdFFlSERrZFpqWHZRUW4wYmtZbW84X3hzaU1WdXRPY2ZoVkh5c2hjQ3p5cWZ4aHJONC1jY3U5bm9YTEcyZ1hRX1JqNGJpOG1USUtteDNuckJMdWZJN3hYLWNPbW9abER0VG5jVnJJRFd2VVIyTkRXeklyZ3Q3N0piTzVDQnNqNFdyTlpBQkFSZXo2RktJeHdvVWUxVGxtcU52Vk1XdmM4WEVUX2Z3NjZ5VlNYcGs5MWdsUUJha1NEVVpISHFIdjFpS04wcjlxQldtT1VKU1ZMcldpaktTeDYzRkloWjBkcUYweUtYTnVNcGw0VjZRWUpNQ05RdWZzMGd5ZjROUWhEVDNUWTBKWTBIT1pJSTZ3cmxkNUJDS1hEYkVzWkI1WXNKUkdUdzd1b0cwUUxJSmFYd0FjNXpBejZ4cXJKQi1KZkZrNkx3dHRDb3NkdXVjQWhvc1A0T3FkcllvMFFMdU9MbXduWldXZW5sb243T2M4SFptdmdUY2ZrVEF6Mm92cDA3dE1lZm5NMmtzalFKVU5YMVlwSG9lbkdTMFlMbmJMV19yVG9jNXltWDFJUktyTDEyY04tT0UyckdwNnlNZzZRT0p5VmZzaFVVOWNN?oc=5",
    "title": "مجلس التعاون يدين الاعتداءات الآثمة المنطلقة من أراضي العراق ضد الكويت",
-   "title_en": "GCC condemns the sinful assaults launched from Iraqi territory against Kuwait",
+   "title_en": "GCC condemns the sinful aggressions launched from Iraq's territory against Kuwait",
    "image": "",
    "publisher_url": "https://www.alarabiya.net/arab-and-world/gulf/2026/12/26/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AB%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%84%D9%82%D8%A9-%D9%85%D9%86-%D8%A7%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B6%D8%AF-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-",
    "published_at": "2026-12-26T13:25:00Z",
    "via": "google_news",
-   "emotion": 55,
+   "emotion": 45,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "الاعتداءات الآثمة",
-     "text_en": "the sinful assaults",
-     "why_ar": "وصف أخلاقي إدانيّ للهجمات",
-     "why_en": "Moral, condemnatory label for the attacks"
+     "text_en": "the sinful aggressions",
+     "why_ar": "وصف أخلاقي وديني يدين الهجمات بشدة بدلاً من الوصف المحايد",
+     "why_en": "Moral-religious wording that strongly condemns rather than neutrally describes"
     }
    ],
-   "framing_ar": "يقدّم الحدث اعتداءً على الكويت يستدعي إدانة خليجية موحدة.",
-   "framing_en": "Frames the event as an assault on Kuwait drawing unified Gulf condemnation.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "al-masirah",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RWU5uRmlNV2VZUmUzZ3k0ME9iN2hqZ1h5Q1RRMldfQXZuWHo1SWxoM3EyTU8xRkpBY18wWGZ6enNTMW15dnBnMw?oc=5",
-   "title": "كتائب حزب الله العراقية تعلن تنفيذ هجوم على قاعدة أمريكية في الكويت",
-   "title_en": "Iraq's Kataib Hezbollah announces carrying out an attack on an American base in Kuwait",
-   "image": "",
-   "publisher_url": "https://masirahtv.net/post/317103",
-   "published_at": "2026-12-26T11:10:44Z",
-   "via": "google_news",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "ينقل إعلان الكتائب بوصفه عملية ضد هدف أميركي لا ضد الكويت.",
-   "framing_en": "Relays the group's announcement as an operation against a US target, not Kuwait.",
+   "framing_ar": "يقدّم الخبر الهجمات كعدوان آثم ويبرز الموقف الخليجي الموحد في إدانتها.",
+   "framing_en": "Frames the attacks as sinful aggression and highlights unified Gulf condemnation.",
    "photo": "",
    "photo_tries": 1
   },
@@ -95,8 +84,8 @@
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يركز على الموقف السعودي من هجمات استهدفت الكويت.",
-   "framing_en": "Focuses on Saudi Arabia's reaction to attacks targeting Kuwait.",
+   "framing_ar": "يركز على رد الفعل السعودي بلغة إخبارية محايدة.",
+   "framing_en": "Focuses on the Saudi reaction in neutral news language.",
    "photo": "",
    "photo_tries": 1
   },
@@ -109,150 +98,69 @@
    "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/25/kuwait-accuses-factions-militias-launching-drone-attacks-iraqi-territory",
    "published_at": "2026-12-25T18:03:11Z",
    "via": "google_news",
-   "emotion": 30,
+   "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "فصائل وميليشيات",
      "text_en": "factions and militias",
-     "why_ar": "تسمية تنزع الشرعية عن المنفذين",
-     "why_en": "Label that delegitimises the perpetrators"
+     "why_ar": "تسمية سلبية للجهات المنفذة، منسوبة إلى الاتهام الكويتي",
+     "why_en": "Pejorative label for the perpetrators, attributed to Kuwait's accusation"
     }
    ],
-   "framing_ar": "يقدّم الحدث من زاوية الاتهام الكويتي والمطالب الموجهة لبغداد.",
-   "framing_en": "Frames the event through Kuwait's accusation and its demands on Baghdad.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "i24news-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzdReUs1U1FOanFXUmZCRTQyWXJzX1VSanRWYVFxb2JUY1JpUVVJUWxCLVhvMXcyeVVkX1lJUl9hczRnZGxuWndKTTlFcERMd3RMSFJacnRPSUxuQXUyeWRSOGdTQ2t3WTNTYTRVamtKelQyekFiV0dJX3YwZWdaN2dUSUtQcGJ3cXc?oc=5",
-   "title": "كتائب حزب الله العراقية تقول إنها استهدفت قاعدة أمريكية في الكويت",
-   "title_en": "Iraq's Kataib Hezbollah says it targeted an American base in Kuwait",
-   "image": "",
-   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-328750d0",
-   "published_at": "2026-12-25T20:49:03Z",
-   "via": "google_news",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "ينسب الادعاء للكتائب بصيغة \"تقول\" دون تأكيد.",
-   "framing_en": "Attributes the claim to the group with \"says\", without confirming it.",
-   "photo": "",
-   "photo_tries": 1
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQQ29WUEhaR0hKVVB0MmFxR2M5bEQ5LVpCVHFucHE2Z1BSQjVra0FVNE5ESUtzN2JxMzJnWTZDcC1lTFVmUUh4Ym9VbmpPeHE3ODdqTUZBX2NLTjB0MkpvQXl1T0xLOEs3MWhTZ2RFcV9uVEF4bEhEdU9SLWpMVEtBOU96MGJNVmtGY21RMFMxTkNuNXhjWG13bDh1SUkyNTg3bXhMRkdIdXYyeXNQeHFHNzFob2sxQXp1VE1mVzZfYzFCRDVnM1lBellWSTFHaEdqMV9Vc21jaVFxVUlTRnlweURTY2NKMXhBZkZvVlJCay02WVNZRTJib0dnUHlyVVdRdkNjSk01UGJGM1pKNzRDejFIRWttNkw0V05NOU5hNDFsYTZ1NHRZUE5DcG9VNERqdHdMTWxDLUlYRHRUVmJPLXRLOXZCXzdReXY5SUlKQngxN1ViSVE0VmFaSGN0dEluNjFsUk5TZ1hrc3NWY3NPNU53ZjZWQlBobU9mUElRM1YyMDNvT0NULW5rV1ZaLVRuUUM0YUFBOHAxR2hfV2VQOGFRU0FEbVd0QjRTTWwtNjN6ODBwYzVMeWlVd0VtdkZGY3hCdnI4R1F4ZDZEM1prd2ZpYzlKdHY1ekRwNzRNX24taVd4MHJCcTZoUUV1SEE?oc=5",
-   "title": "كتائب حزب الله: استهدفنا القاعدة الأميركية في الكويت رداً على العدوان على العراق",
-   "title_en": "Kataib Hezbollah: We targeted the American base in Kuwait in response to the aggression on Iraq",
-   "image": "",
-   "publisher_url": "https://www.almayadeen.net/news/politics/%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D9%86%D8%A7-%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%B1%D8%AF%D8%A7-%D8%B9%D9%84%D9%89",
-   "published_at": "2026-12-25T20:03:23Z",
-   "via": "google_news",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "رداً على العدوان على العراق",
-     "text_en": "in response to the aggression on Iraq",
-     "why_ar": "يبرّر الهجوم ردّاً على عدوان",
-     "why_en": "Justifies the strike as retaliation for aggression"
-    }
-   ],
-   "framing_ar": "يقدّم الهجوم بصوت الكتائب ردّاً مشروعاً على عدوان على العراق.",
-   "framing_en": "Presents the strike in the group's own voice as retaliation for aggression on Iraq.",
+   "framing_ar": "يعرض الاتهام الكويتي لفصائل مسلحة ويوجه الاهتمام إلى مطالب الكويت من بغداد.",
+   "framing_en": "Presents Kuwait's accusation against armed factions and turns attention to its demands on Baghdad.",
    "photo": "",
    "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "انطلقت هجمات من الأراضي العراقية باتجاه الكويت.",
-   "text_en": "Attacks were launched from Iraqi territory toward Kuwait.",
+   "text_ar": "استهدفت هجمات دولة الكويت.",
+   "text_en": "Attacks targeted Kuwait.",
    "highlights_ar": [
     "هجمات",
-    "الأراضي العراقية",
     "الكويت"
    ],
    "highlights_en": [
     "Attacks",
-    "Iraqi territory",
     "Kuwait"
    ]
   },
   {
-   "text_ar": "أعلنت كتائب حزب الله العراقية استهداف قاعدة أميركية في الكويت.",
-   "text_en": "Iraq's Kataib Hezbollah announced it targeted a US base in Kuwait.",
+   "text_ar": "انطلقت الهجمات من الأراضي العراقية.",
+   "text_en": "The attacks were launched from Iraqi territory.",
    "highlights_ar": [
-    "كتائب حزب الله العراقية",
-    "قاعدة أميركية"
+    "الأراضي العراقية"
    ],
    "highlights_en": [
-    "Iraq's Kataib Hezbollah",
-    "US base"
-   ]
-  }
- ],
- "disputed_claims": [
-  {
-   "claim_ar": "الهجمات اعتداء على الكويت ذاتها تستوجب الإدانة والمحاسبة",
-   "claim_en": "The attacks are an assault on Kuwait itself warranting condemnation and accountability",
-   "asserted_by": [
-    "saudi-arabia",
-    "united-states"
-   ],
-   "disputed_by": [
-    "iran-allies"
-   ],
-   "asserted_by_outlets": [
-    "al-arabiya",
-    "cnn-arabic"
-   ],
-   "disputed_by_outlets": [
-    "al-masirah",
-    "al-mayadeen"
+    "Iraqi territory"
    ]
   },
   {
-   "claim_ar": "الهجوم جاء رداً على العدوان على العراق",
-   "claim_en": "The strike was a response to aggression against Iraq",
-   "asserted_by": [
-    "iran-allies"
+   "text_ar": "صدرت ردود فعل خليجية على الهجمات، من بينها موقف السعودية أو مجلس التعاون.",
+   "text_en": "The attacks drew Gulf reactions, including from Saudi Arabia or the GCC.",
+   "highlights_ar": [
+    "ردود فعل خليجية",
+    "السعودية",
+    "مجلس التعاون"
    ],
-   "disputed_by": [
-    "saudi-arabia",
-    "united-states"
-   ],
-   "asserted_by_outlets": [
-    "al-mayadeen"
-   ],
-   "disputed_by_outlets": [
-    "al-arabiya",
-    "cnn-arabic"
+   "highlights_en": [
+    "Gulf reactions",
+    "Saudi Arabia",
+    "GCC"
    ]
-  },
-  {
-   "claim_ar": "الهجمات نُفذت بطائرات مسيّرة من قبل فصائل وميليشيات",
-   "claim_en": "The attacks were carried out with drones by factions and militias",
-   "asserted_by": [
-    "united-states"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "cnn-arabic"
-   ],
-   "disputed_by_outlets": []
   }
  ],
+ "disputed_claims": [],
  "word_choices": [
   {
-   "concept_ar": "وصف الهجمات",
-   "concept_en": "Describing the attacks",
+   "concept_ar": "وصف الهجمات على الكويت",
+   "concept_en": "Describing the attacks on Kuwait",
    "terms": [
     {
      "term": "الاعتداءات الآثمة",
-     "term_en": "sinful assaults",
+     "term_en": "sinful aggressions",
      "camps": [
       "saudi-arabia"
      ],
@@ -269,86 +177,6 @@
      "outlets": [
       "cnn-arabic"
      ]
-    },
-    {
-     "term": "هجوم",
-     "term_en": "attack",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-masirah"
-     ]
-    },
-    {
-     "term": "استهدفنا",
-     "term_en": "we targeted",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "الجهة المنفذة",
-   "concept_en": "The perpetrators",
-   "terms": [
-    {
-     "term": "فصائل وميليشيات",
-     "term_en": "factions and militias",
-     "camps": [
-      "united-states"
-     ],
-     "outlets": [
-      "cnn-arabic"
-     ]
-    },
-    {
-     "term": "كتائب حزب الله العراقية",
-     "term_en": "Iraq's Kataib Hezbollah",
-     "camps": [
-      "iran-allies",
-      "israel"
-     ],
-     "outlets": [
-      "al-masirah",
-      "al-mayadeen",
-      "i24news-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "الهدف",
-   "concept_en": "The target",
-   "terms": [
-    {
-     "term": "الكويت",
-     "term_en": "Kuwait",
-     "camps": [
-      "saudi-arabia",
-      "united-states"
-     ],
-     "outlets": [
-      "al-arabiya",
-      "cnn-arabic"
-     ]
-    },
-    {
-     "term": "قاعدة أمريكية في الكويت",
-     "term_en": "a US base in Kuwait",
-     "camps": [
-      "iran-allies",
-      "israel"
-     ],
-     "outlets": [
-      "al-masirah",
-      "al-mayadeen",
-      "i24news-arabic"
-     ]
     }
    ]
   }
@@ -356,60 +184,37 @@
  "blame_map": [
   {
    "camp": "saudi-arabia",
-   "villain_ar": "المهاجمون من الأراضي العراقية",
-   "villain_en": "Attackers operating from Iraqi territory",
+   "villain_ar": "منفذو الاعتداءات المنطلقة من العراق (غير مسمّين)",
+   "villain_en": "Unnamed perpetrators of the attacks from Iraq",
    "victim_ar": "الكويت",
    "victim_en": "Kuwait",
    "hero_ar": "مجلس التعاون الخليجي",
-   "hero_en": "Gulf Cooperation Council"
-  },
-  {
-   "camp": "iran-allies",
-   "villain_ar": "الولايات المتحدة (العدوان على العراق)",
-   "villain_en": "United States (aggression on Iraq)",
-   "victim_ar": "العراق",
-   "victim_en": "Iraq",
-   "hero_ar": "كتائب حزب الله",
-   "hero_en": "Kataib Hezbollah"
+   "hero_en": "The Gulf Cooperation Council"
   },
   {
    "camp": "united-states",
-   "villain_ar": "فصائل وميليشيات في العراق",
-   "villain_en": "Factions and militias in Iraq",
+   "villain_ar": "فصائل وميليشيات (بحسب الاتهام الكويتي)",
+   "villain_en": "Factions and militias (per Kuwait's accusation)",
    "victim_ar": "الكويت",
    "victim_en": "Kuwait",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "israel",
-   "villain_ar": "كتائب حزب الله (بوصفها الجهة المعلنة للهجوم)",
-   "villain_en": "Kataib Hezbollah (as the claimed attacker)",
-   "victim_ar": "قاعدة أمريكية في الكويت",
-   "victim_en": "US base in Kuwait",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
  ],
  "conflict_flags": [
   {
-   "outlet_id": "al-masirah",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Kataib Hezbollah, an Iran-aligned Iraqi faction, claimed the attack).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (كتائب حزب الله، الفصيل العراقي الحليف لإيران، أعلنت تنفيذ الهجوم)."
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Kataib Hezbollah, an Iran-aligned Iraqi faction, claimed the attack).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (كتائب حزب الله، الفصيل العراقي الحليف لإيران، أعلنت تنفيذ الهجوم)."
+   "outlet_id": "al-arabiya",
+   "reason_en": "Backed by Saudi Arabia, a party to this story (GCC member state that issued a response to the attacks).",
+   "reason_ar": "مدعومة من السعودية، وهي طرف في هذه القصة (دولة عضو في مجلس التعاون أصدرت موقفاً من الهجمات)."
   }
  ],
  "quiz": {
-  "article_index": 5,
-  "outlet_id": "al-mayadeen",
-  "camp": "iran-allies",
-  "headline": "كتائب حزب الله: استهدفنا القاعدة الأميركية في الكويت رداً على العدوان على العراق",
-  "headline_en": "Kataib Hezbollah: We targeted the American base in Kuwait in response to the aggression on Iraq",
-  "why_en": "The headline quotes the group in the first person and presents the strike as a response to \"aggression against Iraq,\" adopting the group's own justification.",
-  "why_ar": "يقتبس العنوان الفصيل بصيغة المتكلم ويقدّم الهجوم على أنه \"رد على العدوان على العراق\"، متبنياً تبرير الفصيل نفسه."
+  "article_index": 0,
+  "outlet_id": "al-arabiya",
+  "camp": "saudi-arabia",
+  "headline": "مجلس التعاون يدين الاعتداءات الآثمة المنطلقة من أراضي العراق ضد الكويت",
+  "headline_en": "GCC condemns the sinful aggressions launched from Iraq's territory against Kuwait",
+  "why_en": "The headline uses the emotive adjective \"الآثمة\" (sinful/heinous) for the attacks and leads with the GCC's condemnation, echoing official Gulf statement language rather than neutral reporting phrasing.",
+  "why_ar": "يستخدم العنوان وصف \"الآثمة\" للاعتداءات ويتصدره بيان إدانة مجلس التعاون، وهي صياغة قريبة من لغة البيانات الخليجية الرسمية لا من الصياغة الإخبارية المحايدة."
  }
 }
