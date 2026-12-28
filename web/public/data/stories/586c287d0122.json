@@ -1,0 +1,392 @@
+{
+ "id": "586c287d0122",
+ "headline_ar": "تقرير لنيويورك تايمز: إدارة ترامب ضغطت على قادة كوبا للمغادرة إلى المنفى في تركيا",
+ "headline_en": "NYT report: Trump administration pressed Cuban leaders to go into exile in Turkey",
+ "summary_ar": "نقلت وسائل إعلام عربية عن صحيفة نيويورك تايمز أن إدارة ترامب ضغطت على كبار القادة الكوبيين لمغادرة البلاد واللجوء إلى تركيا، وبحثت عن خليفة براغماتي للقيادة الحالية. وتزامن التقرير مع ضربات أميركية على منشآت عسكرية كوبية أعلنها ترامب.",
+ "summary_en": "Arabic outlets, citing The New York Times, reported that the Trump administration pressed senior Cuban leaders to leave the country for Turkey and searched for a pragmatic successor to the current leadership. The report coincided with US strikes on Cuban military facilities announced by Trump.",
+ "first_seen": "2026-12-28T08:33:38Z",
+ "last_updated": "2026-12-28T13:26:22Z",
+ "article_count": 4,
+ "outlet_count": 3,
+ "coverage": {
+  "uae": 3,
+  "israel": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "iran-allies",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "uae",
+   "israel"
+  ],
+  "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 25,
+ "emotion_by_camp": {
+  "uae": 23,
+  "israel": 30
+ },
+ "tags": [
+  "Cuba",
+  "United States",
+  "Turkey",
+  "Trump"
+ ],
+ "tags_ar": [
+  "كوبا",
+  "الولايات المتحدة",
+  "تركيا",
+  "ترامب"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914117/1200/630/1-1914117.JPG",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/world/1914119-%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83-%D8%AA%D8%A7%D9%8A%D9%85%D8%B2-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B6%D8%BA%D8%B7-%D9%84%D8%A5%D8%AC%D8%A8%D8%A7%D8%B1-%D9%82%D8%A7%D8%AF%D8%A9-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84"
+ },
+ "articles": [
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1914188-%D9%8A%D8%AD%D9%83%D9%85-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%AE%D9%84%D9%8A%D9%81%D8%A9-%D9%84%D8%AF%D9%8A%D8%A7%D8%B2-%D9%83%D8%A7%D9%86%D9%8A%D9%84",
+   "title": "من يحكم كوبا؟ ترامب يبحث عن خليفة لدياز كانيل",
+   "title_en": "Who rules Cuba? Trump searches for a successor to Díaz-Canel",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914187/1200/630/1-1914187.jpeg",
+   "published_at": "2026-12-28T13:26:22Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "من يحكم كوبا؟",
+     "text_en": "Who rules Cuba?",
+     "why_ar": "سؤال بلاغي يوحي بأن الحكم في كوبا موضع شك",
+     "why_en": "Rhetorical question implying Cuba's leadership is up for grabs"
+    },
+    {
+     "text": "تيارات متشددة",
+     "text_en": "hardline currents",
+     "why_ar": "وصف سلبي للقيادات الكوبية المحتملة منقول عن الاستخبارات",
+     "why_en": "Negative label for potential Cuban successors, relayed from US intelligence"
+    }
+   ],
+   "framing_ar": "يقدم الخبر بحث واشنطن عن خليفة لدياز كانيل على غرار نموذج فنزويلا، مع عرض الموقف الكوبي.",
+   "framing_en": "Frames the story as Washington seeking a Venezuela-style successor to Díaz-Canel, while noting Cuba's objection."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1914119-%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83-%D8%AA%D8%A7%D9%8A%D9%85%D8%B2-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B6%D8%BA%D8%B7-%D9%84%D8%A5%D8%AC%D8%A8%D8%A7%D8%B1-%D9%82%D8%A7%D8%AF%D8%A9-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84",
+   "title": "\"نيويورك تايمز\": ترامب ضغط لإجبار قادة كوبا على الرحيل",
+   "title_en": "\"New York Times\": Trump pressed to force Cuba's leaders to depart",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914117/1200/630/1-1914117.JPG",
+   "published_at": "2026-12-28T08:41:23Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "إجبار قادة كوبا على الرحيل",
+     "text_en": "force Cuba's leaders to depart",
+     "why_ar": "يصوّر الضغط الأميركي كإكراه",
+     "why_en": "Casts US pressure as coercion"
+    },
+    {
+     "text": "ما يشبه الحصار النفطي",
+     "text_en": "something like an oil blockade",
+     "why_ar": "تعبير منقول يربط العقوبات بالأزمة الإنسانية",
+     "why_en": "Quoted phrase linking sanctions to the humanitarian crisis"
+    }
+   ],
+   "framing_ar": "يركز على حملة ضغوط أميركية لإسقاط حكومة هافانا وصمود القادة الكوبيين، مع عرض رواية واشنطن عن الضربة.",
+   "framing_en": "Focuses on a US pressure campaign to topple Havana and Cuban leaders holding on, alongside Washington's account of the strike."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORmtWSG5JRzhCNkZsVHRNZjRsNzlhUlZIN1hQbzlGWTMwcENqWkE5X1k5N0JublVWbWcwLWxpSk1mczJrSEczcDcxSmZQSVM0aC1vWnJleC0taUJkV0g0eWhFdGVJc0hGQzNBWUpPaEpNTGhZYVZNdUxCbG5IaHlxVXFHbUlZZ1dJTC1rdjExMjVqa29HS0M1QjgtTzRldENOSml6emF5UFhaWllBNXpHckFDa3kzMFlRZVNlWjNveW5saC01ZVItRnlFZDg?oc=5",
+   "title": "تركيا وجهة محتملة لقادة كوبا.. عرض سري قبل الهجوم الأميركي؟",
+   "title_en": "Turkey a possible destination for Cuba's leaders.. a secret offer before the American attack?",
+   "image": "",
+   "published_at": "2026-12-28T09:41:56Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "عرض سري",
+     "text_en": "secret offer",
+     "why_ar": "صياغة تشويقية توحي بصفقة خفية",
+     "why_en": "Teaser wording suggesting a hidden deal"
+    }
+   ],
+   "framing_ar": "يطرح العنوان القصة بصيغة سؤال تشويقي عن عرض سري سبق الهجوم الأميركي.",
+   "framing_en": "The headline frames the story as a teaser question about a secret offer preceding the US attack."
+  },
+  {
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DaWpXSjZWOHh4MXZpNHhWbFBRc2ZoUHdoLXB0QW1WZ3QzeUhHOE5NSXM5VF9DdHpuRFp4WjlFS1U0V1FRMkFOaFBEOFVYckdXR1lCLUt3?oc=5",
+   "title": "\"نيويورك تايمز\": ترامب حاول إبعاد قادة كوبا إلى تركيا",
+   "title_en": "\"New York Times\": Trump tried to remove Cuba's leaders to Turkey",
+   "image": "",
+   "published_at": "2026-12-28T08:33:38Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "إبعاد",
+     "text_en": "removing/banishing",
+     "why_ar": "كلمة توحي بالإقصاء القسري",
+     "why_en": "Word implies forced removal"
+    }
+   ],
+   "framing_ar": "يقدم العنوان القصة كمحاولة من ترامب لإبعاد القادة الكوبيين إلى تركيا نقلًا عن نيويورك تايمز.",
+   "framing_en": "The headline presents it as Trump's attempt to send Cuban leaders away to Turkey, citing the NYT."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "إدارة ترامب سعت إلى دفع قادة كوبا إلى مغادرة البلاد",
+   "text_en": "The Trump administration sought to push Cuba's leaders to leave the country",
+   "highlights_ar": [
+    "إدارة ترامب",
+    "قادة كوبا"
+   ],
+   "highlights_en": [
+    "Trump administration",
+    "Cuba's leaders"
+   ]
+  },
+  {
+   "text_ar": "تركيا طُرحت وجهةً لقادة كوبا",
+   "text_en": "Turkey was put forward as a destination for Cuba's leaders",
+   "highlights_ar": [
+    "تركيا"
+   ],
+   "highlights_en": [
+    "Turkey"
+   ]
+  },
+  {
+   "text_ar": "جاء ذلك في سياق هجوم أميركي على كوبا",
+   "text_en": "This came in the context of a US attack on Cuba",
+   "highlights_ar": [
+    "هجوم أميركي"
+   ],
+   "highlights_en": [
+    "US attack"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "مساعي دفع القادة الكوبيين إلى المنفى فشلت لأنهم اعتبروا التهديد العسكري الأميركي غير جدي",
+   "claim_en": "Efforts to push Cuban leaders into exile failed because they saw the US military threat as not serious",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "الضربة الأميركية استهدفت منشأة لبناء طائرات مسيرة هجومية تهدد الولايات المتحدة",
+   "claim_en": "The US strike targeted a facility building attack drones that threaten the United States",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "الحكومة الكوبية وصفت الهجوم بأنه انتهاك للقانون الدولي",
+   "claim_en": "The Cuban government called the attack a violation of international law",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "المسعى الأميركي لإخراج قادة كوبا",
+   "concept_en": "The US effort to get Cuba's leaders out",
+   "terms": [
+    {
+     "term": "إجبار قادة كوبا على الرحيل",
+     "term_en": "forcing Cuba's leaders to depart",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "إبعاد قادة كوبا",
+     "term_en": "removing/banishing Cuba's leaders",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "عرض سري",
+     "term_en": "secret offer",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "قبول المنفى",
+     "term_en": "accepting exile",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "العمل العسكري الأميركي ضد كوبا",
+   "concept_en": "US military action against Cuba",
+   "terms": [
+    {
+     "term": "الهجوم الأميركي",
+     "term_en": "the American attack",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "ضربات على منشآت عسكرية",
+     "term_en": "strikes on military facilities",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "تصعيد عسكري أميركي",
+     "term_en": "US military escalation",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "الكوبيون المتأثرون بالأزمة الإنسانية (ضمنيًا)",
+   "victim_en": "Cubans hit by the humanitarian crisis (implicitly)",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 2,
+  "outlet_id": "i24news-arabic",
+  "camp": "israel",
+  "headline": "تركيا وجهة محتملة لقادة كوبا.. عرض سري قبل الهجوم الأميركي؟",
+  "headline_en": "Turkey a possible destination for Cuba's leaders.. a secret offer before the American attack?",
+  "why_en": "The headline frames the story as a speculative 'secret offer' tied to 'the American attack', using a question format that emphasizes intrigue and military action rather than attributing the claim to The New York Times.",
+  "why_ar": "يصوغ العنوان الخبر على أنه \"عرض سري\" مرتبط بـ\"الهجوم الأميركي\" بصيغة سؤال تركّز على الغموض والعمل العسكري، دون نسب الادعاء إلى نيويورك تايمز."
+ },
+ "visuals": {
+  "summary_en": "Both photos come from Sky News Arabia (uae camp): one is a composite setting Trump against Díaz-Canel with warplanes and a warship, framing the story as a direct US–Cuba confrontation. The other is a Reuters photo of Díaz-Canel and veteran leaders in military uniform at a flag-waving rally, putting the Cuban leadership itself at the centre.",
+  "summary_ar": "الصورتان من سكاي نيوز عربية (معسكر الإمارات): الأولى صورة مركّبة تضع ترامب في مواجهة دياز كانيل مع طائرات حربية وسفينة، فتقدّم القصة مواجهةً مباشرة بين واشنطن وهافانا. والثانية صورة لرويترز لدياز كانيل وقادة مخضرمين بالزي العسكري في تجمّع ترفرف فيه الأعلام، فتضع القيادة الكوبية نفسها في الواجهة.",
+  "by_camp": [
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed a dramatised Trump-versus-Díaz-Canel composite with military hardware, plus a rally photo of Cuba's uniformed leaders.",
+    "line_ar": "عرضت سكاي نيوز عربية صورة مركّبة درامية لترامب في مواجهة دياز كانيل مع عتاد عسكري، وصورة لقادة كوبا بالزي العسكري في تجمّع جماهيري."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914187/1200/630/1-1914187.jpeg",
+    "article_url": "https://www.skynewsarabia.com/world/1914188-%D9%8A%D8%AD%D9%83%D9%85-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%AE%D9%84%D9%8A%D9%81%D8%A9-%D9%84%D8%AF%D9%8A%D8%A7%D8%B2-%D9%83%D8%A7%D9%86%D9%8A%D9%84",
+    "depicts": [
+     "officials",
+     "military_hardware",
+     "map_graphic"
+    ],
+    "description_en": "A composite graphic of Trump pointing beside Díaz-Canel, with US and Cuban flags, fighter jets, a warship and Havana buildings behind them.",
+    "description_ar": "صورة مركّبة لترامب يشير بإصبعه إلى جانب دياز كانيل، وخلفهما علما أمريكا وكوبا وطائرات مقاتلة وسفينة حربية ومبانٍ في هافانا.",
+    "emphasis_en": "Frames the story as a personal, militarised standoff between the two leaders.",
+    "emphasis_ar": "تقدّم القصة مواجهةً شخصية ذات طابع عسكري بين الزعيمين.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914117/1200/630/1-1914117.JPG",
+    "article_url": "https://www.skynewsarabia.com/world/1914119-%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83-%D8%AA%D8%A7%D9%8A%D9%85%D8%B2-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B6%D8%BA%D8%B7-%D9%84%D8%A5%D8%AC%D8%A8%D8%A7%D8%B1-%D9%82%D8%A7%D8%AF%D8%A9-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84",
+    "depicts": [
+     "officials",
+     "crowds_protest"
+    ],
+    "description_en": "Díaz-Canel and older Cuban leaders in green military uniforms hold small Cuban flags at a crowded rally.",
+    "description_ar": "دياز كانيل وقادة كوبيون مسنّون بالزي العسكري الأخضر يحملون أعلامًا كوبية صغيرة في تجمّع حاشد.",
+    "emphasis_en": "Puts the Cuban leadership targeted by the pressure at the centre, shown in uniform amid popular support.",
+    "emphasis_ar": "تضع القيادة الكوبية المستهدفة بالضغوط في الواجهة، بالزي العسكري وسط حشد مؤيد.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

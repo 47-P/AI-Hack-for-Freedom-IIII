@@ -1,0 +1,419 @@
+{
+ "id": "9d31fbb8ef0b",
+ "headline_ar": "اتهامات لروسيا بإرسال إشارات ملاحة مزيفة إلى آلاف الرحلات الجوية",
+ "headline_en": "Russia accused of sending false GPS signals to thousands of flights",
+ "summary_ar": "أفادت تقارير نقلاً عن صحيفة تليغراف وبيانات شركة SkAI بأن ست شركات طيران بريطانية سجلت نحو 2355 حادثة انتحال لإشارات GPS خلال 2026، وقع نحو 1500 منها قرب الحدود الروسية. وتنسب بعض التغطيات الحوادث إلى روسيا، سواء كهجمات متعمدة أو كأثر جانبي لتضليل المسيّرات، فيما تركز أخرى على قصور الاستعدادات البريطانية.",
+ "summary_en": "Citing The Telegraph and SkAI data, reports say six British airlines logged about 2,355 GPS spoofing incidents in 2026, some 1,500 of them near the Russian border. Some coverage attributes them to Russia, as deliberate attacks or as a side effect of anti-drone spoofing, while other coverage focuses on gaps in British preparedness.",
+ "first_seen": "2026-12-27T13:32:37Z",
+ "last_updated": "2026-12-28T13:27:31Z",
+ "article_count": 4,
+ "outlet_count": 4,
+ "coverage": {
+  "uae": 1,
+  "european": 1,
+  "saudi-arabia": 1,
+  "israel": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "iran-allies",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 39,
+ "emotion_by_camp": {
+  "uae": 45,
+  "european": 40,
+  "saudi-arabia": 35,
+  "israel": 35
+ },
+ "tags": [
+  "Russia",
+  "Aviation",
+  "Cyber Security",
+  "UK"
+ ],
+ "tags_ar": [
+  "روسيا",
+  "الطيران",
+  "الأمن السيبراني",
+  "بريطانيا"
+ ],
+ "image": {
+  "url": "https://static.the-independent.com/2026/12/18/9/25/iStock-538562013.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+  "outlet_id": "independent-arabia",
+  "article_url": "https://www.the-independent.com/news/world/europe/russia-hacking-gps-locations-commercial-flights-b3108783.html?utm=&reloaded=1-restored"
+ },
+ "articles": [
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DTTV3R3JIUVFoeVo4M1oybmxzWlRiVmpYbjMwcXE0YU9SeXkxaDZidDg5NmdsUldsaTRtVGhPSENnTXhYNlU5emtzX0hVWTAyRlZqTktUc0ZxVG85cFd6Z3F6LXZRREF6cEFGOUFpS0c0RW1xZlFnYw?oc=5",
+   "title": "2355 واقعة تضليل جوي.. ثغرات الملاحة تفضح قصور الاستعدادات البريطانية",
+   "title_en": "2,355 aerial deception incidents.. navigation loopholes expose shortcomings in British preparedness",
+   "image": "",
+   "published_at": "2026-12-28T13:27:31Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تفضح قصور الاستعدادات البريطانية",
+     "text_en": "expose shortcomings in British preparedness",
+     "why_ar": "يحمّل الجانب البريطاني المسؤولية بلغة اتهامية",
+     "why_en": "Uses accusatory wording that shifts blame onto Britain"
+    },
+    {
+     "text": "تضليل جوي",
+     "text_en": "aerial deception",
+     "why_ar": "تعبير درامي بدل المصطلح التقني",
+     "why_en": "Dramatic wording instead of the technical term"
+    }
+   ],
+   "framing_ar": "يؤطر الحوادث كدليل على ضعف الاستعدادات البريطانية دون ذكر روسيا.",
+   "framing_en": "Frames the incidents as evidence of weak British preparedness, without mentioning Russia."
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/كابوس-في-الأجواء-اتهامات-لروسيا-بالتلاعب-بملاحة-الطائرات-في-أوروبا/a-80301547?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "\"كابوس في الأجواء\".. اتهامات لروسيا بالتلاعب بملاحة الطائرات في أوروبا",
+   "title_en": "\"A nightmare in the skies\".. Russia accused of manipulating aircraft navigation in Europe",
+   "image": "https://static.dw.com/image/73020780_6.jpg",
+   "published_at": "2026-12-27T17:00:00Z",
+   "via": "rss",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "كابوس في الأجواء",
+     "text_en": "a nightmare in the skies",
+     "why_ar": "عنوان مثير يضخم الخوف",
+     "why_en": "Sensational headline that amplifies fear"
+    },
+    {
+     "text": "قراصنة روسا",
+     "text_en": "Russian hackers",
+     "why_ar": "ينسب الفعل لمخترقين روس بصيغة جازمة",
+     "why_en": "Attributes the act to Russian hackers in assertive terms"
+    },
+    {
+     "text": "الحرب الهجينة",
+     "text_en": "hybrid war",
+     "why_ar": "يضع الحوادث في سياق مواجهة روسية مع الغرب",
+     "why_en": "Places incidents within a Russian confrontation with the West"
+    }
+   ],
+   "framing_ar": "يقدم الحوادث كجزء محتمل من حرب روسيا الهجينة ضد أوروبا، مع ذكر احتمال الأثر الجانبي.",
+   "framing_en": "Presents the incidents as a possible part of Russia's hybrid war on Europe, while noting the side-effect theory."
+  },
+  {
+   "outlet_id": "independent-arabia",
+   "url": "https://www.the-independent.com/news/world/europe/russia-hacking-gps-locations-commercial-flights-b3108783.html?utm=&reloaded=1-restored",
+   "title": "روسيا متهمة بالتلاعب بإشارات الملاحة لآلاف الرحلات الجوية",
+   "title_en": "Russia accused of manipulating navigation signals for thousands of flights",
+   "image": "https://static.the-independent.com/2026/12/18/9/25/iStock-538562013.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+   "published_at": "2026-12-27T15:33:57Z",
+   "via": "rss",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "reckless with the lives of our family and friends",
+     "text_en": "reckless with the lives of our family and friends",
+     "why_ar": "اقتباس لسياسي بريطاني يتهم بوتين شخصياً",
+     "why_en": "Quoted British politician personally accusing Putin"
+    },
+    {
+     "text": "His regime has already killed 298 passengers and crew on MH17",
+     "text_en": "His regime has already killed 298 passengers and crew on MH17",
+     "why_ar": "يستحضر كارثة سابقة لتعزيز الاتهام",
+     "why_en": "Invokes a past disaster to strengthen the accusation"
+    }
+   ],
+   "framing_ar": "يعرض الاتهام لروسيا ويبرز مخاطر سلامة الطيران عبر اقتباسات سياسية ومهنية.",
+   "framing_en": "Reports the accusation against Russia and highlights air-safety risks through political and professional quotes."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1RzNm1hZF9abHRnejg3VVl2THI0RzBpWlBTLWh6TktLRzh1c2daclUzQVN6Y2w3N05FOUxUcTVTTXVFRm5NVjFBN3hHaHdwcmQ4d2tYbUN0bEU1dWtmUmlFVDY4SHNKcEZVRUhJbFNrSWIzTl9zVGlfRUFxNDVnLW5xeHluVFNPOGo3WDh5ZFRMdGROUG03cWV5WS1TLXIya1lTTTJXYm1PNllpMHJEWGtDLWpWSzBjbEpIdjlOanRXNHBOdG56RWVtX2c?oc=5",
+   "title": "تهديد غامض للطيران البريطاني.. آلاف إشارات GPS المزيفة تثير الشكوك حول روسي",
+   "title_en": "A mysterious threat to British aviation.. thousands of fake GPS signals raise suspicions about Russia",
+   "image": "",
+   "published_at": "2026-12-27T13:32:37Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "تهديد غامض",
+     "text_en": "mysterious threat",
+     "why_ar": "يضفي طابع الغموض والإثارة",
+     "why_en": "Adds an air of mystery and suspense"
+    }
+   ],
+   "framing_ar": "يقدم الحوادث كتهديد غير محسوم المصدر تحوم حوله شكوك روسية.",
+   "framing_en": "Presents the incidents as a threat of unresolved origin with suspicion pointing at Russia."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "سجلت شركات طيران بريطانية نحو 2355 حادثة تضليل لإشارات الملاحة خلال 2026.",
+   "text_en": "British airlines logged about 2,355 incidents of navigation-signal spoofing in 2026.",
+   "highlights_ar": [
+    "شركات طيران بريطانية",
+    "2355 حادثة"
+   ],
+   "highlights_en": [
+    "British airlines",
+    "2,355 incidents"
+   ]
+  },
+  {
+   "text_ar": "تتمثل الحوادث في إشارات GPS مزيفة تُظهر الطائرات في مواقع غير حقيقية.",
+   "text_en": "The incidents involve fake GPS signals that show aircraft in false locations.",
+   "highlights_ar": [
+    "إشارات GPS مزيفة",
+    "مواقع غير حقيقية"
+   ],
+   "highlights_en": [
+    "fake GPS signals",
+    "false locations"
+   ]
+  },
+  {
+   "text_ar": "لم تنفِ أي من التغطيات وجود شبهات حول روسيا.",
+   "text_en": "No outlet contested the suspicions surrounding Russia.",
+   "highlights_ar": [
+    "شبهات حول روسيا"
+   ],
+   "highlights_en": [
+    "suspicions surrounding Russia"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "روسيا تقف وراء انتحال إشارات الملاحة، وربما في إطار هجمات إلكترونية متعمدة أو حرب هجينة ضد الغرب.",
+   "claim_en": "Russia is behind the GPS spoofing, possibly as deliberate cyberattacks or part of a hybrid war on the West.",
+   "asserted_by": [
+    "european",
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "israel",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "dw-arabic",
+    "independent-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الحوادث تكشف قصور الاستعدادات البريطانية وثغرات في الملاحة.",
+   "claim_en": "The incidents expose shortcomings in British preparedness and gaps in navigation.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-ain-news"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "التدخل في إشارات الملاحة",
+   "concept_en": "Interference with navigation signals",
+   "terms": [
+    {
+     "term": "تضليل جوي",
+     "term_en": "aerial deception",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "التلاعب بملاحة الطائرات",
+     "term_en": "manipulation of aircraft navigation",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "dw-arabic",
+      "independent-arabia"
+     ]
+    },
+    {
+     "term": "إشارات GPS المزيفة",
+     "term_en": "fake GPS signals",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "قراصنة روس",
+     "term_en": "Russian hackers",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الخطر",
+   "concept_en": "Characterising the threat",
+   "terms": [
+    {
+     "term": "كابوس في الأجواء",
+     "term_en": "a nightmare in the skies",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "dw-arabic"
+     ]
+    },
+    {
+     "term": "تهديد غامض",
+     "term_en": "mysterious threat",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "ثغرات الملاحة",
+     "term_en": "navigation loopholes",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "uae",
+   "villain_ar": "قصور الاستعدادات البريطانية",
+   "villain_en": "Shortcomings in British preparedness",
+   "victim_ar": "الطيران البريطاني",
+   "victim_en": "British aviation",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "روسيا وقراصنة روس",
+   "villain_en": "Russia and Russian hackers",
+   "victim_ar": "الرحلات التجارية في أوروبا",
+   "victim_en": "Commercial flights in Europe",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "روسيا والرئيس بوتين",
+   "villain_en": "Russia and President Putin",
+   "victim_ar": "الركاب وشركات الطيران البريطانية",
+   "victim_en": "Passengers and British airlines",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "جهة غامضة مع شكوك حول روسيا",
+   "villain_en": "An unclear actor, with suspicion on Russia",
+   "victim_ar": "الطيران البريطاني",
+   "victim_en": "British aviation",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 0,
+  "outlet_id": "al-ain-news",
+  "camp": "uae",
+  "headline": "2355 واقعة تضليل جوي.. ثغرات الملاحة تفضح قصور الاستعدادات البريطانية",
+  "headline_en": "2,355 aerial deception incidents.. navigation loopholes expose shortcomings in British preparedness",
+  "why_en": "The headline omits Russia entirely and frames the incidents as exposing \"shortcomings in British preparedness,\" shifting the focus to Britain's own gaps.",
+  "why_ar": "يتجاهل العنوان ذكر روسيا تماماً، ويؤطّر الحوادث بوصفها \"تفضح قصور الاستعدادات البريطانية\"، فينقل التركيز إلى ثغرات بريطانيا نفسها."
+ },
+ "visuals": {
+  "summary_en": "Both photos show a British Airways airliner in flight rather than anything tied to spoofing or Russia. DW Arabic's shot sets the plane low over a row of houses, while Independent Arabia's shows it alone against a clear sky.",
+  "summary_ar": "تُظهر الصورتان طائرة تابعة للخطوط الجوية البريطانية في الجو، من دون أي عنصر مرتبط بالتشويش أو بروسيا. وضعت صورة دويتشه فيله الطائرة على ارتفاع منخفض فوق صف من المنازل، بينما أظهرتها صورة إندبندنت عربية وحدها في سماء صافية.",
+  "by_camp": [
+   {
+    "camp": "european",
+    "line_en": "DW Arabic showed a British Airways jet flying low over suburban homes, placing air travel close to everyday residential life.",
+    "line_ar": "عرضت دويتشه فيله طائرة للخطوط الجوية البريطانية تحلّق على ارتفاع منخفض فوق منازل سكنية، فقرّبت الطيران من الحياة اليومية."
+   },
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Independent Arabia showed a British Airways jet alone in a clear blue sky, a neutral generic image of air travel.",
+    "line_ar": "عرضت إندبندنت عربية طائرة للخطوط الجوية البريطانية وحدها في سماء زرقاء صافية، وهي صورة عامة محايدة للطيران."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 1,
+    "outlet_id": "dw-arabic",
+    "camp": "european",
+    "url": "https://static.dw.com/image/73020780_6.jpg",
+    "article_url": "https://www.dw.com/ar/كابوس-في-الأجواء-اتهامات-لروسيا-بالتلاعب-بملاحة-الطائرات-في-أوروبا/a-80301547?maca=ara-rss-ar-all-1125-xml-mrss",
+    "depicts": [
+     "everyday_life",
+     "other"
+    ],
+    "description_en": "A British Airways airliner flies low over a row of terraced houses with parked cars.",
+    "description_ar": "طائرة للخطوط الجوية البريطانية تحلّق على ارتفاع منخفض فوق صف من المنازل المتلاصقة وسيارات متوقفة.",
+    "emphasis_en": "Links British commercial flights to the homes beneath them, hinting at what is at stake on the ground.",
+    "emphasis_ar": "تربط الرحلات التجارية البريطانية بالمنازل الواقعة تحتها، في إشارة إلى ما قد يتأثر على الأرض.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "independent-arabia",
+    "camp": "saudi-arabia",
+    "url": "https://static.the-independent.com/2026/12/18/9/25/iStock-538562013.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "article_url": "https://www.the-independent.com/news/world/europe/russia-hacking-gps-locations-commercial-flights-b3108783.html?utm=&reloaded=1-restored",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "A British Airways passenger jet climbs against a clear blue sky.",
+    "description_ar": "طائرة ركاب للخطوط الجوية البريطانية ترتفع في سماء زرقاء صافية.",
+    "emphasis_en": "Presents a generic file image of a British airline, with nothing tied to the spoofing incidents themselves.",
+    "emphasis_ar": "تقدّم صورة أرشيفية عامة لشركة طيران بريطانية، من دون صلة مباشرة بحوادث التشويش.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}
