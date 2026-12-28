@@ -1,18 +1,18 @@
 {
  "id": "e94c068162f0",
- "headline_ar": "مواجهات واعتقالات في احتجاجات أنصار نتنياهو بتل أبيب ضد حكومة آيزنكوت",
- "headline_en": "Clashes and arrests at pro-Netanyahu protests in Tel Aviv against the Eisenkot government",
- "summary_ar": "تحولت تظاهرة السبت في تل أبيب ضد حكومة غادي آيزنكوت، وهي الثالثة التي يدعو إليها نتنياهو، إلى مواجهات مع الشرطة أُغلق خلالها طريق أيالون وأُحرقت مركبة للشرطة وأُصيب عشرات. وتعهد آيزنكوت بالتصدي للعنف والتحريض مع صون حق التظاهر، فيما دعا نتنياهو إلى عدم العنف مع مواصلة الاحتجاجات حتى إسقاط الحكومة.",
- "summary_en": "Saturday's Tel Aviv protest against Gadi Eisenkot's government, the third called by Netanyahu, turned into clashes with police in which the Ayalon highway was blocked, a police vehicle burned and dozens were injured. Eisenkot vowed to confront violence and incitement while protecting the right to protest; Netanyahu urged non-violence but pledged protests until the government falls.",
+ "headline_ar": "احتجاجات عنيفة لأنصار نتنياهو في تل أبيب ضد حكومة آيزنكوت",
+ "headline_en": "Violent pro-Netanyahu protests in Tel Aviv against the Eisenkot government",
+ "summary_ar": "شهدت تل أبيب يوم السبت ثالث مظاهرة متتالية دعا إليها نتنياهو ضد حكومة غادي آيزنكوت، وتخللتها مواجهات مع الشرطة وإغلاق طريق أيالون واعتداءات على مواطنين عرب، واعتُقل نحو 100 شخص. وتعهد آيزنكوت بالتعامل بحزم مع العنف مع ضمان حق التظاهر، فيما دعا نتنياهو إلى تجنب العنف مع مواصلة اتهام الحكومة بالاعتماد على أحزاب عربية.",
+ "summary_en": "Tel Aviv saw on Saturday the third consecutive Netanyahu-called protest against Gadi Eisenkot's government, marked by clashes with police, a closure of the Ayalon highway and attacks on Arab citizens; about 100 people were arrested. Eisenkot vowed firm action against violence while upholding the right to protest, and Netanyahu urged no violence while repeating accusations that the government depends on Arab parties.",
  "first_seen": "2026-12-26T19:43:40Z",
- "last_updated": "2026-12-27T18:21:41Z",
+ "last_updated": "2026-12-28T06:35:41Z",
  "article_count": 12,
- "outlet_count": 8,
+ "outlet_count": 7,
  "coverage": {
   "uae": 3,
-  "european": 4,
-  "israel": 4,
-  "united-states": 1
+  "united-states": 2,
+  "european": 3,
+  "israel": 4
  },
  "missing_camps": [
   "saudi-arabia",
@@ -21,24 +21,24 @@
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 24,
+ "emotion_avg": 30,
  "emotion_by_camp": {
-  "uae": 35,
-  "european": 19,
-  "israel": 24,
-  "united-states": 10
+  "uae": 37,
+  "united-states": 30,
+  "european": 18,
+  "israel": 34
  },
  "tags": [
   "Israel",
   "Protests",
   "Israeli politics",
-  "Arab citizens"
+  "Arab citizens of Israel"
  ],
  "tags_ar": [
   "إسرائيل",
   "احتجاجات",
   "السياسة الإسرائيلية",
-  "المواطنون العرب"
+  "المواطنون العرب في إسرائيل"
  ],
  "image": {
   "url": "https://static.dw.com/image/80299653_6.jpg",
@@ -48,9 +48,36 @@
  "articles": [
   {
    "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1914067-%D9%82%D8%A7%D8%B5%D8%B1%D9%88%D9%86-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A7%D9%84%D8%A7%D9%86%D9%82%D8%B3%D8%A7%D9%85-%D9%8A%D8%B5%D9%84-%D8%AC%D9%8A%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF",
+   "title": "قاصرون في احتجاجات أنصار نتنياهو.. الانقسام يصل إلى جيل جديد",
+   "title_en": "Minors in Netanyahu supporters' protests.. the division reaches a new generation",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914066/1200/630/1-1914066.jpg",
+   "published_at": "2026-12-28T06:35:41Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الانقسام يصل إلى جيل جديد",
+     "text_en": "the division reaches a new generation",
+     "why_ar": "يضخم البعد الاجتماعي للأزمة",
+     "why_en": "Amplifies the societal dimension of the crisis"
+    },
+    {
+     "text": "العرب في مرمى الغضب",
+     "text_en": "Arabs in the line of fire of anger",
+     "why_ar": "عنوان فرعي يركز على استهداف العرب",
+     "why_en": "Subheading spotlighting Arabs as targets"
+    }
+   ],
+   "framing_ar": "يقدم الاحتجاجات أزمة اجتماعية تمتد إلى القاصرين وتستهدف العرب.",
+   "framing_en": "Frames the protests as a social crisis spreading to minors and targeting Arabs."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/world/1913999-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-100-%D9%85%D8%B9%D8%AA%D9%82%D9%84-%D9%88%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86",
    "title": "احتجاجات تل أبيب تتصاعد.. 100 معتقل وعشرات المصابين",
-   "title_en": "Tel Aviv protests escalate.. 100 detained and dozens injured",
+   "title_en": "Tel Aviv protests escalate.. 100 arrested and dozens injured",
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913998/1200/630/1-1913998.jpg",
    "published_at": "2026-12-27T18:21:41Z",
    "via": "rss",
@@ -60,103 +87,99 @@
     {
      "text": "أعمال شغب",
      "text_en": "riots",
-     "why_ar": "توصيف الشرطة يُعتمد دون نسبة دائمة",
-     "why_en": "Police label adopted in the outlet's voice"
+     "why_ar": "يصف الاحتجاجات بالشغب",
+     "why_en": "Labels the protest activity as rioting"
     }
    ],
-   "framing_ar": "تقرير وقائعي يركز على أرقام الشرطة والإسعاف وموقفي آيزنكوت ونتنياهو.",
-   "framing_en": "Factual report centred on police and ambulance figures and both leaders' statements."
+   "framing_ar": "تقرير وقائعي عن الحصيلة وتصريحات الطرفين.",
+   "framing_en": "Factual report on the toll and both leaders' statements."
   },
   {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/world/1913980-%D9%84%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D9%86%D9%81-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D9%85%D8%AB%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%B4%D8%BA%D8%A8",
-   "title": "بعد ليلة من العنف في تل أبيب.. آيزنكوت يتوعد مثيري الشغب",
-   "title_en": "After a night of violence in Tel Aviv.. Eisenkot threatens rioters",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913978/1200/630/1-1913978.jpg",
-   "published_at": "2026-12-27T15:55:58Z",
-   "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMEJ2eVdTaFhtVmlLa0NZdFpyQkZELXNTRDNVVkFUNGlwVDNnOU1ldmlyUFNvYXBjTHhBb3VnMzFWaTFKY3k1RzQwei1rS0IxZEl1WjlTTE0wX085VW52VTRjb2czZ25uX0txSEJ6cExDNFpiRGNXdWFSU3NKWldCLThldDZ0RFZUZUdrQ3IyV1pYc0xwWl8xTXFYLWZhTWw2VG1rSW5JZmUxc080M2dVdlJyNjZmT2VsZXktZVJ5QkFqMnc5dGJNMjJKV3M?oc=5",
+   "title": "احتجاجات عنيفة في تل أبيب.. ورئيس الوزراء آيزنكوت يتوعد بالتعامل \"بيد من حديد\"",
+   "title_en": "Violent protests in Tel Aviv.. and Prime Minister Eisenkot vows to deal with an \"iron fist\"",
+   "image": "",
+   "published_at": "2026-12-28T06:16:45Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "يتوعد مثيري الشغب",
-     "text_en": "threatens the rioters",
-     "why_ar": "صياغة تبرز المواجهة",
-     "why_en": "Wording stresses confrontation"
+     "text": "بيد من حديد",
+     "text_en": "with an iron fist",
+     "why_ar": "تعبير حاد يبرز صرامة الرد",
+     "why_en": "Harsh idiom stressing a forceful response"
     }
    ],
-   "framing_ar": "يقدم الحدث من زاوية تعهد آيزنكوت بالحزم وعنف المحتجين.",
-   "framing_en": "Frames the event through Eisenkot's firm vow and protester violence."
+   "framing_ar": "يركز على العنف ووعيد آيزنكوت بالرد الحازم.",
+   "framing_en": "Focuses on the violence and Eisenkot's vow of a tough response."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWpfNG9RR1EyTTBIZm1aWWUxT295MW1fZ3R1Nl9fTmRRY2pGbWZKRGpzbWhEajJzMzV1QWltLTN4djYtWXpucTBKZ0Fxc1loZXA3Y21oaEp6MDNpUFc5SjhBQjJSVGJveHA0OFhtUTk5OHg2UEZ1cTE2aXFzaE95NlRQMlBPT0hhcGxEbFFWVjk3RGpGaGg2dzE2dVFPRlR6UVl0eG1aZVFCTlU?oc=5",
+   "title": "آيزنكوت يرد على ادعاءات متداولة ويؤكد حق التظاهر",
+   "title_en": "Eisenkot responds to circulating claims and affirms the right to protest",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/27/israel-pm-response-alegations-saturday-demonstrations",
+   "published_at": "2026-12-27T05:12:41Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يبرز رد آيزنكوت على الادعاءات وتأكيده حق التظاهر.",
+   "framing_en": "Highlights Eisenkot rebutting claims and upholding the right to protest.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "erem-news",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uWVRkY0NUUlZqNjJvZlBJTi1La1JnS284bFhsSldPM0JpR1ppaG81dmc1WHB3SGw3Skw1SHpCVm40eTczT3BtVTVwN0MwUkozNXUxcll3?oc=5",
    "title": "تل أبيب تشتعل.. أنصار نتنياهو يصعدون وآيزنكوت يتوعد بالرد \"بيد من حديد\"",
-   "title_en": "Tel Aviv ablaze.. Netanyahu supporters escalate and Eisenkot vows to respond \"with an iron fist\"",
+   "title_en": "Tel Aviv ablaze.. Netanyahu supporters escalate and Eisenkot vows an \"iron fist\" response",
    "image": "",
    "publisher_url": "https://www.eremnews.com/news/world/owu1pzw",
    "photo": "https://cdn.eremnews.com/media/a4d93e30-9a4f-4481-836a-2d59ea01fd65_v3",
    "published_at": "2026-12-27T16:23:06Z",
    "via": "google_news",
-   "emotion": 50,
+   "emotion": 55,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "تل أبيب تشتعل",
-     "text_en": "Tel Aviv is ablaze",
-     "why_ar": "مبالغة درامية في العنوان",
-     "why_en": "Dramatic headline exaggeration"
-    },
-    {
-     "text": "بيد من حديد",
-     "text_en": "with an iron fist",
-     "why_ar": "تعبير أشد من صياغات المنافذ الأخرى",
-     "why_en": "Harsher than other outlets' rendering"
+     "text_en": "Tel Aviv ablaze",
+     "why_ar": "صورة مثيرة تضخم الأحداث",
+     "why_en": "Dramatic imagery amplifying events"
     },
     {
      "text": "مظاهر عداء شديد للعرب",
      "text_en": "displays of intense hostility toward Arabs",
-     "why_ar": "يبرز البعد العنصري للاحتجاجات",
-     "why_en": "Highlights the racist dimension of the protests"
-    }
-   ],
-   "framing_ar": "يصور الاحتجاجات تحريضا معاديا للعرب يقوده نتنياهو، نقلا عن إندبندنت.",
-   "framing_en": "Portrays the protests as Netanyahu-led anti-Arab incitement, citing The Independent."
-  },
-  {
-   "outlet_id": "bbc-news-arabic",
-   "url": "https://www.bbc.com/arabic/articles/c6zxx88x22wyo?at_medium=RSS&at_campaign=rss",
-   "title": "إصابات عديدة في اشتباكات بين متظاهرين مؤيدين لنتنياهو والشرطة الإسرائيلية",
-   "title_en": "Many injured in clashes between pro-Netanyahu protesters and Israeli police",
-   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-   "published_at": "2026-12-27T15:53:57Z",
-   "via": "rss",
-   "emotion": 25,
-   "emotion_label": "calm",
-   "loaded_phrases": [
+     "why_ar": "يبرز الطابع العنصري للاحتجاجات",
+     "why_en": "Emphasizes the racist character of the protests"
+    },
     {
-     "text": "المتظاهرين اليمينيين",
-     "text_en": "right-wing protesters",
-     "why_ar": "تصنيف سياسي للمحتجين",
-     "why_en": "Political labelling of protesters"
+     "text": "غير مستندة إلى أدلة",
+     "text_en": "not based on evidence",
+     "why_ar": "ينقل وصفا يطعن في اتهامات نتنياهو",
+     "why_en": "Relays a judgement discrediting Netanyahu's accusations"
     }
    ],
-   "framing_ar": "يربط العنف بالشعارات المعادية للعرب ويعرض رد الأحزاب العربية على اتهامات نتنياهو.",
-   "framing_en": "Links violence to anti-Arab slogans and gives Arab parties' rebuttal of Netanyahu."
+   "framing_ar": "يصور الاحتجاجات تصعيدا معاديا للعرب يغذيه نتنياهو.",
+   "framing_en": "Portrays the protests as an anti-Arab escalation fuelled by Netanyahu."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261227-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%B9%D9%86%D9%81-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%B4%D8%BA%D8%A8-%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%81%D8%A7%D8%AA-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8",
    "title": "اعتقال مئة شخص وإصابة 31 شرطيا إسرائيليا في تل أبيب خلال احتجاجات مناهضة لحكومة آيزنكوت",
-   "title_en": "A hundred arrested and 31 Israeli police injured in Tel Aviv during protests against the Eisenkot government",
+   "title_en": "One hundred arrested and 31 Israeli police injured in Tel Aviv during protests against the Eisenkot government",
    "image": "https://s.france24.com/media/display/e77778f6-01fa-11f2-a491-c96e65c7c051/w:1024/p:16x9/AP26360805729711.jpg",
    "published_at": "2026-12-27T14:08:13Z",
    "via": "rss",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر مقتضب يكتفي بالأرقام الرسمية.",
-   "framing_en": "Brief item limited to official figures."
+   "framing_ar": "تقرير إخباري مقتضب بالأرقام.",
+   "framing_en": "Brief news report centred on figures."
   },
   {
    "outlet_id": "france-24-arabic",
@@ -166,11 +189,11 @@
    "image": "https://s.france24.com/media/display/dbb507be-01db-11f2-8350-b345180e84f4/w:1024/p:16x9/AR-20261227-080739-081517-CS.jpg",
    "published_at": "2026-12-27T11:39:04Z",
    "via": "rss",
-   "emotion": 10,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "خبر مقتضب عن الإصابات وتعهدي نتنياهو وآيزنكوت.",
-   "framing_en": "Brief item on injuries and the two leaders' pledges."
+   "framing_ar": "يعرض الحصيلة وموقفي نتنياهو وآيزنكوت بإيجاز.",
+   "framing_en": "Briefly presents the toll and both leaders' positions."
   },
   {
    "outlet_id": "dw-arabic",
@@ -186,29 +209,47 @@
     {
      "text": "مثيري الشغب",
      "text_en": "rioters",
-     "why_ar": "توصيف سلبي للمحتجين",
-     "why_en": "Negative label for protesters"
+     "why_ar": "يصف المحتجين العنيفين بالمشاغبين",
+     "why_en": "Labels violent protesters as rioters"
+    },
+    {
+     "text": "لم يخفف من حدة خطابه",
+     "text_en": "did not tone down his rhetoric",
+     "why_ar": "يلمح إلى مسؤولية نتنياهو",
+     "why_en": "Implies Netanyahu's responsibility"
     }
    ],
-   "framing_ar": "يربط العنف بخطاب نتنياهو ضد الأحزاب العربية ويذكر الاعتداء على سائقين عرب.",
-   "framing_en": "Ties violence to Netanyahu's rhetoric against Arab parties and notes attacks on Arab drivers."
+   "framing_ar": "يربط العنف بخطاب نتنياهو ضد الأحزاب العربية مع سياق تاريخي للعرب.",
+   "framing_en": "Links the violence to Netanyahu's rhetoric against Arab parties, with historical context on Arab citizens."
   },
   {
    "outlet_id": "makan-33",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DNWpiYU02RlZfU2ZIM2ZrdXJXRndnWlRNM3BlNENTU0dEdjBiZERBa2ZnMWNZT0J6UlRLaTQ5LVlVN21nMlVNNHdJWUprd3YtV2VHVG1EZTYwSUhiRU1XcHpmMXhnbklRTjlJYlg3MWpKN0k?oc=5",
    "title": "آيزنكوت: سنواجه العنف والتحريض بحزم ونواصل العمل لإزالة التهديدات الأمنية",
-   "title_en": "Eisenkot: We will confront violence and incitement firmly and keep working to remove security threats",
+   "title_en": "Eisenkot: we will confront violence and incitement firmly and keep working to remove security threats",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1134307/",
+   "photo": "https://www.kan.org.il/media/e25ojtk1/%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%9c%d7%9c%d7%90-%d7%a9%d7%9d-2.webp?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-27T10:37:28Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 30,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "عنوان يتبنى موقف رئيس الحكومة.",
-   "framing_en": "Headline relays the prime minister's stance.",
-   "photo": "",
-   "photo_tries": 1
+   "loaded_phrases": [
+    {
+     "text": "عمليات تصفية بالغة الأهمية",
+     "text_en": "highly important elimination operations",
+     "why_ar": "يمجد عمليات القتل العسكرية",
+     "why_en": "Praises military killings"
+    },
+    {
+     "text": "الأكاذيب",
+     "text_en": "the lies",
+     "why_ar": "يصف انتقادات الخصوم بالأكاذيب",
+     "why_en": "Dismisses opponents' criticism as lies"
+    }
+   ],
+   "framing_ar": "ينقل خطاب آيزنكوت الذي يقرن الحزم الأمني برفض العنف الداخلي.",
+   "framing_en": "Relays Eisenkot's speech pairing security resolve with rejection of domestic violence."
   },
   {
    "outlet_id": "makan-33",
@@ -217,44 +258,50 @@
    "title_en": "Injuries and arrests during anti-government demonstration in Tel Aviv",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1134180/",
+   "photo": "https://www.kan.org.il/media/rdpfolib/%d9%85%d8%b8%d8%a7%d9%87%d8%b1%d8%a9-%d9%85%d9%86%d8%a7%d9%87%d8%b6%d8%a9-%d9%84%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d9%81%d9%8a-%d8%aa%d9%84-%d8%a3%d8%a8%d9%8a%d8%a8-261226.jpg?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-27T04:58:02Z",
    "via": "google_news",
-   "emotion": 5,
+   "emotion": 20,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "عنوان وقائعي محايد.",
-   "framing_en": "Neutral factual headline.",
-   "photo": "",
-   "photo_tries": 1
+   "loaded_phrases": [
+    {
+     "text": "ببيع الدولة للإرهاب",
+     "text_en": "selling the state to terrorism",
+     "why_ar": "اقتباس تحريضي من نتنياهو",
+     "why_en": "Inflammatory quote from Netanyahu"
+    }
+   ],
+   "framing_ar": "تقرير ميداني مفصل يعرض روايتي الحكومة والمعارضة والشرطة.",
+   "framing_en": "Detailed field report giving government, opposition and police accounts."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaXJ6MFVqLU1adXdhb0tWSHBhalBWSlFBOFdUWHJHRjhwN1VlNjFPbXp2a2Z1azFzOGE0ZERxZFlmWV9KZl9fYXpVbUl3U0RlaE5sTTd0cERwTVVxdXVRbUV4Q0Vsb2U5RWFsSkRFeFRtSWYwcGFfN1ZrR2JkVDRDc3V5TkVtWFZiVlE?oc=5",
    "title": "ليلة عنيفة في تل أبيب.. إحراق مركبة للشرطة و123 مصاباً و100 معتقل|فيديو",
-   "title_en": "Violent night in Tel Aviv.. police vehicle torched, 123 injured and 100 detained | Video",
+   "title_en": "Violent night in Tel Aviv.. police vehicle torched, 123 injured and 100 arrested | video",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-74f7456a",
    "photo": "https://cdn.i24news.tv/uploads/38/cc/95/8e/92/95/9c/0c/ea/4f/d2/ea/6d/02/18/8b/38cc958e92959c0cea4fd2ea6d02188b.jpg",
    "published_at": "2026-12-27T09:05:24Z",
    "via": "google_news",
-   "emotion": 35,
-   "emotion_label": "calm",
+   "emotion": 40,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "ليلة عنيفة",
-     "text_en": "a violent night",
-     "why_ar": "عنوان مشهدي",
-     "why_en": "Dramatic headline"
+     "text_en": "violent night",
+     "why_ar": "عنوان مثير يبرز العنف",
+     "why_en": "Dramatic headline stressing violence"
     },
     {
      "text": "مشاغبون",
      "text_en": "troublemakers",
-     "why_ar": "توصيف سلبي للمحتجين",
-     "why_en": "Negative label for protesters"
+     "why_ar": "يصف المحتجين بالمشاغبين",
+     "why_en": "Labels protesters as troublemakers"
     }
    ],
-   "framing_ar": "يركز على التخريب وإحراق مركبة حرس الحدود مع موقفي آيزنكوت ونتنياهو.",
-   "framing_en": "Focuses on vandalism and the torched Border Police vehicle, with both leaders' positions."
+   "framing_ar": "يركز على التخريب وإحراق مركبة الشرطة مع إبراز رفض نتنياهو للعنف.",
+   "framing_en": "Focuses on vandalism and the torched police vehicle, noting Netanyahu's rejection of violence."
   },
   {
    "outlet_id": "i24news-arabic",
@@ -266,190 +313,181 @@
    "photo": "https://cdn.i24news.tv/uploads/d6/93/00/21/d2/45/6c/90/8b/1f/18/04/fa/90/7d/c7/d6930021d2456c908b1f1804fa907dc7.jpeg",
    "published_at": "2026-12-26T19:43:40Z",
    "via": "google_news",
-   "emotion": 35,
-   "emotion_label": "calm",
+   "emotion": 45,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "الأكاذيب التي تهدف إلى إشعال الشارع",
      "text_en": "lies aimed at inflaming the street",
-     "why_ar": "اقتباس قوي يتصدر العنوان",
-     "why_en": "Strong quote placed in headline"
+     "why_ar": "يتبنى في العنوان وصف آيزنكوت لخصومه",
+     "why_en": "Headlines Eisenkot's characterization of his opponents"
+    },
+    {
+     "text": "بث الفتنة",
+     "text_en": "sowing strife",
+     "why_ar": "مصطلح ديني سياسي مشحون",
+     "why_en": "Charged religious-political term"
     }
    ],
-   "framing_ar": "يعرض رواية آيزنكوت عن حملات تضليل خصومه ويبرز التهديدات ضد المسؤولين والعرب.",
-   "framing_en": "Presents Eisenkot's account of opponents' disinformation and highlights threats to officials and Arabs."
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWpfNG9RR1EyTTBIZm1aWWUxT295MW1fZ3R1Nl9fTmRRY2pGbWZKRGpzbWhEajJzMzV1QWltLTN4djYtWXpucTBKZ0Fxc1loZXA3Y21oaEp6MDNpUFc5SjhBQjJSVGJveHA0OFhtUTk5OHg2UEZ1cTE2aXFzaE95NlRQMlBPT0hhcGxEbFFWVjk3RGpGaGg2dzE2dVFPRlR6UVl0eG1aZVFCTlU?oc=5",
-   "title": "آيزنكوت يرد على ادعاءات متداولة ويؤكد حق التظاهر",
-   "title_en": "Eisenkot responds to circulating claims and affirms the right to protest",
-   "image": "",
-   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/27/israel-pm-response-alegations-saturday-demonstrations",
-   "published_at": "2026-12-27T05:12:41Z",
-   "via": "google_news",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "عنوان يركز على رد آيزنكوت على الادعاءات.",
-   "framing_en": "Headline centres on Eisenkot's rebuttal of claims.",
-   "photo": "",
-   "photo_tries": 1
+   "framing_ar": "يقدم آيزنكوت ضحية حملات تضليل يقودها خصومه ورئيسا للجميع.",
+   "framing_en": "Presents Eisenkot as targeted by opponents' disinformation and as a prime minister for all."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "شهدت تل أبيب السبت احتجاجات لـأنصار نتنياهو ضد حكومة آيزنكوت تخللتها مواجهات مع الشرطة.",
-   "text_en": "Tel Aviv saw Saturday protests by Netanyahu supporters against the Eisenkot government, with clashes with police.",
+   "text_ar": "شهدت تل أبيب يوم السبت احتجاجات عنيفة ضد حكومة آيزنكوت.",
+   "text_en": "Tel Aviv saw violent protests on Saturday against the Eisenkot government.",
    "highlights_ar": [
     "تل أبيب",
-    "أنصار نتنياهو",
     "حكومة آيزنكوت"
    ],
    "highlights_en": [
     "Tel Aviv",
-    "Netanyahu supporters",
     "Eisenkot government"
    ]
   },
   {
-   "text_ar": "أعلنت الشرطة إصابة 31 من عناصرها على الأقل.",
-   "text_en": "Police said at least 31 officers were injured.",
+   "text_ar": "اعتقلت الشرطة نحو 100 شخص خلال الاحتجاجات.",
+   "text_en": "Police arrested about 100 people during the protests.",
    "highlights_ar": [
-    "31 من عناصرها"
+    "نحو 100 شخص"
    ],
    "highlights_en": [
-    "31 officers"
+    "about 100 people"
    ]
   },
   {
-   "text_ar": "أغلق المحتجون طريق أيالون السريع واستخدمت الشرطة خراطيم المياه والقنابل الصوتية.",
-   "text_en": "Protesters blocked the Ayalon highway and police used water cannons and stun grenades.",
+   "text_ar": "أصيب عشرات من عناصر الشرطة في المواجهات.",
+   "text_en": "Dozens of police officers were injured in the clashes.",
    "highlights_ar": [
-    "أيالون",
-    "خراطيم المياه"
+    "عشرات من عناصر الشرطة"
    ],
    "highlights_en": [
-    "Ayalon",
-    "water cannons"
+    "Dozens of police officers"
    ]
   },
   {
-   "text_ar": "تعهد آيزنكوت بمواجهة العنف والتحريض مع التأكيد على حق التظاهر.",
-   "text_en": "Eisenkot vowed to confront violence and incitement while affirming the right to protest.",
+   "text_ar": "تعهد آيزنكوت بالتعامل بحزم مع العنف مع التأكيد على حق التظاهر.",
+   "text_en": "Eisenkot vowed to deal firmly with violence while affirming the right to protest.",
    "highlights_ar": [
     "آيزنكوت",
-    "العنف والتحريض",
+    "بحزم",
     "حق التظاهر"
    ],
    "highlights_en": [
     "Eisenkot",
-    "violence and incitement",
+    "firmly",
     "right to protest"
    ]
   },
   {
-   "text_ar": "اعتُقل أشخاص بتهمة تهديد مسؤولين منتخبين، ودُعي إلى اجتماع طارئ بشأن العنف.",
-   "text_en": "People were arrested for threatening elected officials, and an emergency meeting on violence was called.",
+   "text_ar": "دعا نتنياهو أنصاره إلى تجنب العنف مع مواصلة السعي لإسقاط الحكومة.",
+   "text_en": "Netanyahu urged supporters to avoid violence while pressing to topple the government.",
    "highlights_ar": [
-    "تهديد مسؤولين منتخبين",
-    "اجتماع طارئ"
+    "نتنياهو",
+    "تجنب العنف"
    ],
    "highlights_en": [
-    "threatening elected officials",
-    "emergency meeting"
+    "Netanyahu",
+    "avoid violence"
+   ]
+  },
+  {
+   "text_ar": "تولت الحكومة مهامها في 10 ديسمبر بدعم من أحزاب عربية في الكنيست.",
+   "text_en": "The government took office on 10 December with backing from Arab parties in the Knesset.",
+   "highlights_ar": [
+    "10 ديسمبر",
+    "أحزاب عربية"
+   ],
+   "highlights_en": [
+    "10 December",
+    "Arab parties"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "اعتقلت الشرطة نحو 100 شخص",
-   "claim_en": "Police arrested about 100 people",
+   "claim_ar": "عدد عناصر الشرطة المصابين 37 من أصل 123 مصابا",
+   "claim_en": "37 police officers were among 123 injured",
+   "asserted_by": [
+    "european",
+    "israel"
+   ],
+   "disputed_by": [
+    "european",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "france-24-arabic",
+    "i24news-arabic",
+    "makan-33"
+   ],
+   "disputed_by_outlets": [
+    "dw-arabic",
+    "erem-news",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "الحكومة خاضعة لسيطرة مؤيدي الإرهاب والأحزاب العربية",
+   "claim_en": "The government is controlled by terror supporters and Arab parties",
    "asserted_by": [
     "european",
     "israel",
     "uae"
    ],
    "disputed_by": [
-    "european"
+    "european",
+    "uae"
    ],
    "asserted_by_outlets": [
+    "dw-arabic",
+    "makan-33",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
     "dw-arabic",
     "erem-news",
-    "france-24-arabic",
-    "i24news-arabic",
     "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "bbc-news-arabic"
    ]
   },
   {
-   "claim_ar": "الحكومة خاضعة لسيطرة داعمي الإرهاب أو أعداء إسرائيل (اتهام نتنياهو)",
-   "claim_en": "The government is controlled by terror supporters or enemies of Israel (Netanyahu's charge)",
+   "claim_ar": "الحكومة تسعى لتقييد حرية التعبير والتظاهر وإغلاق وسائل إعلام يمينية",
+   "claim_en": "The government seeks to curb free speech and protest and close right-wing media",
    "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "european",
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "bbc-news-arabic",
-    "dw-arabic",
-    "erem-news"
-   ]
-  },
-  {
-   "claim_ar": "عدد المصابين الإجمالي 123 بينهم 37 شرطيا",
-   "claim_en": "Total injured was 123, including 37 police",
-   "asserted_by": [
-    "european",
     "israel"
    ],
    "disputed_by": [
-    "european",
-    "uae"
+    "israel",
+    "uae",
+    "united-states"
    ],
    "asserted_by_outlets": [
-    "bbc-news-arabic",
-    "france-24-arabic",
-    "i24news-arabic"
+    "makan-33"
    ],
    "disputed_by_outlets": [
-    "dw-arabic",
+    "cnn-arabic",
     "erem-news",
-    "sky-news-arabia"
+    "i24news-arabic"
    ]
   },
   {
-   "claim_ar": "يائير غولان وزير للأمن الداخلي/القومي",
-   "claim_en": "Yair Golan is the internal/national security minister",
+   "claim_ar": "جهات إيرانية تحاول استغلال الانقسامات وتأجيج المواجهات",
+   "claim_en": "Iranian actors are trying to exploit divisions and fuel clashes",
    "asserted_by": [
-    "european",
     "uae"
    ],
-   "disputed_by": [
-    "israel"
-   ],
+   "disputed_by": [],
    "asserted_by_outlets": [
-    "bbc-news-arabic",
-    "dw-arabic",
-    "erem-news",
     "sky-news-arabia"
    ],
-   "disputed_by_outlets": [
-    "i24news-arabic"
-   ]
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "المحتجون العنيفون",
-   "concept_en": "The violent protesters",
+   "concept_ar": "المشاركون في أعمال العنف",
+   "concept_en": "Participants in the violence",
    "terms": [
     {
      "term": "مثيري الشغب",
@@ -459,7 +497,6 @@
       "uae"
      ],
      "outlets": [
-      "bbc-news-arabic",
       "dw-arabic",
       "sky-news-arabia"
      ]
@@ -475,40 +512,98 @@
      ]
     },
     {
-     "term": "أنصار نتنياهو",
-     "term_en": "Netanyahu supporters",
+     "term": "المحتجين",
+     "term_en": "protesters",
+     "camps": [
+      "european",
+      "israel"
+     ],
+     "outlets": [
+      "france-24-arabic",
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "صفة نتنياهو",
+   "concept_en": "How Netanyahu is described",
+   "terms": [
+    {
+     "term": "رئيس الوزراء السابق",
+     "term_en": "former prime minister",
      "camps": [
       "european",
       "uae"
      ],
      "outlets": [
       "dw-arabic",
-      "erem-news"
+      "erem-news",
+      "france-24-arabic",
+      "sky-news-arabia"
      ]
     },
     {
-     "term": "المتظاهرين اليمينيين",
-     "term_en": "right-wing protesters",
+     "term": "رئيس المعارضة",
+     "term_en": "opposition leader",
      "camps": [
-      "european"
+      "european",
+      "israel"
      ],
      "outlets": [
-      "bbc-news-arabic"
+      "france-24-arabic",
+      "i24news-arabic",
+      "makan-33"
      ]
     }
    ]
   },
   {
-   "concept_ar": "العرب في إسرائيل",
-   "concept_en": "Arabs in Israel",
+   "concept_ar": "طبيعة الاحتجاجات",
+   "concept_en": "Nature of the protests",
    "terms": [
     {
-     "term": "السكان العرب",
-     "term_en": "Arab residents",
+     "term": "احتجاجات أنصار نتنياهو",
+     "term_en": "Netanyahu supporters' protests",
      "camps": [
+      "european",
       "uae"
      ],
      "outlets": [
+      "dw-arabic",
+      "erem-news",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "مظاهرة مناهضة للحكومة",
+     "term_en": "anti-government demonstration",
+     "camps": [
+      "european",
+      "israel"
+     ],
+     "outlets": [
+      "france-24-arabic",
+      "i24news-arabic",
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "العرب داخل إسرائيل",
+   "concept_en": "Arabs inside Israel",
+   "terms": [
+    {
+     "term": "المواطنين العرب",
+     "term_en": "Arab citizens",
+     "camps": [
+      "israel",
+      "uae"
+     ],
+     "outlets": [
+      "erem-news",
+      "makan-33",
       "sky-news-arabia"
      ]
     },
@@ -523,16 +618,6 @@
      ]
     },
     {
-     "term": "عرب إسرائيل",
-     "term_en": "Israel's Arabs",
-     "camps": [
-      "european"
-     ],
-     "outlets": [
-      "dw-arabic"
-     ]
-    },
-    {
      "term": "مواطنين عرب إسرائيليين",
      "term_en": "Arab Israeli citizens",
      "camps": [
@@ -543,204 +628,85 @@
      ]
     }
    ]
-  },
-  {
-   "concept_ar": "صفة نتنياهو",
-   "concept_en": "Netanyahu's title",
-   "terms": [
-    {
-     "term": "رئيس الوزراء السابق",
-     "term_en": "former prime minister",
-     "camps": [
-      "european",
-      "uae"
-     ],
-     "outlets": [
-      "bbc-news-arabic",
-      "dw-arabic",
-      "erem-news",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "زعيم المعارضة",
-     "term_en": "opposition leader",
-     "camps": [
-      "european",
-      "israel"
-     ],
-     "outlets": [
-      "france-24-arabic",
-      "i24news-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "تعهد آيزنكوت بالرد",
-   "concept_en": "Eisenkot's vow to respond",
-   "terms": [
-    {
-     "term": "بيد حازمة",
-     "term_en": "with a firm hand",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "بيد من حديد",
-     "term_en": "with an iron fist",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "erem-news"
-     ]
-    },
-    {
-     "term": "بحزم",
-     "term_en": "firmly",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
-      "makan-33"
-     ]
-    }
-   ]
   }
  ],
  "blame_map": [
   {
    "camp": "uae",
-   "villain_ar": "مثيرو الشغب وتحريض نتنياهو ضد العرب",
-   "villain_en": "Rioters and Netanyahu's anti-Arab incitement",
-   "victim_ar": "الشرطة والمواطنون العرب",
-   "victim_en": "Police and Arab citizens",
+   "villain_ar": "أنصار نتنياهو وخطابه التحريضي",
+   "villain_en": "Netanyahu's supporters and his inciting rhetoric",
+   "victim_ar": "المواطنون العرب والشرطة",
+   "victim_en": "Arab citizens and police",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
+   "camp": "united-states",
+   "villain_ar": "المحتجون العنيفون",
+   "villain_en": "Violent protesters",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "آيزنكوت",
+   "hero_en": "Eisenkot"
+  },
+  {
    "camp": "european",
-   "villain_ar": "المحتجون العنيفون المؤيدون لنتنياهو وخطابه ضد العرب",
-   "villain_en": "Violent pro-Netanyahu protesters and his anti-Arab rhetoric",
-   "victim_ar": "الشرطة والمواطنون العرب",
-   "victim_en": "Police and Arab citizens",
+   "villain_ar": "مثيرو الشغب وخطاب نتنياهو ضد الأحزاب العربية",
+   "villain_en": "Rioters and Netanyahu's rhetoric against Arab parties",
+   "victim_ar": "الشرطة والسائقون العرب",
+   "victim_en": "Police and Arab drivers",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "israel",
-   "villain_ar": "المشاغبون و\"الأكاذيب\" المحرضة",
-   "villain_en": "Rioters and inciting \"lies\"",
-   "victim_ar": "الشرطة والمواطنون العرب والمسؤولون المنتخبون",
-   "victim_en": "Police, Arab citizens and elected officials",
-   "hero_ar": "آيزنكوت مدافعا عن حق التظاهر",
-   "hero_en": "Eisenkot as defender of the right to protest"
-  },
-  {
-   "camp": "united-states",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
+   "villain_ar": "المشاغبون ومروجو الأكاذيب والتحريض",
+   "villain_en": "Rioters and spreaders of lies and incitement",
+   "victim_ar": "الشرطة والمواطنون العرب",
+   "victim_en": "Police and Arab citizens",
+   "hero_ar": "آيزنكوت والأجهزة الأمنية",
+   "hero_en": "Eisenkot and the security services"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel's government, police and opposition are direct actors in the events).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة والشرطة الإسرائيلية والمعارضة أطراف مباشرة في الأحداث)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's government and police are direct actors in the events).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة والشرطة الإسرائيلية طرفان مباشران في الأحداث)."
   },
   {
    "outlet_id": "makan-33",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel's government, police and opposition are direct actors in the events).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة والشرطة الإسرائيلية والمعارضة أطراف مباشرة في الأحداث)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's government and police are direct actors in the events).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحكومة والشرطة الإسرائيلية طرفان مباشران في الأحداث)."
   }
  ],
  "quiz": {
-  "article_index": 2,
-  "outlet_id": "erem-news",
-  "camp": "uae",
-  "headline": "تل أبيب تشتعل.. أنصار نتنياهو يصعدون وآيزنكوت يتوعد بالرد \"بيد من حديد\"",
-  "headline_en": "Tel Aviv ablaze.. Netanyahu supporters escalate and Eisenkot vows to respond \"with an iron fist\"",
-  "why_en": "The headline uses dramatic phrasing like \"Tel Aviv is burning\" and quotes Eisenkot's \"iron fist\" vow, framing the event as an escalating confrontation between two sides, which fits the UAE outlets' vivid, conflict-focused style.",
-  "why_ar": "يستخدم العنوان صياغة درامية مثل \"تل أبيب تشتعل\" ويقتبس وعيد آيزنكوت بالرد \"بيد من حديد\"، مقدّماً الحدث كمواجهة متصاعدة بين طرفين، وهو ما يتسق مع الأسلوب الحيوي المركّز على الصراع في المنافذ الإماراتية."
- },
- "blindspot_check": {
-  "checked": true,
-  "found": [
-   {
-    "camp": "saudi-arabia",
-    "outlet_id": "al-arabiya",
-    "title": "تل أبيب تشتعل.. إصابة 31 شرطياً في مواجهات مع أنصار نتنياهو",
-    "url": "https://www.alarabiya.net/arab-and-world/2026/12/27/%D8%AA%D9%84-%D8%A7%D8%A8%D9%8A%D8%A8-%D8%AA%D8%B4%D8%AA%D8%B9%D9%84-%D8%A7%D8%B5%D8%A7%D8%A8%D8%A9-13-%D8%B4%D8%B1%D8%B7%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%85%D8%B9-%D8%A7%D9%86%D8%B5%D8%A7%D8%B1-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88"
-   },
-   {
-    "camp": "saudi-arabia",
-    "outlet_id": "independent-arabia",
-    "title": "إسرائيل تعلن حصيلة التظاهرة الثالثة وآيزنكوت يلوح بـ\"إجراءات حازمة\"",
-    "url": "https://www.independentarabia.com/node/666086/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B9%D9%84%D9%86-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%84%D9%88%D8%AD-%D8%A8%D9%80%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AD%D8%A7%D8%B2%D9%85%D8%A9"
-   },
-   {
-    "camp": "saudi-arabia",
-    "outlet_id": "independent-arabia",
-    "title": "إصابة 31 شرطياً وتوقيف 29... السبت الثالث يربك تل أبيب",
-    "url": "https://www.independentarabia.com/node/666086/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A%D8%A7%D8%AA/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-31-%D8%B4%D8%B1%D8%B7%D9%8A%D8%A7%D9%8B-%D9%88%D8%AA%D9%88%D9%82%D9%8A%D9%81-29-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%8A%D8%B1%D8%A8%D9%83-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8"
-   },
-   {
-    "camp": "qatar",
-    "outlet_id": "al-jazeera-arabic",
-    "title": "عشرات الإصابات في مظاهرات بتل أبيب تطالب بإسقاط حكومة آيزنكوت",
-    "url": "https://www.aljazeera.net/news/2026/12/26/%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D9%8A%D9%86-%D9%8A%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%88%D9%86-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D9%81%D9%8A"
-   },
-   {
-    "camp": "iran-allies",
-    "outlet_id": "al-alam",
-    "title": "تواصل شغب أنصار نتنياهو بتل أبيب.. 100 معتقل.. وإصابة 31 شرطيا",
-    "url": "https://www.alalam.ir/news/7727953/%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%B4%D8%BA%D8%A8-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A8%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8--100-%D9%85%D8%B9%D8%AA%D9%82%D9%84--%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-31-%D8%B4%D8%B1%D8%B7%D9%8A%D8%A7"
-   },
-   {
-    "camp": "iran-allies",
-    "outlet_id": "al-alam",
-    "title": "عشرات الإصابات في مظاهرات تطالب بإسقاط حكومة آيزنكوت",
-    "url": "https://www.alalam.ir/news/7728448/%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%A5%D8%B3%D9%82%D8%A7%D8%B7-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA"
-   },
-   {
-    "camp": "iran-allies",
-    "outlet_id": "al-mayadeen",
-    "title": "إعلام إسرائيلي: 67 مصاباً بينهم عناصر من الشرطة في احتجاجات \"تل أبيب\"",
-    "url": "https://www.almayadeen.net/news/politics/%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-67-%D9%85%D8%B5%D8%A7%D8%A8%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D9%81%D9%8A-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AA%D9%84"
-   }
-  ],
-  "blindspot": null,
-  "missing_camps": [
-   "independent"
-  ]
+  "article_index": 8,
+  "outlet_id": "makan-33",
+  "camp": "israel",
+  "headline": "آيزنكوت: سنواجه العنف والتحريض بحزم ونواصل العمل لإزالة التهديدات الأمنية",
+  "headline_en": "Eisenkot: we will confront violence and incitement firmly and keep working to remove security threats",
+  "why_en": "The headline relays Eisenkot's own statement in government-voice terms, pairing confronting \"violence and incitement\" with continuing work to \"remove security threats,\" a domestic Israeli official framing rather than an outside description of the protests.",
+  "why_ar": "ينقل العنوان تصريح آيزنكوت بصيغة رسمية حكومية تربط مواجهة \"العنف والتحريض\" بمواصلة العمل \"لإزالة التهديدات الأمنية\"، وهو تأطير إسرائيلي داخلي لا وصف خارجي للاحتجاجات."
  },
  "visuals": {
-  "summary_en": "The UAE outlets showed large flag-waving crowds, a crowd facing riot police, and Eisenkot speaking. The European outlets put police force against protesters at the centre: an arrest, a police line pushing protesters, a water cannon, and a TV still. i24NEWS showed a burning police van and Eisenkot speaking to reporters.",
-  "summary_ar": "عرضت وسائل الإعلام الإماراتية حشودًا كبيرة ترفع الأعلام، وحشدًا في مواجهة شرطة مكافحة الشغب، وآيزنكوت متحدثًا. ووضعت الوسائل الأوروبية استخدام الشرطة للقوة ضد المتظاهرين في الصدارة: اعتقال، وصف من الشرطة يدفع المتظاهرين، وخراطيم مياه، ولقطة تلفزيونية. أما i24NEWS فعرضت سيارة شرطة محترقة وآيزنكوت يتحدث إلى الصحفيين.",
+  "summary_en": "UAE outlets showed crowds, flags and mounted police in confrontation, including a masked youth; European outlets showed riot police pushing into protesters, a water cannon and a studio shot of Eisenkot with Trump; Israeli outlets alternated between Eisenkot as a composed official and scenes of fire, including a burning police vehicle.",
+  "summary_ar": "عرضت المنافذ الإماراتية حشوداً وأعلاماً وشرطة خيالة في مواجهة، بينها شاب ملثم؛ وعرضت المنافذ الأوروبية شرطة مكافحة الشغب تدفع المحتجين ومدفع مياه ولقطة استوديو لآيزنكوت مع ترامب؛ وتناوبت المنافذ الإسرائيلية بين صورة آيزنكوت مسؤولاً هادئاً ومشاهد نيران، منها مركبة شرطة مشتعلة.",
   "by_camp": [
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia and Erem News showed big flag-waving crowds, pro-Netanyahu protesters facing riot police, and Eisenkot speaking.",
-    "line_ar": "عرضت سكاي نيوز عربية وإرم نيوز حشودًا كبيرة ترفع الأعلام، ومتظاهرين مؤيدين لنتنياهو في مواجهة شرطة مكافحة الشغب، وآيزنكوت متحدثًا."
+    "line_en": "Sky News Arabia and Erem News showed large flag-waving crowds facing police, with masked youths and a Netanyahu banner.",
+    "line_ar": "عرضت سكاي نيوز عربية وإرم نيوز حشوداً كبيرة تلوّح بالأعلام في مواجهة الشرطة، مع شبان ملثمين ولافتة لنتنياهو."
    },
    {
     "camp": "european",
-    "line_en": "BBC, France 24 and DW mostly showed police force against protesters, including an arrest, a police line and a water cannon, plus one TV still of Eisenkot with Trump.",
-    "line_ar": "عرضت بي بي سي وفرانس 24 ودويتشه فيله في الغالب قوة الشرطة ضد المتظاهرين، ومنها اعتقال وصف من الشرطة وخراطيم مياه، إضافة إلى لقطة تلفزيونية لآيزنكوت مع ترامب."
+    "line_en": "France 24 and DW showed police pushing into protesters and a water cannon hitting flag-holders, plus a TV frame of Eisenkot with Trump.",
+    "line_ar": "عرضت فرانس 24 ودويتشه فيله الشرطة تدفع المحتجين ومدفع مياه يصيب حاملي العلم، إضافة إلى لقطة تلفزيونية لآيزنكوت مع ترامب."
    },
    {
     "camp": "israel",
-    "line_en": "i24NEWS showed a police van on fire and Eisenkot speaking to the press.",
-    "line_ar": "عرضت i24NEWS سيارة شرطة تشتعل فيها النيران وآيزنكوت يتحدث إلى الصحافة."
+    "line_en": "Makan 33 and i24NEWS paired portraits of Eisenkot as a calm leader with images of street fires and a burning police van.",
+    "line_ar": "جمعت مكان 33 وi24NEWS بين صور لآيزنكوت قائداً هادئاً وصور لنيران في الشارع ومركبة شرطة محترقة."
    }
   ],
   "images": [
@@ -748,15 +714,16 @@
     "article_index": 0,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913998/1200/630/1-1913998.jpg",
-    "article_url": "https://www.skynewsarabia.com/world/1913999-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-100-%D9%85%D8%B9%D8%AA%D9%82%D9%84-%D9%88%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914066/1200/630/1-1914066.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1914067-%D9%82%D8%A7%D8%B5%D8%B1%D9%88%D9%86-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A7%D9%84%D8%A7%D9%86%D9%82%D8%B3%D8%A7%D9%85-%D9%8A%D8%B5%D9%84-%D8%AC%D9%8A%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF",
     "depicts": [
+     "security_forces",
      "crowds_protest"
     ],
-    "description_en": "A man waves a large Israeli flag in front of a big crowd at night, with smoke in the air.",
-    "description_ar": "رجل يلوّح بعلم إسرائيلي كبير أمام حشد ضخم ليلًا والدخان في الأجواء.",
-    "emphasis_en": "Puts the size and national-flag energy of the protest in front of the reader.",
-    "emphasis_ar": "يضع حجم الاحتجاج وطابعه الوطني الحماسي أمام القارئ.",
+    "description_en": "A mounted police officer faces a masked young man on a littered road, with a dense crowd behind a wall.",
+    "description_ar": "شرطي على حصان يواجه شاباً ملثماً في طريق مليء بالمخلفات، وخلف جدار حشد كثيف.",
+    "emphasis_en": "Puts young, masked participants and the police confrontation at the centre.",
+    "emphasis_ar": "يضع المشاركين الشباب الملثمين والمواجهة مع الشرطة في الصدارة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -767,55 +734,15 @@
     "article_index": 1,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913978/1200/630/1-1913978.jpg",
-    "article_url": "https://www.skynewsarabia.com/world/1913980-%D9%84%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D9%86%D9%81-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D9%85%D8%AB%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%B4%D8%BA%D8%A8",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913998/1200/630/1-1913998.jpg",
+    "article_url": "https://www.skynewsarabia.com/world/1913999-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-100-%D9%85%D8%B9%D8%AA%D9%82%D9%84-%D9%88%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86",
     "depicts": [
-     "officials"
-    ],
-    "description_en": "Gadi Eisenkot speaks at a table beside an Israeli flag.",
-    "description_ar": "غادي آيزنكوت يتحدث إلى طاولة بجانب علم إسرائيلي.",
-    "emphasis_en": "Centres the government's response through its leader.",
-    "emphasis_ar": "يركّز على ردّ الحكومة من خلال رئيسها.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 2,
-    "outlet_id": "erem-news",
-    "camp": "uae",
-    "url": "https://cdn.eremnews.com/media/a4d93e30-9a4f-4481-836a-2d59ea01fd65_v3",
-    "article_url": "https://www.eremnews.com/news/world/owu1pzw",
-    "depicts": [
-     "crowds_protest",
-     "security_forces"
-    ],
-    "description_en": "Helmeted police face a crowd carrying a flag with Netanyahu's face on it.",
-    "description_ar": "شرطة بخوذات تواجه حشدًا يحمل علمًا عليه صورة نتنياهو.",
-    "emphasis_en": "Shows the protesters as Netanyahu supporters in a standoff with police.",
-    "emphasis_ar": "يُظهر المتظاهرين أنصارًا لنتنياهو في مواجهة مع الشرطة.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 3,
-    "outlet_id": "bbc-news-arabic",
-    "camp": "european",
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-    "article_url": "https://www.bbc.com/arabic/articles/c6zxx88x22wyo?at_medium=RSS&at_campaign=rss",
-    "depicts": [
-     "security_forces",
      "crowds_protest"
     ],
-    "description_en": "Riot police lead away a distressed young man.",
-    "description_ar": "شرطة مكافحة الشغب تقتاد شابًا يبدو متألمًا.",
-    "emphasis_en": "Puts an individual arrest and police force at the centre.",
-    "emphasis_ar": "يضع اعتقال فرد وقوة الشرطة في الصدارة.",
+    "description_en": "A man waves a large Israeli flag in front of a big crowd amid smoke at night.",
+    "description_ar": "رجل يلوّح بعلم إسرائيلي كبير أمام حشد كبير وسط الدخان ليلاً.",
+    "emphasis_en": "Shows the scale and nationalist symbolism of the protest.",
+    "emphasis_ar": "يُظهر حجم الاحتجاج ورمزيته القومية.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -824,18 +751,18 @@
    },
    {
     "article_index": 4,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/e77778f6-01fa-11f2-a491-c96e65c7c051/w:1024/p:16x9/AP26360805729711.jpg",
-    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261227-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%B9%D9%86%D9%81-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%B4%D8%BA%D8%A8-%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%81%D8%A7%D8%AA-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8",
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/a4d93e30-9a4f-4481-836a-2d59ea01fd65_v3",
+    "article_url": "https://www.eremnews.com/news/world/owu1pzw",
     "depicts": [
-     "security_forces",
-     "crowds_protest"
+     "crowds_protest",
+     "security_forces"
     ],
-    "description_en": "A line of police pushes back protesters holding Israeli flags and a Hebrew sign.",
-    "description_ar": "صف من الشرطة يدفع متظاهرين يحملون أعلامًا إسرائيلية ولافتة بالعبرية.",
-    "emphasis_en": "Shows a physical clash between police and protesters.",
-    "emphasis_ar": "يُظهر صدامًا جسديًا بين الشرطة والمتظاهرين.",
+    "description_en": "Protesters carry a flag bearing Netanyahu's image as helmeted police stand among the crowd.",
+    "description_ar": "محتجون يحملون علماً عليه صورة نتنياهو بينما تقف شرطة بخوذات وسط الحشد.",
+    "emphasis_en": "Highlights the protesters' loyalty to Netanyahu and the police presence.",
+    "emphasis_ar": "يبرز ولاء المحتجين لنتنياهو وحضور الشرطة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -846,17 +773,17 @@
     "article_index": 5,
     "outlet_id": "france-24-arabic",
     "camp": "european",
-    "url": "https://s.france24.com/media/display/dbb507be-01db-11f2-8350-b345180e84f4/w:1024/p:16x9/AR-20261227-080739-081517-CS.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-123-%D9%85%D8%B5%D8%A7%D8%A8%D8%A7-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+    "url": "https://s.france24.com/media/display/e77778f6-01fa-11f2-a491-c96e65c7c051/w:1024/p:16x9/AP26360805729711.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261227-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%B9%D9%86%D9%81-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%B4%D8%BA%D8%A8-%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%81%D8%A7%D8%AA-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8",
     "depicts": [
-     "officials",
-     "other"
+     "security_forces",
+     "crowds_protest"
     ],
-    "description_en": "A TV still shows Eisenkot seated with Trump beside a correspondent on screen.",
-    "description_ar": "لقطة تلفزيونية تُظهر آيزنكوت جالسًا مع ترامب بجانب مراسلة على الشاشة.",
-    "emphasis_en": "Puts the diplomatic standing of the head of government ahead of the street scenes.",
-    "emphasis_ar": "يقدّم المكانة الدبلوماسية لرئيس الحكومة على مشاهد الشارع.",
-    "intensity": 0,
+    "description_en": "Riot police push into a crowd of protesters holding flags and a Hebrew placard.",
+    "description_ar": "شرطة مكافحة الشغب تدفع حشداً من المحتجين يحملون أعلاماً ولافتة بالعبرية.",
+    "emphasis_en": "Shows physical clashes between police and protesters.",
+    "emphasis_ar": "يُظهر الاشتباك الجسدي بين الشرطة والمحتجين.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
@@ -864,6 +791,25 @@
    },
    {
     "article_index": 6,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/dbb507be-01db-11f2-8350-b345180e84f4/w:1024/p:16x9/AR-20261227-080739-081517-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-123-%D9%85%D8%B5%D8%A7%D8%A8%D8%A7-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "A TV frame shows Eisenkot seated with Donald Trump beside a correspondent in Jerusalem.",
+    "description_ar": "لقطة تلفزيونية تُظهر آيزنكوت جالساً مع دونالد ترامب بجانب مراسلة في القدس.",
+    "emphasis_en": "Puts the head of government and his ties with Washington in front of the reader, not the street.",
+    "emphasis_ar": "يضع رئيس الحكومة وعلاقته بواشنطن أمام القارئ بدلاً من الشارع.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 7,
     "outlet_id": "dw-arabic",
     "camp": "european",
     "url": "https://static.dw.com/image/80299653_6.jpg",
@@ -872,10 +818,10 @@
      "crowds_protest",
      "security_forces"
     ],
-    "description_en": "Protesters holding an Israeli flag are hit by a water cannon jet.",
-    "description_ar": "متظاهرون يحملون علمًا إسرائيليًا تصيبهم خراطيم مياه.",
-    "emphasis_en": "Shows protesters on the receiving end of police force.",
-    "emphasis_ar": "يُظهر المتظاهرين في موقع من تتعرض لقوة الشرطة.",
+    "description_en": "Two protesters holding an Israeli flag are hit by a water cannon jet.",
+    "description_ar": "محتجان يحملان علماً إسرائيلياً يصيبهما رذاذ مدفع مياه.",
+    "emphasis_en": "Puts the protesters on the receiving end of police force.",
+    "emphasis_ar": "يُظهر المحتجين في موقع من يتلقى قوة الشرطة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -883,19 +829,39 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 9,
-    "outlet_id": "i24news-arabic",
+    "article_index": 8,
+    "outlet_id": "makan-33",
     "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/38/cc/95/8e/92/95/9c/0c/ea/4f/d2/ea/6d/02/18/8b/38cc958e92959c0cea4fd2ea6d02188b.jpg",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-74f7456a",
+    "url": "https://www.kan.org.il/media/e25ojtk1/%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%9c%d7%9c%d7%90-%d7%a9%d7%9d-2.webp?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1134307/",
     "depicts": [
-     "destruction"
+     "officials"
     ],
-    "description_en": "A police van is engulfed in flames.",
-    "description_ar": "سيارة شرطة تلتهمها النيران.",
-    "emphasis_en": "Puts the violence and property damage at the centre.",
-    "emphasis_ar": "يضع العنف والأضرار المادية في الصدارة.",
-    "intensity": 2,
+    "description_en": "A portrait of Gadi Eisenkot in a suit with an Israeli flag behind him.",
+    "description_ar": "صورة شخصية لغادي آيزنكوت ببدلة وخلفه علم إسرائيلي.",
+    "emphasis_en": "Presents the prime minister as a composed figure of authority.",
+    "emphasis_ar": "يقدّم رئيس الحكومة شخصيةً رسمية هادئة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 9,
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/rdpfolib/%d9%85%d8%b8%d8%a7%d9%87%d8%b1%d8%a9-%d9%85%d9%86%d8%a7%d9%87%d8%b6%d8%a9-%d9%84%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d9%81%d9%8a-%d8%aa%d9%84-%d8%a3%d8%a8%d9%8a%d8%a8-261226.jpg?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11711/1134180/",
+    "depicts": [
+     "crowds_protest",
+     "security_forces"
+    ],
+    "description_en": "Protesters stand around a street fire with sparks as police lines form behind them.",
+    "description_ar": "محتجون حول نار مشتعلة في الشارع مع شرر، وخلفهم صفوف الشرطة.",
+    "emphasis_en": "Emphasises the protesters' disorder and fire.",
+    "emphasis_ar": "يبرز فوضى المحتجين والنيران.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
@@ -905,20 +871,39 @@
     "article_index": 10,
     "outlet_id": "i24news-arabic",
     "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/38/cc/95/8e/92/95/9c/0c/ea/4f/d2/ea/6d/02/18/8b/38cc958e92959c0cea4fd2ea6d02188b.jpg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-74f7456a",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "A video still of a police van engulfed in flames.",
+    "description_ar": "لقطة فيديو لمركبة شرطة تلتهمها النيران.",
+    "emphasis_en": "Puts damage to police property at the centre.",
+    "emphasis_ar": "يضع الاعتداء على ممتلكات الشرطة في المركز.",
+    "intensity": 2,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 11,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
     "url": "https://cdn.i24news.tv/uploads/d6/93/00/21/d2/45/6c/90/8b/1f/18/04/fa/90/7d/c7/d6930021d2456c908b1f1804fa907dc7.jpeg",
     "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-e1105603",
     "depicts": [
      "officials"
     ],
-    "description_en": "Eisenkot speaks to reporters beside a State of Israel plane.",
-    "description_ar": "آيزنكوت يتحدث إلى الصحفيين بجانب طائرة دولة إسرائيل.",
-    "emphasis_en": "Centres the government leader's statement and official standing.",
-    "emphasis_ar": "يركّز على تصريح رئيس الحكومة ومكانته الرسمية.",
+    "description_en": "Eisenkot speaks to reporters on a tarmac in front of a State of Israel aircraft.",
+    "description_ar": "آيزنكوت يتحدث إلى الصحفيين على المدرج أمام طائرة دولة إسرائيل.",
+    "emphasis_en": "Shows the leader in an official statesman role; likely a file photo from a trip.",
+    "emphasis_ar": "يُظهر القائد في دور رسمي؛ ويبدو أنها صورة أرشيفية من رحلة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "yes"
+    "matches_story": "unclear"
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:30:36Z",
+ "generated_at": "2026-12-28T06:50:42Z",
  "window_hours": 48,
  "stories": [
   {
@@ -52,51 +52,165 @@
    }
   },
   {
-   "id": "e94c068162f0",
-   "headline_ar": "مواجهات واعتقالات في احتجاجات أنصار نتنياهو بتل أبيب ضد حكومة آيزنكوت",
-   "headline_en": "Clashes and arrests at pro-Netanyahu protests in Tel Aviv against the Eisenkot government",
-   "summary_ar": "تحولت تظاهرة السبت في تل أبيب ضد حكومة غادي آيزنكوت، وهي الثالثة التي يدعو إليها نتنياهو، إلى مواجهات مع الشرطة أُغلق خلالها طريق أيالون وأُحرقت مركبة للشرطة وأُصيب عشرات. وتعهد آيزنكوت بالتصدي للعنف والتحريض مع صون حق التظاهر، فيما دعا نتنياهو إلى عدم العنف مع مواصلة الاحتجاجات حتى إسقاط الحكومة.",
-   "summary_en": "Saturday's Tel Aviv protest against Gadi Eisenkot's government, the third called by Netanyahu, turned into clashes with police in which the Ayalon highway was blocked, a police vehicle burned and dozens were injured. Eisenkot vowed to confront violence and incitement while protecting the right to protest; Netanyahu urged non-violence but pledged protests until the government falls.",
-   "first_seen": "2026-12-26T19:43:40Z",
-   "last_updated": "2026-12-27T18:21:41Z",
-   "article_count": 12,
-   "outlet_count": 8,
+   "id": "09f0c34ba77a",
+   "headline_ar": "مقتل رئيس أركان حزب الله بلال أبو عيسى بغارة إسرائيلية قرب بيروت وتباين واسع في ردود الفعل",
+   "headline_en": "Hezbollah chief of staff Bilal Abu Issa killed in Israeli strike near Beirut, reactions diverge",
+   "summary_ar": "أعلن الجيش الإسرائيلي استهداف رئيس أركان حزب الله محمد علي شرف (أبو عيسى) بغارة مساء السبت قرب بيروت، وأكد حزب الله مقتله صباح الأحد. وتوالت تعازٍ وإدانات من إيران وحلفائها، فيما نقلت وسائل إعلام أخرى موافقة ترامب على الضربة وإدانة الرئيس اللبناني لها.",
+   "summary_en": "The Israeli army said it targeted Hezbollah chief of staff Mohammed Ali Sharaf (Abu Issa) in a Saturday evening strike near Beirut, and Hezbollah confirmed his death on Sunday. Iran and its allies issued condolences and condemnations, while other outlets reported Trump approving the strike and Lebanon's president condemning it.",
+   "first_seen": "2026-12-26T20:27:19Z",
+   "last_updated": "2026-12-28T06:36:00Z",
+   "article_count": 14,
+   "outlet_count": 9,
    "coverage": {
-    "uae": 3,
-    "european": 4,
-    "israel": 4,
-    "united-states": 1
+    "iran-allies": 5,
+    "uae": 4,
+    "united-states": 2,
+    "israel": 3
    },
    "missing_camps": [
     "saudi-arabia",
     "qatar",
-    "iran-allies",
+    "european",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 24,
+   "emotion_avg": 35,
    "emotion_by_camp": {
-    "uae": 35,
-    "european": 19,
-    "israel": 24,
-    "united-states": 10
+    "iran-allies": 55,
+    "uae": 34,
+    "united-states": 8,
+    "israel": 20
    },
    "tags": [
+    "Lebanon",
+    "Hezbollah",
     "Israel",
-    "Protests",
-    "Israeli politics",
-    "Arab citizens"
+    "Targeted killings"
    ],
    "tags_ar": [
+    "لبنان",
+    "حزب الله",
     "إسرائيل",
-    "احتجاجات",
-    "السياسة الإسرائيلية",
-    "المواطنون العرب"
+    "الاغتيالات"
    ],
    "image": {
-    "url": "https://static.dw.com/image/80299653_6.jpg",
-    "outlet_id": "dw-arabic",
-    "article_url": "https://www.dw.com/ar/أعمال-عنف-في-الاحتجاجات-المؤيدة-لنتنياهو-ضد-الحكومة-الإسرائيلية/a-80300666?maca=ara-rss-ar-all-1125-xml-mrss"
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913961/1200/630/1-1913961.jpeg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1914019-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A3%D8%B9%D8%AC%D8%A8%D8%AA%D9%86%D9%8A-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A9-%D9%88%D9%88%D8%A7%D9%81%D9%82%D8%AA-%D8%B9%D9%84%D9%8A%D9%87%D8%A7"
+   }
+  },
+  {
+   "id": "611da0d173a1",
+   "headline_ar": "تهديدات ترامب بعمل عسكري ضد كوبا تثير تحذيرات في الكونغرس وعرض وساطة كاريبياً",
+   "headline_en": "Trump's threats of military action against Cuba draw congressional warnings and a Caribbean mediation offer",
+   "summary_ar": "لوّح الرئيس الأميركي ترامب بعمل عسكري ضد كوبا وقال إنه سيقرر خلال الأسابيع المقبلة، بالتزامن مع حشد عسكري أميركي قرب الجزيرة. وحذّر مشرعون من الحزبين من حرب جديدة دون تفويض، فيما عرضت مجموعة كاريكوم الوساطة وتعهد الرئيس الكوبي بعدم الاستسلام.",
+   "summary_en": "US President Trump hinted at military action against Cuba, saying he would decide in the coming weeks, amid a US military buildup near the island. Lawmakers from both parties warned against a new unauthorized war, CARICOM offered to mediate, and Cuba's president vowed never to surrender.",
+   "first_seen": "2026-12-27T04:23:52Z",
+   "last_updated": "2026-12-28T06:05:46Z",
+   "article_count": 13,
+   "outlet_count": 9,
+   "coverage": {
+    "iran-allies": 2,
+    "united-states": 2,
+    "european": 3,
+    "uae": 4,
+    "saudi-arabia": 1,
+    "qatar": 1
+   },
+   "missing_camps": [
+    "israel",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "israel"
+    ],
+    "note_en": "Widely covered, but not by Israeli outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 34,
+   "emotion_by_camp": {
+    "iran-allies": 40,
+    "united-states": 32,
+    "european": 27,
+    "uae": 41,
+    "saudi-arabia": 20,
+    "qatar": 35
+   },
+   "tags": [
+    "Cuba",
+    "United States",
+    "US Congress",
+    "Caribbean"
+   ],
+   "tags_ar": [
+    "كوبا",
+    "الولايات المتحدة",
+    "الكونغرس الأميركي",
+    "الكاريبي"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913608/1200/630/1-1913608.jpeg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914036-%D9%85%D8%B9%D8%B6%D9%84%D8%A9-%D9%83%D9%88%D8%A8%D8%A7-%D8%B9%D8%B1%D8%B6-%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3"
+   }
+  },
+  {
+   "id": "5e29f59e9a9f",
+   "headline_ar": "غارات إسرائيلية على النبي شيت في البقاع غداة مقتل القائد العسكري لحزب الله، وتنديد رسمي لبناني",
+   "headline_en": "Israeli strikes hit Nabi Chit in Bekaa a day after Hezbollah's military commander is killed; Lebanese leaders condemn",
+   "summary_ar": "شنت إسرائيل الأحد غارات على بلدة النبي شيت في البقاع ومرتفعات الشعرة شرقي لبنان، بعد إنذار بالإخلاء، وذلك غداة مقتل القائد العسكري لحزب الله محمد علي شرف في غارة على دوحة الحص جنوبي بيروت. ونددت الرئاسة اللبنانية ورئيس مجلس النواب بالغارات بوصفها تصعيداً وخرقاً للاتفاق، فيما قالت إسرائيل إنها استهدفت بنى تحتية عسكرية لحزب الله، ونفى الجيش اللبناني ذلك.",
+   "summary_en": "On Sunday Israel struck the town of Nabi Chit in the Bekaa and the Shaara heights in eastern Lebanon after an evacuation warning, a day after Hezbollah military commander Mohammed Ali Sharaf was killed in a strike on Dawhat al-Hoss south of Beirut. Lebanon's president and parliament speaker condemned the strikes as escalation and a breach of the agreement; Israel said it hit Hezbollah military infrastructure, which the Lebanese army denied.",
+   "first_seen": "2026-12-27T07:04:12Z",
+   "last_updated": "2026-12-28T00:39:32Z",
+   "article_count": 11,
+   "outlet_count": 8,
+   "coverage": {
+    "iran-allies": 2,
+    "united-states": 1,
+    "uae": 4,
+    "european": 3,
+    "israel": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "saudi-arabia",
+     "qatar"
+    ],
+    "note_en": "Widely covered, but not by Saudi-backed outlets and Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
+   },
+   "emotion_avg": 30,
+   "emotion_by_camp": {
+    "iran-allies": 52,
+    "united-states": 20,
+    "uae": 28,
+    "european": 20,
+    "israel": 35
+   },
+   "tags": [
+    "Lebanon",
+    "Israel",
+    "Hezbollah",
+    "Bekaa"
+   ],
+   "tags_ar": [
+    "لبنان",
+    "إسرائيل",
+    "حزب الله",
+    "البقاع"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v4/2026/04/16/1864559/1200/630/1-1864559.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1913900-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B4%D8%B1%D9%82%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%B9%D9%88%D9%86-%D9%8A%D9%86%D8%AF%D8%AF-%D8%A8%D8%AE%D8%B1%D9%82-%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82"
    }
   },
   {
@@ -147,612 +261,91 @@
    }
   },
   {
-   "id": "09f0c34ba77a",
-   "headline_ar": "إسرائيل تغتال رئيس أركان حزب الله محمد علي شرف (أبو عيسى) قرب بيروت",
-   "headline_en": "Israel kills Hezbollah chief of staff Mohammed Ali Sharaf (Abu Issa) near Beirut",
-   "summary_ar": "أعلن الجيش الإسرائيلي مساء السبت استهداف رئيس أركان حزب الله محمد علي شرف، المعروف بأبو عيسى، بغارة في منطقة دوحة الحص جنوبي بيروت، وأكد حزب الله مقتله فجر الأحد. وتباينت التغطية بين من ركّز على دوره في إعادة بناء قدرات الحزب وعلى السياق السياسي لوقف إطلاق النار، ومن وصف الضربة بعدوان إرهابي ونقل بيانات النعي والتعزية.",
-   "summary_en": "On Saturday evening the Israeli army announced it had targeted Hezbollah chief of staff Mohammed Ali Sharaf, known as Abu Issa, in a strike on Doha al-Hoss south of Beirut. Hezbollah confirmed his death early Sunday. Coverage split between outlets stressing his role in rebuilding Hezbollah and the ceasefire politics, and outlets calling it a terrorist aggression and relaying mourning and condolence statements.",
-   "first_seen": "2026-12-26T20:27:19Z",
-   "last_updated": "2026-12-27T21:29:37Z",
-   "article_count": 14,
-   "outlet_count": 7,
-   "coverage": {
-    "uae": 4,
-    "iran-allies": 6,
-    "united-states": 2,
-    "israel": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 38,
-   "emotion_by_camp": {
-    "uae": 22,
-    "iran-allies": 65,
-    "united-states": 8,
-    "israel": 18
-   },
-   "tags": [
-    "Lebanon",
-    "Hezbollah",
-    "Israel",
-    "Targeted killings"
-   ],
-   "tags_ar": [
-    "لبنان",
-    "حزب الله",
-    "إسرائيل",
-    "الاغتيالات"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913916/1200/630/1-1913916.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913918-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AC%D8%A8%D9%84-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AA%D8%AE%D8%AA%D8%A8%D8%B1-%D8%AA%D9%81%D8%A7%D9%87%D9%85%D8%A7%D8%AA-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%AA%D8%B1%D8%A7%D9%85%D8%A8"
-   }
-  },
-  {
-   "id": "fc7d89907b2a",
-   "headline_ar": "تصاعد التوتر بين واشنطن وهافانا وسط تحركات عسكرية أميركية قرب كوبا",
-   "headline_en": "US-Cuba tensions rise amid US military moves near Cuba",
-   "summary_ar": "رُصدت سفن وطائرات عسكرية أميركية قرب كوبا، بينها السفينة هيرشل وودي ويليامز ونحو 22 طائرة تزود بالوقود نُقلت إلى فلوريدا، بينما قال ترامب إنه سيقرر خلال أسابيع بشأن عمل عسكري. وأكد الرئيس الكوبي أن بلاده لن تستسلم، فيما حذر مشرعون أميركيون من الحزبين من أي هجوم دون تفويض من الكونغرس.",
-   "summary_en": "US warships and aircraft were spotted near Cuba, including the USS Hershel 'Woody' Williams and about 22 tankers moved to Florida, as Trump said he would decide within weeks on military action. Cuba's president vowed not to surrender, while US lawmakers from both parties warned against any strike without congressional approval.",
-   "first_seen": "2026-12-27T01:44:57Z",
-   "last_updated": "2026-12-27T21:15:00Z",
+   "id": "e94c068162f0",
+   "headline_ar": "احتجاجات عنيفة لأنصار نتنياهو في تل أبيب ضد حكومة آيزنكوت",
+   "headline_en": "Violent pro-Netanyahu protests in Tel Aviv against the Eisenkot government",
+   "summary_ar": "شهدت تل أبيب يوم السبت ثالث مظاهرة متتالية دعا إليها نتنياهو ضد حكومة غادي آيزنكوت، وتخللتها مواجهات مع الشرطة وإغلاق طريق أيالون واعتداءات على مواطنين عرب، واعتُقل نحو 100 شخص. وتعهد آيزنكوت بالتعامل بحزم مع العنف مع ضمان حق التظاهر، فيما دعا نتنياهو إلى تجنب العنف مع مواصلة اتهام الحكومة بالاعتماد على أحزاب عربية.",
+   "summary_en": "Tel Aviv saw on Saturday the third consecutive Netanyahu-called protest against Gadi Eisenkot's government, marked by clashes with police, a closure of the Ayalon highway and attacks on Arab citizens; about 100 people were arrested. Eisenkot vowed firm action against violence while upholding the right to protest, and Netanyahu urged no violence while repeating accusations that the government depends on Arab parties.",
+   "first_seen": "2026-12-26T19:43:40Z",
+   "last_updated": "2026-12-28T06:35:41Z",
    "article_count": 12,
    "outlet_count": 7,
    "coverage": {
+    "uae": 3,
+    "united-states": 2,
     "european": 3,
-    "uae": 5,
-    "iran-allies": 2,
-    "united-states": 2
+    "israel": 4
    },
    "missing_camps": [
     "saudi-arabia",
     "qatar",
-    "israel",
+    "iran-allies",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 32,
+   "emotion_avg": 30,
    "emotion_by_camp": {
-    "european": 23,
-    "uae": 36,
-    "iran-allies": 42,
-    "united-states": 22
+    "uae": 37,
+    "united-states": 30,
+    "european": 18,
+    "israel": 34
    },
    "tags": [
-    "Cuba",
-    "United States",
-    "Military",
-    "Latin America"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "عسكري",
-    "أميركا اللاتينية"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913874/1200/630/1-1913874.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1913875-%D8%AA%D8%AD%D8%B4%D9%8A%D8%AF-%D8%AC%D9%88%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%82%D8%B1%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-%D9%8A%D8%B9%D8%B2%D8%B2-%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9"
-   }
-  },
-  {
-   "id": "5e29f59e9a9f",
-   "headline_ar": "غارات إسرائيلية على النبي شيت والبقاع وجنوب لبنان غداة مقتل قائد عسكري في حزب الله",
-   "headline_en": "Israeli strikes on Nabi Chit, Bekaa and south Lebanon a day after a Hezbollah military commander is killed",
-   "summary_ar": "شنّت إسرائيل يوم الأحد غارات على مبنى في بلدة النبي شيت في البقاع بعد إنذار بالإخلاء، إلى جانب غارات على السلسلة الشرقية وقصف في الجنوب. وجاءت الغارات غداة مقتل القائد العسكري لحزب الله محمد علي شرف (أبو عيسى) بغارة قرب بيروت. وقالت إسرائيل إنها استهدفت منشآت لحزب الله، فيما قال الجيش اللبناني إن المباني منازل مدنية، واعتبر الرئيس عون الغارات خرقاً للاتفاق.",
-   "summary_en": "On Sunday Israel struck a building in Nabi Chit in the Bekaa after an evacuation warning, alongside strikes on the eastern mountain range and shelling in the south. The strikes came a day after Hezbollah military commander Mohammad Ali Sharaf (Abu Issa) was killed in a strike near Beirut. Israel said it hit Hezbollah facilities; the Lebanese army said the buildings were civilian homes, and President Aoun called the strikes a breach of the agreement.",
-   "first_seen": "2026-12-27T07:04:12Z",
-   "last_updated": "2026-12-27T20:01:20Z",
-   "article_count": 10,
-   "outlet_count": 7,
-   "coverage": {
-    "united-states": 1,
-    "saudi-arabia": 2,
-    "uae": 3,
-    "european": 2,
-    "iran-allies": 1,
-    "israel": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "qatar"
-    ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
-   },
-   "emotion_avg": 28,
-   "emotion_by_camp": {
-    "united-states": 20,
-    "saudi-arabia": 40,
-    "uae": 28,
-    "european": 15,
-    "iran-allies": 40,
-    "israel": 20
-   },
-   "tags": [
-    "Lebanon",
     "Israel",
-    "Hezbollah",
-    "Bekaa"
+    "Protests",
+    "Israeli politics",
+    "Arab citizens of Israel"
    ],
    "tags_ar": [
-    "لبنان",
     "إسرائيل",
-    "حزب الله",
-    "البقاع"
+    "احتجاجات",
+    "السياسة الإسرائيلية",
+    "المواطنون العرب في إسرائيل"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v4/2026/04/16/1864559/1200/630/1-1864559.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913900-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B4%D8%B1%D9%82%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%B9%D9%88%D9%86-%D9%8A%D9%86%D8%AF%D8%AF-%D8%A8%D8%AE%D8%B1%D9%82-%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82"
-   }
-  },
-  {
-   "id": "27f54eab3efa",
-   "headline_ar": "وساطات لاحتواء التوتر بين حكومة الزيدي وكتائب حزب الله وسط روايات متضاربة",
-   "headline_en": "Mediation seeks to contain Iraqi government–Kataib Hezbollah standoff amid conflicting accounts",
-   "summary_ar": "تصاعد التوتر بين حكومة رئيس الوزراء العراقي علي الزيدي وكتائب حزب الله إثر اعتقالات طالت قيادات وعناصر في الكتائب، أعقبتها تهديدات باستهداف السفارة الأمريكية ومصالح مرتبطة بالزيدي، فرفعت السلطات الجاهزية الأمنية. وتحدثت التغطية عن وساطات يقودها هادي العامري الذي زار طهران، فيما دعت الكتائب عناصرها إلى التريث، وتباينت الروايات حول نجاح الوساطة والإفراج عن المعتقلين.",
-   "summary_en": "Tension rose between PM Ali al-Zaidi's government and Kataib Hezbollah after arrests of the group's leaders and members, followed by threats against the US embassy and Zaidi-linked interests, prompting authorities to raise security readiness. Coverage reports mediation led by Hadi al-Amiri, who visited Tehran, while the group told its fighters to hold off; accounts differ on whether mediation succeeded and detainees were freed.",
-   "first_seen": "2026-12-27T09:28:21Z",
-   "last_updated": "2026-12-27T19:02:00Z",
-   "article_count": 8,
-   "outlet_count": 7,
-   "coverage": {
-    "iran-allies": 3,
-    "saudi-arabia": 1,
-    "european": 1,
-    "qatar": 1,
-    "uae": 1,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "israel",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "israel"
-    ],
-    "note_en": "Widely covered, but not by Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية."
-   },
-   "emotion_avg": 25,
-   "emotion_by_camp": {
-    "iran-allies": 25,
-    "saudi-arabia": 35,
-    "european": 15,
-    "qatar": 15,
-    "uae": 50,
-    "united-states": 10
-   },
-   "tags": [
-    "Iraq",
-    "Kataib Hezbollah",
-    "Iran",
-    "Mediation"
-   ],
-   "tags_ar": [
-    "العراق",
-    "كتائب حزب الله",
-    "إيران",
-    "وساطة"
-   ],
-   "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b3174c1-1798403265.jpg?resize=1920%2C1440",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/news/2026/12/27/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d8%b9%d8%b1%d8%a7%d9%82%d9%8a-%d8%b1%d9%81%d9%8a%d8%b9-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%b9%d9%85%d9%84%d9%8a%d8%a9?traffic_source=rss"
+    "url": "https://static.dw.com/image/80299653_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/أعمال-عنف-في-الاحتجاجات-المؤيدة-لنتنياهو-ضد-الحكومة-الإسرائيلية/a-80300666?maca=ara-rss-ar-all-1125-xml-mrss"
    }
   },
   {
    "id": "fdd381bde126",
-   "headline_ar": "تعليق الرحلات في مطار بيروت ثم استئنافها بعد وقف إغلاق الطرق",
-   "headline_en": "Beirut airport flights suspended then resumed after road blockades lifted",
-   "summary_ar": "أغلق مناصرو حزب الله الطرق المؤدية إلى مطار رفيق الحريري الدولي بالردم والأتربة، ما أدى إلى إلغاء رحلات واضطرار مسافرين إلى السير على الأقدام. وصباح الأحد علّق الحزب اعتصامه لإتاحة المشاركة في تشييع قائده العسكري محمد علي شرف الذي قُتل في غارة إسرائيلية، فاستؤنفت الملاحة. وتأتي الاحتجاجات للضغط على الحكومة للتراجع عن قرارات تتعلق بأنشطة الحزب العسكرية وملف متفجرات ضهر البيدر.",
-   "summary_en": "Hezbollah supporters blocked the roads to Beirut's Rafic Hariri International Airport with rubble and earth, causing flight cancellations and forcing travellers to walk. On Sunday Hezbollah suspended its sit-in so supporters could attend the funeral of its military commander Mohammed Ali Sharaf, killed in an Israeli strike, and flights resumed. The protests aim to pressure the government to reverse decisions on the group's military activities and the Dahr al-Baidar explosives case.",
+   "headline_ar": "أنصار حزب الله يقطعون طرقاً في بيروت ومحيطها وإصابة عناصر من قوى الأمن",
+   "headline_en": "Hezbollah supporters block roads in and around Beirut; security personnel injured",
+   "summary_ar": "قطع أنصار حزب الله طرقاً في بيروت ومحيطها، بينها طريق المطار، احتجاجاً على قرارات الحكومة اللبنانية، وذلك بعد ساعات من تشييع القائد العسكري في الحزب محمد علي شرف الذي قُتل بغارة إسرائيلية. وأعلنت قوى الأمن الداخلي إصابة 8 من عناصر مكافحة الشغب بقنبلة ألقيت عليهم، فيما أدى إغلاق طريق المطار سابقاً إلى إلغاء أكثر من 30 رحلة.",
+   "summary_en": "Hezbollah supporters blocked roads in and around Beirut, including the airport road, in protest at Lebanese government decisions, hours after the funeral of the party's military commander Mohammad Ali Sharaf, killed in an Israeli strike. Internal Security Forces said 8 riot police were injured by a bomb thrown at them, while an earlier airport road closure led to more than 30 flights being cancelled.",
    "first_seen": "2026-12-26T13:26:32Z",
-   "last_updated": "2026-12-27T16:08:31Z",
-   "article_count": 8,
+   "last_updated": "2026-12-28T02:56:53Z",
+   "article_count": 9,
    "outlet_count": 7,
    "coverage": {
     "saudi-arabia": 1,
     "european": 1,
-    "united-states": 1,
     "uae": 3,
-    "iran-allies": 1,
+    "qatar": 1,
+    "iran-allies": 2,
     "israel": 1
    },
    "missing_camps": [
-    "qatar",
+    "united-states",
     "independent"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
-     "qatar"
+     "united-states"
     ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+    "note_en": "Widely covered, but not by US-based outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الأمريكية."
    },
-   "emotion_avg": 28,
+   "emotion_avg": 36,
    "emotion_by_camp": {
     "saudi-arabia": 40,
     "european": 10,
-    "united-states": 15,
-    "uae": 33,
-    "iran-allies": 40,
-    "israel": 15
-   },
-   "tags": [
-    "Lebanon",
-    "Hezbollah",
-    "Beirut Airport",
-    "Protests"
-   ],
-   "tags_ar": [
-    "لبنان",
-    "حزب الله",
-    "مطار بيروت",
-    "احتجاجات"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2025/02/16/1777391/1200/630/1-1777391.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913887-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D9%84%D9%86-%D9%88%D9%82%D9%81-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%B7%D8%B1%D9%8A%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
-   }
-  },
-  {
-   "id": "47f9a462a293",
-   "headline_ar": "السودان يعلن إثيوبيا «دولة معتدية» ويستدعي سفيره ويغلق معبر القلابات",
-   "headline_en": "Sudan declares Ethiopia an 'aggressor state', recalls ambassador and closes Gallabat crossing",
-   "summary_ar": "أعلن مجلس الأمن والدفاع السوداني برئاسة البرهان إثيوبيا «دولة معتدية» بعد هجوم في 25 ديسمبر قال إنه انطلق من الأراضي الإثيوبية، واستدعى السودان سفيره في أديس أبابا وأغلق معبر القلابات. ونفت إثيوبيا دعم قوات الدعم السريع، فيما فرّ آلاف المدنيين من المعارك في ولاية القضارف.",
-   "summary_en": "Sudan's Security and Defence Council, chaired by Burhan, declared Ethiopia an 'aggressor state' after a 25 December attack it says was launched from Ethiopian territory; Sudan recalled its ambassador and closed the Gallabat crossing. Ethiopia denied backing the RSF, while thousands of civilians fled fighting in Gedaref state.",
-   "first_seen": "2026-12-27T04:00:03Z",
-   "last_updated": "2026-12-27T22:11:31Z",
-   "article_count": 8,
-   "outlet_count": 6,
-   "coverage": {
-    "united-states": 2,
-    "saudi-arabia": 2,
-    "european": 2,
-    "qatar": 2
-   },
-   "missing_camps": [
-    "uae",
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 26,
-   "emotion_by_camp": {
-    "united-states": 20,
-    "saudi-arabia": 22,
-    "european": 25,
-    "qatar": 38
-   },
-   "tags": [
-    "Sudan",
-    "Ethiopia",
-    "RSF",
-    "Displacement"
-   ],
-   "tags_ar": [
-    "السودان",
-    "إثيوبيا",
-    "الدعم السريع",
-    "النزوح"
-   ],
-   "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798403500.jpg?resize=1920%2C1080&quality=80",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/video/niqash-alsaaea/2026/12/27/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%af%d9%88%d9%84%d8%a9-%d9%85%d8%b9%d8%aa%d8%af%d9%8a%d8%a9?traffic_source=rss"
-   }
-  },
-  {
-   "id": "4d53b11c383b",
-   "headline_ar": "العراق يرفع التأهب الأمني إلى أقصاه بعد تهديد كتائب حزب الله لمحيط السفارة الأميركية",
-   "headline_en": "Iraq raises security alert to maximum after Kataib Hezbollah threat around US embassy",
-   "summary_ar": "أصدرت كتائب حزب الله العراقية تهديدات طالت محيط السفارة الأميركية في بغداد ومصالح مرتبطة برئيس الوزراء علي الزيدي، فردّت السلطات برفع الجاهزية القتالية إلى أعلى المستويات ونشر القوات في العاصمة. وتوعدت الأجهزة الأمنية بالرد بحزم، فيما أعلنت الكتائب لاحقاً التريث في التنفيذ بانتظار أوامر أمينها العام.",
-   "summary_en": "Iraq's Kataib Hezbollah issued threats targeting the area around the US embassy in Baghdad and interests linked to Prime Minister Ali al-Zaidi. Authorities raised combat readiness to the highest level and deployed forces across the capital. Security agencies vowed a firm response, while the group later told fighters to hold off pending new orders from its leader.",
-   "first_seen": "2026-12-26T13:49:46Z",
-   "last_updated": "2026-12-27T19:53:30Z",
-   "article_count": 6,
-   "outlet_count": 6,
-   "coverage": {
-    "uae": 2,
-    "saudi-arabia": 1,
-    "european": 1,
-    "israel": 1,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "qatar",
-     "iran-allies"
-    ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets and outlets aligned with Iran and its allies.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
-   },
-   "emotion_avg": 25,
-   "emotion_by_camp": {
-    "uae": 32,
-    "saudi-arabia": 30,
-    "european": 25,
-    "israel": 15,
-    "united-states": 15
-   },
-   "tags": [
-    "Iraq",
-    "Armed groups",
-    "US embassy",
-    "Security"
-   ],
-   "tags_ar": [
-    "العراق",
-    "الفصائل المسلحة",
-    "السفارة الأميركية",
-    "الأمن"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913881/1200/630/1-1913881.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913882-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%A3%D9%87%D8%A8-%D8%A3%D9%85%D9%86%D9%8A-%D9%83%D8%A8%D9%8A%D8%B1-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%84%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9"
-   }
-  },
-  {
-   "id": "3275800896e7",
-   "headline_ar": "رسالة من فانس وبيسنت تعرض على إيران محادثات مباشرة «خلال أيام»",
-   "headline_en": "Vance and Bessent letter offers Iran direct talks 'within days'",
-   "summary_ar": "أفاد موقع أكسيوس بأن نائب الرئيس الأميركي جي دي فانس ووزير الخزانة سكوت بيسنت بعثا رسالة مؤرخة في 5 ديسمبر تقترح محادثات مباشرة مع إيران خلال أيام لتجنب التصعيد، دون تخفيف مسبق للعقوبات. وأكد مسؤول إيراني كبير لرويترز تسلّم الرسالة وقال إن طهران لم ترد بعد، فيما أفادت التقارير بأن وسطاء بينهم قطر تحفظوا على نقلها.",
-   "summary_en": "Axios reported that US Vice President JD Vance and Treasury Secretary Scott Bessent sent a letter dated 5 December proposing direct talks with Iran within days to avoid escalation, with no upfront sanctions relief. A senior Iranian official told Reuters the letter was received and Tehran had not yet replied, while mediators including Qatar reportedly had reservations about passing it on.",
-   "first_seen": "2026-12-27T17:29:17Z",
-   "last_updated": "2026-12-27T21:21:31Z",
-   "article_count": 7,
-   "outlet_count": 5,
-   "coverage": {
-    "iran-allies": 1,
-    "uae": 3,
-    "saudi-arabia": 1,
-    "qatar": 2
-   },
-   "missing_camps": [
-    "israel",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 19,
-   "emotion_by_camp": {
-    "iran-allies": 15,
-    "uae": 15,
-    "saudi-arabia": 30,
-    "qatar": 22
-   },
-   "tags": [
-    "Iran",
-    "United States",
-    "Diplomacy",
-    "Qatar"
-   ],
-   "tags_ar": [
-    "إيران",
-    "الولايات المتحدة",
-    "الدبلوماسية",
-    "قطر"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1914007/1200/630/1-1914007.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1914008-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%84%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%84%D8%B9%D9%82%D8%AF-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9-%D9%88%D9%87%D9%83%D8%B0%D8%A7-%D8%B9%D9%84%D9%82%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86"
-   }
-  },
-  {
-   "id": "6a5767f8d707",
-   "headline_ar": "الحوثيون يعلنون أربع عمليات ضد السعودية بينها محطة كهرباء في جدة",
-   "headline_en": "Houthis announce four operations against Saudi Arabia, including a Jeddah power station",
-   "summary_ar": "أعلن الحوثيون الأحد تنفيذ أربع عمليات استهدفت مواقع في الرياض وجدة وجيزان، بينها محطة كهرباء في جدة. وأكدت السعودية والتحالف تعرض محول كهربائي في محطة نقل بجدة لهجوم حوثي واعتراض مسيّرتين. وتزامن ذلك مع تصعيد القتال حول مدينة تعز المحاصرة.",
-   "summary_en": "On Sunday the Houthis announced four operations against sites in Riyadh, Jeddah and Jizan, including a power station in Jeddah. Saudi Arabia and the coalition confirmed that a transformer at a Jeddah transmission station was hit in a Houthi attack and said two drones were intercepted. This came as fighting escalated around the besieged city of Taiz.",
-   "first_seen": "2026-12-27T08:45:59Z",
-   "last_updated": "2026-12-27T21:03:05Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "european": 1,
-    "iran-allies": 1,
-    "qatar": 1,
-    "uae": 1,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "israel",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "saudi-arabia",
-     "israel"
-    ],
-    "note_en": "Widely covered, but not by Saudi-backed outlets and Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الإسرائيلية."
-   },
-   "emotion_avg": 32,
-   "emotion_by_camp": {
-    "european": 15,
-    "iran-allies": 65,
+    "uae": 45,
     "qatar": 20,
-    "uae": 40,
-    "united-states": 20
-   },
-   "tags": [
-    "Yemen",
-    "Saudi Arabia",
-    "Houthis",
-    "Taiz"
-   ],
-   "tags_ar": [
-    "اليمن",
-    "السعودية",
-    "الحوثيون",
-    "تعز"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v8/2026/03/09/1857595/1200/630/1-1857595.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913957-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85%D8%AD%D8%B7%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%AC%D8%AF%D8%A9-%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AD%D9%88%D8%AB%D9%8A"
-   }
-  },
-  {
-   "id": "29646a1b0de7",
-   "headline_ar": "قتلى فلسطينيون بينهم أطفال في ضربات إسرائيلية على غزة رغم وقف إطلاق النار",
-   "headline_en": "Palestinians, including children, killed in Israeli strikes on Gaza despite ceasefire",
-   "summary_ar": "أفادت مصادر طبية والدفاع المدني في غزة بمقتل فلسطينيين، بينهم طفل على الأقل، في غارات وإطلاق نار إسرائيلي طال مدينة غزة وخان يونس ومناطق أخرى. وأعلن الجيش الإسرائيلي مقتل القيادي في حماس شكيب العويوي. وتتباين الحصائل المعلنة بين وسيلة وأخرى، بينما تشير التغطية إلى استمرار الضربات منذ وقف إطلاق النار في أكتوبر 2025.",
-   "summary_en": "Gaza medical sources and civil defence reported Palestinians, including at least one child, killed in Israeli strikes and gunfire in Gaza City, Khan Younis and elsewhere. The Israeli army announced it killed Hamas figure Shakib al-Awaiwi. Reported tolls vary by outlet, and coverage notes strikes have continued since the October 2025 ceasefire.",
-   "first_seen": "2026-12-26T19:39:04Z",
-   "last_updated": "2026-12-27T18:58:29Z",
-   "article_count": 8,
-   "outlet_count": 5,
-   "coverage": {
-    "saudi-arabia": 1,
-    "iran-allies": 5,
-    "european": 2
-   },
-   "missing_camps": [
-    "qatar",
-    "uae",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 45,
-   "emotion_by_camp": {
-    "saudi-arabia": 25,
-    "iran-allies": 62,
-    "european": 12
-   },
-   "tags": [
-    "Gaza",
-    "Israel",
-    "Ceasefire",
-    "Hamas"
-   ],
-   "tags_ar": [
-    "غزة",
-    "إسرائيل",
-    "وقف إطلاق النار",
-    "حماس"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/4c42e63c-0163-11f2-9327-b345180e84f4/w:1024/p:16x9/AP26359308296559.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D9%85%D9%82%D8%AA%D9%84-11-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
-   }
-  },
-  {
-   "id": "00a2fe376a10",
-   "headline_ar": "إيران تعلن اشتعال ناقلات نفط بألغام بحرية قرب مضيق هرمز وتتمسك بإغلاقه",
-   "headline_en": "Iran says tankers set ablaze by sea mines near Hormuz, insists strait stays closed",
-   "summary_ar": "أعلن الجيش الإيراني والحرس الثوري اشتعال وانفجار ناقلات نفط بألغام بحرية بعد دخولها منطقة محظورة قرب مضيق هرمز. وقال نائب قائد البحرية فرامرز بماني إن أكثر من 112 سفينة تضررت شرق المضيق، وحذّر مالكي السفن من الاعتماد على الوعود الأميركية.",
-   "summary_en": "Iran's army and Revolutionary Guard said oil tankers caught fire or exploded after hitting sea mines in a restricted zone near the Strait of Hormuz. Deputy navy commander Faramarz Bamani said more than 112 ships had been damaged east of the strait and warned shipowners not to rely on US promises.",
-   "first_seen": "2026-12-26T16:00:20Z",
-   "last_updated": "2026-12-27T17:37:34Z",
-   "article_count": 6,
-   "outlet_count": 5,
-   "coverage": {
-    "saudi-arabia": 1,
-    "uae": 2,
-    "united-states": 2,
-    "iran-allies": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 21,
-   "emotion_by_camp": {
-    "saudi-arabia": 25,
-    "uae": 18,
-    "united-states": 12,
-    "iran-allies": 40
-   },
-   "tags": [
-    "Iran",
-    "Strait of Hormuz",
-    "Oil Shipping",
-    "United States"
-   ],
-   "tags_ar": [
-    "إيران",
-    "مضيق هرمز",
-    "الملاحة النفطية",
-    "الولايات المتحدة"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v2/2026/11/05/1902940/1200/630/1-1902940.png",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1913903-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A8%D9%84%D8%BA%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A-%D8%B4%D8%B1%D9%82-%D9%87%D8%B1%D9%85%D8%B2"
-   }
-  },
-  {
-   "id": "b525cfc24bab",
-   "headline_ar": "مناصرو حزب الله يقطعون طرقاً في بيروت احتجاجاً على قرارات الحكومة",
-   "headline_en": "Hezbollah supporters block roads in Beirut in protest against government decisions",
-   "summary_ar": "قطع مناصرون لحزب الله طرقاً في بيروت ومحيطها مساء الأحد، ضمن احتجاجات متواصلة على قرارات الحكومة اللبنانية. وتربط وسائل الإعلام الإماراتية الاحتجاجات بإحالة قضية شحنة متفجرات إلى المجلس العدلي وبمساعي حصر السلاح بيد الدولة. أما الميادين فتقدّمها رداً على قرارات السلطة ضد المقاومة.",
-   "summary_en": "Hezbollah supporters blocked roads in and around Beirut on Sunday evening, in continuing protests against Lebanese government decisions. UAE-backed outlets link the protests to the referral of an explosives-shipment case to the Judicial Council and to efforts to put all weapons under state control. Al-Mayadeen presents them as a response to the authorities' decisions against the resistance.",
-   "first_seen": "2026-12-27T17:01:07Z",
-   "last_updated": "2026-12-27T21:29:58Z",
-   "article_count": 5,
-   "outlet_count": 3,
-   "coverage": {
-    "iran-allies": 2,
-    "uae": 3
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "israel",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "uae",
-     "iran-allies"
-    ],
-    "note_en": "Covered almost only by Emirati-backed outlets and outlets aligned with Iran and its allies.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام المحسوبة على إيران وحلفائها."
-   },
-   "emotion_avg": 29,
-   "emotion_by_camp": {
-    "iran-allies": 30,
-    "uae": 28
+    "iran-allies": 45,
+    "israel": 25
    },
    "tags": [
     "Lebanon",
@@ -767,9 +360,450 @@
     "بيروت"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/07/1909524/1200/630/1-1909524.jpg",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1914011/1200/630/1-1914011.jpg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1913994-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%82%D8%B7%D8%B9%D9%88%D9%86-%D8%B7%D8%B1%D9%8A%D9%82%D8%A7-%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A7-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
+    "article_url": "https://www.skynewsarabia.com/middle-east/1914012-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D8%A7%D9%88%D8%AF-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%88%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF"
+   }
+  },
+  {
+   "id": "9052552d21f7",
+   "headline_ar": "انفجارات في الضاحية الجنوبية لبيروت: إسرائيل تنفي شن غارات وحزب الله يعزوها لحريق في معمل أحذية",
+   "headline_en": "Explosions in Beirut's southern suburbs: Israel denies strikes, Hezbollah blames shoe factory fire",
+   "summary_ar": "هزت انفجارات متتالية حي ماضي في الضاحية الجنوبية لبيروت فجر الاثنين، وسط تقارير أولية عن غارات إسرائيلية. نفى الجيش الإسرائيلي تنفيذ أي هجوم على بيروت، فيما قال النائب عن حزب الله إبراهيم الموسوي إن حريقاً في معمل أحذية تسبب بالانفجارات. وجاءت الحادثة بعد مقتل رئيس أركان حزب الله بغارة إسرائيلية يوم السبت.",
+   "summary_en": "Successive explosions shook the Haret Hreik-area neighbourhood of Haret Madi in Beirut's southern suburbs early Monday, amid initial reports of Israeli strikes. The Israeli army denied any attack on Beirut, while Hezbollah MP Ibrahim al-Moussawi said a fire at a shoe factory caused the blasts. The incident followed the killing of Hezbollah's chief of staff in an Israeli strike on Saturday.",
+   "first_seen": "2026-12-27T20:32:05Z",
+   "last_updated": "2026-12-28T02:40:28Z",
+   "article_count": 7,
+   "outlet_count": 6,
+   "coverage": {
+    "european": 2,
+    "saudi-arabia": 1,
+    "uae": 3,
+    "qatar": 1
+   },
+   "missing_camps": [
+    "iran-allies",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 21,
+   "emotion_by_camp": {
+    "european": 20,
+    "saudi-arabia": 20,
+    "uae": 20,
+    "qatar": 25
+   },
+   "tags": [
+    "Lebanon",
+    "Hezbollah",
+    "Israel",
+    "Beirut"
+   ],
+   "tags_ar": [
+    "لبنان",
+    "حزب الله",
+    "إسرائيل",
+    "بيروت"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914037/1200/630/1-1914037.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1914029-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%87%D8%B2-%D8%B6%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%88%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D9%86%D9%81%D9%8A-%D8%B4%D9%86-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA"
+   }
+  },
+  {
+   "id": "a8f7b3a3dda8",
+   "headline_ar": "21 قتيلا في تدافع قبيل حفل لمغني الراب الفرنسي تياكولا في ياوندي",
+   "headline_en": "21 killed in stampede before French rapper Tiakola's concert in Yaoundé",
+   "summary_ar": "لقي 21 شخصا على الأقل حتفهم وأصيب 31 في تدافع مساء السبت عند ملعب نغوا-إيكيلي العسكري في ياوندي، أثناء محاولة حشود معظمها من الشباب دخول حفل لمغني الراب الفرنسي تياكولا. وأفادت التغطية بأن عدد الحضور فاق التوقعات، وأن المغني لم يقدم عرضه.",
+   "summary_en": "At least 21 people died and 31 were injured in a stampede on Saturday evening at the Nganoa-Ekelle military stadium in Yaoundé, as crowds of mostly young people tried to enter a concert by French rapper Tiakola. Coverage says attendance exceeded expectations and the singer did not perform.",
+   "first_seen": "2026-12-27T14:43:14Z",
+   "last_updated": "2026-12-28T01:12:32Z",
+   "article_count": 6,
+   "outlet_count": 6,
+   "coverage": {
+    "saudi-arabia": 1,
+    "european": 2,
+    "qatar": 1,
+    "uae": 2
+   },
+   "missing_camps": [
+    "iran-allies",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 23,
+   "emotion_by_camp": {
+    "saudi-arabia": 25,
+    "european": 20,
+    "qatar": 15,
+    "uae": 30
+   },
+   "tags": [
+    "Cameroon",
+    "Stampede",
+    "Music",
+    "Africa"
+   ],
+   "tags_ar": [
+    "الكاميرون",
+    "تدافع",
+    "موسيقى",
+    "أفريقيا"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/feb8a530-01d7-11f2-96fc-b345180e84f4/w:1024/p:16x9/AFP-20261227-E3FN4C3-v1-HighRes-CameroonMusicDisaster.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261227-%D9%85%D9%82%D8%AA%D9%84-%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D9%88%D9%86-21-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D8%AA%D8%AF%D8%A7%D9%81%D8%B9-%D9%85%D9%84%D8%B9%D8%A8-%D8%B1%D8%A7%D8%A8-%D9%81%D8%A7%D8%AC%D8%B9%D8%A9-%D8%B4%D8%A8%D8%A7%D8%A8-%D9%8A%D8%A7%D9%88%D9%86%D8%AF%D9%8A-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89"
+   }
+  },
+  {
+   "id": "a95525ddb646",
+   "headline_ar": "السودان يعلن إثيوبيا «دولة معتدية» وسط معارك ونزوح على حدوده الشرقية",
+   "headline_en": "Sudan declares Ethiopia an 'aggressor state' amid fighting and displacement on its eastern border",
+   "summary_ar": "أعلن مجلس الأمن والدفاع السوداني برئاسة البرهان إثيوبيا «دولة معتدية» بعد هجوم في 25 ديسمبر قال إنه انطلق من الأراضي الإثيوبية، مؤكداً امتلاكه أدلة كافية. وتنفي أديس أبابا دعم قوات الدعم السريع، فيما يفر آلاف المدنيين من ولاية القضارف ويتجه الملف إلى مجلس الأمن الدولي.",
+   "summary_en": "Sudan's Security and Defence Council, chaired by Burhan, declared Ethiopia an 'aggressor state' after a 25 December attack it says came from Ethiopian territory, claiming sufficient evidence. Addis Ababa denies backing the RSF, while thousands of civilians flee Gedaref state and the issue heads to the UN Security Council.",
+   "first_seen": "2026-12-27T17:02:57Z",
+   "last_updated": "2026-12-28T02:20:34Z",
+   "article_count": 5,
+   "outlet_count": 5,
+   "coverage": {
+    "qatar": 1,
+    "european": 2,
+    "saudi-arabia": 1,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "uae",
+    "iran-allies",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 24,
+   "emotion_by_camp": {
+    "qatar": 20,
+    "european": 22,
+    "saudi-arabia": 30,
+    "united-states": 25
+   },
+   "tags": [
+    "Sudan",
+    "Ethiopia",
+    "RSF",
+    "Horn of Africa"
+   ],
+   "tags_ar": [
+    "السودان",
+    "إثيوبيا",
+    "الدعم السريع",
+    "القرن الأفريقي"
+   ],
+   "image": {
+    "url": "https://static.dw.com/image/80301567_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/السودان-يتهم-إثيوبيا-بالاعتداء-ودول-عربية-وإسلامية-تحذر-من-تصعيد-خطير/a-80301717?maca=ara-rss-ar-all-1125-xml-mrss"
+   }
+  },
+  {
+   "id": "f7c1b2ea19b6",
+   "headline_ar": "وساطات لاحتواء التوتر بين حكومة الزيدي وكتائب حزب الله بعد اعتقالات وتهديدات",
+   "headline_en": "Mediation efforts to contain tension between al-Zaidi government and Kataib Hezbollah after arrests and threats",
+   "summary_ar": "تصاعد التوتر بين حكومة رئيس الوزراء العراقي علي الزيدي وكتائب حزب الله بعد اعتقال قيادات في الكتائب وتهديدات أطلقتها بما فيها ضد محيط السفارة الأميركية. رفعت السلطات الاستعداد الأمني، وأعلنت الكتائب التريث، فيما يقود هادي العامري وساطة تتباين الروايات حول نتائجها.",
+   "summary_en": "Tension rose between Iraqi PM Ali al-Zaidi's government and Kataib Hezbollah after arrests of the group's leaders and its threats, including against the US embassy area. Authorities raised security readiness, the group announced it would hold off, and Hadi al-Amiri is leading a mediation whose results are reported differently.",
+   "first_seen": "2026-12-27T11:00:19Z",
+   "last_updated": "2026-12-27T19:53:30Z",
+   "article_count": 5,
+   "outlet_count": 5,
+   "coverage": {
+    "uae": 2,
+    "iran-allies": 2,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "israel",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 32,
+   "emotion_by_camp": {
+    "uae": 45,
+    "iran-allies": 22,
+    "saudi-arabia": 25
+   },
+   "tags": [
+    "Iraq",
+    "Kataib Hezbollah",
+    "Security",
+    "Mediation"
+   ],
+   "tags_ar": [
+    "العراق",
+    "كتائب حزب الله",
+    "الأمن",
+    "الوساطة"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926436.jpeg.webp?VersionId=nzUlG3LGGpg2c3_wwF0I90tX_muchCyV",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5357480"
+   }
+  },
+  {
+   "id": "33af6705fb1e",
+   "headline_ar": "رسالة أميركية تعرض على إيران محادثات مباشرة لتجنب التصعيد",
+   "headline_en": "US letter offers Iran direct talks to avoid escalation",
+   "summary_ar": "أفادت التغطية بأن واشنطن بعثت إلى طهران في ديسمبر رسالة تقترح محادثات مباشرة. وأكد مسؤول إيراني كبير لرويترز تلقي الرسالة وقال إن بلاده لم ترد بعد. ونسبت تقارير إلى أكسيوس أن الرسالة وقعها فانس وبيسنت ورفضت أي تخفيف مسبق للعقوبات.",
+   "summary_en": "Coverage reports that Washington sent Tehran a letter in December proposing direct talks. A senior Iranian official told Reuters of the request and said Iran had not yet replied. Reports citing Axios say Vance and Bessent signed it and ruled out upfront sanctions relief.",
+   "first_seen": "2026-12-27T18:29:41Z",
+   "last_updated": "2026-12-28T06:04:45Z",
+   "article_count": 5,
+   "outlet_count": 4,
+   "coverage": {
+    "european": 1,
+    "iran-allies": 2,
+    "uae": 1,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 28,
+   "emotion_by_camp": {
+    "european": 8,
+    "iran-allies": 40,
+    "uae": 15,
+    "saudi-arabia": 35
+   },
+   "tags": [
+    "Iran",
+    "United States",
+    "Diplomacy",
+    "Sanctions"
+   ],
+   "tags_ar": [
+    "إيران",
+    "الولايات المتحدة",
+    "دبلوماسية",
+    "عقوبات"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1927464.jpeg.webp?VersionId=ELFmQuy9ECRv8y.C0BJx0mkNAGtn_Ovj",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5357476"
+   }
+  },
+  {
+   "id": "c3fbc05d8638",
+   "headline_ar": "أستاذ الكيمياء سايتشيتش مرشح «قائمة الطلاب» يفوز برئاسة صربيا",
+   "headline_en": "Chemistry professor Sajcic, Student List candidate, wins Serbian presidency",
+   "summary_ar": "فاز رادومير سايتشيتش، أستاذ الكيمياء المدعوم من حركة «قائمة الطلاب»، بالانتخابات الرئاسية المبكرة في صربيا بأكثر من 80% من الأصوات وفق النتائج الأولية، وسط مشاركة متدنية ومقاطعة الحزب التقدمي الصربي. وخيّم على الاقتراع انفجار دامٍ في مصنع للذخائر في باريتش نسبته تقارير أمريكية إلى روسيا التي نفت ذلك.",
+   "summary_en": "Radomir Sajcic, a chemistry professor backed by the Student List movement, won Serbia's early presidential election with over 80% of the vote in preliminary results, amid low turnout and a boycott by the Serbian Progressive Party. The vote was overshadowed by a deadly blast at a munitions factory in Baric, which US reports linked to Russia, which denied it.",
+   "first_seen": "2026-12-27T13:50:10Z",
+   "last_updated": "2026-12-28T05:40:32Z",
+   "article_count": 4,
+   "outlet_count": 4,
+   "coverage": {
+    "european": 2,
+    "saudi-arabia": 1,
+    "qatar": 1
+   },
+   "missing_camps": [
+    "uae",
+    "iran-allies",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 19,
+   "emotion_by_camp": {
+    "european": 15,
+    "saudi-arabia": 15,
+    "qatar": 30
+   },
+   "tags": [
+    "Serbia",
+    "Elections",
+    "Europe",
+    "Russia"
+   ],
+   "tags_ar": [
+    "صربيا",
+    "انتخابات",
+    "أوروبا",
+    "روسيا"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/4b2550a2-01f7-11f2-94ed-93f4f5b28d02/w:1024/p:16x9/AR-20261227-120841-121012-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D8%B5%D8%B1%D8%A8%D9%8A%D8%A7-%D9%85%D8%B1%D8%B4%D8%AD-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%83-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8%D9%8A-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D9%88%D9%81%D9%88%D8%AA%D8%B4%D9%8A%D8%AA%D8%B4-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B7%D8%B9%D8%A9"
+   }
+  },
+  {
+   "id": "4b517839ccd0",
+   "headline_ar": "تشييع القيادي في حزب الله «أبو عيسى» وتعليق اعتصام طريق المطار واستئناف الرحلات في بيروت",
+   "headline_en": "Hezbollah commander 'Abu Issa' buried, airport-road sit-in suspended and Beirut flights resume",
+   "summary_ar": "شيّع حزب الله في ضاحية بيروت قائده العسكري محمد علي شرف «أبو عيسى» الذي قُتل في غارة إسرائيلية جنوبي بيروت. وعلّق الحزب اعتصامه على طريق المطار لإتاحة المشاركة في التشييع، فاستأنف مطار بيروت رحلاته بعد تعطلها.",
+   "summary_en": "Hezbollah held a funeral in Beirut's southern suburb for its military commander Mohammad Ali Sharaf 'Abu Issa', killed in an Israeli strike south of Beirut. The group suspended its airport-road sit-in to allow supporters to attend, and Beirut airport resumed flights after disruption.",
+   "first_seen": "2026-12-27T07:02:01Z",
+   "last_updated": "2026-12-27T14:33:01Z",
+   "article_count": 5,
+   "outlet_count": 4,
+   "coverage": {
+    "iran-allies": 2,
+    "united-states": 1,
+    "uae": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 28,
+   "emotion_by_camp": {
+    "iran-allies": 42,
+    "united-states": 10,
+    "uae": 22
+   },
+   "tags": [
+    "Lebanon",
+    "Hezbollah",
+    "Israel",
+    "Beirut Airport"
+   ],
+   "tags_ar": [
+    "لبنان",
+    "حزب الله",
+    "إسرائيل",
+    "مطار بيروت"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/10/16/1898730/1200/630/1-1898730.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1913898-18-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%8A%D8%B3%D8%AA%D8%A3%D9%86%D9%81-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA%D9%87"
+   }
+  },
+  {
+   "id": "3f39780c8e91",
+   "headline_ar": "السعودية وخمس دول تحذر من التصعيد في السودان وترفض عبور مسلحين من إثيوبيا",
+   "headline_en": "Saudi Arabia and five countries warn on Sudan escalation, reject armed crossings from Ethiopia",
+   "summary_ar": "أصدرت السعودية ومصر والكويت وباكستان وقطر وتركيا بياناً مشتركاً يعرب عن القلق من عبور عناصر مسلحة تابعة للدعم السريع من الأراضي الإثيوبية إلى السودان. ودعت الدول إلى احتواء التصعيد واحترام سيادة السودان وتعاون دول الجوار لتأمين الحدود.",
+   "summary_en": "Saudi Arabia, Egypt, Kuwait, Pakistan, Qatar and Turkey issued a joint statement expressing concern over armed Rapid Support Forces elements crossing from Ethiopian territory into Sudan. They called for containing the escalation, respecting Sudan's sovereignty and neighbourly cooperation to secure borders.",
+   "first_seen": "2026-12-27T15:35:00Z",
+   "last_updated": "2026-12-27T19:11:58Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "united-states": 1,
+    "saudi-arabia": 2
+   },
+   "missing_camps": [
+    "qatar",
+    "uae",
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "saudi-arabia",
+     "united-states"
+    ],
+    "note_en": "Covered almost only by Saudi-backed outlets and US-based outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الأمريكية."
+   },
+   "emotion_avg": 17,
+   "emotion_by_camp": {
+    "united-states": 15,
+    "saudi-arabia": 18
+   },
+   "tags": [
+    "Sudan",
+    "Ethiopia",
+    "Diplomacy",
+    "Rapid Support Forces"
+   ],
+   "tags_ar": [
+    "السودان",
+    "إثيوبيا",
+    "دبلوماسية",
+    "الدعم السريع"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1927044.jpeg.webp?VersionId=DIMgxKW3uY71cVCShZ.SLRUkS2qEtb30",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5357477"
+   }
+  },
+  {
+   "id": "e106110734fa",
+   "headline_ar": "أوكرانيا تضرب مصنعا روسيا بصواريخ محلية الصنع لأول مرة",
+   "headline_en": "Ukraine strikes a Russian factory with domestically made missiles for the first time",
+   "summary_ar": "أعلن الرئيس الأوكراني فولوديمير زيلينسكي أن قوات بلاده ضربت هدفا داخل روسيا باستخدام صواريخ أوكرانية الصنع فقط، للمرة الأولى في الحرب. وتقول التغطية إن الهدف مصنع إلكتروديتال في منطقة بريانسك، الذي ينتج إلكترونيات لصواريخ إسكندر وكينجال، بينما قال حاكم بريانسك إن بنايات سكنية وبنية تحتية مدنية تضررت.",
+   "summary_en": "Ukrainian President Volodymyr Zelensky announced that his forces struck a target inside Russia using only Ukrainian-made missiles, a first in the war. Coverage says the target was the Elektrodetal plant in Bryansk region, which makes electronics for Iskander and Kinzhal missiles, while the Bryansk governor said residential buildings and civilian infrastructure were damaged.",
+   "first_seen": "2026-12-27T14:45:34Z",
+   "last_updated": "2026-12-27T17:53:35Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 2,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "united-states"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and US-based outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
+   },
+   "emotion_avg": 22,
+   "emotion_by_camp": {
+    "uae": 25,
+    "united-states": 15
+   },
+   "tags": [
+    "Ukraine",
+    "Russia",
+    "Missiles",
+    "Defense Industry"
+   ],
+   "tags_ar": [
+    "أوكرانيا",
+    "روسيا",
+    "الصواريخ",
+    "الصناعات الدفاعية"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1913982/1200/630/1-1913982.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1913983-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7"
    }
   },
   {
@@ -779,7 +813,7 @@
    "summary_ar": "حذر أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي، خلال لقائه هادي العامري، من أن المساعي الأميركية لضرب العلاقات بين الشعبين الإيراني والعراقي ستفشل. وتقدم وسائل إعلام الكتلة الإيرانية هذه المساعي بوصفها حملة أميركية وإسرائيلية متصاعدة، بينما تضع سكاي نيوز عربية التصريحات في سياق توتر أمني في العراق بين الحكومة وكتائب حزب الله.",
    "summary_en": "Iran's Supreme National Security Council secretary Mohsen Rezaei, meeting Hadi al-Amiri, said US efforts to damage relations between the Iranian and Iraqi peoples would fail. Iran-aligned outlets present this as an escalating US and Israeli campaign, while Sky News Arabia places the remarks in the context of security tensions in Iraq between the government and Kataib Hezbollah.",
    "first_seen": "2026-12-26T19:42:08Z",
-   "last_updated": "2026-12-27T20:56:30Z",
+   "last_updated": "2026-12-27T15:00:00Z",
    "article_count": 4,
    "outlet_count": 3,
    "coverage": {
@@ -827,71 +861,17 @@
    }
   },
   {
-   "id": "92086f563667",
-   "headline_ar": "ترامب يوجّه بحظر تحويل الأموال من الولايات المتحدة إلى الصومال",
-   "headline_en": "Trump directs a ban on money transfers from the US to Somalia",
-   "summary_ar": "أعلن الرئيس الأميركي دونالد ترامب أنه وجّه إدارته لحظر التحويلات المالية من الولايات المتحدة إلى الصومال بموجب أمر تنفيذي مرتقب، مبرراً ذلك بالأمن القومي وبأن الأموال تصل إلى مجرمين وإرهابيين. وأضافت إحدى التغطيات سياق إجراءات الترحيل ضد لاجئين صوماليين وأهمية التحويلات للاقتصاد الصومالي.",
-   "summary_en": "US President Donald Trump said he has directed his administration to ban money transfers from the US to Somalia through an upcoming executive order, citing national security and claiming the money reaches criminals and terrorists. One report added context on deportation moves against Somali refugees and the importance of remittances to Somalia's economy.",
-   "first_seen": "2026-12-27T17:13:00Z",
-   "last_updated": "2026-12-27T18:30:32Z",
+   "id": "3d8d0e40a91f",
+   "headline_ar": "معارك جبهة حيفان جنوب شرق تعز: إعلان تقدم حكومي ونفي حوثي",
+   "headline_en": "Fighting on Taiz's Haifan front: government forces claim advances, Houthi side denies",
+   "summary_ar": "تقول وسائل إعلام إماراتية إن القوات الحكومية اليمنية شنت عملية في مديرية حيفان جنوب شرق تعز، وسيطرت على تلال وقرى بإسناد غارات جوية. في المقابل، نقلت الميادين عن مصدر عسكري لوكالة سبأ نفيه صحة مزاعم التقدم، ووصفته بأنه تقدم سعودي.",
+   "summary_en": "UAE-based outlets report that Yemeni government forces launched an operation in Haifan district southeast of Taiz and seized hills and villages, backed by airstrikes. Al-Mayadeen quotes a military source speaking to Saba who denies the claimed advance, which it describes as a Saudi one.",
+   "first_seen": "2026-12-27T05:47:15Z",
+   "last_updated": "2026-12-27T06:51:39Z",
    "article_count": 3,
    "outlet_count": 3,
    "coverage": {
-    "uae": 2,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "saudi-arabia",
-     "uae"
-    ],
-    "note_en": "Covered almost only by Saudi-backed outlets and Emirati-backed outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من الإمارات."
-   },
-   "emotion_avg": 18,
-   "emotion_by_camp": {
-    "uae": 25,
-    "saudi-arabia": 5
-   },
-   "tags": [
-    "Somalia",
-    "United States",
-    "Remittances",
-    "Immigration"
-   ],
-   "tags_ar": [
-    "الصومال",
-    "الولايات المتحدة",
-    "التحويلات المالية",
-    "الهجرة"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/27/1914003/1200/630/1-1914003.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914004-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D8%AC%D9%87-%D9%84%D8%AD%D8%B8%D8%B1-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84"
-   }
-  },
-  {
-   "id": "3d8d0e40a91f",
-   "headline_ar": "تصاعد المعارك في تعز وروايات متضاربة حول التقدم في جبهة حيفان",
-   "headline_en": "Fighting escalates in Taiz amid conflicting accounts of advances on the Haifan front",
-   "summary_ar": "تشهد محافظة تعز اليمنية تصاعداً في المعارك، خاصة في جبهة حيفان على حدود لحج. تقول وسائل إعلام إماراتية إن القوات الحكومية تقدمت بدعم غارات جوية وسيطرت على مواقع للحوثيين، بينما تنفي الميادين، نقلاً عن مصدر عسكري، أي تقدم وتتحدث عن تقدم القوات اليمنية المسلحة نحو قلب تعز.",
-   "summary_en": "Fighting is escalating in Yemen's Taiz province, especially on the Haifan front bordering Lahj. Emirati outlets say government forces, backed by airstrikes, advanced and seized Houthi positions, while Al-Mayadeen, citing a military source, denies any advance and reports Yemeni armed forces moving toward central Taiz.",
-   "first_seen": "2026-12-27T05:47:15Z",
-   "last_updated": "2026-12-27T08:18:15Z",
-   "article_count": 4,
-   "outlet_count": 3,
-   "coverage": {
-    "iran-allies": 2,
+    "iran-allies": 1,
     "uae": 2
    },
    "missing_camps": [
@@ -911,9 +891,9 @@
     "note_en": "Covered almost only by Emirati-backed outlets and outlets aligned with Iran and its allies.",
     "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام المحسوبة على إيران وحلفائها."
    },
-   "emotion_avg": 35,
+   "emotion_avg": 37,
    "emotion_by_camp": {
-    "iran-allies": 32,
+    "iran-allies": 35,
     "uae": 38
    },
    "tags": [

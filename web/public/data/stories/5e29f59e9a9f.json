@@ -1,41 +1,41 @@
 {
  "id": "5e29f59e9a9f",
- "headline_ar": "غارات إسرائيلية على النبي شيت والبقاع وجنوب لبنان غداة مقتل قائد عسكري في حزب الله",
- "headline_en": "Israeli strikes on Nabi Chit, Bekaa and south Lebanon a day after a Hezbollah military commander is killed",
- "summary_ar": "شنّت إسرائيل يوم الأحد غارات على مبنى في بلدة النبي شيت في البقاع بعد إنذار بالإخلاء، إلى جانب غارات على السلسلة الشرقية وقصف في الجنوب. وجاءت الغارات غداة مقتل القائد العسكري لحزب الله محمد علي شرف (أبو عيسى) بغارة قرب بيروت. وقالت إسرائيل إنها استهدفت منشآت لحزب الله، فيما قال الجيش اللبناني إن المباني منازل مدنية، واعتبر الرئيس عون الغارات خرقاً للاتفاق.",
- "summary_en": "On Sunday Israel struck a building in Nabi Chit in the Bekaa after an evacuation warning, alongside strikes on the eastern mountain range and shelling in the south. The strikes came a day after Hezbollah military commander Mohammad Ali Sharaf (Abu Issa) was killed in a strike near Beirut. Israel said it hit Hezbollah facilities; the Lebanese army said the buildings were civilian homes, and President Aoun called the strikes a breach of the agreement.",
+ "headline_ar": "غارات إسرائيلية على النبي شيت في البقاع غداة مقتل القائد العسكري لحزب الله، وتنديد رسمي لبناني",
+ "headline_en": "Israeli strikes hit Nabi Chit in Bekaa a day after Hezbollah's military commander is killed; Lebanese leaders condemn",
+ "summary_ar": "شنت إسرائيل الأحد غارات على بلدة النبي شيت في البقاع ومرتفعات الشعرة شرقي لبنان، بعد إنذار بالإخلاء، وذلك غداة مقتل القائد العسكري لحزب الله محمد علي شرف في غارة على دوحة الحص جنوبي بيروت. ونددت الرئاسة اللبنانية ورئيس مجلس النواب بالغارات بوصفها تصعيداً وخرقاً للاتفاق، فيما قالت إسرائيل إنها استهدفت بنى تحتية عسكرية لحزب الله، ونفى الجيش اللبناني ذلك.",
+ "summary_en": "On Sunday Israel struck the town of Nabi Chit in the Bekaa and the Shaara heights in eastern Lebanon after an evacuation warning, a day after Hezbollah military commander Mohammed Ali Sharaf was killed in a strike on Dawhat al-Hoss south of Beirut. Lebanon's president and parliament speaker condemned the strikes as escalation and a breach of the agreement; Israel said it hit Hezbollah military infrastructure, which the Lebanese army denied.",
  "first_seen": "2026-12-27T07:04:12Z",
- "last_updated": "2026-12-27T20:01:20Z",
- "article_count": 10,
- "outlet_count": 7,
+ "last_updated": "2026-12-28T00:39:32Z",
+ "article_count": 11,
+ "outlet_count": 8,
  "coverage": {
+  "iran-allies": 2,
   "united-states": 1,
-  "saudi-arabia": 2,
-  "uae": 3,
-  "european": 2,
-  "iran-allies": 1,
+  "uae": 4,
+  "european": 3,
   "israel": 1
  },
  "missing_camps": [
+  "saudi-arabia",
   "qatar",
   "independent"
  ],
  "blindspot": {
   "kind": "ignored",
   "camps": [
+   "saudi-arabia",
    "qatar"
   ],
-  "note_en": "Widely covered, but not by Qatari-backed outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+  "note_en": "Widely covered, but not by Saudi-backed outlets and Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
  },
- "emotion_avg": 28,
+ "emotion_avg": 30,
  "emotion_by_camp": {
+  "iran-allies": 52,
   "united-states": 20,
-  "saudi-arabia": 40,
   "uae": 28,
-  "european": 15,
-  "iran-allies": 40,
-  "israel": 20
+  "european": 20,
+  "israel": 35
  },
  "tags": [
   "Lebanon",
@@ -56,94 +56,66 @@
  },
  "articles": [
   {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXBRSFI5S1ZlVk1iYkFzWHpjSkdxVzhNNGpkWnJ4M2hUangtRjMzUU1XX2dQV051R3R4S2l0YVB2SHplYmpfZjloUEpPSnVLdHVYYVJvTkEzMEhNOWlaOGdIMTVjd3JiZjItT0t3R1pXN1dlRDhteG44aUx2blpqZEVndWZ1OFh2YXc?oc=5",
-   "title": "إسرائيل تُشنّ غارات جديدة في لبنان بعد يوم من اغتيال قيادي بحزب الله",
-   "title_en": "Israel launches new strikes in Lebanon a day after the assassination of a Hezbollah commander",
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPMjRxN0xWNTdIWlRHa2p0UmVxRUlnLTlXSTBwOTdhTkdOTVpKX3ZTeTZoVGlFLTh5Mm1qai16VHNVNW9BN0RnRWdzUUhxbUoxcVQ3SnZqQ0kzWGtVakRZNDkyYVIzLTVBdDBPNFI2bF9SX3BkcUVlaTd6bUZRU2x1RlEtUjhmNU11cGZVcmRVSmsxSU9lVHBfaFdyTDdxZlBPVXdQd082cS12c2pqUjM5ejg2UUdNZ25ISFdFYnRyR1BWUHh4TUtRT2hNeVAwRVZ0eGtIWjhaQWF2RkZxcjg0XzkzaGtILWIxVWdTY0YwemVYbGRMSGt1bzB4c2xiRlBlODFJTnU0MUJRSC1MbG1oS3d1Nk1ZWnNscWxKWjVIOGY0b252Z0kyeDBNVWYzSW44UDFJaEhOeGNYbXZLQi14NHB5dW5tZm1vRHZQRkVzc0RrMWprYTlSa0ExWUVWeUNWVmFuQ1lxazFxTUNKQXFGcTFIUGE1WHpCSC0yQW1JY3JzZEVkNzlHakxPZnowdlZ2czBlVkRtWWJVcjF6VGlhUHQ4M0I3RUVhdjQtamQ0cUlYb2tOQUxMOEY4R2NSY2xHNjl3bEVGLTkzRXptZ1A2bWpaa1NPVmVuWHhrdXZVTTVKLXhzdXlEVmtTcFZPZ2pPbEc0?oc=5",
+   "title": "الاعتداء الإسرائيلي الأعنف على سهل البقاع منذ وقف إطلاق النار.. هل ينذر بمرحلة جديدة من التصعيد؟",
+   "title_en": "The most violent Israeli aggression on the Bekaa plain since the ceasefire.. does it herald a new phase of escalation?",
    "image": "",
-   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/28/idf-lebanon-hezbollah-strike",
-   "published_at": "2026-12-27T20:01:20Z",
+   "published_at": "2026-12-28T00:39:32Z",
    "via": "google_news",
-   "emotion": 20,
-   "emotion_label": "calm",
+   "emotion": 55,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "اغتيال قيادي بحزب الله",
-     "text_en": "assassination of a Hezbollah commander",
-     "why_ar": "كلمة «اغتيال» تحمل دلالة القتل المتعمد غير المشروع.",
-     "why_en": "\"Assassination\" implies a deliberate, illegitimate killing."
+     "text": "الاعتداء الإسرائيلي الأعنف",
+     "text_en": "the most violent Israeli aggression",
+     "why_ar": "وصف تقييمي يبرز العدوانية والحدة",
+     "why_en": "Evaluative label stressing aggression and severity"
     }
    ],
-   "framing_ar": "يقدم الغارات كاستمرار للتصعيد بعد مقتل قيادي.",
-   "framing_en": "Frames the strikes as continued escalation after a commander's killing.",
+   "framing_ar": "تؤطر الغارات كعدوان غير مسبوق قد يفتح مرحلة تصعيد.",
+   "framing_en": "Frames the strikes as unprecedented aggression that may open a new escalation phase."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxNNGVFVEh1RFpYaGtkOXI2NHZEQzMzSnBZVDQxT0NmM214Ykh0SlVZOWpiX1hydnQ0UVgtZmd5WEQ0NElZX1JxdWZQT1RXUEdwQUpCSjNYQ2lHaWFKRDVOb1U2dEJ3YVhTSFBUVVV2ZVU4QzNUb1RfOGYtOUt4dEFRMU9UbWM4NGRyZkx6elk5Q1hhS3pfQ3FtSVRHVW9kOUYtSEg2cU1mWUFlbkl1MGhxb3FIdTZzcFhYSThTSVd4bXp6UnB4ZGpkanhBajlnQUVDWkNIUS13cmVuaVl6d1l5a2J3al9pcHF4VWh0eWpBZUp3dUR6M0tKbUVwQUdSU2wwc0lMV1E5VzFkMEoySEJ5WEs4S3l4Zkd2VFdjYkhoRUc5RjA2RmQyb29ZTkY5NjJ4WEtUMUp2THBpTV91VjVCWEV1c1RScVdtOFRLdWFBVTZnZFpNcnB4dl9BRGJoSzRzWWV5NHNsS2VEZVBreWx6M19DRUt6RUV6Vy1fcGlnUXhCNG9raXc1ZG5rSl9mM01IZFFmVHBWdzFRMzEyYkozSHlEYkVTNHNHYUZObF9HODJJU05OM0JZYlZON3V0eUtxYlFUMEZCRlN5UXd5WjdGU3EtYzRlRGN5Rnh5eEFWY2VoOFZNampiWElic3B1S20xbGlJR2lhRVptZXY1anJqbnlFNDN6TWpqejdTQ3NEUmZ4VDc4SXhRVFZ1S3NYeVFmLWlGYVUxS3hvd1pZMG85RTE0LVREdEpXQklvRlNUNXBSN01jSDNzZ0xoQ2k3SjYtQmV1Tg?oc=5",
+   "title": "إدانات لبنانية للعدوان الإسرائيلي.. بري: المستهدف هو لبنان واللبنانيون",
+   "title_en": "Lebanese condemnations of the Israeli aggression.. Berri: the target is Lebanon and the Lebanese",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/episodes-tv/2026/12/27/%D8%A5%D8%AF%D8%A7%D9%86%D8%A7%D8%AA-%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%B9%D8%AF%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A8%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%87%D9%88-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%84/%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9",
+   "published_at": "2026-12-27T11:00:00Z",
+   "via": "google_news",
+   "emotion": 50,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "العدوان الإسرائيلي",
+     "text_en": "the Israeli aggression",
+     "why_ar": "مصطلح إدانة بدل الوصف المحايد",
+     "why_en": "Condemnatory term instead of neutral description"
+    }
+   ],
+   "framing_ar": "تقدم الغارات كاعتداء على لبنان كله عبر الإجماع اللبناني على الإدانة.",
+   "framing_en": "Presents the strikes as an attack on all of Lebanon through unified Lebanese condemnation.",
    "photo": "",
    "photo_tries": 1
   },
   {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5357456",
-   "title": "الجيش اللبناني: غارات إسرائيل على النبي شيت استهدفت «منازل سكنية مدنية»",
-   "title_en": "Lebanese army: Israel's strikes on Nabi Chit targeted \"civilian residential homes\"",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1927036.jpeg.webp?VersionId=mnjQ31R3oIFRwmqS0PxXZtn_Hsx_WyHJ",
-   "published_at": "2026-12-27T17:11:04Z",
-   "via": "rss",
-   "emotion": 35,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "منازل سكنية مدنية",
-     "text_en": "civilian residential homes",
-     "why_ar": "العنوان يتبنى رواية الجيش اللبناني عن الطابع المدني للأهداف.",
-     "why_en": "The headline foregrounds the Lebanese army's civilian framing of the targets."
-    },
-    {
-     "text": "مطلِقاً ادّعاءات كاذبة",
-     "text_en": "making false claims",
-     "why_ar": "اقتباس يتهم إسرائيل بالكذب صراحة.",
-     "why_en": "Quoted line openly accuses Israel of lying."
-    },
-    {
-     "text": "الاحتلال الإسرائيلي",
-     "text_en": "the Israeli occupation",
-     "why_ar": "تسمية تنزع الشرعية عن إسرائيل (اقتباس).",
-     "why_en": "Delegitimising label for Israel (quoted)."
-    }
-   ],
-   "framing_ar": "يبرز نفي الجيش اللبناني للرواية الإسرائيلية مع ربط الغارات بتوتر حزب الله مع الحكومة.",
-   "framing_en": "Highlights the Lebanese army's rebuttal of Israel's account, linking strikes to Hezbollah-government tensions."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5357445",
-   "title": "إسرائيل تستأنف ضرباتها في لبنان وتلمح إلى «إجراءات إضافية»",
-   "title_en": "Israel resumes its strikes in Lebanon and hints at \"additional measures\"",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926919.jpeg.webp?VersionId=QThuoLVUGcuCKmOrW2ppY1FjrRfvU.AU",
-   "published_at": "2026-12-27T16:16:16Z",
-   "via": "rss",
-   "emotion": 45,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "شريكة في كل قطرة دم",
-     "text_en": "a partner in every drop of blood",
-     "why_ar": "اقتباس حاد من حزب الله يحمّل الدولة مسؤولية الدم.",
-     "why_en": "Sharp Hezbollah quote blaming the state for bloodshed."
-    },
-    {
-     "text": "بقبضة من حديد ودون هوادة",
-     "text_en": "with an iron fist and without mercy",
-     "why_ar": "خطاب قوة من وزير الدفاع الإسرائيلي.",
-     "why_en": "Hardline rhetoric from Israel's defence minister."
-    },
-    {
-     "text": "منظمة (حزب الله) الإرهابية",
-     "text_en": "the terrorist organisation Hezbollah",
-     "why_ar": "وصف إسرائيلي منقول يصم الحزب بالإرهاب.",
-     "why_en": "Quoted Israeli label branding Hezbollah terrorist."
-    }
-   ],
-   "framing_ar": "يقدم الغارات كتصعيد في عهد الحكومة الإسرائيلية الجديدة وسط مواجهة حزب الله مع الدولة اللبنانية.",
-   "framing_en": "Presents strikes as escalation under Israel's new government amid Hezbollah's clash with the Lebanese state."
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXBRSFI5S1ZlVk1iYkFzWHpjSkdxVzhNNGpkWnJ4M2hUangtRjMzUU1XX2dQV051R3R4S2l0YVB2SHplYmpfZjloUEpPSnVLdHVYYVJvTkEzMEhNOWlaOGdIMTVjd3JiZjItT0t3R1pXN1dlRDhteG44aUx2blpqZEVndWZ1OFh2YXc?oc=5",
+   "title": "إسرائيل تُشنّ غارات جديدة في لبنان بعد يوم من اغتيال قيادي بحزب الله",
+   "title_en": "Israel launches new strikes in Lebanon a day after assassinating a Hezbollah leader",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/28/idf-lebanon-hezbollah-strike",
+   "published_at": "2026-12-27T20:11:18Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تربط الغارات زمنياً باغتيال قيادي في حزب الله بلغة خبرية.",
+   "framing_en": "Links the strikes in time to a Hezbollah leader's assassination in factual tone.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "sky-news-arabia",
@@ -159,131 +131,165 @@
     {
      "text": "ادعاءات كاذبة",
      "text_en": "false claims",
-     "why_ar": "اقتباس يكذّب الرواية الإسرائيلية.",
-     "why_en": "Quote calling Israel's account false."
+     "why_ar": "اقتباس من بيان الجيش يكذّب الرواية الإسرائيلية",
+     "why_en": "Quoted army statement branding the Israeli account a lie"
+    },
+    {
+     "text": "الاحتلال الإسرائيلي",
+     "text_en": "the Israeli occupation",
+     "why_ar": "تسمية مشحونة منقولة عن الجيش اللبناني",
+     "why_en": "Loaded name quoted from the Lebanese army"
     }
    ],
-   "framing_ar": "يركز على نفي الجيش اللبناني وحصيلة الضحايا التراكمية.",
-   "framing_en": "Focuses on the Lebanese army's denial and the cumulative casualty toll."
+   "framing_ar": "تبرز رواية الجيش اللبناني بأن المستهدف منازل مدنية لا منشآت عسكرية.",
+   "framing_en": "Highlights the Lebanese army's account that civilian homes, not military sites, were hit."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1913900-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B4%D8%B1%D9%82%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%B9%D9%88%D9%86-%D9%8A%D9%86%D8%AF%D8%AF-%D8%A8%D8%AE%D8%B1%D9%82-%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82",
    "title": "غارة إسرائيلية شرقي لبنان.. وعون يندد بخرق الاتفاق",
-   "title_en": "Israeli strike in east Lebanon.. and Aoun condemns breach of agreement",
+   "title_en": "Israeli strike in eastern Lebanon.. and Aoun condemns breach of the agreement",
    "image": "https://www.skynewsarabia.com/images/v4/2026/04/16/1864559/1200/630/1-1864559.jpg",
    "published_at": "2026-12-27T08:40:30Z",
    "via": "rss",
    "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يربط الغارة بمقتل أبو عيسى وبإدانة عون لخرق الاتفاق.",
-   "framing_en": "Links the strike to Abu Issa's killing and Aoun's condemnation of the breach."
+   "framing_ar": "تعرض الغارة ضمن سياق الاغتيال وتنقل الموقفين اللبناني والإسرائيلي.",
+   "framing_en": "Places the strike in the context of the assassination, giving both Lebanese and Israeli statements."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
+   "title": "حزب الله يشيّع قائده العسكري، ويؤكد أن دماءه \"لن تذهب هدراً\"",
+   "title_en": "Hezbollah buries its military commander, and stresses his blood \"will not go in vain\"",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1380/live/99813750-01fe-11f2-a9ee-63164e9a10c6.jpg",
+   "published_at": "2026-12-27T15:29:51Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الشهيد القائد الكبير",
+     "text_en": "the great martyr commander",
+     "why_ar": "اقتباس من حزب الله يضفي القداسة على القتيل",
+     "why_en": "Hezbollah quote sanctifying the dead commander"
+    },
+    {
+     "text": "قرارات الحكومة الجائرة",
+     "text_en": "the government's unjust decisions",
+     "why_ar": "اقتباس يدين الحكومة اللبنانية",
+     "why_en": "Quote condemning the Lebanese government"
+    }
+   ],
+   "framing_ar": "تركز على تشييع شرف وتوترات حزب الله الداخلية مع عرض مواقف متعددة.",
+   "framing_en": "Focuses on Sharaf's funeral and Hezbollah's domestic standoff, citing multiple sides."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D8%B9-%D8%A8%D8%B9%D8%AF-%D9%85%D9%82%D8%AA%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%81%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
    "title": "لبنان: غارات إسرائيلية على البقاع بعد مقتل قيادي عسكري في حزب الله",
-   "title_en": "Lebanon: Israeli strikes on the Bekaa after a Hezbollah military commander is killed",
+   "title_en": "Lebanon: Israeli strikes on Bekaa after killing of a Hezbollah military leader",
    "image": "https://s.france24.com/media/display/c282dff8-0200-11f2-81f3-216aed18483f/w:1024/p:16x9/AR-20261227-150209-150411-CS.jpg",
    "published_at": "2026-12-27T14:35:35Z",
    "via": "rss",
    "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تغطية إخبارية مقتضبة تذكر موقف عون واستئناف الرحلات.",
-   "framing_en": "Brief news report noting Aoun's position and resumed flights."
+   "framing_ar": "تقرير خبري موجز يربط الغارات بمقتل القيادي وموقف عون.",
+   "framing_en": "Brief news report linking the strikes to the commander's killing and Aoun's reaction."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D9%83%D9%88%D8%A8%D8%A7-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%AA%D8%AA%D8%B9%D9%87%D9%91%D8%AF-%D8%A8%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B6%D8%BA%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AA%D8%AF%D8%AE%D9%91%D9%84-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
    "title": "غارات إسرائيلية على البقاع اللبناني وترقّب لموقف حزب الله",
-   "title_en": "Israeli strikes on Lebanon's Bekaa as Hezbollah's response is awaited",
+   "title_en": "Israeli strikes on Lebanon's Bekaa and anticipation of Hezbollah's stance",
    "image": "https://s.france24.com/media/display/caf37bc4-01f7-11f2-82aa-c96e65c7c051/w:1024/p:16x9/AR-20261227-130320-130702-CS.jpg",
    "published_at": "2026-12-27T13:44:53Z",
    "via": "rss",
    "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يركز على ترقب رد حزب الله ومصير احتجاجاته.",
-   "framing_en": "Focuses on awaiting Hezbollah's response and the fate of its protests."
+   "framing_ar": "تؤطر الحدث كترقب لرد حزب الله ومصير احتجاجاته.",
+   "framing_en": "Frames the event around waiting for Hezbollah's response and its protests."
   },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BYm1DVFhVTEJvQWU0OUZKTnFmbG1XdDhwTWV5OG93RVVuNXN6cEdJbFBKbmF1MlBSSkwxMXBGR0I1OWFwS2ZXdzRiMVE0eXpqWkVoRVFaeTNUYllrLUd6RzgzZDlybWpRQTF1NA?oc=5",
    "title": "غداة مقتل أبو عيسى.. إسرائيل تقصف معاقل حزب الله شرقي لبنان",
-   "title_en": "A day after Abu Issa's killing.. Israel bombs Hezbollah strongholds in east Lebanon",
+   "title_en": "A day after Abu Issa's killing.. Israel bombs Hezbollah strongholds in eastern Lebanon",
    "image": "",
    "publisher_url": "https://al-ain.com/article/lebanon-israel-hizboallah-strikes",
    "photo": "https://cdn.al-ain.com/images/2026/12/27/204-133650-lebanon-israel-hizboallah-strikes_700x400.jpg",
    "published_at": "2026-12-27T09:36:50Z",
    "via": "google_news",
-   "emotion": 35,
-   "emotion_label": "charged",
+   "emotion": 30,
+   "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "تقصف معاقل حزب الله",
-     "text_en": "bombs Hezbollah strongholds",
-     "why_ar": "يقدم المناطق المستهدفة كمواقع للحزب لا كأماكن مدنية.",
-     "why_en": "Casts the targeted areas as Hezbollah sites rather than civilian places."
+     "text": "معاقل حزب الله",
+     "text_en": "Hezbollah strongholds",
+     "why_ar": "يتبنى وصف المناطق المستهدفة كأهداف لحزب الله",
+     "why_en": "Adopts a description of targeted areas as Hezbollah targets"
     }
    ],
-   "framing_ar": "يقدم الغارات كضربات على مواقع حزب الله مع إيراد إدانة عون.",
-   "framing_en": "Frames strikes as hits on Hezbollah positions while citing Aoun's condemnation."
+   "framing_ar": "تقدم الغارات كضربات لمواقع حزب الله مع نقل إدانة عون.",
+   "framing_en": "Presents the strikes as hits on Hezbollah sites, while quoting Aoun's condemnation."
   },
   {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxNOWd2ZURFZC1jUE8tdzItLXdYU1owenYwazNSb25YdGRMWFBaeExMbDE5VzBUaGFpb0FVNHIyV0l1TnFMei1LaDg1SXVXRjQtQi13ek1vaENwMDBFa0NQYnRZMWlVc1JaQzhvZXpRbnBWaS1XV3RUY3g1QmVibUZaSHhkc3NFNGtpODNwU01aRHZYYmRYNTl1ODZoWXNYTHZ3SE5NcTdoc2g1YmNFX3U4czcwb1RSLVZUMmpFZE44QmRCYmxLUXdrUXJEVWlvTm9lN3Q0cFVUY24tbkVscWxRUnZNRUFEYXVLUVhCNFZaaW5xeDJuVVBGVHcwcVhsQ3RLa2hEOXoybXlkdlZ4bE9DMGp4VW1uMmlPa2tMbUUydEY0Uno0RGxQNXdVdzlwQkVLVWdOZTVtVy1jZVBITzRrMDVQeUVXZG10YUlIdGZJMkVqQ1FOOEp5SHg5NDhhY3Z4cGlpUUxUWjNlZ0NPd2hHTGxFZXdnVFhLSnhxS0d0Um4tdGhJV2otUGZrOWRfcVhEYlQwcG1ObFhtSWVTTkRlUnBqWm5PVlZqTEpPcEM5M2wwbmRHdXNaRjlPc1V2c29LRWxic0NZYU1MWXM5UlZ2TjdTaUhZakNtRW9ySFc5ZnRjaHlIek90QUExemRnTVhl?oc=5",
-   "title": "لبنان: اعتداءات إسرائيلية على سهل النبي شيت في البقاع.. وقصف مدفعي جنوباً",
-   "title_en": "Lebanon: Israeli aggressions on the Nabi Chit plain in the Bekaa.. and artillery shelling in the south",
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtakdkdWJDNzlLemtGam1uVUNSdEtmSk9DdUUtNG1zN29GVGlvWEttY0hNbUhoLVBYX19tTTB3Z1hqbXBac2ZQaWZNWnhGZDc1LW1FaDVJUWp6c1E1?oc=5",
+   "title": "تصعيد خارج الجنوب.. عون يحذر إسرائيل من تداعيات توسيع الضربات",
+   "title_en": "Escalation beyond the south.. Aoun warns Israel of consequences of expanding strikes",
    "image": "",
-   "publisher_url": "https://www.almayadeen.net/news/politics/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%B3%D9%87%D9%84-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D8%B4%D9%8A%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D8%B9-%D9%88%D9%82%D8%B5%D9%81-%D9%85%D8%AF",
-   "published_at": "2026-12-27T09:00:10Z",
+   "published_at": "2026-12-27T08:53:37Z",
    "via": "google_news",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "اعتداءات إسرائيلية",
-     "text_en": "Israeli aggressions",
-     "why_ar": "تصف الغارات كعدوان غير مشروع.",
-     "why_en": "Describes the strikes as illegitimate aggression."
-    }
-   ],
-   "framing_ar": "يقدم الغارات كعدوان إسرائيلي على لبنان.",
-   "framing_en": "Frames the strikes as Israeli aggression against Lebanon.",
-   "photo": "",
-   "photo_tries": 1
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تؤطر الغارات كتوسيع جغرافي للتصعيد عبر تحذير عون.",
+   "framing_en": "Frames the strikes as a geographic widening of escalation via Aoun's warning."
   },
   {
    "outlet_id": "makan-33",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84bjVXNXpSV3JfRUhrd280U2ZlNlJRWGQ2WEpDUTh1T0VFRUxocjd5Uk9LTEJ3b0stSnY2OGR0dng1T2dZczdkS09fQ1ZISGlWczZIQ3B4TktqTHZRMU05T21wZVZINVFsUUM1Z2NkNWc2Yjg?oc=5",
    "title": "جيش الدفاع: إنذار بالإخلاء لسكان مبنى في قرية النبي شيت في البقاع اللبناني",
-   "title_en": "The Defence Army: evacuation warning to residents of a building in the village of Nabi Chit in the Lebanese Bekaa",
+   "title_en": "The Defence Army: evacuation warning for residents of a building in Nabi Chit village in Lebanon's Bekaa",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11693/1134236/",
+   "photo": "https://www.kan.org.il/media/yivpgbyi/%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d8%a7%d9%84%d9%86%d8%a7%d8%b7%d9%82%d8%a9-%d8%a8%d9%84%d8%b3%d8%a7%d9%86-%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a8%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-27-%d9%83%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d9%88%d9%84-2026.jpg?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-27T07:04:12Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 35,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
+     "text": "أنشطته الإرهابية",
+     "text_en": "its terrorist activities",
+     "why_ar": "يصم حزب الله بالإرهاب لتبرير الضربات",
+     "why_en": "Labels Hezbollah terrorist to justify the strikes"
+    },
+    {
+     "text": "يضطرّ إلى التحرّك",
+     "text_en": "is forced to act",
+     "why_ar": "يقدم الضربات كرد اضطراري",
+     "why_en": "Casts the strikes as a reluctant necessity"
+    },
+    {
      "text": "جيش الدفاع",
      "text_en": "the Defence Army",
-     "why_ar": "التسمية الرسمية الإسرائيلية التي تؤطر الجيش كقوة دفاعية.",
-     "why_en": "Official Israeli name framing the army as defensive."
+     "why_ar": "تسمية رسمية إسرائيلية تبرز الطابع الدفاعي",
+     "why_en": "Official Israeli name stressing a defensive role"
     }
    ],
-   "framing_ar": "يقدم الحدث من زاوية إنذار الجيش الإسرائيلي للسكان.",
-   "framing_en": "Presents the event through the Israeli army's warning to residents.",
-   "photo": "",
-   "photo_tries": 1
+   "framing_ar": "تقدم الغارات كإجراء مضطر ضد بنى حزب الله مع حرص على سلامة السكان.",
+   "framing_en": "Presents the strikes as a forced measure against Hezbollah infrastructure with care for residents' safety."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "شنّت إسرائيل يوم الأحد غارات على مبنى في بلدة النبي شيت في البقاع شرق لبنان.",
-   "text_en": "Israel carried out strikes on Sunday on a building in Nabi Chit in Lebanon's eastern Bekaa.",
+   "text_ar": "شنت إسرائيل يوم الأحد غارات على بلدة النبي شيت في البقاع شرقي لبنان.",
+   "text_en": "Israel carried out strikes on Sunday on the town of Nabi Chit in the Bekaa, eastern Lebanon.",
    "highlights_ar": [
     "إسرائيل",
     "الأحد",
@@ -296,7 +302,19 @@
    ]
   },
   {
-   "text_ar": "سبقت الغارة على النبي شيت إنذار بالإخلاء أصدره الجيش الإسرائيلي.",
+   "text_ar": "جاءت الغارات غداة مقتل القائد العسكري لحزب الله محمد علي شرف (أبو عيسى) في غارة على دوحة الحص جنوبي بيروت.",
+   "text_en": "The strikes came a day after Hezbollah military commander Mohammed Ali Sharaf (Abu Issa) was killed in a strike on Dawhat al-Hoss south of Beirut.",
+   "highlights_ar": [
+    "القائد العسكري لحزب الله محمد علي شرف",
+    "دوحة الحص"
+   ],
+   "highlights_en": [
+    "Hezbollah military commander Mohammed Ali Sharaf",
+    "Dawhat al-Hoss"
+   ]
+  },
+  {
+   "text_ar": "سبق الغارة على النبي شيت إنذار بالإخلاء من الجيش الإسرائيلي.",
    "text_en": "The Nabi Chit strike was preceded by an evacuation warning from the Israeli army.",
    "highlights_ar": [
     "إنذار بالإخلاء",
@@ -308,76 +326,93 @@
    ]
   },
   {
-   "text_ar": "جاءت الغارات غداة مقتل القائد العسكري لحزب الله محمد علي شرف بغارة إسرائيلية قرب بيروت.",
-   "text_en": "The strikes came a day after Hezbollah military commander Mohammad Ali Sharaf was killed in an Israeli strike near Beirut.",
+   "text_ar": "ندد الرئيس جوزيف عون بالغارات واعتبرها تصعيداً خطيراً وخرقاً للاتفاق.",
+   "text_en": "President Joseph Aoun condemned the strikes as a serious escalation and a breach of the agreement.",
    "highlights_ar": [
-    "محمد علي شرف",
-    "قرب بيروت"
+    "الرئيس جوزيف عون",
+    "تصعيداً خطيراً"
    ],
    "highlights_en": [
-    "Mohammad Ali Sharaf",
-    "near Beirut"
-   ]
-  },
-  {
-   "text_ar": "امتدت الغارات إلى السلسلة الشرقية وجنوب لبنان.",
-   "text_en": "Strikes also extended to the eastern mountain range and south Lebanon.",
-   "highlights_ar": [
-    "السلسلة الشرقية"
-   ],
-   "highlights_en": [
-    "eastern mountain range",
-    "south Lebanon"
+    "President Joseph Aoun",
+    "serious escalation"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الغارات استهدفت منشآت ومواقع عسكرية تابعة لحزب الله.",
-   "claim_en": "The strikes targeted Hezbollah military facilities and sites.",
+   "claim_ar": "الغارة على النبي شيت استهدفت بنى تحتية أو مستودعاً عسكرياً لحزب الله",
+   "claim_en": "The Nabi Chit strike targeted Hezbollah military infrastructure or a weapons depot",
    "asserted_by": [
+    "israel",
     "uae"
    ],
    "disputed_by": [
-    "saudi-arabia",
     "uae"
    ],
    "asserted_by_outlets": [
-    "al-ain-news"
+    "al-ain-news",
+    "makan-33"
    ],
    "disputed_by_outlets": [
-    "asharq-al-awsat",
     "sky-news-arabia"
    ]
   },
   {
-   "claim_ar": "الغارات تشكل خرقاً للاتفاق الإطاري ولوقف إطلاق النار.",
-   "claim_en": "The strikes are a breach of the framework agreement and the ceasefire.",
+   "claim_ar": "الغارات رد مضطر على استمرار أنشطة حزب الله",
+   "claim_en": "The strikes were a forced response to Hezbollah's continuing activity",
    "asserted_by": [
-    "european",
-    "uae"
+    "israel"
    ],
    "disputed_by": [
-    "saudi-arabia"
+    "european",
+    "iran-allies",
+    "uae"
    ],
    "asserted_by_outlets": [
-    "al-ain-news",
-    "france-24-arabic",
-    "sky-news-arabia"
+    "makan-33"
    ],
    "disputed_by_outlets": [
-    "asharq-al-awsat"
+    "al-mayadeen",
+    "bbc-news-arabic",
+    "erem-news",
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "عدد الغارات على مرتفعات الشعرة: 15 غارة مقابل أكثر من 17 غارة",
+   "claim_en": "Number of strikes on the Shaara heights: 15 versus more than 17",
+   "asserted_by": [
+    "israel"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "makan-33"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news"
    ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "الضربات الإسرائيلية",
+   "concept_ar": "الغارات الإسرائيلية",
    "concept_en": "The Israeli strikes",
    "terms": [
     {
-     "term": "اعتداءات",
-     "term_en": "aggressions",
+     "term": "العدوان الإسرائيلي",
+     "term_en": "Israeli aggression",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "الاعتداء الإسرائيلي الأعنف",
+     "term_en": "the most violent Israeli assault",
      "camps": [
       "iran-allies"
      ],
@@ -387,60 +422,113 @@
     },
     {
      "term": "غارات",
-     "term_en": "air strikes",
+     "term_en": "strikes",
      "camps": [
       "european",
-      "saudi-arabia",
+      "israel",
       "uae",
       "united-states"
      ],
      "outlets": [
-      "asharq-al-awsat",
+      "al-ain-news",
+      "bbc-news-arabic",
       "cnn-arabic",
       "france-24-arabic",
+      "makan-33",
       "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "تقصف معاقل حزب الله",
-     "term_en": "bombs Hezbollah strongholds",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
      ]
     }
    ]
   },
   {
-   "concept_ar": "مقتل محمد علي شرف",
-   "concept_en": "The killing of Mohammad Ali Sharaf",
+   "concept_ar": "قتل محمد علي شرف",
+   "concept_en": "The killing of Mohammed Ali Sharaf",
    "terms": [
     {
      "term": "اغتيال",
      "term_en": "assassination",
      "camps": [
-      "saudi-arabia",
+      "european",
       "uae",
       "united-states"
      ],
      "outlets": [
-      "asharq-al-awsat",
+      "bbc-news-arabic",
       "cnn-arabic",
       "sky-news-arabia"
      ]
     },
     {
      "term": "مقتل",
-     "term_en": "killing/death",
+     "term_en": "killing",
      "camps": [
       "european",
       "uae"
      ],
      "outlets": [
       "al-ain-news",
+      "bbc-news-arabic",
       "france-24-arabic"
+     ]
+    },
+    {
+     "term": "الشهيد القائد الكبير",
+     "term_en": "the great martyr commander",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الهدف في النبي شيت",
+   "concept_en": "The target in Nabi Chit",
+   "terms": [
+    {
+     "term": "بنى تحتية عسكرية تابعة لحزب الله",
+     "term_en": "Hezbollah military infrastructure",
+     "camps": [
+      "israel",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "makan-33"
+     ]
+    },
+    {
+     "term": "معاقل حزب الله",
+     "term_en": "Hezbollah strongholds",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "منازل سكنية مدنية",
+     "term_en": "civilian residential homes",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "مبنى",
+     "term_en": "a building",
+     "camps": [
+      "european",
+      "uae"
+     ],
+     "outlets": [
+      "france-24-arabic",
+      "sky-news-arabia"
      ]
     }
    ]
@@ -463,12 +551,12 @@
      "term": "الجيش الإسرائيلي",
      "term_en": "the Israeli army",
      "camps": [
-      "saudi-arabia",
+      "european",
       "uae"
      ],
      "outlets": [
       "al-ain-news",
-      "asharq-al-awsat",
+      "bbc-news-arabic",
       "sky-news-arabia"
      ]
     },
@@ -476,46 +564,25 @@
      "term": "الاحتلال الإسرائيلي",
      "term_en": "the Israeli occupation",
      "camps": [
-      "saudi-arabia",
       "uae"
      ],
      "outlets": [
-      "asharq-al-awsat",
       "sky-news-arabia"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "المباني المستهدفة في النبي شيت",
-   "concept_en": "The buildings hit in Nabi Chit",
-   "terms": [
-    {
-     "term": "منازل سكنية مدنية",
-     "term_en": "civilian residential homes",
-     "camps": [
-      "saudi-arabia",
-      "uae"
-     ],
-     "outlets": [
-      "asharq-al-awsat",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "معاقل حزب الله",
-     "term_en": "Hezbollah strongholds",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
      ]
     }
    ]
   }
  ],
  "blame_map": [
+  {
+   "camp": "iran-allies",
+   "villain_ar": "إسرائيل",
+   "villain_en": "Israel",
+   "victim_ar": "لبنان واللبنانيون",
+   "victim_en": "Lebanon and the Lebanese",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
   {
    "camp": "united-states",
    "villain_ar": "لا أحد",
@@ -526,20 +593,11 @@
    "hero_en": "none"
   },
   {
-   "camp": "saudi-arabia",
-   "villain_ar": "إسرائيل لضربها منازل مدنية، وحزب الله لتصعيده ضد الدولة",
-   "villain_en": "Israel for hitting civilian homes, and Hezbollah for escalating against the state",
-   "victim_ar": "عائلة عسكريين لبنانيين والدولة اللبنانية",
-   "victim_en": "A Lebanese soldiers' family and the Lebanese state",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
    "camp": "uae",
-   "villain_ar": "إسرائيل لخرقها الاتفاق (سكاي نيوز)؛ حزب الله كهدف مشروع (العين)",
-   "villain_en": "Israel for breaching the agreement (Sky News); Hezbollah as the target (Al-Ain)",
-   "victim_ar": "لبنان وسيادته والمدنيون",
-   "victim_en": "Lebanon, its sovereignty and civilians",
+   "villain_ar": "إسرائيل بحسب المسؤولين اللبنانيين المقتبسين",
+   "villain_en": "Israel, per quoted Lebanese officials",
+   "victim_ar": "سكان النبي شيت وسيادة لبنان",
+   "victim_en": "Nabi Chit residents and Lebanon's sovereignty",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -547,35 +605,26 @@
    "camp": "european",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "iran-allies",
-   "villain_ar": "إسرائيل",
-   "villain_en": "Israel",
-   "victim_ar": "لبنان والبقاع",
-   "victim_en": "Lebanon and the Bekaa",
+   "victim_ar": "قتلى غارة دوحة الحص",
+   "victim_en": "those killed in the Dawhat al-Hoss strike",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "israel",
-   "villain_ar": "حزب الله ضمناً",
-   "villain_en": "Hezbollah, implicitly",
+   "villain_ar": "حزب الله",
+   "villain_en": "Hezbollah",
    "victim_ar": "لا أحد",
    "victim_en": "none",
-   "hero_ar": "جيش الدفاع الذي ينذر السكان",
-   "hero_en": "The Israeli army warning residents"
+   "hero_ar": "جيش الدفاع الإسرائيلي",
+   "hero_en": "the Israeli army"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "al-mayadeen",
-   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah is the targeted party).",
-   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله هو الطرف المستهدف)."
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, an Iranian ally, is the target; Iran condemned the killing).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف إيران، هو الجهة المستهدفة، وإيران نددت بالاغتيال)."
   },
   {
    "outlet_id": "makan-33",
@@ -584,89 +633,35 @@
   }
  ],
  "quiz": {
-  "article_index": 8,
-  "outlet_id": "al-mayadeen",
-  "camp": "iran-allies",
-  "headline": "لبنان: اعتداءات إسرائيلية على سهل النبي شيت في البقاع.. وقصف مدفعي جنوباً",
-  "headline_en": "Lebanon: Israeli aggressions on the Nabi Chit plain in the Bekaa.. and artillery shelling in the south",
-  "why_en": "The headline calls the strikes \"اعتداءات\" (aggressions) instead of the neutral \"غارات\" (strikes), a term typical of outlets aligned with Hezbollah and its allies.",
-  "why_ar": "يستخدم العنوان كلمة «اعتداءات» بدلاً من الكلمة المحايدة «غارات»، وهو تعبير شائع لدى وسائل الإعلام القريبة من حزب الله وحلفائه."
- },
- "blindspot_check": {
-  "checked": true,
-  "found": [],
-  "blindspot": {
-   "kind": "ignored",
-   "camps": [
-    "qatar"
-   ],
-   "note_en": "Widely covered, but our search of Qatari-backed outlets we track found no report.",
-   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام المدعومة من قطر التي نتابعها لم يعثر على أي تقرير عنها."
-  },
-  "missing_camps": [
-   "qatar",
-   "independent"
-  ]
+  "article_index": 10,
+  "outlet_id": "makan-33",
+  "camp": "israel",
+  "headline": "جيش الدفاع: إنذار بالإخلاء لسكان مبنى في قرية النبي شيت في البقاع اللبناني",
+  "headline_en": "The Defence Army: evacuation warning for residents of a building in Nabi Chit village in Lebanon's Bekaa",
+  "why_en": "The headline uses \"جيش الدفاع\" (Defense Army), the Israeli military's own name for itself, and frames the event as an evacuation warning to residents rather than as a strike.",
+  "why_ar": "يستخدم العنوان تسمية \"جيش الدفاع\" التي يطلقها الجيش الإسرائيلي على نفسه، ويقدّم الحدث بوصفه إنذاراً بالإخلاء للسكان لا بوصفه غارة."
  },
  "visuals": {
-  "summary_en": "Asharq Al-Awsat and Sky News Arabia showed the flattened Nabi Chit site, with Asharq Al-Awsat adding mourners holding posters of the slain commander and Sky News adding President Aoun. France 24 showed a night-time strike scene and a Hezbollah gathering behind its correspondent, while Al-Ain showed a burning residential building whose location is unclear.",
-  "summary_ar": "عرضت الشرق الأوسط وسكاي نيوز عربية موقع النبي شيت المدمّر، وأضافت الشرق الأوسط صورة معزّيات يحملن صور القائد القتيل، فيما أضافت سكاي نيوز صورة الرئيس عون. وعرضت فرانس 24 مشهداً ليلياً لموقع غارة وتجمعاً لحزب الله خلف مراسلها، بينما عرضت العين الإخبارية مبنى سكنياً مشتعلاً موقعه غير واضح.",
+  "summary_en": "UAE outlets showed damaged buildings and Lebanon's president, European outlets showed the Hezbollah commander's funeral, mourners and a strike site at night, and Israel's Makan 33 used the Israeli army's evacuation map. The photos range from destruction and official reaction to Hezbollah's own ceremonies and the Israeli military's framing of the target.",
+  "summary_ar": "عرضت المنابر الإماراتية مبانيَ متضررة والرئيس اللبناني، فيما عرضت المنابر الأوروبية تشييع القائد العسكري لحزب الله والمشيّعين وموقع غارة ليلاً، واستخدمت مكان 33 الإسرائيلية خريطة الإخلاء الصادرة عن الجيش الإسرائيلي. تتراوح الصور بين الدمار والموقف الرسمي، ومراسم حزب الله، وتأطير الجيش الإسرائيلي للهدف.",
   "by_camp": [
    {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat paired the rubble at Nabi Chit with women mourning Hezbollah commander Sharaf.",
-    "line_ar": "قرنت الشرق الأوسط ركام النبي شيت بصورة نساء يعزّين بقائد حزب الله شرف."
-   },
-   {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed the damaged Nabi Chit building and President Aoun, while Al-Ain showed a burning apartment block at night.",
-    "line_ar": "عرضت سكاي نيوز عربية مبنى النبي شيت المتضرر والرئيس عون، فيما عرضت العين مبنى سكنياً يحترق ليلاً."
+    "line_en": "Sky News Arabia and Al-Ain showed rubble and burning buildings, alongside Lebanon's president as the official voice of condemnation.",
+    "line_ar": "عرضت سكاي نيوز عربية والعين الإخبارية ركاماً ومباني مشتعلة، إلى جانب الرئيس اللبناني بوصفه صوت التنديد الرسمي."
    },
    {
     "camp": "european",
-    "line_en": "France 24 showed rescuers at a night strike site and a Hezbollah mourning gathering behind its correspondent.",
-    "line_ar": "عرضت فرانس 24 مسعفين في موقع غارة ليلاً وتجمع عزاء لحزب الله خلف مراسلها."
+    "line_en": "BBC Arabic and France 24 focused on Hezbollah's funeral, with masked uniformed men and large crowds of mourners, plus a night-time strike scene.",
+    "line_ar": "ركزت بي بي سي عربي وفرانس 24 على تشييع حزب الله، مع عناصر ملثمين بالزي العسكري وحشود كبيرة من المشيّعين، إضافة إلى مشهد ليلي لموقع غارة."
+   },
+   {
+    "camp": "israel",
+    "line_en": "Makan 33 used the Israeli army's evacuation map, which presents the target as a marked Hezbollah facility.",
+    "line_ar": "استخدمت مكان 33 خريطة الإخلاء الصادرة عن الجيش الإسرائيلي، والتي تقدّم الهدف بوصفه منشأة محددة تابعة لحزب الله."
    }
   ],
   "images": [
-   {
-    "article_index": 1,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1927036.jpeg.webp?VersionId=mnjQ31R3oIFRwmqS0PxXZtn_Hsx_WyHJ",
-    "article_url": "https://aawsat.com/node/5357456",
-    "depicts": [
-     "destruction"
-    ],
-    "description_en": "A field of rubble and a crater beside a partly collapsed concrete building in daylight.",
-    "description_ar": "ركام وحفرة بجانب مبنى خرساني منهار جزئياً في وضح النهار.",
-    "emphasis_en": "Puts the scale of physical destruction at the strike site at the centre.",
-    "emphasis_ar": "يضع حجم الدمار المادي في موقع الغارة في الواجهة.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 2,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926919.jpeg.webp?VersionId=QThuoLVUGcuCKmOrW2ppY1FjrRfvU.AU",
-    "article_url": "https://aawsat.com/node/5357445",
-    "depicts": [
-     "crowds_protest"
-    ],
-    "description_en": "Women in black hold Hezbollah flags and posters of the slain commander at a mourning gathering.",
-    "description_ar": "نساء بالسواد يحملن أعلام حزب الله وصور القائد القتيل في مجلس عزاء.",
-    "emphasis_en": "Shows the killed commander and his supporters' grief rather than the strikes themselves.",
-    "emphasis_ar": "يُظهر القائد القتيل وحزن مناصريه بدلاً من الغارات نفسها.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
    {
     "article_index": 3,
     "outlet_id": "sky-news-arabia",
@@ -676,10 +671,10 @@
     "depicts": [
      "destruction"
     ],
-    "description_en": "A man walks over rubble next to a gutted two-storey concrete building.",
-    "description_ar": "رجل يسير فوق الركام بجانب مبنى خرساني من طابقين مدمّر.",
-    "emphasis_en": "Shows the hit structure as a damaged building, in line with the army's civilian-home account.",
-    "emphasis_ar": "يُظهر المبنى المستهدف كمبنى متضرر، بما يتماشى مع رواية الجيش عن منازل مدنية.",
+    "description_en": "A partly collapsed concrete building surrounded by rubble, with a man walking across the debris.",
+    "description_ar": "مبنى خرساني منهار جزئياً تحيط به الأنقاض، ورجل يسير فوق الركام.",
+    "emphasis_en": "Puts the physical damage at the strike site at the centre.",
+    "emphasis_ar": "يضع الدمار المادي في موقع الغارة في الواجهة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -695,10 +690,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "President Joseph Aoun stands at a podium beside the Lebanese flag.",
-    "description_ar": "الرئيس جوزاف عون يقف خلف منصة بجانب العلم اللبناني.",
-    "emphasis_en": "Puts the Lebanese state's official response at the centre.",
-    "emphasis_ar": "يضع الموقف الرسمي للدولة اللبنانية في الواجهة.",
+    "description_en": "Lebanon's president speaking at a podium beside the Lebanese flag.",
+    "description_ar": "الرئيس اللبناني يتحدث من منصة إلى جانب العلم اللبناني.",
+    "emphasis_en": "Foregrounds the Lebanese state's official reaction to the strikes.",
+    "emphasis_ar": "يبرز الموقف الرسمي للدولة اللبنانية من الغارات.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -709,20 +704,20 @@
    },
    {
     "article_index": 5,
-    "outlet_id": "france-24-arabic",
+    "outlet_id": "bbc-news-arabic",
     "camp": "european",
-    "url": "https://s.france24.com/media/display/c282dff8-0200-11f2-81f3-216aed18483f/w:1024/p:16x9/AR-20261227-150209-150411-CS.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D8%B9-%D8%A8%D8%B9%D8%AF-%D9%85%D9%82%D8%AA%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%81%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1380/live/99813750-01fe-11f2-a9ee-63164e9a10c6.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
     "depicts": [
-     "destruction",
-     "casualties"
+     "fighters_weapons",
+     "other"
     ],
-    "description_en": "At night, rescue workers and men stand by debris and white-wrapped objects, possibly covered remains.",
-    "description_ar": "ليلاً، يقف مسعفون ورجال قرب حطام وأشياء ملفوفة بالأبيض قد تكون رفاتاً مغطاة.",
-    "emphasis_en": "Puts the immediate aftermath and possible loss of life at the centre.",
-    "emphasis_ar": "يضع اللحظات التالية للغارة والخسائر البشرية المحتملة في الواجهة.",
-    "intensity": 2,
-    "graphic": true,
+    "description_en": "Masked men in camouflage holding yellow Hezbollah flags stand beside a flower-covered coffin draped in yellow.",
+    "description_ar": "رجال ملثمون بزي مموّه يحملون رايات حزب الله الصفراء بجانب نعش مغطى بالأصفر وعليه الزهور.",
+    "emphasis_en": "Shows the dead commander's side as an organised, uniformed force in mourning.",
+    "emphasis_ar": "يُظهر جهة القائد القتيل قوةً منظمة بزي عسكري في حالة حداد.",
+    "intensity": 1,
+    "graphic": false,
     "children_harmed": false,
     "older_photo": null,
     "matches_story": "yes"
@@ -731,17 +726,17 @@
     "article_index": 6,
     "outlet_id": "france-24-arabic",
     "camp": "european",
-    "url": "https://s.france24.com/media/display/caf37bc4-01f7-11f2-82aa-c96e65c7c051/w:1024/p:16x9/AR-20261227-130320-130702-CS.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D9%83%D9%88%D8%A8%D8%A7-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%AA%D8%AA%D8%B9%D9%87%D9%91%D8%AF-%D8%A8%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B6%D8%BA%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AA%D8%AF%D8%AE%D9%91%D9%84-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
+    "url": "https://s.france24.com/media/display/c282dff8-0200-11f2-81f3-216aed18483f/w:1024/p:16x9/AR-20261227-150209-150411-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D8%B9-%D8%A8%D8%B9%D8%AF-%D9%85%D9%82%D8%AA%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%81%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
     "depicts": [
-     "crowds_protest",
+     "destruction",
      "other"
     ],
-    "description_en": "A correspondent appears beside footage of a large Hezbollah mourning gathering with clerics in front rows.",
-    "description_ar": "مراسل يظهر بجانب لقطات تجمع عزاء كبير لحزب الله ورجال دين في الصفوف الأمامية.",
-    "emphasis_en": "Frames the story through Hezbollah's mobilisation and live reporting.",
-    "emphasis_ar": "يقدّم الخبر من خلال حشد حزب الله والتغطية المباشرة.",
-    "intensity": 0,
+    "description_en": "A night scene of a strike site with scattered debris, onlookers and a rescue worker in a high-visibility vest.",
+    "description_ar": "مشهد ليلي لموقع غارة مع حطام متناثر ومتجمهرين ومسعف يرتدي سترة عاكسة.",
+    "emphasis_en": "Puts the immediate aftermath of a strike and the rescue response in view.",
+    "emphasis_ar": "يضع أمام القارئ ما خلّفته الغارة مباشرة وعمل فرق الإسعاف.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
@@ -749,6 +744,26 @@
    },
    {
     "article_index": 7,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/caf37bc4-01f7-11f2-82aa-c96e65c7c051/w:1024/p:16x9/AR-20261227-130320-130702-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D9%83%D9%88%D8%A8%D8%A7-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%AA%D8%AA%D8%B9%D9%87%D9%91%D8%AF-%D8%A8%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B6%D8%BA%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AA%D8%AF%D8%AE%D9%91%D9%84-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
+    "depicts": [
+     "crowds_protest",
+     "other"
+    ],
+    "description_en": "A broadcast frame of a Beirut correspondent next to footage of a large mourning gathering with clerics and Hezbollah flags.",
+    "description_ar": "لقطة بث لمراسل في بيروت إلى جانب مشاهد لحشد كبير من المشيّعين بينهم رجال دين ورايات حزب الله.",
+    "emphasis_en": "Highlights the size of Hezbollah's public mourning while the reaction is awaited.",
+    "emphasis_ar": "يبرز حجم الحداد الشعبي لدى حزب الله في ظل ترقّب ردّه.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 8,
     "outlet_id": "al-ain-news",
     "camp": "uae",
     "url": "https://cdn.al-ain.com/images/2026/12/27/204-133650-lebanon-israel-hizboallah-strikes_700x400.jpg",
@@ -757,15 +772,34 @@
      "destruction",
      "crowds_protest"
     ],
-    "description_en": "A residential building burns at night as a crowd gathers below; the location is not identifiable.",
-    "description_ar": "مبنى سكني يحترق ليلاً وحشد يتجمع أسفله؛ الموقع غير محدد.",
-    "emphasis_en": "Shows a dramatic fire scene that may not be from this event.",
-    "emphasis_ar": "يعرض مشهد حريق لافت قد لا يكون من هذا الحدث.",
+    "description_en": "A damaged apartment building on fire at night, with a crowd gathered in the street; the location is not clear.",
+    "description_ar": "مبنى سكني متضرر تشتعل فيه النيران ليلاً وحشد متجمع في الشارع، والمكان غير واضح.",
+    "emphasis_en": "Conveys a fiery strike on a residential area, though it may not be from this event.",
+    "emphasis_ar": "ينقل صورة قصف مشتعل لمنطقة سكنية، وإن كانت قد لا تعود إلى هذا الحدث.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
     "matches_story": "unclear"
+   },
+   {
+    "article_index": 10,
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/yivpgbyi/%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d8%a7%d9%84%d9%86%d8%a7%d8%b7%d9%82%d8%a9-%d8%a8%d9%84%d8%b3%d8%a7%d9%86-%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a8%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-27-%d9%83%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d9%88%d9%84-2026.jpg?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11693/1134236/",
+    "depicts": [
+     "map_graphic"
+    ],
+    "description_en": "An Israeli army evacuation warning showing a satellite map of Nabi Chit with one building marked in red.",
+    "description_ar": "إنذار إخلاء من الجيش الإسرائيلي يعرض خريطة بالأقمار الصناعية للنبي شيت مع مبنى محدد بالأحمر.",
+    "emphasis_en": "Presents the target through the Israeli military's own framing, as a specific Hezbollah site.",
+    "emphasis_ar": "يقدّم الهدف وفق تأطير الجيش الإسرائيلي، بوصفه موقعاً محدداً لحزب الله.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
    }
   ]
  }
