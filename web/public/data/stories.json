@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:20:19Z",
+ "generated_at": "2026-12-29T20:07:21Z",
  "window_hours": 48,
  "stories": [
   {
@@ -53,53 +53,59 @@
   },
   {
    "id": "cfefef784ddc",
-   "headline_ar": "ترامب يعلن ضربات على منشأة عسكرية في ميناء هافانا وكوبا تقطع العلاقات مع واشنطن",
-   "headline_en": "Trump announces strikes on a military facility in Havana port; Cuba cuts ties with Washington",
-   "summary_ar": "أعلن الرئيس الأمريكي دونالد ترامب أن القوات الأمريكية دمرت منشأة عسكرية وحوض سفن في ميناء هافانا، قائلاً إنها استُخدمت لتطوير مسيّرات هجومية تهدد الولايات المتحدة. ورفضت كوبا المبررات، وأعلنت إصابة شخص واحد، وقطعت العلاقات الدبلوماسية مع واشنطن، وطلبت اجتماعاً طارئاً لمجلس الأمن.",
-   "summary_en": "US President Donald Trump said US forces destroyed a military facility and shipyard in Havana port, saying it was used to develop attack drones threatening the US. Cuba rejected the justification, reported one person injured, cut diplomatic ties with Washington and requested an emergency UN Security Council meeting.",
+   "headline_ar": "ضربات أمريكية على منشآت عسكرية في ميناء هافانا وترامب يبررها بتهديد المسيّرات الكوبية",
+   "headline_en": "US strikes military facilities in Havana port; Trump cites Cuban drone threat",
+   "summary_ar": "أعلن الرئيس الأمريكي دونالد ترامب أن القوات الأمريكية نفذت ضربة على كوبا دمّرت منشأة عسكرية وحوضًا لبناء السفن في ميناء هافانا، مبررًا ذلك بتهديد برنامج كوبي للمسيّرات والصواريخ. وحذّر هافانا من الرد ولوّح بضربات إضافية، فيما رفضت كوبا المبررات الأمريكية وقطعت العلاقات الدبلوماسية، وفق بعض التغطيات.",
+   "summary_en": "President Donald Trump announced that US forces struck Cuba, destroying a military facility and a shipyard in Havana port, justifying it by citing a Cuban drone and missile programme. He warned Havana against retaliating and hinted at further strikes, while Cuba rejected the US justification and cut diplomatic ties, according to some coverage.",
    "first_seen": "2026-12-28T08:02:18Z",
-   "last_updated": "2026-12-29T07:12:56Z",
-   "article_count": 13,
-   "outlet_count": 10,
+   "last_updated": "2026-12-29T13:18:00Z",
+   "article_count": 11,
+   "outlet_count": 8,
    "coverage": {
-    "saudi-arabia": 2,
-    "united-states": 2,
+    "saudi-arabia": 1,
     "european": 2,
-    "iran-allies": 1,
-    "qatar": 2,
-    "uae": 2,
-    "israel": 2
+    "united-states": 3,
+    "israel": 3,
+    "iran-allies": 2
    },
    "missing_camps": [
+    "qatar",
+    "uae",
     "independent"
    ],
-   "blindspot": null,
-   "emotion_avg": 29,
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar",
+     "uae"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets and Emirati-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من الإمارات."
+   },
+   "emotion_avg": 34,
    "emotion_by_camp": {
-    "saudi-arabia": 35,
-    "united-states": 25,
-    "european": 18,
-    "iran-allies": 55,
-    "qatar": 32,
-    "uae": 22,
-    "israel": 28
+    "saudi-arabia": 20,
+    "european": 25,
+    "united-states": 28,
+    "israel": 32,
+    "iran-allies": 62
    },
    "tags": [
     "Cuba",
     "United States",
-    "Military Strikes",
-    "Latin America"
+    "Military strikes",
+    "Trump"
    ],
    "tags_ar": [
     "كوبا",
     "الولايات المتحدة",
     "ضربات عسكرية",
-    "أمريكا اللاتينية"
+    "ترامب"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914225/1200/630/1-1914225.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914227-%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7-%D8%A7%D8%AE%D8%AA%D8%B1%D9%82%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D8%B9%D8%A7%D8%B4-%D8%B3%D9%83%D8%A7%D9%86-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9"
+    "url": "https://static.dw.com/image/80309420_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/الضربات-الأمريكية-على-كوبا-ماذا-نعرف-عن-الهجوم-وتداعياته؟/a-80309980?maca=ara-rss-ar-all-1125-xml-mrss"
    }
   },
   {
@@ -150,395 +156,34 @@
    }
   },
   {
-   "id": "baa32a33feb6",
-   "headline_ar": "الرئيس الكوبي يعلن جاهزية الجيش ويتوعد بالرد بعد ضربة أمريكية على هافانا",
-   "headline_en": "Cuban president declares army ready and vows response after US strike on Havana",
-   "summary_ar": "شنت الولايات المتحدة بأمر من الرئيس ترامب ضربة على منشأة عسكرية وحوض سفن في هافانا، قائلة إنها استهدفت برنامجاً كوبياً للمسيّرات الهجومية. ورد الرئيس الكوبي ميغيل دياز كانيل بأن الضربة محدودة وغير مبررة، مؤكداً جاهزية القوات المسلحة وحق بلاده في الرد والدفاع عن سيادتها.",
-   "summary_en": "The US, on President Trump's orders, struck a military facility and shipyard in Havana, saying it targeted a Cuban offensive drone programme. Cuban President Miguel Díaz-Canel called the strike limited but unjustified, declared the armed forces ready and affirmed Cuba's right to respond and defend its sovereignty.",
-   "first_seen": "2026-12-28T05:36:41Z",
-   "last_updated": "2026-12-28T23:00:00Z",
-   "article_count": 9,
-   "outlet_count": 7,
-   "coverage": {
-    "iran-allies": 2,
-    "saudi-arabia": 1,
-    "european": 1,
-    "uae": 3,
-    "united-states": 2
-   },
-   "missing_camps": [
-    "qatar",
-    "israel",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "qatar",
-     "israel"
-    ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
-   },
-   "emotion_avg": 36,
-   "emotion_by_camp": {
-    "iran-allies": 45,
-    "saudi-arabia": 30,
-    "european": 35,
-    "uae": 30,
-    "united-states": 38
-   },
-   "tags": [
-    "Cuba",
-    "United States",
-    "Military strike",
-    "Diplomacy"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "ضربة عسكرية",
-    "دبلوماسية"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/06/09/1873917/1200/630/1-1873917.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914173-%D8%B1%D8%AF-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%83%D9%88%D8%A8%D8%A7-%D9%87%D8%AC%D9%88%D9%85-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8"
-   }
-  },
-  {
-   "id": "c896679c41ee",
-   "headline_ar": "الديمقراطيون في الكونغرس يتحركون لمساءلة إدارة ترامب بشأن ضربات كوبا",
-   "headline_en": "Congressional Democrats move to hold the Trump administration to account over the Cuba strikes",
-   "summary_ar": "شنت الولايات المتحدة يوم الاثنين ضربات على مواقع عسكرية في كوبا، وقال ترامب إنها استهدفت مسيّرات وصواريخ تهدد الأميركيين. ويشكك ديمقراطيون، وبعض الجمهوريين، في وجود تهديد وشيك وفي إبلاغ الكونغرس مسبقا، ويتعهدون باستدعاء روبيو وتقييد صلاحيات الرئيس عند تسلمهم الأغلبية في يناير.",
-   "summary_en": "The US struck military sites in Cuba on Monday, with Trump saying the targets were drones and missiles that threatened Americans. Democrats, and some Republicans, question whether the threat was imminent and whether Congress was told in advance. Democrats vow to summon Rubio and curb the president's war powers once they take the majority in January.",
-   "first_seen": "2026-12-28T10:41:20Z",
-   "last_updated": "2026-12-29T07:00:28Z",
-   "article_count": 10,
-   "outlet_count": 6,
-   "coverage": {
-    "saudi-arabia": 1,
-    "uae": 4,
-    "qatar": 2,
-    "iran-allies": 2,
-    "european": 1
-   },
-   "missing_camps": [
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "israel",
-     "united-states"
-    ],
-    "note_en": "Widely covered, but not by Israeli outlets and US-based outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 30,
-   "emotion_by_camp": {
-    "saudi-arabia": 15,
-    "uae": 29,
-    "qatar": 32,
-    "iran-allies": 45,
-    "european": 20
-   },
-   "tags": [
-    "Cuba",
-    "US Congress",
-    "War Powers",
-    "United States"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الكونغرس الأميركي",
-    "صلاحيات الحرب",
-    "الولايات المتحدة"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/29/1914275/1200/630/1-1914275.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914276-%D8%B6%D8%B1%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-%D8%AD%D8%AF%D9%88%D8%AF-%D9%82%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86-%D9%83%D8%A8%D8%AD-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8"
-   }
-  },
-  {
-   "id": "b0e267af89a0",
-   "headline_ar": "إدانات دولية واسعة للضربات الأميركية على هافانا مقابل تأييد محدود من الأرجنتين وكولومبيا",
-   "headline_en": "Broad international condemnation of US strikes on Havana, with limited support from Argentina and Colombia",
-   "summary_ar": "شنّت الولايات المتحدة ضربات على منشآت عسكرية وحوض لبناء السفن في هافانا، وبرّرها ترامب ببرنامج كوبي للمسيّرات. ودانت الأمم المتحدة وروسيا والصين وإيران الضربات، ودعت أوروبا ودول عدة إلى ضبط النفس، فيما أيّدتها الأرجنتين وكولومبيا.",
-   "summary_en": "The US struck military facilities and a shipyard in Havana, which Trump justified by citing a Cuban drone programme. The UN, Russia, China and Iran condemned the strikes, Europe and others urged restraint, while Argentina and Colombia backed them.",
-   "first_seen": "2026-12-28T08:03:35Z",
-   "last_updated": "2026-12-29T02:23:50Z",
-   "article_count": 10,
-   "outlet_count": 6,
+   "id": "58f42b5f6473",
+   "headline_ar": "جلسة طارئة لمجلس الأمن بشأن الضربات الأميركية على كوبا وغوتيريش يدعو لضبط النفس",
+   "headline_en": "UN Security Council emergency session on US strikes on Cuba; Guterres urges restraint",
+   "summary_ar": "عقد مجلس الأمن الدولي الثلاثاء جلسة طارئة غداة ضربات عسكرية أميركية على كوبا. دافعت واشنطن عن الضربات بوصفها حماية من تهديد عسكري هجومي، فيما أدانتها روسيا والصين وكوبا. وأدان غوتيريش الضربات ودعا إلى ضبط النفس والامتناع عن أي عمل عسكري جديد.",
+   "summary_en": "The UN Security Council held an emergency session on Tuesday, a day after US military strikes on Cuba. Washington defended the strikes as protection against an offensive military threat, while Russia, China and Cuba condemned them. Guterres condemned the strikes and urged restraint and no further military action.",
+   "first_seen": "2026-12-28T17:34:18Z",
+   "last_updated": "2026-12-29T19:53:02Z",
+   "article_count": 6,
+   "outlet_count": 5,
    "coverage": {
     "european": 2,
-    "uae": 2,
-    "saudi-arabia": 2,
-    "united-states": 2,
+    "saudi-arabia": 1,
+    "uae": 1,
     "iran-allies": 2
    },
    "missing_camps": [
     "qatar",
     "israel",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "qatar",
-     "israel"
-    ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets and Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الإسرائيلية."
-   },
-   "emotion_avg": 24,
-   "emotion_by_camp": {
-    "european": 20,
-    "uae": 20,
-    "saudi-arabia": 28,
-    "united-states": 12,
-    "iran-allies": 42
-   },
-   "tags": [
-    "Cuba",
-    "United States",
-    "International Law",
-    "Diplomacy"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "القانون الدولي",
-    "الدبلوماسية"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914175/1200/630/1-1914175.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914176-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%B9%D9%84%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%B6%D8%B1%D8%A8-%D9%83%D9%88%D8%A8%D8%A7"
-   }
-  },
-  {
-   "id": "27af0c24068a",
-   "headline_ar": "تاريخ التوتر بين واشنطن وهافانا عقب الضربة الأمريكية على هافانا",
-   "headline_en": "History of US-Cuba tensions after the US strike on Havana",
-   "summary_ar": "أعلن الرئيس الأمريكي دونالد ترامب تنفيذ ضربة عسكرية على منشآت عسكرية في هافانا، متوعدا بضربات أشد إذا ردت كوبا. واستعرضت وسائل الإعلام تاريخ العداء منذ ثورة 1959، وتصعيد عام 2026 الذي شمل عقوبات وحصارا نفطيا وعملية فنزويلا.",
-   "summary_en": "US President Donald Trump announced a military strike on military facilities in Havana and threatened harsher strikes if Cuba retaliated. Outlets reviewed the history of hostility since the 1959 revolution and the 2026 escalation, which included sanctions, an oil blockade and the Venezuela operation.",
-   "first_seen": "2026-12-28T12:08:17Z",
-   "last_updated": "2026-12-29T01:54:40Z",
-   "article_count": 7,
-   "outlet_count": 6,
-   "coverage": {
-    "united-states": 1,
-    "uae": 2,
-    "european": 4
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 26,
-   "emotion_by_camp": {
-    "united-states": 20,
-    "uae": 28,
-    "european": 28
-   },
-   "tags": [
-    "Cuba",
-    "United States",
-    "Caribbean",
-    "History"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "الكاريبي",
-    "تاريخ"
-   ],
-   "image": {
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c0ae/live/767a0230-02aa-11f2-857b-116d6e26972c.jpg",
-    "outlet_id": "bbc-news-arabic",
-    "article_url": "https://www.bbc.com/arabic/articles/c64gg3yxpqjgo?at_medium=RSS&at_campaign=rss"
-   }
-  },
-  {
-   "id": "6d89905259d4",
-   "headline_ar": "وزير الخارجية المصري بدر عبد العاطي يزور دمشق لأول مرة منذ سقوط الأسد",
-   "headline_en": "Egyptian FM Badr Abdelatty makes first visit to Damascus since Assad's fall",
-   "summary_ar": "وصل وزير الخارجية المصري بدر عبد العاطي إلى دمشق يوم الاثنين في أول زيارة من نوعها منذ سقوط نظام بشار الأسد في ديسمبر 2024، والتقى نظيره السوري أسعد الشيباني. ورافقه وزراء اقتصاديون ورجال أعمال على متن أولى الرحلات الرسمية للخط المباشر بين القاهرة ودمشق، وعُقد منتدى أعمال مشترك لتعزيز التعاون الاقتصادي.",
-   "summary_en": "Egyptian Foreign Minister Badr Abdelatty arrived in Damascus on Monday, the first such visit since the fall of Bashar al-Assad in December 2024, and met his Syrian counterpart Asaad al-Shaibani. He was accompanied by economic ministers and businesspeople on the first official flights of the direct Cairo–Damascus route, and a joint business forum was held to boost economic cooperation.",
-   "first_seen": "2026-12-28T10:01:04Z",
-   "last_updated": "2026-12-28T20:56:00Z",
-   "article_count": 7,
-   "outlet_count": 6,
-   "coverage": {
-    "saudi-arabia": 3,
-    "iran-allies": 1,
-    "united-states": 1,
-    "uae": 2
-   },
-   "missing_camps": [
-    "qatar",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 11,
-   "emotion_by_camp": {
-    "saudi-arabia": 15,
-    "iran-allies": 5,
-    "united-states": 5,
-    "uae": 10
-   },
-   "tags": [
-    "Syria",
-    "Egypt",
-    "Diplomacy",
-    "Economy"
-   ],
-   "tags_ar": [
-    "سوريا",
-    "مصر",
-    "دبلوماسية",
-    "اقتصاد"
-   ],
-   "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1928274.jpeg.webp?VersionId=umNaPdc_XUwhYCxnaZ4EMG_eHluUJqAv",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5357840"
-   }
-  },
-  {
-   "id": "638d18f44c7f",
-   "headline_ar": "ترامب يعلن نجاح الضربات الأمريكية على كوبا ويلوّح بالمزيد",
-   "headline_en": "Trump declares US strikes on Cuba a success and hints at more",
-   "summary_ar": "أعلن الرئيس الأمريكي دونالد ترامب يوم الاثنين نجاح ضربات عسكرية أمريكية على كوبا، قال إنها دمّرت برنامجاً للصواريخ والطائرات المسيّرة يهدد الولايات المتحدة، ولوّح بضربات أو قوة إضافية. ونفت كوبا امتلاك أسلحة هجومية تستهدف الأراضي الأمريكية، بحسب بعض التغطيات التي أشارت أيضاً إلى قطعها العلاقات الدبلوماسية مع واشنطن.",
-   "summary_en": "On Monday US President Donald Trump declared US military strikes on Cuba a success, saying they destroyed a missile and drone programme that threatened the US, and hinted at further strikes or force. Some coverage reports that Cuba denied having offensive weapons aimed at US territory and cut diplomatic ties with Washington.",
-   "first_seen": "2026-12-28T09:43:35Z",
-   "last_updated": "2026-12-29T05:39:28Z",
-   "article_count": 8,
-   "outlet_count": 5,
-   "coverage": {
-    "israel": 1,
-    "european": 2,
-    "uae": 3,
-    "united-states": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "iran-allies",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 25,
-   "emotion_by_camp": {
-    "israel": 25,
-    "european": 18,
-    "uae": 30,
-    "united-states": 25
-   },
-   "tags": [
-    "Cuba",
-    "United States",
-    "Trump",
-    "Military strikes"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "ترامب",
-    "ضربات عسكرية"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914223/1200/630/1-1914223.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914224-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%86%D8%B4%D9%86-%D9%85%D8%B2%D9%8A%D8%AF%D8%A7-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%83%D9%88%D8%A8%D8%A7"
-   }
-  },
-  {
-   "id": "ea944cde1195",
-   "headline_ar": "خبراء ومصادر استخباراتية يشككون في مبررات ترامب لضرب كوبا بسبب المسيّرات",
-   "headline_en": "Experts and intelligence sources question Trump's drone justification for striking Cuba",
-   "summary_ar": "نفذت الولايات المتحدة ضربة عسكرية على كوبا فجر الاثنين، وبررها ترامب بأن كوبا تدير برنامجاً خطيراً للطائرات المسيّرة والأسلحة يهدد الأراضي الأمريكية. شكك خبراء ومحللون ومصادر استخباراتية في حجم هذا التهديد، ووصفوا بعض المسيّرات بأنها بدائية.",
-   "summary_en": "The US carried out a military strike on Cuba early Monday, which Trump justified by saying Cuba ran a dangerous drone and weapons programme threatening US territory. Experts, analysts and intelligence sources questioned the scale of that threat, calling some of the drones primitive.",
-   "first_seen": "2026-12-28T17:36:56Z",
-   "last_updated": "2026-12-29T05:23:23Z",
-   "article_count": 6,
-   "outlet_count": 5,
-   "coverage": {
-    "united-states": 3,
-    "european": 2,
-    "uae": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 25,
-   "emotion_by_camp": {
-    "united-states": 23,
-    "european": 18,
-    "uae": 45
-   },
-   "tags": [
-    "Cuba",
-    "United States",
-    "Drones",
-    "Military Strike"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "الطائرات المسيّرة",
-    "ضربة عسكرية"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/738b6cf2-0305-11f2-9655-dda51d11c6f2/w:1024/p:16x9/AR-20261228-220816-221325-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261228-%D9%87%D9%84-%D8%AA%D8%B4%D9%83%D9%91%D9%84-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7-%D9%81%D8%B9%D9%84%D9%8A%D8%A7-%D9%84%D9%82%D9%88%D8%A9-%D8%B9%D8%B8%D9%85%D9%89-%D8%A8%D8%AD%D8%AC%D9%85-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9"
-   }
-  },
-  {
-   "id": "58f42b5f6473",
-   "headline_ar": "مجلس الأمن يعقد اجتماعا طارئا بطلب روسي صيني بعد الضربات الأميركية على هافانا",
-   "headline_en": "UN Security Council holds emergency meeting at Russian-Chinese request after US strikes on Havana",
-   "summary_ar": "شنت الولايات المتحدة ضربات على مواقع في هافانا قالت إنها عسكرية، فقطعت كوبا علاقاتها مع واشنطن وطلبت مع روسيا والصين اجتماعا طارئا لمجلس الأمن عُقد الثلاثاء. وقال الرئيس الكوبي إن الهجوم أصاب شخصا واحدا، ورفض التفاوض تحت الإكراه.",
-   "summary_en": "The US struck sites in Havana it described as military. Cuba cut ties with Washington and, with Russia and China, requested an emergency Security Council meeting held on Tuesday. Cuba's president said one person was injured and rejected talks under coercion.",
-   "first_seen": "2026-12-28T17:34:18Z",
-   "last_updated": "2026-12-29T03:26:49Z",
-   "article_count": 7,
-   "outlet_count": 5,
-   "coverage": {
-    "european": 2,
-    "iran-allies": 2,
-    "uae": 2,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "israel",
     "united-states",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 31,
+   "emotion_avg": 35,
    "emotion_by_camp": {
     "european": 18,
-    "iran-allies": 52,
-    "uae": 22,
-    "saudi-arabia": 35
+    "saudi-arabia": 20,
+    "uae": 35,
+    "iran-allies": 60
    },
    "tags": [
     "Cuba",
@@ -553,40 +198,627 @@
     "روسيا والصين"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/05/20/1870594/1200/630/1-1870594.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914268-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%84%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B3%D8%AA%D8%AF%D8%B9%D9%8A-%D8%AA%D8%AD%D8%B1%D9%83%D8%A7-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%B5%D9%8A%D9%86%D9%8A%D8%A7"
+    "url": "https://s.france24.com/media/display/737c19ea-03a1-11f2-9453-dda51d11c6f2/w:1024/p:16x9/AR-20261229-160933-161847-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261229-%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B4-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%88%D9%8A%D8%AF%D8%B9%D9%88-%D9%84%D9%84%D8%A7%D9%85%D8%AA%D9%86%D8%A7%D8%B9-%D8%B9%D9%86-%D8%A3%D9%8A-%D8%B9%D9%85%D9%84-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D9%83%D9%88%D8%A8%D8%A7"
    }
   },
   {
-   "id": "d0e54b08b439",
-   "headline_ar": "كوبا تقطع علاقاتها الدبلوماسية مع الولايات المتحدة بعد ضربات أمريكية على هافانا",
-   "headline_en": "Cuba severs diplomatic relations with the US after American strikes on Havana",
-   "summary_ar": "أعلن وزير الخارجية الكوبي برونو رودريغيز الاثنين قطع العلاقات الدبلوماسية مع الولايات المتحدة، عقب ضربات أمريكية أمر بها ترامب على منشآت في هافانا. وتقول واشنطن إنها استهدفت برنامج كوبا للمسيّرات، فيما نددت هافانا بالضربة واعتبرتها عدوانًا وانتهاكًا للقانون الدولي.",
-   "summary_en": "Cuban Foreign Minister Bruno Rodríguez announced on Monday that Cuba was severing diplomatic relations with the United States, following US strikes ordered by Trump on facilities in Havana. Washington says it targeted Cuba's drone programme, while Havana condemned the strike as aggression and a violation of international law.",
-   "first_seen": "2026-12-28T14:17:11Z",
-   "last_updated": "2026-12-28T18:41:47Z",
+   "id": "c4e2cc3ecaa5",
+   "headline_ar": "الزيدي يأمر بفك ارتباط تشكيلات عن حركة النجباء ودمجها في هيئة الحشد الشعبي",
+   "headline_en": "Iraqi PM Zaidi orders units detached from Nujaba and merged into the PMF",
+   "summary_ar": "وجّه رئيس الوزراء العراقي علي الزيدي بفك ارتباط اللواء الثاني عشر عن حركة النجباء ودمجه في هيئة الحشد الشعبي، وذكرت بعض التغطيات أن القرار شمل أيضاً قيادة عمليات حزام بغداد. ويأتي ذلك بعد نحو أسبوعين من إجراء مماثل طال ألوية مرتبطة بكتائب حزب الله، ضمن مساعٍ حكومية لحصر السلاح بيد الدولة وسط ضغوط أمريكية.",
+   "summary_en": "Iraqi PM Ali al-Zaidi ordered the 12th Brigade detached from the Nujaba movement and merged into the Popular Mobilisation Authority; some coverage says the order also covered the Baghdad Belt Operations Command. It follows a similar move against Kataib Hezbollah-linked brigades about two weeks earlier, part of a government drive to bring weapons under state control amid US pressure.",
+   "first_seen": "2026-12-29T10:06:54Z",
+   "last_updated": "2026-12-29T18:37:47Z",
    "article_count": 6,
    "outlet_count": 5,
    "coverage": {
-    "iran-allies": 2,
     "european": 1,
+    "united-states": 1,
+    "uae": 3,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "iran-allies",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 21,
+   "emotion_by_camp": {
+    "european": 12,
+    "united-states": 30,
+    "uae": 26,
+    "saudi-arabia": 5
+   },
+   "tags": [
+    "Iraq",
+    "PMF",
+    "Armed factions",
+    "Iran"
+   ],
+   "tags_ar": [
+    "العراق",
+    "الحشد الشعبي",
+    "الفصائل المسلحة",
+    "إيران"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/29/1914382/1200/630/1-1914382.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914383-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%AA%D8%B7%D8%A7%D9%84-%D8%A7%D9%84%D9%86%D8%AC%D8%A8%D8%A7%D8%A1"
+   }
+  },
+  {
+   "id": "c5ee2e18888a",
+   "headline_ar": "ترامب يعلن تبادل 1400 أسير حرب بين روسيا وأوكرانيا يومي 30 و31 ديسمبر",
+   "headline_en": "Trump announces exchange of 1,400 Russian and Ukrainian prisoners of war on 30–31 December",
+   "summary_ar": "أعلن الرئيس الأميركي دونالد ترامب أن روسيا وأوكرانيا ستتبادلان 700 أسير حرب لكل منهما يومي 30 و31 ديسمبر، وأكدت مصادر روسية الاتفاق. وتأتي العملية استكمالاً لصفقة جرى التفاوض عليها في محادثات أبوظبي، بالتزامن مع هدنات قصيرة خلال الأعياد. وأشارت بعض التغطيات إلى ضربات روسية على زابوريجيا ورفض موسكو هدنة دائمة.",
+   "summary_en": "US President Donald Trump announced that Russia and Ukraine will exchange 700 prisoners of war each on 30–31 December, and Russian sources confirmed the deal. The swap completes a deal negotiated in the Abu Dhabi talks and coincides with short holiday truces. Some coverage also noted Russian strikes on Zaporizhzhia and Moscow's rejection of a permanent ceasefire.",
+   "first_seen": "2026-12-29T08:46:19Z",
+   "last_updated": "2026-12-29T16:07:14Z",
+   "article_count": 5,
+   "outlet_count": 5,
+   "coverage": {
+    "saudi-arabia": 1,
+    "qatar": 1,
+    "uae": 2,
+    "european": 1
+   },
+   "missing_camps": [
+    "iran-allies",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 21,
+   "emotion_by_camp": {
+    "saudi-arabia": 20,
+    "qatar": 20,
+    "uae": 28,
+    "european": 10
+   },
+   "tags": [
+    "Russia-Ukraine War",
+    "Prisoner Exchange",
+    "US Diplomacy",
+    "UAE Mediation"
+   ],
+   "tags_ar": [
+    "الحرب الروسية الأوكرانية",
+    "تبادل الأسرى",
+    "الدبلوماسية الأميركية",
+    "الوساطة الإماراتية"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v3/2025/06/09/1801944/1200/630/1-1801944.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914430-%D9%88%D9%81%D9%82-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A3%D8%B3%D8%B1%D9%89-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D9%88%D9%83%D9%8A%D9%8A%D9%81"
+   }
+  },
+  {
+   "id": "244af06f147b",
+   "headline_ar": "تقييمات استخباراتية تشكك في مبررات ترامب لضرب المسيّرات الكوبية",
+   "headline_en": "Intelligence assessments cast doubt on Trump's justification for striking Cuban drones",
+   "summary_ar": "شنت الولايات المتحدة ضربة على منشآت في هافانا قالت إنها تستهدف برنامج طائرات مسيرة كوبياً يشكل تهديداً مباشراً. وتنقل التغطية عن تقارير استخباراتية أمريكية وخبراء ومسؤولين سابقين أن هذه المسيرات بدائية وبمستوى الهواة، ما يثير الشكوك في وجود تهديد وشيك.",
+   "summary_en": "The US struck facilities in Havana, saying it was targeting a Cuban drone programme that posed a direct threat. Coverage cites US intelligence reports, experts and former officials saying the drones are primitive and amateur-level, raising doubts about any imminent threat.",
+   "first_seen": "2026-12-29T00:06:21Z",
+   "last_updated": "2026-12-29T17:09:08Z",
+   "article_count": 5,
+   "outlet_count": 4,
+   "coverage": {
+    "european": 1,
+    "israel": 1,
+    "united-states": 2,
+    "uae": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 30,
+   "emotion_by_camp": {
+    "european": 30,
+    "israel": 30,
+    "united-states": 25,
+    "uae": 40
+   },
+   "tags": [
+    "Cuba",
+    "United States",
+    "Intelligence",
+    "Drones"
+   ],
+   "tags_ar": [
+    "كوبا",
+    "الولايات المتحدة",
+    "الاستخبارات",
+    "المسيّرات"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/dba69c12-02d8-11f2-aaee-216aed18483f/w:1024/p:16x9/cuba-drones.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261229-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%83%D9%88%D8%A8%D9%8A%D8%A9-%D9%85%D8%A8%D8%B1%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%BA%D8%B1%D9%8A%D8%A8-%D9%82%D8%B5%D9%81-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7"
+   }
+  },
+  {
+   "id": "fb9cf9a3dfde",
+   "headline_ar": "الصين تدعو الشركات إلى تعزيز الأمن السيبراني بعد هجمات إلكترونية",
+   "headline_en": "China urges companies to strengthen cybersecurity after cyberattacks",
+   "summary_ar": "دعت الصين الشركات إلى تعزيز أمنها السيبراني إثر هجمات إلكترونية. وذكرت سكاي نيوز عربية أن الهجمات نُفّذت بالذكاء الاصطناعي واستهدفت أنظمة مالية، وأن وزارة الأمن العام أوصت بسبعة إجراءات. أما الشرق الأوسط فركّز نصها على أداء وول ستريت وأسهم التكنولوجيا.",
+   "summary_en": "China called on companies to strengthen their cybersecurity following cyberattacks. Sky News Arabia reported the attacks were AI-driven and targeted financial systems, and that the Ministry of Public Security recommended seven measures. Asharq Al-Awsat's text focused on Wall Street and tech stocks.",
+   "first_seen": "2026-12-29T11:06:12Z",
+   "last_updated": "2026-12-29T16:18:40Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "saudi-arabia": 1,
+    "qatar": 1,
+    "uae": 1
+   },
+   "missing_camps": [
+    "iran-allies",
+    "israel",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 12,
+   "emotion_by_camp": {
+    "saudi-arabia": 10,
+    "qatar": 5,
+    "uae": 20
+   },
+   "tags": [
+    "China",
+    "Cybersecurity",
+    "Artificial Intelligence",
+    "Markets"
+   ],
+   "tags_ar": [
+    "الصين",
+    "الأمن السيبراني",
+    "الذكاء الاصطناعي",
+    "الأسواق"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/29/1914391/1200/630/1-1914391.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/business/1914393-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%82%D8%B1%D8%A7%D8%B5%D9%86%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A"
+   }
+  },
+  {
+   "id": "65461d783e2a",
+   "headline_ar": "اغتيال «أبو عيسى» يطرح سؤال الردّ بين حزب الله وإيران",
+   "headline_en": "Killing of 'Abu Issa' raises the question of a response from Hezbollah and Iran",
+   "summary_ar": "اغتالت إسرائيل القيادي في حزب الله محمد علي شرف المعروف بـ«أبو عيسى» في لبنان. وأيّد رئيس البرلمان الإيراني قاليباف حق حزب الله في الرد، فيما شنت إسرائيل غارات جديدة في لبنان بعد يوم من الاغتيال. وتركّز التغطيات على احتمال الرد ومعادلة الردع.",
+   "summary_en": "Israel killed Hezbollah commander Mohammad Ali Sharaf, known as 'Abu Issa', in Lebanon. Iranian parliament speaker Qalibaf backed Hezbollah's right to respond, and Israel carried out new strikes in Lebanon a day after the killing. Coverage focuses on whether a response will come and on deterrence.",
+   "first_seen": "2026-12-28T18:41:59Z",
+   "last_updated": "2026-12-29T15:58:42Z",
+   "article_count": 4,
+   "outlet_count": 3,
+   "coverage": {
+    "saudi-arabia": 1,
+    "israel": 2,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "uae",
+    "iran-allies",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 25,
+   "emotion_by_camp": {
+    "saudi-arabia": 40,
+    "israel": 28,
+    "united-states": 5
+   },
+   "tags": [
+    "Lebanon",
+    "Hezbollah",
+    "Iran",
+    "Israel"
+   ],
+   "tags_ar": [
+    "لبنان",
+    "حزب الله",
+    "إيران",
+    "إسرائيل"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1929189.jpeg.webp?VersionId=vkxMNV0qziMAPwL6bUnjDPtDWSTfBZIT",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5358183"
+   }
+  },
+  {
+   "id": "43cba4dbbe03",
+   "headline_ar": "ترامب يحمّل الديمقراطيين مسؤولية تعثر الاتفاق مع إيران",
+   "headline_en": "Trump blames Democrats for the stalled Iran deal",
+   "summary_ar": "اتهم الرئيس الأمريكي دونالد ترامب، عبر منصة تروث سوشيال، الديمقراطيين بعرقلة التوصل إلى اتفاق مع إيران. وقال إن الانقسام الداخلي الأمريكي يمنح طهران أملاً يجعل الاتفاق مستحيلاً، وإنه لولا ذلك لانتهت الحرب فوراً. وأضاف أن إيران منهكة عسكرياً واقتصادياً.",
+   "summary_en": "US President Donald Trump, writing on Truth Social, accused Democrats of obstructing a deal with Iran. He said US domestic division gives Tehran hope that makes a deal impossible, and that without it the war would end immediately. He added that Iran is militarily and economically exhausted.",
+   "first_seen": "2026-12-29T15:00:41Z",
+   "last_updated": "2026-12-29T15:53:04Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "united-states": 1,
+    "uae": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "united-states"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and US-based outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
+   },
+   "emotion_avg": 32,
+   "emotion_by_camp": {
+    "united-states": 35,
+    "uae": 30
+   },
+   "tags": [
+    "Iran",
+    "United States",
+    "US Politics",
+    "Iran War"
+   ],
+   "tags_ar": [
+    "إيران",
+    "الولايات المتحدة",
+    "السياسة الأمريكية",
+    "الحرب على إيران"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/29/1914431/1200/630/1-1914431.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1914433-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D9%85%D8%A7%D8%B7%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%84-%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86"
+   }
+  },
+  {
+   "id": "1a96208cdc80",
+   "headline_ar": "تقارير: راؤول كاسترو أوصى عائلته بقتله إذا حاولت القوات الأميركية أسره",
+   "headline_en": "Reports say Raúl Castro told family to kill him if US forces try to capture him",
+   "summary_ar": "نقلت تقارير عن مصدر مقرب من الخارجية الكوبية أن الرئيس الكوبي السابق راؤول كاسترو طلب من عائلته قتله بدل أن تأسره القوات الأميركية، بعد اعتقال واشنطن للرئيس الفنزويلي مادورو. وجاء ذلك بعد ضربات أميركية على ميناء هافانا، وإعلان كوبا قطع علاقاتها الدبلوماسية مع الولايات المتحدة.",
+   "summary_en": "Reports citing a source close to Cuba's foreign ministry say former Cuban president Raúl Castro told his family to kill him rather than let US forces capture him, after Washington seized Venezuela's Maduro. This followed US strikes on Havana's port and Cuba's decision to cut diplomatic ties with the US.",
+   "first_seen": "2026-12-29T08:40:22Z",
+   "last_updated": "2026-12-29T15:50:26Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
     "israel": 1,
     "uae": 2
    },
    "missing_camps": [
     "saudi-arabia",
     "qatar",
+    "iran-allies",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "israel"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 30,
+   "emotion_by_camp": {
+    "israel": 35,
+    "uae": 28
+   },
+   "tags": [
+    "Cuba",
+    "United States",
+    "Venezuela",
+    "Latin America"
+   ],
+   "tags_ar": [
+    "كوبا",
+    "الولايات المتحدة",
+    "فنزويلا",
+    "أمريكا اللاتينية"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/05/21/1870665/1200/630/1-1870665.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914357-%D9%83%D8%A7%D8%B3%D8%AA%D8%B1%D9%88-%D9%8A%D9%88%D8%B5%D9%8A-%D8%B9%D8%A7%D8%A6%D9%84%D8%AA%D9%87-%D8%A8%D9%82%D8%AA%D9%84%D9%87-%D8%AD%D8%A7%D9%88%D9%84%D8%AA-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A3%D8%B3%D8%B1%D9%87"
+   }
+  },
+  {
+   "id": "ce1082497048",
+   "headline_ar": "حظر أميركي على الطيران فوق كوبا وشركات تواصل تعليق رحلاتها",
+   "headline_en": "US bans flights over Cuba as airlines keep suspending services",
+   "summary_ar": "مددت الولايات المتحدة حظر تحليق الطائرات التجارية الأميركية فوق كوبا بسبب نشاط عسكري مستمر، وفق التغطية. وتواصل شركات طيران دولية تعليق رحلاتها إلى الجزيرة. وتربط سكاي نيوز عربية القيود بضربات أميركية على منشآت عسكرية في هافانا.",
+   "summary_en": "According to the coverage, the US extended a ban on American commercial flights over Cuba, citing ongoing military activity. International airlines continue to suspend flights to the island. Sky News Arabia links the restrictions to US strikes on military facilities in Havana.",
+   "first_seen": "2026-12-29T11:00:41Z",
+   "last_updated": "2026-12-29T15:35:24Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 1,
+    "saudi-arabia": 1,
+    "qatar": 1
+   },
+   "missing_camps": [
+    "iran-allies",
+    "israel",
+    "european",
     "united-states",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 28,
+   "emotion_avg": 13,
    "emotion_by_camp": {
-    "iran-allies": 32,
-    "european": 30,
-    "israel": 20,
+    "uae": 22,
+    "saudi-arabia": 10,
+    "qatar": 8
+   },
+   "tags": [
+    "Cuba",
+    "United States",
+    "Aviation",
+    "Military strikes"
+   ],
+   "tags_ar": [
+    "كوبا",
+    "الولايات المتحدة",
+    "الطيران",
+    "ضربات عسكرية"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/29/1914439/1200/630/1-1914439.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914440-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D9%82%D9%8A%D9%88%D8%AF-%D8%AC%D9%88%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%83%D9%88%D8%A8%D8%A7"
+   }
+  },
+  {
+   "id": "7e13b98a9b3a",
+   "headline_ar": "تظاهرات في هافانا وعواصم أوروبية ضد الضربات الأميركية على كوبا، ودياز-كانيل يتعهد بعدم الاستسلام",
+   "headline_en": "Protests in Havana and European capitals against US strikes on Cuba; Díaz-Canel vows no surrender",
+   "summary_ar": "خرج آلاف الكوبيين إلى شوارع هافانا احتجاجا على ضربات أميركية استهدفت كوبا، فيما تعهد الرئيس ميغيل دياز-كانيل بعدم الاستسلام أمام تهديدات ترامب. وشهدت مدن أوروبية منها باريس ومدريد تظاهرات تضامنية مع هافانا.",
+   "summary_en": "Thousands of Cubans took to Havana's streets to protest US strikes on Cuba, while President Miguel Díaz-Canel vowed not to surrender to Trump's threats. European cities including Paris and Madrid saw solidarity protests with Havana.",
+   "first_seen": "2026-12-29T10:02:08Z",
+   "last_updated": "2026-12-29T15:25:57Z",
+   "article_count": 5,
+   "outlet_count": 3,
+   "coverage": {
+    "iran-allies": 2,
+    "european": 2,
+    "uae": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 45,
+   "emotion_by_camp": {
+    "iran-allies": 58,
+    "european": 40,
+    "uae": 30
+   },
+   "tags": [
+    "Cuba",
+    "United States",
+    "Protests",
+    "Europe"
+   ],
+   "tags_ar": [
+    "كوبا",
+    "الولايات المتحدة",
+    "احتجاجات",
+    "أوروبا"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/6530eb54-0379-11f2-ad0c-c96e65c7c051/w:1024/p:16x9/AR-20261229-110141-110300-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261229-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%AA%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D9%8A%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D8%B9%D8%AF%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B3%D9%84%D8%A7%D9%85"
+   }
+  },
+  {
+   "id": "52e947c871cd",
+   "headline_ar": "بوتين يقر بمسؤولية روسيا عن اختراق صاروخ للأجواء الفنلندية ويعزوه إلى خلل تقني",
+   "headline_en": "Putin admits Russia was responsible for a missile entering Finnish airspace, blaming a technical fault",
+   "summary_ar": "أقر الرئيس الروسي فلاديمير بوتين بأن صاروخا روسيا دخل المجال الجوي الفنلندي، وعزا ذلك إلى خلل تقني. وتنقل وسائل إعلام إماراتية اعتذاره للرئيس الفنلندي وتضعه في سياق حوادث صاروخية سابقة، بينما تبرز سي إن إن العربية تشكيك محللين في رواية الخلل.",
+   "summary_en": "Russian President Vladimir Putin acknowledged that a Russian missile entered Finnish airspace and attributed it to a technical fault. Emirati outlets report his apology to Finland's president and place it among past missile mishaps, while CNN Arabic highlights analysts doubting the malfunction explanation.",
+   "first_seen": "2026-12-28T18:32:08Z",
+   "last_updated": "2026-12-29T14:42:04Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "united-states": 1,
+    "uae": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "united-states"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and US-based outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
+   },
+   "emotion_avg": 25,
+   "emotion_by_camp": {
+    "united-states": 20,
     "uae": 28
+   },
+   "tags": [
+    "Russia",
+    "Finland",
+    "NATO",
+    "Airspace"
+   ],
+   "tags_ar": [
+    "روسيا",
+    "فنلندا",
+    "الناتو",
+    "المجال الجوي"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/29/1914309/1200/630/1-1914309.png",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914310-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%B6%D9%84%D8%AA-%D8%B7%D8%B1%D9%8A%D9%82%D9%87%D8%A7-%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1-%D9%83%D8%A7%D8%AF%D8%AA-%D8%AA%D8%B4%D8%B9%D9%84-%D8%AD%D8%B1%D9%88%D8%A8%D8%A7"
+   }
+  },
+  {
+   "id": "9dc0ba2219d9",
+   "headline_ar": "جذور العداء بين واشنطن وهافانا بعد ضربة ترامب على كوبا",
+   "headline_en": "The roots of US-Cuba hostility after Trump's strike on Cuba",
+   "summary_ar": "أعلن الرئيس الأمريكي دونالد ترامب يوم الاثنين أن الجيش الأمريكي ضرب أهدافاً في كوبا، بعد عام من الضغوط شمل قطع إمدادات النفط عن الجزيرة. واستعرضت التغطية تاريخ العداء منذ الثورة الكوبية عام 1959، مروراً بغزو خليج الخنازير وأزمة الصواريخ.",
+   "summary_en": "US President Donald Trump said on Monday that the US military had struck targets in Cuba, after a year of pressure that included cutting off oil supplies to the island. Coverage reviewed the history of hostility since the 1959 Cuban revolution, including the Bay of Pigs invasion and the missile crisis.",
+   "first_seen": "2026-12-28T15:55:00Z",
+   "last_updated": "2026-12-29T13:14:20Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 1,
+    "united-states": 1,
+    "european": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 27,
+   "emotion_by_camp": {
+    "uae": 30,
+    "united-states": 15,
+    "european": 35
+   },
+   "tags": [
+    "Cuba",
+    "United States",
+    "Military strike",
+    "History"
+   ],
+   "tags_ar": [
+    "كوبا",
+    "الولايات المتحدة",
+    "ضربة عسكرية",
+    "تاريخ"
+   ],
+   "image": {
+    "url": "https://static.dw.com/image/80304766_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/كوبا-والولايات-المتحدة-صراع-عمره-67-عاما-يفجره-ترامب-مجددا/a-80306530?maca=ara-rss-ar-all-1125-xml-mrss"
+   }
+  },
+  {
+   "id": "1e07f611225f",
+   "headline_ar": "صور تظهر الدمار في مرفأ هافانا بعد الضربات الأميركية",
+   "headline_en": "Images show destruction at Havana port after US strikes",
+   "summary_ar": "أظهرت صور، بينها صور أقمار اصطناعية، تدمير مبنيين على الأقل في مرفأ هافانا بعد ضربات عسكرية أميركية على كوبا. وأعلن ترامب أن مقاتلات أميركية ألقت 32 قنبلة موجهة، متهماً كوبا بتطوير أسلحة سراً، فيما نفى الرئيس الكوبي ذلك وقال إن الضربة أصابت شخصاً واحداً.",
+   "summary_en": "Images, including satellite pictures, show at least two buildings destroyed at Havana port after US military strikes on Cuba. Trump said US jets dropped 32 guided bombs and accused Cuba of secretly developing weapons. Cuba's president denied this and said the strike injured one person.",
+   "first_seen": "2026-12-29T09:13:20Z",
+   "last_updated": "2026-12-29T12:52:00Z",
+   "article_count": 4,
+   "outlet_count": 3,
+   "coverage": {
+    "saudi-arabia": 1,
+    "uae": 1,
+    "united-states": 2
+   },
+   "missing_camps": [
+    "qatar",
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 11,
+   "emotion_by_camp": {
+    "saudi-arabia": 10,
+    "uae": 15,
+    "united-states": 10
+   },
+   "tags": [
+    "Cuba",
+    "United States",
+    "Military strikes",
+    "Satellite imagery"
+   ],
+   "tags_ar": [
+    "كوبا",
+    "الولايات المتحدة",
+    "ضربات عسكرية",
+    "صور الأقمار الاصطناعية"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/29/1914388/1200/630/1-1914388.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914413-%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AD%D8%AC%D9%85-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%B1-%D9%85%D8%B1%D9%81%D8%A3-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7"
+   }
+  },
+  {
+   "id": "c0137314294d",
+   "headline_ar": "كوبا تقطع علاقاتها الدبلوماسية مع الولايات المتحدة بعد ضربات أمريكية على هافانا",
+   "headline_en": "Cuba severs diplomatic relations with the United States after US strikes on Havana",
+   "summary_ar": "أعلنت الحكومة الكوبية قطع العلاقات الدبلوماسية مع الولايات المتحدة ردا على ضربات عسكرية أمريكية على هافانا أعلنها الرئيس دونالد ترامب. وتشير التغطية إلى تنديد دولي واجتماع طارئ لمجلس الأمن، وإلى تلويح ترامب بهجمات إضافية.",
+   "summary_en": "Cuba's government announced it was cutting diplomatic ties with the United States in response to US military strikes on Havana announced by President Donald Trump. Coverage mentions international condemnation, an emergency UN Security Council meeting, and Trump hinting at further attacks.",
+   "first_seen": "2026-12-28T15:40:05Z",
+   "last_updated": "2026-12-29T10:03:49Z",
+   "article_count": 3,
+   "outlet_count": 3,
+   "coverage": {
+    "european": 1,
+    "united-states": 1,
+    "israel": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "uae",
+    "iran-allies",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 17,
+   "emotion_by_camp": {
+    "european": 25,
+    "united-states": 10,
+    "israel": 15
    },
    "tags": [
     "Cuba",
@@ -601,177 +833,28 @@
     "ضربات عسكرية"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914220/1200/630/1-1914220.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914221-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A9-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%AA%D9%82%D8%B7%D8%B9-%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86"
+    "url": "https://s.france24.com/media/display/e4e8b112-0363-11f2-a6ee-c96e65c7c051/w:1024/p:16x9/AR-20261229-080522-082133-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261229-%D9%83%D9%88%D8%A8%D8%A7-%D8%A5%D9%84%D9%89-%D8%A3%D9%8A-%D9%85%D8%AF%D9%89-%D9%8A%D9%85%D9%83%D9%86-%D8%A3%D9%86-%D9%8A%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A"
    }
   },
   {
-   "id": "5bdfca12b4e6",
-   "headline_ar": "إيران تؤكد تلقي رسالة أميركية للتفاوض المباشر وتشترط رفع العقوبات والحصار",
-   "headline_en": "Iran confirms receiving US message on direct talks, demands sanctions and blockade be lifted first",
-   "summary_ar": "أكدت إيران تلقي رسالة أميركية تقترح محادثات مباشرة. وقال المتحدث باسم الخارجية إسماعيل بقائي إن طهران لن تتفاوض قبل رفع العقوبات وإنهاء الحصار البحري ووقف الحرب على جميع الجبهات. وتباينت الروايات الإيرانية حول كيفية الرد على الرسالة.",
-   "summary_en": "Iran confirmed receiving a US message proposing direct talks. Foreign Ministry spokesman Esmaeil Baghaei said Tehran will not negotiate before sanctions are lifted, the naval blockade ends and the war stops on all fronts. Iranian accounts differed on how the message was answered.",
-   "first_seen": "2026-12-28T12:17:08Z",
-   "last_updated": "2026-12-29T07:03:27Z",
-   "article_count": 4,
-   "outlet_count": 4,
+   "id": "c190885fc738",
+   "headline_ar": "الجيش الإسرائيلي ينشئ ذراعاً رابعة للروبوتات والذكاء الاصطناعي",
+   "headline_en": "Israeli army creates a fourth branch for robotics and AI",
+   "summary_ar": "أعلن الجيش الإسرائيلي إنشاء ذراع جديدة للروبوتات والأنظمة المستقلة والذكاء الاصطناعي. وتشمل الخطط اقتناء مئات آلاف إلى مليون طائرة مسيّرة وآلاف الروبوتات البرية ونحو ألف قطعة بحرية غير مأهولة، مع التأكيد على أن هذه الأنظمة ستعمل إلى جانب الجنود لا بدلاً منهم.",
+   "summary_en": "The Israeli army announced a new branch for robotics, autonomous systems and AI. Plans include acquiring hundreds of thousands to a million drones, thousands of ground robots and about a thousand unmanned naval vessels, with the army stressing the systems will work alongside soldiers, not replace them.",
+   "first_seen": "2026-12-28T22:47:49Z",
+   "last_updated": "2026-12-29T09:31:43Z",
+   "article_count": 3,
+   "outlet_count": 3,
    "coverage": {
-    "saudi-arabia": 1,
-    "european": 1,
-    "united-states": 1,
-    "uae": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 16,
-   "emotion_by_camp": {
-    "saudi-arabia": 30,
-    "european": 10,
-    "united-states": 10,
-    "uae": 15
-   },
-   "tags": [
-    "Iran",
-    "United States",
-    "Diplomacy",
-    "Sanctions"
-   ],
-   "tags_ar": [
-    "إيران",
-    "الولايات المتحدة",
-    "دبلوماسية",
-    "عقوبات"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/09/03/1889665/1200/630/1-1889665.jpeg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914186-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%88%D8%B6-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A8%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1"
-   }
-  },
-  {
-   "id": "d240acf1ae63",
-   "headline_ar": "لماذا هاجم ترامب كوبا الآن؟",
-   "headline_en": "Why Trump struck Cuba now",
-   "summary_ar": "شنّت الولايات المتحدة بأمر من الرئيس ترامب ضربات على كوبا. وتتساءل التغطية عن توقيت الهجوم ودوافعه. وتتراوح التفسيرات بين المبررات الأمنية الأميركية وحاجة ترامب إلى انتصار سياسي.",
-   "summary_en": "The United States, on President Trump's orders, carried out strikes on Cuba. Coverage asks why the attack came now. Explanations range from the US security case to Trump's need for a political win.",
-   "first_seen": "2026-12-28T11:20:05Z",
-   "last_updated": "2026-12-28T20:53:20Z",
-   "article_count": 4,
-   "outlet_count": 4,
-   "coverage": {
-    "uae": 2,
-    "united-states": 1,
-    "iran-allies": 1
+    "uae": 1,
+    "israel": 2
    },
    "missing_camps": [
     "saudi-arabia",
     "qatar",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 34,
-   "emotion_by_camp": {
-    "uae": 22,
-    "united-states": 40,
-    "iran-allies": 50
-   },
-   "tags": [
-    "Cuba",
-    "United States",
-    "Trump",
-    "Iran"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "ترامب",
-    "إيران"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914172/1200/630/1-1914172.png",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914170-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%87%D8%A7%D8%AC%D9%85-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D8%A2%D9%86"
-   }
-  },
-  {
-   "id": "309db0c201df",
-   "headline_ar": "قتيل وخمسة مصابين في إطلاق نار داخل معبد للسيخ بكاليفورنيا",
-   "headline_en": "One dead, five injured in shooting at a Sikh temple in California",
-   "summary_ar": "أفادت التغطية بمقتل شخص وإصابة خمسة آخرين في إطلاق نار داخل معبد للسيخ بولاية كاليفورنيا الأميركية. وذكرت سكاي نيوز عربية أن السلطات أوقفت شخصا وفتحت تحقيقا، وأن التحقيقات الأولية تشير إلى حادث معزول غير مدفوع بالتحيز.",
-   "summary_en": "Coverage reports one person killed and five injured in a shooting inside a Sikh temple in California. Sky News Arabia adds that authorities detained a person and opened an investigation, and that initial findings point to an isolated incident not driven by bias.",
-   "first_seen": "2026-12-29T01:49:28Z",
-   "last_updated": "2026-12-29T07:05:26Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "united-states": 1,
-    "uae": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "iran-allies",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "uae",
-     "united-states"
-    ],
-    "note_en": "Covered almost only by Emirati-backed outlets and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 12,
-   "emotion_by_camp": {
-    "united-states": 20,
-    "uae": 8
-   },
-   "tags": [
-    "United States",
-    "Shooting",
-    "Sikh community",
-    "Places of worship"
-   ],
-   "tags_ar": [
-    "الولايات المتحدة",
-    "إطلاق نار",
-    "طائفة السيخ",
-    "دور العبادة"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v2/2025/10/12/1826599/1200/630/1-1826599.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914285-%D9%82%D8%AA%D9%8A%D9%84-%D9%88%D9%85%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A8%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D8%AF%D8%A7%D8%AE%D9%84-%D9%85%D8%B9%D8%A8%D8%AF-%D9%84%D9%84%D8%B3%D9%8A%D8%AE-%D9%83%D8%A7%D9%84%D9%8A%D9%81%D9%88%D8%B1%D9%86%D9%8A%D8%A7"
-   }
-  },
-  {
-   "id": "128b34d9115b",
-   "headline_ar": "الجيش الإسرائيلي ينشئ ذراعاً للروبوتات والذكاء الاصطناعي",
-   "headline_en": "Israeli army creates AI and robotics force",
-   "summary_ar": "أعلن الجيش الإسرائيلي إنشاء ذراع جديدة مخصصة للروبوتات والأنظمة ذاتية التشغيل والذكاء الاصطناعي. وتتحدث التغطية عن خطط لإدخال أعداد كبيرة من المسيّرات والروبوتات إلى ميدان القتال خلال السنوات المقبلة.",
-   "summary_en": "The Israeli army announced a new branch dedicated to robotics, autonomous systems and AI. Coverage describes plans to bring large numbers of drones and robots onto the battlefield in the coming years.",
-   "first_seen": "2026-12-28T22:08:38Z",
-   "last_updated": "2026-12-29T04:57:57Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "israel": 2,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "uae",
     "iran-allies",
     "european",
     "united-states",
@@ -780,16 +863,16 @@
    "blindspot": {
     "kind": "only",
     "camps": [
-     "saudi-arabia",
+     "uae",
      "israel"
     ],
-    "note_en": "Covered almost only by Saudi-backed outlets and Israeli outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الإسرائيلية."
+    "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
    },
-   "emotion_avg": 15,
+   "emotion_avg": 18,
    "emotion_by_camp": {
-    "israel": 18,
-    "saudi-arabia": 10
+    "uae": 20,
+    "israel": 18
    },
    "tags": [
     "Israel",
@@ -804,117 +887,9 @@
     "المسيّرات"
    ],
    "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1928623.jpeg.webp?VersionId=7qQaCuc.qbnn0HHHBaSko4DiWQawhv4s",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5357927"
-   }
-  },
-  {
-   "id": "90198d302eb8",
-   "headline_ar": "كوبيون في ميامي يحتفلون بالضربات الأميركية على هافانا",
-   "headline_en": "Cubans in Miami celebrate US strikes on Havana",
-   "summary_ar": "احتفل أميركيون من أصول كوبية في ميامي، ولا سيما في حي هافانا الصغيرة، بالضربات العسكرية الأميركية على كوبا. وتنقل التغطية ترحيب مشرعين جمهوريين من أصول كوبية بالعملية، وقول ترامب إنها استهدفت برنامج كوبا للطائرات المسيرة والصواريخ، فيما وصفتها الحكومة الكوبية بأنها انتهاك للقانون الدولي.",
-   "summary_en": "Cuban-Americans in Miami, especially in the Little Havana district, celebrated US military strikes on Cuba. Coverage reports that Cuban-American Republican lawmakers welcomed the operation and that Trump said it targeted Cuba's drone and missile programme, while the Cuban government called it a violation of international law.",
-   "first_seen": "2026-12-28T10:29:17Z",
-   "last_updated": "2026-12-28T20:08:11Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "uae": 2,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "iran-allies",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "uae",
-     "united-states"
-    ],
-    "note_en": "Covered almost only by Emirati-backed outlets and US-based outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
-   },
-   "emotion_avg": 27,
-   "emotion_by_camp": {
-    "uae": 22,
-    "united-states": 35
-   },
-   "tags": [
-    "Cuba",
-    "United States",
-    "Miami",
-    "Military strikes"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "ميامي",
-    "ضربات عسكرية"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914158/1200/630/1-1914158.jpeg",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/29/1914374/1200/630/1-1914374.jpeg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914159-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%83%D9%88%D8%A8%D9%8A%D9%88%D9%86-%D9%85%D9%8A%D8%A7%D9%85%D9%8A-%D9%8A%D8%AD%D8%AA%D9%81%D9%84%D9%88%D9%86-%D8%A8%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7"
-   }
-  },
-  {
-   "id": "d1e5051aad79",
-   "headline_ar": "الاتحاد الأوروبي يدعو إلى ضبط النفس بعد الضربات الأميركية على كوبا",
-   "headline_en": "EU calls for restraint after US strikes on Cuba",
-   "summary_ar": "دعا الاتحاد الأوروبي إلى ضبط النفس وخفض التصعيد واحترام القانون الدولي وميثاق الأمم المتحدة بعد ضربات أميركية على كوبا. ركزت الشرق الأوسط على ما وصفته بتردد العواصم الأوروبية في إدانة واشنطن، فيما عرضت DW بيان الاتحاد وردود الفعل الكوبية وتصريحات ابنة فيدل كاسترو.",
-   "summary_en": "The EU called for restraint, de-escalation and respect for international law and the UN Charter after US strikes on Cuba. Asharq Al-Awsat focused on what it called European capitals' reluctance to condemn Washington. DW covered the EU statement, Cuba's reactions and remarks by Fidel Castro's daughter.",
-   "first_seen": "2026-12-28T07:48:00Z",
-   "last_updated": "2026-12-28T17:46:01Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "saudi-arabia": 1,
-    "european": 2
-   },
-   "missing_camps": [
-    "qatar",
-    "uae",
-    "iran-allies",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "saudi-arabia",
-     "european"
-    ],
-    "note_en": "Covered almost only by Saudi-backed outlets and European public broadcasters.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية وهيئات البث العامة الأوروبية."
-   },
-   "emotion_avg": 23,
-   "emotion_by_camp": {
-    "saudi-arabia": 40,
-    "european": 15
-   },
-   "tags": [
-    "Cuba",
-    "United States",
-    "European Union",
-    "International Law"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "الاتحاد الأوروبي",
-    "القانون الدولي"
-   ],
-   "image": {
-    "url": "https://static.dw.com/image/80303532_6.jpg",
-    "outlet_id": "dw-arabic",
-    "article_url": "https://www.dw.com/ar/الهجوم-الأمريكي-على-كوبا-الاتحاد-الأوروبي-قلق-ويدعو-إلى-التهدئة/live-80303133?maca=ara-rss-ar-all-1125-xml-mrss"
+    "article_url": "https://www.skynewsarabia.com/middle-east/1914375-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%8810-%D8%A2%D9%84%D8%A7%D9%81-%D8%B1%D9%88%D8%A8%D9%88%D8%AA-%D8%AE%D8%B7%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D8%AD%D8%B1%D9%88%D8%A8-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84"
    }
   }
  ],

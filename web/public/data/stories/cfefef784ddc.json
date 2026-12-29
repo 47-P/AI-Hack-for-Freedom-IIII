@@ -1,314 +1,167 @@
 {
  "id": "cfefef784ddc",
- "headline_ar": "ترامب يعلن ضربات على منشأة عسكرية في ميناء هافانا وكوبا تقطع العلاقات مع واشنطن",
- "headline_en": "Trump announces strikes on a military facility in Havana port; Cuba cuts ties with Washington",
- "summary_ar": "أعلن الرئيس الأمريكي دونالد ترامب أن القوات الأمريكية دمرت منشأة عسكرية وحوض سفن في ميناء هافانا، قائلاً إنها استُخدمت لتطوير مسيّرات هجومية تهدد الولايات المتحدة. ورفضت كوبا المبررات، وأعلنت إصابة شخص واحد، وقطعت العلاقات الدبلوماسية مع واشنطن، وطلبت اجتماعاً طارئاً لمجلس الأمن.",
- "summary_en": "US President Donald Trump said US forces destroyed a military facility and shipyard in Havana port, saying it was used to develop attack drones threatening the US. Cuba rejected the justification, reported one person injured, cut diplomatic ties with Washington and requested an emergency UN Security Council meeting.",
+ "headline_ar": "ضربات أمريكية على منشآت عسكرية في ميناء هافانا وترامب يبررها بتهديد المسيّرات الكوبية",
+ "headline_en": "US strikes military facilities in Havana port; Trump cites Cuban drone threat",
+ "summary_ar": "أعلن الرئيس الأمريكي دونالد ترامب أن القوات الأمريكية نفذت ضربة على كوبا دمّرت منشأة عسكرية وحوضًا لبناء السفن في ميناء هافانا، مبررًا ذلك بتهديد برنامج كوبي للمسيّرات والصواريخ. وحذّر هافانا من الرد ولوّح بضربات إضافية، فيما رفضت كوبا المبررات الأمريكية وقطعت العلاقات الدبلوماسية، وفق بعض التغطيات.",
+ "summary_en": "President Donald Trump announced that US forces struck Cuba, destroying a military facility and a shipyard in Havana port, justifying it by citing a Cuban drone and missile programme. He warned Havana against retaliating and hinted at further strikes, while Cuba rejected the US justification and cut diplomatic ties, according to some coverage.",
  "first_seen": "2026-12-28T08:02:18Z",
- "last_updated": "2026-12-29T07:12:56Z",
- "article_count": 13,
- "outlet_count": 10,
+ "last_updated": "2026-12-29T13:18:00Z",
+ "article_count": 11,
+ "outlet_count": 8,
  "coverage": {
-  "saudi-arabia": 2,
-  "united-states": 2,
+  "saudi-arabia": 1,
   "european": 2,
-  "iran-allies": 1,
-  "qatar": 2,
-  "uae": 2,
-  "israel": 2
+  "united-states": 3,
+  "israel": 3,
+  "iran-allies": 2
  },
  "missing_camps": [
+  "qatar",
+  "uae",
   "independent"
  ],
- "blindspot": null,
- "emotion_avg": 29,
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar",
+   "uae"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets and Emirati-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من الإمارات."
+ },
+ "emotion_avg": 34,
  "emotion_by_camp": {
-  "saudi-arabia": 35,
-  "united-states": 25,
-  "european": 18,
-  "iran-allies": 55,
-  "qatar": 32,
-  "uae": 22,
-  "israel": 28
+  "saudi-arabia": 20,
+  "european": 25,
+  "united-states": 28,
+  "israel": 32,
+  "iran-allies": 62
  },
  "tags": [
   "Cuba",
   "United States",
-  "Military Strikes",
-  "Latin America"
+  "Military strikes",
+  "Trump"
  ],
  "tags_ar": [
   "كوبا",
   "الولايات المتحدة",
   "ضربات عسكرية",
-  "أمريكا اللاتينية"
+  "ترامب"
  ],
  "image": {
-  "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914225/1200/630/1-1914225.JPG",
-  "outlet_id": "sky-news-arabia",
-  "article_url": "https://www.skynewsarabia.com/world/1914227-%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7-%D8%A7%D8%AE%D8%AA%D8%B1%D9%82%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D8%B9%D8%A7%D8%B4-%D8%B3%D9%83%D8%A7%D9%86-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9"
+  "url": "https://static.dw.com/image/80309420_6.jpg",
+  "outlet_id": "dw-arabic",
+  "article_url": "https://www.dw.com/ar/الضربات-الأمريكية-على-كوبا-ماذا-نعرف-عن-الهجوم-وتداعياته؟/a-80309980?maca=ara-rss-ar-all-1125-xml-mrss"
  },
  "articles": [
   {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5357982",
-   "title": "ترمب يفتح «جبهة كوبا» ويتوعدها بـ«سيناريو فنزويلا»",
-   "title_en": "Trump opens the 'Cuba front' and threatens it with the 'Venezuela scenario'",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1928649_0.jpeg.webp?VersionId=qgFRmoZtwihePCbfwk2RsXsHAltuESzy",
-   "published_at": "2026-12-29T07:12:56Z",
-   "via": "rss",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "«جبهة كوبا»",
-     "text_en": "'the Cuba front'",
-     "why_ar": "يصور الضربة كبداية حرب مفتوحة",
-     "why_en": "Casts the strike as the opening of a wider war"
-    },
-    {
-     "text": "«سيناريو فنزويلا»",
-     "text_en": "'the Venezuela scenario'",
-     "why_ar": "يلمّح إلى إسقاط الحكم",
-     "why_en": "Hints at regime overthrow"
-    },
-    {
-     "text": "الجزيرة الشيوعية",
-     "text_en": "the communist island",
-     "why_ar": "وصف أيديولوجي لكوبا",
-     "why_en": "Ideological label for Cuba"
-    }
-   ],
-   "framing_ar": "يقدم الضربة كتصعيد أمريكي جديد مع تهديد بتكرار سيناريو فنزويلا، وينقل الإدانات الدولية.",
-   "framing_en": "Frames the strike as a new US escalation with a threatened Venezuela-style sequel, relaying international condemnation."
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5357859",
-   "title": "ترمب يوجه ضربات لكوبا... ويتهمها بامتلاك أسلحة «تهدد أميركا»",
-   "title_en": "Trump strikes Cuba... and accuses it of possessing weapons that 'threaten America'",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1928466.jpeg.webp?VersionId=2v6LtuoHARFD0jA8K.psWvVZ4ILiBeN5",
-   "published_at": "2026-12-28T18:20:08Z",
-   "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "بحجة",
-     "text_en": "on the pretext",
-     "why_ar": "يشكك في المبرر الأمريكي",
-     "why_en": "Casts doubt on the US justification"
-    },
-    {
-     "text": "شعرنا بأن العالم ينهار",
-     "text_en": "we felt the world was collapsing",
-     "why_ar": "شهادة عاطفية لسكان",
-     "why_en": "Emotional resident testimony"
-    }
-   ],
-   "framing_ar": "يوازن بين تصريحات ترامب ونفي كوبا مع إبراز معاناة السكان.",
-   "framing_en": "Balances Trump's statements against Cuban denials while highlighting residents' fear."
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZDRxNG9TQlJtR1RkdXB1bklPYmlUanpFNW93Q3hadkJ1YWZ2QXlPMVIyaFVTNXk4clNhXzhXVHJuTlNGS2pnWm1fX3NsWkJkR0doazJxQzFCcUg2Rl9DcVg0U0dZUXlfWWhsc0Z1S0FFYVFWQkhtTHNaWGNGeDNjYmdYY3U1cXVDLVE?oc=5",
-   "title": "لماذا ضربت الولايات المتحدة كوبا الآن؟.. إليكم ما نعرفه عن الهجوم وتداعياته",
-   "title_en": "Why did the US strike Cuba now? Here's what we know about the attack and its repercussions",
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQTkttTEIxZzFTaVZDT0dJTUpxYmJqclhSTnZITloydDIyYUJyY201R2tWX0RFbjRhQjRDdHY3WW5nSlEzZ3pZY3RtMHBYSUNoZDJPQnlOb0hoZVFONkZNeWtqUkVjOHBjTVhZaTR2UTdUbXRsZW1ESHJjOVp6LTBGRkFGOU9hTU9RZlNBOVM1N3JFRXIyeXlQMzh1TDZDRW1Vbm82ZnF0ZWN0bXk1VWtDNjZUNUNUb1p1ZkhNRG5mdzRLZnlRaldLazNkWkt6aGZzS2VTZ3FLQ3R1R3dpdm55QVF2ZTZaOU40WkZKQ1RyYXNUdXdtNEJuQUJ4ejJySmJTaEUxNU9aekFiQllqMkRHYkZGUGZDZlp6Y0FzR3V4S2E2amFIcU81WlJ6RVBBNktwYktCTG9IeGYwa3FjQ29ndVpzVXQ2ZW1rbE9sRUV6Ujdiclp6TFRESDZsVG9aM21wNWhkcEdnMTkzZDkxRGZpZElDVXJLMjVXOWRaaHlSSVplMXNNQmNIYTZ0N2xDR3hQYXRscjltNVdFajZTbGNxbXVtMkJLZ292eEp4REplWGtQVjZwS2pMMXZRSVd1SGJZMlA1RFRyZDXSAc4DQVVfeXFMTTBtR0E0akRpMjBKV0Y3Wl9VTlFOWTAyalBWZmRjM3l3MHZ4Vy1SZ2hmaGFUQ3JUMGEyc0RmTV9tdTF6c2t1ZEJCcVhTNV9yMGwyWFFmWUcwNFdwWGViNl92QnNvXzNaSTZ4ZzRGUW1PaV9Na1FtZDIzM1NRR1JxT05QTEVrRFFNa2lwQ0ZmbXVINHkwMXZSQl85cUNvb3hLZjFtMXNCVFJMQzM1emxQYTFWTHlvZ3hUcFhiTEZkSEFvZ2kwZUl4d05mRHNDVElVdlhEcTFvWlNNR21tRVRRNU9pbUVoaXJRMGxUeFlBYUExZzd0aF9ac1d5ano4SlhJdE5ncEcwTDlrd1c4Tm5saTF2elhKZmtuVUFKNzRoVmdzNmp1WHBLMkVSaks4R2NObnpUd2hJdlhBQlZpLUFwYlNQbURGY3NTcTg5V1RHM2ZpWFdoRlBEYXNtazNsMGcyZGE3bzJVVkp5MEhDTzA1TE5GeEdTZUlZb09ZWTRRcEJtZkVlbGFnQ2RnR25KNC1heDlLeHdEUEdTcG5xcjBibVlJci1sSTJ5YmE3TmkzTE16cllham84NE5jdkdndFZNeHJlQjNfcnZCVDctTURn?oc=5",
+   "title": "ترامب يبرر الهجوم على كوبا بمخاطر تهدد صادرات النفط",
+   "title_en": "Trump justifies the attack on Cuba with risks threatening oil exports",
    "image": "",
-   "published_at": "2026-12-29T05:50:27Z",
+   "publisher_url": "https://www.alarabiya.net/aswaq/oil-and-gas/2026/12/29/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%A8%D8%B1%D8%B1-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D9%83%D9%88%D8%A8%D8%A7-%D8%A8%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%AA%D9%87%D8%AF%D8%AF-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7",
+   "published_at": "2026-12-29T13:18:00Z",
    "via": "google_news",
-   "emotion": 10,
+   "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان تفسيري محايد يركز على الدوافع والتداعيات.",
-   "framing_en": "Neutral explanatory headline focused on motives and consequences."
-  },
-  {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT3VNNGNXOXhnWW1QU1h3SGJ1TDVsTnM0dUJ3TmNKa2lUU3VlRlJzQ19mZmlxYTV2WEVQVXB5WXI3a2o5VHFiQm1CcjdHOG9hc1lJX1Z6WDI1NkpFNmRnOHhrQm80cE9fUzZTTG1rdUMyUzdnRXcwdTFwNjZYZDhYOFFyV25wdVlLMlJpQW1qT0RteDVXd1dOaV9iMlVua0gzdF9MbDlCTFpOVGhzSzZoMTJn?oc=5",
-   "title": "انفجارات مدوية وومضات تضيء سماء هافانا.. شاهد لحظة الغارات الأمريكية على كوبا",
-   "title_en": "Thunderous explosions and flashes light up Havana's sky.. watch the moment of the US airstrikes on Cuba",
-   "image": "",
-   "publisher_url": "https://arabic.cnn.com/world/video/2026/12/28/v207798-bright-flash-and-loud-explosions-captured-on-video-in-cuba",
-   "published_at": "2026-12-28T14:25:39Z",
-   "via": "google_news",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "انفجارات مدوية",
-     "text_en": "thunderous explosions",
-     "why_ar": "لغة درامية مشهدية",
-     "why_en": "Dramatic, spectacle-driven wording"
-    }
-   ],
-   "framing_ar": "يقدم الحدث كمشهد بصري مثير للغارات.",
-   "framing_en": "Presents the event as a dramatic visual spectacle of airstrikes.",
+   "framing_ar": "يركّز على تبرير ترامب للهجوم بدوافع مرتبطة بالنفط.",
+   "framing_en": "Focuses on Trump's justification of the attack in terms of oil-related risks.",
    "photo": "",
    "photo_tries": 1
   },
   {
    "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261229-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D8%AF%D9%88%D9%86%D8%A7%D9%84%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AF%D9%8A%D8%A7%D8%B2-%D9%83%D8%A7%D9%86%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A7%D9%84%D8%B5%D9%8A%D9%86",
-   "title": "أبرز تطورات التصعيد بين واشنطن وهافانا بعد الضربات الأمريكية على كوبا",
-   "title_en": "Key developments in the Washington-Havana escalation after US strikes on Cuba",
-   "image": "https://s.france24.com/media/display/a1e75cc6-0334-11f2-b582-59ec80bf33d0/w:1024/p:16x9/TRUMP-CUBA.jpeg",
-   "published_at": "2026-12-29T03:05:17Z",
-   "via": "rss",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "تصعيدا غير مسبوق منذ عقود",
-     "text_en": "an unprecedented escalation in decades",
-     "why_ar": "يبرز خطورة الحدث",
-     "why_en": "Stresses the gravity of the event"
-    }
-   ],
-   "framing_ar": "يركز على التصعيد الدبلوماسي والتنديد الدولي واتهامات انتهاك القانون الدولي.",
-   "framing_en": "Focuses on diplomatic escalation, international condemnation and accusations of breaking international law."
-  },
-  {
-   "outlet_id": "al-mayadeen",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPR0ZGcjE2ckJ3UFhvZGtTSi1PclJKUkNfUlItWXRhZGZ2UEdYZFFnLXJsZmpqTG51d29uNjBkcmQ1T0xYRVB4eXJsNGkxWjVXWEdJWU5LZWViOTZNNHEtR3FfODd0eHlQaTRiWU05bEhjN3pvSWxOMHZ5WkJCZnlDY2EzcUYwaXJvbzJsZWVhZVNBQmZGakV2bloyWWpLdmhZeTVSdlJHOG14STRXWkhFUlJ3TVdTeEMxbUg1WUs3X0MybjAyMDlSX1pXTFMwYzhlRU43TGRzdnFOQ01MV0U0QUFSeG5jV2VlbV9fMFZpdmtETDlhWnVNenRZcjNTRlJmY3ZVTWVDeFN4b0FiYVoxV0RIS1RJalVjc2lTaVpsSWNfR2l1emgzQ1ZRUS1TMGg3NVBGVk8yMFh0THM3VmZzVkZvY3NkZDA?oc=5",
-   "title": "الولايات المتحدة تشنّ عدواناً على كوبا",
-   "title_en": "The United States launches an aggression on Cuba",
-   "image": "",
-   "published_at": "2026-12-28T23:28:06Z",
-   "via": "google_news",
-   "emotion": 55,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "عدواناً",
-     "text_en": "an aggression",
-     "why_ar": "يصف الضربة بأنها عدوان غير مشروع",
-     "why_en": "Labels the strike as illegitimate aggression"
-    }
-   ],
-   "framing_ar": "يصور الضربة كعدوان أمريكي على كوبا.",
-   "framing_en": "Frames the strike as US aggression against Cuba."
-  },
-  {
-   "outlet_id": "al-jazeera-arabic",
-   "url": "https://www.aljazeera.net/politics/2026/12/29/%d9%85%d9%82%d8%a7%d8%aa%d9%84%d8%a7%d8%aa-%d9%88%d8%a3%d8%b3%d9%84%d8%ad%d8%a9-%d8%a3%d8%ae%d8%b1%d9%89-%d9%85%d8%a7%d8%b0%d8%a7-%d8%a7%d8%b3%d8%aa%d8%b9%d9%85%d9%84%d8%aa?traffic_source=rss",
-   "title": "ترسانة أمريكية في سماء كوبا.. هذا ما استخدمته واشنطن في هجومها",
-   "title_en": "A US arsenal in Cuba's sky.. this is what Washington used in its attack",
-   "image": "https://www.aljazeera.net/wp-content/uploads/2016/02/7c08a7c9-8d57-4ea8-bff1-5dcd96268ebb.jpeg?resize=1200%2C675",
-   "published_at": "2026-12-28T21:54:04Z",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261229-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%87%D9%84-%D9%8A%D8%AA%D9%83%D8%B1%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D8%A7%D9%84%D9%81%D9%86%D8%B2%D9%88%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7",
+   "title": "كوبا - الولايات المتحدة.. هل يتكرر \"السيناريو الفنزويلي\" في هافانا؟",
+   "title_en": "Cuba – United States: Will the 'Venezuelan scenario' repeat in Havana?",
+   "image": "https://s.france24.com/media/display/c4ec04ee-0378-11f2-aa99-c96e65c7c051/w:1024/p:16x9/AR-20261229-100149-100815-CS.jpg",
+   "published_at": "2026-12-29T12:59:23Z",
    "via": "rss",
    "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "استعراض للقوة العسكرية",
-     "text_en": "a show of military force",
-     "why_ar": "يوحي بأن الهجوم استعراض قوة",
-     "why_en": "Suggests the attack was a display of power"
+     "text": "السيناريو الفنزويلي",
+     "text_en": "the Venezuelan scenario",
+     "why_ar": "يوحي بإمكانية إسقاط الحكومة الكوبية كما حدث مع مادورو.",
+     "why_en": "Suggests possible toppling of Cuba's government as happened with Maduro."
+    }
+   ],
+   "framing_ar": "يطرح الضربة كمقدمة محتملة لتصعيد أوسع يشبه ما جرى في فنزويلا.",
+   "framing_en": "Presents the strike as a possible prelude to wider escalation like Venezuela."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcE1sekp2N29FeVN3RlV2d0ZNeHJNdmpYaDVyaFVnMlVNQ2IweG9tckpPNFFYUFhiLVlKWlF0TEJVNElBbkZyRklzYndtTTB5ZUlGNGhHYS1GRzZ4ZHk1SF80UVBSRFRaQUowUUxOVjVHRUc4UHdBeFdqcXRZQ25YdXBLM2c?oc=5",
+   "title": "\"هذه هي النهاية\".. لقطات حصرية توثق لحظة الضربات الأمريكية على كوبا",
+   "title_en": "'This is the end'.. Exclusive footage documents the moment of the US strikes on Cuba",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/video/2026/12/29/v207825-cuba-strike-video-digvid",
+   "published_at": "2026-12-29T06:35:32Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "هذه هي النهاية",
+     "text_en": "This is the end",
+     "why_ar": "اقتباس درامي يضفي طابعًا مثيرًا على العنوان.",
+     "why_en": "A dramatic quote that sensationalises the headline."
+    }
+   ],
+   "framing_ar": "يقدّم الضربات من خلال لقطات حصرية ذات طابع درامي.",
+   "framing_en": "Presents the strikes through dramatic exclusive footage.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZDRxNG9TQlJtR1RkdXB1bklPYmlUanpFNW93Q3hadkJ1YWZ2QXlPMVIyaFVTNXk4clNhXzhXVHJuTlNGS2pnWm1fX3NsWkJkR0doazJxQzFCcUg2Rl9DcVg0U0dZUXlfWWhsc0Z1S0FFYVFWQkhtTHNaWGNGeDNjYmdYY3U1cXVDLVE?oc=5",
+   "title": "لماذا ضربت الولايات المتحدة كوبا الآن؟.. إليكم ما نعرفه عن الهجوم وتداعياته",
+   "title_en": "Why did the United States strike Cuba now? Here's what we know about the attack and its repercussions",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/world/article/2026/12/29/what-we-know-about-us-strikes-cuba",
+   "published_at": "2026-12-29T05:50:27Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يتناول الضربة بأسلوب تفسيري يركّز على التوقيت والتداعيات.",
+   "framing_en": "Explains the strike, focusing on timing and consequences.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hZk1Gdmw3cjdiMTlJZGZWRFE1d0N3UjN5a3N4NDYzbmVSNXNZbE5tdGhKWldGUHNldmlwMEg2OUUxa0dUaHlMMlRDRUZFY3hqejNaMXJOQTR0MG1sbFlLc1lTS1N3a3JiWjgzdHlma05tVXowb2c?oc=5",
+   "title": "ترامب: الضربة الأمريكية في كوبا كانت ناجحة وكان ينبغي تنفيذها منذ سنوات",
+   "title_en": "Trump: The US strike in Cuba was successful and should have been carried out years ago",
+   "image": "",
+   "publisher_url": "https://www.makan.org.il/content/news/makan-news/makannews/1134947/",
+   "photo": "https://www.kan.org.il/media/xednqlf5/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d9%88%d8%ae%d9%84%d9%81%d9%87-%d8%a7%d9%84%d8%b3%d9%81%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a-%d8%b1-%d8%b5%d8%af%d8%aa-%d9%82%d8%a8%d8%a7%d9%84%d8%a9-%d8%b3%d9%88%d8%a7%d8%ad%d9%84-%d9%83%d9%88%d8%a8%d8%a7-%d9%83%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d9%88%d9%84-2026.jpg?rmode=pad&width=1200&height=630",
+   "published_at": "2026-12-29T05:39:28Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ضربة غير مسبوقة",
+     "text_en": "an unprecedented strike",
+     "why_ar": "تهديد منقول عن ترامب يرفع حدة التصعيد.",
+     "why_en": "A quoted Trump threat that heightens escalation."
     },
     {
-     "text": "بدعوى",
-     "text_en": "under the claim",
-     "why_ar": "يشكك في المبرر الأمريكي",
-     "why_en": "Casts doubt on the US rationale"
+     "text": "مدعيًا",
+     "text_en": "claiming",
+     "why_ar": "يشير إلى تحفّظ على صحة رواية ترامب.",
+     "why_en": "Signals some reservation about Trump's account."
     }
    ],
-   "framing_ar": "يركز على العتاد العسكري الأمريكي المستخدم مع التشكيك في المبرر.",
-   "framing_en": "Focuses on the US military hardware used, with a sceptical note on the justification."
-  },
-  {
-   "outlet_id": "dw-arabic",
-   "url": "https://www.dw.com/ar/الضربات-الأمريكية-على-كوبا-ماذا-نعرف-عن-الهجوم-وتداعياته؟/a-80309980?maca=ara-rss-ar-all-1125-xml-mrss",
-   "title": "الضربات الأمريكية على كوبا.. ماذا نعرف عن الهجوم وتداعياته؟",
-   "title_en": "US strikes on Cuba.. what do we know about the attack and its repercussions?",
-   "image": "https://static.dw.com/image/80309420_6.jpg",
-   "published_at": "2026-12-28T21:16:00Z",
-   "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "عرض تفسيري متوازن لمواقف الطرفين وردود الفعل الدولية والداخلية.",
-   "framing_en": "Balanced explainer of both sides' positions and international and domestic reactions."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/world/1914239-4-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D8%AA-%D8%B4%D8%A8%D8%AD%D9%8A%D8%A9-%D9%86%D9%81%D8%B0%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%B6%D8%B1%D8%A8%D8%AA%D9%87%D8%A7-%D9%83%D9%88%D8%A8%D8%A7",
-   "title": "4 مقاتلات شبحية.. هكذا نفذت أميركا ضربتها على كوبا",
-   "title_en": "4 stealth fighters.. this is how America carried out its strike on Cuba",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914245/1200/630/1-1914245.png",
-   "published_at": "2026-12-28T16:04:30Z",
-   "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "يركز على التفاصيل العملياتية من الرواية العسكرية الأمريكية.",
-   "framing_en": "Focuses on operational details from the US military account."
-  },
-  {
-   "outlet_id": "sky-news-arabia",
-   "url": "https://www.skynewsarabia.com/world/1914227-%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7-%D8%A7%D8%AE%D8%AA%D8%B1%D9%82%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D8%B9%D8%A7%D8%B4-%D8%B3%D9%83%D8%A7%D9%86-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9",
-   "title": "شظايا اخترقت المنازل.. كيف عاش سكان هافانا الضربة الأميركية؟",
-   "title_en": "Shrapnel pierced homes.. how did Havana residents live through the US strike?",
-   "image": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914225/1200/630/1-1914225.JPG",
-   "published_at": "2026-12-28T14:49:31Z",
-   "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "شظايا اخترقت المنازل",
-     "text_en": "shrapnel pierced homes",
-     "why_ar": "يبرز الأثر على المدنيين",
-     "why_en": "Highlights the impact on civilians"
-    }
-   ],
-   "framing_ar": "يروي الحدث من منظور سكان هافانا وخوفهم وأزماتهم المعيشية.",
-   "framing_en": "Tells the story through Havana residents' fear and economic hardship."
-  },
-  {
-   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2dZQmhjQmdTeVh0TXBsYUFkdHYtYjVJZ2VmR3l2RkpPYnNsSXIzNzVaVWNoWm43anRrV0F5QkJQYWlDdkNqVGlTRW1xS1MxTUNLWXAwd2dfbmVvZ1lLUnNibnp3MGRkY055NV90YktZeXNvTVZTUHBoYU14b0N3WDhtcFUxekR1d0N0ajZqQUo5TUl0MTlxNHJzQy01TGdKS25iUnlaTDBwQzlQdkt4OXRndkZ6NThD?oc=5",
-   "title": "ترامب يقصف كوبا",
-   "title_en": "Trump bombs Cuba",
-   "image": "",
-   "published_at": "2026-12-28T13:10:04Z",
-   "via": "google_news",
-   "emotion": 35,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "يقصف",
-     "text_en": "bombs",
-     "why_ar": "فعل مباشر حاد ينسب الفعل لترامب شخصياً",
-     "why_en": "Blunt verb attributing the act to Trump personally"
-    }
-   ],
-   "framing_ar": "يقدم الضربة كفعل شخصي لترامب.",
-   "framing_en": "Frames the strike as Trump's personal act."
-  },
-  {
-   "outlet_id": "i24news-arabic",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWUVXdVIxTFh0MjlXQWh5bFpGV1h6c0tXOWVoVUtEWjNGNWhDVE16SW9WaWFUaEVVTmNCM2JNeGpBWHB4S3JRTVFYeHJGY3ZaUG93cW41TFpGckVxM0o5dGtHVXpXal9hQ3ExTUtmYkk4MGZvNE9RU2ROdjFQbDhCVFU2T3E1UTFjeF91cFFOYm9RTXZTcWg1T3NVMVhxc2pCTkZBaTBNNjNEakF0aFdUT0lIYTlTWW1idU9xTzE0ZlBLdU5QY1AxQlJUZFg?oc=5",
-   "title": "واشنطن تضرب كوبا بأمر ترامب.. وتحذير من هجوم أميركي أكثر تدميراً",
-   "title_en": "Washington strikes Cuba on Trump's order.. and a warning of a more destructive US attack",
-   "image": "",
-   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7/artc-68055cf3",
-   "published_at": "2026-12-28T09:13:14Z",
-   "via": "google_news",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "هجوم أميركي أكثر تدميراً",
-     "text_en": "a more destructive US attack",
-     "why_ar": "يبرز التهديد بالتصعيد",
-     "why_en": "Foregrounds the threat of escalation"
-    }
-   ],
-   "framing_ar": "يركز على أمر ترامب وتحذيره من تصعيد أكبر.",
-   "framing_en": "Focuses on Trump's order and his warning of further escalation.",
-   "photo": "https://cdn.i24news.tv/uploads/95/5c/f9/0f/ea/04/f3/11/18/1e/97/05/20/fb/b4/4b/955cf90fea04f311181e970520fbb44b.jpg",
-   "photo_tries": 1
+   "framing_ar": "ينقل رواية ترامب بالتفصيل عن نجاح الضربة ومبرراتها مع إشارة إلى تقرير CBS عن محدوديتها.",
+   "framing_en": "Relays Trump's account of the strike's success and rationale in detail, noting CBS's report that it was limited."
   },
   {
    "outlet_id": "makan-33",
@@ -320,155 +173,272 @@
    "photo": "https://www.kan.org.il/media/lz5akzox/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8.png?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-28T08:02:18Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "ضربة دقيقة ناجحة",
-     "text_en": "a successful precision strike",
-     "why_ar": "يتبنى وصف الرواية الأمريكية",
-     "why_en": "Adopts the US description of the strike"
+     "text": "النظام الكوبي",
+     "text_en": "the Cuban regime",
+     "why_ar": "وصف سلبي للحكومة الكوبية منقول عن ترامب.",
+     "why_en": "A pejorative label for the Cuban government, quoted from Trump."
     },
     {
-     "text": "ما يُشكّل تهديداً مباشراً للولايات المتحدة",
-     "text_en": "which constitutes a direct threat to the United States",
-     "why_ar": "يعرض المبرر الأمريكي كأنه حقيقة",
-     "why_en": "Presents the US justification as fact"
+     "text": "ضربة دقيقة ناجحة",
+     "text_en": "a successful precision strike",
+     "why_ar": "يتبنّى وصفًا إيجابيًا للعملية.",
+     "why_en": "Adopts a favourable description of the operation."
     }
    ],
-   "framing_ar": "يعتمد الرواية الأمريكية للضربة مع خلفية عن الضغوط الأمريكية التاريخية على كوبا.",
-   "framing_en": "Relies on the US account of the strike, with background on historic US pressure on Cuba."
+   "framing_ar": "يعرض الهجوم وفق رواية ترامب مع خلفية عن عقود من الضغوط الأمريكية على كوبا.",
+   "framing_en": "Presents the attack via Trump's account, with background on decades of US pressure on Cuba."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPR0ZGcjE2ckJ3UFhvZGtTSi1PclJKUkNfUlItWXRhZGZ2UEdYZFFnLXJsZmpqTG51d29uNjBkcmQ1T0xYRVB4eXJsNGkxWjVXWEdJWU5LZWViOTZNNHEtR3FfODd0eHlQaTRiWU05bEhjN3pvSWxOMHZ5WkJCZnlDY2EzcUYwaXJvbzJsZWVhZVNBQmZGakV2bloyWWpLdmhZeTVSdlJHOG14STRXWkhFUlJ3TVdTeEMxbUg1WUs3X0MybjAyMDlSX1pXTFMwYzhlRU43TGRzdnFOQ01MV0U0QUFSeG5jV2VlbV9fMFZpdmtETDlhWnVNenRZcjNTRlJmY3ZVTWVDeFN4b0FiYVoxV0RIS1RJalVjc2lTaVpsSWNfR2l1emgzQ1ZRUS1TMGg3NVBGVk8yMFh0THM3VmZzVkZvY3NkZDA?oc=5",
+   "title": "الولايات المتحدة تشنّ عدواناً على كوبا",
+   "title_en": "The United States launches an aggression on Cuba",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/video/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D8%B4%D9%86-%D8%B9%D8%AF%D9%88%D8%A7%D9%86%D8%A7-%D8%B9%D9%84%D9%89-%D9%83%D9%88%D8%A8%D8%A7",
+   "published_at": "2026-12-28T23:28:06Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "عدواناً",
+     "text_en": "an aggression",
+     "why_ar": "يصف الضربة بأنها اعتداء غير مشروع.",
+     "why_en": "Labels the strike an illegitimate assault."
+    }
+   ],
+   "framing_ar": "يصوّر الضربة عدوانًا أمريكيًا على كوبا.",
+   "framing_en": "Frames the strike as American aggression against Cuba.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxNU0x1TXFMeGdwVlpmZmpkMjl0eFN3OTlWc3AzMXFlRkpWRmJNWE1OMnc1LVVzbEQ4SFFuZm5LZmRzMDl5WEM3ODM1VEl1UEE3WDRJN0paX1U5RlZPRFE4NGcxZGhiaHVjVUNvaUd2VXo3LXlVdkZ3NC1sQUFJN01VX1BXV0JLZGg4MzEyRHpqT1FtV3RPMkxYMXQtZVFwd1A4UEUtcEZHSGRPdzFYc2R0bXFHbFVrYlF6ekI1bWJMdGpWZEU2bUl3X1h3MS1Tb1dhNElNSHRHN2ZDNG1pRFRGaEdneTIyYkwwczNFekpVME96MWpRSGVwcm1WVDlnai1RUFpTOGpUckxkZ1RrSWEzTVlKcmR6M014ZWtrdmt4Q0FaMHFaOUprMjZ6UFJkSjlJUzBENHR6RWdydE9SaU40bVNtUlBhS1ZnTjFON3BSRHNlSk4wWEI1WUZvUDd5aWlTWmg2QUE5RV83QW1aTHZFZ2JvRS0wUzVYaC1HRW9sMGNnUjlCSk5iZXIzWFNRdFI1cmduUGx6ZWJuZk16THZCU3JqdUxtX0pnMjFtVUcwc2VKS1RDaXQxblZXZXlHcmQySkZNMVJjM0JqMlFsYlNiX0h6dnNwQ2I4bFZhVzZoZElPODdk?oc=5",
+   "title": "عدوان أميركي على كوبا.. ترامب: دمرنا منشأة عسكرية لسفن البحرية في ميناء هافانا",
+   "title_en": "American aggression on Cuba.. Trump: We destroyed a military facility for naval ships in Havana port",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/video/%D8%B9%D8%AF%D9%88%D8%A7%D9%86-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%B9%D9%84%D9%89-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AF%D9%85%D8%B1%D9%86%D8%A7-%D9%85%D9%86%D8%B4%D8%A3%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%84%D8%B3%D9%81%D9%86-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9",
+   "published_at": "2026-12-28T23:23:48Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "عدوان أميركي",
+     "text_en": "American aggression",
+     "why_ar": "يصف الضربة بأنها اعتداء.",
+     "why_en": "Labels the strike an assault."
+    }
+   ],
+   "framing_ar": "يصف الضربة بالعدوان مع نقل تصريح ترامب.",
+   "framing_en": "Labels the strike aggression while quoting Trump.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "dw-arabic",
+   "url": "https://www.dw.com/ar/الضربات-الأمريكية-على-كوبا-ماذا-نعرف-عن-الهجوم-وتداعياته؟/a-80309980?maca=ara-rss-ar-all-1125-xml-mrss",
+   "title": "الضربات الأمريكية على كوبا.. ماذا نعرف عن الهجوم وتداعياته؟",
+   "title_en": "The US strikes on Cuba.. What do we know about the attack and its repercussions?",
+   "image": "https://static.dw.com/image/80309420_6.jpg",
+   "published_at": "2026-12-28T21:16:00Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الضربة غير القانونية",
+     "text_en": "the illegal strike",
+     "why_ar": "وصف منقول عن روسيا والصين يدين الضربة.",
+     "why_en": "A condemning description quoted from Russia and China."
+    }
+   ],
+   "framing_ar": "يعرض روايتي واشنطن وهافانا وردود الفعل الدولية الداعية لخفض التصعيد.",
+   "framing_en": "Lays out both Washington's and Havana's accounts and international calls for de-escalation."
+  },
+  {
+   "outlet_id": "al-monitor",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQVpEdFFEcVExQWlGZmR2S20yWHUwOXltQkQzY2owSjFWRnMwQl9NMWVfb0JpQUp3d1VCQVBKemtEX01CREtoS0xVUmh4clNZcWpjRHJfVEdkbmIwVzNYS2RtenNDeTBOWHlyUVBaOUlEbDVxU1dLcWZnTEl2aUViU0ZNNVQwYklqaWhLZFItbGR1TnlSN0NNVmQtNVpsRzNWbll6alRySDgzMFNHQ0VRYmpQaUppVjE2ZU9V?oc=5",
+   "title": "ترامب يستشهد بسابقة إيران بشأن الطائرات المسيرة لتبرير الهجوم على كوبا",
+   "title_en": "Trump cites Iran drone precedent to justify attack on Cuba",
+   "image": "",
+   "publisher_url": "https://www.al-monitor.com/ar/originals/2026/12/tramb-ystshhd-bsabqt-ayran-bshan-altayrat-almsyrt-ltbryr-alhjwm-ly-kwba",
+   "published_at": "2026-12-28T17:36:56Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "زعم",
+     "text_en": "claimed",
+     "why_ar": "يوحي بالتشكيك في صحة ادعاءات ترامب.",
+     "why_en": "Suggests doubt about Trump's claims."
+    }
+   ],
+   "framing_ar": "يركّز على مبررات الإدارة ويشير إلى إقرار ترامب بعدم وجود هجوم وشيك.",
+   "framing_en": "Focuses on the administration's justification, noting Trump admitted no attack was imminent.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWUVXdVIxTFh0MjlXQWh5bFpGV1h6c0tXOWVoVUtEWjNGNWhDVE16SW9WaWFUaEVVTmNCM2JNeGpBWHB4S3JRTVFYeHJGY3ZaUG93cW41TFpGckVxM0o5dGtHVXpXal9hQ3ExTUtmYkk4MGZvNE9RU2ROdjFQbDhCVFU2T3E1UTFjeF91cFFOYm9RTXZTcWg1T3NVMVhxc2pCTkZBaTBNNjNEakF0aFdUT0lIYTlTWW1idU9xTzE0ZlBLdU5QY1AxQlJUZFg?oc=5",
+   "title": "واشنطن تضرب كوبا بأمر ترامب.. وتحذير من هجوم أميركي أكثر تدميراً",
+   "title_en": "Washington strikes Cuba on Trump's order.. and a warning of a more destructive American attack",
+   "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7/artc-68055cf3",
+   "published_at": "2026-12-28T09:13:14Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "هجوم أميركي أكثر تدميراً",
+     "text_en": "a more destructive American attack",
+     "why_ar": "يبرز التهديد بالتصعيد.",
+     "why_en": "Highlights the threat of escalation."
+    }
+   ],
+   "framing_ar": "يركّز على أمر ترامب بالضربة وتهديده بتصعيد أشد.",
+   "framing_en": "Focuses on Trump ordering the strike and threatening harsher escalation.",
+   "photo": "",
+   "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "أعلن ترامب أن القوات الأمريكية شنت ضربات على كوبا يوم الاثنين.",
-   "text_en": "Trump announced that US forces carried out strikes on Cuba on Monday.",
+   "text_ar": "أعلن ترامب أن القوات الأمريكية شنّت ضربة عسكرية على كوبا.",
+   "text_en": "Trump announced that US forces carried out a military strike on Cuba.",
    "highlights_ar": [
     "ترامب",
-    "ضربات على كوبا"
+    "القوات الأمريكية",
+    "كوبا"
    ],
    "highlights_en": [
     "Trump",
-    "strikes on Cuba"
+    "US forces",
+    "Cuba"
    ]
   },
   {
-   "text_ar": "قال ترامب إن الضربات دمرت منشأة عسكرية وحوض سفن في ميناء هافانا.",
-   "text_en": "Trump said the strikes destroyed a military facility and shipyard in Havana port.",
+   "text_ar": "استهدفت الضربة منشأة عسكرية وحوضًا لبناء السفن في ميناء هافانا.",
+   "text_en": "The strike targeted a military facility and a shipyard in Havana port.",
    "highlights_ar": [
-    "منشأة عسكرية وحوض سفن",
+    "منشأة عسكرية",
+    "حوضًا لبناء السفن",
     "ميناء هافانا"
    ],
    "highlights_en": [
-    "military facility and shipyard",
+    "military facility",
+    "shipyard",
     "Havana port"
    ]
   },
   {
-   "text_ar": "برّرت واشنطن الهجوم بأن كوبا تطور مسيّرات هجومية تشكل تهديداً للولايات المتحدة.",
-   "text_en": "Washington justified the attack by saying Cuba was developing attack drones posing a threat to the US.",
+   "text_ar": "برّر ترامب الهجوم بوجود تهديد للولايات المتحدة من برنامج كوبي للمسيّرات والصواريخ.",
+   "text_en": "Trump justified the attack by citing a threat to the United States from a Cuban drone and missile programme.",
    "highlights_ar": [
-    "مسيّرات هجومية",
-    "تهديداً"
+    "تهديد للولايات المتحدة",
+    "برنامج كوبي للمسيّرات والصواريخ"
    ],
    "highlights_en": [
-    "attack drones",
-    "threat"
+    "threat to the United States",
+    "Cuban drone and missile programme"
    ]
   },
   {
-   "text_ar": "أعلن الرئيس الكوبي دياز كانيل أن الضربة أسفرت عن إصابة شخص واحد.",
-   "text_en": "Cuban President Díaz-Canel said the strike left one person injured.",
+   "text_ar": "حذّر ترامب هافانا من الرد ولوّح بـضربات إضافية.",
+   "text_en": "Trump warned Havana against retaliating and threatened further strikes.",
    "highlights_ar": [
-    "دياز كانيل",
-    "إصابة شخص واحد"
+    "الرد",
+    "ضربات إضافية"
    ],
    "highlights_en": [
-    "Díaz-Canel",
-    "one person injured"
-   ]
-  },
-  {
-   "text_ar": "ردت كوبا بإعلان قطع العلاقات الدبلوماسية مع الولايات المتحدة.",
-   "text_en": "Cuba responded by cutting diplomatic relations with the United States.",
-   "highlights_ar": [
-    "قطع العلاقات الدبلوماسية",
-    "الولايات المتحدة"
-   ],
-   "highlights_en": [
-    "cutting diplomatic relations",
-    "United States"
-   ]
-  },
-  {
-   "text_ar": "هدد ترامب كوبا برد عسكري أشد تدميراً إذا ردّت على الضربات.",
-   "text_en": "Trump threatened Cuba with a more devastating military response if it retaliated.",
-   "highlights_ar": [
-    "أشد تدميراً",
-    "ردّت"
-   ],
-   "highlights_en": [
-    "more devastating",
-    "retaliated"
+    "retaliating",
+    "further strikes"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "كوبا تمتلك أسلحة هجومية متطورة تشكل تهديداً مباشراً للولايات المتحدة.",
-   "claim_en": "Cuba possesses advanced offensive weapons that pose a direct threat to the US.",
+   "claim_ar": "كوبا تطوّر سرًا مسيّرات وصواريخ وأسلحة هجومية تشكّل تهديدًا مباشرًا للولايات المتحدة",
+   "claim_en": "Cuba was secretly developing offensive drones, missiles and weapons posing a direct threat to the US",
    "asserted_by": [
-    "israel"
-   ],
-   "disputed_by": [
     "european",
-    "saudi-arabia",
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "makan-33"
-   ],
-   "disputed_by_outlets": [
-    "asharq-al-awsat",
-    "dw-arabic",
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "وزير الخارجية روبيو يجري محادثات مع القادة الكوبيين.",
-   "claim_en": "Secretary of State Rubio is holding talks with Cuban leaders.",
-   "asserted_by": [
-    "saudi-arabia"
+    "israel",
+    "united-states"
    ],
    "disputed_by": [
     "european"
    ],
    "asserted_by_outlets": [
-    "asharq-al-awsat"
+    "al-monitor",
+    "dw-arabic",
+    "france-24-arabic",
+    "makan-33"
    ],
    "disputed_by_outlets": [
     "dw-arabic"
    ]
   },
   {
-   "claim_ar": "الهجوم محدود ولا توجد خطط أمريكية لضربات إضافية.",
-   "claim_en": "The attack was limited and there are no US plans for further strikes.",
+   "claim_ar": "الضربة كانت محدودة ولا خطط أمريكية لعمليات إضافية",
+   "claim_en": "The strike was limited and there are no US plans for further operations",
    "asserted_by": [
-    "israel",
-    "uae"
+    "israel"
    ],
    "disputed_by": [
     "european",
     "israel"
    ],
    "asserted_by_outlets": [
-    "makan-33",
-    "sky-news-arabia"
+    "makan-33"
    ],
    "disputed_by_outlets": [
     "dw-arabic",
+    "france-24-arabic",
     "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "روبيو رتّب محادثات مع مسؤولين كوبيين كبار",
+   "claim_en": "Rubio arranged talks with senior Cuban officials",
+   "asserted_by": [
+    "european",
+    "israel"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "dw-arabic",
+    "makan-33"
+   ],
+   "disputed_by_outlets": [
+    "dw-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الهجوم عدوان أو ضربة غير قانونية",
+   "claim_en": "The attack is an aggression or an illegal strike",
+   "asserted_by": [
+    "european",
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "al-mayadeen",
+    "dw-arabic"
+   ],
+   "disputed_by_outlets": [
+    "makan-33"
    ]
   }
  ],
@@ -488,48 +458,43 @@
      ]
     },
     {
-     "term": "ضربة دقيقة ناجحة",
-     "term_en": "successful precision strike",
+     "term": "ضربة دقيقة",
+     "term_en": "precision strike",
      "camps": [
+      "european",
       "israel"
      ],
      "outlets": [
+      "dw-arabic",
       "makan-33"
      ]
     },
     {
-     "term": "يقصف",
-     "term_en": "bombs",
+     "term": "هجوم",
+     "term_en": "attack",
      "camps": [
-      "qatar"
+      "european",
+      "israel",
+      "saudi-arabia",
+      "united-states"
      ],
      "outlets": [
-      "al-araby-tv-al-araby-al-jadeed"
+      "al-arabiya",
+      "al-monitor",
+      "dw-arabic",
+      "makan-33"
      ]
     },
     {
      "term": "العملية العسكرية",
      "term_en": "the military operation",
      "camps": [
-      "qatar",
-      "uae"
-     ],
-     "outlets": [
-      "al-jazeera-arabic",
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "ضربات",
-     "term_en": "strikes",
-     "camps": [
       "european",
-      "saudi-arabia"
+      "israel"
      ],
      "outlets": [
-      "asharq-al-awsat",
-      "dw-arabic",
-      "france-24-arabic"
+      "france-24-arabic",
+      "makan-33"
      ]
     }
    ]
@@ -542,68 +507,30 @@
      "term": "النظام الكوبي",
      "term_en": "the Cuban regime",
      "camps": [
-      "israel",
-      "saudi-arabia"
+      "israel"
      ],
      "outlets": [
-      "asharq-al-awsat",
       "makan-33"
      ]
     },
     {
-     "term": "الجزيرة الشيوعية",
-     "term_en": "the communist island",
+     "term": "الحكومة الشيوعية",
+     "term_en": "the communist government",
      "camps": [
-      "saudi-arabia"
+      "israel"
      ],
      "outlets": [
-      "asharq-al-awsat"
+      "makan-33"
      ]
     },
     {
      "term": "الحكومة الكوبية",
      "term_en": "the Cuban government",
      "camps": [
-      "european"
+      "united-states"
      ],
      "outlets": [
-      "france-24-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "المبرر الأمريكي",
-   "concept_en": "The US justification",
-   "terms": [
-    {
-     "term": "بحجة",
-     "term_en": "on the pretext",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    },
-    {
-     "term": "بدعوى",
-     "term_en": "under the claim",
-     "camps": [
-      "qatar"
-     ],
-     "outlets": [
-      "al-jazeera-arabic"
-     ]
-    },
-    {
-     "term": "ما يُشكّل تهديداً مباشراً",
-     "term_en": "which constitutes a direct threat",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
-      "makan-33"
+      "al-monitor"
      ]
     }
    ]
@@ -612,10 +539,19 @@
  "blame_map": [
   {
    "camp": "saudi-arabia",
-   "villain_ar": "إدارة ترامب",
-   "villain_en": "The Trump administration",
-   "victim_ar": "سكان منطقة ميناء هافانا",
-   "victim_en": "Residents of Havana's port area",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "كوبا وسكان هافانا",
+   "victim_en": "Cuba and Havana residents",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
@@ -629,13 +565,13 @@
    "hero_en": "none"
   },
   {
-   "camp": "european",
-   "villain_ar": "لا أحد صراحة؛ ينقل اتهامات لواشنطن بانتهاك القانون الدولي",
-   "villain_en": "none explicitly; relays accusations that Washington broke international law",
-   "victim_ar": "سكان هافانا",
-   "victim_en": "Havana residents",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
+   "camp": "israel",
+   "villain_ar": "النظام الكوبي (وفق تصريحات ترامب)",
+   "villain_en": "The Cuban regime (per Trump's statements)",
+   "victim_ar": "الولايات المتحدة المهددة",
+   "victim_en": "The threatened United States",
+   "hero_ar": "ترامب والجيش الأمريكي",
+   "hero_en": "Trump and the US military"
   },
   {
    "camp": "iran-allies",
@@ -645,209 +581,68 @@
    "victim_en": "Cuba",
    "hero_ar": "لا أحد",
    "hero_en": "none"
-  },
-  {
-   "camp": "qatar",
-   "villain_ar": "ترامب والولايات المتحدة ضمنياً",
-   "villain_en": "Trump and the US, implicitly",
-   "victim_ar": "كوبا",
-   "victim_en": "Cuba",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "سكان هافانا",
-   "victim_en": "Havana residents",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "israel",
-   "villain_ar": "النظام الكوبي وبرنامج مسيّراته",
-   "villain_en": "The Cuban regime and its drone program",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "ترامب والجيش الأمريكي",
-   "hero_en": "Trump and the US military"
   }
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 5,
+  "article_index": 6,
   "outlet_id": "al-mayadeen",
   "camp": "iran-allies",
   "headline": "الولايات المتحدة تشنّ عدواناً على كوبا",
   "headline_en": "The United States launches an aggression on Cuba",
-  "why_en": "The headline uses the word \"عدوان\" (aggression) to describe the strikes, a term the other headlines avoid in favor of neutral words like \"strikes\" or \"attack.\"",
-  "why_ar": "يصف العنوان الضربات بكلمة «عدوان»، وهي كلمة تتجنبها العناوين الأخرى التي تستخدم ألفاظًا محايدة مثل «ضربات» أو «هجوم»."
+  "why_en": "The headline labels the US strikes as \"aggression\" (عدوان) without attribution, a term typical of outlets aligned with Iran's allies.",
+  "why_ar": "يصف العنوان الضربات الأمريكية بأنها \"عدوان\" دون نسبة الوصف إلى أي طرف، وهو مصطلح شائع لدى وسائل الإعلام المتحالفة مع إيران."
  },
  "visuals": {
-  "summary_en": "Asharq Al-Awsat showed the rubble of the struck site with Cuban personnel searching it, and Sky News Arabia showed a night fire and a darkened Havana street; France 24, DW, i24NEWS and Makan put Trump at the centre, while Al Jazeera showed a US fighter jet.",
-  "summary_ar": "عرضت الشرق الأوسط ركام الموقع المستهدف وعناصر كوبية تفتش فيه، وعرضت سكاي نيوز عربية حريقاً ليلياً وشارعاً مظلماً في هافانا؛ بينما وضعت فرانس 24 ودويتشه فيله وi24NEWS ومكان ترامب في الواجهة، وعرضت الجزيرة مقاتلة أمريكية.",
+  "summary_en": "The European outlets paired the story with a studio debate over a damaged building (France 24) and a Trump press event with aides (DW), while Makan 33 used two images centred on Trump, one composited with naval ships. None of the photos shows casualties.",
+  "summary_ar": "قرنت المنافذ الأوروبية الخبر بنقاش في الاستوديو على خلفية مبنى متضرر (فرانس 24) وبمؤتمر صحفي لترامب مع مساعديه (دويتشه فيله)، بينما استخدم مكان 33 صورتين تتمحوران حول ترامب، إحداهما مركّبة مع سفن بحرية. لا تُظهر أي من الصور ضحايا.",
   "by_camp": [
    {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed the destroyed site with uniformed Cubans searching the rubble.",
-    "line_ar": "عرضت الشرق الأوسط الموقع المدمر وعناصر كوبية بالزي الرسمي تفتش الركام."
-   },
-   {
     "camp": "european",
-    "line_en": "France 24 and DW led with Trump, one as a pointing figure over a map of Cuba, the other at a press briefing.",
-    "line_ar": "قدّمت فرانس 24 ودويتشه فيله ترامب في الواجهة، مرة مشيراً فوق خريطة كوبا ومرة في مؤتمر صحفي."
-   },
-   {
-    "camp": "qatar",
-    "line_en": "Al Jazeera showed a US F-15 fighter jet taking off, putting American military hardware at the centre.",
-    "line_ar": "عرضت الجزيرة مقاتلة أمريكية من طراز F-15 تقلع، مركّزة على العتاد العسكري الأمريكي."
-   },
-   {
-    "camp": "uae",
-    "line_en": "Sky News Arabia showed a night-time fire and smoke plume and a dark Havana street after the strike.",
-    "line_ar": "عرضت سكاي نيوز عربية حريقاً وعمود دخان ليلاً وشارعاً مظلماً في هافانا بعد الضربة."
+    "line_en": "France 24 showed an analyst in studio in front of a damaged building, and DW showed Trump speaking at a podium flanked by aides.",
+    "line_ar": "عرضت فرانس 24 محللاً في الاستوديو أمام مبنى متضرر، وعرضت دويتشه فيله ترامب يتحدث على منصة يحيط به مساعدوه."
    },
    {
     "camp": "israel",
-    "line_en": "i24NEWS and Makan both showed Trump, alone or announcing the strike flanked by senior officials.",
-    "line_ar": "عرضت i24NEWS ومكان ترامب، منفرداً أو يعلن الضربة محاطاً بكبار المسؤولين."
+    "line_en": "Makan 33 showed Trump alone, once composited against naval ships and once announcing the strike flanked by senior officials.",
+    "line_ar": "عرض مكان 33 ترامب وحده، مرة في صورة مركّبة أمام سفن بحرية ومرة وهو يعلن الضربة محاطاً بكبار المسؤولين."
    }
   ],
   "images": [
    {
-    "article_index": 0,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1928649_0.jpeg.webp?VersionId=qgFRmoZtwihePCbfwk2RsXsHAltuESzy",
-    "article_url": "https://aawsat.com/node/5357982",
-    "depicts": [
-     "destruction",
-     "security_forces"
-    ],
-    "description_en": "Uniformed Cuban personnel search the rubble of a collapsed building.",
-    "description_ar": "عناصر كوبية بالزي الرسمي تفتش ركام مبنى منهار.",
-    "emphasis_en": "Puts the physical damage at the struck site at the centre.",
-    "emphasis_ar": "يضع الدمار المادي في الموقع المستهدف في الواجهة.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
     "article_index": 1,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1928466.jpeg.webp?VersionId=2v6LtuoHARFD0jA8K.psWvVZ4ILiBeN5",
-    "article_url": "https://aawsat.com/node/5357859",
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/c4ec04ee-0378-11f2-aa99-c96e65c7c051/w:1024/p:16x9/AR-20261229-100149-100815-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261229-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%87%D9%84-%D9%8A%D8%AA%D9%83%D8%B1%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D8%A7%D9%84%D9%81%D9%86%D8%B2%D9%88%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7",
     "depicts": [
-     "destruction",
-     "security_forces"
+     "officials",
+     "destruction"
     ],
-    "description_en": "A vertical view of the same rubble, with uniformed workers sifting debris.",
-    "description_ar": "لقطة عمودية للركام نفسه وعمال بالزي الرسمي يفرزون الحطام.",
-    "emphasis_en": "Highlights the scale of destruction and the clean-up on the ground.",
-    "emphasis_ar": "يبرز حجم الدمار وأعمال رفع الأنقاض على الأرض.",
+    "description_en": "A France 24 studio guest speaks in front of a backdrop image of a blue-and-white building with blown-out floors.",
+    "description_ar": "ضيف في استوديو فرانس 24 يتحدث أمام صورة خلفية لمبنى أزرق وأبيض بطوابق مدمرة.",
+    "emphasis_en": "Frames the event as a matter for analysis while keeping visible structural damage in view.",
+    "emphasis_ar": "تقدّم الحدث موضوعاً للتحليل مع إبقاء الأضرار المادية ظاهرة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "yes"
+    "matches_story": "unclear"
    },
    {
     "article_index": 4,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/a1e75cc6-0334-11f2-b582-59ec80bf33d0/w:1024/p:16x9/TRUMP-CUBA.jpeg",
-    "article_url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261229-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D8%AF%D9%88%D9%86%D8%A7%D9%84%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AF%D9%8A%D8%A7%D8%B2-%D9%83%D8%A7%D9%86%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A7%D9%84%D8%B5%D9%8A%D9%86",
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/xednqlf5/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d9%88%d8%ae%d9%84%d9%81%d9%87-%d8%a7%d9%84%d8%b3%d9%81%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a-%d8%b1-%d8%b5%d8%af%d8%aa-%d9%82%d8%a8%d8%a7%d9%84%d8%a9-%d8%b3%d9%88%d8%a7%d8%ad%d9%84-%d9%83%d9%88%d8%a8%d8%a7-%d9%83%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d9%88%d9%84-2026.jpg?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/makannews/1134947/",
     "depicts": [
      "officials",
-     "map_graphic"
-    ],
-    "description_en": "A graphic of Trump pointing beside a Cuban flag pinned on a map of Cuba.",
-    "description_ar": "تصميم لترامب يشير بجانب علم كوبي مثبت على خريطة كوبا.",
-    "emphasis_en": "Frames the story as Trump targeting Cuba.",
-    "emphasis_ar": "يقدّم القصة على أنها استهداف ترامب لكوبا.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 6,
-    "outlet_id": "al-jazeera-arabic",
-    "camp": "qatar",
-    "url": "https://www.aljazeera.net/wp-content/uploads/2016/02/7c08a7c9-8d57-4ea8-bff1-5dcd96268ebb.jpeg?resize=1200%2C675",
-    "article_url": "https://www.aljazeera.net/politics/2026/12/29/%d9%85%d9%82%d8%a7%d8%aa%d9%84%d8%a7%d8%aa-%d9%88%d8%a3%d8%b3%d9%84%d8%ad%d8%a9-%d8%a3%d8%ae%d8%b1%d9%89-%d9%85%d8%a7%d8%b0%d8%a7-%d8%a7%d8%b3%d8%aa%d8%b9%d9%85%d9%84%d8%aa?traffic_source=rss",
-    "depicts": [
      "military_hardware"
     ],
-    "description_en": "A US F-15 fighter jet taking off from a runway.",
-    "description_ar": "مقاتلة أمريكية من طراز F-15 تقلع من مدرج.",
-    "emphasis_en": "Puts US air power used in the attack in front of the reader; likely a file photo.",
-    "emphasis_ar": "يضع القوة الجوية الأمريكية المستخدمة في الهجوم أمام القارئ؛ ويرجح أنها صورة أرشيفية.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": {
-     "month": "2016-02"
-    },
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 7,
-    "outlet_id": "dw-arabic",
-    "camp": "european",
-    "url": "https://static.dw.com/image/80309420_6.jpg",
-    "article_url": "https://www.dw.com/ar/الضربات-الأمريكية-على-كوبا-ماذا-نعرف-عن-الهجوم-وتداعياته؟/a-80309980?maca=ara-rss-ar-all-1125-xml-mrss",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Trump speaks at a podium with Rubio and Hegseth behind him.",
-    "description_ar": "ترامب يتحدث من منصة وخلفه روبيو وهيغسيث.",
-    "emphasis_en": "Centres the US leadership and its official statement.",
-    "emphasis_ar": "يركّز على القيادة الأمريكية وبيانها الرسمي.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 8,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914245/1200/630/1-1914245.png",
-    "article_url": "https://www.skynewsarabia.com/world/1914239-4-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D8%AA-%D8%B4%D8%A8%D8%AD%D9%8A%D8%A9-%D9%86%D9%81%D8%B0%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%B6%D8%B1%D8%A8%D8%AA%D9%87%D8%A7-%D9%83%D9%88%D8%A8%D8%A7",
-    "depicts": [
-     "destruction"
-    ],
-    "description_en": "A large plume of dark smoke above flames at night.",
-    "description_ar": "عمود كبير من الدخان الأسود فوق ألسنة لهب ليلاً.",
-    "emphasis_en": "Shows the strike as fire and explosion.",
-    "emphasis_ar": "يُظهر الضربة على هيئة حريق وانفجار.",
-    "intensity": 1,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 9,
-    "outlet_id": "sky-news-arabia",
-    "camp": "uae",
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914225/1200/630/1-1914225.JPG",
-    "article_url": "https://www.skynewsarabia.com/world/1914227-%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7-%D8%A7%D8%AE%D8%AA%D8%B1%D9%82%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D8%B9%D8%A7%D8%B4-%D8%B3%D9%83%D8%A7%D9%86-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9",
-    "depicts": [
-     "everyday_life",
-     "security_forces"
-    ],
-    "description_en": "A dim residential street in Havana at dusk with people and police near a gate.",
-    "description_ar": "شارع سكني خافت الإضاءة في هافانا عند الغسق وأشخاص وشرطة قرب بوابة.",
-    "emphasis_en": "Puts residents' experience of the night of the strike in view.",
-    "emphasis_ar": "يُبرز تجربة السكان في ليلة الضربة.",
+    "description_en": "A composite of a stern-looking Trump in front of large naval vessels at sea.",
+    "description_ar": "صورة مركّبة لترامب بملامح جادة أمام سفن بحرية كبيرة في البحر.",
+    "emphasis_en": "Puts the US president and naval power at the centre of the story.",
+    "emphasis_ar": "تضع الرئيس الأمريكي والقوة البحرية في صدارة الخبر.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -855,26 +650,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 11,
-    "outlet_id": "i24news-arabic",
-    "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/95/5c/f9/0f/ea/04/f3/11/18/1e/97/05/20/fb/b4/4b/955cf90fea04f311181e970520fbb44b.jpg",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7/artc-68055cf3",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Close-up of Trump at a podium in front of a Miami backdrop.",
-    "description_ar": "لقطة مقربة لترامب على منصة أمام خلفية ميامي.",
-    "emphasis_en": "Centres Trump as the decision-maker; likely a file photo.",
-    "emphasis_ar": "يضع ترامب في الواجهة بوصفه صاحب القرار؛ ويرجح أنها صورة أرشيفية.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "unclear"
-   },
-   {
-    "article_index": 12,
+    "article_index": 5,
     "outlet_id": "makan-33",
     "camp": "israel",
     "url": "https://www.kan.org.il/media/lz5akzox/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8.png?rmode=pad&width=1200&height=630",
@@ -882,15 +658,34 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Trump speaks at a lectern flanked by Vance, Rubio and Hegseth.",
-    "description_ar": "ترامب يتحدث من منصة محاطاً بفانس وروبيو وهيغسيث.",
-    "emphasis_en": "Shows the announcement as a formal act of the US administration.",
-    "emphasis_ar": "يُظهر الإعلان كإجراء رسمي للإدارة الأمريكية.",
+    "description_en": "Trump speaks at a podium with Vance, Rubio and Hegseth standing behind him.",
+    "description_ar": "ترامب يتحدث على منصة ويقف خلفه فانس وروبيو وهيغسيث.",
+    "emphasis_en": "Presents the strike through the official US announcement and its leadership.",
+    "emphasis_ar": "تقدّم الضربة من خلال الإعلان الرسمي الأمريكي وقيادته.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
     "matches_story": "yes"
+   },
+   {
+    "article_index": 8,
+    "outlet_id": "dw-arabic",
+    "camp": "european",
+    "url": "https://static.dw.com/image/80309420_6.jpg",
+    "article_url": "https://www.dw.com/ar/الضربات-الأمريكية-على-كوبا-ماذا-نعرف-عن-الهجوم-وتداعياته؟/a-80309980?maca=ara-rss-ar-all-1125-xml-mrss",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Trump speaks at a microphone before US flags, with Rubio and Hegseth beside him.",
+    "description_ar": "ترامب يتحدث أمام الميكروفون وخلفه أعلام أمريكية، وإلى جانبه روبيو وهيغسيث.",
+    "emphasis_en": "Centres the US decision-makers behind the strikes.",
+    "emphasis_ar": "تركّز على صانعي القرار الأمريكيين وراء الضربات.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
    }
   ]
  }
