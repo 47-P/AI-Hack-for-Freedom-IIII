@@ -1,41 +1,32 @@
 {
  "id": "d0e54b08b439",
- "headline_ar": "كوبا تقطع علاقاتها الدبلوماسية مع الولايات المتحدة عقب ضربات أميركية على هافانا",
- "headline_en": "Cuba severs diplomatic relations with the United States after US strikes on Havana",
- "summary_ar": "أعلن وزير الخارجية الكوبي برونو رودريغيز يوم الاثنين قطع العلاقات الدبلوماسية مع الولايات المتحدة، بعد ضربات عسكرية أميركية استهدفت منشآت في هافانا. وتقول واشنطن إنها استهدفت برنامج كوبا للمسيّرات، فيما وصفت هافانا الضربات بأنها انتهاك للقانون الدولي وطلبت اجتماعاً طارئاً لمجلس الأمن.",
- "summary_en": "Cuban Foreign Minister Bruno Rodríguez announced on Monday that Cuba was severing diplomatic relations with the United States, after US military strikes on facilities in Havana. Washington says it targeted Cuba's drone program, while Havana called the strikes a violation of international law and requested an emergency UN Security Council meeting.",
+ "headline_ar": "كوبا تقطع علاقاتها الدبلوماسية مع الولايات المتحدة بعد ضربات أمريكية على هافانا",
+ "headline_en": "Cuba severs diplomatic relations with the US after American strikes on Havana",
+ "summary_ar": "أعلن وزير الخارجية الكوبي برونو رودريغيز الاثنين قطع العلاقات الدبلوماسية مع الولايات المتحدة، عقب ضربات أمريكية أمر بها ترامب على منشآت في هافانا. وتقول واشنطن إنها استهدفت برنامج كوبا للمسيّرات، فيما نددت هافانا بالضربة واعتبرتها عدوانًا وانتهاكًا للقانون الدولي.",
+ "summary_en": "Cuban Foreign Minister Bruno Rodríguez announced on Monday that Cuba was severing diplomatic relations with the United States, following US strikes ordered by Trump on facilities in Havana. Washington says it targeted Cuba's drone programme, while Havana condemned the strike as aggression and a violation of international law.",
  "first_seen": "2026-12-28T14:17:11Z",
- "last_updated": "2026-12-28T18:46:42Z",
- "article_count": 7,
- "outlet_count": 6,
+ "last_updated": "2026-12-28T18:41:47Z",
+ "article_count": 6,
+ "outlet_count": 5,
  "coverage": {
   "iran-allies": 2,
-  "saudi-arabia": 1,
   "european": 1,
   "israel": 1,
   "uae": 2
  },
  "missing_camps": [
+  "saudi-arabia",
   "qatar",
   "united-states",
   "independent"
  ],
- "blindspot": {
-  "kind": "ignored",
-  "camps": [
-   "qatar",
-   "united-states"
-  ],
-  "note_en": "Widely covered, but not by Qatari-backed outlets and US-based outlets.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام الأمريكية."
- },
- "emotion_avg": 30,
+ "blindspot": null,
+ "emotion_avg": 28,
  "emotion_by_camp": {
-  "iran-allies": 38,
-  "saudi-arabia": 30,
-  "european": 40,
+  "iran-allies": 32,
+  "european": 30,
   "israel": 20,
-  "uae": 22
+  "uae": 28
  },
  "tags": [
   "Cuba",
@@ -62,20 +53,20 @@
    "title_en": "Cuba severs diplomatic relations with Washington.. and affirms: we will fight on the front line",
    "image": "",
    "publisher_url": "https://www.almayadeen.net/news/politics/%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D9%82%D8%B7%D8%B9-%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D9%85%D8%B9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%AA%D8%A4%D9%83%D8%AF-%D8%B3%D9%86%D9%82%D8%A7%D8%AA%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%85",
-   "published_at": "2026-12-28T18:46:42Z",
+   "published_at": "2026-12-28T18:41:47Z",
    "via": "google_news",
-   "emotion": 45,
+   "emotion": 40,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "سنقاتل في المقدمة",
      "text_en": "we will fight on the front line",
      "why_ar": "اقتباس حماسي يبرز روح المواجهة",
-     "why_en": "A defiant quote foregrounding a combative stance"
+     "why_en": "Combative quote foregrounding defiance"
     }
    ],
-   "framing_ar": "يقدّم القطع موقفاً كوبياً متحدياً ومستعداً للمواجهة.",
-   "framing_en": "Frames the break as a defiant Cuban stand ready for confrontation.",
+   "framing_ar": "يقدم القطيعة كموقف تحدٍّ كوبي مستعد للقتال ضد واشنطن.",
+   "framing_en": "Frames the break as Cuban defiance, ready to fight Washington.",
    "photo": "",
    "photo_tries": 1
   },
@@ -83,73 +74,52 @@
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxOdU40N3QtRVFibVpxVXcyM1RzcHM3T0MyeEZIbm5ZZmhqMEdMXzNVOW5uZWI1Nkp2ZWNzY2FRcDFOa0l2T2c0Tk1yLTJiNVZlXzgycG1ZUW42VDh3UFZWenhaT3l6SDNPMUF5RURqSmFEWEFKaHFzZ0FvaDhaZWp5YTFCbk5qY0hGWjhqU1B0c2xMcFpwbmQ5dnNsLS1rc09BWEdkUlJ6cWJ5a0VUOWp5bHkxNXhmWC1xSzlfUzlDRzZOY1ByYUVScUZhaVBCZUh5UnlaTjZaZlVZNHBxLXFTRzhlN0hYeDV3Nk4tclJuaGRVcE9rZFkzM19wUGVHUkNsVkV3YlJxY3Q5ZFUxbnF6QVEwMkFMMnVIbnFqOVYybks2RjlnbkJQU2hRODZMclVGRVhlbERmZkhRY1FTZzdqaXZoTkx5TzB4U2QzTEJyZGlsOVhld2hucjZseWN2em5Fb0p5WHBCMFZjR2ZULXJiazUtZzRuRlctazJ4Rm8tWVI1a2FTODRUQTY0eWZfdzRnTFZrcE9TSUtUb2dpRHJZQzFUMkhING5Sa3Jhb0ctX04wMFhhTzQ5LWVUcDNFYTVielZ5MnY1cGFPY1dsU01OZzZiZVk4VjVmazV1ejJOSHFUS3NYN1RWSldlTTlhbldIODVKbWJyaHY2dVZnZ3ZiNDNfUnhQV1dCVThXZDlGX01qVk5vbmpXWkh6SVNkb3ZJU2JNUFRLdW96c1R5ZTNIcE9lQTRqMmFMM0d4dm40SQ?oc=5",
    "title": "كوبا تعلن قطع العلاقات مع واشنطن.. وإيران تشكّك في جدية الدعوة الأمريكية للمحادثات",
-   "title_en": "Cuba announces cutting ties with Washington.. and Iran questions the seriousness of the US call for talks",
+   "title_en": "Cuba announces cutting ties with Washington.. and Iran doubts the seriousness of the US call for talks",
    "image": "",
    "publisher_url": "https://www.almayadeen.net/episodes-tv/2026/12/28/%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D9%85%D8%B9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B4%D9%83%D9%83-%D9%81%D9%8A-%D8%AC%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D8%B9%D9%88%D8%A9/%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9",
    "published_at": "2026-12-28T15:00:00Z",
    "via": "google_news",
-   "emotion": 30,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "تشكّك في جدية الدعوة الأمريكية",
-     "text_en": "questions the seriousness of the US call",
-     "why_ar": "يربط الخبر بتشكيك في نوايا واشنطن",
-     "why_en": "Links the story to doubts about Washington's intentions"
+     "text_en": "doubts the seriousness of the US call",
+     "why_ar": "يربط الحدث بتشكيك إيراني في النوايا الأمريكية",
+     "why_en": "Links the event to Iranian distrust of US intentions"
     }
    ],
-   "framing_ar": "يضع القطع الكوبي ضمن سياق أوسع من عدم الثقة بواشنطن.",
-   "framing_en": "Places Cuba's break within a wider context of distrust of Washington.",
+   "framing_ar": "يضع القطيعة الكوبية ضمن سياق أوسع من المواجهة مع السياسة الأمريكية.",
+   "framing_en": "Places Cuba's break within a wider pattern of confrontation with US policy.",
    "photo": "",
    "photo_tries": 1
-  },
-  {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5357822",
-   "title": "كوبا تقطع العلاقات الدبلوماسية مع أميركا... وتطلب اجتماعاً لمجلس الأمن",
-   "title_en": "Cuba cuts diplomatic relations with America... and requests a Security Council meeting",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1928343.jpeg.webp?VersionId=R8Ux46yoplTHHBGaez3FULioRI6qarc4",
-   "published_at": "2026-12-28T16:38:11Z",
-   "via": "rss",
-   "emotion": 30,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "المغامرة العسكرية المتهورة لترمب",
-     "text_en": "Trump's reckless military adventure",
-     "why_ar": "اقتباس من شومر يصف الضربات بالتهور",
-     "why_en": "A Schumer quote casting the strikes as reckless"
-    }
-   ],
-   "framing_ar": "يركّز على المسار الدبلوماسي الأممي والانتقادات الداخلية والدولية للضربات.",
-   "framing_en": "Focuses on the UN track and domestic and international criticism of the strikes."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261228-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%B9%D9%84%D9%89-%D8%A8%D9%84%D8%A7%D8%AF%D9%87%D8%A7-%D9%88%D8%AA%D8%B9%D8%AF%D9%87-%D8%AC%D8%B1%D9%8A%D9%85%D8%A9",
    "title": "السفيرة الكوبية في فرنسا تدين الهجوم الأمريكي على بلادها وتعده جريمة",
-   "title_en": "Cuban ambassador in France condemns the American attack on her country and calls it a crime",
+   "title_en": "Cuban ambassador in France condemns the US attack on her country and deems it a crime",
    "image": "https://s.france24.com/media/display/d9dca17a-02cd-11f2-8ba3-93f4f5b28d02/w:1024/p:16x9/AR-20261228-150340-150405-CS.jpg",
    "published_at": "2026-12-28T16:06:31Z",
    "via": "rss",
-   "emotion": 40,
-   "emotion_label": "charged",
+   "emotion": 30,
+   "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "تعده جريمة",
-     "text_en": "calls it a crime",
-     "why_ar": "يبرز في العنوان وصفاً إدانياً للهجوم",
-     "why_en": "Headlines a condemnatory characterization of the attack"
+     "text_en": "deems it a crime",
+     "why_ar": "العنوان يبرز وصفًا اتهاميًا منقولًا عن السفيرة",
+     "why_en": "Headline highlights an accusatory quote from the ambassador"
     }
    ],
-   "framing_ar": "يبرز الإدانة الكوبية للهجوم مع خبر مقتضب عن قطع العلاقات.",
-   "framing_en": "Highlights Cuba's condemnation of the attack alongside a brief report of the break."
+   "framing_ar": "يركز على الإدانة الكوبية للهجوم مع سرد وقائعي للقطيعة.",
+   "framing_en": "Centres the Cuban condemnation of the attack alongside a factual account of the break."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNblhXZlF5OXo5LXJPWlhQOWkyMFM1OG4tX1htd2FGRlVoS21RNE51dFNpcnVja0NfTDlLbjAyR19OVWVLOV85R2w4VmRFRUtkMWlUSTNSeU55bmIzdzUtdXhFcGZuWXdDTlRncUV6RlJhMUdpeVc1WC1seEJicDd1SWtuRVNXS1F2TWlpd29sQXYwRUdhcnViMXc4Z1JjV29vbjBKOGw0M3JNMHpvNkpzVWduOTgySzBaWDFrSVZNM3RkMFgwTDVBNERaOHc?oc=5",
    "title": "كوبا تقطع علاقاتها مع الولايات المتحدة؛ ترامب:قد تكون هناك هجمات إضافية",
-   "title_en": "Cuba cuts its ties with the United States; Trump: there may be additional attacks",
+   "title_en": "Cuba cuts ties with the United States; Trump: there may be additional attacks",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7/artc-eb9a5891",
    "published_at": "2026-12-28T15:40:05Z",
@@ -157,33 +127,39 @@
    "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "يقرن القطع بتلويح ترامب بهجمات إضافية.",
-   "framing_en": "Pairs the break with Trump's warning of possible further attacks.",
-   "photo": "https://cdn.i24news.tv/uploads/cf/5d/21/9e/37/07/34/70/14/c4/52/17/5f/2f/74/da/cf5d219e3707347014c452175f2f74da.jpg",
+   "framing_ar": "يقرن القطيعة بتلويح ترامب بهجمات إضافية.",
+   "framing_en": "Pairs the break with Trump's warning of further attacks.",
+   "photo": "",
    "photo_tries": 1
   },
   {
    "outlet_id": "al-ain-news",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nRHBtYXhDcGVqUW5COXVlRVBjOG5OXzdTek9UUHo4aTlIdGZ5XzJrRlVVRG1WVW5ONmVrUkJMdk5LbV9iRTZMYjFwc3lQT2czNHZYTTl1V3ROdGtSZGc?oc=5",
    "title": "كوبا تقطع علاقاتها الدبلوماسية مع أمريكا",
-   "title_en": "Cuba cuts its diplomatic relations with America",
+   "title_en": "Cuba severs its diplomatic relations with America",
    "image": "",
    "publisher_url": "https://al-ain.com/article/new-usa-diplomacy-cuba",
    "photo": "https://cdn.al-ain.com/images/2026/12/28/162-184533-new-usa-diplomacy-cuba_700x400.jpg",
    "published_at": "2026-12-28T14:45:34Z",
    "via": "google_news",
-   "emotion": 20,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "هذا العدوان يشكّل انتهاكًا للقانون الدولي",
      "text_en": "this aggression constitutes a violation of international law",
      "why_ar": "اقتباس كوبي يصف الضربة بالعدوان",
-     "why_en": "A Cuban quote labelling the strike aggression"
+     "why_en": "Cuban quote labelling the strike aggression"
+    },
+    {
+     "text": "الذريعة التي استخدمتها الحكومة الأمريكية كاذبة",
+     "text_en": "the pretext used by the US government is false",
+     "why_ar": "اتهام كوبي لواشنطن بالكذب",
+     "why_en": "Cuban accusation that Washington lied"
     }
    ],
-   "framing_ar": "يعرض روايتي الطرفين ويركّز على محدودية الضربة ومساعي كوبا لتجنب التصعيد.",
-   "framing_en": "Presents both sides' accounts, stressing the strike's limited scope and Cuba's efforts to avoid escalation."
+   "framing_ar": "يعرض الروايتين الكوبية والأمريكية بتوازن مع التركيز على محدودية الضربة.",
+   "framing_en": "Presents both Cuban and US accounts evenly, noting the strike's limited impact."
   },
   {
    "outlet_id": "sky-news-arabia",
@@ -193,29 +169,29 @@
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914220/1200/630/1-1914220.JPG",
    "published_at": "2026-12-28T14:17:11Z",
    "via": "rss",
-   "emotion": 25,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "سيقاتلون ويموتون من أجل بلادهم",
      "text_en": "will fight and die for their country",
-     "why_ar": "اقتباس حماسي من الوزير الكوبي",
-     "why_en": "A defiant quote from the Cuban minister"
+     "why_ar": "اقتباس حماسي عن الاستعداد للتضحية",
+     "why_en": "Rousing quote about readiness to sacrifice"
     },
     {
      "text": "تصعيد غير مسبوق",
      "text_en": "unprecedented escalation",
      "why_ar": "وصف يضخّم خطورة المواجهة",
-     "why_en": "Wording that amplifies the gravity of the confrontation"
+     "why_en": "Wording that amplifies the gravity of the standoff"
     }
    ],
-   "framing_ar": "يصوّر القطع جزءاً من تصعيد غير مسبوق مع إبراز الخطر على المدنيين والمبرر الأميركي.",
-   "framing_en": "Frames the break as part of an unprecedented escalation, noting risks to civilians and the US justification."
+   "framing_ar": "يبرز الخطر على المدنيين وتصريحات التحدي الكوبية مع عرض المبرر الأمريكي.",
+   "framing_en": "Highlights risk to civilians and Cuban defiance while relaying the US justification."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "أعلنت كوبا قطع العلاقات الدبلوماسية مع الولايات المتحدة.",
+   "text_ar": "كوبا أعلنت قطع العلاقات الدبلوماسية مع الولايات المتحدة.",
    "text_en": "Cuba announced it was severing diplomatic relations with the United States.",
    "highlights_ar": [
     "كوبا",
@@ -229,8 +205,20 @@
    ]
   },
   {
-   "text_ar": "جاء الإعلان على لسان وزير الخارجية برونو رودريغيز يوم الاثنين في مؤتمر صحافي.",
-   "text_en": "The announcement was made by Foreign Minister Bruno Rodríguez on Monday at a press conference.",
+   "text_ar": "جاء القرار بعد ضربات أمريكية على هافانا.",
+   "text_en": "The decision followed US strikes on Havana.",
+   "highlights_ar": [
+    "ضربات أمريكية",
+    "هافانا"
+   ],
+   "highlights_en": [
+    "US strikes",
+    "Havana"
+   ]
+  },
+  {
+   "text_ar": "أعلن القرار وزير الخارجية برونو رودريغيز يوم الاثنين.",
+   "text_en": "Foreign Minister Bruno Rodríguez announced the decision on Monday.",
    "highlights_ar": [
     "وزير الخارجية برونو رودريغيز",
     "الاثنين"
@@ -238,18 +226,6 @@
    "highlights_en": [
     "Foreign Minister Bruno Rodríguez",
     "Monday"
-   ]
-  },
-  {
-   "text_ar": "جاءت الخطوة عقب ضربات عسكرية أميركية على منشآت في هافانا.",
-   "text_en": "The move followed US military strikes on facilities in Havana.",
-   "highlights_ar": [
-    "ضربات عسكرية أميركية",
-    "منشآت في هافانا"
-   ],
-   "highlights_en": [
-    "US military strikes",
-    "facilities in Havana"
    ]
   }
  ],
@@ -261,22 +237,19 @@
     "israel"
    ],
    "disputed_by": [
-    "saudi-arabia",
     "uae"
    ],
    "asserted_by_outlets": [
     "i24news-arabic"
    ],
    "disputed_by_outlets": [
-    "al-ain-news",
-    "asharq-al-awsat"
+    "al-ain-news"
    ]
   },
   {
-   "claim_ar": "الضربة كانت محدودة وأسفرت عن إصابة شخص واحد وحريق صغير",
-   "claim_en": "The strike was limited, injuring one person and causing a small fire",
+   "claim_ar": "الضربة استهدفت برنامج كوبا للمسيّرات والصواريخ الذي يهدد الأمن القومي الأمريكي",
+   "claim_en": "The strike targeted Cuba's drone and missile programme, which threatens US national security",
    "asserted_by": [
-    "saudi-arabia",
     "uae"
    ],
    "disputed_by": [
@@ -284,50 +257,46 @@
    ],
    "asserted_by_outlets": [
     "al-ain-news",
-    "asharq-al-awsat"
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news"
+   ]
+  },
+  {
+   "claim_ar": "الضربة كانت محدودة وأسفرت عن إصابة شخص واحد",
+   "claim_en": "The strike was limited and injured one person",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news"
    ],
    "disputed_by_outlets": [
     "sky-news-arabia"
    ]
   },
   {
-   "claim_ar": "الضربات استهدفت برنامج كوبا للمسيّرات والصواريخ الذي يهدد الأمن الأميركي",
-   "claim_en": "The strikes targeted Cuba's drone and missile program, which threatens US security",
+   "claim_ar": "الهجوم الأمريكي جريمة",
+   "claim_en": "The US attack is a crime",
    "asserted_by": [
-    "uae"
+    "european"
    ],
-   "disputed_by": [
-    "saudi-arabia",
-    "uae"
-   ],
+   "disputed_by": [],
    "asserted_by_outlets": [
-    "al-ain-news",
-    "sky-news-arabia"
+    "france-24-arabic"
    ],
-   "disputed_by_outlets": [
-    "al-ain-news",
-    "asharq-al-awsat"
-   ]
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "الضربات الأميركية على هافانا",
-   "concept_en": "The US strikes on Havana",
+   "concept_ar": "العملية العسكرية الأمريكية",
+   "concept_en": "The US military action",
    "terms": [
-    {
-     "term": "الضربات",
-     "term_en": "the strikes",
-     "camps": [
-      "saudi-arabia",
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "asharq-al-awsat",
-      "sky-news-arabia"
-     ]
-    },
     {
      "term": "الهجوم الأمريكي",
      "term_en": "the American attack",
@@ -341,6 +310,27 @@
      ]
     },
     {
+     "term": "الضربة",
+     "term_en": "the strike",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "العدوان",
+     "term_en": "the aggression",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
      "term": "جريمة",
      "term_en": "a crime",
      "camps": [
@@ -349,22 +339,12 @@
      "outlets": [
       "france-24-arabic"
      ]
-    },
-    {
-     "term": "عدوان",
-     "term_en": "aggression",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
-     ]
     }
    ]
   },
   {
-   "concept_ar": "الطرف الأميركي",
-   "concept_en": "The American side",
+   "concept_ar": "الولايات المتحدة",
+   "concept_en": "The United States",
    "terms": [
     {
      "term": "واشنطن",
@@ -379,18 +359,6 @@
      ]
     },
     {
-     "term": "أميركا",
-     "term_en": "America",
-     "camps": [
-      "saudi-arabia",
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "asharq-al-awsat"
-     ]
-    },
-    {
      "term": "الولايات المتحدة",
      "term_en": "the United States",
      "camps": [
@@ -400,6 +368,16 @@
      "outlets": [
       "france-24-arabic",
       "i24news-arabic"
+     ]
+    },
+    {
+     "term": "أمريكا",
+     "term_en": "America",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
      ]
     }
    ]
@@ -416,18 +394,9 @@
    "hero_en": "Cuba, ready to fight"
   },
   {
-   "camp": "saudi-arabia",
-   "villain_ar": "إدارة ترمب (عبر منتقديها)",
-   "villain_en": "The Trump administration (via its critics)",
-   "victim_ar": "كوبا",
-   "victim_en": "Cuba",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
    "camp": "european",
-   "villain_ar": "الولايات المتحدة (على لسان السفيرة الكوبية)",
-   "villain_en": "The United States (per the Cuban ambassador)",
+   "villain_ar": "الهجوم الأمريكي (على لسان السفيرة الكوبية)",
+   "villain_en": "The US attack (per the Cuban ambassador)",
    "victim_ar": "كوبا",
    "victim_en": "Cuba",
    "hero_ar": "لا أحد",
@@ -446,8 +415,8 @@
    "camp": "uae",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "سكان هافانا",
-   "victim_en": "Havana's residents",
+   "victim_ar": "سكان هافانا (وفق المسؤولين الكوبيين)",
+   "victim_en": "Havana residents (per Cuban officials)",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
@@ -459,56 +428,27 @@
   "camp": "iran-allies",
   "headline": "كوبا تقطع علاقاتها الدبلوماسية مع واشنطن.. وتؤكد: سنقاتل في المقدمة",
   "headline_en": "Cuba severs diplomatic relations with Washington.. and affirms: we will fight on the front line",
-  "why_en": "The headline foregrounds a defiant Cuban pledge, \"we will fight at the front,\" presenting the story through Havana's resistance message rather than the diplomatic or military facts.",
-  "why_ar": "يُبرز العنوان تعهّداً كوبياً بالمواجهة \"سنقاتل في المقدمة\"، فيقدّم الخبر من زاوية خطاب الصمود الكوبي بدلاً من الوقائع الدبلوماسية أو العسكرية."
+  "why_en": "The headline foregrounds Cuba's defiant pledge \"we will fight on the front line,\" which casts the event as resistance against Washington.",
+  "why_ar": "يُبرز العنوان تعهّد كوبا المتحدّي «سنقاتل في المقدمة»، فيقدّم الحدث بوصفه مقاومة في وجه واشنطن."
  },
  "visuals": {
-  "summary_en": "Asharq Al-Awsat and France 24 Arabic showed Cuban officials speaking, i24NEWS showed Trump at a podium, and the UAE outlets split between damaged buildings in Havana (Al-Ain) and a symbolic image of Cuban and US flags (Sky News Arabia).",
-  "summary_ar": "عرضت الشرق الأوسط وفرانس 24 مسؤولين كوبيين يتحدثون، وعرضت i24NEWS ترامب على المنصة، بينما انقسم المنفذان الإماراتيان بين مبانٍ مدمرة في هافانا (العين) وصورة رمزية للعلمين الكوبي والأميركي (سكاي نيوز عربية).",
+  "summary_en": "France 24 Arabic showed Cuba's ambassador to France speaking in an interview, putting Havana's official condemnation in front. The UAE-backed outlets differed: Al-Ain showed uniformed men amid collapsed buildings, centring the strike's physical damage, while Sky News Arabia used a symbolic photo of the Cuban and US flags.",
+  "summary_ar": "عرضت فرانس 24 عربي سفيرة كوبا لدى فرنسا خلال مقابلة، فقدّمت الإدانة الرسمية الكوبية. أما المنافذ المدعومة إماراتياً فتباينت: العين الإخبارية عرضت رجالاً بزي رسمي وسط مبانٍ منهارة، مركّزةً على الدمار المادي للضربة، بينما استخدمت سكاي نيوز عربية صورة رمزية لعلمَي كوبا والولايات المتحدة.",
   "by_camp": [
    {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed a uniformed Cuban official speaking at a podium beside the Cuban flag.",
-    "line_ar": "عرضت الشرق الأوسط مسؤولاً كوبياً بزي عسكري يتحدث على منصة بجانب العلم الكوبي."
-   },
-   {
     "camp": "european",
-    "line_en": "France 24 Arabic showed Cuba's ambassador to France giving an interview.",
-    "line_ar": "عرضت فرانس 24 سفيرة كوبا لدى فرنسا خلال مقابلة."
-   },
-   {
-    "camp": "israel",
-    "line_en": "i24NEWS showed Donald Trump speaking, putting the US side and its warning of more strikes in front.",
-    "line_ar": "عرضت i24NEWS دونالد ترامب متحدثاً، مقدّمةً الجانب الأميركي وتحذيره من ضربات إضافية."
+    "line_en": "France 24 Arabic showed the Cuban ambassador to France in an interview, foregrounding Cuba's official voice.",
+    "line_ar": "عرضت فرانس 24 عربي سفيرة كوبا لدى فرنسا في مقابلة، مبرزةً الصوت الرسمي الكوبي."
    },
    {
     "camp": "uae",
-    "line_en": "Al-Ain showed uniformed personnel in the rubble of a destroyed building, while Sky News Arabia showed the Cuban and US flags side by side.",
-    "line_ar": "عرضت العين عناصر بزي رسمي بين أنقاض مبنى مدمر، بينما عرضت سكاي نيوز عربية العلمين الكوبي والأميركي متجاورين."
+    "line_en": "Al-Ain showed uniformed personnel in the rubble of destroyed buildings, while Sky News Arabia showed the two countries' flags side by side.",
+    "line_ar": "عرضت العين الإخبارية عناصر بزي رسمي وسط أنقاض مبانٍ مدمرة، بينما عرضت سكاي نيوز عربية علمَي البلدين جنباً إلى جنب."
    }
   ],
   "images": [
    {
     "article_index": 2,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1928343.jpeg.webp?VersionId=R8Ux46yoplTHHBGaez3FULioRI6qarc4",
-    "article_url": "https://aawsat.com/node/5357822",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "A Cuban official in a green military uniform speaks at a Hotel Nacional de Cuba podium beside the Cuban flag.",
-    "description_ar": "مسؤول كوبي بزي عسكري أخضر يتحدث على منصة فندق ناسيونال دي كوبا بجانب العلم الكوبي.",
-    "emphasis_en": "Puts the Cuban government's official response at the centre.",
-    "emphasis_ar": "يضع الرد الرسمي للحكومة الكوبية في الواجهة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 3,
     "outlet_id": "france-24-arabic",
     "camp": "european",
     "url": "https://s.france24.com/media/display/d9dca17a-02cd-11f2-8ba3-93f4f5b28d02/w:1024/p:16x9/AR-20261228-150340-150405-CS.jpg",
@@ -516,10 +456,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Cuba's ambassador to France, Sardoy Martínez, speaks in an interview with the Cuban flag behind her.",
-    "description_ar": "سفيرة كوبا لدى فرنسا ساردوي مارتينيز تتحدث في مقابلة والعلم الكوبي خلفها.",
-    "emphasis_en": "Foregrounds a Cuban diplomat's condemnation of the strikes.",
-    "emphasis_ar": "يبرز إدانة دبلوماسية كوبية للضربات.",
+    "description_en": "Cuba's ambassador to France, Sardou Martínez, speaks seated in an office beside a Cuban flag.",
+    "description_ar": "سفيرة كوبا لدى فرنسا ساردوي مارتينيز تتحدث جالسة في مكتب بجانب العلم الكوبي.",
+    "emphasis_en": "Puts Cuba's diplomatic condemnation of the strike at the centre.",
+    "emphasis_ar": "يضع الإدانة الدبلوماسية الكوبية للضربة في الواجهة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -528,25 +468,6 @@
    },
    {
     "article_index": 4,
-    "outlet_id": "i24news-arabic",
-    "camp": "israel",
-    "url": "https://cdn.i24news.tv/uploads/cf/5d/21/9e/37/07/34/70/14/c4/52/17/5f/2f/74/da/cf5d219e3707347014c452175f2f74da.jpg",
-    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7/artc-eb9a5891",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Donald Trump speaks at a microphone, with an aide standing behind him.",
-    "description_ar": "دونالد ترامب يتحدث أمام ميكروفون وخلفه أحد مساعديه.",
-    "emphasis_en": "Puts the US president and Washington's position in front of the reader.",
-    "emphasis_ar": "يضع الرئيس الأميركي وموقف واشنطن أمام القارئ.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 5,
     "outlet_id": "al-ain-news",
     "camp": "uae",
     "url": "https://cdn.al-ain.com/images/2026/12/28/162-184533-new-usa-diplomacy-cuba_700x400.jpg",
@@ -555,10 +476,10 @@
      "destruction",
      "security_forces"
     ],
-    "description_en": "Uniformed personnel stand among the rubble of a collapsed building.",
-    "description_ar": "عناصر بزي رسمي يقفون بين أنقاض مبنى منهار.",
-    "emphasis_en": "Puts the physical damage from the strikes at the centre.",
-    "emphasis_ar": "يضع الدمار المادي الناجم عن الضربات في الواجهة.",
+    "description_en": "Men in green uniforms and a civilian stand among the rubble of collapsed concrete buildings.",
+    "description_ar": "رجال بزي أخضر ومدني يقفون وسط أنقاض مبانٍ خرسانية منهارة.",
+    "emphasis_en": "Shows the physical destruction at the strike site and the official response on the ground.",
+    "emphasis_ar": "يُظهر الدمار المادي في موقع الضربة والاستجابة الرسمية على الأرض.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
@@ -566,7 +487,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 6,
+    "article_index": 5,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2026/12/28/1914220/1200/630/1-1914220.JPG",
@@ -574,10 +495,10 @@
     "depicts": [
      "other"
     ],
-    "description_en": "The Cuban flag and a US 250th-anniversary flag fly side by side on poles.",
-    "description_ar": "العلم الكوبي وعلم أميركي بمناسبة الذكرى 250 يرفرفان متجاورين على ساريتين.",
-    "emphasis_en": "Frames the story symbolically as a bilateral rupture, without showing the strikes.",
-    "emphasis_ar": "يؤطر الخبر رمزياً كقطيعة بين البلدين دون إظهار الضربات.",
+    "description_en": "Cuban and US flags fly side by side on poles against a grey sky.",
+    "description_ar": "علما كوبا والولايات المتحدة يرفرفان جنباً إلى جنب على ساريتين تحت سماء رمادية.",
+    "emphasis_en": "Frames the story symbolically as a bilateral diplomatic rupture rather than a strike.",
+    "emphasis_ar": "يقدّم القصة رمزياً كقطيعة دبلوماسية ثنائية لا كضربة عسكرية.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
