@@ -1,44 +1,43 @@
 {
  "id": "c5ee2e18888a",
- "headline_ar": "ترامب يعلن تبادل 1400 أسير حرب بين روسيا وأوكرانيا يومي 30 و31 ديسمبر",
- "headline_en": "Trump announces exchange of 1,400 Russian and Ukrainian prisoners of war on 30–31 December",
- "summary_ar": "أعلن الرئيس الأميركي دونالد ترامب أن روسيا وأوكرانيا ستتبادلان 700 أسير حرب لكل منهما يومي 30 و31 ديسمبر، وأكدت مصادر روسية الاتفاق. وتأتي العملية استكمالاً لصفقة جرى التفاوض عليها في محادثات أبوظبي، بالتزامن مع هدنات قصيرة خلال الأعياد. وأشارت بعض التغطيات إلى ضربات روسية على زابوريجيا ورفض موسكو هدنة دائمة.",
- "summary_en": "US President Donald Trump announced that Russia and Ukraine will exchange 700 prisoners of war each on 30–31 December, and Russian sources confirmed the deal. The swap completes a deal negotiated in the Abu Dhabi talks and coincides with short holiday truces. Some coverage also noted Russian strikes on Zaporizhzhia and Moscow's rejection of a permanent ceasefire.",
+ "headline_ar": "روسيا وأوكرانيا تتبادلان 1400 أسير بالتزامن مع هدنة رأس السنة",
+ "headline_en": "Russia and Ukraine to swap 1,400 prisoners alongside New Year truce",
+ "summary_ar": "أُعلن أن روسيا وأوكرانيا ستتبادلان 1400 أسير حرب، بواقع 700 من كل جانب، يومي 30 و31 ديسمبر، ضمن صفقة أوسع بوساطة أمريكية. ويتزامن التبادل مع هدن قصيرة خلال الأعياد، بينما تواصلت الضربات الروسية على زابوريجيا وكييف وفق بعض التغطيات.",
+ "summary_en": "Russia and Ukraine are set to exchange 1,400 prisoners of war, 700 per side, on 30-31 December as part of a wider US-brokered deal. The swap coincides with short holiday truces, while some coverage reports continued Russian strikes on Zaporizhzhia and Kyiv.",
  "first_seen": "2026-12-29T08:46:19Z",
- "last_updated": "2026-12-29T16:07:14Z",
+ "last_updated": "2026-12-29T20:27:54Z",
  "article_count": 5,
  "outlet_count": 5,
  "coverage": {
-  "saudi-arabia": 1,
   "qatar": 1,
-  "uae": 2,
+  "uae": 3,
   "european": 1
  },
  "missing_camps": [
+  "saudi-arabia",
   "iran-allies",
   "israel",
   "united-states",
   "independent"
  ],
  "blindspot": null,
- "emotion_avg": 21,
+ "emotion_avg": 17,
  "emotion_by_camp": {
-  "saudi-arabia": 20,
   "qatar": 20,
-  "uae": 28,
+  "uae": 18,
   "european": 10
  },
  "tags": [
-  "Russia-Ukraine War",
-  "Prisoner Exchange",
-  "US Diplomacy",
-  "UAE Mediation"
+  "Russia",
+  "Ukraine",
+  "Prisoner exchange",
+  "Ceasefire"
  ],
  "tags_ar": [
-  "الحرب الروسية الأوكرانية",
+  "روسيا",
+  "أوكرانيا",
   "تبادل الأسرى",
-  "الدبلوماسية الأميركية",
-  "الوساطة الإماراتية"
+  "وقف إطلاق النار"
  ],
  "image": {
   "url": "https://www.skynewsarabia.com/images/v3/2025/06/09/1801944/1200/630/1-1801944.JPG",
@@ -47,87 +46,83 @@
  },
  "articles": [
   {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5358190",
-   "title": "ترمب: 1400 أسير حرب روسي وأوكراني سيُطلَق سراحهم الأربعاء والخميس",
-   "title_en": "Trump: 1,400 Russian and Ukrainian prisoners of war to be released Wednesday and Thursday",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1929329.jpeg.webp?VersionId=MQpC8SsHRotT39oXFGa9jWL14dFo7etS",
-   "published_at": "2026-12-29T16:07:14Z",
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2026/12/30/%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d9%88%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a%d8%a7-%d9%88%d9%82%d9%81-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%86%d8%a7%d8%b1-%d8%ac%d8%af%d9%8a%d8%af?traffic_source=rss",
+   "title": "روسيا وأوكرانيا.. وقف إطلاق نار جديد وعملية تبادل تشمل 1400 أسير",
+   "title_en": "Russia and Ukraine.. a new ceasefire and an exchange involving 1,400 prisoners",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b343c1a-1798585370.jpg?resize=1920%2C1440",
+   "published_at": "2026-12-29T20:27:54Z",
    "via": "rss",
    "emotion": 20,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "ضربة ضخمة",
-     "text_en": "massive strike",
-     "why_ar": "اقتباس من زيلينسكي يصوّر روسيا كمعتدٍ يستعد لهجوم",
-     "why_en": "Quoted from Zelensky, casting Russia as preparing an attack"
-    },
-    {
-     "text": "العدوان الأميركي",
-     "text_en": "the American aggression",
-     "why_ar": "وصف كوبي منقول للضربة الأميركية على كوبا",
-     "why_en": "Cuban characterization of the US strike, reported in the piece"
+     "text": "ووقف القتل وتحقيق سلام دائم",
+     "text_en": "and stopping the killing and achieving lasting peace",
+     "why_ar": "اقتباس يحمل لغة إنسانية مؤثرة",
+     "why_en": "Quoted line with emotive humanitarian language"
     }
    ],
-   "framing_ar": "تعرض المقالة إعلان ترامب خبراً ضمن تغطية أوسع تشمل تحذيرات زيلينسكي والقصف الأميركي على كوبا.",
-   "framing_en": "Presents Trump's announcement as news within a broader roundup including Zelensky's warnings and the US strike on Cuba."
+   "framing_ar": "تؤطر الخبر كإنجاز دبلوماسي أمريكي مع إبراز استمرار الضربات الروسية وتحذيرات زيلينسكي.",
+   "framing_en": "Frames the swap as a US diplomatic achievement while highlighting ongoing Russian strikes and Zelensky's warnings."
   },
   {
-   "outlet_id": "al-jazeera-arabic",
-   "url": "https://www.aljazeera.net/news/2026/12/29/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d8%a7-%d9%84%d8%aa%d8%a8%d8%a7%d8%af%d9%84-1400-%d8%a3%d8%b3%d9%8a%d8%b1-%d9%88%d9%87%d8%af%d9%86%d8%a9?traffic_source=rss",
-   "title": "ترمب يعلن اتفاقا لتبادل 1400 أسير وهدنة مرتقبة بين موسكو وكييف",
-   "title_en": "Trump announces deal to swap 1,400 prisoners and an expected truce between Moscow and Kyiv",
-   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b336a94eabd-1798531732.jpg?resize=1920%2C1440",
-   "published_at": "2026-12-29T15:47:48Z",
-   "via": "rss",
-   "emotion": 20,
+   "outlet_id": "erem-news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjSmVPajZxUDZsTjlpOTg0Ul9yWi1YWTNjcExiaG1SMnJYYUNJY0FTNTZjNjRibFVzMXhTa2JSSENvM2E2blJSTmp0RlRYZ2Q0SDNuSVNR?oc=5",
+   "title": "ترامب: 1400 أسير حرب روسي وأوكراني سيُطلق سراحهم الأربعاء والخميس",
+   "title_en": "Trump: 1,400 Russian and Ukrainian prisoners of war to be released Wednesday and Thursday",
+   "image": "",
+   "publisher_url": "https://www.eremnews.com/news/world/5563lay",
+   "photo": "https://cdn.eremnews.com/media/c2e77d03-0256-401d-8c57-d0aa027d02ba_v3",
+   "published_at": "2026-12-29T15:26:44Z",
+   "via": "google_news",
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "شبه جزيرة القرم التي تحتلها روسيا",
-     "text_en": "the Crimean peninsula occupied by Russia",
-     "why_ar": "يصف وجود روسيا في القرم بالاحتلال",
-     "why_en": "Labels Russia's presence in Crimea as occupation"
+     "text": "الدولتان العدوّتان",
+     "text_en": "the two enemy states",
+     "why_ar": "وصف حاد للعلاقة بين البلدين",
+     "why_en": "Stark label for the two countries' relationship"
     }
    ],
-   "framing_ar": "تؤطر المقالة التبادل إنجازاً للدبلوماسية الأميركية مع التذكير باستمرار الخلافات والضربات الروسية.",
-   "framing_en": "Frames the swap as a US diplomatic achievement while noting persistent disputes and Russian strikes."
+   "framing_ar": "تقدم خبرا موجزا يركز على إعلان ترامب والوساطة الأمريكية.",
+   "framing_en": "A brief report centred on Trump's announcement and US mediation."
   },
   {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/world/1914430-%D9%88%D9%81%D9%82-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A3%D8%B3%D8%B1%D9%89-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D9%88%D9%83%D9%8A%D9%8A%D9%81",
    "title": "وفق اتفاق أبوظبي.. ترامب يعلن تبادل أسرى بين موسكو وكييف",
-   "title_en": "Under the Abu Dhabi agreement... Trump announces prisoner swap between Moscow and Kyiv",
+   "title_en": "Under the Abu Dhabi agreement.. Trump announces prisoner exchange between Moscow and Kyiv",
    "image": "https://www.skynewsarabia.com/images/v3/2025/06/09/1801944/1200/630/1-1801944.JPG",
    "published_at": "2026-12-29T14:56:52Z",
    "via": "rss",
-   "emotion": 25,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "أكبر عملية لتبادل الأسرى",
-     "text_en": "the largest prisoner exchange operation",
-     "why_ar": "اقتباس تمجيدي من ترامب يضخم الإنجاز",
-     "why_en": "Laudatory Trump quote amplifying the achievement"
+     "text": "وفق اتفاق أبوظبي",
+     "text_en": "under the Abu Dhabi agreement",
+     "why_ar": "يُبرز الدور الإماراتي في العنوان",
+     "why_en": "Foregrounds the UAE's role in the headline"
     }
    ],
-   "framing_ar": "تربط المقالة التبادل باتفاق أبوظبي وتبرز حصيلة الوساطة الإماراتية.",
-   "framing_en": "Ties the swap to the Abu Dhabi agreement and highlights the tally of UAE mediation."
+   "framing_ar": "تربط التبادل بمحادثات أبوظبي وتبرز حصيلة الوساطات الإماراتية.",
+   "framing_en": "Ties the swap to the Abu Dhabi talks and highlights the UAE's mediation record."
   },
   {
    "outlet_id": "france-24-arabic",
    "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261229-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A3%D8%B3%D8%B1%D9%89-%D9%82%D8%AA%D9%84%D9%89-%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%B2%D8%A7%D8%A8%D9%88%D8%B1%D9%8A%D8%AC%D9%8A%D8%A7",
    "title": "روسيا وأوكرانيا تتبادلان مئات الأسرى هذا الأسبوع وأربعة قتلى بنيران روسية في زابوريجيا",
-   "title_en": "Russia and Ukraine to swap hundreds of prisoners this week; four killed by Russian fire in Zaporizhzhia",
+   "title_en": "Russia and Ukraine to swap hundreds of prisoners this week, and four killed by Russian fire in Zaporizhzhia",
    "image": "https://s.france24.com/media/display/f9273e7c-0346-11f2-82a4-595a5dbdf734/w:1024/p:16x9/f6fd2e9b31e5989e3ef696f203600787aeef235b.jpg",
    "published_at": "2026-12-29T13:21:22Z",
    "via": "rss",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تقدم المقالة التبادل خبراً روسياً مقتضباً مقروناً بضحايا الضربات الروسية في زابوريجيا.",
-   "framing_en": "Presents the swap as a brief Moscow-sourced item paired with casualties from Russian strikes in Zaporizhzhia."
+   "framing_ar": "تقرن خبر التبادل بالخسائر المدنية جراء الضربات الروسية دون ذكر الوسطاء.",
+   "framing_en": "Pairs the swap with civilian casualties from Russian strikes, without naming mediators."
   },
   {
    "outlet_id": "al-ain-news",
@@ -139,42 +134,42 @@
    "photo": "https://cdn.al-ain.com/images/2026/12/29/155-124618-new-russia-ukraine-exchange_700x400.jpg",
    "published_at": "2026-12-29T08:46:19Z",
    "via": "google_news",
-   "emotion": 30,
+   "emotion": 25,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
      "text": "بما يُجسد نهجها القائم على تعزيز الحوار والتعاون الدولي",
      "text_en": "embodying its approach based on promoting dialogue and international cooperation",
-     "why_ar": "لغة ترويجية تمدح الدور الإماراتي",
-     "why_en": "Promotional language praising the UAE's role"
+     "why_ar": "لغة إشادة بالدور الإماراتي",
+     "why_en": "Laudatory language about the UAE's role"
     },
     {
-     "text": "يعكس الثقة الدولية بدورها",
-     "text_en": "reflects international trust in its role",
-     "why_ar": "إشادة غير منسوبة بمكانة الإمارات",
-     "why_en": "Unattributed praise of the UAE's standing"
+     "text": "ويعكس الثقة الدولية بدورها",
+     "text_en": "and reflects international trust in its role",
+     "why_ar": "تقييم إيجابي غير منسوب لمصدر",
+     "why_en": "Unattributed positive assessment"
     }
    ],
-   "framing_ar": "تؤطر المقالة التبادل ضمن جهود إماراتية مستمرة مع إبراز رفض روسيا لهدنة دائمة.",
-   "framing_en": "Frames the swap within ongoing UAE efforts while highlighting Russia's rejection of a permanent truce."
+   "framing_ar": "تبرز الوساطة الإماراتية وتعرض رفض موسكو لهدنة دائمة.",
+   "framing_en": "Highlights UAE mediation and presents Moscow's refusal of a permanent truce."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "ستتبادل روسيا وأوكرانيا 700 أسير حرب لكل منهما (1400 إجمالاً).",
-   "text_en": "Russia and Ukraine will exchange 700 prisoners of war each (1,400 in total).",
+   "text_ar": "ستتبادل روسيا وأوكرانيا 1400 أسير حرب بواقع 700 من كل جانب.",
+   "text_en": "Russia and Ukraine will exchange 1,400 prisoners of war, 700 from each side.",
    "highlights_ar": [
     "روسيا وأوكرانيا",
-    "700 أسير حرب"
+    "1400 أسير حرب"
    ],
    "highlights_en": [
     "Russia and Ukraine",
-    "700 prisoners of war"
+    "1,400 prisoners of war"
    ]
   },
   {
-   "text_ar": "يجري التبادل يومي 30 و31 ديسمبر (الأربعاء والخميس).",
-   "text_en": "The exchange takes place on 30 and 31 December (Wednesday and Thursday).",
+   "text_ar": "يجري التبادل يومي 30 و31 ديسمبر.",
+   "text_en": "The exchange takes place on 30 and 31 December.",
    "highlights_ar": [
     "30 و31 ديسمبر"
    ],
@@ -183,92 +178,34 @@
    ]
   },
   {
-   "text_ar": "سبقت ذلك عملية تبادل كبيرة في منتصف ديسمبر بموجب اتفاق جرى التوصل إليه في أبوظبي.",
-   "text_en": "A large exchange already took place in mid-December under a deal reached in Abu Dhabi.",
+   "text_ar": "يأتي التبادل ضمن جهود وساطة أمريكية وبالتزامن مع هدن الأعياد القصيرة.",
+   "text_en": "The swap is part of US-led mediation and coincides with short holiday truces.",
    "highlights_ar": [
-    "منتصف ديسمبر",
-    "أبوظبي"
+    "وساطة أمريكية",
+    "هدن الأعياد"
    ],
    "highlights_en": [
-    "mid-December",
-    "Abu Dhabi"
+    "US-led mediation",
+    "holiday truces"
    ]
   },
   {
-   "text_ar": "يتزامن التبادل مع هدنات قصيرة خلال فترة الأعياد.",
-   "text_en": "The exchange coincides with short truces over the holiday period.",
+   "text_ar": "شنت القوات الروسية ضربات على زابوريجيا أسفرت عن قتلى، وفق السلطات الأوكرانية.",
+   "text_en": "Russian forces carried out strikes on Zaporizhzhia that left people dead, according to Ukrainian authorities.",
    "highlights_ar": [
-    "هدنات قصيرة",
-    "فترة الأعياد"
+    "ضربات على زابوريجيا",
+    "قتلى"
    ],
    "highlights_en": [
-    "short truces",
-    "holiday period"
+    "strikes on Zaporizhzhia",
+    "dead"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الاتفاق تحقق بفضل جهود الدبلوماسية الأميركية وفريق التفاوض الأميركي.",
-   "claim_en": "The deal was achieved thanks to US diplomatic efforts and the US negotiating team.",
-   "asserted_by": [
-    "qatar",
-    "saudi-arabia"
-   ],
-   "disputed_by": [
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "al-jazeera-arabic",
-    "asharq-al-awsat"
-   ],
-   "disputed_by_outlets": [
-    "al-ain-news",
-    "sky-news-arabia"
-   ]
-  },
-  {
-   "claim_ar": "التبادلات جاءت ثمرة وساطة إماراتية أميركية مشتركة رفعت عدد المفرج عنهم عبر الإمارات إلى أكثر من 10 آلاف.",
-   "claim_en": "The exchanges resulted from joint UAE-US mediation, bringing the total freed via UAE mediation to over 10,000.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "qatar"
-   ],
-   "asserted_by_outlets": [
-    "al-ain-news",
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-jazeera-arabic"
-   ]
-  },
-  {
-   "claim_ar": "الإعلان عن التبادل صدر عن ترامب.",
-   "claim_en": "The exchange was announced by Trump.",
-   "asserted_by": [
-    "qatar",
-    "saudi-arabia",
-    "uae"
-   ],
-   "disputed_by": [
-    "european",
-    "uae"
-   ],
-   "asserted_by_outlets": [
-    "al-jazeera-arabic",
-    "asharq-al-awsat",
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-ain-news",
-    "france-24-arabic"
-   ]
-  },
-  {
-   "claim_ar": "الضربات الروسية على زابوريجيا أوقعت أكثر من 10 جرحى.",
-   "claim_en": "Russian strikes on Zaporizhzhia injured more than 10 people.",
+   "claim_ar": "قُتل خمسة أشخاص على الأقل في ضربات زابوريجيا.",
+   "claim_en": "At least five people were killed in the Zaporizhzhia strikes.",
    "asserted_by": [
     "qatar"
    ],
@@ -281,16 +218,114 @@
    "disputed_by_outlets": [
     "france-24-arabic"
    ]
+  },
+  {
+   "claim_ar": "الصفقة نتجت عن محادثات أبوظبي ووساطة إماراتية أمريكية مشتركة.",
+   "claim_en": "The deal resulted from the Abu Dhabi talks and joint UAE-US mediation.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "qatar",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic",
+    "erem-news"
+   ]
+  },
+  {
+   "claim_ar": "هذه الدفعة هي الأخيرة وبها تكتمل أكبر عملية تبادل.",
+   "claim_en": "This batch is the last one, completing the largest exchange.",
+   "asserted_by": [
+    "qatar",
+    "uae"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "erem-news"
+   ]
+  },
+  {
+   "claim_ar": "روسيا ترفض وقف إطلاق نار دائم لأن كييف ستستغله لإعادة تنظيم قواتها.",
+   "claim_en": "Russia rejects a permanent ceasefire because Kyiv would use it to regroup.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-ain-news"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "روسيا تستعد لهجوم كبير بنحو 70 صاروخا قبيل الهدنة.",
+   "claim_en": "Russia is preparing a major attack with up to 70 missiles before the truce.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "شبه جزيرة القرم",
-   "concept_en": "Crimea",
+   "concept_ar": "وصف طرفي الحرب",
+   "concept_en": "Describing the two sides of the war",
    "terms": [
     {
-     "term": "شبه جزيرة القرم التي تحتلها روسيا",
-     "term_en": "the Crimean peninsula occupied by Russia",
+     "term": "الدولتان العدوّتان",
+     "term_en": "the two enemy states",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "erem-news"
+     ]
+    },
+    {
+     "term": "الطرفين المتحاربين",
+     "term_en": "the two warring parties",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "مصدر الاتفاق",
+   "concept_en": "Origin of the deal",
+   "terms": [
+    {
+     "term": "اتفاق أبوظبي",
+     "term_en": "the Abu Dhabi agreement",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "اتفاق تفاوضي لفريقه",
+     "term_en": "a deal negotiated by his [Trump's] team",
      "camps": [
       "qatar"
      ],
@@ -299,85 +334,23 @@
      ]
     },
     {
-     "term": "شبه جزيرة القرم",
-     "term_en": "the Crimean peninsula",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "الجهة الوسيطة",
-   "concept_en": "The mediator",
-   "terms": [
-    {
-     "term": "بوساطة أميركية",
-     "term_en": "through US mediation",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    },
-    {
-     "term": "الجهود الدبلوماسية للولايات المتحدة",
-     "term_en": "the diplomatic efforts of the United States",
-     "camps": [
-      "qatar"
-     ],
-     "outlets": [
-      "al-jazeera-arabic"
-     ]
-    },
-    {
-     "term": "وساطة مشتركة مع الولايات المتحدة",
-     "term_en": "joint mediation with the United States",
+     "term": "وساطة إماراتية أمريكية",
+     "term_en": "Emirati-American mediation",
      "camps": [
       "uae"
      ],
      "outlets": [
-      "al-ain-news",
-      "sky-news-arabia"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "المفرج عنهم",
-   "concept_en": "Those released",
-   "terms": [
-    {
-     "term": "أسير حرب",
-     "term_en": "prisoner of war",
-     "camps": [
-      "european",
-      "qatar",
-      "saudi-arabia",
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news",
-      "al-jazeera-arabic",
-      "asharq-al-awsat",
-      "france-24-arabic",
-      "sky-news-arabia"
+      "al-ain-news"
      ]
     },
     {
-     "term": "سجين",
-     "term_en": "prisoner/detainee",
+     "term": "وساطة أمريكية",
+     "term_en": "American mediation",
      "camps": [
-      "saudi-arabia",
       "uae"
      ],
      "outlets": [
-      "al-ain-news",
-      "asharq-al-awsat"
+      "erem-news"
      ]
     }
    ]
@@ -385,38 +358,29 @@
  ],
  "blame_map": [
   {
-   "camp": "saudi-arabia",
-   "villain_ar": "روسيا (عبر تحذير زيلينسكي من ضربة ضخمة)",
-   "villain_en": "Russia (via Zelensky's warning of a massive strike)",
-   "victim_ar": "المدن الأوكرانية",
-   "victim_en": "Ukrainian cities",
-   "hero_ar": "ترامب والوساطة الأميركية",
-   "hero_en": "Trump and US mediation"
-  },
-  {
    "camp": "qatar",
-   "villain_ar": "روسيا (ضربات زابوريجيا واحتلال القرم)",
-   "villain_en": "Russia (Zaporizhzhia strikes, occupation of Crimea)",
-   "victim_ar": "سكان زابوريجيا",
-   "victim_en": "Zaporizhzhia residents",
-   "hero_ar": "ترامب وفريق التفاوض الأميركي",
-   "hero_en": "Trump and the US negotiating team"
+   "villain_ar": "القوات الروسية بضرباتها على زابوريجيا وكييف",
+   "villain_en": "Russian forces, for strikes on Zaporizhzhia and Kyiv",
+   "victim_ar": "المدنيون الأوكرانيون والأسرى",
+   "victim_en": "Ukrainian civilians and prisoners",
+   "hero_ar": "ترمب ومبعوثه ويتكوف",
+   "hero_en": "Trump and envoy Witkoff"
   },
   {
    "camp": "uae",
    "villain_ar": "لا أحد",
    "villain_en": "none",
-   "victim_ar": "الأسرى",
-   "victim_en": "The prisoners",
-   "hero_ar": "الوساطة الإماراتية الأميركية وترامب",
-   "hero_en": "UAE-US mediation and Trump"
+   "victim_ar": "أسرى الحرب",
+   "victim_en": "Prisoners of war",
+   "hero_ar": "الوساطة الإماراتية الأمريكية",
+   "hero_en": "UAE-US mediation"
   },
   {
    "camp": "european",
    "villain_ar": "الضربات الروسية",
    "villain_en": "Russian strikes",
    "victim_ar": "سكان زابوريجيا",
-   "victim_en": "Zaporizhzhia residents",
+   "victim_en": "Residents of Zaporizhzhia",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
@@ -424,13 +388,18 @@
  "conflict_flags": [
   {
    "outlet_id": "al-ain-news",
-   "reason_en": "Backed by the UAE, a party to this story (The UAE is a co-mediator and host of the Abu Dhabi talks that produced the exchange deal).",
-   "reason_ar": "مدعومة من الإمارات، وهي طرف في هذه القصة (الإمارات وسيط مشارك ومضيف لمحادثات أبوظبي التي أفضت إلى صفقة التبادل)."
+   "reason_en": "Backed by the UAE, a party to this story (Mediator and host of the Abu Dhabi talks).",
+   "reason_ar": "مدعومة من الإمارات، وهي طرف في هذه القصة (وسيط ومضيف لمحادثات أبوظبي)."
+  },
+  {
+   "outlet_id": "erem-news",
+   "reason_en": "Backed by the UAE, a party to this story (Mediator and host of the Abu Dhabi talks).",
+   "reason_ar": "مدعومة من الإمارات، وهي طرف في هذه القصة (وسيط ومضيف لمحادثات أبوظبي)."
   },
   {
    "outlet_id": "sky-news-arabia",
-   "reason_en": "Backed by the UAE, a party to this story (The UAE is a co-mediator and host of the Abu Dhabi talks that produced the exchange deal).",
-   "reason_ar": "مدعومة من الإمارات، وهي طرف في هذه القصة (الإمارات وسيط مشارك ومضيف لمحادثات أبوظبي التي أفضت إلى صفقة التبادل)."
+   "reason_en": "Backed by the UAE, a party to this story (Mediator and host of the Abu Dhabi talks).",
+   "reason_ar": "مدعومة من الإمارات، وهي طرف في هذه القصة (وسيط ومضيف لمحادثات أبوظبي)."
   }
  ],
  "quiz": {
@@ -438,51 +407,45 @@
   "outlet_id": "sky-news-arabia",
   "camp": "uae",
   "headline": "وفق اتفاق أبوظبي.. ترامب يعلن تبادل أسرى بين موسكو وكييف",
-  "headline_en": "Under the Abu Dhabi agreement... Trump announces prisoner swap between Moscow and Kyiv",
-  "why_en": "The headline opens by crediting the deal to the Abu Dhabi agreement, foregrounding the UAE's mediating role before mentioning Trump or the swap itself.",
-  "why_ar": "يبدأ العنوان بنسبة الاتفاق إلى \"اتفاق أبوظبي\"، مبرزًا دور الوساطة الإماراتية قبل ذكر ترامب أو عملية التبادل نفسها."
+  "headline_en": "Under the Abu Dhabi agreement.. Trump announces prisoner exchange between Moscow and Kyiv",
+  "why_en": "The headline opens with \"under the Abu Dhabi agreement,\" placing the UAE capital at the center of the deal and pairing it with Trump's announcement.",
+  "why_ar": "يبدأ العنوان بعبارة \"وفق اتفاق أبوظبي\" التي تضع العاصمة الإماراتية في صدارة الاتفاق وتقرنها بإعلان ترامب."
  },
  "visuals": {
-  "summary_en": "Al Jazeera led with Trump, the announcer of the deal. Sky News Arabia and France 24 showed released or waiting prisoners. Asharq Al-Awsat and Al-Ain chose ongoing war scenes: soldiers with artillery, and a damaged street.",
-  "summary_ar": "قدّمت الجزيرة صورة ترامب صاحب الإعلان، وعرضت سكاي نيوز عربية وفرانس 24 أسرى مُفرجاً عنهم أو منتظرين، بينما اختارت الشرق الأوسط والعين مشاهد من الحرب الجارية: جنود مع مدفعية وشارع مدمّر.",
+  "summary_en": "Al Jazeera showed Western officials walking in snow, putting the diplomacy in front; the UAE outlets mostly showed prisoners themselves, celebrating on a bus or being welcomed home, plus one photo of a soldier on a war-damaged street; France 24 showed a crowd of men in winter uniforms at what looks like a handover.",
+  "summary_ar": "عرضت الجزيرة مسؤولين غربيين يسيرون تحت الثلج فأبرزت الجانب الدبلوماسي، بينما ركزت المنافذ الإماراتية غالباً على الأسرى أنفسهم محتفلين في حافلة أو مستقبَلين عند عودتهم، إضافة إلى صورة جندي في شارع مدمر، وعرضت فرانس 24 حشداً من الرجال بملابس شتوية فيما يبدو أنه موقع تسليم.",
   "by_camp": [
    {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed Ukrainian soldiers camouflaging an artillery piece, keeping the fighting in view rather than the swap.",
-    "line_ar": "عرضت الشرق الأوسط جنوداً أوكرانيين يموّهون مدفعاً، فأبقت القتال في الواجهة بدلاً من التبادل."
-   },
-   {
     "camp": "qatar",
-    "line_en": "Al Jazeera put Trump at the centre, framing the story around the US announcement.",
-    "line_ar": "وضعت الجزيرة ترامب في المركز، فأطّرت الخبر حول الإعلان الأمريكي."
+    "line_en": "Al Jazeera chose a photo of Western officials and delegates in the snow, focusing on the negotiators rather than the prisoners.",
+    "line_ar": "اختارت الجزيرة صورة لمسؤولين ومندوبين غربيين تحت الثلج، مركزة على المفاوضين لا على الأسرى."
    },
    {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed freed Ukrainian prisoners being embraced, while Al-Ain showed a lone soldier on a war-damaged street.",
-    "line_ar": "عرضت سكاي نيوز عربية أسرى أوكرانيين محررين يُحتضنون، بينما عرضت العين جندياً وحيداً في شارع متضرر من الحرب."
+    "line_en": "UAE outlets mostly showed freed prisoners celebrating or being welcomed with Ukrainian flags, while Al-Ain used a soldier on a damaged street.",
+    "line_ar": "عرضت المنافذ الإماراتية غالباً أسرى محررين يحتفلون أو يُستقبلون بالأعلام الأوكرانية، فيما استخدمت العين صورة جندي في شارع متضرر."
    },
    {
     "camp": "european",
-    "line_en": "France 24 showed a crowd of men in prisoner-style clothing during an exchange, focusing on the prisoners themselves.",
-    "line_ar": "عرضت فرانس 24 حشداً من رجال بملابس تشبه ملابس الأسرى خلال عملية تبادل، مركّزة على الأسرى أنفسهم."
+    "line_en": "France 24 showed a subdued crowd of men in winter prison-style clothing, apparently at an exchange point.",
+    "line_ar": "عرضت فرانس 24 حشداً هادئاً من رجال بملابس شتوية تشبه ملابس السجن، فيما يبدو أنه نقطة تبادل."
    }
   ],
   "images": [
    {
     "article_index": 0,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1929329.jpeg.webp?VersionId=MQpC8SsHRotT39oXFGa9jWL14dFo7etS",
-    "article_url": "https://aawsat.com/node/5358190",
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b343c1a-1798585370.jpg?resize=1920%2C1440",
+    "article_url": "https://www.aljazeera.net/news/2026/12/30/%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d9%88%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a%d8%a7-%d9%88%d9%82%d9%81-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%86%d8%a7%d8%b1-%d8%ac%d8%af%d9%8a%d8%af?traffic_source=rss",
     "depicts": [
-     "fighters_weapons",
-     "military_hardware"
+     "officials"
     ],
-    "description_en": "Ukrainian soldiers cover a self-propelled artillery gun with camouflage netting in a dug-out position.",
-    "description_ar": "جنود أوكرانيون يغطون مدفعاً ذاتي الحركة بشبكات تمويه في موقع محفور.",
-    "emphasis_en": "Puts the ongoing military conflict, not the prisoner release, in front of the reader.",
-    "emphasis_ar": "يضع النزاع العسكري المستمر، لا الإفراج عن الأسرى، أمام القارئ.",
-    "intensity": 1,
+    "description_en": "A group of officials and delegates, including a man in a blue hat, walks in falling snow with security staff nearby.",
+    "description_ar": "مجموعة من المسؤولين والمندوبين، بينهم رجل بقبعة زرقاء، يسيرون تحت الثلج مع أفراد أمن قريبين.",
+    "emphasis_en": "Puts the mediators and diplomatic process at the centre rather than the prisoners.",
+    "emphasis_ar": "يضع الوسطاء والمسار الدبلوماسي في الواجهة بدلاً من الأسرى.",
+    "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
@@ -490,17 +453,18 @@
    },
    {
     "article_index": 1,
-    "outlet_id": "al-jazeera-arabic",
-    "camp": "qatar",
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b336a94eabd-1798531732.jpg?resize=1920%2C1440",
-    "article_url": "https://www.aljazeera.net/news/2026/12/29/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d8%a7-%d9%84%d8%aa%d8%a8%d8%a7%d8%af%d9%84-1400-%d8%a3%d8%b3%d9%8a%d8%b1-%d9%88%d9%87%d8%af%d9%86%d8%a9?traffic_source=rss",
+    "outlet_id": "erem-news",
+    "camp": "uae",
+    "url": "https://cdn.eremnews.com/media/c2e77d03-0256-401d-8c57-d0aa027d02ba_v3",
+    "article_url": "https://www.eremnews.com/news/world/5563lay",
     "depicts": [
-     "officials"
+     "crowds_protest",
+     "everyday_life"
     ],
-    "description_en": "Donald Trump in a suit and red tie, pointing toward the camera.",
-    "description_ar": "دونالد ترامب ببدلة وربطة عنق حمراء يشير نحو الكاميرا.",
-    "emphasis_en": "Centres the US president as the one announcing and brokering the deal.",
-    "emphasis_ar": "يجعل الرئيس الأمريكي في المركز بوصفه معلن الاتفاق وراعيه.",
+    "description_en": "Dozens of shaven-headed men in a bus smile and raise fists, apparently freed prisoners.",
+    "description_ar": "عشرات الرجال حليقي الرؤوس في حافلة يبتسمون ويرفعون قبضاتهم، ويبدو أنهم أسرى محررون.",
+    "emphasis_en": "Shows the swap as a joyful release for the prisoners.",
+    "emphasis_ar": "يقدم التبادل كإفراج مبهج للأسرى.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -515,19 +479,19 @@
     "article_url": "https://www.skynewsarabia.com/world/1914430-%D9%88%D9%81%D9%82-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A3%D8%B3%D8%B1%D9%89-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D9%88%D9%83%D9%8A%D9%8A%D9%81",
     "depicts": [
      "security_forces",
-     "other"
+     "everyday_life"
     ],
-    "description_en": "Freed Ukrainian prisoners with shaved heads, wrapped in Ukrainian flags, are embraced beside a bus.",
-    "description_ar": "أسرى أوكرانيون محررون حليقو الرؤوس، ملتفون بالأعلام الأوكرانية، يُحتضنون بجانب حافلة.",
-    "emphasis_en": "Highlights the human relief of the exchange from the Ukrainian side.",
-    "emphasis_ar": "يبرز الارتياح الإنساني لعملية التبادل من الجانب الأوكراني.",
+    "description_en": "Ukrainian soldiers embrace returning prisoners wrapped in Ukrainian flags beside a bus.",
+    "description_ar": "جنود أوكرانيون يعانقون أسرى عائدين ملفوفين بالأعلام الأوكرانية بجانب حافلة.",
+    "emphasis_en": "Highlights an emotional homecoming from the Ukrainian side; likely a file photo from an earlier swap given the summer setting.",
+    "emphasis_ar": "يبرز عودة عاطفية من الجانب الأوكراني، وقد تكون صورة أرشيفية من تبادل سابق نظراً لأجواء الصيف.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": {
      "month": "2025-06"
     },
-    "matches_story": "yes"
+    "matches_story": "unclear"
    },
    {
     "article_index": 3,
@@ -539,11 +503,11 @@
      "crowds_protest",
      "security_forces"
     ],
-    "description_en": "A crowd of men in dark blue padded jackets, some carrying plastic bags, stands among soldiers in snow.",
-    "description_ar": "حشد من رجال بسترات زرقاء داكنة مبطنة، يحمل بعضهم أكياساً بلاستيكية، يقفون بين جنود تحت الثلج.",
-    "emphasis_en": "Shows the prisoners as a group awaiting transfer, stressing the scale of the exchange.",
-    "emphasis_ar": "يُظهر الأسرى مجموعةً بانتظار النقل، مؤكداً حجم عملية التبادل.",
-    "intensity": 0,
+    "description_en": "A crowd of men in dark blue winter clothing holding plastic bags stands in the snow near men in camouflage.",
+    "description_ar": "حشد من الرجال بملابس شتوية زرقاء داكنة يحملون أكياساً بلاستيكية يقفون تحت الثلج قرب رجال بزي مموه.",
+    "emphasis_en": "Presents the prisoners as a sombre, tired group at a handover.",
+    "emphasis_ar": "يُظهر الأسرى كمجموعة متعبة وكئيبة عند التسليم.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
@@ -556,18 +520,18 @@
     "url": "https://cdn.al-ain.com/images/2026/12/29/155-124618-new-russia-ukraine-exchange_700x400.jpg",
     "article_url": "https://al-ain.com/article/new-russia-ukraine-exchange",
     "depicts": [
-     "destruction",
-     "fighters_weapons"
+     "fighters_weapons",
+     "destruction"
     ],
-    "description_en": "An armed soldier walks alone down a wet street lined with damaged buildings.",
-    "description_ar": "جندي مسلح يسير وحيداً في شارع مبلل تحفّه مبانٍ متضررة.",
-    "emphasis_en": "Frames the story against wartime destruction rather than the swap itself.",
-    "emphasis_ar": "يؤطر الخبر بدمار الحرب بدلاً من عملية التبادل نفسها.",
+    "description_en": "A lone armed soldier walks down a wet street lined with damaged buildings.",
+    "description_ar": "جندي مسلح وحيد يسير في شارع مبتل تحيط به مبانٍ متضررة.",
+    "emphasis_en": "Puts the wider war and its damage in front, not the prisoner swap itself; appears to be a generic war photo.",
+    "emphasis_ar": "يبرز الحرب ودمارها بشكل عام لا عملية التبادل نفسها، ويبدو صورة حرب عامة.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "unclear"
+    "matches_story": "no"
    }
   ]
  }
