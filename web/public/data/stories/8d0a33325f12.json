@@ -1,0 +1,352 @@
+{
+ "id": "8d0a33325f12",
+ "headline_ar": "ناقلات نفط تحترق بعد اصطدامها بألغام في مضيق هرمز",
+ "headline_en": "Oil tankers catch fire after hitting mines in the Strait of Hormuz",
+ "summary_ar": "أفادت مصادر عسكرية إيرانية باندلاع حرائق وانفجارات في عدة ناقلات نفط إثر اصطدامها بألغام بحرية في مضيق هرمز خلال يوم واحد. وتختلف الأرقام المنقولة بين ثلاث وست ناقلات. وتأتي الحوادث وسط توتر أمريكي إيراني وحديث عن احتمال استئناف الضربات.",
+ "summary_en": "Iranian military sources reported fires and explosions on several oil tankers after they hit sea mines in the Strait of Hormuz within a single day. Reported counts range from three to six tankers. The incidents come amid US-Iran tension and talk of possible renewed strikes.",
+ "first_seen": "2026-12-30T06:06:11Z",
+ "last_updated": "2026-12-30T18:01:00Z",
+ "article_count": 4,
+ "outlet_count": 3,
+ "coverage": {
+  "qatar": 1,
+  "iran-allies": 3
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "uae",
+  "israel",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "qatar",
+   "iran-allies"
+  ],
+  "note_en": "Covered almost only by Qatari-backed outlets and outlets aligned with Iran and its allies.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
+ },
+ "emotion_avg": 32,
+ "emotion_by_camp": {
+  "qatar": 25,
+  "iran-allies": 35
+ },
+ "tags": [
+  "Iran",
+  "Strait of Hormuz",
+  "Shipping",
+  "Gulf Security"
+ ],
+ "tags_ar": [
+  "إيران",
+  "مضيق هرمز",
+  "الملاحة",
+  "أمن الخليج"
+ ],
+ "image": {
+  "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/87098-1798640099.jpg?resize=1920%2C1280&quality=80",
+  "outlet_id": "al-jazeera-arabic",
+  "article_url": "https://www.aljazeera.net/news/liveblog/2026/12/31/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d9%86?traffic_source=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/liveblog/2026/12/31/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d9%86?traffic_source=rss",
+   "title": "إيران مباشر.. احتراق 6 ناقلات في هرمز وإسرائيل تتأهب لاحتمال هجوم استباقي",
+   "title_en": "Iran live.. 6 tankers burn in Hormuz and Israel braces for a possible pre-emptive attack",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/87098-1798640099.jpg?resize=1920%2C1280&quality=80",
+   "published_at": "2026-12-30T18:01:00Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الاعتداء الإيراني",
+     "text_en": "the Iranian aggression",
+     "why_ar": "وصف منقول عن قطر يحمّل إيران المسؤولية",
+     "why_en": "Quoted Qatari wording that blames Iran"
+    },
+    {
+     "text": "الحصار البحري الأمريكي",
+     "text_en": "the American naval blockade",
+     "why_ar": "تعبير منقول عن الجيش الإيراني يصوّر واشنطن كمحاصِر",
+     "why_en": "Quoted Iranian army wording casting Washington as besieger"
+    }
+   ],
+   "framing_ar": "يضع الحادث في سياق مواجهة أمريكية إيرانية أوسع، مع نقل إدانة قطر لاعتداء إيراني.",
+   "framing_en": "Places the incident within a wider US-Iran confrontation, noting Qatar's condemnation of an Iranian attack."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxOQ2lQVlk1UU5jTGdvWkxFMHEyTFJ4SXd0WmRzSkcwTVlkUmZHMWdXTEs4dDFoVjVnQ2tmZlQ2YzNDTW1UV2hjNV9uV2J0cWVFd09USVdrWkx3bHlVd2ZNbHNoRHJwWXVXSnJiR0VaMU1kOGQyRHh2Y2tqSVVvaXprZm5QaS14bTVkVW1pOUtZOHdlcFVKbUZQTXIxU2I0eHRZdEdpbUhFSUkzUmlHb2hTUk9Nc20tNlpnNVhBVGY5N1BVY1VFMGJvSUtTWFk2WklfV2ZYUnRHTUE3ZDMyTDdvRnJtckZXS3hzdDZfdWVKbHZ5Z2lTLXhqaTV0SEQxWW03YldyR2ZIdzNnQW80UzkwSjZEa194dS0xWjcxdWN2azY2bFhDSXdnMHZ2QTQzaTd0V09lbHREeGFFdmdpMWhmaGdDNDVUWEpNSy1LS2hBbXIxeTZCTVl5QTdxSWFkRDZCeHlhRkI1UDVvWEwzME1Qbml4dlkwcEVoaElmQXVJNXQteTRHM3JtdVB3TllCajVwRkRZNXhUU09Za2RVWXQ2Y09GNkJMSmQwaXNZZWowRFR3NWhucGhJeGtRMTFyTFhJbzRzV2dnTmxRdTlRckVXSjZmVFZYSzNSa1JZeTFfTWd1ODZpT29GS1pQemNweGtaaWNrZGdsOA?oc=5",
+   "title": "حرس الثورة: عدد ناقلات النفط المخالفة التي اصطدمت بألغام بمضيق هرمز اليوم يرتفع إلى 4",
+   "title_en": "Revolutionary Guard: number of violating oil tankers that hit mines in Strait of Hormuz today rises to 4",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%B9%D8%AF%D8%AF-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%A7%D8%B5%D8%B7%D8%AF%D9%85%D8%AA-%D8%A8%D8%A3%D9%84%D8%BA%D8%A7%D9%85-%D8%A8%D9%85%D8%B6%D9%8A",
+   "published_at": "2026-12-30T07:57:01Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ناقلات النفط المخالفة",
+     "text_en": "the violating oil tankers",
+     "why_ar": "يصوّر الناقلات كمخالفة للقواعد ويبرر ما أصابها",
+     "why_en": "Casts the tankers as rule-breakers, implying justification"
+    }
+   ],
+   "framing_ar": "ينقل رواية حرس الثورة ويصف الناقلات بالمخالفة.",
+   "framing_en": "Relays the IRGC account and labels the tankers as violators.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNbGZCX2tGMU5CUHJSVGE3N3pfbUd6RzZLSVc4LTBMZkRlQzFpcndwdFRPLWdSRUxWMDczZm85NER3VXY2UEJnMzNiVXFYMWxyUXUyZm1GRF9CamR2cXJTblRWUFdNcS12TWViZjFSelBKTVFfdTZOSXdWd0xNUzJhUFFfSWlSNk1RSXdCSmtLOUpKaVhNVENna3JKMUc1M05iSWNkb0xBWWFxb3YzaTZGQWxqT2dnMTVld2liSXJDTFAxVlVHS213d1ZSLVRKdHhJWEVkZk1xRlFtS2UyM0lJWXV0TEE0cE83NlZGQVh2QXRodFUyZmdFcHBwUmRTRjJJV214RXJZd2RkUG5uZF8tU0U5OUlXQVVMZ0xod2FwLWU3WlhpaTA1d2NqR2RZbFZPdWFPcXo0dndDWEwxNTlKQ0cxakZXRE84Yy15WkE1a3RCUDJRV1A3ZE82cFdkZVlnZHVQdEVNaDY2UERkOWl5ZXZZbFJsYkEzeUhpUVBac3VNTjd3eXhhTHBYMnpQX0VTZ3Y2SkZ5b0dEdlFzdE0xRVdsYWdXTmtqYUFFWjdTQWNjMEJ3WVJBZlVFVGxfdWhWRV9kUWRKQmQ2czhOdE9kMnJ6c3hoVEVZYzBUZDI5a2JkcTlLX2pXWHdQa3lXdXM4YWloanV0NHN3bk5BREU3czRzTWhkV00?oc=5",
+   "title": "حرس الثورة الإيراني: تعرض ناقلتي نفط مخالفتين لانفجار واندلاع حريق في مضيق هرمز",
+   "title_en": "Iran's Revolutionary Guard: two violating oil tankers hit by explosion and fire in Strait of Hormuz",
+   "image": "",
+   "published_at": "2026-12-30T07:24:55Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "ناقلتي نفط مخالفتين",
+     "text_en": "two violating oil tankers",
+     "why_ar": "يلقي اللوم ضمنيا على الناقلتين",
+     "why_en": "Implicitly blames the tankers themselves"
+    }
+   ],
+   "framing_ar": "يعرض الحادث بلسان حرس الثورة مع تصوير الناقلتين كمخالفتين.",
+   "framing_en": "Presents the incident through the IRGC, portraying the tankers as violators."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKZzZQbUxTeG9yTXNBd043elRrYlp5cHBSSS14VF9oeTM0REs3YVpYZFQ0UDhvejE0MkFHaHdBZGdpTEpzQ04yUg?oc=5",
+   "title": "انفجارات وحرائق تطال 3 ناقلات نفط مخالفة شرق هرمز وتحذيرات إيرانية شديدة اللهجة",
+   "title_en": "Explosions and fires hit 3 violating oil tankers east of Hormuz, with stern Iranian warnings",
+   "image": "",
+   "published_at": "2026-12-30T06:06:11Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "ناقلات نفط مخالفة",
+     "text_en": "violating oil tankers",
+     "why_ar": "يوحي بأن الناقلات تستحق ما أصابها",
+     "why_en": "Suggests the tankers deserved what happened"
+    },
+    {
+     "text": "تحذيرات إيرانية شديدة اللهجة",
+     "text_en": "stern-toned Iranian warnings",
+     "why_ar": "يبرز الحزم الإيراني بنبرة تهديدية",
+     "why_en": "Highlights Iranian resolve in a threatening tone"
+    }
+   ],
+   "framing_ar": "يصوّر الحرائق كنتيجة لمخالفة الناقلات مع إبراز التحذير الإيراني.",
+   "framing_en": "Frames the fires as a consequence of the tankers' violations, stressing Iran's warnings."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "اشتعلت ناقلات نفط بعد اصطدامها بألغام بحرية في مضيق هرمز.",
+   "text_en": "Oil tankers caught fire after hitting sea mines in the Strait of Hormuz.",
+   "highlights_ar": [
+    "ناقلات نفط",
+    "بألغام بحرية",
+    "مضيق هرمز"
+   ],
+   "highlights_en": [
+    "Oil tankers",
+    "sea mines",
+    "Strait of Hormuz"
+   ]
+  },
+  {
+   "text_ar": "صدرت الإعلانات عن الحوادث من جهات عسكرية إيرانية.",
+   "text_en": "The incidents were announced by Iranian military bodies.",
+   "highlights_ar": [
+    "جهات عسكرية إيرانية"
+   ],
+   "highlights_en": [
+    "Iranian military bodies"
+   ]
+  },
+  {
+   "text_ar": "وقعت عدة حوادث خلال يوم واحد، بعضها شرق المضيق.",
+   "text_en": "Several incidents occurred within a single day, some east of the strait.",
+   "highlights_ar": [
+    "عدة حوادث",
+    "يوم واحد",
+    "شرق المضيق"
+   ],
+   "highlights_en": [
+    "Several incidents",
+    "a single day",
+    "east of the strait"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "بلغ عدد الناقلات المتضررة ست ناقلات خلال 24 ساعة، وفق بحرية الجيش الإيراني.",
+   "claim_en": "Six tankers were hit within 24 hours, according to the Iranian army navy.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ]
+  },
+  {
+   "claim_ar": "الناقلات المتضررة كانت «مخالفة».",
+   "claim_en": "The tankers that were hit were \"violating\" vessels.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic"
+   ]
+  },
+  {
+   "claim_ar": "استهدف «اعتداء إيراني» ناقلة الغاز القطرية «الشمال»، ودانته قطر.",
+   "claim_en": "An \"Iranian aggression\" targeted the Qatari LNG tanker \"Al-Shamal\", which Qatar condemned.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الناقلات المتضررة",
+   "concept_en": "The tankers that were hit",
+   "terms": [
+    {
+     "term": "ناقلات نفط مخالفة",
+     "term_en": "violating oil tankers",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "ناقلة نفط",
+     "term_en": "oil tanker",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "qatar",
+   "villain_ar": "إيران (وفق إدانة قطر)",
+   "villain_en": "Iran (per Qatar's condemnation)",
+   "victim_ar": "ناقلة الغاز القطرية «الشمال» والملاحة",
+   "victim_en": "Qatari LNG tanker \"Al-Shamal\" and shipping",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "الناقلات «المخالفة» ضمنيا",
+   "villain_en": "The \"violating\" tankers, implicitly",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "حرس الثورة الإيراني",
+   "hero_en": "Iran's Revolutionary Guard"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "reason_en": "Backed by Qatar, a party to this story (A Qatari LNG tanker was targeted and Qatar condemned the attack).",
+   "reason_ar": "مدعومة من قطر، وهي طرف في هذه القصة (ناقلة غاز قطرية استُهدفت وقطر دانت الاعتداء)."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran, the outlets' ally, controls the strait and announced the incidents).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران، حليفة المنابر، تسيطر على المضيق وتعلن الحوادث)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Iran, the outlets' ally, controls the strait and announced the incidents).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (إيران، حليفة المنابر، تسيطر على المضيق وتعلن الحوادث)."
+  }
+ ],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "حرس الثورة: عدد ناقلات النفط المخالفة التي اصطدمت بألغام بمضيق هرمز اليوم يرتفع إلى 4",
+  "headline_en": "Revolutionary Guard: number of violating oil tankers that hit mines in Strait of Hormuz today rises to 4",
+  "why_en": "The headline describes the tankers as \"violating\" (مخالفة) and relays the IRGC's count directly, adopting the Iranian authorities' framing that the ships were breaking rules.",
+  "why_ar": "يصف العنوان الناقلات بأنها \"مخالفة\" وينقل حصيلة حرس الثورة مباشرة، متبنيًا رواية السلطات الإيرانية بأن السفن كانت تخرق القواعد."
+ },
+ "visuals": {
+  "summary_en": "The only available photo, from Al Jazeera Arabic, shows an Iranian funeral rather than the tankers or the strait, putting Iranian loss and state mourning in front of the reader instead of the maritime incident.",
+  "summary_ar": "الصورة الوحيدة المتاحة، من الجزيرة، تُظهر جنازة إيرانية لا الناقلات ولا المضيق، فتضع أمام القارئ الفقد الإيراني والحداد الرسمي بدلاً من الحادث البحري.",
+  "by_camp": [
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera Arabic showed uniformed Iranian officers carrying the coffin of a man described as a martyr, not the burning tankers.",
+    "line_ar": "عرضت الجزيرة ضباطاً إيرانيين بالزي العسكري يحملون نعش رجل موصوف بالشهيد، لا الناقلات المحترقة."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/87098-1798640099.jpg?resize=1920%2C1280&quality=80",
+    "article_url": "https://www.aljazeera.net/news/liveblog/2026/12/31/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d9%86?traffic_source=rss",
+    "depicts": [
+     "security_forces",
+     "officials",
+     "other"
+    ],
+    "description_en": "Iranian officers in uniform carry a flag-draped coffin bearing a portrait of engineer Ali Asghar Abhari, labelled a martyr, with images of Iran's leaders.",
+    "description_ar": "ضباط إيرانيون بالزي العسكري يحملون نعشاً عليه صورة المهندس علي أصغر أبهري موصوفاً بالشهيد، مع صور قادة إيران.",
+    "emphasis_en": "Puts Iranian casualties of the wider conflict and official mourning at the centre, rather than the tanker fires.",
+    "emphasis_ar": "يضع في الواجهة خسائر إيران في الصراع الأوسع والحداد الرسمي، بدلاً من حرائق الناقلات.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}

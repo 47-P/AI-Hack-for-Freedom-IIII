@@ -1,0 +1,522 @@
+{
+ "id": "0bd4d454e396",
+ "headline_ar": "اختراق بيئة اختبار سحابية لغوغل وسرقة شيفرة نموذجين من جيميناي",
+ "headline_en": "Google cloud test environment breached, code of two Gemini models stolen",
+ "summary_ar": "أعلنت غوغل أن مخترقاً مجهولاً وصل إلى شيفرة نموذجين من نماذج جيميناي عبر اختراق بيئة اختبار سحابية. وقالت الشركة إنه لا مؤشرات على العبث بالنماذج أو تورط داخلي أو الوصول إلى بيانات المستخدمين، وإنها تتعاون مع جهات إنفاذ القانون. ووصفت بعض التغطيات الحادثة بأنها الأولى من نوعها.",
+ "summary_en": "Google said an unknown hacker accessed the code of two Gemini models by breaching a cloud test environment. The company said there was no sign of model tampering, insider involvement or access to user data, and that it is working with law enforcement. Some coverage called it the first incident of its kind.",
+ "first_seen": "2026-12-29T17:51:56Z",
+ "last_updated": "2026-12-30T14:34:04Z",
+ "article_count": 5,
+ "outlet_count": 5,
+ "coverage": {
+  "european": 1,
+  "qatar": 1,
+  "saudi-arabia": 1,
+  "uae": 1,
+  "israel": 1
+ },
+ "missing_camps": [
+  "iran-allies",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "iran-allies",
+   "united-states"
+  ],
+  "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and US-based outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 27,
+ "emotion_by_camp": {
+  "european": 12,
+  "qatar": 25,
+  "saudi-arabia": 18,
+  "uae": 45,
+  "israel": 35
+ },
+ "tags": [
+  "Technology",
+  "Cybersecurity",
+  "Artificial Intelligence",
+  "Google"
+ ],
+ "tags_ar": [
+  "تكنولوجيا",
+  "أمن سيبراني",
+  "ذكاء اصطناعي",
+  "غوغل"
+ ],
+ "image": {
+  "url": "https://s.france24.com/media/display/f3ebaa68-f3da-11f1-b4f0-f7e012e49acf/w:1024/p:16x9/bac4bfefb0b0f96f4bb848d1704ff3b8a7361e3b.jpg",
+  "outlet_id": "france-24-arabic",
+  "article_url": "https://www.france24.com/ar/sciences/20261230-%D8%BA%D9%88%D8%BA%D9%84-%D9%82%D8%B1%D8%B5%D9%86%D8%A9-%D8%B4%D9%8A%D9%81%D8%B1%D8%A9-%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%A3%D9%85%D9%86-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A"
+ },
+ "articles": [
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/sciences/20261230-%D8%BA%D9%88%D8%BA%D9%84-%D9%82%D8%B1%D8%B5%D9%86%D8%A9-%D8%B4%D9%8A%D9%81%D8%B1%D8%A9-%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%A3%D9%85%D9%86-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A",
+   "title": "غوغل تكشف اختراق الشيفرة البرمجية لنموذجي ذكاء اصطناعي لديها وتنفي تسريب بيانات المستخدمين",
+   "title_en": "Google reveals breach of code of two of its AI models and denies leak of user data",
+   "image": "https://s.france24.com/media/display/f3ebaa68-f3da-11f1-b4f0-f7e012e49acf/w:1024/p:16x9/bac4bfefb0b0f96f4bb848d1704ff3b8a7361e3b.jpg",
+   "published_at": "2026-12-30T14:34:04Z",
+   "via": "rss",
+   "emotion": 12,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقدم الحادثة عبر رواية غوغل مع إبراز نفيها تسريب بيانات المستخدمين.",
+   "framing_en": "Frames the incident through Google's account, foregrounding its denial of any user-data leak."
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQX1RhNUhPMkxHZDZEbW94cENLc1BMYlJ1a3dDWFF0QlRySElSRjVoN3JxZzJ5a0ZMZGxBQ196UEdiajlzT09QUG9qbHNja2pRblEyaDRZNjFabTd5Wko0QnlxNlJXOTgtdGhWTFVBaURXUXNjMVUwcFNiZlBrUmhqX0t2TVF1RUVCZHJMTGhWR25tVVZ3cGljcUNKLUVNWWljTjNrMl9KTjRxN2pXUjNHVGNZWVg5dDNILXA5blhPZmNNaDBRUHdpNVdpelYyOTFaOUpGZHRIUUVTNEhWY241NW4wa1NWaW1wSjBLVE1ZME5xcFFzYkd6WEpGNUZiUVZfVlZDYU1MbnBVdkFjVkRZZmRMY2RTdUNCVDBTVHgtWDBZNWFORE9KMmxJeHhGQTVpaTNaLTFZbi1mMVhRMjJBSTN2VzkwVkg3TlJtUXgwQUZWUWlRUHFDMUl5aWxBVTFGTXZJU2djTk1LZTFGdC1lYktqdkk5SWpSMjlnd25BdEViSTYzY3JwcEFzdEswaDEzaE5PTG9aY2syQjJtQnEtSXdNd3lMMHZNUmFfNFRSRTIyOGljM0E?oc=5",
+   "title": "سرقة شِفرة نموذجين من \"جيميناي\" في أول حادثة من نوعها",
+   "title_en": "Code of two \"Gemini\" models stolen in first incident of its kind",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/entertainment_media/%D8%B3%D8%B1%D9%82%D8%A9-%D8%B4%D9%90%D9%81%D8%B1%D8%A9-%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D9%86-%D9%85%D9%86-%D8%AC%D9%8A%D9%85%D9%8A%D9%86%D8%A7%D9%8A-%D9%81%D9%8A-%D8%A3%D9%88%D9%84-%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D9%85%D9%86-%D9%86%D9%88%D8%B9%D9%87%D8%A7",
+   "published_at": "2026-12-30T12:49:39Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "في أول حادثة من نوعها",
+     "text_en": "in the first incident of its kind",
+     "why_ar": "تبرز طابع السابقة غير المسبوقة للحادثة.",
+     "why_en": "Stresses the unprecedented nature of the incident."
+    }
+   ],
+   "framing_ar": "تؤطر الحادثة كسرقة غير مسبوقة.",
+   "framing_en": "Frames the event as an unprecedented theft.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-arabiya",
+   "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQTG5udjF1eDZ2WmVteWVYcFpBWkhiNTRHSlduVDN0cno2VEhuYVpXREV6TVlzeE1iYTMwRU1WSnRXMjJITEJjWWh1NURSQU9tSlE3alJURXVHQzNjMUhaQ2RBNWt6a0QwT1FpTFNhUHczT3Zqd0FTLXNKcnEzZ09JeThUTWo4WHZSZk9zOF9ZUXlCcEFzU0taSnVERUl5YUZjRzczbkJWR2w1WVg1OTBOdHNHSElBMDFENUVKSE13VDk0Y2VBckd3QjFDMzR3cjgxdE52dFByR3pKc04tQUlRNmxTQWtqOTFkb2NjLWliU0Vua0JDcllrWnRnVFM2UllycS1KRUczY0hSWlpzTWRobHNxMzVzbGcwbld5Rk5HVXZRODJ5ZG9NT2ZUQ091TEwtc01rYnF2Wmg4WVVGUmJzRkdjS2JuUHFQV25KU2JHSWlPb251MFZBdmtabF9Cbl9qcjFHUC1rWWFmREhSTUNZWUtaTkxPMWU4U21VOW9SUEx4OXFWUERyaGN4Si1UbVBUQkMyc2FEQ3l6dExSaU1lemcxVWl1WkxaQTZIbUFxWGtSbE00amtyRm5HSUpEaXZxcWJ2RDRTdG1FLTk2dExPZldpZ2Jma1J2Z3NRYmt0eW42ekFKbVZiZzBfX29aUW9O0gH2A0FVX3lxTFB2bUtVY1hvbjE5dXRiWktVY2otYnFZQ0FzcUVHdFRkbWgtS1JmWjVMeWdpSjJncHJuZEE4UlgtY1JZT29yelpQQk85cmd2X1FzazVYMlNNamtfaUJ0aDNSMGw2dDVHSno5MGMtelpicnI5b1RDTG42akJkbHJqUm1pWHJBZEJ6akg4Q0hGYVhYR2RQUVkxdUwyTXEzOGNFbS11UjQ4M1JGWVpHWTRaMEptdmJvUVg3Q0NaSnN3ZUdHaTk2eldkNlV3SjFycGFnWjloR1p2TmNmOUoySlFObmRIWTBaZTJGV3lNd0Q3MzdnOFFmcTVoaENFaWd6TjZNNTRBb2FtdXZzVzhBZ1Y5bV9lVnFidHg0R24wX3BseEJzb216X05OMGtVa3RDdm5UVXVPbFZCeWVrUGFSX1d6YnVrUTVlZWdiN1h3UDhvcnN2SjdIbmM0N1FEVEpFX0xSbXFTYnNlSE1TdExhNWs4bHM1NE5PNDRyWjR5WTl3cEJMd3ptOE5WaXlYNHVlNjI4cmd0em5jTnlqVjBYNVVfdEdPWmJDZE14MktyZzhKV0xwTHhxYUlSTUJPMVNHc0t4SXRDSjNPTlJFQlN5TnNtNjIwUU1SZnhWOGlXb2VORXRPLWc5VUQ4Zl9xTWdUQ2RLdzdkd2VXSHc?oc=5",
+   "title": "اختراق أنظمة \"غوغل\" يسفر عن سرقة شيفرات برمجية لنموذجين من \"Gemini\"",
+   "title_en": "Breach of \"Google\" systems results in theft of code from two \"Gemini\" models",
+   "image": "",
+   "publisher_url": "https://www.alarabiya.net/aswaq/companies/2026/12/30/%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%A7%D9%86%D8%B8%D9%85%D8%A9-%D8%BA%D9%88%D8%BA%D9%84-%D9%8A%D8%B3%D9%81%D8%B1-%D8%B9%D9%86-%D8%B3%D8%B1%D9%82%D8%A9-%D8%B4%D9%8A%D9%81%D8%B1%D8%A7%D8%AA-%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A9-%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A%D9%86-%D9%85%D9%86-gemini",
+   "published_at": "2026-12-30T10:04:00Z",
+   "via": "google_news",
+   "emotion": 18,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقدم الحادثة كخبر تقني مباشر عن اختراق أدى إلى سرقة.",
+   "framing_en": "Presents it as a straight tech story of a breach leading to theft.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10ZDhnVVozMTE0OEYwLXVpalZLQ3g5VTQtWHdWUVBtQzRjMzFqQXRuYVFuZGVZVmxhX3N1MWZBanl6R2VROTRNeGk4dFNZQm1EZVRqcXZ6UkRPdkVTazM5dVYyS1YwaUtEMVVPVzN5T2V6elFvMGNxR204Slg?oc=5",
+   "title": "أسرار «جيميناي» في أيدي الهاكرز.. اختراق يستهدف كنوز غوغل التكنولوجية",
+   "title_en": "\"Gemini\" secrets in hackers' hands.. breach targets Google's technological treasures",
+   "image": "",
+   "publisher_url": "https://al-ain.com/article/gemini-hackers-google-technological-treasures",
+   "photo": "https://cdn.al-ain.com/images/2026/12/29/140-235604-gemini-hackers-google-technological-treasures_700x400.jpg",
+   "published_at": "2026-12-29T19:56:04Z",
+   "via": "google_news",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "أسرار «جيميناي» في أيدي الهاكرز",
+     "text_en": "Gemini's secrets in the hackers' hands",
+     "why_ar": "صياغة درامية توحي بخطر كبير.",
+     "why_en": "Dramatic wording implying grave danger."
+    },
+    {
+     "text": "كنوز غوغل التكنولوجية",
+     "text_en": "Google's technological treasures",
+     "why_ar": "استعارة تضخم قيمة ما سُرق.",
+     "why_en": "Metaphor that magnifies the value of what was taken."
+    }
+   ],
+   "framing_ar": "عنوان مثير يليه تقرير مفصل يربط الحادثة بالتجسس وتراجع أسهم ألفابت.",
+   "framing_en": "A sensational headline followed by a detailed report linking the theft to espionage and Alphabet's share drop."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYkV1MXRkdXpzRWpaejY3NXVVaG95UUV4MmRwOE91NG1BUWYycE15RTFodGZ4UjA1ZlpaOHpTRG9CYUd2UXVhV0NieGZvSEZzY1FQaDczZkdvY2F6RUdCTGVZVGFFNmt6Y0JFT0l2WFFEWmRGbWlaaUp0QnpUdnd6UEVWZmtELUpJc0ZkQTNuMDNqVWhwWDk1M3piVGJEaV8yb2pOZGNDLXVSLW94UGhkNWxFUWtQb2ktLWc0c3hnd0VfQlpZNW9MUHVaLUtQejE4czBj?oc=5",
+   "title": "قرصنة تطال جيميني.. تفاصيل الاختراق الذي أربك غوغل",
+   "title_en": "Hacking hits Gemini.. details of the breach that rattled Google",
+   "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7/artc-ec2d3cdc",
+   "published_at": "2026-12-29T17:51:56Z",
+   "via": "google_news",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الذي أربك غوغل",
+     "text_en": "that rattled Google",
+     "why_ar": "توحي بارتباك الشركة وضعفها.",
+     "why_en": "Suggests the company was thrown into disarray."
+    }
+   ],
+   "framing_ar": "تؤطر الحادثة كقرصنة أربكت غوغل.",
+   "framing_en": "Frames the event as a hack that unsettled Google.",
+   "photo": "https://cdn.i24news.tv/uploads/48/2a/2f/c4/5f/8f/66/1a/fa/c0/d4/14/a6/ae/2c/30/482a2fc45f8f661afac0d414a6ae2c30.jpg",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "تعرضت أنظمة غوغل لـاختراق إلكتروني.",
+   "text_en": "Google's systems suffered a cyber breach.",
+   "highlights_ar": [
+    "غوغل",
+    "اختراق"
+   ],
+   "highlights_en": [
+    "Google",
+    "breach"
+   ]
+  },
+  {
+   "text_ar": "طال الاختراق شيفرة نموذجين من نماذج جيميناي.",
+   "text_en": "The breach affected the code of two Gemini models.",
+   "highlights_ar": [
+    "نموذجين",
+    "جيميناي"
+   ],
+   "highlights_en": [
+    "two",
+    "Gemini"
+   ]
+  },
+  {
+   "text_ar": "المنفذ مخترق لم تُكشف هويته.",
+   "text_en": "The perpetrator is a hacker whose identity was not disclosed.",
+   "highlights_ar": [
+    "مخترق",
+    "هويته"
+   ],
+   "highlights_en": [
+    "hacker",
+    "identity"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "المخترق سرق الشيفرة البرمجية للنموذجين",
+   "claim_en": "The hacker stole the models' code",
+   "asserted_by": [
+    "qatar",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "al-arabiya",
+    "al-araby-tv-al-araby-al-jadeed"
+   ],
+   "disputed_by_outlets": [
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الحادثة هي الأولى من نوعها لشركة كبرى في وادي السيليكون",
+   "claim_en": "The incident is the first of its kind at a major Silicon Valley firm",
+   "asserted_by": [
+    "qatar",
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "al-araby-tv-al-araby-al-jadeed"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "لم تُسرَّب بيانات المستخدمين أو العملاء أو التدريب",
+   "claim_en": "No user, customer or training data was leaked",
+   "asserted_by": [
+    "european",
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "france-24-arabic"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الفعل الذي وقع",
+   "concept_en": "The act itself",
+   "terms": [
+    {
+     "term": "اختراق",
+     "term_en": "breach",
+     "camps": [
+      "european",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "al-arabiya",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "سرقة",
+     "term_en": "theft",
+     "camps": [
+      "qatar",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "al-arabiya",
+      "al-araby-tv-al-araby-al-jadeed"
+     ]
+    },
+    {
+     "term": "قرصنة",
+     "term_en": "piracy/hacking",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "تسلل",
+     "term_en": "infiltration",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "المنفذ",
+   "concept_en": "The perpetrator",
+   "terms": [
+    {
+     "term": "مخترق مجهول الهوية",
+     "term_en": "unidentified intruder",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "الهاكرز",
+     "term_en": "the hackers",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "المتسللين الإلكترونيين",
+     "term_en": "cyber infiltrators",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "ما تمت سرقته",
+   "concept_en": "What was taken",
+   "terms": [
+    {
+     "term": "الشيفرة البرمجية",
+     "term_en": "source code",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "al-arabiya",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "أسرار «جيميناي»",
+     "term_en": "Gemini's secrets",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "كنوز غوغل التكنولوجية",
+     "term_en": "Google's technological treasures",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "european",
+   "villain_ar": "مخترق مجهول الهوية",
+   "villain_en": "Unidentified intruder",
+   "victim_ar": "غوغل",
+   "victim_en": "Google",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "سارقو الشيفرة",
+   "villain_en": "The code thieves",
+   "victim_ar": "غوغل",
+   "victim_en": "Google",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "المخترقون",
+   "villain_en": "The hackers",
+   "victim_ar": "غوغل",
+   "victim_en": "Google",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "الهاكرز",
+   "villain_en": "The hackers",
+   "victim_ar": "غوغل ومساهمو ألفابت",
+   "victim_en": "Google and Alphabet shareholders",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "القراصنة",
+   "villain_en": "The hackers",
+   "victim_ar": "غوغل",
+   "victim_en": "Google",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 0,
+  "outlet_id": "france-24-arabic",
+  "camp": "european",
+  "headline": "غوغل تكشف اختراق الشيفرة البرمجية لنموذجي ذكاء اصطناعي لديها وتنفي تسريب بيانات المستخدمين",
+  "headline_en": "Google reveals breach of code of two of its AI models and denies leak of user data",
+  "why_en": "The headline foregrounds Google's own disclosure and its denial of user-data leakage, a measured attribution-centered style typical of European public broadcasters rather than dramatic phrasing.",
+  "why_ar": "يبرز العنوان إعلان غوغل نفسها ونفيها تسريب بيانات المستخدمين، بأسلوب متزن يركّز على نسبة المعلومة إلى مصدرها، وهو أسلوب شائع لدى هيئات البث العامة الأوروبية بدلاً من الصياغة المثيرة."
+ },
+ "visuals": {
+  "summary_en": "All three photos are corporate branding rather than images of the breach itself: France 24 Arabic and i24NEWS Arabic show the Google logo, while Al-Ain News shows the Gemini logo, pointing more directly at the AI product named in the story.",
+  "summary_ar": "الصور الثلاث كلها علامات تجارية للشركة لا صور للاختراق نفسه: عرضت فرانس 24 عربي وi24NEWS عربي شعار غوغل، بينما عرضت العين الإخبارية شعار جيميناي، ما يوجّه الانتباه مباشرة إلى منتج الذكاء الاصطناعي المذكور في الخبر.",
+  "by_camp": [
+   {
+    "camp": "european",
+    "line_en": "France 24 Arabic used a blurred close-up of the Google logo on a screen, keeping the focus on the company.",
+    "line_ar": "استخدمت فرانس 24 عربي لقطة مقرّبة ضبابية لشعار غوغل على شاشة، مبقيةً التركيز على الشركة."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Al-Ain News used the Gemini logo, putting the specific AI product at the centre.",
+    "line_ar": "استخدمت العين الإخبارية شعار جيميناي، واضعةً منتج الذكاء الاصطناعي المحدد في الواجهة."
+   },
+   {
+    "camp": "israel",
+    "line_en": "i24NEWS Arabic used a file photo of the Google logo on a company building facade.",
+    "line_ar": "استخدمت i24NEWS عربي صورة أرشيفية لشعار غوغل على واجهة أحد مباني الشركة."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/f3ebaa68-f3da-11f1-b4f0-f7e012e49acf/w:1024/p:16x9/bac4bfefb0b0f96f4bb848d1704ff3b8a7361e3b.jpg",
+    "article_url": "https://www.france24.com/ar/sciences/20261230-%D8%BA%D9%88%D8%BA%D9%84-%D9%82%D8%B1%D8%B5%D9%86%D8%A9-%D8%B4%D9%8A%D9%81%D8%B1%D8%A9-%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%A3%D9%85%D9%86-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "A blurred close-up of the Google logo displayed on a screen.",
+    "description_ar": "لقطة مقرّبة ضبابية لشعار غوغل معروض على شاشة.",
+    "emphasis_en": "Puts the company as a whole in front of the reader, with the blur hinting at uncertainty.",
+    "emphasis_ar": "تضع الشركة ككل أمام القارئ، مع ضبابية توحي بالغموض.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2026/12/29/140-235604-gemini-hackers-google-technological-treasures_700x400.jpg",
+    "article_url": "https://al-ain.com/article/gemini-hackers-google-technological-treasures",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "The Gemini logo with its star icon on a black background.",
+    "description_ar": "شعار جيميناي مع أيقونة النجمة على خلفية سوداء.",
+    "emphasis_en": "Highlights the Gemini AI product whose code was reportedly stolen.",
+    "emphasis_ar": "تُبرز منتج جيميناي للذكاء الاصطناعي الذي أُفيد بسرقة شيفرته.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/48/2a/2f/c4/5f/8f/66/1a/fa/c0/d4/14/a6/ae/2c/30/482a2fc45f8f661afac0d414a6ae2c30.jpg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7/artc-ec2d3cdc",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "A large Google logo on the glass facade of a company building.",
+    "description_ar": "شعار غوغل كبير على الواجهة الزجاجية لأحد مباني الشركة.",
+    "emphasis_en": "Presents Google as a large corporate institution through a generic file image.",
+    "emphasis_ar": "تقدّم غوغل كمؤسسة كبرى عبر صورة أرشيفية عامة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:43:16Z",
+ "generated_at": "2026-12-30T23:50:07Z",
  "window_hours": 48,
  "stories": [
   {
@@ -52,6 +52,63 @@
    }
   },
   {
+   "id": "fa5edff3d0cd",
+   "headline_ar": "غارة إسرائيلية بمسيّرة على حافلة سورية في طرابلس والجيش اللبناني: لا أسلحة في الكشف الأولي",
+   "headline_en": "Israeli drone strikes Syrian bus in Tripoli; Lebanese army says initial check found no weapons",
+   "summary_ar": "استهدفت مسيّرة إسرائيلية، الأربعاء، حافلة تحمل لوحة سورية قرب طرابلس شمال لبنان دون إصابات، وقال الجيش الإسرائيلي إنها كانت تنقل شحنة أسلحة لحزب الله. وأعلن الجيش اللبناني أن الكشف الأولي لم يُظهر أسلحة، وأوقف شخصين سوريين فرّا من الحافلة، فيما نفى حزب الله الرواية الإسرائيلية.",
+   "summary_en": "On Wednesday an Israeli drone struck a Syrian-plated bus near Tripoli in northern Lebanon, causing no injuries. Israel's army said it carried a Hezbollah weapons shipment. The Lebanese army said an initial check found no weapons and detained two Syrians who fled the bus, while Hezbollah denied the Israeli account.",
+   "first_seen": "2026-12-30T15:22:52Z",
+   "last_updated": "2026-12-30T19:02:31Z",
+   "article_count": 9,
+   "outlet_count": 8,
+   "coverage": {
+    "iran-allies": 1,
+    "uae": 2,
+    "european": 2,
+    "saudi-arabia": 1,
+    "united-states": 2,
+    "israel": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+   },
+   "emotion_avg": 21,
+   "emotion_by_camp": {
+    "iran-allies": 55,
+    "uae": 15,
+    "european": 12,
+    "saudi-arabia": 25,
+    "united-states": 15,
+    "israel": 25
+   },
+   "tags": [
+    "Lebanon",
+    "Israel",
+    "Hezbollah",
+    "Syria"
+   ],
+   "tags_ar": [
+    "لبنان",
+    "إسرائيل",
+    "حزب الله",
+    "سوريا"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/30/1914697/1200/630/1-1914697.jpeg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1914698-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%B4%D8%AD%D9%86%D8%A9-%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D9%84%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%B4%D9%85%D8%A7%D9%84%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86"
+   }
+  },
+  {
    "id": "cb504c163e25",
    "headline_ar": "أنصار حزب الله يحتجون على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
    "headline_en": "Hezbollah supporters protest referral of Dahr al-Baidar explosives case to the Judicial Council",
@@ -99,749 +156,358 @@
    }
   },
   {
-   "id": "1793546e6c11",
-   "headline_ar": "كتائب حزب الله تجدد التزامها باتفاق تنظيم السلاح عقب لقاء أمينها العام برئيس الوزراء الزيدي",
-   "headline_en": "Kataib Hezbollah renews commitment to arms agreement after its leader meets PM Zaidi",
-   "summary_ar": "أعلنت كتائب حزب الله العراقية التزامها باتفاق أيلول/سبتمبر مع الحكومة بشأن تنظيم سلاح الفصائل، عقب لقاء أمينها العام أبو حسين الحميداوي برئيس الوزراء علي الزيدي في مكتب هادي العامري. وجاء ذلك بعد أيام من رفع حالة التأهب إثر تهديدات للكتائب، وفي ظل مساعي الزيدي لحصر السلاح بيد الدولة، بينما أكدت الكتائب أن سلاحها «سلاح الشعب والحشد».",
-   "summary_en": "Kataib Hezbollah announced its commitment to a September agreement with the government on regulating faction weapons, after its secretary-general Abu Hussein al-Hamidawi met PM Ali al-Zaidi at Hadi al-Amiri's office. It followed days of heightened alert triggered by the group's threats, amid Zaidi's drive to bring arms under state control, while the group insisted its weapons belong to 'the people and the Hashd'.",
-   "first_seen": "2026-12-29T21:09:14Z",
-   "last_updated": "2026-12-30T06:25:47Z",
+   "id": "e276f6c0a79d",
+   "headline_ar": "الإمارات تحيل مساعد طيار عُمانياً متهماً بمحاولة اختطاف طائرة فلاي دبي إلى المحاكمة بتهم إرهابية",
+   "headline_en": "UAE sends Omani co-pilot accused of attempted flydubai hijacking to trial on terrorism charges",
+   "summary_ar": "أمر النائب العام الإماراتي حمد سيف الشامسي بإحالة المتهم في محاولة اختطاف رحلة فلاي دبي المتجهة من دبي إلى تل أبيب في 30 سبتمبر إلى المحاكمة الجزائية. وتقول النيابة إن التحقيقات كشفت مخططاً إرهابياً مسبقاً ومواد مصورة تروّج لتنظيم القاعدة. وتشمل التهم الاختطاف والشروع في القتل لغرض إرهابي والترويج للإرهاب.",
+   "summary_en": "UAE Attorney General Hamad Saif Al Shamsi ordered the suspect in the attempted hijacking of a flydubai flight from Dubai to Tel Aviv on 30 September to stand criminal trial. Prosecutors say investigators found a premeditated terror plot and videos promoting al-Qaeda. Charges include hijacking, attempted murder for terrorist purposes and promoting terrorism.",
+   "first_seen": "2026-12-30T09:01:56Z",
+   "last_updated": "2026-12-30T16:14:48Z",
+   "article_count": 8,
+   "outlet_count": 7,
+   "coverage": {
+    "israel": 2,
+    "united-states": 2,
+    "european": 1,
+    "uae": 3
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 25,
+   "emotion_by_camp": {
+    "israel": 18,
+    "united-states": 20,
+    "european": 5,
+    "uae": 40
+   },
+   "tags": [
+    "UAE",
+    "Terrorism",
+    "Aviation",
+    "Israel"
+   ],
+   "tags_ar": [
+    "الإمارات",
+    "الإرهاب",
+    "الطيران",
+    "إسرائيل"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v2/2026/10/01/1895587/1200/630/1-1895587.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1914604-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%87%D9%85-%D8%A7%D8%AE%D8%AA%D8%B7%D8%A7%D9%81-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%81%D9%84%D8%A7%D9%8A-%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9"
+   }
+  },
+  {
+   "id": "6b4d62579a9c",
+   "headline_ar": "تركيا تعلن خروج منظومات إس-400 الروسية من أراضيها تمهيداً لصفقة إف-35",
+   "headline_en": "Turkey announces Russian S-400 systems have left its territory, clearing path toward F-35s",
+   "summary_ar": "أعلنت وزارة الدفاع التركية الأربعاء خروج منظومات إس-400 الروسية من أراضيها، وأبلغ الوزير يشار غولر نظيره الأمريكي بيت هيغسيث بذلك. ولم تكشف الوزارة وجهة المنظومات، فيما نفت إندونيسيا عزمها شراءها. وتُعد الخطوة شرطاً أمريكياً لعودة أنقرة إلى برنامج مقاتلات إف-35 الذي استُبعدت منه عام 2019.",
+   "summary_en": "Turkey's defence ministry announced on Wednesday that Russian S-400 systems had left its territory, and minister Yasar Guler informed US counterpart Pete Hegseth. The ministry did not disclose the destination, while Indonesia denied plans to buy them. The move meets a US condition for Ankara's return to the F-35 programme, from which it was excluded in 2019.",
+   "first_seen": "2026-12-30T08:09:51Z",
+   "last_updated": "2026-12-30T13:53:00Z",
+   "article_count": 6,
+   "outlet_count": 6,
+   "coverage": {
+    "european": 1,
+    "united-states": 1,
+    "israel": 2,
+    "uae": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 17,
+   "emotion_by_camp": {
+    "european": 15,
+    "united-states": 15,
+    "israel": 25,
+    "uae": 10
+   },
+   "tags": [
+    "Turkey",
+    "United States",
+    "Russia",
+    "Defense"
+   ],
+   "tags_ar": [
+    "تركيا",
+    "الولايات المتحدة",
+    "روسيا",
+    "الدفاع"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v2/2025/12/18/1840904/1200/630/1-1840904.jpeg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914582-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A7%D8%AA-%D8%A5%D8%B3-400-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87%D8%A7"
+   }
+  },
+  {
+   "id": "7ca9dd397540",
+   "headline_ar": "العراق يعلن اندماج كتائب حزب الله في هيئة الحشد الشعبي وسط جدل حول مصير سلاحها",
+   "headline_en": "Iraq announces Kataib Hezbollah merger into the Popular Mobilization Forces amid questions over its weapons",
+   "summary_ar": "أعلن الناطق باسم القائد العام للقوات المسلحة العراقية صباح النعمان اندماج كتائب حزب الله في هيئة الحشد الشعبي، متوقعاً إنهاء ملف حصر السلاح قبل 30 يونيو 2027. وجاء ذلك بعد اجتماع بين رئيس الوزراء علي الزيدي وأمين عام الكتائب أبو حسين الحميداوي، أكدت بعده الجماعة التزامها باتفاق سبتمبر لتنظيم السلاح.",
+   "summary_en": "Sabah al-Numan, spokesman for Iraq's commander-in-chief, announced Kataib Hezbollah's merger into the Popular Mobilization Forces and expected the state-control-of-arms file to close before 30 June 2027. This followed a meeting between PM Ali al-Zaidi and the group's secretary-general Abu Hussein al-Hamidawi, after which the group reaffirmed its commitment to a September arms agreement.",
+   "first_seen": "2026-12-30T05:48:14Z",
+   "last_updated": "2026-12-30T12:08:00Z",
+   "article_count": 7,
+   "outlet_count": 6,
+   "coverage": {
+    "european": 2,
+    "iran-allies": 2,
+    "uae": 3
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 24,
+   "emotion_by_camp": {
+    "european": 12,
+    "iran-allies": 38,
+    "uae": 23
+   },
+   "tags": [
+    "Iraq",
+    "Kataib Hezbollah",
+    "Popular Mobilization Forces",
+    "Armed factions"
+   ],
+   "tags_ar": [
+    "العراق",
+    "كتائب حزب الله",
+    "الحشد الشعبي",
+    "الفصائل المسلحة"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/30/1914595/1200/630/1-1914595.jpeg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1914596-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D8%AD%D8%B3%D9%85-%D8%A3%D8%AD%D8%AF-%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%87-%D8%AA%D8%B9%D9%82%D9%8A%D8%AF%D8%A7"
+   }
+  },
+  {
+   "id": "4bc9c04af98d",
+   "headline_ar": "ترامب يجتمع بفريقه للأمن القومي لبحث استئناف العمليات العسكرية الكبرى ضد إيران",
+   "headline_en": "Trump meets national security team on possibly resuming major military operations against Iran",
+   "summary_ar": "أفادت تقارير نقلاً عن «أكسيوس» بأن ترامب يعقد مساء الأربعاء اجتماعاً مع فريقه للأمن القومي لبحث استئناف العمليات القتالية ضد إيران، ولم يتخذ قراراً بعد. وسبق ذلك لقاء بين نائب الرئيس فانس ومستشار الأمن القومي الإسرائيلي نيتسان ألون لبحث الخطوات المقبلة.",
+   "summary_en": "Citing Axios, outlets report that Trump is holding a Wednesday evening meeting with his national security team on resuming combat operations against Iran, with no decision yet. Earlier, Vice President Vance met Israeli national security adviser Nitzan Alon to discuss next steps.",
+   "first_seen": "2026-12-30T16:21:50Z",
+   "last_updated": "2026-12-30T23:27:42Z",
+   "article_count": 5,
+   "outlet_count": 5,
+   "coverage": {
+    "israel": 1,
+    "saudi-arabia": 1,
+    "united-states": 1,
+    "uae": 2
+   },
+   "missing_camps": [
+    "qatar",
+    "iran-allies",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 22,
+   "emotion_by_camp": {
+    "israel": 40,
+    "saudi-arabia": 20,
+    "united-states": 15,
+    "uae": 18
+   },
+   "tags": [
+    "Iran",
+    "United States",
+    "Israel",
+    "Military escalation"
+   ],
+   "tags_ar": [
+    "إيران",
+    "الولايات المتحدة",
+    "إسرائيل",
+    "التصعيد العسكري"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/31/1914731/1200/630/1-1914731.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914732-%D8%A3%D9%83%D8%B3%D9%8A%D9%88%D8%B3-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86"
+   }
+  },
+  {
+   "id": "014fbffb1f68",
+   "headline_ar": "نتنياهو لا يخلي المقر الرسمي وآيزنكوت يقيم في فندق",
+   "headline_en": "Netanyahu stays put in official residence while Eisenkot lives in a hotel",
+   "summary_ar": "تفيد التغطية بأن رئيس الوزراء الإسرائيلي السابق نتنياهو لم يخلِ المقر المخصص لرئيس الحكومة بحلول الموعد المتفق عليه، بينما يقيم خلفه غادي آيزنكوت في فندق بالقدس. ويرد حزب الليكود بأن الزوجين نتنياهو يقيمان في شقة متواضعة يستأجرانها من مالهما الخاص، ويتهم مكتب آيزنكوت بالترويج لصورة زائفة.",
+   "summary_en": "Coverage reports that former Israeli PM Netanyahu has not vacated the residence assigned to the prime minister by the agreed deadline, while his successor Gadi Eisenkot stays in a Jerusalem hotel. Likud responds that the Netanyahus live in a modest flat they rent privately and accuses Eisenkot's office of spreading a false picture.",
+   "first_seen": "2026-12-30T14:09:34Z",
+   "last_updated": "2026-12-30T20:41:24Z",
+   "article_count": 5,
+   "outlet_count": 5,
+   "coverage": {
+    "united-states": 2,
+    "israel": 1,
+    "iran-allies": 1,
+    "uae": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 33,
+   "emotion_by_camp": {
+    "united-states": 20,
+    "israel": 40,
+    "iran-allies": 55,
+    "uae": 30
+   },
+   "tags": [
+    "Israel",
+    "Israeli politics",
+    "Netanyahu",
+    "Eisenkot"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "السياسة الإسرائيلية",
+    "نتنياهو",
+    "آيزنكوت"
+   ],
+   "image": null
+  },
+  {
+   "id": "2efc8560eba4",
+   "headline_ar": "مجلس الأمن يعقد جلسة طارئة بشأن الضربات الأميركية على كوبا",
+   "headline_en": "UN Security Council holds emergency session on US strikes on Cuba",
+   "summary_ar": "عقد مجلس الأمن الدولي اجتماعاً طارئاً لمناقشة الضربات الأميركية على كوبا. دافع السفير الأميركي عن الضربات بوصف كوبا تهديداً عسكرياً، بينما رفضتها دول عدة واعتبرت بعضها أنها تنتهك القانون الدولي. ونفت كوبا امتلاكها أسلحة هجومية تهدد الأراضي الأميركية.",
+   "summary_en": "The UN Security Council held an emergency meeting on US strikes on Cuba. The US ambassador defended the strikes, describing Cuba as a military threat, while several states rejected them and some called them a breach of international law. Cuba denied having offensive weapons aimed at US territory.",
+   "first_seen": "2026-12-29T17:57:42Z",
+   "last_updated": "2026-12-30T14:38:10Z",
    "article_count": 6,
    "outlet_count": 5,
    "coverage": {
+    "iran-allies": 3,
     "european": 1,
-    "uae": 1,
-    "saudi-arabia": 2,
-    "iran-allies": 1,
-    "qatar": 1
+    "united-states": 1,
+    "uae": 1
    },
    "missing_camps": [
+    "saudi-arabia",
+    "qatar",
     "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 42,
+   "emotion_by_camp": {
+    "iran-allies": 52,
+    "european": 20,
+    "united-states": 40,
+    "uae": 40
+   },
+   "tags": [
+    "Cuba",
+    "United States",
+    "UN Security Council",
+    "International Law"
+   ],
+   "tags_ar": [
+    "كوبا",
+    "الولايات المتحدة",
+    "مجلس الأمن",
+    "القانون الدولي"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/b6d99c1e-043a-11f2-8c0c-c96e65c7c051/w:1024/p:16x9/AR-20261230-110402-110535-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261230-%D9%85%D8%A7%D8%B0%D8%A7-%D8%AC%D8%B1%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D8%B7%D8%A7%D8%B1%D8%A6-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%83%D9%88%D8%A8%D8%A7"
+   }
+  },
+  {
+   "id": "0bd4d454e396",
+   "headline_ar": "اختراق بيئة اختبار سحابية لغوغل وسرقة شيفرة نموذجين من جيميناي",
+   "headline_en": "Google cloud test environment breached, code of two Gemini models stolen",
+   "summary_ar": "أعلنت غوغل أن مخترقاً مجهولاً وصل إلى شيفرة نموذجين من نماذج جيميناي عبر اختراق بيئة اختبار سحابية. وقالت الشركة إنه لا مؤشرات على العبث بالنماذج أو تورط داخلي أو الوصول إلى بيانات المستخدمين، وإنها تتعاون مع جهات إنفاذ القانون. ووصفت بعض التغطيات الحادثة بأنها الأولى من نوعها.",
+   "summary_en": "Google said an unknown hacker accessed the code of two Gemini models by breaching a cloud test environment. The company said there was no sign of model tampering, insider involvement or access to user data, and that it is working with law enforcement. Some coverage called it the first incident of its kind.",
+   "first_seen": "2026-12-29T17:51:56Z",
+   "last_updated": "2026-12-30T14:34:04Z",
+   "article_count": 5,
+   "outlet_count": 5,
+   "coverage": {
+    "european": 1,
+    "qatar": 1,
+    "saudi-arabia": 1,
+    "uae": 1,
+    "israel": 1
+   },
+   "missing_camps": [
+    "iran-allies",
     "united-states",
     "independent"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
-     "israel",
+     "iran-allies",
      "united-states"
     ],
-    "note_en": "Widely covered, but not by Israeli outlets and US-based outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية ووسائل الإعلام الأمريكية."
+    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and US-based outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الأمريكية."
    },
-   "emotion_avg": 30,
-   "emotion_by_camp": {
-    "european": 15,
-    "uae": 30,
-    "saudi-arabia": 18,
-    "iran-allies": 85,
-    "qatar": 15
-   },
-   "tags": [
-    "Iraq",
-    "Kataib Hezbollah",
-    "Armed factions",
-    "Iran"
-   ],
-   "tags_ar": [
-    "العراق",
-    "كتائب حزب الله",
-    "الفصائل المسلحة",
-    "إيران"
-   ],
-   "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1929740.jpeg.webp?VersionId=CohzsY_u34exCnKgMojWukjVL3T8Ccpx",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5358273"
-   }
-  },
-  {
-   "id": "f9f44cd0205d",
-   "headline_ar": "مجلس الأمن يعقد جلسة طارئة بشأن الضربات الأميركية على كوبا وسط إدانات ودفاع أميركي",
-   "headline_en": "UN Security Council holds emergency session on US strikes on Cuba amid condemnation and a US defence",
-   "summary_ar": "عقد مجلس الأمن الثلاثاء جلسة طارئة بطلب من روسيا والصين بعد ضربات أميركية على كوبا. أدان مندوبا روسيا والصين والأمين العام للأمم المتحدة الضربات، فيما دافعت واشنطن عنها بأنها حماية لأراضيها، ونفت كوبا امتلاك أسلحة هجومية.",
-   "summary_en": "The UN Security Council held an emergency session on Tuesday at the request of Russia and China after US strikes on Cuba. Russia, China and the UN Secretary-General condemned the strikes, while Washington defended them as protecting its territory and Cuba denied having offensive weapons.",
-   "first_seen": "2026-12-29T00:07:26Z",
-   "last_updated": "2026-12-30T04:12:38Z",
-   "article_count": 8,
-   "outlet_count": 5,
-   "coverage": {
-    "iran-allies": 2,
-    "uae": 2,
-    "european": 3,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 32,
-   "emotion_by_camp": {
-    "iran-allies": 62,
-    "uae": 35,
-    "european": 17,
-    "saudi-arabia": 15
-   },
-   "tags": [
-    "Cuba",
-    "United States",
-    "UN Security Council",
-    "Russia-China"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "مجلس الأمن",
-    "روسيا والصين"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/d03d5b2a-03bb-11f2-a83a-59ec80bf33d0/w:1024/p:16x9/AR-20261229-200337-200638-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261229-%D9%87%D9%84-%D9%8A%D9%85%D9%83%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%85%D8%AF%D9%91-%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D9%86-%D9%83%D9%88%D8%A8%D8%A7-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A"
-   }
-  },
-  {
-   "id": "43cba4dbbe03",
-   "headline_ar": "ترامب يتهم الديمقراطيين بدفع إيران إلى المماطلة في الاتفاق",
-   "headline_en": "Trump accuses Democrats of pushing Iran to stall on a deal",
-   "summary_ar": "قال الرئيس الأمريكي دونالد ترامب إن إيران تماطل في إبرام اتفاق مع واشنطن بسبب الانقسام بين الديمقراطيين والجمهوريين، وإن وحدة الحزبين كانت ستنهي الحرب فوراً. وتزامن ذلك مع رفض طهران محادثات مباشرة تستثني العقوبات والحصار، ومع هجمات على السفن في مضيق هرمز.",
-   "summary_en": "US President Donald Trump said Iran is stalling on a deal with Washington because of divisions between Democrats and Republicans, and that bipartisan unity would end the war immediately. This came as Tehran rejected direct talks that exclude sanctions and the blockade, and as ships were attacked in the Strait of Hormuz.",
-   "first_seen": "2026-12-29T15:00:41Z",
-   "last_updated": "2026-12-30T03:53:08Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "saudi-arabia": 1,
-    "european": 1,
-    "united-states": 1,
-    "uae": 2
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 33,
-   "emotion_by_camp": {
-    "saudi-arabia": 30,
-    "european": 20,
-    "united-states": 40,
-    "uae": 38
-   },
-   "tags": [
-    "Iran",
-    "United States",
-    "US Politics",
-    "Strait of Hormuz"
-   ],
-   "tags_ar": [
-    "إيران",
-    "الولايات المتحدة",
-    "السياسة الأمريكية",
-    "مضيق هرمز"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/29/1914431/1200/630/1-1914431.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/middle-east/1914433-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D9%85%D8%A7%D8%B7%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%84-%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86"
-   }
-  },
-  {
-   "id": "aa728e8745a9",
-   "headline_ar": "الزيدي يأمر بفك ارتباط لواء تابع لحركة النجباء ودمجه بهيئة الحشد الشعبي",
-   "headline_en": "Iraqi PM Zaidi orders a Nujaba-linked brigade detached and merged into the PMF",
-   "summary_ar": "وجّه رئيس الوزراء العراقي علي الزيدي بفك ارتباط لواء تابع لحركة النجباء بقيادته ودمج عناصره في هيئة الحشد الشعبي الرسمية. وتشير التغطية إلى أن الخطوة تأتي بعد إجراء مماثل طال كتائب حزب الله، وضمن مساعٍ حكومية لحصر السلاح بيد الدولة.",
-   "summary_en": "Iraqi Prime Minister Ali al-Zaidi ordered a brigade linked to the Nujaba movement detached from its leadership and its members merged into the official Popular Mobilisation Commission. Coverage says the move follows a similar step against Kataib Hezbollah and is part of a government drive to bring weapons under state control.",
-   "first_seen": "2026-12-29T11:38:00Z",
-   "last_updated": "2026-12-30T01:00:14Z",
-   "article_count": 6,
-   "outlet_count": 5,
-   "coverage": {
-    "qatar": 1,
-    "european": 3,
-    "united-states": 1,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "uae",
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 18,
-   "emotion_by_camp": {
-    "qatar": 25,
-    "european": 15,
-    "united-states": 30,
-    "saudi-arabia": 5
-   },
-   "tags": [
-    "Iraq",
-    "PMF",
-    "Armed factions",
-    "Iran"
-   ],
-   "tags_ar": [
-    "العراق",
-    "الحشد الشعبي",
-    "الفصائل المسلحة",
-    "إيران"
-   ],
-   "image": {
-    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/bdb8/live/125180b0-038d-11f2-83aa-1be806eb3ef7.jpg",
-    "outlet_id": "bbc-news-arabic",
-    "article_url": "https://www.bbc.com/arabic/articles/cr788ez1n96no?at_medium=RSS&at_campaign=rss"
-   }
-  },
-  {
-   "id": "c5ee2e18888a",
-   "headline_ar": "روسيا وأوكرانيا تتبادلان 1400 أسير بالتزامن مع هدنة رأس السنة",
-   "headline_en": "Russia and Ukraine to swap 1,400 prisoners alongside New Year truce",
-   "summary_ar": "أُعلن أن روسيا وأوكرانيا ستتبادلان 1400 أسير حرب، بواقع 700 من كل جانب، يومي 30 و31 ديسمبر، ضمن صفقة أوسع بوساطة أمريكية. ويتزامن التبادل مع هدن قصيرة خلال الأعياد، بينما تواصلت الضربات الروسية على زابوريجيا وكييف وفق بعض التغطيات.",
-   "summary_en": "Russia and Ukraine are set to exchange 1,400 prisoners of war, 700 per side, on 30-31 December as part of a wider US-brokered deal. The swap coincides with short holiday truces, while some coverage reports continued Russian strikes on Zaporizhzhia and Kyiv.",
-   "first_seen": "2026-12-29T08:46:19Z",
-   "last_updated": "2026-12-29T20:27:54Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "qatar": 1,
-    "uae": 3,
-    "european": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "iran-allies",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 17,
-   "emotion_by_camp": {
-    "qatar": 20,
-    "uae": 18,
-    "european": 10
-   },
-   "tags": [
-    "Russia",
-    "Ukraine",
-    "Prisoner exchange",
-    "Ceasefire"
-   ],
-   "tags_ar": [
-    "روسيا",
-    "أوكرانيا",
-    "تبادل الأسرى",
-    "وقف إطلاق النار"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v3/2025/06/09/1801944/1200/630/1-1801944.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914430-%D9%88%D9%81%D9%82-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A3%D8%B3%D8%B1%D9%89-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D9%88%D9%83%D9%8A%D9%8A%D9%81"
-   }
-  },
-  {
-   "id": "2728fa1303ef",
-   "headline_ar": "مقذوف مجهول يصيب ناقلة في مصفاة جازان السعودية وسط إنذار للدفاع المدني",
-   "headline_en": "Unknown projectile hits tanker at Saudi Jazan refinery amid civil defence alert",
-   "summary_ar": "أفادت هيئة عمليات التجارة البحرية البريطانية يوم الأربعاء بتعرض ناقلة لضربة بمقذوف مجهول، مع سلامة الطاقم وعدم رصد أثر بيئي. وأطلق الدفاع المدني السعودي إنذاراً مبكراً في منطقة جازان ثم أعلن زوال الخطر. وربطت بعض التغطيات الحادث بإعلان الحوثيين استهداف منشآت طاقة سعودية.",
-   "summary_en": "Britain's UKMTO said on Wednesday a tanker was struck by an unknown projectile, with the crew safe and no environmental impact reported. Saudi Civil Defence issued an early warning in Jazan, then declared the danger over. Some coverage linked the incident to Houthi claims of strikes on Saudi energy sites.",
-   "first_seen": "2026-12-30T02:28:16Z",
-   "last_updated": "2026-12-30T06:30:42Z",
-   "article_count": 4,
-   "outlet_count": 4,
-   "coverage": {
-    "european": 2,
-    "uae": 1,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 12,
+   "emotion_avg": 27,
    "emotion_by_camp": {
     "european": 12,
-    "uae": 12,
-    "saudi-arabia": 10
-   },
-   "tags": [
-    "Saudi Arabia",
-    "Yemen",
-    "Houthis",
-    "Energy"
-   ],
-   "tags_ar": [
-    "السعودية",
-    "اليمن",
-    "الحوثيون",
-    "الطاقة"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/3d797a8a-faec-11f1-bbd9-b345180e84f4/w:1024/p:16x9/%D9%87%D8%B1%D9%85%D8%B2-3.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261230-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A"
-   }
-  },
-  {
-   "id": "5430c0eebfe3",
-   "headline_ar": "واشنطن تعيد فتح معظم المجال الجوي الكوبي أمام شركات الطيران الأميركية بعد ضرباتها العسكرية",
-   "headline_en": "Washington reopens most Cuban airspace to US airlines after its military strikes",
-   "summary_ar": "أعلنت إدارة الطيران الفدرالية الأميركية إعادة فتح معظم الأجواء الكوبية أمام شركات الطيران الأميركية مع إبقاء الحظر على الجزء الشرقي من الجزيرة، وذلك بعد ضربات عسكرية أميركية على كوبا ليل الاثنين. وأوصت جهات أوروبية وكندية وبريطانية بتجنب الأجواء الكوبية لفترة أطول، فيما تباينت التغطيات في التركيز على العالقين والتداعيات السياسية والإدانات الدولية.",
-   "summary_en": "The US Federal Aviation Administration reopened most Cuban airspace to US airlines while keeping a ban over the island's east, following US military strikes on Cuba on Monday night. European, Canadian and British authorities advised avoiding Cuban airspace for longer, while coverage differed in its focus on stranded travellers, political fallout and international condemnation.",
-   "first_seen": "2026-12-29T11:46:00Z",
-   "last_updated": "2026-12-30T03:14:19Z",
-   "article_count": 4,
-   "outlet_count": 4,
-   "coverage": {
-    "qatar": 1,
-    "saudi-arabia": 1,
-    "uae": 1,
-    "european": 1
-   },
-   "missing_camps": [
-    "iran-allies",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 25,
-   "emotion_by_camp": {
     "qatar": 25,
-    "saudi-arabia": 25,
-    "uae": 15,
-    "european": 35
+    "saudi-arabia": 18,
+    "uae": 45,
+    "israel": 35
    },
    "tags": [
-    "Cuba",
-    "United States",
-    "Aviation",
-    "Military strikes"
+    "Technology",
+    "Cybersecurity",
+    "Artificial Intelligence",
+    "Google"
    ],
    "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "الطيران",
-    "ضربات عسكرية"
+    "تكنولوجيا",
+    "أمن سيبراني",
+    "ذكاء اصطناعي",
+    "غوغل"
    ],
    "image": {
-    "url": "https://static.dw.com/image/80304766_6.jpg",
-    "outlet_id": "dw-arabic",
-    "article_url": "https://www.dw.com/ar/بعد-الضربات-الأمريكية-تخفيف-قيود-الطيران-فوق-كوبا/live-80303133?maca=ara-rss-ar-all-1125-xml-mrss"
+    "url": "https://s.france24.com/media/display/f3ebaa68-f3da-11f1-b4f0-f7e012e49acf/w:1024/p:16x9/bac4bfefb0b0f96f4bb848d1704ff3b8a7361e3b.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/sciences/20261230-%D8%BA%D9%88%D8%BA%D9%84-%D9%82%D8%B1%D8%B5%D9%86%D8%A9-%D8%B4%D9%8A%D9%81%D8%B1%D8%A9-%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%A3%D9%85%D9%86-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A"
    }
   },
   {
-   "id": "c7f4bc86b3e9",
-   "headline_ar": "أطباء بلا حدود تعلق عمل عيادتين في جنوب السودان بسبب انعدام الأمن",
-   "headline_en": "MSF suspends two clinics in South Sudan over insecurity",
-   "summary_ar": "أعلنت منظمة أطباء بلا حدود تعليق أنشطتها في عيادتين بمنطقة بيبور الكبرى في ولاية جونقلي لمدة ستة أسابيع، بعد اقتحام مسلحين لهما في بوما وماروا. وتحذر المنظمة من أن القرار قد يحرم أكثر من 100 ألف شخص من الرعاية الصحية، ويأتي قبيل انتخابات مقررة في فبراير.",
-   "summary_en": "Médecins Sans Frontières suspended activities at two clinics in Greater Pibor, Jonglei state, for six weeks after armed men raided them in Boma and Marua. MSF warns the move could deprive more than 100,000 people of healthcare. It comes ahead of elections planned for February.",
-   "first_seen": "2026-12-29T13:30:43Z",
-   "last_updated": "2026-12-29T22:44:34Z",
-   "article_count": 4,
+   "id": "58edd31ff6cd",
+   "headline_ar": "بنوك مصرية تقيّد استخدام تطبيقاتها خارج البلاد والحكومة تتحرك لتخفيف القيود",
+   "headline_en": "Egyptian banks restrict app use abroad as the government moves to ease the rules",
+   "summary_ar": "اشترطت ثلاثة من أكبر البنوك المصرية استخدام شرائح هواتف مصرية مفعّل عليها التجوال الدولي للدخول إلى تطبيقاتها من الخارج، وأرجعت ذلك إلى حماية الحسابات. وأعلن الجهاز القومي لتنظيم الاتصالات إتاحة شرائح eSIM للمصريين بالخارج دون العودة إلى مصر، فيما تباينت آراء الخبراء حول أثر القيود على التحويلات.",
+   "summary_en": "Three of Egypt's largest banks began requiring Egyptian SIM cards with international roaming to access their apps from abroad, citing account protection. Egypt's telecom regulator announced eSIMs for Egyptians abroad without returning home, while experts differed on the effect on remittances.",
+   "first_seen": "2026-12-30T12:29:00Z",
+   "last_updated": "2026-12-30T19:20:18Z",
+   "article_count": 5,
    "outlet_count": 4,
    "coverage": {
-    "european": 1,
-    "saudi-arabia": 1,
-    "iran-allies": 1,
-    "qatar": 1
-   },
-   "missing_camps": [
-    "uae",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 11,
-   "emotion_by_camp": {
-    "european": 10,
-    "saudi-arabia": 15,
-    "iran-allies": 15,
-    "qatar": 5
-   },
-   "tags": [
-    "South Sudan",
-    "Humanitarian Aid",
-    "Health",
-    "Security"
-   ],
-   "tags_ar": [
-    "جنوب السودان",
-    "المساعدات الإنسانية",
-    "الصحة",
-    "الأمن"
-   ],
-   "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1929583.jpeg.webp?VersionId=V_7hlqwmyQXqzRUbm3twsrqCN0toN1YU",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5358217"
-   }
-  },
-  {
-   "id": "53709d9eacb7",
-   "headline_ar": "اختراق بيئة اختبار سحابية لدى غوغل وسرقة شيفرات نموذجين من Gemini",
-   "headline_en": "Breach of a Google cloud test environment leads to theft of code for two Gemini models",
-   "summary_ar": "أعلنت غوغل وشركتها الأم ألفابت يوم الثلاثاء أن مخترقاً سرق نسخاً من شيفرات نموذجي Gemini 4 Hydrogen وCarbon بعد اختراق بيئة اختبار سحابية يومي 24 و25 ديسمبر مستغلاً بيانات اعتماد موظف. وقالت الشركة إنه لا مؤشرات على العبث بالنماذج أو الوصول إلى بيانات المستخدمين أو التدريب. وركزت التغطيات بدرجات متفاوتة على مخاطر إساءة استخدام التقنية المسروقة.",
-   "summary_en": "Google and parent Alphabet said on Tuesday that a hacker stole copies of code for the Gemini 4 Hydrogen and Carbon models after breaching a cloud test environment on 24-25 December using an employee's credentials. The company said there was no sign of model tampering or access to user or training data. Coverage varied in how much it stressed the risks of misuse.",
-   "first_seen": "2026-12-28T21:49:24Z",
-   "last_updated": "2026-12-30T06:08:09Z",
-   "article_count": 5,
-   "outlet_count": 3,
-   "coverage": {
-    "uae": 2,
-    "israel": 2,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 23,
-   "emotion_by_camp": {
-    "uae": 35,
-    "israel": 18,
-    "saudi-arabia": 10
-   },
-   "tags": [
-    "Google",
-    "Artificial Intelligence",
-    "Cybersecurity"
-   ],
-   "tags_ar": [
-    "غوغل",
-    "الذكاء الاصطناعي",
-    "الأمن السيبراني"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/11/04/1902686/1200/630/1-1902686.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/technology/1914527-%D8%BA%D9%88%D8%BA%D9%84-%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%B3%D8%B1%D9%82%D8%A9-%D8%B4%D9%8A%D9%81%D8%B1%D8%A7%D8%AA-%D8%AC%D9%8A%D9%85%D9%8A%D9%86%D8%A7%D9%8A"
-   }
-  },
-  {
-   "id": "8a24f979287a",
-   "headline_ar": "هجوم صاروخي روسي على كييف قبل ساعات من هدنة رأس السنة",
-   "headline_en": "Russian missile attack on Kyiv hours before New Year truce",
-   "summary_ar": "دوت انفجارات في كييف فجر الأربعاء جراء هجوم صاروخي روسي، بعد تحذير زيلينسكي من تجهيز روسيا 70 صاروخاً قبيل هدنة رأس السنة. وأفادت السلطات بإصابات في موقعين شرق نهر دنيبرو. ومن المقرر أن تبدأ هدنة مدتها 48 ساعة بوساطة أميركية مساء الأربعاء.",
-   "summary_en": "Explosions hit Kyiv early Wednesday in a Russian missile attack, after Zelensky warned Russia was preparing 70 missiles ahead of the New Year truce. Authorities reported injuries at two sites east of the Dnipro. A US-brokered 48-hour truce was due to start Wednesday evening.",
-   "first_seen": "2026-12-29T22:06:06Z",
-   "last_updated": "2026-12-30T06:07:43Z",
-   "article_count": 4,
-   "outlet_count": 3,
-   "coverage": {
-    "uae": 3,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "saudi-arabia",
-     "uae"
-    ],
-    "note_en": "Covered almost only by Saudi-backed outlets and Emirati-backed outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من الإمارات."
-   },
-   "emotion_avg": 28,
-   "emotion_by_camp": {
-    "uae": 32,
-    "saudi-arabia": 15
-   },
-   "tags": [
-    "Ukraine",
-    "Russia",
-    "Ceasefire",
-    "Kyiv"
-   ],
-   "tags_ar": [
-    "أوكرانيا",
-    "روسيا",
-    "وقف إطلاق النار",
-    "كييف"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/30/1914464/1200/630/1-1914464.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914465-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%AC%D9%87%D8%B2-70-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D8%A7-%D9%84%D9%87%D8%AC%D9%88%D9%85-%D9%83%D8%A8%D9%8A%D8%B1-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7"
-   }
-  },
-  {
-   "id": "9448fc8e4122",
-   "headline_ar": "كيم جونغ أون يدين الضربات الأميركية على كوبا ويؤكد علاقته الجيدة بترامب",
-   "headline_en": "Kim Jong Un condemns US strikes on Cuba while affirming good ties with Trump",
-   "summary_ar": "دان زعيم كوريا الشمالية كيم جونغ أون في خطاب الهجوم العسكري الأميركي على كوبا، واعتبره أخطر أشكال انتهاك السيادة، بحسب الإعلام الرسمي. وقال في الخطاب نفسه إنه لا يزال يحظى بعلاقة شخصية ممتازة مع ترامب، وإن بلاده منفتحة على علاقات جيدة مع واشنطن إذا احترمت وضعها النووي.",
-   "summary_en": "North Korean leader Kim Jong Un, in a speech, condemned the US military attack on Cuba as the gravest form of sovereignty violation, state media reported. In the same speech he said he still has an excellent personal relationship with Trump and is open to good ties with Washington if it respects North Korea's nuclear status.",
-   "first_seen": "2026-12-29T23:08:58Z",
-   "last_updated": "2026-12-30T05:08:48Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "united-states": 1,
-    "uae": 1,
-    "saudi-arabia": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 23,
-   "emotion_by_camp": {
-    "united-states": 15,
-    "uae": 30,
-    "saudi-arabia": 25
-   },
-   "tags": [
-    "North Korea",
-    "Cuba",
-    "United States",
-    "Diplomacy"
-   ],
-   "tags_ar": [
-    "كوريا الشمالية",
-    "كوبا",
-    "الولايات المتحدة",
-    "دبلوماسية"
-   ],
-   "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1929787.jpeg.webp?VersionId=8nfYdygaoIzbLOP_Vao7xtd3dLoPkYJF",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5358305"
-   }
-  },
-  {
-   "id": "27256c4b1fba",
-   "headline_ar": "قتلى في انهيار مبنى سكني إثر انفجار في ليفركوزن والاشتباه بأحد سكانه",
-   "headline_en": "Deaths in Leverkusen apartment collapse after explosion; a resident is suspected",
-   "summary_ar": "انهار مبنى سكني في مدينة ليفركوزن غرب ألمانيا إثر انفجار، ما أسفر عن سقوط قتلى وفقدان آخرين تحت الأنقاض. وتشتبه الشرطة والنيابة في أن أحد سكان المبنى تسبب في الانفجار، وهو مصاب بجروح خطيرة ولم يُستجوب بعد. وتختلف التغطيات في حصيلة القتلى وتوقيت الانهيار.",
-   "summary_en": "A residential building in Leverkusen, western Germany, collapsed after an explosion, killing several people and leaving others missing under the rubble. Police and prosecutors suspect a resident caused the blast; he is seriously injured and has not yet been questioned. Outlets differ on the death toll and the timing of the collapse.",
-   "first_seen": "2026-12-29T22:14:00Z",
-   "last_updated": "2026-12-30T03:24:39Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "uae": 1,
-    "european": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "iran-allies",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "uae",
-     "european"
-    ],
-    "note_en": "Covered almost only by Emirati-backed outlets and European public broadcasters.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات وهيئات البث العامة الأوروبية."
-   },
-   "emotion_avg": 10,
-   "emotion_by_camp": {
-    "uae": 12,
-    "european": 9
-   },
-   "tags": [
-    "Germany",
-    "Explosion",
-    "Building collapse",
-    "Crime investigation"
-   ],
-   "tags_ar": [
-    "ألمانيا",
-    "انفجار",
-    "انهيار مبنى",
-    "تحقيق جنائي"
-   ],
-   "image": {
-    "url": "https://static.dw.com/image/80306919_6.jpg",
-    "outlet_id": "dw-arabic",
-    "article_url": "https://www.dw.com/ar/ليفركوزن-مقتل-4-عقب-انفجار-بمبنى-سكني-والاشتباه-بعمل-متعمد/a-80317631?maca=ara-rss-ar-all-1125-xml-mrss"
-   }
-  },
-  {
-   "id": "aa68bc1bbc3d",
-   "headline_ar": "فانس يلتقي مستشار الأمن القومي الإسرائيلي في سينسيناتي لبحث ملف إيران",
-   "headline_en": "Vance meets Israeli national security adviser in Cincinnati on Iran",
-   "summary_ar": "التقى نائب الرئيس الأمريكي جي دي فانس مستشار الأمن القومي الإسرائيلي نيتسان ألون في سينسيناتي لبحث الخطوات المقبلة بشأن إيران وقضايا إقليمية، بمشاركة ستيف ويتكوف ومسؤولين أمنيين واستخباراتيين. ويأتي اللقاء بعد اجتماع ترامب ورئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت الأسبوع الماضي. وتختلف التغطية حول ما إذا كان ترامب يدرس استئناف الحرب.",
-   "summary_en": "US Vice President JD Vance met Israeli national security adviser Nitzan Alon in Cincinnati to discuss next steps on Iran and regional issues, joined by Steve Witkoff and security and intelligence officials. The meeting follows last week's talks between Trump and new Israeli PM Gadi Eisenkot. Coverage differs on whether Trump is weighing a return to war.",
-   "first_seen": "2026-12-29T18:54:29Z",
-   "last_updated": "2026-12-30T01:21:12Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "qatar": 1,
-    "uae": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "iran-allies",
-    "israel",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "qatar",
-     "uae"
-    ],
-    "note_en": "Covered almost only by Qatari-backed outlets and Emirati-backed outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من الإمارات."
-   },
-   "emotion_avg": 13,
-   "emotion_by_camp": {
-    "qatar": 15,
-    "uae": 12
-   },
-   "tags": [
-    "Iran",
-    "Israel",
-    "United States",
-    "Diplomacy"
-   ],
-   "tags_ar": [
-    "إيران",
-    "إسرائيل",
-    "الولايات المتحدة",
-    "دبلوماسية"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v3/2026/11/12/1904337/1200/630/1-1904337.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914461-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%84%D8%A8%D8%AD%D8%AB-%D9%85%D9%84%D9%81-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86"
-   }
-  },
-  {
-   "id": "244af06f147b",
-   "headline_ar": "تقييمات استخباراتية أميركية تشكك في خطورة المسيّرات الكوبية بعد ضربات هافانا",
-   "headline_en": "US intelligence assessments question the Cuban drone threat after the Havana strikes",
-   "summary_ar": "أفادت تقارير بأن تقييمات استخباراتية أميركية تصف المسيّرات الكوبية بأنها بدائية وبمستوى الهواة. ويتعارض ذلك مع رواية البيت الأبيض بأن الضربات على مستودعات في هافانا أزالت تهديداً مباشراً للولايات المتحدة.",
-   "summary_en": "Reports say US intelligence assessments describe Cuba's drones as primitive and amateur-level. This clashes with the White House's account that strikes on warehouses in Havana removed a direct threat to the United States.",
-   "first_seen": "2026-12-28T23:32:06Z",
-   "last_updated": "2026-12-29T11:53:20Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "israel": 1,
-    "uae": 1,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "iran-allies",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 35,
-   "emotion_by_camp": {
-    "israel": 30,
-    "uae": 45,
-    "united-states": 30
-   },
-   "tags": [
-    "Cuba",
-    "United States",
-    "Drones",
-    "Intelligence"
-   ],
-   "tags_ar": [
-    "كوبا",
-    "الولايات المتحدة",
-    "المسيّرات",
-    "الاستخبارات"
-   ],
-   "image": null
-  },
-  {
-   "id": "80244311c16a",
-   "headline_ar": "المملكة القابضة تبيع حصصاً في شركات أجنبية بملياري دولار",
-   "headline_en": "Kingdom Holding sells stakes in foreign companies worth $2 billion",
-   "summary_ar": "أعلنت شركة المملكة القابضة السعودية، المملوكة للأمير الوليد بن طلال، بيع حصص في 12 شركة أجنبية بقيمة نحو ملياري دولار. وتشمل الحصص المبيعة بحسب التغطية شركات مثل أوبر وعلي بابا وميتا وسيتي غروب. وتربط التغطية الخطوة بإعادة توجيه الاستثمارات نحو الداخل.",
-   "summary_en": "Saudi firm Kingdom Holding, owned by Prince Alwaleed bin Talal, announced it sold stakes in 12 foreign companies worth about $2 billion. According to the coverage, the stakes sold include Uber, Alibaba, Meta and Citigroup. Coverage links the move to a shift toward domestic investment.",
-   "first_seen": "2026-12-28T08:00:00Z",
-   "last_updated": "2026-12-29T11:38:15Z",
-   "article_count": 3,
-   "outlet_count": 3,
-   "coverage": {
-    "qatar": 1,
-    "saudi-arabia": 1,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "uae",
-    "iran-allies",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 12,
-   "emotion_by_camp": {
-    "qatar": 5,
-    "saudi-arabia": 15,
-    "united-states": 15
-   },
-   "tags": [
-    "Saudi Arabia",
-    "Investment",
-    "Economy",
-    "Markets"
-   ],
-   "tags_ar": [
-    "السعودية",
-    "الاستثمار",
-    "الاقتصاد",
-    "الأسواق"
-   ],
-   "image": null
-  },
-  {
-   "id": "96624f00b9b9",
-   "headline_ar": "ترامب يلمّح إلى ضربات إضافية ضد كوبا",
-   "headline_en": "Trump hints at further military action against Cuba",
-   "summary_ar": "لمّح الرئيس الأميركي دونالد ترامب إلى تحرك عسكري إضافي ضد كوبا بعد ضربات أميركية استهدفت منشآت في هافانا. وتنقل التغطية إدانات دولية وقطع كوبا ما تبقى من علاقاتها مع واشنطن، فيما تركز تغطية أخرى على الغموض حول خطوات ترامب المقبلة.",
-   "summary_en": "US President Donald Trump hinted at further military action against Cuba after US strikes hit sites in Havana. Coverage reports international condemnation and Cuba cutting its remaining ties with Washington, while other coverage focuses on the ambiguity around Trump's next steps.",
-   "first_seen": "2026-12-29T07:38:03Z",
-   "last_updated": "2026-12-29T16:57:13Z",
-   "article_count": 3,
-   "outlet_count": 2,
-   "coverage": {
-    "saudi-arabia": 1,
-    "united-states": 2
+    "united-states": 2,
+    "saudi-arabia": 3
    },
    "missing_camps": [
     "qatar",
@@ -860,25 +526,382 @@
     "note_en": "Covered almost only by Saudi-backed outlets and US-based outlets.",
     "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الأمريكية."
    },
-   "emotion_avg": 27,
+   "emotion_avg": 13,
    "emotion_by_camp": {
-    "saudi-arabia": 25,
-    "united-states": 28
+    "united-states": 12,
+    "saudi-arabia": 13
+   },
+   "tags": [
+    "Egypt",
+    "Banking",
+    "Remittances",
+    "Economy"
+   ],
+   "tags_ar": [
+    "مصر",
+    "البنوك",
+    "التحويلات",
+    "الاقتصاد"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1930540.jpeg.webp?VersionId=FMSnyb1ORexCQ6EXhVJS_4AGCG6Bz19L",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5358575"
+   }
+  },
+  {
+   "id": "2d4459e9df5b",
+   "headline_ar": "ترامب يعلن محادثات مع مسؤولين كوبيين وعرض شروط واشنطن بعد الضربة الأميركية على هافانا",
+   "headline_en": "Trump announces talks with Cuban officials and US conditions after strike on Havana",
+   "summary_ar": "أعلن الرئيس الأميركي دونالد ترامب أن وزير خارجيته ماركو روبيو يجري محادثات «جيدة للغاية» مع مسؤولين كوبيين بعد ضربة أميركية على منشأة في ميناء هافانا. وتشير التغطية إلى أن روبيو عرض شروط واشنطن، فيما تدعو أطراف دولية إلى الامتناع عن ضربات جديدة. وتتناول بعض التغطيات اتهامات بتصنيع كوبا أسلحة بتكنولوجيا ربما إيرانية، مع تشكيك خبراء في حجم التهديد.",
+   "summary_en": "US President Donald Trump said Secretary of State Marco Rubio is holding \"very good talks\" with Cuban officials after a US strike on a facility in Havana's port. Coverage says Rubio presented Washington's conditions, while international voices urged no further strikes. Some coverage covers claims that Cuba built weapons with possibly Iranian technology, with experts doubting the scale of the threat.",
+   "first_seen": "2026-12-30T03:12:51Z",
+   "last_updated": "2026-12-30T17:41:15Z",
+   "article_count": 4,
+   "outlet_count": 4,
+   "coverage": {
+    "saudi-arabia": 1,
+    "european": 1,
+    "iran-allies": 1,
+    "uae": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 20,
+   "emotion_by_camp": {
+    "saudi-arabia": 20,
+    "european": 30,
+    "iran-allies": 20,
+    "uae": 10
    },
    "tags": [
     "Cuba",
     "United States",
-    "Military Strikes"
+    "Iran",
+    "Diplomacy"
    ],
    "tags_ar": [
     "كوبا",
     "الولايات المتحدة",
-    "ضربات عسكرية"
+    "إيران",
+    "دبلوماسية"
    ],
    "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1929490.jpeg.webp?VersionId=1ckx7es5AYe6sDnpRRkdyZigSTiGqbt9",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c85c/live/fc1a0d50-042a-11f2-9be4-255d8ae9759a.jpg",
+    "outlet_id": "bbc-news-arabic",
+    "article_url": "https://www.bbc.com/arabic/articles/ck244105v523o?at_medium=RSS&at_campaign=rss"
+   }
+  },
+  {
+   "id": "2aab0e22df2a",
+   "headline_ar": "هجوم إلكتروني يعطّل موقع الجمعية الوطنية الفرنسية وسط موجة هجمات وصفتها باريس بغير المسبوقة",
+   "headline_en": "Cyberattack disables French National Assembly website amid a wave Paris calls unprecedented",
+   "summary_ar": "تعرّض الموقع الإلكتروني للجمعية الوطنية الفرنسية لهجوم إلكتروني ليل الثلاثاء الأربعاء أدى إلى تعطله. وقال رئيس الوزراء سيباستيان لوكورنو إن فرنسا تواجه موجة هجمات غير مسبوقة في حجمها وحدتها، مشيراً إلى دور الذكاء الاصطناعي في أتمتتها. وربطت إحدى التغطيات الحدث بهجمات سابقة نُسبت إلى إيران.",
+   "summary_en": "The French National Assembly website was hit by a cyberattack overnight Tuesday to Wednesday and taken offline. Prime Minister Sébastien Lecornu said France faces an unprecedented wave of attacks in scale and intensity, citing AI's role in automating them. One outlet linked the event to earlier attacks attributed to Iran.",
+   "first_seen": "2026-12-30T11:43:02Z",
+   "last_updated": "2026-12-30T16:25:10Z",
+   "article_count": 5,
+   "outlet_count": 4,
+   "coverage": {
+    "uae": 2,
+    "european": 2,
+    "qatar": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "iran-allies",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 24,
+   "emotion_by_camp": {
+    "uae": 30,
+    "european": 22,
+    "qatar": 15
+   },
+   "tags": [
+    "France",
+    "Cybersecurity",
+    "Artificial Intelligence",
+    "Europe"
+   ],
+   "tags_ar": [
+    "فرنسا",
+    "الأمن السيبراني",
+    "الذكاء الاصطناعي",
+    "أوروبا"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/b0886086-041f-11f2-837f-59ec80bf33d0/w:1024/p:16x9/AFP-20250221-pinto-aweeklys250219-npPbe-v1-HighRes-QuestionsToTheFrenchGovernme.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20261230-%D9%82%D8%B1%D8%B5%D9%86%D8%A9-%D9%85%D9%88%D9%82%D8%B9%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%88%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B9%D8%AA%D8%A8%D8%B1-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%BA%D9%8A%D8%B1-%D9%85%D8%B3%D8%A8%D9%88%D9%82%D8%A9"
+   }
+  },
+  {
+   "id": "796f2550e761",
+   "headline_ar": "الحكومة العراقية تفك ارتباط تشكيلات من حركة النجباء وتدمجها في هيئة الحشد الشعبي",
+   "headline_en": "Iraqi government separates units from the Nujaba movement and merges them into the PMF Commission",
+   "summary_ar": "أصدر رئيس الوزراء العراقي علي الزيدي قراراً يخص تشكيلات مرتبطة بحركة النجباء، وتصفه معظم التغطيات بأنه فك ارتباط قيادة عمليات حزام بغداد واللواء الثاني عشر عن الحركة ودمجهما في هيئة الحشد الشعبي. وتقول النجباء إنها تحترم القرار وستبقى جزءاً من محور المقاومة، فيما تضعه منابر أخرى في سياق مساعي حصر السلاح بيد الدولة والحد من نفوذ إيران.",
+   "summary_en": "Iraqi Prime Minister Ali al-Zaidi issued a decision concerning formations tied to the Nujaba movement, which most coverage describes as detaching the Baghdad Belt Operations Command and the 12th Brigade from the movement and merging them into the PMF Commission. Nujaba says it respects the decision and will remain part of the Axis of Resistance, while other outlets place it within efforts to bring weapons under state control and curb Iranian influence.",
+   "first_seen": "2026-12-29T11:41:09Z",
+   "last_updated": "2026-12-30T13:50:28Z",
+   "article_count": 4,
+   "outlet_count": 4,
+   "coverage": {
+    "iran-allies": 1,
+    "qatar": 1,
+    "united-states": 1,
+    "uae": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 28,
+   "emotion_by_camp": {
+    "iran-allies": 25,
+    "qatar": 30,
+    "united-states": 30,
+    "uae": 25
+   },
+   "tags": [
+    "Iraq",
+    "Popular Mobilization Forces",
+    "Armed factions",
+    "Iran"
+   ],
+   "tags_ar": [
+    "العراق",
+    "الحشد الشعبي",
+    "الفصائل المسلحة",
+    "إيران"
+   ],
+   "image": null
+  },
+  {
+   "id": "c5461e27e75c",
+   "headline_ar": "توغل إسرائيلي واشتباك في ريفي درعا والقنيطرة ودمشق تدين",
+   "headline_en": "Israeli incursion and clashes in Daraa and Quneitra countryside; Damascus condemns",
+   "summary_ar": "شهد جنوب سوريا توغلاً وقصفاً إسرائيلياً في ريفي درعا والقنيطرة، بعدما أعلن الجيش الإسرائيلي تعرض دورية له لإطلاق نار. وأفادت التغطية بسقوط مصابين مدنيين، فيما دانت الخارجية السورية ما وصفته بالاعتداءات وطالبت مجلس الأمن بالتحرك.",
+   "summary_en": "Southern Syria saw Israeli incursions and shelling in the Daraa and Quneitra countryside after the Israeli army said one of its patrols came under fire. Coverage reports civilian casualties, and Syria's foreign ministry condemned what it called attacks and urged the Security Council to act.",
+   "first_seen": "2026-12-30T18:57:59Z",
+   "last_updated": "2026-12-30T23:13:30Z",
+   "article_count": 4,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 2,
+    "iran-allies": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "israel",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "iran-allies"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and outlets aligned with Iran and its allies.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام المحسوبة على إيران وحلفائها."
+   },
+   "emotion_avg": 39,
+   "emotion_by_camp": {
+    "uae": 20,
+    "iran-allies": 58
+   },
+   "tags": [
+    "Syria",
+    "Israel",
+    "Daraa",
+    "Quneitra"
+   ],
+   "tags_ar": [
+    "سوريا",
+    "إسرائيل",
+    "درعا",
+    "القنيطرة"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/31/1914726/1200/630/1-1914726.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1914727-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83-%D8%AC%D9%86%D9%88%D8%A8-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AF%D9%88%D8%B1%D9%8A%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1"
+   }
+  },
+  {
+   "id": "8457c411f2b4",
+   "headline_ar": "هتافات ومظاهر معادية للعرب من مشجعي بيتار القدس تثير إدانات وشكوى إلى فيفا",
+   "headline_en": "Anti-Arab chants and displays by Beitar Jerusalem fans spark condemnation and a FIFA complaint",
+   "summary_ar": "ردد مشجعو بيتار القدس هتافات ورفعوا مظاهر وُصفت بالعنصرية خلال مباراة في القدس، بينها خنزير مع كوفية ولافتة ضد يائير غولان. ودان مسؤولون إسرائيليون ما جرى وتعهدوا بالحزم، فيما تقدم حزب عربي بشكوى إلى فيفا.",
+   "summary_en": "Beitar Jerusalem fans chanted slogans and showed displays described as racist during a match in Jerusalem, including a pig with a keffiyeh and a banner targeting Yair Golan. Israeli officials condemned the incident and pledged firmness, while an Arab party filed a complaint with FIFA.",
+   "first_seen": "2026-12-30T08:07:25Z",
+   "last_updated": "2026-12-30T23:07:56Z",
+   "article_count": 5,
+   "outlet_count": 3,
+   "coverage": {
+    "israel": 4,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "uae",
+    "iran-allies",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "saudi-arabia",
+     "israel"
+    ],
+    "note_en": "Covered almost only by Saudi-backed outlets and Israeli outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الإسرائيلية."
+   },
+   "emotion_avg": 31,
+   "emotion_by_camp": {
+    "israel": 31,
+    "saudi-arabia": 30
+   },
+   "tags": [
+    "Israel",
+    "Football",
+    "Racism",
+    "Arab citizens of Israel"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "كرة القدم",
+    "العنصرية",
+    "المواطنون العرب في إسرائيل"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1930879.jpeg.webp?VersionId=BmG2w1G6lb_Fgds9_FapvHC1D1Fn3rrK",
     "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5358207"
+    "article_url": "https://aawsat.com/node/5358624"
+   }
+  },
+  {
+   "id": "7a9d56659700",
+   "headline_ar": "قتيل و52 جريحاً بقصف حي أم القرى في تعز والحوثيون ينفون إطلاق صاروخ باليستي",
+   "headline_en": "One killed, 52 injured in shelling of Taiz's Umm al-Qura neighbourhood; Houthis deny firing a ballistic missile",
+   "summary_ar": "أفادت الجزيرة نقلاً عن مكتب شؤون الحصار بتعز بمقتل مدني وإصابة 52 بينهم أطفال ونساء في قصف صاروخي ومدفعي على حي أم القرى وأحياء أخرى، واتهمت السلطات المحلية الحوثيين. في المقابل، نشرت المسيرة والميادين نفياً قاطعاً من القوات المسلحة التابعة للحوثيين لاستهداف تعز بصاروخ باليستي.",
+   "summary_en": "Al Jazeera, citing Taiz's Siege Affairs Office, reported one civilian killed and 52 injured, including children and women, in missile and artillery fire on Umm al-Qura and other neighbourhoods, with local authorities blaming the Houthis. Al-Masirah and Al-Mayadeen carried a categorical denial by Houthi-aligned armed forces that Taiz was hit by a ballistic missile.",
+   "first_seen": "2026-12-30T15:33:37Z",
+   "last_updated": "2026-12-30T20:41:27Z",
+   "article_count": 4,
+   "outlet_count": 3,
+   "coverage": {
+    "iran-allies": 2,
+    "qatar": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "uae",
+    "israel",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "qatar",
+     "iran-allies"
+    ],
+    "note_en": "Covered almost only by Qatari-backed outlets and outlets aligned with Iran and its allies.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
+   },
+   "emotion_avg": 33,
+   "emotion_by_camp": {
+    "iran-allies": 20,
+    "qatar": 46
+   },
+   "tags": [
+    "Yemen",
+    "Taiz",
+    "Houthis",
+    "Humanitarian"
+   ],
+   "tags_ar": [
+    "اليمن",
+    "تعز",
+    "الحوثيون",
+    "الوضع الإنساني"
+   ],
+   "image": {
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/6578-1798544048.jpg?resize=1920%2C1280&quality=80",
+    "outlet_id": "al-jazeera-arabic",
+    "article_url": "https://www.aljazeera.net/news/liveblog/2026/12/31/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d9%82%d8%aa%d9%8a%d9%84-%d9%8852-%d8%ac%d8%b1%d9%8a%d8%ad%d8%a7-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9?traffic_source=rss"
+   }
+  },
+  {
+   "id": "8d0a33325f12",
+   "headline_ar": "ناقلات نفط تحترق بعد اصطدامها بألغام في مضيق هرمز",
+   "headline_en": "Oil tankers catch fire after hitting mines in the Strait of Hormuz",
+   "summary_ar": "أفادت مصادر عسكرية إيرانية باندلاع حرائق وانفجارات في عدة ناقلات نفط إثر اصطدامها بألغام بحرية في مضيق هرمز خلال يوم واحد. وتختلف الأرقام المنقولة بين ثلاث وست ناقلات. وتأتي الحوادث وسط توتر أمريكي إيراني وحديث عن احتمال استئناف الضربات.",
+   "summary_en": "Iranian military sources reported fires and explosions on several oil tankers after they hit sea mines in the Strait of Hormuz within a single day. Reported counts range from three to six tankers. The incidents come amid US-Iran tension and talk of possible renewed strikes.",
+   "first_seen": "2026-12-30T06:06:11Z",
+   "last_updated": "2026-12-30T18:01:00Z",
+   "article_count": 4,
+   "outlet_count": 3,
+   "coverage": {
+    "qatar": 1,
+    "iran-allies": 3
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "uae",
+    "israel",
+    "european",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "qatar",
+     "iran-allies"
+    ],
+    "note_en": "Covered almost only by Qatari-backed outlets and outlets aligned with Iran and its allies.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
+   },
+   "emotion_avg": 32,
+   "emotion_by_camp": {
+    "qatar": 25,
+    "iran-allies": 35
+   },
+   "tags": [
+    "Iran",
+    "Strait of Hormuz",
+    "Shipping",
+    "Gulf Security"
+   ],
+   "tags_ar": [
+    "إيران",
+    "مضيق هرمز",
+    "الملاحة",
+    "أمن الخليج"
+   ],
+   "image": {
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/87098-1798640099.jpg?resize=1920%2C1280&quality=80",
+    "outlet_id": "al-jazeera-arabic",
+    "article_url": "https://www.aljazeera.net/news/liveblog/2026/12/31/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d9%86?traffic_source=rss"
    }
   }
  ],
