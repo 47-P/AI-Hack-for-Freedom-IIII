@@ -1,0 +1,450 @@
+{
+ "id": "3a56e9fec0c1",
+ "headline_ar": "مقتل مصور الجزيرة الطيب حسن في هجوم بمسيرات على فندق في القضارف",
+ "headline_en": "Al Jazeera cameraman Al-Tayeb Hassan killed in drone attack on Gedaref hotel",
+ "summary_ar": "قُتل مصور قناة الجزيرة الطيب حسن في هجوم بطائرات مسيرة استهدف فندقا في مدينة القضارف شرق السودان قرب الحدود الإثيوبية. ونسبت مصادر عسكرية وحكومية سودانية الهجوم إلى قوات الدعم السريع، وقالت إن المسيرة أطلقت من إثيوبيا، فيما لم تعلق الدعم السريع ونفت إثيوبيا السماح بشن هجمات من أراضيها.",
+ "summary_en": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone attack on a hotel in Gedaref, eastern Sudan, near the Ethiopian border. Sudanese military and government sources blamed the Rapid Support Forces and said the drone was launched from Ethiopia; the RSF did not comment and Ethiopia denies allowing attacks from its soil.",
+ "first_seen": "2026-12-31T10:36:07Z",
+ "last_updated": "2026-12-31T16:36:52Z",
+ "article_count": 4,
+ "outlet_count": 3,
+ "coverage": {
+  "qatar": 2,
+  "european": 2
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "uae",
+  "iran-allies",
+  "israel",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "qatar",
+   "european"
+  ],
+  "note_en": "Covered almost only by Qatari-backed outlets and European public broadcasters.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر وهيئات البث العامة الأوروبية."
+ },
+ "emotion_avg": 31,
+ "emotion_by_camp": {
+  "qatar": 48,
+  "european": 15
+ },
+ "tags": [
+  "Sudan",
+  "Press Freedom",
+  "RSF",
+  "Ethiopia"
+ ],
+ "tags_ar": [
+  "السودان",
+  "حرية الصحافة",
+  "الدعم السريع",
+  "إثيوبيا"
+ ],
+ "image": {
+  "url": "https://s.france24.com/media/display/91d9f7b6-04fc-11f2-89a8-595a5dbdf734/w:1024/p:16x9/AR-20261231-070931-071525-CS.jpg",
+  "outlet_id": "france-24-arabic",
+  "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%81%D9%86%D8%AF%D9%82-%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D9%85%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9"
+ },
+ "articles": [
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d8%b7%d9%8a%d8%a8-%d8%ad%d8%b3%d9%86-%d9%82%d8%af-%d9%84%d8%a7-%d9%8a%d9%83%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d8%ae%d9%8a%d8%b1-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%a3%d8%b5%d8%a8%d8%ad?traffic_source=rss",
+   "title": "الطيب حسن قد لا يكون الأخير.. لماذا أصبح قتل الصحفيين سلوكا عاديا؟",
+   "title_en": "Al-Tayeb Hassan may not be the last.. Why has killing journalists become normal behaviour?",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/5shs4y684shsy-1798702401.jpg?resize=1684%2C1080",
+   "published_at": "2026-12-31T16:36:52Z",
+   "via": "rss",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "محاولة لإسكات الحقيقة",
+     "text_en": "an attempt to silence the truth",
+     "why_ar": "يقدم الهجوم كاستهداف متعمد للحقيقة قبل ثبوت التحقيق",
+     "why_en": "Presents the attack as deliberate targeting of truth before any investigation"
+    },
+    {
+     "text": "استشهاد الطيب حسن",
+     "text_en": "the martyrdom of Al-Tayeb Hassan",
+     "why_ar": "مصطلح ديني يضفي قداسة على الضحية",
+     "why_en": "Religious term that sanctifies the victim"
+    },
+    {
+     "text": "أسوأ عصورها منذ الحقبة النازية",
+     "text_en": "its worst era since the Nazi period",
+     "why_ar": "مقارنة حادة بالنازية في وصف الولايات المتحدة",
+     "why_en": "Sharp Nazi comparison used about the United States"
+    }
+   ],
+   "framing_ar": "يؤطر المقال القتل كجزء من حرب متعمدة على الصحفيين والجزيرة يغذيها الإفلات من العقاب دوليا.",
+   "framing_en": "Frames the killing as part of a deliberate war on journalists and Al Jazeera fuelled by global impunity."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/video/behindthenews/2026/12/31/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%ae%d8%a8%d8%b1-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%82%d8%aa%d9%84-%d9%85%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9?traffic_source=rss",
+   "title": "\"ما وراء الخبر\".. لماذا قُتل مصور الجزيرة في السودان الطيب حسن؟",
+   "title_en": "\"Beyond the News\".. Why was Al Jazeera's cameraman in Sudan, Al-Tayeb Hassan, killed?",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798744695.jpg?resize=1920%2C1080&quality=80",
+   "published_at": "2026-12-31T16:18:22Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "استشهاد مصور قناة الجزيرة الزميل الطيب حسن",
+     "text_en": "the martyrdom of Al Jazeera cameraman, our colleague Al-Tayeb Hassan",
+     "why_ar": "يجمع بين لفظ الاستشهاد والصلة الشخصية بالضحية",
+     "why_en": "Combines 'martyrdom' with a personal tie to the victim"
+    }
+   ],
+   "framing_ar": "يقدم الخبر حلقة نقاشية عن أسباب استمرار قتل الصحفيين في السودان.",
+   "framing_en": "Presents a talk-show episode on why journalists keep being killed in Sudan."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/ck8ddgr7dz2no?at_medium=RSS&at_campaign=rss",
+   "title": "مقتل مصور قناة الجزيرة في هجوم على فندق الربوة في القضارف السودانية",
+   "title_en": "Al Jazeera cameraman killed in attack on Al-Rabwa hotel in Sudan's Gedaref",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/33ec/live/840fd0e0-04fe-11f2-83aa-1be806eb3ef7.png",
+   "published_at": "2026-12-31T15:30:02Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يروي الهجوم بتفصيل وينسب الاتهامات لمصادرها مع ذكر عدم رد الدعم السريع ونفي إثيوبيا.",
+   "framing_en": "Recounts the attack in detail, attributing accusations to sources and noting the RSF's silence and Ethiopia's denial."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%81%D9%86%D8%AF%D9%82-%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D9%85%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9",
+   "title": "السودان: هجوم بمسيّرات على فندق شرق البلاد يودي بحياة مصور الجزيرة",
+   "title_en": "Sudan: Drone attack on hotel in the east of the country claims the life of Al Jazeera cameraman",
+   "image": "https://s.france24.com/media/display/91d9f7b6-04fc-11f2-89a8-595a5dbdf734/w:1024/p:16x9/AR-20261231-070931-071525-CS.jpg",
+   "published_at": "2026-12-31T10:36:07Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب يذكر أن الجهة المنفذة غير واضحة ويربطه بإعلان الخرطوم إثيوبيا دولة معتدية.",
+   "framing_en": "Brief report saying the perpetrator is unclear and linking it to Khartoum declaring Ethiopia an aggressor state."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "قُتل مصور قناة الجزيرة الطيب حسن في هجوم بطائرات مسيرة",
+   "text_en": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone attack",
+   "highlights_ar": [
+    "مصور قناة الجزيرة الطيب حسن"
+   ],
+   "highlights_en": [
+    "Al Jazeera cameraman Al-Tayeb Hassan"
+   ]
+  },
+  {
+   "text_ar": "استهدف الهجوم فندقا في مدينة القضارف شرق السودان",
+   "text_en": "The attack targeted a hotel in the city of Gedaref in eastern Sudan",
+   "highlights_ar": [
+    "فندقا",
+    "القضارف"
+   ],
+   "highlights_en": [
+    "hotel",
+    "Gedaref"
+   ]
+  },
+  {
+   "text_ar": "تقع القضارف قرب الحدود مع إثيوبيا، وللهجوم صلة بالتوتر مع إثيوبيا",
+   "text_en": "Gedaref lies near the Ethiopian border, and the attack is linked to tensions with Ethiopia",
+   "highlights_ar": [
+    "قرب الحدود مع إثيوبيا",
+    "إثيوبيا"
+   ],
+   "highlights_en": [
+    "near the Ethiopian border",
+    "Ethiopia"
+   ]
+  },
+  {
+   "text_ar": "تأتي الحادثة في سياق الحرب في السودان المندلعة منذ أبريل 2023",
+   "text_en": "The incident comes amid Sudan's war, which began in April 2023",
+   "highlights_ar": [
+    "الحرب في السودان",
+    "أبريل 2023"
+   ],
+   "highlights_en": [
+    "Sudan's war",
+    "April 2023"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "قوات الدعم السريع هي المسؤولة عن الهجوم",
+   "claim_en": "The Rapid Support Forces carried out the attack",
+   "asserted_by": [
+    "european",
+    "qatar"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "المسيرة أطلقت من داخل الأراضي الإثيوبية",
+   "claim_en": "The drone was launched from inside Ethiopian territory",
+   "asserted_by": [
+    "european",
+    "qatar"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "فريق الجزيرة كان مستهدفا عمدا لإسكات الحقيقة",
+   "claim_en": "The Al Jazeera team was deliberately targeted to silence the truth",
+   "asserted_by": [
+    "european",
+    "qatar"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "إفلات إسرائيل من العقاب وتخلي الولايات المتحدة عن القانون الدولي شجعا على قتل الصحفيين",
+   "claim_en": "Israel's impunity and the US abandoning international law encouraged the killing of journalists",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وفاة المصور",
+   "concept_en": "The cameraman's death",
+   "terms": [
+    {
+     "term": "استشهاد",
+     "term_en": "martyrdom",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "مقتل",
+     "term_en": "killing",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "يودي بحياة",
+     "term_en": "claims the life of",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "طبيعة الصراع في السودان",
+   "concept_en": "Nature of the Sudan conflict",
+   "terms": [
+    {
+     "term": "حرب على الحقيقة",
+     "term_en": "war on the truth",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "الحرب الأهلية",
+     "term_en": "the civil war",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "qatar",
+   "villain_ar": "قوات الدعم السريع، وثقافة الإفلات من العقاب التي تغذيها إسرائيل والولايات المتحدة",
+   "villain_en": "The Rapid Support Forces, and a culture of impunity fed by Israel and the US",
+   "victim_ar": "الطيب حسن والصحفيون السودانيون والحقيقة",
+   "victim_en": "Al-Tayeb Hassan, Sudanese journalists and the truth",
+   "hero_ar": "الصحفيون السودانيون العازمون على مواصلة نقل الحقيقة",
+   "hero_en": "Sudanese journalists determined to keep reporting the truth"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد (تنسب مصادر سودانية الهجوم إلى الدعم السريع)",
+   "villain_en": "none (Sudanese sources attribute the attack to the RSF)",
+   "victim_ar": "الطيب حسن والمدنيون القتلى والجرحى",
+   "victim_en": "Al-Tayeb Hassan and the civilians killed and injured",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "reason_en": "Backed by Qatar, a party to this story (The Qatari-funded network employed the victim and its crew was in the targeted hotel).",
+   "reason_ar": "مدعومة من قطر، وهي طرف في هذه القصة (الشبكة القطرية الممولة هي جهة عمل الضحية وطاقمها كان في الفندق المستهدف)."
+  }
+ ],
+ "quiz": {
+  "article_index": 0,
+  "outlet_id": "al-jazeera-arabic",
+  "camp": "qatar",
+  "headline": "الطيب حسن قد لا يكون الأخير.. لماذا أصبح قتل الصحفيين سلوكا عاديا؟",
+  "headline_en": "Al-Tayeb Hassan may not be the last.. Why has killing journalists become normal behaviour?",
+  "why_en": "The headline treats the cameraman's death as part of a broader pattern, asking why killing journalists has become normal behavior, an advocacy-style framing typical of the outlet that employed him.",
+  "why_ar": "يضع العنوان مقتل المصور ضمن نمط أوسع ويتساءل لماذا أصبح قتل الصحفيين سلوكا عاديا، وهو تأطير ذو طابع مناصر يميز المؤسسة التي كان يعمل لديها."
+ },
+ "visuals": {
+  "summary_en": "Al Jazeera showed a warm portrait of the slain cameraman and a studio debate on his killing, and BBC Arabic also chose a smiling personal photo of him. France 24 instead used a TV frame of Sudanese military and government officials meeting beside a remote analyst, putting the state and the conflict at the centre rather than the victim.",
+  "summary_ar": "عرضت الجزيرة صورة شخصية دافئة للمصور القتيل ولقطة من حلقة نقاش حول مقتله، واختارت بي بي سي عربي أيضا صورة شخصية مبتسمة له. أما فرانس 24 فاستخدمت لقطة تلفزيونية لاجتماع مسؤولين عسكريين وحكوميين سودانيين بجانب محلل عن بعد، فوضعت الدولة والنزاع في الواجهة بدلا من الضحية.",
+  "by_camp": [
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera showed its colleague as a person in a gentle portrait, plus a studio panel asking why he was killed.",
+    "line_ar": "أظهرت الجزيرة زميلها إنسانا في صورة شخصية هادئة، إلى جانب حلقة نقاش في الاستوديو تتساءل عن سبب مقتله."
+   },
+   {
+    "camp": "european",
+    "line_en": "BBC Arabic used a cheerful personal photo of the cameraman, while France 24 showed Sudanese officials in a meeting alongside an analyst.",
+    "line_ar": "استخدمت بي بي سي عربي صورة شخصية مبتهجة للمصور، بينما عرضت فرانس 24 مسؤولين سودانيين في اجتماع إلى جانب محلل."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/5shs4y684shsy-1798702401.jpg?resize=1684%2C1080",
+    "article_url": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d8%b7%d9%8a%d8%a8-%d8%ad%d8%b3%d9%86-%d9%82%d8%af-%d9%84%d8%a7-%d9%8a%d9%83%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d8%ae%d9%8a%d8%b1-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%a3%d8%b5%d8%a8%d8%ad?traffic_source=rss",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "Outdoor portrait of Al-Tayeb Hassan in a yellow shirt beside a straw fence, smiling slightly.",
+    "description_ar": "صورة شخصية في الهواء الطلق للطيب حسن بقميص أصفر بجانب سياج من القش، مبتسما ابتسامة خفيفة.",
+    "emphasis_en": "Puts the victim's personal, human face at the centre of the story.",
+    "emphasis_ar": "تضع الوجه الإنساني والشخصي للضحية في صلب القصة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798744695.jpg?resize=1920%2C1080&quality=80",
+    "article_url": "https://www.aljazeera.net/video/behindthenews/2026/12/31/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%ae%d8%a8%d8%b1-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%82%d8%aa%d9%84-%d9%85%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9?traffic_source=rss",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "Al Jazeera studio with a presenter at the desk and three remote guests on a screen.",
+    "description_ar": "استوديو الجزيرة مع مذيعة على المنصة وثلاثة ضيوف عن بعد على الشاشة.",
+    "emphasis_en": "Frames the killing as a subject for analysis and debate about responsibility.",
+    "emphasis_ar": "تقدم مقتله موضوعا للتحليل والنقاش حول المسؤولية.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/33ec/live/840fd0e0-04fe-11f2-83aa-1be806eb3ef7.png",
+    "article_url": "https://www.bbc.com/arabic/articles/ck8ddgr7dz2no?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "Al-Tayeb Hassan smiling and giving a thumbs-up beside the World Cup trophy at a FIFA museum.",
+    "description_ar": "الطيب حسن مبتسما ورافعا إبهامه بجانب كأس العالم في متحف الفيفا.",
+    "emphasis_en": "Shows the cameraman in a happy moment from his working life, highlighting the person lost.",
+    "emphasis_ar": "تظهر المصور في لحظة سعيدة من حياته المهنية، مبرزة الشخص الذي فُقد.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/91d9f7b6-04fc-11f2-89a8-595a5dbdf734/w:1024/p:16x9/AR-20261231-070931-071525-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%81%D9%86%D8%AF%D9%82-%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D9%85%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9",
+    "depicts": [
+     "officials",
+     "security_forces"
+    ],
+    "description_en": "TV frame of Sudanese military and civilian officials at a meeting table, next to a remote analyst in Kampala.",
+    "description_ar": "لقطة تلفزيونية لمسؤولين عسكريين ومدنيين سودانيين حول طاولة اجتماع، بجانب محلل عن بعد في كمبالا.",
+    "emphasis_en": "Shifts focus to Sudan's military leadership and the wider conflict rather than the victim; the meeting photo appears to be a file image.",
+    "emphasis_ar": "تنقل التركيز إلى القيادة العسكرية السودانية والنزاع الأوسع بدلا من الضحية؛ ويبدو أن صورة الاجتماع من الأرشيف.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}
