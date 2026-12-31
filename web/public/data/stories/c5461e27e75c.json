@@ -1,38 +1,32 @@
 {
  "id": "c5461e27e75c",
- "headline_ar": "توغل إسرائيلي واشتباك في ريفي درعا والقنيطرة ودمشق تدين",
- "headline_en": "Israeli incursion and clashes in Daraa and Quneitra countryside; Damascus condemns",
- "summary_ar": "شهد جنوب سوريا توغلاً وقصفاً إسرائيلياً في ريفي درعا والقنيطرة، بعدما أعلن الجيش الإسرائيلي تعرض دورية له لإطلاق نار. وأفادت التغطية بسقوط مصابين مدنيين، فيما دانت الخارجية السورية ما وصفته بالاعتداءات وطالبت مجلس الأمن بالتحرك.",
- "summary_en": "Southern Syria saw Israeli incursions and shelling in the Daraa and Quneitra countryside after the Israeli army said one of its patrols came under fire. Coverage reports civilian casualties, and Syria's foreign ministry condemned what it called attacks and urged the Security Council to act.",
+ "headline_ar": "توغلات إسرائيلية في ريفي درعا والقنيطرة وإدانة سورية",
+ "headline_en": "Israeli incursions in rural Daraa and Quneitra; Syria condemns",
+ "summary_ar": "توغلت قوات إسرائيلية في قرى بريفي درعا والقنيطرة، بينها عابدين، وسط تقارير عن قصف وإصابة مدنيين واحتجاز آخرين. وأدانت الخارجية السورية ما وصفته بالاعتداءات ودعت مجلس الأمن إلى التحرك، فيما قال الجيش الإسرائيلي إن قواته تعرضت لإطلاق نار دون إصابات.",
+ "summary_en": "Israeli forces entered villages in rural Daraa and Quneitra, including Abideen, amid reports of shelling, civilians injured and others detained. Syria's foreign ministry condemned what it called attacks and urged the Security Council to act, while the Israeli army said its forces came under fire without casualties.",
  "first_seen": "2026-12-30T18:57:59Z",
- "last_updated": "2026-12-30T23:13:30Z",
- "article_count": 4,
- "outlet_count": 3,
+ "last_updated": "2026-12-31T02:53:18Z",
+ "article_count": 6,
+ "outlet_count": 5,
  "coverage": {
+  "european": 1,
   "uae": 2,
+  "qatar": 1,
   "iran-allies": 2
  },
  "missing_camps": [
   "saudi-arabia",
-  "qatar",
   "israel",
-  "european",
   "united-states",
   "independent"
  ],
- "blindspot": {
-  "kind": "only",
-  "camps": [
-   "uae",
-   "iran-allies"
-  ],
-  "note_en": "Covered almost only by Emirati-backed outlets and outlets aligned with Iran and its allies.",
-  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام المحسوبة على إيران وحلفائها."
- },
- "emotion_avg": 39,
+ "blindspot": null,
+ "emotion_avg": 44,
  "emotion_by_camp": {
-  "uae": 20,
-  "iran-allies": 58
+  "european": 15,
+  "uae": 28,
+  "qatar": 60,
+  "iran-allies": 68
  },
  "tags": [
   "Syria",
@@ -53,31 +47,39 @@
  },
  "articles": [
   {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261231-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%88%D8%BA%D9%84-%D8%AC%D9%86%D9%88%D8%A8-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AF%D8%B1%D8%B9%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86",
+   "title": "سوريا تدين توغلا إسرائيليا في جنوب البلاد أسفر عن إصابات واعتقال مدنيين",
+   "title_en": "Syria condemns Israeli incursion in the south that left injuries and civilians arrested",
+   "image": "https://s.france24.com/media/display/3e3ca394-f96a-11f1-8e91-216aed18483f/w:1024/p:16x9/AP26314637376492.jpg",
+   "published_at": "2026-12-31T02:53:18Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر متوازن يعرض الإدانة السورية ورواية الجيش الإسرائيلي.",
+   "framing_en": "A balanced report pairing Syria's condemnation with the Israeli army's account."
+  },
+  {
    "outlet_id": "sky-news-arabia",
    "url": "https://www.skynewsarabia.com/middle-east/1914736-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B1%D9%8A%D9%81%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
    "title": "سوريا تدين \"الاعتداءات الإسرائيلية\" في ريفي درعا والقنيطرة",
-   "title_en": "Syria condemns \"Israeli attacks\" in the Daraa and Quneitra countryside",
+   "title_en": "Syria condemns \"Israeli attacks\" in rural Daraa and Quneitra",
    "image": "https://www.skynewsarabia.com/images/v2/2026/11/14/1904733/1200/630/1-1904733.png",
    "published_at": "2026-12-30T23:13:30Z",
    "via": "rss",
-   "emotion": 30,
+   "emotion": 35,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "انتهاكا صارخا لسيادة سوريا",
-     "text_en": "a flagrant violation of Syria's sovereignty",
-     "why_ar": "عبارة قوية مقتبسة من البيان السوري دون تعليق.",
-     "why_en": "Strong wording quoted from the Syrian statement without comment."
-    },
-    {
      "text": "الاحتلال الإسرائيلي المسؤولية الكاملة عن هذا العدوان",
-     "text_en": "the Israeli occupation bears full responsibility for this aggression",
-     "why_ar": "مفردتا الاحتلال والعدوان تنسبان اللوم صراحة، وهما من نص البيان.",
-     "why_en": "\"Occupation\" and \"aggression\" assign blame outright; both come from the quoted statement."
+     "text_en": "the Israeli occupation full responsibility for this aggression",
+     "why_ar": "لغة البيان السوري منقولة مباشرة.",
+     "why_en": "Syrian statement's loaded language quoted directly."
     }
    ],
-   "framing_ar": "يقدم الحدث عبر بيان الخارجية السورية بوصفه انتهاكاً إسرائيلياً للسيادة والقانون الدولي.",
-   "framing_en": "Frames the event through Syria's foreign ministry statement as an Israeli violation of sovereignty and international law."
+   "framing_ar": "ينقل بيان الخارجية السورية بالتفصيل مع وضع المصطلحات بين علامات تنصيص.",
+   "framing_en": "Relays the Syrian foreign ministry statement in detail, keeping loaded terms in quotes."
   },
   {
    "outlet_id": "sky-news-arabia",
@@ -87,51 +89,80 @@
    "image": "https://www.skynewsarabia.com/images/v1/2026/12/31/1914726/1200/630/1-1914726.JPG",
    "published_at": "2026-12-30T20:48:50Z",
    "via": "rss",
-   "emotion": 10,
+   "emotion": 20,
    "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدم الحدث كاشتباك بدأ بإطلاق نار على دورية إسرائيلية، معتمدا على مصادر إسرائيلية.",
+   "framing_en": "Frames the event as a clash triggered by fire on an Israeli patrol, relying on Israeli sources."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d9%8a%d8%ae%d8%aa%d8%b7%d9%81-%d9%85%d8%af%d9%86%d9%8a%d9%8a%d9%86-%d9%81%d9%8a?traffic_source=rss",
+   "title": "الاحتلال الإسرائيلي يواصل خروقه بريف درعا ودمشق تدين الاعتداءات",
+   "title_en": "Israeli occupation continues its violations in rural Daraa; Damascus condemns the attacks",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/08/30-1785665879.jpg?resize=1920%2C1280&quality=80",
+   "published_at": "2026-12-30T22:25:47Z",
+   "via": "rss",
+   "emotion": 60,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "المنطقة الأمنية",
-     "text_en": "the \"security zone\"",
-     "why_ar": "مصطلح إسرائيلي لمنطقة داخل الأراضي السورية، ورد بين علامتي تنصيص.",
-     "why_en": "Israeli term for an area inside Syrian territory, given in quotation marks."
+     "text": "اختطف الجيش الإسرائيلي",
+     "text_en": "the Israeli army abducted",
+     "why_ar": "يصف الاحتجاز بالاختطاف.",
+     "why_en": "Describes detention as abduction."
+    },
+    {
+     "text": "بزعم تعرض قواته لإطلاق نار",
+     "text_en": "claiming its forces came under fire",
+     "why_ar": "يشكك في الرواية الإسرائيلية.",
+     "why_en": "Casts doubt on the Israeli account."
+    },
+    {
+     "text": "وسّعت إسرائيل رقعة احتلالها",
+     "text_en": "Israel expanded its occupation",
+     "why_ar": "يضع الحدث في سياق احتلال متوسع.",
+     "why_en": "Places the event in a context of expanding occupation."
     }
    ],
-   "framing_ar": "يقدم الحدث كتبادل لإطلاق النار بدأ بهجوم على دورية إسرائيلية، معتمداً بكثافة على مصادر إسرائيلية.",
-   "framing_en": "Frames the event as an exchange of fire triggered by an attack on an Israeli patrol, relying heavily on Israeli sources."
+   "framing_ar": "يصور التوغل كجزء من خروق احتلال متواصلة منذ سقوط الأسد.",
+   "framing_en": "Portrays the incursion as part of ongoing occupation violations since Assad's fall."
   },
   {
    "outlet_id": "al-mayadeen",
    "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxOclZzOVJYNU1pWWRzN3JwdWREangwNjY2WEpUTkJKc1ZfTU1BRnluSzRNNE1EZmpXSDA2aHBmTEhhT0tIeVdxdE5sZnNmMDJtNGpRUmxGb2Ytdlg2R1BlQzNGOHZCcnZBUG1fRWtRU0RRUHZpV2FFTE9SeHkxQzVQcUVSMjRyNVZHbUtidXE0RTNKZnNob2djSkk3em5Ud0RhRTFzT21SS1o1LVhRRDNySUtuRUdydUtnOURuNXdTTlpWRkNKalpjUzA2bTU3eVZrRW1uZXEySjIxRzgtd1ZMcWpyeTE2MGkyZTZpVW92eXpsb0QyaVRsV2ZJTnhGc3o3UXd0MFhzYUJlRjJiMkdpY1JabE5PcEhUaW5ZenY0aC1SdUREaXVYc1JlOEF3RkFiMUhrcVpTeUkxeGJHdEUyZzliVnAwWGQ0ay0tRnVzT0w4aVpkZG9va3V3WnRSUk11SzFJdXJaVjNyNE1qclZlaGhDc0FnbU5jbWxkNDdJMVdSaXBFcHJrRnE3QU1HNnM1U0NkaEhhSEhKck16bnhqX3BZWVdaN0o0U2kxMmQ5dHJBSGwwTXZVUGo0a21RSUxOUTQyZVNSLXY2aE5SSjA5Z0hTblphUkxxNHkyZlg4dHBPSkUwYi1Sb0EwZkp0UVRD?oc=5",
    "title": "\"إسرائيل\" تزعم إطلاق نار نحو قواتها جنوبي سوريا.. واستشهاد مواطن وإصابة آخرين بنيران الاحتلال",
-   "title_en": "\"Israel\" claims fire toward its forces in southern Syria.. a citizen martyred and others wounded by occupation fire",
+   "title_en": "\"Israel\" claims fire at its forces in southern Syria.. a citizen martyred and others wounded by occupation fire",
    "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B2%D8%B9%D9%85-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D9%86%D8%AD%D9%88-%D9%82%D9%88%D8%A7%D8%AA%D9%87%D8%A7-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D8%A8",
    "published_at": "2026-12-30T20:43:38Z",
    "via": "google_news",
-   "emotion": 60,
-   "emotion_label": "charged",
+   "emotion": 70,
+   "emotion_label": "inflammatory",
    "loaded_phrases": [
     {
-     "text": "تزعم",
-     "text_en": "claims",
-     "why_ar": "يشكك في الرواية الإسرائيلية عن تعرض قواتها لإطلاق النار.",
-     "why_en": "Casts doubt on the Israeli account of its forces coming under fire."
+     "text": "\"إسرائيل\" تزعم",
+     "text_en": "\"Israel\" claims",
+     "why_ar": "علامات التنصيص وفعل الزعم يطعنان في الشرعية والرواية.",
+     "why_en": "Scare quotes and 'claims' challenge legitimacy and credibility."
     },
     {
      "text": "استشهاد مواطن",
      "text_en": "martyrdom of a citizen",
      "why_ar": "مصطلح ديني تمجيدي للضحية.",
-     "why_en": "A religious, honorific term for the victim."
+     "why_en": "Religiously honorific term for the victim."
     },
     {
      "text": "بنيران الاحتلال",
      "text_en": "by occupation fire",
-     "why_ar": "يسمي إسرائيل بالاحتلال، إلى جانب وضع اسمها بين علامتي تنصيص.",
-     "why_en": "Calls Israel \"the occupation\", alongside putting its name in quotation marks."
+     "why_ar": "يصف إسرائيل بالاحتلال.",
+     "why_en": "Labels Israel as occupation."
     }
    ],
-   "framing_ar": "يشكك في الرواية الإسرائيلية ويقدم الحدث كقتل لمدنيين سوريين على يد الاحتلال.",
-   "framing_en": "Questions the Israeli account and frames the event as the killing of Syrian civilians by the occupation."
+   "framing_ar": "يكذب الرواية الإسرائيلية ويبرز سقوط شهيد.",
+   "framing_en": "Dismisses the Israeli account and highlights a martyr.",
+   "photo": "",
+   "photo_tries": 1
   },
   {
    "outlet_id": "al-masirah",
@@ -139,77 +170,74 @@
    "title": "توغلات ومداهمات صهيونية في القنيطرة ودرعا جنوبي سوريا",
    "title_en": "Zionist incursions and raids in Quneitra and Daraa, southern Syria",
    "image": "",
+   "publisher_url": "https://masirahtv.net/post/317363",
    "published_at": "2026-12-30T18:57:59Z",
    "via": "google_news",
-   "emotion": 55,
-   "emotion_label": "charged",
+   "emotion": 65,
+   "emotion_label": "inflammatory",
    "loaded_phrases": [
     {
      "text": "صهيونية",
      "text_en": "Zionist",
-     "why_ar": "وصف أيديولوجي بدلاً من تسمية إسرائيل أو جيشها.",
-     "why_en": "An ideological label used instead of naming Israel or its army."
+     "why_ar": "وصف أيديولوجي بدل اسم الدولة.",
+     "why_en": "Ideological label instead of the state's name."
     }
    ],
-   "framing_ar": "يقدم الحدث كعدوان صهيوني من توغلات ومداهمات دون ذكر إطلاق النار على الدورية.",
-   "framing_en": "Frames the event as Zionist aggression through incursions and raids, without mentioning the fire on the patrol."
+   "framing_ar": "يعرض الحدث كعدوان صهيوني من توغلات ومداهمات.",
+   "framing_en": "Presents the event as Zionist aggression of incursions and raids.",
+   "photo": "",
+   "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "نفذت القوات الإسرائيلية عمليات توغل في ريفي درعا والقنيطرة جنوبي سوريا.",
-   "text_en": "Israeli forces carried out incursions in the Daraa and Quneitra countryside in southern Syria.",
+   "text_ar": "نفذت القوات الإسرائيلية توغلات في ريفي درعا والقنيطرة جنوبي سوريا.",
+   "text_en": "Israeli forces carried out incursions in rural Daraa and Quneitra in southern Syria.",
    "highlights_ar": [
     "القوات الإسرائيلية",
-    "توغل",
     "ريفي درعا والقنيطرة"
    ],
    "highlights_en": [
     "Israeli forces",
-    "incursions",
-    "Daraa and Quneitra countryside"
+    "rural Daraa and Quneitra"
    ]
   },
   {
-   "text_ar": "أسفرت النيران الإسرائيلية عن إصابة مدنيين سوريين.",
-   "text_en": "Israeli fire left Syrian civilians wounded.",
+   "text_ar": "شملت الأحداث قرية عابدين غربي درعا.",
+   "text_en": "The events included the village of Abideen west of Daraa.",
    "highlights_ar": [
-    "إصابة مدنيين سوريين"
+    "قرية عابدين"
    ],
    "highlights_en": [
-    "Syrian civilians wounded"
+    "the village of Abideen"
    ]
   },
   {
-   "text_ar": "أعلن الجيش الإسرائيلي تعرض قواته لإطلاق نار جنوبي سوريا.",
-   "text_en": "The Israeli army said its forces came under fire in southern Syria.",
+   "text_ar": "قال الجيش الإسرائيلي إن قواته تعرضت لإطلاق نار دون إصابات في صفوفها.",
+   "text_en": "The Israeli army said its forces came under fire, with no casualties among them.",
    "highlights_ar": [
     "الجيش الإسرائيلي",
     "لإطلاق نار"
    ],
    "highlights_en": [
-    "Israeli army",
-    "came under fire"
+    "The Israeli army",
+    "under fire"
+   ]
+  },
+  {
+   "text_ar": "أدانت وزارة الخارجية السورية التوغلات ودعت مجلس الأمن إلى التحرك.",
+   "text_en": "Syria's foreign ministry condemned the incursions and called on the Security Council to act.",
+   "highlights_ar": [
+    "وزارة الخارجية السورية",
+    "مجلس الأمن"
+   ],
+   "highlights_en": [
+    "Syria's foreign ministry",
+    "the Security Council"
    ]
   }
  ],
  "disputed_claims": [
-  {
-   "claim_ar": "تعرضت دورية إسرائيلية فعلاً لإطلاق نار من مسلحين، ما أدى إلى تبادل لإطلاق النار.",
-   "claim_en": "An Israeli patrol actually came under fire from gunmen, leading to an exchange of fire.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [
-    "iran-allies"
-   ],
-   "asserted_by_outlets": [
-    "sky-news-arabia"
-   ],
-   "disputed_by_outlets": [
-    "al-mayadeen"
-   ]
-  },
   {
    "claim_ar": "قُتل مواطن سوري بنيران إسرائيلية.",
    "claim_en": "A Syrian citizen was killed by Israeli fire.",
@@ -217,13 +245,53 @@
     "iran-allies"
    ],
    "disputed_by": [
+    "european",
+    "qatar",
     "uae"
    ],
    "asserted_by_outlets": [
     "al-mayadeen"
    ],
    "disputed_by_outlets": [
+    "al-jazeera-arabic",
+    "france-24-arabic",
     "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "المدنيان اختُطفا وليس اعتُقلا.",
+   "claim_en": "The two civilians were abducted rather than arrested.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "european",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "france-24-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "وقع تبادل لإطلاق النار بين الجيش الإسرائيلي ومسلحين في سوريا.",
+   "claim_en": "An exchange of fire took place between the Israeli army and gunmen in Syria.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "iran-allies",
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic",
+    "al-mayadeen"
    ]
   }
  ],
@@ -233,22 +301,26 @@
    "concept_en": "Israeli forces",
    "terms": [
     {
-     "term": "الجيش الإسرائيلي / القوات الإسرائيلية",
-     "term_en": "the Israeli army / Israeli forces",
+     "term": "القوات الإسرائيلية",
+     "term_en": "Israeli forces",
      "camps": [
+      "european",
       "uae"
      ],
      "outlets": [
+      "france-24-arabic",
       "sky-news-arabia"
      ]
     },
     {
-     "term": "الاحتلال",
-     "term_en": "the occupation",
+     "term": "قوات الاحتلال",
+     "term_en": "occupation forces",
      "camps": [
-      "iran-allies"
+      "iran-allies",
+      "qatar"
      ],
      "outlets": [
+      "al-jazeera-arabic",
       "al-mayadeen"
      ]
     },
@@ -265,16 +337,86 @@
    ]
   },
   {
-   "concept_ar": "الضحايا المدنيون",
-   "concept_en": "Civilian casualties",
+   "concept_ar": "احتجاز المدنيين",
+   "concept_en": "Detention of civilians",
    "terms": [
     {
-     "term": "إصابة مواطن",
-     "term_en": "a citizen wounded",
+     "term": "اعتقال",
+     "term_en": "arrest",
      "camps": [
+      "european",
       "uae"
      ],
      "outlets": [
+      "france-24-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "اختطف",
+     "term_en": "abducted",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "رواية الجيش الإسرائيلي",
+   "concept_en": "Israeli army's account",
+   "terms": [
+    {
+     "term": "قال الجيش الإسرائيلي",
+     "term_en": "the Israeli army said",
+     "camps": [
+      "european",
+      "uae"
+     ],
+     "outlets": [
+      "france-24-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "بزعم",
+     "term_en": "claiming",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "تزعم",
+     "term_en": "claims",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الضحية السورية",
+   "concept_en": "Syrian casualty",
+   "terms": [
+    {
+     "term": "إصابات",
+     "term_en": "injuries",
+     "camps": [
+      "european",
+      "qatar",
+      "uae"
+     ],
+     "outlets": [
+      "al-jazeera-arabic",
+      "france-24-arabic",
       "sky-news-arabia"
      ]
     },
@@ -289,89 +431,110 @@
      ]
     }
    ]
-  },
-  {
-   "concept_ar": "رواية الجيش الإسرائيلي عن إطلاق النار",
-   "concept_en": "Israeli army's account of being fired on",
-   "terms": [
-    {
-     "term": "أعلن الجيش الإسرائيلي تعرض دورية تابعة له لإطلاق نار",
-     "term_en": "the Israeli army announced a patrol came under fire",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "sky-news-arabia"
-     ]
-    },
-    {
-     "term": "\"إسرائيل\" تزعم",
-     "term_en": "\"Israel\" claims",
-     "camps": [
-      "iran-allies"
-     ],
-     "outlets": [
-      "al-mayadeen"
-     ]
-    }
-   ]
   }
  ],
  "blame_map": [
   {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "المدنيون في عابدين",
+   "victim_en": "Civilians in Abideen",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
    "camp": "uae",
-   "villain_ar": "القوات الإسرائيلية (وفق بيان دمشق) ومسلحون أطلقوا النار (وفق الرواية الإسرائيلية)",
-   "villain_en": "Israeli forces (per Damascus' statement) and gunmen who opened fire (per the Israeli account)",
-   "victim_ar": "المدنيون السوريون في درعا والقنيطرة",
-   "victim_en": "Syrian civilians in Daraa and Quneitra",
+   "villain_ar": "القوات الإسرائيلية (وفق البيان السوري)",
+   "villain_en": "Israeli forces (per Syrian statement)",
+   "victim_ar": "المدنيون السوريون",
+   "victim_en": "Syrian civilians",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "الاحتلال الإسرائيلي",
+   "villain_en": "The Israeli occupation",
+   "victim_ar": "أهالي عابدين والمدنيون السوريون",
+   "victim_en": "Abideen residents and Syrian civilians",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   },
   {
    "camp": "iran-allies",
-   "villain_ar": "الاحتلال الإسرائيلي / القوات الصهيونية",
-   "villain_en": "The Israeli occupation / Zionist forces",
-   "victim_ar": "المواطنون السوريون في جنوب سوريا",
-   "victim_en": "Syrian citizens in southern Syria",
+   "villain_ar": "الاحتلال الإسرائيلي / الكيان الصهيوني",
+   "villain_en": "The Israeli occupation / Zionist entity",
+   "victim_ar": "المواطنون السوريون",
+   "victim_en": "Syrian citizens",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
  ],
  "conflict_flags": [],
  "quiz": {
-  "article_index": 2,
-  "outlet_id": "al-mayadeen",
+  "article_index": 5,
+  "outlet_id": "al-masirah",
   "camp": "iran-allies",
-  "headline": "\"إسرائيل\" تزعم إطلاق نار نحو قواتها جنوبي سوريا.. واستشهاد مواطن وإصابة آخرين بنيران الاحتلال",
-  "headline_en": "\"Israel\" claims fire toward its forces in southern Syria.. a citizen martyred and others wounded by occupation fire",
-  "why_en": "The headline puts Israel in quotation marks, says it \"claims\" its forces were fired on, calls the dead civilian a \"martyr\" and refers to Israeli forces as \"the occupation\", wording typical of the Iran-aligned camp.",
-  "why_ar": "يضع العنوان كلمة \"إسرائيل\" بين علامتي تنصيص، ويستخدم فعل \"تزعم\"، ويصف القتيل بـ\"الشهيد\"، ويسمي القوات الإسرائيلية \"الاحتلال\"، وهي صياغة شائعة لدى المعسكر المتحالف مع إيران."
+  "headline": "توغلات ومداهمات صهيونية في القنيطرة ودرعا جنوبي سوريا",
+  "headline_en": "Zionist incursions and raids in Quneitra and Daraa, southern Syria",
+  "why_en": "The headline uses the adjective \"Zionist\" (صهيونية) instead of \"Israeli\" and pairs \"incursions\" with \"raids,\" a vocabulary typical of outlets aligned with the Iran-led axis.",
+  "why_ar": "يستخدم العنوان صفة \"صهيونية\" بدلاً من \"إسرائيلية\" ويجمع بين \"توغلات\" و\"مداهمات\"، وهي مفردات شائعة لدى وسائل الإعلام المتوافقة مع محور إيران."
  },
  "visuals": {
-  "summary_en": "The only photos come from Sky News Arabia, which illustrated the story with the Syrian foreign ministry building and with military trucks on a road behind a border fence. Neither photo shows casualties or the clashes themselves.",
-  "summary_ar": "الصور الوحيدة المتاحة من سكاي نيوز عربية، وقد اختارت مبنى وزارة الخارجية السورية وشاحنات عسكرية على طريق خلف سياج حدودي. لا تُظهر أيٌّ من الصورتين ضحايا أو الاشتباكات نفسها.",
+  "summary_en": "France 24 Arabic showed a quiet rural landscape of southern Syria, Sky News Arabia used the Syrian foreign ministry building and a file-style shot of military trucks behind a border fence, and Al Jazeera showed armed soldiers and armoured vehicles stopping a car on a village road. None of the photos show casualties or detentions.",
+  "summary_ar": "عرضت فرانس 24 مشهداً ريفياً هادئاً من جنوب سوريا، واستخدمت سكاي نيوز عربية مبنى وزارة الخارجية السورية ولقطة لشاحنات عسكرية خلف سياج حدودي، بينما أظهرت الجزيرة جنوداً مسلحين وآليات مدرعة يوقفون سيارة على طريق قروي. ولا تُظهر أيٌّ من الصور إصابات أو اعتقالات.",
   "by_camp": [
    {
+    "camp": "european",
+    "line_en": "France 24 Arabic showed a calm landscape of the area, a hill and a lone motorcyclist, with no troops in view.",
+    "line_ar": "عرضت فرانس 24 مشهداً هادئاً للمنطقة يضم تلة وراكب دراجة نارية وحيداً، من دون أي قوات ظاهرة."
+   },
+   {
     "camp": "uae",
-    "line_en": "Sky News Arabia showed the Syrian foreign ministry building and military trucks near a border fence, putting the official response and the military presence forward rather than human loss.",
-    "line_ar": "عرضت سكاي نيوز عربية مبنى وزارة الخارجية السورية وشاحنات عسكرية قرب سياج حدودي، مقدّمةً الموقف الرسمي والوجود العسكري بدلاً من الخسائر البشرية."
+    "line_en": "Sky News Arabia showed the Syrian foreign ministry building and military trucks driving behind a border fence.",
+    "line_ar": "عرضت سكاي نيوز عربية مبنى وزارة الخارجية السورية وشاحنات عسكرية تسير خلف سياج حدودي."
+   },
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera showed armed soldiers with armoured vehicles stopping a civilian car on a village road.",
+    "line_ar": "عرضت الجزيرة جنوداً مسلحين مع آليات مدرعة يوقفون سيارة مدنية على طريق قروي."
    }
   ],
   "images": [
    {
     "article_index": 0,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/3e3ca394-f96a-11f1-8e91-216aed18483f/w:1024/p:16x9/AP26314637376492.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261231-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%88%D8%BA%D9%84-%D8%AC%D9%86%D9%88%D8%A8-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AF%D8%B1%D8%B9%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86",
+    "depicts": [
+     "everyday_life",
+     "other"
+    ],
+    "description_en": "A rural road in southern Syria with a lone motorcyclist, a hill topped with antennas, and wind turbines in the distance.",
+    "description_ar": "طريق ريفي في جنوب سوريا عليه راكب دراجة نارية وحيد، وتلة تعلوها هوائيات، وتوربينات رياح في الأفق.",
+    "emphasis_en": "Puts the geography of the area in front of the reader rather than the incursion itself.",
+    "emphasis_ar": "تضع جغرافيا المنطقة أمام القارئ بدلاً من التوغل نفسه.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 1,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v2/2026/11/14/1904733/1200/630/1-1904733.png",
     "article_url": "https://www.skynewsarabia.com/middle-east/1914736-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B1%D9%8A%D9%81%D9%8A-%D8%AF%D8%B1%D8%B9%D8%A7-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
     "depicts": [
-     "officials",
      "other"
     ],
-    "description_en": "Exterior of the Syrian Ministry of Foreign Affairs and Expatriates building in Damascus under a clear sky.",
-    "description_ar": "واجهة مبنى وزارة الخارجية والمغتربين السورية في دمشق تحت سماء صافية.",
-    "emphasis_en": "Puts the Syrian government's diplomatic condemnation at the centre, not the events on the ground.",
-    "emphasis_ar": "يضع الإدانة الدبلوماسية للحكومة السورية في الواجهة لا الأحداث الميدانية.",
+    "description_en": "The façade of the Syrian Ministry of Foreign Affairs and Expatriates building in Damascus.",
+    "description_ar": "واجهة مبنى وزارة الخارجية والمغتربين السورية في دمشق.",
+    "emphasis_en": "Centres the official Syrian diplomatic condemnation.",
+    "emphasis_ar": "تجعل الإدانة الدبلوماسية الرسمية السورية محور الصورة.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -379,7 +542,7 @@
     "matches_story": "yes"
    },
    {
-    "article_index": 1,
+    "article_index": 2,
     "outlet_id": "sky-news-arabia",
     "camp": "uae",
     "url": "https://www.skynewsarabia.com/images/v1/2026/12/31/1914726/1200/630/1-1914726.JPG",
@@ -387,15 +550,37 @@
     "depicts": [
      "military_hardware"
     ],
-    "description_en": "Three military trucks drive along a rural road seen beyond a barbed-wire border fence.",
-    "description_ar": "ثلاث شاحنات عسكرية تسير على طريق ريفي يظهر خلف سياج حدودي من الأسلاك الشائكة.",
-    "emphasis_en": "Frames the story as a military movement in a border zone, without showing fighting or casualties; it may be a file photo.",
-    "emphasis_ar": "يقدّم القصة كتحرك عسكري في منطقة حدودية دون إظهار قتال أو ضحايا، وقد تكون صورة أرشيفية.",
+    "description_en": "Three military trucks drive along a road beyond a barbed-wire border fence.",
+    "description_ar": "ثلاث شاحنات عسكرية تسير على طريق خلف سياج حدودي من الأسلاك الشائكة.",
+    "emphasis_en": "Shows the event as military movement at a border line.",
+    "emphasis_ar": "تُظهر الحدث بوصفه تحركاً عسكرياً عند خط حدودي.",
     "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
     "matches_story": "unclear"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/08/30-1785665879.jpg?resize=1920%2C1280&quality=80",
+    "article_url": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d9%8a%d8%ae%d8%aa%d8%b7%d9%81-%d9%85%d8%af%d9%86%d9%8a%d9%8a%d9%86-%d9%81%d9%8a?traffic_source=rss",
+    "depicts": [
+     "security_forces",
+     "military_hardware"
+    ],
+    "description_en": "Armed soldiers and armoured vehicles stand around a white civilian car on a village road.",
+    "description_ar": "جنود مسلحون وآليات مدرعة يحيطون بسيارة مدنية بيضاء على طريق قروي.",
+    "emphasis_en": "Puts the presence of troops inside populated rural areas at the centre.",
+    "emphasis_ar": "تضع وجود القوات داخل المناطق الريفية المأهولة في الواجهة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": {
+     "month": "2026-08"
+    },
+    "matches_story": "yes"
    }
   ]
  }

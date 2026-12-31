@@ -1,9 +1,9 @@
 {
  "id": "8457c411f2b4",
- "headline_ar": "هتافات ومظاهر معادية للعرب من مشجعي بيتار القدس تثير إدانات وشكوى إلى فيفا",
- "headline_en": "Anti-Arab chants and displays by Beitar Jerusalem fans spark condemnation and a FIFA complaint",
- "summary_ar": "ردد مشجعو بيتار القدس هتافات ورفعوا مظاهر وُصفت بالعنصرية خلال مباراة في القدس، بينها خنزير مع كوفية ولافتة ضد يائير غولان. ودان مسؤولون إسرائيليون ما جرى وتعهدوا بالحزم، فيما تقدم حزب عربي بشكوى إلى فيفا.",
- "summary_en": "Beitar Jerusalem fans chanted slogans and showed displays described as racist during a match in Jerusalem, including a pig with a keffiyeh and a banner targeting Yair Golan. Israeli officials condemned the incident and pledged firmness, while an Arab party filed a complaint with FIFA.",
+ "headline_ar": "هتافات عنصرية لمشجعي بيتار القدس في مباراة سخنين تثير إدانات رسمية وشكوى إلى الفيفا",
+ "headline_en": "Racist chants by Beitar Jerusalem fans at Sakhnin match draw official condemnation and a FIFA complaint",
+ "summary_ar": "خلال مباراة بيتار القدس وأبناء سخنين في ملعب تيدي، ردد بعض مشجعي بيتار هتافات معادية للعرب وللنائب أحمد الطيبي، ورفعوا لافتة ضد الوزير يائير غولان ودمية خنزير بالكوفية. أدان رئيس الاتحاد الإسرائيلي لكرة القدم ووزير الثقافة والرياضة ما جرى وتعهدا بالرد، فيما تقدم حزب عربي بشكوى إلى الفيفا.",
+ "summary_en": "During the Beitar Jerusalem vs Bnei Sakhnin match at Teddy Stadium, some Beitar fans chanted against Arabs and MK Ahmad Tibi, and displayed a banner against minister Yair Golan and a pig with a keffiyeh. Israel's FA chief and sports minister condemned it and vowed action, while an Arab party filed a complaint with FIFA.",
  "first_seen": "2026-12-30T08:07:25Z",
  "last_updated": "2026-12-30T23:07:56Z",
  "article_count": 5,
@@ -29,9 +29,9 @@
   "note_en": "Covered almost only by Saudi-backed outlets and Israeli outlets.",
   "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الإسرائيلية."
  },
- "emotion_avg": 31,
+ "emotion_avg": 34,
  "emotion_by_camp": {
-  "israel": 31,
+  "israel": 35,
   "saudi-arabia": 30
  },
  "tags": [
@@ -44,7 +44,7 @@
   "إسرائيل",
   "كرة القدم",
   "العنصرية",
-  "المواطنون العرب في إسرائيل"
+  "العرب في إسرائيل"
  ],
  "image": {
   "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1930879.jpeg.webp?VersionId=BmG2w1G6lb_Fgds9_FapvHC1D1Fn3rrK",
@@ -56,49 +56,59 @@
    "outlet_id": "makan-33",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vZ1FBR3g3Vm9jYm84TGYyMTNlbE1qNFhNcTFiXzdZSXNGZFA3T1Zad09DSl92UXpYQ1JRQ1lub25DSmJDcUVsMVFKSjU3dTdDLWtLMEZRSFJOY3FhRkNYeVhqMHNFWk1iUlBvbW4xV3FwU0x5dXdVOEFzbw?oc=5",
    "title": "رئيس اتحاد كرة القدم: سنتعامل بمنتهى الحزم مع مظاهر العنصرية والتحريض",
-   "title_en": "Football Association chairman: We will deal with utmost firmness with manifestations of racism and incitement",
+   "title_en": "Football Association chairman: We will deal with utmost firmness with displays of racism and incitement",
    "image": "",
+   "publisher_url": "https://www.makan.org.il/makan/content/news/makan-news/p-11749/1135362/",
+   "photo": "https://www.kan.org.il/media/ggaj12z2/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d9%85-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a.jpg?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-30T23:07:56Z",
    "via": "google_news",
-   "emotion": 20,
-   "emotion_label": "calm",
+   "emotion": 35,
+   "emotion_label": "charged",
    "loaded_phrases": [
     {
-     "text": "بمنتهى الحزم",
-     "text_en": "with utmost firmness",
-     "why_ar": "يبرز صرامة المؤسسة الرسمية",
-     "why_en": "Highlights the official body's resolve"
+     "text": "بيد من حديد",
+     "text_en": "with an iron fist",
+     "why_ar": "تعبير حاد يبرز الحزم",
+     "why_en": "Forceful phrase stressing toughness"
+    },
+    {
+     "text": "يخدمون بإخلاص أولئك الذين يتربصون بنا سوءًا",
+     "text_en": "faithfully serve those who lie in wait to harm us",
+     "why_ar": "يربط العنصرية بخدمة الخصوم الخارجيين",
+     "why_en": "Links the racists to serving hostile outsiders"
     }
    ],
-   "framing_ar": "يقدم الحادثة من زاوية تعهد الاتحاد الرسمي بالرد الحازم.",
-   "framing_en": "Frames the incident through the federation's pledge of a firm response."
+   "framing_ar": "يقدم الحدث كآفة يواجهها الاتحاد بحزم وتضر بموقف إسرائيل أمام الفيفا.",
+   "framing_en": "Frames the incident as a scourge the FA will tackle firmly and one that harms Israel's case at FIFA."
   },
   {
    "outlet_id": "makan-33",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55QUQ4NFVKc0NfSUpfaDlHVVFEVGF3MzdUT3J4ZVFuRE9EUW5HUWxJVGNRSjA0dGNkd2YtX1ViSlZDdHpRY08xeUx2NEg2RDBnOGY1eWJpTnRaM1hvN3lsOUdXZWFWTnBqMmREdmhyVWR0cTA?oc=5",
    "title": "وزير الثقافة والرياضة كاريف يدين الهتافات العنصرية في ملعب تيدي ويدعو إلى اتخاذ إجراءات رادعة",
-   "title_en": "Culture and Sports Minister Karif condemns racist chants at Teddy Stadium and calls for deterrent measures",
+   "title_en": "Culture and Sports Minister Kariv condemns racist chants at Teddy Stadium and calls for deterrent measures",
    "image": "",
+   "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11749/1135331/",
+   "photo": "https://www.kan.org.il/media/c3xcgo02/%d8%a3%d8%b9%d9%84%d8%a7%d9%85-%d8%ad%d8%b1%d9%83%d8%a9-%d9%83%d8%a7%d8%ae-%d9%81%d9%8a-%d9%85%d8%af%d8%b1%d8%ac%d8%a7%d8%aa-%d8%ac%d9%85%d8%a7%d9%87%d9%8a%d8%b1-%d8%a8%d9%8a%d8%aa%d8%a7%d8%b1-%d9%81%d9%8a-%d9%85%d9%84%d8%b9%d8%a8-%d8%aa%d9%8a%d8%af%d9%8a.jpg?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-30T08:07:25Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "إجراءات رادعة",
-     "text_en": "deterrent measures",
-     "why_ar": "يركز على العقاب والردع الحكومي",
-     "why_en": "Emphasises government punishment and deterrence"
+     "text": "مشهد مقزّز وخطير",
+     "text_en": "a disgusting and dangerous scene",
+     "why_ar": "وصف حاد منقول عن الوزير",
+     "why_en": "Strong quoted description by the minister"
     }
    ],
-   "framing_ar": "يركز على إدانة الحكومة ودعوتها للردع.",
-   "framing_en": "Focuses on government condemnation and calls for deterrence."
+   "framing_ar": "يركز على إدانة الوزير ودعوته لعقوبات رادعة ضمن خطاب التعايش.",
+   "framing_en": "Focuses on the minister's condemnation and call for deterrent penalties within a coexistence message."
   },
   {
    "outlet_id": "asharq-al-awsat",
    "url": "https://aawsat.com/node/5358624",
    "title": "القائمة العربية الموحدة تشكو الاتحاد الإسرائيلي بسبب «العنصرية»",
-   "title_en": "United Arab List complains to FIFA about the Israeli federation over \"racism\"",
+   "title_en": "United Arab List files complaint against Israeli FA over 'racism'",
    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1930879.jpeg.webp?VersionId=BmG2w1G6lb_Fgds9_FapvHC1D1Fn3rrK",
    "published_at": "2026-12-30T20:40:30Z",
    "via": "rss",
@@ -106,27 +116,23 @@
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "«العنصرية»",
-     "text_en": "\"racism\"",
-     "why_ar": "وضع الكلمة بين علامتي تنصيص ينسب الوصف للحزب",
-     "why_en": "Quotation marks attribute the label to the party"
-    },
-    {
      "text": "يتحول الصمت إلى تواطؤ",
      "text_en": "silence turns into complicity",
-     "why_ar": "اقتباس يتهم المؤسسات الرياضية بالتواطؤ",
-     "why_en": "Quoted line accusing sports bodies of complicity"
+     "why_ar": "اتهام منقول للمؤسسات بالتواطؤ",
+     "why_en": "Quoted accusation of institutional complicity"
     }
    ],
-   "framing_ar": "يعرض الحادثة عبر شكوى الحزب العربي ويضعها ضمن نمط اعتداءات على العرب وتقاعس رسمي.",
-   "framing_en": "Presents the incident via the Arab party's complaint, placing it within a pattern of attacks on Arabs and official inaction."
+   "framing_ar": "يقدم الحدث من منظور الشكوى العربية ونمط عنصرية متكرر ضد الأقلية العربية دون رد رسمي.",
+   "framing_en": "Frames the event through the Arab party's complaint and a recurring, unpunished pattern of racism against the Arab minority."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdHZjOTBXVWhaS0FtSEdJclFWdmRnYjl1cWtIU2ctX1VjaEtaQkN4bVZIdS1ucFUxZko4b3RMWlNKYnFNaXNoMjRSNE43U2Z3UjBBV2lNanl1S3J2X2U0LUFJcE9acFZhUHp1Xzd3U19YcnVPcmJsOWlhc2FZaFFOUnBwN3R0ZTRFWk02a2xvTzMxeFY0MHZuWGZQZjM2NnVMTE5Z?oc=5",
    "title": "إساءة للإسلام»..القائمة المشتركة تصعّد ضد بيتار القدس بعد مشهد رأس الخنزير",
-   "title_en": "\"Insult to Islam\"... Joint List escalates against Beitar Jerusalem after pig's head scene",
+   "title_en": "'Insult to Islam'.. Joint List escalates against Beitar Jerusalem after pig head scene",
    "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/artc-351363aa",
+   "photo": "https://cdn.i24news.tv/uploads/87/36/56/8d/d5/f0/62/30/77/cc/7e/21/6c/d2/c1/d5/8736568dd5f0623077cc7e216cd2c1d5.jpg",
    "published_at": "2026-12-30T14:55:16Z",
    "via": "google_news",
    "emotion": 40,
@@ -135,18 +141,18 @@
     {
      "text": "تصعّد",
      "text_en": "escalates",
-     "why_ar": "يصور الحزب العربي طرفاً يصعّد",
-     "why_en": "Casts the Arab party as the one escalating"
+     "why_ar": "يصوّر الشكوى كتصعيد",
+     "why_en": "Casts the complaint as an escalation"
     },
     {
-     "text": "إساءة للإسلام",
-     "text_en": "insult to Islam",
-     "why_ar": "يبرز البعد الديني للحادثة",
-     "why_en": "Foregrounds the religious dimension"
+     "text": "مشهد رأس الخنزير",
+     "text_en": "the pig head scene",
+     "why_ar": "يبرز صورة استفزازية في العنوان",
+     "why_en": "Headlines a provocative image"
     }
    ],
-   "framing_ar": "يركز على رد فعل الحزب العربي بوصفه تصعيداً.",
-   "framing_en": "Focuses on the Arab party's reaction, framed as an escalation."
+   "framing_ar": "يعرض الشكوى والهتافات بالتفصيل إلى جانب اعتذار النادي وإدانة الوزير وأعلام كاخ.",
+   "framing_en": "Details the complaint and chants alongside the club's apology, the minister's condemnation and Kach flags."
   },
   {
    "outlet_id": "i24news-arabic",
@@ -154,82 +160,81 @@
    "title": "دمية خنزير بالكوفية ولافتة ضد غولان.. مشجعو بيتار القدس يشعلون الجدل",
    "title_en": "Pig doll in a keffiyeh and a banner against Golan.. Beitar Jerusalem fans ignite controversy",
    "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/artc-5c8f7c58",
    "published_at": "2026-12-30T11:23:14Z",
    "via": "google_news",
-   "emotion": 40,
+   "emotion": 35,
    "emotion_label": "charged",
    "loaded_phrases": [
     {
      "text": "يشعلون الجدل",
      "text_en": "ignite controversy",
-     "why_ar": "يصف الحادثة كجدل لا كعنصرية صريحة",
-     "why_en": "Describes the incident as controversy rather than explicit racism"
+     "why_ar": "صياغة مثيرة للعنوان",
+     "why_en": "Dramatic headline wording"
     }
    ],
-   "framing_ar": "يقدم المظاهر كمادة مثيرة للجدل دون وصفها بالعنصرية.",
-   "framing_en": "Presents the displays as controversial without labelling them racist."
+   "framing_ar": "يبرز الصور الاستفزازية في المدرجات بوصفها مصدر جدل.",
+   "framing_en": "Highlights the provocative stadium displays as a source of controversy.",
+   "photo": "",
+   "photo_tries": 1
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "ردد مشجعو بيتار القدس هتافات ومظاهر وُصفت بـالعنصرية خلال مباراة في القدس.",
-   "text_en": "Beitar Jerusalem fans displayed chants and symbols described as racist during a match in Jerusalem.",
+   "text_ar": "أقيمت مباراة بيتار القدس وأبناء سخنين مساء الثلاثاء في ملعب تيدي بالقدس.",
+   "text_en": "Beitar Jerusalem played Bnei Sakhnin on Tuesday evening at Teddy Stadium in Jerusalem.",
    "highlights_ar": [
-    "مشجعو بيتار القدس",
-    "العنصرية",
-    "القدس"
+    "بيتار القدس",
+    "أبناء سخنين",
+    "ملعب تيدي"
    ],
    "highlights_en": [
-    "Beitar Jerusalem fans",
-    "racist",
-    "Jerusalem"
+    "Beitar Jerusalem",
+    "Bnei Sakhnin",
+    "Teddy Stadium"
    ]
   },
   {
-   "text_ar": "تضمنت المظاهر خنزيراً مع كوفية ولافتة ضد يائير غولان.",
-   "text_en": "The displays included a pig with a keffiyeh and a banner against Yair Golan.",
+   "text_ar": "ردد بعض مشجعي بيتار هتافات عنصرية ضد العرب وضد النائب أحمد الطيبي.",
+   "text_en": "Some Beitar fans chanted racist slogans against Arabs and against MK Ahmad Tibi.",
    "highlights_ar": [
-    "خنزيراً مع كوفية",
-    "لافتة ضد يائير غولان"
+    "هتافات عنصرية ضد العرب",
+    "أحمد الطيبي"
    ],
    "highlights_en": [
-    "a pig with a keffiyeh",
-    "a banner against Yair Golan"
+    "racist slogans against Arabs",
+    "Ahmad Tibi"
    ]
   },
   {
-   "text_ar": "أثارت الحادثة إدانات ومطالب بإجراءات ضد المسؤولين عنها.",
-   "text_en": "The incident drew condemnation and calls for action against those responsible.",
+   "text_ar": "رُفعت في المدرجات مواد مسيئة استهدفت وزير الأمن الداخلي يائير غولان وتضمنت خنزيراً وكوفية على علم إسرائيل.",
+   "text_en": "Offensive displays in the stands targeted internal security minister Yair Golan and featured a pig and a keffiyeh on an Israeli flag.",
    "highlights_ar": [
-    "إدانات",
-    "بإجراءات"
+    "يائير غولان",
+    "خنزيراً وكوفية"
    ],
    "highlights_en": [
-    "condemnation",
-    "action"
+    "Yair Golan",
+    "pig and a keffiyeh"
+   ]
+  },
+  {
+   "text_ar": "تقدم حزب عربي في الكنيست بـشكوى إلى الفيفا يطالب بـتحقيق وعقوبات.",
+   "text_en": "An Arab party in the Knesset filed a complaint with FIFA demanding an investigation and sanctions.",
+   "highlights_ar": [
+    "شكوى إلى الفيفا",
+    "تحقيق وعقوبات"
+   ],
+   "highlights_en": [
+    "complaint with FIFA",
+    "investigation and sanctions"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "الاتحاد الإسرائيلي لكرة القدم تقاعس عن التصدي لحوادث عنصرية متكررة ولم يتخذ إجراءات تأديبية.",
-   "claim_en": "The Israel Football Association has failed to act against repeated racist incidents and took no disciplinary measures.",
-   "asserted_by": [
-    "saudi-arabia"
-   ],
-   "disputed_by": [
-    "israel"
-   ],
-   "asserted_by_outlets": [
-    "asharq-al-awsat"
-   ],
-   "disputed_by_outlets": [
-    "makan-33"
-   ]
-  },
-  {
-   "claim_ar": "الحزب الذي صعّد ضد بيتار هو القائمة العربية الموحدة (راعم).",
-   "claim_en": "The party that took action against Beitar is the United Arab List (Ra'am).",
+   "claim_ar": "الشكوى قدمها حزب القائمة العربية الموحدة (راعم)",
+   "claim_en": "The complaint was filed by the United Arab List (Ra'am)",
    "asserted_by": [
     "saudi-arabia"
    ],
@@ -244,62 +249,48 @@
    ]
   },
   {
-   "claim_ar": "شملت الهتافات «نحن نكره كل العرب» و«الموت لأحمد الطيبي» وإساءات للنبي محمد.",
-   "claim_en": "The chants included 'We hate all Arabs', 'Death to Ahmad Tibi' and insults to the Prophet Muhammad.",
+   "claim_ar": "صُوّر الوزير غولان في الملصق بزي ضابط نازي",
+   "claim_en": "Minister Golan was depicted in a Nazi officer's uniform",
    "asserted_by": [
     "saudi-arabia"
    ],
-   "disputed_by": [],
+   "disputed_by": [
+    "israel"
+   ],
    "asserted_by_outlets": [
     "asharq-al-awsat"
    ],
-   "disputed_by_outlets": []
+   "disputed_by_outlets": [
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "المؤسسات الكروية الإسرائيلية تتقاعس عن التصدي للعنصرية المتكررة",
+   "claim_en": "Israeli football bodies fail to act against recurring racism",
+   "asserted_by": [
+    "israel",
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat",
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "makan-33"
+   ]
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "رمز الخنزير المعروض",
-   "concept_en": "The pig display",
+   "concept_ar": "اسم المدينة",
+   "concept_en": "Name of the city",
    "terms": [
     {
-     "term": "كوفية فلسطينية تحمل صورة خنزير",
-     "term_en": "Palestinian keffiyeh bearing a pig image",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    },
-    {
-     "term": "رأس الخنزير",
-     "term_en": "the pig's head",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
-      "i24news-arabic"
-     ]
-    },
-    {
-     "term": "دمية خنزير بالكوفية",
-     "term_en": "pig doll in a keffiyeh",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
-      "i24news-arabic"
-     ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "وصف ما جرى",
-   "concept_en": "Describing the incident",
-   "terms": [
-    {
-     "term": "الهتافات العنصرية",
-     "term_en": "the racist chants",
+     "term": "أورشليم القدس",
+     "term_en": "Jerusalem (Urshalim al-Quds, Hebrew-derived name)",
      "camps": [
       "israel"
      ],
@@ -308,34 +299,26 @@
      ]
     },
     {
-     "term": "«العنصرية»",
-     "term_en": "\"racism\" (in quotation marks)",
+     "term": "القدس",
+     "term_en": "Jerusalem (al-Quds)",
      "camps": [
+      "israel",
       "saudi-arabia"
      ],
      "outlets": [
-      "asharq-al-awsat"
-     ]
-    },
-    {
-     "term": "يشعلون الجدل",
-     "term_en": "ignite controversy",
-     "camps": [
-      "israel"
-     ],
-     "outlets": [
+      "asharq-al-awsat",
       "i24news-arabic"
      ]
     }
    ]
   },
   {
-   "concept_ar": "الحزب العربي المشتكي",
-   "concept_en": "The complaining Arab party",
+   "concept_ar": "العداء للمسلمين",
+   "concept_en": "Hostility toward Muslims",
    "terms": [
     {
-     "term": "القائمة العربية الموحدة",
-     "term_en": "United Arab List",
+     "term": "كراهية الإسلام",
+     "term_en": "hatred of Islam",
      "camps": [
       "saudi-arabia"
      ],
@@ -344,8 +327,8 @@
      ]
     },
     {
-     "term": "القائمة المشتركة",
-     "term_en": "Joint List",
+     "term": "الإسلاموفوبيا",
+     "term_en": "Islamophobia",
      "camps": [
       "israel"
      ],
@@ -359,33 +342,33 @@
  "blame_map": [
   {
    "camp": "israel",
-   "villain_ar": "مشجعو بيتار القدس الذين رددوا هتافات عنصرية",
-   "villain_en": "Beitar Jerusalem fans who chanted racist slogans",
-   "victim_ar": "لا أحد بشكل صريح",
-   "victim_en": "none",
-   "hero_ar": "رئيس اتحاد الكرة ووزير الثقافة والرياضة المتعهدان بالحزم",
-   "hero_en": "The FA chairman and the culture and sports minister pledging firm action"
+   "villain_ar": "بعض مشجعي بيتار القدس العنصريين",
+   "villain_en": "Some racist Beitar Jerusalem fans",
+   "victim_ar": "العرب والنائب الطيبي والوزير غولان وصورة الكرة الإسرائيلية",
+   "victim_en": "Arabs, MK Tibi, minister Golan and Israeli football's image",
+   "hero_ar": "رئيس الاتحاد زوارتس والوزير كاريف المتعهدان بالحزم",
+   "hero_en": "FA chief Zvarts and minister Kariv vowing firm action"
   },
   {
    "camp": "saudi-arabia",
-   "villain_ar": "مشجعو بيتار والاتحاد الإسرائيلي لتقاعسه",
-   "villain_en": "Beitar fans and the Israel Football Association for its inaction",
-   "victim_ar": "الأقلية العربية في إسرائيل والنائب أحمد الطيبي والمسلمون",
-   "victim_en": "Israel's Arab minority, MK Ahmad Tibi and Muslims",
-   "hero_ar": "القائمة العربية الموحدة التي اشتكت إلى فيفا",
-   "hero_en": "The United Arab List, which complained to FIFA"
+   "villain_ar": "مشجعو بيتار والاتحاد الإسرائيلي المتقاعس",
+   "villain_en": "Beitar fans and the inactive Israeli FA",
+   "victim_ar": "الأقلية العربية والمسلمون والنائب الطيبي",
+   "victim_en": "The Arab minority, Muslims and MK Tibi",
+   "hero_ar": "القائمة العربية الموحدة",
+   "hero_en": "The United Arab List"
   }
  ],
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (The incident took place at an Israeli stadium, and Israeli sports and government bodies are called on to act).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحادثة وقعت في ملعب إسرائيلي، ومؤسسات رياضية وحكومية إسرائيلية مطالبة بالتحرك)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's FA and government ministers are actors and targets of the complaint).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الاتحاد الإسرائيلي ووزراء الحكومة أطراف في الحدث ومستهدفون بالشكوى)."
   },
   {
    "outlet_id": "makan-33",
-   "reason_en": "Backed by the Israeli state, a party to this story (The incident took place at an Israeli stadium, and Israeli sports and government bodies are called on to act).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الحادثة وقعت في ملعب إسرائيلي، ومؤسسات رياضية وحكومية إسرائيلية مطالبة بالتحرك)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel's FA and government ministers are actors and targets of the complaint).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (الاتحاد الإسرائيلي ووزراء الحكومة أطراف في الحدث ومستهدفون بالشكوى)."
   }
  ],
  "quiz": {
@@ -393,21 +376,64 @@
   "outlet_id": "asharq-al-awsat",
   "camp": "saudi-arabia",
   "headline": "القائمة العربية الموحدة تشكو الاتحاد الإسرائيلي بسبب «العنصرية»",
-  "headline_en": "United Arab List complains to FIFA about the Israeli federation over \"racism\"",
+  "headline_en": "United Arab List files complaint against Israeli FA over 'racism'",
   "why_en": "The headline places the word racism in quotation marks and frames the story around an Arab party's complaint against the 'Israeli federation', describing Israel from an outside perspective rather than quoting Israeli officials.",
   "why_ar": "يضع العنوان كلمة العنصرية بين علامتي تنصيص ويركز على شكوى حزب عربي ضد «الاتحاد الإسرائيلي»، أي أنه يصف إسرائيل من منظور خارجي بدلاً من نقل تصريحات المسؤولين الإسرائيليين."
  },
  "visuals": {
-  "summary_en": "The only photo, from Asharq Al-Awsat, shows the FIFA logo at its headquarters, putting the institutional complaint rather than the fans or the stadium in front of the reader.",
-  "summary_ar": "الصورة الوحيدة، من الشرق الأوسط، تُظهر شعار فيفا في مقره، فتضع الشكوى المؤسسية في الواجهة بدلاً من المشجعين أو الملعب.",
+  "summary_en": "Israeli outlets showed both an official reacting (the FA chief) and the fans themselves, including the pig-head-in-keffiyeh display, while the Saudi outlet used a generic FIFA headquarters photo that points to the complaint rather than the stadium scene.",
+  "summary_ar": "عرضت المنافذ الإسرائيلية مسؤولاً يتعامل مع الحدث (رئيس الاتحاد) والمشجعين أنفسهم، ومنهم مجسّم رأس الخنزير بالكوفية، بينما استخدم المنفذ السعودي صورة عامة لمقر الفيفا تحيل إلى الشكوى لا إلى مشهد الملعب.",
   "by_camp": [
    {
+    "camp": "israel",
+    "line_en": "Makan 33 and i24NEWS showed the FA chief, a stadium full of Beitar flags, and the pig-head-in-keffiyeh display itself.",
+    "line_ar": "عرضت مكان 33 وi24NEWS رئيس الاتحاد ومدرجاً مليئاً بأعلام بيتار ومجسّم رأس الخنزير بالكوفية نفسه."
+   },
+   {
     "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed the FIFA headquarters sign, highlighting the complaint to the governing body.",
-    "line_ar": "عرضت الشرق الأوسط لافتة مقر فيفا، مبرزةً الشكوى المقدمة إلى الهيئة الكروية."
+    "line_en": "Asharq Al-Awsat used a file photo of the FIFA headquarters sign, focusing on the complaint body rather than the incident.",
+    "line_ar": "استخدمت الشرق الأوسط صورة أرشيفية للافتة مقر الفيفا، مركّزة على جهة الشكوى لا على الحادثة."
    }
   ],
   "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/ggaj12z2/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d9%85-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a.jpg?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/makan/content/news/makan-news/p-11749/1135362/",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Close-up portrait of a bald man in glasses and a blue suit with a football association pin, looking serious.",
+    "description_ar": "صورة مقرّبة لرجل أصلع يرتدي نظارة وبدلة زرقاء مع شارة اتحاد كرة القدم، بملامح جادة.",
+    "emphasis_en": "Puts the official response and the FA chief's resolve at the centre.",
+    "emphasis_ar": "تضع الرد الرسمي وحزم رئيس الاتحاد في الواجهة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/c3xcgo02/%d8%a3%d8%b9%d9%84%d8%a7%d9%85-%d8%ad%d8%b1%d9%83%d8%a9-%d9%83%d8%a7%d8%ae-%d9%81%d9%8a-%d9%85%d8%af%d8%b1%d8%ac%d8%a7%d8%aa-%d8%ac%d9%85%d8%a7%d9%87%d9%8a%d8%b1-%d8%a8%d9%8a%d8%aa%d8%a7%d8%b1-%d9%81%d9%8a-%d9%85%d9%84%d8%b9%d8%a8-%d8%aa%d9%8a%d8%af%d9%8a.jpg?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11749/1135331/",
+    "depicts": [
+     "crowds_protest"
+    ],
+    "description_en": "A packed stand of Beitar Jerusalem fans waving Israeli flags and yellow club flags and scarves.",
+    "description_ar": "مدرج مكتظ بمشجعي بيتار القدس يلوّحون بالأعلام الإسرائيلية وأعلام النادي الصفراء والأوشحة.",
+    "emphasis_en": "Shows the fan group behind the chants as a large, flag-waving crowd.",
+    "emphasis_ar": "تُظهر جمهور المشجعين المرتبط بالهتافات حشداً كبيراً يلوّح بالأعلام.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
    {
     "article_index": 2,
     "outlet_id": "asharq-al-awsat",
@@ -417,11 +443,30 @@
     "depicts": [
      "other"
     ],
-    "description_en": "The FIFA logo on a stone wall at the entrance of its headquarters.",
-    "description_ar": "شعار فيفا على جدار حجري عند مدخل مقره.",
-    "emphasis_en": "Puts the FIFA complaint and the governing body at the centre, not the chants or the fans.",
-    "emphasis_ar": "يضع الشكوى إلى فيفا والهيئة الكروية في المركز، لا الهتافات أو المشجعين.",
+    "description_en": "The FIFA logo on a stone wall at the entrance of its headquarters building.",
+    "description_ar": "شعار الفيفا على جدار حجري عند مدخل مبنى مقرها.",
+    "emphasis_en": "Points the reader to FIFA as the body receiving the complaint; a generic file photo, not the match.",
+    "emphasis_ar": "توجّه القارئ إلى الفيفا بوصفها الجهة المتلقية للشكوى؛ صورة أرشيفية عامة لا علاقة مباشرة لها بالمباراة.",
     "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/87/36/56/8d/d5/f0/62/30/77/cc/7e/21/6c/d2/c1/d5/8736568dd5f0623077cc7e216cd2c1d5.jpg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/artc-351363aa",
+    "depicts": [
+     "crowds_protest"
+    ],
+    "description_en": "In the stands, a pig-head mask draped in a black-and-white keffiyeh is held up beside a fan whose face is blurred.",
+    "description_ar": "في المدرجات، مجسّم رأس خنزير ملفوف بكوفية سوداء وبيضاء مرفوع بجانب مشجّع مموّه الوجه.",
+    "emphasis_en": "Puts the offensive display itself in front of the reader.",
+    "emphasis_ar": "تضع المشهد المسيء نفسه أمام القارئ.",
+    "intensity": 1,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,

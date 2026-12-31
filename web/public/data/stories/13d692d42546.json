@@ -1,0 +1,347 @@
+{
+ "id": "13d692d42546",
+ "headline_ar": "مسؤولون إسرائيليون يدينون الاعتداءات والتحريض ضد المواطنين العرب",
+ "headline_en": "Israeli officials condemn attacks and incitement against Arab citizens",
+ "summary_ar": "أدان الرئيس الإسرائيلي ووزير والمستشارة القانونية للحكومة اعتداءات وهتافات «الموت للعرب» ضد المواطنين العرب في إسرائيل. وتفيد التغطية بأن الشرطة تلاحق المحرضين عبر شبكات التواصل. وتربط «الشرق الأوسط» تصاعد الهجمات بوصول حكومة آيزنكوت المدعومة من نواب عرب إلى السلطة.",
+ "summary_en": "Israel's president, a minister and the government's legal adviser condemned attacks and 'Death to Arabs' chants targeting Arab citizens in Israel. Coverage says police are pursuing online inciters. Asharq Al-Awsat links the rise in attacks to the arrival of the Eisenkot government, which is backed by Arab MPs.",
+ "first_seen": "2026-12-29T10:22:06Z",
+ "last_updated": "2026-12-30T20:39:52Z",
+ "article_count": 4,
+ "outlet_count": 3,
+ "coverage": {
+  "saudi-arabia": 1,
+  "israel": 3
+ },
+ "missing_camps": [
+  "qatar",
+  "uae",
+  "iran-allies",
+  "european",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "saudi-arabia",
+   "israel"
+  ],
+  "note_en": "Covered almost only by Saudi-backed outlets and Israeli outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 29,
+ "emotion_by_camp": {
+  "saudi-arabia": 25,
+  "israel": 30
+ },
+ "tags": [
+  "Israel",
+  "Arab citizens",
+  "Racism",
+  "Incitement"
+ ],
+ "tags_ar": [
+  "إسرائيل",
+  "المواطنون العرب",
+  "العنصرية",
+  "التحريض"
+ ],
+ "image": {
+  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1930870.jpeg.webp?VersionId=aCyJUQRi4rlRU7A.CzsivyeceInywlBU",
+  "outlet_id": "asharq-al-awsat",
+  "article_url": "https://aawsat.com/node/5358623"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5358623",
+   "title": "الرئيس الإسرائيلي يندد بالهجمات التي تتعرّض لها الأقلية العربية",
+   "title_en": "Israeli president denounces attacks on the Arab minority",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1930870.jpeg.webp?VersionId=aCyJUQRi4rlRU7A.CzsivyeceInywlBU",
+   "published_at": "2026-12-30T20:39:52Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "«المقزّزة»",
+     "text_en": "'disgusting'",
+     "why_ar": "وصف حاد منقول عن هرتسوغ",
+     "why_en": "Strong descriptor quoted from Herzog"
+    },
+    {
+     "text": "مناخ من الخوف",
+     "text_en": "a climate of fear",
+     "why_ar": "تعبير يبرز معاناة الضحايا",
+     "why_en": "Phrase stressing victims' distress"
+    }
+   ],
+   "framing_ar": "يقدم الحدث كإدانة رسمية لتمييز مزمن ضد الأقلية العربية مع إبراز انتقاد الضحايا للسلطات وربطه بالصراع السياسي مع نتنياهو.",
+   "framing_en": "Frames it as official condemnation of long-standing discrimination, highlighting victims' criticism of authorities and the political feud with Netanyahu."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTnBlR0RJa1NnZmVtQ2tMc04za1JSSFM5cWdpT3FnaFFYWlNxYXNPajFFV004OTNWN3FSeGJYenBZYWIzc012V0NPSGp3cElIblNaVHdRMWJUV0JsYXZfQjFzVjJWampWbkVMTjBfOXVyT2c0SW9qYWg1LVNka2NuSFFJc0J1WVRnLW5hMTVkdnNzOUVyVFJjRTBrclF5ZlpqM3lDWXBMaVJrR2tWeWJpRVI1WWt4SGV5bUh6Z0NoeVZyN1loMHNaNDh1Q0d0Y1h6ZHhJWFJuM1dMcFQzMVUwNkh6c2hvblFFdVhkZEpkdFcyNERORlNRTDREc2ZUTjA2ZUtTdF94cnNNZGFvX25odlZreXNLakpYZzIwdjg2dGh0ZFhB?oc=5",
+   "title": "الشرطة الإسرائيلية تلاحق محرّضي «الموت للعرب» عبر شبكات التواصل",
+   "title_en": "Israeli police pursue 'Death to Arabs' inciters on social media",
+   "image": "",
+   "published_at": "2026-12-30T08:44:02Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "محرّضي",
+     "text_en": "inciters",
+     "why_ar": "يصنف الفاعلين كمحرضين",
+     "why_en": "Labels the actors as inciters"
+    }
+   ],
+   "framing_ar": "يركز على تحرك الشرطة لملاحقة المحرضين.",
+   "framing_en": "Focuses on police action against inciters."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yTE9qU3hFRlNuSkpxTHJRMldLYkFISGxub2hvemJ3RG5jbHYxUWJIQktubVU4NTlXY09aT0dOd1NMNHJZc2F6NjNEcmlhdzJwSUlXQ0NucFFka0d2bTFGU1dzMTB5ajgxalJDdWVHQVZJZlFoVUQtSy1jMA?oc=5",
+   "title": "الوزير يورام كوهين: العنف ضد المواطنين العرب هو إرهاب، وعلى الشاباك التصدي له",
+   "title_en": "Minister Yoram Cohen: Violence against Arab citizens is terrorism, and the Shin Bet must confront it",
+   "image": "",
+   "published_at": "2026-12-29T22:59:58Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "إرهاب",
+     "text_en": "terrorism",
+     "why_ar": "تصنيف العنف ضد العرب إرهاباً",
+     "why_en": "Classifies violence against Arabs as terrorism"
+    }
+   ],
+   "framing_ar": "يقدم العنف ضد العرب كتهديد أمني يستدعي تدخل الشاباك.",
+   "framing_en": "Frames violence against Arabs as a security threat requiring Shin Bet action."
+  },
+  {
+   "outlet_id": "makan-33",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwcVBfemhsclRKSHdmZV9CWGlWQU9US3VLd1d3aDE0OXRTakJ3WU9yX2IwV09LTmdhN0dSRmpNNlRnRENXQjFrajN1Z3phNFRzeVlFV2tfeDFqdGt2MlNhMllWTHFoNWJQWGZSTlBFVVNxcVE?oc=5",
+   "title": "المستشارة القانونية للحكومة: هتافات الموت للعرب تحريض خطير",
+   "title_en": "Government legal adviser: 'Death to Arabs' chants are dangerous incitement",
+   "image": "",
+   "published_at": "2026-12-29T10:22:06Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "تحريض خطير",
+     "text_en": "dangerous incitement",
+     "why_ar": "توصيف قانوني حاد للهتافات",
+     "why_en": "Sharp legal characterization of the chants"
+    }
+   ],
+   "framing_ar": "يقدم الهتافات كمخالفة قانونية خطيرة من منظور المؤسسة القضائية.",
+   "framing_en": "Frames the chants as a serious legal offence from the judicial establishment's view."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "مسؤولون إسرائيليون رسميون أدانوا الاعتداءات والتحريض ضد المواطنين العرب.",
+   "text_en": "Senior Israeli officials condemned attacks and incitement against Arab citizens.",
+   "highlights_ar": [
+    "مسؤولون إسرائيليون رسميون",
+    "المواطنين العرب"
+   ],
+   "highlights_en": [
+    "Senior Israeli officials",
+    "Arab citizens"
+   ]
+  },
+  {
+   "text_ar": "هتافات «الموت للعرب» جزء من الظاهرة التي جرت إدانتها.",
+   "text_en": "'Death to Arabs' chants are part of the phenomenon being condemned.",
+   "highlights_ar": [
+    "«الموت للعرب»"
+   ],
+   "highlights_en": [
+    "'Death to Arabs'"
+   ]
+  },
+  {
+   "text_ar": "المسؤولون دعوا السلطات والأجهزة الأمنية إلى التصدي للظاهرة.",
+   "text_en": "Officials called on authorities and security services to confront the phenomenon.",
+   "highlights_ar": [
+    "السلطات والأجهزة الأمنية"
+   ],
+   "highlights_en": [
+    "authorities and security services"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "استجابة السلطات للاعتداءات غير كافية",
+   "claim_en": "The authorities' response to the attacks has been insufficient",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "نتنياهو حرّض على الكراهية ضد العرب باتهام نوابهم بدعم الإرهاب، بحسب الحكومة الجديدة",
+   "claim_en": "Netanyahu incited hatred against Arabs by accusing their MPs of supporting terrorism, according to the new government",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "العرب في إسرائيل",
+   "concept_en": "Arabs in Israel",
+   "terms": [
+    {
+     "term": "الأقلية العربية",
+     "term_en": "the Arab minority",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "المواطنين العرب",
+     "term_en": "Arab citizens",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الاعتداءات على العرب",
+   "concept_en": "The attacks on Arabs",
+   "terms": [
+    {
+     "term": "الهجمات المقززة",
+     "term_en": "disgusting attacks",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "إرهاب",
+     "term_en": "terrorism",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    },
+    {
+     "term": "تحريض خطير",
+     "term_en": "dangerous incitement",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "makan-33"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "مرتكبو الاعتداءات العنصرية، ونتنياهو بحسب اتهام الحكومة",
+   "villain_en": "Perpetrators of racist attacks; Netanyahu per the government's accusation",
+   "victim_ar": "الأقلية العربية في إسرائيل",
+   "victim_en": "The Arab minority in Israel",
+   "hero_ar": "الرئيس هرتسوغ",
+   "hero_en": "President Herzog"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "المحرضون ومرتكبو العنف ضد العرب",
+   "villain_en": "Inciters and perpetrators of violence against Arabs",
+   "victim_ar": "المواطنون العرب",
+   "victim_en": "Arab citizens",
+   "hero_ar": "الشرطة والوزير والمستشارة القانونية",
+   "hero_en": "Police, the minister and the legal adviser"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "i24news-arabic",
+   "reason_en": "Backed by the Israeli state, a party to this story (Israeli state institutions are the ones condemning and tasked with confronting the attacks).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (مؤسسات الدولة الإسرائيلية هي الجهة المُدينة والمطالَبة بالتصدي للاعتداءات)."
+  },
+  {
+   "outlet_id": "makan-33",
+   "reason_en": "Backed by the Israeli state, a party to this story (Israeli state institutions are the ones condemning and tasked with confronting the attacks).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (مؤسسات الدولة الإسرائيلية هي الجهة المُدينة والمطالَبة بالتصدي للاعتداءات)."
+  }
+ ],
+ "quiz": {
+  "article_index": 0,
+  "outlet_id": "asharq-al-awsat",
+  "camp": "saudi-arabia",
+  "headline": "الرئيس الإسرائيلي يندد بالهجمات التي تتعرّض لها الأقلية العربية",
+  "headline_en": "Israeli president denounces attacks on the Arab minority",
+  "why_en": "The headline calls Arab citizens of Israel \"the Arab minority,\" an outside regional framing, while the other headlines use the Israeli official term \"Arab citizens\" and name specific Israeli institutions.",
+  "why_ar": "يصف العنوان المواطنين العرب في إسرائيل بـ«الأقلية العربية»، وهي صياغة من منظور خارجي إقليمي، بينما تستخدم العناوين الأخرى المصطلح الرسمي الإسرائيلي «المواطنين العرب» وتسمّي مؤسسات إسرائيلية بعينها."
+ },
+ "visuals": {
+  "summary_en": "Only Asharq Al-Awsat's photo is available: it illustrates the story with a calm portrait of Israel's president speaking at the World Economic Forum, putting the official condemnation rather than the attacks themselves in front of the reader.",
+  "summary_ar": "الصورة الوحيدة المتاحة من الشرق الأوسط، وهي صورة هادئة للرئيس الإسرائيلي يتحدث في المنتدى الاقتصادي العالمي، فتضع الإدانة الرسمية لا الاعتداءات نفسها أمام القارئ.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed Israel's president speaking at a Davos forum, centring the official voice condemning the attacks.",
+    "line_ar": "عرضت الشرق الأوسط الرئيس الإسرائيلي متحدثاً في منتدى دافوس، فأبرزت الصوت الرسمي المندد بالاعتداءات."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1930870.jpeg.webp?VersionId=aCyJUQRi4rlRU7A.CzsivyeceInywlBU",
+    "article_url": "https://aawsat.com/node/5358623",
+    "depicts": [
+     "officials"
+    ],
+    "description_en": "Israeli President Isaac Herzog, wearing a yellow ribbon pin, gestures while speaking on a World Economic Forum stage.",
+    "description_ar": "الرئيس الإسرائيلي إسحاق هرتسوغ، وعلى سترته شارة صفراء، يشير بيده أثناء حديثه على منصة المنتدى الاقتصادي العالمي.",
+    "emphasis_en": "Puts the official who issued the condemnation at the centre, not the victims or the incidents.",
+    "emphasis_ar": "تضع المسؤول الذي أصدر الإدانة في المقدمة، لا الضحايا أو الحوادث.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}

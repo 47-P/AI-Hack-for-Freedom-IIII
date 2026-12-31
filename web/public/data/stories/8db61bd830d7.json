@@ -1,0 +1,489 @@
+{
+ "id": "8db61bd830d7",
+ "headline_ar": "قصف حي سكني في تعز: اتهامات للحوثيين ونفي قاطع منهم",
+ "headline_en": "Residential district in Taiz shelled: Houthis accused, issue categorical denial",
+ "summary_ar": "تعرّض حي أم القرى في تعز لقصف أسفر، وفق السلطات المحلية، عن قتيل و52 مصاباً، واتهمت السلطات جماعة الحوثي بإطلاق صاروخ باليستي. ونفت القوات التابعة للحوثيين نفياً قاطعاً إطلاق أي صاروخ نحو المدينة، فيما أشارت تغطية أخرى إلى رد الحوثيين على تدوينات للسفارة الأمريكية بشأن تعز.",
+ "summary_en": "Um al-Qura district in Taiz was shelled, leaving one dead and 52 injured according to local authorities, who accused the Houthis of firing a ballistic missile. Houthi-aligned forces categorically denied firing any missile at the city, while other coverage noted a Houthi response to US embassy posts about Taiz.",
+ "first_seen": "2026-12-30T02:40:23Z",
+ "last_updated": "2026-12-31T03:00:00Z",
+ "article_count": 5,
+ "outlet_count": 5,
+ "coverage": {
+  "iran-allies": 2,
+  "qatar": 2,
+  "united-states": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "uae",
+  "israel",
+  "european",
+  "independent"
+ ],
+ "blindspot": null,
+ "emotion_avg": 31,
+ "emotion_by_camp": {
+  "iran-allies": 32,
+  "qatar": 40,
+  "united-states": 10
+ },
+ "tags": [
+  "Yemen",
+  "Taiz",
+  "Houthis",
+  "Civilians"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "تعز",
+  "الحوثيون",
+  "المدنيون"
+ ],
+ "image": {
+  "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/yemen-9-1798655245.jpg?resize=1920%2C1280&quality=80",
+  "outlet_id": "al-jazeera-arabic",
+  "article_url": "https://www.aljazeera.net/news/2026/12/31/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%b1%d9%83%d8%a7%d9%85-%d9%88%d8%a3%d8%b3%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d9%82%d8%b5%d9%81-%d8%ad%d9%8a-%d8%a3%d9%85?traffic_source=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16SGcxS0pJTmF2NlZEb0J6bE55Q2Nkekd1SGJTZjBBYTNJTHlWTHhfSUNDNWs5VEZzZFN3bmRFRFB6SEZkODVySQ?oc=5",
+   "title": "القوات المسلحة اليمنية تؤكد نفيها القاطع لاستهداف مدينة تعز بأي صاروخ باليستي",
+   "title_en": "Yemeni Armed Forces affirm categorical denial of targeting Taiz with any ballistic missile",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/317376",
+   "published_at": "2026-12-31T03:00:00Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "القوات المسلحة اليمنية",
+     "text_en": "Yemeni Armed Forces",
+     "why_ar": "تقدّم الحوثيين بوصفهم جيش الدولة",
+     "why_en": "Presents the Houthis as the national army"
+    }
+   ],
+   "framing_ar": "يقدّم الحدث عبر نفي الحوثيين فقط.",
+   "framing_en": "Frames the event solely through the Houthi denial.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOHItYW01TkJtVHpWekZ3bmZZcmxnNzBJUjFHdGVmSmZXLVp3VHhpdjBfT2tPTkdWZUhaZFNpaHBydzVueVdGc29iN1FJOUQ4aGFfcDkwYVVDNG95UzBjOEw4cUU5RS1vem5SaWRDLV9sYUJGcGtqaHV3djJoRE53WUN2UjE0WmdzWWxKVzVHbHJMdkk?oc=5",
+   "title": "قصف حوثي على حيّ سكني في تعز",
+   "title_en": "Houthi shelling on a residential district in Taiz",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/sites/default/files/pdf-imports/31-12-2026/global-Fullpaper.pdf",
+   "published_at": "2026-12-31T01:00:26Z",
+   "via": "google_news",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينسب القصف مباشرة إلى الحوثيين دون ذكر النفي.",
+   "framing_en": "Attributes the shelling directly to the Houthis without the denial.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2026/12/31/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%b1%d9%83%d8%a7%d9%85-%d9%88%d8%a3%d8%b3%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d9%82%d8%b5%d9%81-%d8%ad%d9%8a-%d8%a3%d9%85?traffic_source=rss",
+   "title": "بين الركام وأَسرّة المستشفى.. قصف حي أم القرى يضاعف معاناة سكان تعز",
+   "title_en": "Between rubble and hospital beds.. shelling of Um al-Qura district doubles Taiz residents' suffering",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/yemen-9-1798655245.jpg?resize=1920%2C1280&quality=80",
+   "published_at": "2026-12-30T18:48:02Z",
+   "via": "rss",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "يطوّقها الحصار الحوثي",
+     "text_en": "encircled by the Houthi siege",
+     "why_ar": "يؤطر المدينة كضحية حصار حوثي",
+     "why_en": "Frames the city as victim of a Houthi siege"
+    },
+    {
+     "text": "تتوارى طفولة الصغار خلف ملامح الذعر",
+     "text_en": "the children's childhood hides behind features of terror",
+     "why_ar": "لغة عاطفية تركز على معاناة الأطفال",
+     "why_en": "Emotive language centred on children's suffering"
+    },
+    {
+     "text": "مجزرة",
+     "text_en": "massacre",
+     "why_ar": "وصف مقتبس شديد الوقع",
+     "why_en": "Highly charged quoted label"
+    }
+   ],
+   "framing_ar": "قصة إنسانية تحمّل الحوثيين المسؤولية مع ذكر نفيهم باقتضاب.",
+   "framing_en": "Human-interest story blaming the Houthis, noting their denial briefly."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxQcWxhTG1kdWNCbjZrUHFDNWl3UjVmMGI4ZTBpYjJMQ1ZFRkV3MzJNam1ZMHViTTdsSWkyMVVDRjg4b0l3d1dEMlRxMnVoMWh4LTRhLU9ZbHJmR3VRYUg3Y05xNldvU3BNZkJRZ3Ywa3B1M0ZsakdMRUphSlBhOVJ3dWVRbHBHSmd4QWhWX0pTSHdFc1ZtY1JuMmpHaXJSU0RHVFAwNTF2Z182dTJ1WnZWcnUxa09ZckJfV0pCOENHZGZUVVRVa2c2RmdzYl9UMDFudVlVZklCeFFZcy1qQ3NxdEw5ckItUjBZejg3a2syektqY1BRcTg0RUlJZ3cyM0F6aVNXbDItUkR1V2hzd2hqREhwWWlsSWg2QTI2Rl8wLXp2Wld6dW1ROU5udVIyampSRjQ3cndSTnN6cGlocF9iTWV5SFQxZ2VMaW9Fa1llRkZCRnpwdXlxdUltSDRvS2NNYTVJU2V1UWhUbUxYUnhCTWJ3ZmMxeGtDRGxoV2I4N2NOY2E2S0RZVGljYmdubms3UWh1OVlMb2Jsc1VFVVJQRWpYSEV1LW1pLXJCNm1GdmVQSWVaYm4yNnBrbDFwVmMxc2dXaExEWkwyV1RhVVV3dDFkWFhTc1NRTUczUDhueDhQMFJDR0s4dy1DWEZTVlFTZG1WRGZubkI4UHJKd1FSdg?oc=5",
+   "title": "القوات المسلحة اليمنية تنفي نفياً قاطعاً استهداف مدينة تعز بصاروخ باليستي",
+   "title_en": "Yemeni Armed Forces categorically deny targeting Taiz with a ballistic missile",
+   "image": "",
+   "publisher_url": "https://staging-ar.almayadeen.net/news/politics/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A%D8%A9-%D8%AA%D9%86%D9%81%D9%8A-%D9%86%D9%81%D9%8A%D8%A7-%D9%82%D8%A7%D8%B7%D8%B9%D8%A7-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AA%D8%B9%D8%B2-%D8%A8%D8%B5%D8%A7",
+   "photo": "https://media-front.almayadeen.net/media/image/2025/9/24/3a846f76-e568-48e7-bd54-ca42d461bc13.jpg?v=4&width=1000",
+   "published_at": "2026-12-30T15:33:37Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "مزاعم",
+     "text_en": "claims",
+     "why_ar": "يشكك في رواية الطرف الآخر",
+     "why_en": "Casts doubt on the other side's account"
+    },
+    {
+     "text": "رداً على عدوانها",
+     "text_en": "in response to its aggression",
+     "why_ar": "يصف العمليات السعودية بالعدوان",
+     "why_en": "Labels Saudi operations as aggression"
+    },
+    {
+     "text": "خسائر مدنية فادحة",
+     "text_en": "heavy civilian losses",
+     "why_ar": "ينقل اللوم عن الخسائر إلى الغارات السعودية",
+     "why_en": "Shifts blame for losses to Saudi airstrikes"
+    }
+   ],
+   "framing_ar": "ينفي الاتهام ويحوّل التركيز إلى الغارات السعودية على تعز.",
+   "framing_en": "Denies the charge and redirects focus to Saudi strikes on Taiz."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFZhQkM4bmZLeXVXeDdkQzdJVWVvYVJSOFAxd0lrTXRCcGZXWWVzcEFnZXVVWHV2RU11Yzd3X3VfR3cyNXpuV2ZQcFZMTmh1c2dQSjFXVm1hVERNSTgwcGQ2LVIzNWhfa3I3aElaMTNVUUpxVGRVZjE0QW56UTN0aVFXQWZDUUVHbmc?oc=5",
+   "title": "الحوثيون يردون بعد تدوينات السفارة الأمريكية عن تعز",
+   "title_en": "Houthis respond after US embassy posts about Taiz",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/30/houthi-response-us-embassy-x",
+   "published_at": "2026-12-30T02:40:23Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يؤطر القصة كسجال بين الحوثيين والسفارة الأمريكية.",
+   "framing_en": "Frames the story as an exchange between the Houthis and the US embassy.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "وُجّهت اتهامات باستهداف مدينة تعز بقصف صاروخي باليستي.",
+   "text_en": "Accusations were made that Taiz city was targeted with a ballistic missile strike.",
+   "highlights_ar": [
+    "مدينة تعز",
+    "صاروخي باليستي"
+   ],
+   "highlights_en": [
+    "Taiz city",
+    "ballistic missile"
+   ]
+  },
+  {
+   "text_ar": "الحوثيون نفوا مسؤوليتهم عن استهداف تعز.",
+   "text_en": "The Houthis denied responsibility for targeting Taiz.",
+   "highlights_ar": [
+    "الحوثيون",
+    "استهداف تعز"
+   ],
+   "highlights_en": [
+    "Houthis",
+    "targeting Taiz"
+   ]
+  },
+  {
+   "text_ar": "صدر النفي يوم الأربعاء على لسان المتحدث يحيى سريع.",
+   "text_en": "The denial was issued on Wednesday by spokesman Yahya Saree.",
+   "highlights_ar": [
+    "يوم الأربعاء",
+    "يحيى سريع"
+   ],
+   "highlights_en": [
+    "Wednesday",
+    "Yahya Saree"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الحوثيون قصفوا حي أم القرى بصاروخ باليستي وأحياء أخرى بالمدفعية",
+   "claim_en": "The Houthis struck Um al-Qura with a ballistic missile and other districts with artillery",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "al-araby-tv-al-araby-al-jadeed",
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ]
+  },
+  {
+   "claim_ar": "القوات اليمنية لم تطلق أي صاروخ نحو تعز طوال المراحل الماضية وتحرص على سلامة المدنيين",
+   "claim_en": "Yemeni forces never fired any missile at Taiz and are keen on civilian safety",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "al-araby-tv-al-araby-al-jadeed",
+    "al-jazeera-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الخسائر المدنية في تعز ناجمة عن أكثر من 100 غارة سعودية",
+   "claim_en": "Civilian losses in Taiz stem from more than 100 Saudi airstrikes",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic"
+   ]
+  },
+  {
+   "claim_ar": "حصار حوثي على تعز يسبب نقصاً حاداً في الأدوية",
+   "claim_en": "A Houthi siege of Taiz causes severe medicine shortages",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "تسمية قوات الحوثيين",
+   "concept_en": "Naming the Houthi forces",
+   "terms": [
+    {
+     "term": "القوات المسلحة اليمنية",
+     "term_en": "Yemeni Armed Forces",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "جماعة الحوثي",
+     "term_en": "Houthi group",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "حوثي",
+     "term_en": "Houthi",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-araby-tv-al-araby-al-jadeed"
+     ]
+    },
+    {
+     "term": "الحوثيون",
+     "term_en": "the Houthis",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "اتهام الحوثيين بالقصف",
+   "concept_en": "Accusation of Houthi shelling",
+   "terms": [
+    {
+     "term": "مزاعم / ادعاء",
+     "term_en": "claims / allegation",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "اتهمت السلطات المحلية",
+     "term_en": "local authorities accused",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الطرف المقابل للحوثيين",
+   "concept_en": "The Houthis' opponents",
+   "terms": [
+    {
+     "term": "الطرف الآخر / القوات المدعومة سعودياً",
+     "term_en": "the other side / Saudi-backed forces",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "السلطات المحلية",
+     "term_en": "local authorities",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "iran-allies",
+   "villain_ar": "القوات السعودية و\"الطرف الآخر\"",
+   "villain_en": "Saudi forces and \"the other side\"",
+   "victim_ar": "المدنيون اليمنيون",
+   "victim_en": "Yemeni civilians",
+   "hero_ar": "القوات المسلحة اليمنية",
+   "hero_en": "Yemeni Armed Forces"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "جماعة الحوثي",
+   "villain_en": "The Houthi group",
+   "victim_ar": "سكان تعز وأطفالها",
+   "victim_en": "Taiz residents and children",
+   "hero_ar": "الأطباء والمسعفون",
+   "hero_en": "Doctors and medics"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Houthis accused of the shelling and denying it).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون متهمون بالقصف وينفونه)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Houthis accused of the shelling and denying it).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (الحوثيون متهمون بالقصف وينفونه)."
+  }
+ ],
+ "quiz": {
+  "article_index": 0,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "القوات المسلحة اليمنية تؤكد نفيها القاطع لاستهداف مدينة تعز بأي صاروخ باليستي",
+  "headline_en": "Yemeni Armed Forces affirm categorical denial of targeting Taiz with any ballistic missile",
+  "why_en": "The headline calls the Houthi forces \"the Yemeni Armed Forces\" and leads with their categorical denial, which is the name and emphasis used by outlets aligned with the Houthi side.",
+  "why_ar": "يسمّي العنوان قوات الحوثيين \"القوات المسلحة اليمنية\" ويتصدّره نفيها القاطع، وهي التسمية والأولوية التي تعتمدها المنابر المتوافقة مع الحوثيين."
+ },
+ "visuals": {
+  "summary_en": "Al Jazeera Arabic showed the aftermath on a damaged Taiz street, with debris, a wrecked van and gathered residents, while Al-Mayadeen showed the Yemeni Armed Forces spokesman at a podium, putting the denial rather than the scene at the front.",
+  "summary_ar": "عرضت الجزيرة آثار القصف في شارع متضرر بتعز، مع ركام وحافلة محطمة وسكان متجمعين، بينما عرضت الميادين متحدث القوات المسلحة اليمنية خلف منصة، فقدّمت النفي بدلاً من موقع الحدث.",
+  "by_camp": [
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera Arabic showed the damaged residential street and the crowd gathered at the cordoned-off site.",
+    "line_ar": "عرضت الجزيرة الشارع السكني المتضرر والحشد المتجمع عند الموقع المطوّق."
+   },
+   {
+    "camp": "iran-allies",
+    "line_en": "Al-Mayadeen showed the Houthi-aligned armed forces spokesman delivering a statement, matching its denial headline.",
+    "line_ar": "عرضت الميادين متحدث القوات المسلحة التابعة للحوثيين يلقي بياناً، بما يتوافق مع عنوان النفي."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 2,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/yemen-9-1798655245.jpg?resize=1920%2C1280&quality=80",
+    "article_url": "https://www.aljazeera.net/news/2026/12/31/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%b1%d9%83%d8%a7%d9%85-%d9%88%d8%a3%d8%b3%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d9%82%d8%b5%d9%81-%d8%ad%d9%8a-%d8%a3%d9%85?traffic_source=rss",
+    "depicts": [
+     "destruction",
+     "crowds_protest",
+     "everyday_life"
+    ],
+    "description_en": "Residents, including young people, gather on a debris-strewn street behind police tape next to a wrecked white van.",
+    "description_ar": "سكان بينهم شبان يتجمعون في شارع مليء بالركام خلف شريط أمني بجوار حافلة بيضاء محطمة.",
+    "emphasis_en": "Puts the physical damage to a residential neighbourhood and its shaken residents at the centre.",
+    "emphasis_ar": "يضع الضرر المادي في حي سكني وحال سكانه في صدارة المشهد.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "al-mayadeen",
+    "camp": "iran-allies",
+    "url": "https://media-front.almayadeen.net/media/image/2025/9/24/3a846f76-e568-48e7-bd54-ca42d461bc13.jpg?v=4&width=1000",
+    "article_url": "https://staging-ar.almayadeen.net/news/politics/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A%D8%A9-%D8%AA%D9%86%D9%81%D9%8A-%D9%86%D9%81%D9%8A%D8%A7-%D9%82%D8%A7%D8%B7%D8%B9%D8%A7-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AA%D8%B9%D8%B2-%D8%A8%D8%B5%D8%A7",
+    "depicts": [
+     "officials",
+     "security_forces"
+    ],
+    "description_en": "A uniformed military spokesman speaks at a podium labelled 'Spokesman of the Yemeni Armed Forces' in front of the Yemeni emblem and flag.",
+    "description_ar": "متحدث عسكري بزي رسمي يتحدث خلف منصة كُتب عليها «متحدث القوات المسلحة اليمنية» أمام الشعار والعلم اليمنيين.",
+    "emphasis_en": "Puts the official voice of the accused side and its denial in front of the reader.",
+    "emphasis_ar": "يقدّم للقارئ الصوت الرسمي للطرف المتهم ونفيه.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}
