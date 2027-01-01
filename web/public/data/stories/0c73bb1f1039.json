@@ -1,0 +1,313 @@
+{
+ "id": "0c73bb1f1039",
+ "headline_ar": "سنتكوم تصادر عملات مشفرة مرتبطة بإيران وتوزع أموالها على عسكريين أمريكيين",
+ "headline_en": "CENTCOM seizes Iran-linked cryptocurrency and distributes the funds to US service members",
+ "summary_ar": "أعلنت القيادة المركزية الأمريكية مصادرة عملات مشفرة مرتبطة بإيران، وتوزيع أموالها على عسكريين أمريكيين. وعلّق وزير الخزانة الأمريكي على الإعلان. وأوردت الشرق الأوسط أن القيمة نحو 475 مليون دولار، وأن التوزيع يتم تنفيذاً لأحكام قضائية فيدرالية.",
+ "summary_en": "US Central Command announced the seizure of Iran-linked cryptocurrency and the distribution of the funds to US military personnel. The US Treasury Secretary commented on the announcement. Asharq Al-Awsat put the total at about $475 million and said the payouts follow federal court rulings.",
+ "first_seen": "2026-12-31T20:00:48Z",
+ "last_updated": "2027-01-01T04:23:46Z",
+ "article_count": 3,
+ "outlet_count": 2,
+ "coverage": {
+  "united-states": 2,
+  "saudi-arabia": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "uae",
+  "iran-allies",
+  "israel",
+  "european",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "saudi-arabia",
+   "united-states"
+  ],
+  "note_en": "Covered almost only by Saudi-backed outlets and US-based outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 17,
+ "emotion_by_camp": {
+  "united-states": 10,
+  "saudi-arabia": 30
+ },
+ "tags": [
+  "Iran",
+  "United States",
+  "Sanctions",
+  "Cryptocurrency"
+ ],
+ "tags_ar": [
+  "إيران",
+  "الولايات المتحدة",
+  "العقوبات",
+  "العملات المشفرة"
+ ],
+ "image": {
+  "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1932022.jpeg.webp?VersionId=230rs1lPFvPNUneF55qQmSJ1mg.HWaU8",
+  "outlet_id": "asharq-al-awsat",
+  "article_url": "https://aawsat.com/node/5359021"
+ },
+ "articles": [
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOXFiSlk1Q2xyNE9DQzhtaFBSVjZZclNmSmhORmJlUHZpODNwd3ZWZFhCQTMzdkRDT21OYmhRUkR0T0dwSFJyelRXVGRoYXhvWDFrVURYeWF0WTRDN3hSc2l0UWhTUUg3bGpqZDhTRzV1ZElhckx4SUE0Q0Y5TXJKYzNwRXNLRjZFcmp1SnUzSTUxZDdQT0FtV2lOX25SLU9vZ2ZmWmx6V2E3SXc?oc=5",
+   "title": "وزير الخزانة الأمريكي يعلق على توزيع أموال عملات مشفرة مصادرة من إيران على جنود الجيش الأمريكي",
+   "title_en": "US Treasury Secretary comments on distributing crypto funds seized from Iran to US Army soldiers",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2027/01/01/iran-crypto-treasury-secretary-scott-bessent-reaction",
+   "published_at": "2027-01-01T04:23:46Z",
+   "via": "google_news",
+   "emotion": 8,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يقدّم الخبر بوصفه تعليقاً رسمياً من وزير الخزانة على إجراء حكومي.",
+   "framing_en": "Frames the story as an official Treasury comment on a government action.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOE1VSEs0eXBBaVNraDJsRnVpY0JJcXRWTS1tdjNzVzFoRzdvZy1PZC1jZ2dVUTVpaklLX1pYek5NUUp0QjNTVnVSQkt0TXVTUjJsbUJUTEQ0YTNINHFzaEJ4Q3VmeEZYY21rYW5TdWtNZjBuRHJPMDBKQi1Rejlha0tZRWQ4eEJvelFTTVlQN0cwako2eGpwQ0xYclJoSmRGWkNhdElnNUlPeVVSVVdBSFNoeHhWYjU5MUZoZ3FlZE1xYXhmcUFj?oc=5",
+   "title": "أمريكا توزع على جنودها \"أموال عملات مشفرة إيرانية مُصادرة\"",
+   "title_en": "America distributes \"seized Iranian cryptocurrency funds\" to its soldiers",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2027/01/01/centcom-announces-distribution-of-funds-from-seized-iranian-cryptocurrency",
+   "published_at": "2027-01-01T01:28:43Z",
+   "via": "google_news",
+   "emotion": 12,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يعرض التوزيع كإجراء أمريكي مع وضع وصف الأموال بين علامتي تنصيص للإسناد.",
+   "framing_en": "Presents the distribution as a US action, putting the description of the funds in quotation marks as attribution.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5359021",
+   "title": "«سنتكوم»: مصادرة 475 مليون دولار من العملات المشفرة الإيرانية",
+   "title_en": "CENTCOM: $475 million in Iranian cryptocurrency seized",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1932022.jpeg.webp?VersionId=230rs1lPFvPNUneF55qQmSJ1mg.HWaU8",
+   "published_at": "2026-12-31T20:00:48Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "«تمويل الإرهاب العالمي»",
+     "text_en": "\"financing global terrorism\"",
+     "why_ar": "وصف منقول عن سنتكوم يجرّم إيران دون رأي مقابل.",
+     "why_en": "A CENTCOM label casting Iran as a terror sponsor, quoted without a counter-view."
+    },
+    {
+     "text": "أعزائي لصوص (الحرس الثوري): لن نتوقف أبداً",
+     "text_en": "Dear IRGC thieves: we will never stop",
+     "why_ar": "تعبير ساخر وعدائي من وزير الخزانة منقول حرفياً.",
+     "why_en": "A mocking, hostile line from the Treasury Secretary, quoted verbatim."
+    },
+    {
+     "text": "الأبطال الأميركيين",
+     "text_en": "American heroes",
+     "why_ar": "وصف تمجيدي للمستفيدين منقول عن قائد سنتكوم.",
+     "why_en": "A glorifying label for the recipients, quoted from the CENTCOM commander."
+    }
+   ],
+   "framing_ar": "يعرض الحدث من منظور بيانات سنتكوم والخزانة كجزء من حملة ضغط اقتصادي على إيران وتعويض لضحايا هجماتها.",
+   "framing_en": "Frames the event through CENTCOM and Treasury statements as part of an economic pressure campaign on Iran and compensation for victims of its attacks."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "صادرت الولايات المتحدة عملات مشفرة مرتبطة بإيران.",
+   "text_en": "The United States seized Iran-linked cryptocurrency.",
+   "highlights_ar": [
+    "الولايات المتحدة",
+    "عملات مشفرة"
+   ],
+   "highlights_en": [
+    "United States",
+    "cryptocurrency"
+   ]
+  },
+  {
+   "text_ar": "تُوزَّع الأموال المصادرة على عسكريين أمريكيين.",
+   "text_en": "The seized funds are being distributed to US military personnel.",
+   "highlights_ar": [
+    "عسكريين أمريكيين"
+   ],
+   "highlights_en": [
+    "US military personnel"
+   ]
+  },
+  {
+   "text_ar": "علّق وزير الخزانة الأمريكي على توزيع الأموال.",
+   "text_en": "The US Treasury Secretary commented on the distribution of the funds.",
+   "highlights_ar": [
+    "وزير الخزانة الأمريكي"
+   ],
+   "highlights_en": [
+    "US Treasury Secretary"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "المستفيدون أكثر من 1300 عسكري ومتعاقد مدني وعائلات قتلى تضرروا من هجمات برعاية إيرانية، تنفيذاً لأحكام خمس دعاوى فيدرالية.",
+   "claim_en": "The recipients are 1,300+ service members, civilian contractors and families of the dead harmed by Iran-sponsored attacks, under rulings in five federal lawsuits.",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "cnn-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الأموال المصادرة",
+   "concept_en": "The seized funds",
+   "terms": [
+    {
+     "term": "\"أموال عملات مشفرة إيرانية مُصادرة\"",
+     "term_en": "\"seized Iranian cryptocurrency funds\" (in quotation marks)",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "أصول العملات الرقمية المرتبطة بإيران",
+     "term_en": "Iran-linked digital currency assets",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "المستفيدون من الأموال",
+   "concept_en": "Recipients of the funds",
+   "terms": [
+    {
+     "term": "جنودها / جنود الجيش الأمريكي",
+     "term_en": "its soldiers / US Army soldiers",
+     "camps": [
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic"
+     ]
+    },
+    {
+     "term": "الأبطال الأميركيين والعائلات المتضررة",
+     "term_en": "American heroes and affected families",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "إيران والحرس الثوري (وفق مسؤولين أمريكيين)",
+   "villain_en": "Iran and the IRGC (per US officials)",
+   "victim_ar": "عسكريون أمريكيون وعائلات القتلى في هجمات برعاية إيرانية",
+   "victim_en": "US service members and families of those killed in Iran-sponsored attacks",
+   "hero_ar": "سنتكوم ووزارة الخزانة الأمريكية",
+   "hero_en": "CENTCOM and the US Treasury"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "cnn-arabic",
+  "camp": "united-states",
+  "headline": "أمريكا توزع على جنودها \"أموال عملات مشفرة إيرانية مُصادرة\"",
+  "headline_en": "America distributes \"seized Iranian cryptocurrency funds\" to its soldiers",
+  "why_en": "The headline frames the story from the US side as \"America distributes to its soldiers\" and puts \"seized Iranian cryptocurrency funds\" in quotation marks, attributing the characterization to the source.",
+  "why_ar": "يصوغ العنوان الخبر من الجانب الأمريكي بعبارة \"أمريكا توزع على جنودها\"، ويضع عبارة \"أموال عملات مشفرة إيرانية مُصادرة\" بين علامتي تنصيص، فينسب هذا الوصف إلى المصدر."
+ },
+ "blindspot_check": {
+  "checked": true,
+  "found": [],
+  "blindspot": {
+   "kind": "only",
+   "camps": [
+    "saudi-arabia",
+    "united-states"
+   ],
+   "note_en": "Covered almost only by Saudi-backed outlets and US-based outlets. Our search of the other outlets we track found no report.",
+   "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الأمريكية. ولم يعثر بحثنا في بقية الوسائل التي نتابعها على أي تقرير عنها."
+  },
+  "missing_camps": [
+   "qatar",
+   "uae",
+   "iran-allies",
+   "israel",
+   "european",
+   "independent"
+  ]
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat illustrated the crypto seizure with a portrait of a four-star US Navy officer, name tape \"Cooper\", speaking on a ship's radio. This puts the American military command, rather than Iran or the money itself, in front of the reader.",
+  "summary_ar": "اختارت الشرق الأوسط صورة لضابط بحري أمريكي برتبة أربع نجوم، يحمل شريط اسم «كوبر»، يتحدث عبر جهاز لاسلكي على متن سفينة. وبذلك تضع القيادة العسكرية الأمريكية في الواجهة، لا إيران ولا الأموال نفسها.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed a senior US military commander aboard a ship, framing the story around CENTCOM's authority.",
+    "line_ar": "عرضت الشرق الأوسط قائداً عسكرياً أمريكياً رفيعاً على متن سفينة، مؤطّرةً الخبر حول سلطة سنتكوم."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 2,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1932022.jpeg.webp?VersionId=230rs1lPFvPNUneF55qQmSJ1mg.HWaU8",
+    "article_url": "https://aawsat.com/node/5359021",
+    "depicts": [
+     "officials",
+     "security_forces"
+    ],
+    "description_en": "A four-star US Navy officer with the name tape \"Cooper\" speaks into a handset on a ship's bridge, with sailors behind him.",
+    "description_ar": "ضابط في البحرية الأمريكية برتبة أربع نجوم يحمل شريط اسم «كوبر» يتحدث عبر سماعة لاسلكية على جسر سفينة، وخلفه بحارة.",
+    "emphasis_en": "Puts the US military command and its operational authority at the centre of the story.",
+    "emphasis_ar": "تضع القيادة العسكرية الأمريكية وسلطتها العملياتية في صدارة الخبر.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

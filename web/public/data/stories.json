@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:02:07Z",
+ "generated_at": "2027-01-01T07:10:53Z",
  "window_hours": 48,
  "stories": [
   {
@@ -52,6 +52,63 @@
    }
   },
   {
+   "id": "63c417e370a4",
+   "headline_ar": "تركيا تعلن إخراج منظومات إس-400 الروسية وواشنطن ترحب وتربط رفع العقوبات بالتحقق",
+   "headline_en": "Turkey says S-400s have left; Washington welcomes move and ties sanctions relief to verification",
+   "summary_ar": "أعلنت وزارة الدفاع التركية أن منظومات إس-400 الروسية غادرت أراضيها، دون الكشف عن الدولة التي نُقلت إليها لاعتبارات أمنية. رحّب السفير الأميركي توم براك بالخطوة، مؤكداً أن واشنطن ستتحقق منها قبل النظر في رفع العقوبات وعودة تركيا إلى برنامج إف-35 عبر مسارين يتطلبان مشاركة الكونغرس.",
+   "summary_en": "Turkey's defence ministry announced that Russian S-400 systems have left the country, declining to name the recipient for security reasons. US Ambassador Tom Barrack welcomed the step, saying Washington will verify it before sanctions relief and Turkey's F-35 eligibility proceed on two tracks requiring Congress.",
+   "first_seen": "2026-12-30T10:32:31Z",
+   "last_updated": "2027-01-01T01:39:38Z",
+   "article_count": 8,
+   "outlet_count": 8,
+   "coverage": {
+    "saudi-arabia": 1,
+    "united-states": 2,
+    "uae": 2,
+    "european": 1,
+    "iran-allies": 1,
+    "israel": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "qatar"
+    ],
+    "note_en": "Widely covered, but not by Qatari-backed outlets.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+   },
+   "emotion_avg": 13,
+   "emotion_by_camp": {
+    "saudi-arabia": 20,
+    "united-states": 15,
+    "uae": 10,
+    "european": 10,
+    "iran-allies": 20,
+    "israel": 5
+   },
+   "tags": [
+    "Turkey",
+    "United States",
+    "Russia",
+    "Defence"
+   ],
+   "tags_ar": [
+    "تركيا",
+    "الولايات المتحدة",
+    "روسيا",
+    "الدفاع"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v2/2025/12/18/1840904/1200/630/1-1840904.jpeg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914899-%D8%AA%D8%B1%D8%AD%D9%8A%D8%A8-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A8%D8%AA%D8%AE%D9%84%D9%8A-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A7%D8%AA-%D8%A5%D8%B3-400-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9"
+   }
+  },
+  {
    "id": "cb504c163e25",
    "headline_ar": "أنصار حزب الله يحتجون على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
    "headline_en": "Hezbollah supporters protest referral of Dahr al-Baidar explosives case to the Judicial Council",
@@ -99,43 +156,43 @@
    }
   },
   {
-   "id": "4bc9c04af98d",
-   "headline_ar": "ترامب يدرس استئناف الضربات العسكرية على إيران",
-   "headline_en": "Trump weighs resuming military strikes on Iran",
-   "summary_ar": "عقد الرئيس الأميركي دونالد ترامب اجتماعاً مع كبار مستشاريه للأمن القومي في مارالاغو لبحث استئناف الضربات على إيران، في ظل هجمات إيرانية على السفن في مضيق هرمز وحصار بحري أميركي. وأفادت التغطية بأنه لم يتخذ قراراً بعد، فيما التقى نائبه فانس وفداً إسرائيلياً برئاسة نيتسان ألون، وتستعد إسرائيل لاحتمال التصعيد.",
-   "summary_en": "Donald Trump met his top national security advisers at Mar-a-Lago to discuss resuming strikes on Iran, amid Iranian attacks on ships in the Strait of Hormuz and a US naval blockade. Coverage says he has not yet decided, while Vice President Vance met an Israeli delegation led by Nitzan Alon and Israel prepares for possible escalation.",
-   "first_seen": "2026-12-30T16:21:50Z",
-   "last_updated": "2026-12-31T19:40:54Z",
-   "article_count": 12,
+   "id": "a6dcef50c896",
+   "headline_ar": "تقارير: ترامب يدرس استئناف الضربات على إيران بعد اجتماع مارالاغو",
+   "headline_en": "Reports: Trump weighs renewed strikes on Iran after Mar-a-Lago meeting",
+   "summary_ar": "أفادت تقارير إعلامية أميركية بأن الرئيس ترامب عقد اجتماعاً مع فريقه للأمن القومي في مارالاغو يوم الأربعاء لبحث استئناف العمل العسكري ضد إيران. ولم يُتخذ قرار نهائي بعد، وتتباين التغطيات في أسباب الخطوة ودور إسرائيل فيها.",
+   "summary_en": "US media reported that President Trump met his national security team at Mar-a-Lago on Wednesday to discuss resuming military action against Iran. No final decision has been made, and coverage differs on the reasons and on Israel's role.",
+   "first_seen": "2026-12-31T04:40:39Z",
+   "last_updated": "2027-01-01T02:34:25Z",
+   "article_count": 10,
    "outlet_count": 7,
    "coverage": {
-    "uae": 4,
     "saudi-arabia": 1,
-    "european": 2,
+    "qatar": 1,
+    "united-states": 2,
     "israel": 3,
-    "united-states": 2
+    "european": 2,
+    "uae": 1
    },
    "missing_camps": [
-    "qatar",
     "iran-allies",
     "independent"
    ],
    "blindspot": {
     "kind": "ignored",
     "camps": [
-     "qatar",
      "iran-allies"
     ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets and outlets aligned with Iran and its allies.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
+    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها."
    },
    "emotion_avg": 20,
    "emotion_by_camp": {
-    "uae": 21,
-    "saudi-arabia": 20,
-    "european": 10,
-    "israel": 30,
-    "united-states": 12
+    "saudi-arabia": 40,
+    "qatar": 25,
+    "united-states": 10,
+    "israel": 22,
+    "european": 12,
+    "uae": 20
    },
    "tags": [
     "Iran",
@@ -150,25 +207,220 @@
     "مضيق هرمز"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v2/2025/06/15/1803163/1200/630/1-1803163.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914900-%D8%B9%D9%88%D8%AF%D8%A9-%D8%AE%D9%8A%D8%A7%D8%B1-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE"
+    "url": "https://s.france24.com/media/display/4c2a9598-04fe-11f2-bac6-59ec80bf33d0/w:1024/p:16x9/AR-20261231-081628-082209-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A5%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86"
    }
   },
   {
-   "id": "63c417e370a4",
-   "headline_ar": "تركيا تعلن إخراج منظومات إس-400 الروسية من أراضيها دون كشف وجهتها",
-   "headline_en": "Turkey announces removal of Russian S-400 systems from its territory without naming destination",
-   "summary_ar": "أعلنت وزارة الدفاع التركية مغادرة منظومات إس-400 الروسية أراضي البلاد، وأبلغ الوزير يشار غولر نظيره الأمريكي بذلك، دون الكشف عن الوجهة. وتأمل أنقرة أن تمهد الخطوة لرفع العقوبات الأمريكية والعودة إلى برنامج مقاتلات إف-35. ورحب السفير الأمريكي توم باراك بالخطوة، مؤكدا أن واشنطن ستتحقق منها.",
-   "summary_en": "Turkey's Defence Ministry announced that Russian S-400 systems have left the country, and Minister Yaşar Güler informed his US counterpart, without disclosing the destination. Ankara hopes the move will lead to lifting US sanctions and a return to the F-35 programme. US Ambassador Tom Barrack welcomed the step and said Washington would verify it.",
-   "first_seen": "2026-12-30T10:32:31Z",
-   "last_updated": "2026-12-31T18:54:14Z",
-   "article_count": 9,
-   "outlet_count": 7,
+   "id": "b30151a14ade",
+   "headline_ar": "ترامب: لم أتخذ قراراً بعد بشأن استئناف الضربات على إيران",
+   "headline_en": "Trump: no decision yet on resuming strikes on Iran",
+   "summary_ar": "قال الرئيس الأمريكي دونالد ترامب إنه لم يتخذ قراراً بشأن استئناف الضربات على إيران، وإنه لا يوجد شيء وشيك لكن إيران «لا تتصرف بشكل جيد». جاء ذلك بعد اجتماع مع كبار مستشاريه للأمن القومي في مارالاغو لبحث الخيارات. وردّ مسؤولون إيرانيون بتأكيد جاهزية قواتهم والتحذير من رد واسع.",
+   "summary_en": "US President Donald Trump said he has not decided whether to resume strikes on Iran, saying nothing is imminent but Iran is \"not behaving well\". This followed a meeting with his top national security advisers at Mar-a-Lago to discuss options. Iranian officials responded by stressing their forces' readiness and warning of a broad response.",
+   "first_seen": "2026-12-31T19:40:54Z",
+   "last_updated": "2027-01-01T05:16:05Z",
+   "article_count": 8,
+   "outlet_count": 6,
+   "coverage": {
+    "european": 1,
+    "israel": 1,
+    "united-states": 2,
+    "uae": 2,
+    "qatar": 1,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "iran-allies",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "ignored",
+    "camps": [
+     "iran-allies"
+    ],
+    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies.",
+    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها."
+   },
+   "emotion_avg": 26,
+   "emotion_by_camp": {
+    "european": 15,
+    "israel": 20,
+    "united-states": 22,
+    "uae": 25,
+    "qatar": 45,
+    "saudi-arabia": 30
+   },
+   "tags": [
+    "Iran",
+    "United States",
+    "Military escalation",
+    "Trump"
+   ],
+   "tags_ar": [
+    "إيران",
+    "الولايات المتحدة",
+    "التصعيد العسكري",
+    "ترامب"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/31/1914942/1200/630/1-1914942.jpeg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914943-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D9%88%D9%82%D9%81%D9%87"
+   }
+  },
+  {
+   "id": "72fc1655af4e",
+   "headline_ar": "أنصار حزب الله يقطعون طرقاً في بيروت احتجاجاً على قرارات حكومية",
+   "headline_en": "Hezbollah supporters block Beirut roads in protest at government decisions",
+   "summary_ar": "قطع محتجون من مناصري حزب الله طرقاً رئيسية في بيروت ومحيطها يوم 31 ديسمبر، بينها طرق مؤدية إلى مصرف لبنان ومقر الحكومة، احتجاجاً على قرارات حكومية. وتربط معظم التغطيات التحركات بقرارات حصر السلاح وإحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي، فيما ربطها بعضها بحقوق المودعين.",
+   "summary_en": "Hezbollah supporters blocked major roads in and around Beirut on 31 December, including routes to the central bank and government headquarters, in protest at government decisions. Most coverage links the protests to disarmament decisions and the referral of the Dahr al-Baidar explosives case to the Judicial Council; some link them to depositors' rights.",
+   "first_seen": "2026-12-31T10:56:00Z",
+   "last_updated": "2026-12-31T22:05:18Z",
+   "article_count": 8,
+   "outlet_count": 6,
+   "coverage": {
+    "uae": 4,
+    "iran-allies": 2,
+    "european": 2
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 31,
+   "emotion_by_camp": {
+    "uae": 34,
+    "iran-allies": 42,
+    "european": 15
+   },
+   "tags": [
+    "Lebanon",
+    "Hezbollah",
+    "Protests",
+    "Disarmament"
+   ],
+   "tags_ar": [
+    "لبنان",
+    "حزب الله",
+    "احتجاجات",
+    "حصر السلاح"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/31/1914940/1200/630/1-1914940.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1914941-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D8%A7%D9%88%D8%AF%D9%88%D9%86-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%88%D9%85%D8%AD%D9%8A%D8%B7%D9%87%D8%A7"
+   }
+  },
+  {
+   "id": "a61cdeb37eb5",
+   "headline_ar": "خلاف بين نتنياهو وآيزنكوت حول مقر الإقامة الرسمي",
+   "headline_en": "Netanyahu-Eisenkot dispute over official residence",
+   "summary_ar": "لم يُخلِ رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو الشقة التي استُخدمت مقرًا لرئيس الحكومة بحلول الموعد المتفق عليه في 10 يناير، فيما يقيم خلفه غادي آيزنكوت في فندق بالقدس. ويبرر نتنياهو ذلك بانتظار استكمال أعمال في منزله الخاص. وتفيد تقارير بأنه استأجر الشقة على نفقته بعد انتهاء عقد الدولة، بينما يتهم الليكود مكتب آيزنكوت بترويج رواية كاذبة.",
+   "summary_en": "Former Israeli PM Benjamin Netanyahu did not vacate the apartment used as the prime minister's residence by the agreed January 10 deadline, while his successor Gadi Eisenkot stays in a Jerusalem hotel. Netanyahu cites pending work on his private home. Reports say he rented the apartment privately after the state lease ended, while Likud accuses Eisenkot's office of spreading a false narrative.",
+   "first_seen": "2026-12-30T16:34:51Z",
+   "last_updated": "2026-12-31T19:15:25Z",
+   "article_count": 8,
+   "outlet_count": 6,
    "coverage": {
     "united-states": 3,
+    "israel": 2,
     "uae": 2,
+    "iran-allies": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "european",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 31,
+   "emotion_by_camp": {
+    "united-states": 25,
+    "israel": 30,
+    "uae": 30,
+    "iran-allies": 50
+   },
+   "tags": [
+    "Israel",
+    "Israeli politics",
+    "Netanyahu"
+   ],
+   "tags_ar": [
+    "إسرائيل",
+    "السياسة الإسرائيلية",
+    "نتنياهو"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/11/13/1904454/1200/630/1-1904454.jpg",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/world/1914863-%D9%85%D9%86%D8%B2%D9%84-%D8%B4%D8%A7%D8%B1%D8%B9-%D8%BA%D8%B2%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%AF%D8%B3-%D8%A3%D8%B2%D9%85%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA"
+   }
+  },
+  {
+   "id": "a630dc8cf2e0",
+   "headline_ar": "عراقجي يؤكد استعداد إيران للرد على أي هجوم أمريكي",
+   "headline_en": "Araghchi says Iran ready to respond to any US attack",
+   "summary_ar": "أكد وزير الخارجية الإيراني عباس عراقجي أن بلاده مستعدة للتصدي لأي هجوم أمريكي جديد، وذلك بعد تقارير عن بحث الرئيس ترامب استئناف الضربات على إيران. واتهم واشنطن بعدم الجدية في محادثات إنهاء الحرب، فيما ركزت وسائل إعلام حليفة لإيران على جاهزية القوات المسلحة وتحذير الأعداء.",
+   "summary_en": "Iranian Foreign Minister Abbas Araghchi said his country is ready to confront any new US attack, following reports that President Trump discussed resuming strikes on Iran. He accused Washington of not being serious in talks to end the war, while Iran-allied outlets stressed the armed forces' readiness and warnings to enemies.",
+   "first_seen": "2026-12-31T08:50:53Z",
+   "last_updated": "2026-12-31T21:37:23Z",
+   "article_count": 7,
+   "outlet_count": 5,
+   "coverage": {
     "european": 2,
+    "iran-allies": 4,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "uae",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 41,
+   "emotion_by_camp": {
+    "european": 25,
+    "iran-allies": 45,
+    "united-states": 55
+   },
+   "tags": [
+    "Iran",
+    "United States",
+    "Military escalation"
+   ],
+   "tags_ar": [
+    "إيران",
+    "الولايات المتحدة",
+    "التصعيد العسكري"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/dac8733e-2a1b-11f0-86f6-005056a97e36/w:1024/p:16x9/000_42QZ3ZQ.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261231-%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%A3%D9%8A-%D9%88%D9%82%D8%AA-%D9%85%D8%B6%D9%89"
+   }
+  },
+  {
+   "id": "0e34adaa154d",
+   "headline_ar": "تقييمات استخباراتية أمريكية تشكك في رواية ترامب عن التهديد الكوبي",
+   "headline_en": "US intelligence assessments question Trump's Cuba threat claims",
+   "summary_ar": "نقلت وسائل إعلام أمريكية ووكالة رويترز عن مصادر مطلعة أن تقييمات الاستخبارات الأمريكية، ومنها تقرير لوكالة سي آي إيه، لا تدعم قول ترامب إن كوبا طورت مسيّرات وصواريخ تهدد البر الأمريكي. وكان ترامب قد برّر بهذا التهديد ضربات استهدفت منشآت عسكرية في هافانا، فيما تمسك مسؤولون في إدارته بأن المسيّرات الكوبية تشكل خطراً.",
+   "summary_en": "US media and Reuters, citing informed sources, reported that US intelligence assessments, including a CIA report, do not support Trump's claim that Cuba developed drones and missiles threatening the US mainland. Trump had cited this threat to justify strikes on military sites in Havana, while administration officials maintained that Cuban drones pose a danger.",
+   "first_seen": "2026-12-31T07:48:14Z",
+   "last_updated": "2026-12-31T19:04:00Z",
+   "article_count": 5,
+   "outlet_count": 5,
+   "coverage": {
+    "european": 1,
+    "uae": 1,
+    "united-states": 1,
     "iran-allies": 1,
     "israel": 1
    },
@@ -186,420 +438,60 @@
     "note_en": "Widely covered, but not by Saudi-backed outlets and Qatari-backed outlets.",
     "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من السعودية ووسائل الإعلام المدعومة من قطر."
    },
-   "emotion_avg": 12,
-   "emotion_by_camp": {
-    "united-states": 10,
-    "uae": 12,
-    "european": 10,
-    "iran-allies": 20,
-    "israel": 10
-   },
-   "tags": [
-    "Turkey",
-    "United States",
-    "Russia",
-    "Arms"
-   ],
-   "tags_ar": [
-    "تركيا",
-    "الولايات المتحدة",
-    "روسيا",
-    "التسلح"
-   ],
-   "image": {
-    "url": "https://static.dw.com/image/80226105_6.jpg",
-    "outlet_id": "dw-arabic",
-    "article_url": "https://www.dw.com/ar/من-إس-400-الروسية-إلى-إف-35-الأمريكية-لماذا-غيرت-تركيا-موقفها؟/a-80321089?maca=ara-rss-ar-all-1125-xml-mrss"
-   }
-  },
-  {
-   "id": "d11f5deea5b7",
-   "headline_ar": "العالم يستقبل عام 2027 باحتفالات تبدأ من جزر المحيط الهادئ",
-   "headline_en": "World welcomes 2027 with celebrations starting in the Pacific islands",
-   "summary_ar": "بدأت احتفالات رأس السنة 2027 من جزيرة كيريتيماتي في كيريباتي، ثم انتقلت إلى نيوزيلندا وأستراليا وآسيا وفق المناطق الزمنية. وأضاءت الألعاب النارية جسر ميناء سيدني ودار الأوبرا، فيما تستعد مدن أوروبا والأميركتين للاحتفال.",
-   "summary_en": "New Year 2027 celebrations began on Kiritimati island in Kiribati, then moved to New Zealand, Australia and Asia across time zones. Fireworks lit up Sydney Harbour Bridge and the Opera House, while cities in Europe and the Americas prepared to celebrate.",
-   "first_seen": "2026-12-31T11:46:26Z",
-   "last_updated": "2026-12-31T17:41:16Z",
-   "article_count": 10,
-   "outlet_count": 7,
-   "coverage": {
-    "united-states": 1,
-    "saudi-arabia": 1,
-    "qatar": 2,
-    "uae": 4,
-    "european": 2
-   },
-   "missing_camps": [
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "iran-allies",
-     "israel"
-    ],
-    "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
-   },
-   "emotion_avg": 10,
-   "emotion_by_camp": {
-    "united-states": 5,
-    "saudi-arabia": 15,
-    "qatar": 5,
-    "uae": 10,
-    "european": 18
-   },
-   "tags": [
-    "New Year",
-    "Celebrations",
-    "Pacific",
-    "Australia"
-   ],
-   "tags_ar": [
-    "رأس السنة",
-    "احتفالات",
-    "المحيط الهادئ",
-    "أستراليا"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/31/1914871/1200/630/1-1914871.jpeg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/varieties/1914880-%D9%83%D9%8A%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA%D9%8A-%D8%AA%D8%B3%D8%A8%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-2027-%D8%B3%D8%B1-%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%87%D8%A7-%D8%A3%D9%88%D9%84%D8%A7"
-   }
-  },
-  {
-   "id": "ba79f3e3484d",
-   "headline_ar": "بنوك تقيد الوصول إلى تطبيقاتها من الخارج وسط هجمات سيبرانية، ومصر تقدم تسهيلات للمغتربين",
-   "headline_en": "Banks restrict app access from abroad amid cyberattacks; Egypt eases measures for expatriates",
-   "summary_ar": "قيدت بنوك في مصر ودول أخرى الوصول إلى تطبيقاتها المصرفية من الخارج، واشترطت بنوك مصرية شرائح محلية مفعلاً عليها التجوال، بدعوى مواجهة الاحتيال والهجمات السيبرانية. وردت السلطات وشركات الاتصالات المصرية بتسهيلات للمغتربين، منها شرائح eSIM عن بعد وإتاحة التطبيقات دون رسوم تجوال، فيما تشدد بنوك عالمية إجراءاتها الأمنية.",
-   "summary_en": "Banks in Egypt and elsewhere restricted access to their banking apps from abroad, with Egyptian banks requiring local SIMs with roaming, citing fraud and cyberattacks. Egyptian authorities and telecom firms responded with measures for expatriates, including remote eSIMs and roaming-free app access, as banks worldwide tighten security.",
-   "first_seen": "2026-12-30T16:06:56Z",
-   "last_updated": "2026-12-31T19:22:45Z",
-   "article_count": 7,
-   "outlet_count": 6,
-   "coverage": {
-    "qatar": 2,
-    "saudi-arabia": 2,
-    "uae": 2,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "iran-allies",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 24,
-   "emotion_by_camp": {
-    "qatar": 28,
-    "saudi-arabia": 15,
-    "uae": 38,
-    "united-states": 10
-   },
-   "tags": [
-    "Egypt",
-    "Banking",
-    "Cybersecurity",
-    "Expatriates"
-   ],
-   "tags_ar": [
-    "مصر",
-    "البنوك",
-    "الأمن السيبراني",
-    "المغتربون"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/31/1914750/1200/630/1-1914750.png",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/varieties/1914751-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D9%85%D8%B5%D8%B1-%D8%B4%D8%B1%D9%8A%D8%AD%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%AA%D8%AD%D9%84-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%AA%D8%B1%D8%A8%D9%8A%D9%86"
-   }
-  },
-  {
-   "id": "742e1a27c56f",
-   "headline_ar": "نتنياهو لا يخلي المقر المؤقت لرئيس الحكومة وآيزنكوت يقيم في فندق",
-   "headline_en": "Netanyahu stays in the PM's temporary residence while Eisenkot lives in a hotel",
-   "summary_ar": "لم يُخلِ رئيس الوزراء السابق بنيامين نتنياهو الشقة التي استُخدمت مقراً مؤقتاً لرئيس الحكومة في القدس بحلول موعد 10 يناير المتفق عليه، فيما يقيم خلفه غادي آيزنكوت في فندق. وبعد رفض المالك تجديد عقد الدولة المنتهي في 14 يناير، استأجر آل نتنياهو الشقة على نفقتهم الخاصة. ونشر الليكود فيديو يُظهر شقة مساحتها 80 متراً مربعاً واتهم مكتب آيزنكوت بالكذب.",
-   "summary_en": "Former PM Benjamin Netanyahu did not vacate the flat used as the PM's temporary residence in Jerusalem by the agreed 10 January date, while his successor Gadi Eisenkot stays in a hotel. After the owner declined to renew the state lease ending 14 January, the Netanyahus rented the flat privately. Likud released a video of an 80 sq m flat and accused Eisenkot's office of lying.",
-   "first_seen": "2026-12-30T17:21:18Z",
-   "last_updated": "2026-12-31T18:15:13Z",
-   "article_count": 8,
-   "outlet_count": 6,
-   "coverage": {
-    "united-states": 3,
-    "saudi-arabia": 1,
-    "israel": 2,
-    "uae": 2
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 27,
-   "emotion_by_camp": {
-    "united-states": 18,
-    "saudi-arabia": 60,
-    "israel": 22,
-    "uae": 28
-   },
-   "tags": [
-    "Israel",
-    "Israeli politics",
-    "Netanyahu",
-    "Eisenkot"
-   ],
-   "tags_ar": [
-    "إسرائيل",
-    "السياسة الإسرائيلية",
-    "نتنياهو",
-    "آيزنكوت"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/11/13/1904454/1200/630/1-1904454.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/world/1914863-%D9%85%D9%86%D8%B2%D9%84-%D8%B4%D8%A7%D8%B1%D8%B9-%D8%BA%D8%B2%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%AF%D8%B3-%D8%A3%D8%B2%D9%85%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA"
-   }
-  },
-  {
-   "id": "2945fd657d20",
-   "headline_ar": "تقييم للاستخبارات الأميركية يشكك في مبررات ترامب لضرب برنامج المسيّرات الكوبي",
-   "headline_en": "US intelligence assessment casts doubt on Trump's justification for striking Cuba's drone program",
-   "summary_ar": "نقلت وسائل إعلام أميركية عن مصادر مطلعة أن تقييماً لوكالة الاستخبارات المركزية خلص إلى أن المسيّرات الكوبية لا تستطيع الوصول إلى البر الأميركي، وأن الاستخبارات لم تتوصل إلى استنتاج حاسم بوجود برنامج صواريخ كوبي. ويتعارض ذلك مع تبرير ترامب للضربات التي استهدفت مواقع عسكرية في هافانا يوم الاثنين بوجود تهديد مباشر للولايات المتحدة.",
-   "summary_en": "US media, citing informed sources, reported that a CIA assessment found Cuban drones could not reach the US mainland, and that intelligence agencies reached no firm conclusion that Cuba had a missile program. This conflicts with Trump's justification for Monday's strikes on military sites in Havana as a response to a direct threat to the US.",
-   "first_seen": "2026-12-31T00:17:58Z",
-   "last_updated": "2026-12-31T19:04:00Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "european": 1,
-    "uae": 1,
-    "saudi-arabia": 1,
-    "israel": 1,
-    "united-states": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "ignored",
-    "camps": [
-     "qatar",
-     "iran-allies"
-    ],
-    "note_en": "Widely covered, but not by Qatari-backed outlets and outlets aligned with Iran and its allies.",
-    "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر ووسائل الإعلام المحسوبة على إيران وحلفائها."
-   },
-   "emotion_avg": 21,
+   "emotion_avg": 18,
    "emotion_by_camp": {
     "european": 25,
     "uae": 20,
-    "saudi-arabia": 25,
-    "israel": 15,
-    "united-states": 20
+    "united-states": 20,
+    "iran-allies": 15,
+    "israel": 10
    },
    "tags": [
     "Cuba",
     "United States",
     "Intelligence",
-    "Drones"
+    "Trump"
    ],
    "tags_ar": [
     "كوبا",
     "الولايات المتحدة",
     "الاستخبارات",
-    "المسيّرات"
+    "ترامب"
    ],
    "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1931868.jpeg.webp?VersionId=CXgXNJt3XykYxwKDiBcKVYm64VsDgzxM",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5358987"
-   }
-  },
-  {
-   "id": "6fb8caa3af11",
-   "headline_ar": "باكستان: مقتل 23 جندياً و45 مسلحاً في بلوشستان وخيبر بختونخوا",
-   "headline_en": "Pakistan: 23 soldiers and 45 militants killed in Balochistan and Khyber Pakhtunkhwa",
-   "summary_ar": "أعلن الجيش الباكستاني يوم الخميس مقتل عشرات المسلحين وعدد من الجنود في عمليات واشتباكات في إقليمي بلوشستان وخيبر بختونخوا، بينها هجوم على نقطة أمنية قرب نوشكي على الحدود مع أفغانستان. وتختلف التغطيات في الحصائل التي تبرزها وفي وصف المهاجمين والسياق الإقليمي.",
-   "summary_en": "Pakistan's army said on Thursday that dozens of militants and a number of soldiers were killed in operations and clashes in Balochistan and Khyber Pakhtunkhwa, including an attack on a security post near Nushki on the Afghan border. Coverage differs in which tolls it highlights, how it labels the attackers and how much regional context it gives.",
-   "first_seen": "2026-12-31T16:40:24Z",
-   "last_updated": "2026-12-31T18:31:03Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "uae": 2,
-    "iran-allies": 1,
-    "saudi-arabia": 1,
-    "qatar": 1
-   },
-   "missing_camps": [
-    "israel",
-    "european",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 13,
-   "emotion_by_camp": {
-    "uae": 18,
-    "iran-allies": 5,
-    "saudi-arabia": 10,
-    "qatar": 15
-   },
-   "tags": [
-    "Pakistan",
-    "Balochistan",
-    "Security",
-    "Afghanistan"
-   ],
-   "tags_ar": [
-    "باكستان",
-    "بلوشستان",
-    "الأمن",
-    "أفغانستان"
-   ],
-   "image": {
-    "url": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b18cc1e4741-1796787230.jpg?resize=1920%2C1440",
-    "outlet_id": "al-jazeera-arabic",
-    "article_url": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%a8%d8%a7%d9%83%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%d9%85%d9%82%d8%aa%d9%84-23-%d8%ac%d9%86%d8%af%d9%8a%d8%a7-%d9%8845-%d9%85%d8%b3%d9%84%d8%ad%d8%a7?traffic_source=rss"
-   }
-  },
-  {
-   "id": "ac65e19eb980",
-   "headline_ar": "أنصار حزب الله يقطعون طرقاً في بيروت احتجاجاً على قرارات السلطات",
-   "headline_en": "Hezbollah supporters block roads in Beirut in protest at authorities' decisions",
-   "summary_ar": "قطع مناصرون لحزب الله يوم 31 ديسمبر طرقاً في بيروت ومحيطها، منها المؤدية إلى مصرف لبنان في الحمرا ومقر الحكومة وشارع المصارف. وتأتي التحركات ضمن سلسلة احتجاجات منذ مطلع الشهر على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي وقرارات حصر السلاح، فيما قدّمت بعض التغطيات التحرك على أنه احتجاج على ضياع حقوق المودعين.",
-   "summary_en": "On 31 December, Hezbollah supporters blocked roads in and around Beirut, including those leading to the central bank in Hamra, the government headquarters and Banks Street. The actions are part of protests since early in the month against referring the Dahr al-Baidar explosives case to the Judicial Council and against disarmament decisions, while some coverage presented the action as a protest over depositors' lost rights.",
-   "first_seen": "2026-12-31T07:30:26Z",
-   "last_updated": "2026-12-31T18:07:40Z",
-   "article_count": 5,
-   "outlet_count": 5,
-   "coverage": {
-    "european": 2,
-    "uae": 2,
-    "iran-allies": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "qatar",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 30,
-   "emotion_by_camp": {
-    "european": 15,
-    "uae": 32,
-    "iran-allies": 55
-   },
-   "tags": [
-    "Lebanon",
-    "Hezbollah",
-    "Protests",
-    "Disarmament"
-   ],
-   "tags_ar": [
-    "لبنان",
-    "حزب الله",
-    "احتجاجات",
-    "حصر السلاح"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/cf8e398e-04ff-11f2-bc8d-595a5dbdf734/w:1024/p:16x9/AR-20261231-103543-103708-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%88%D8%A7%D8%B5%D9%84%D9%88%D9%86-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82%D8%A7%D8%AA-%D9%88%D8%B3%D8%B7-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85"
-   }
-  },
-  {
-   "id": "ebf0c55347ae",
-   "headline_ar": "هدنة رأس السنة بين روسيا وأوكرانيا تصمد إلى حد بعيد مع إتمام تبادل للأسرى",
-   "headline_en": "Russia-Ukraine New Year truce largely holds as prisoner exchange is completed",
-   "summary_ar": "دخلت هدنة مدتها 48 ساعة بين روسيا وأوكرانيا حيز التنفيذ بمناسبة رأس السنة، وهي الثانية ضمن ثلاث هدن، وسط اتهامات متبادلة بخرقها. وتزامن ذلك مع تبادل 350 أسيراً من كل جانب على مدى يومين بوساطة إماراتية أمريكية، فيما عانت مناطق أوكرانية من انقطاع الكهرباء إثر ضربات سابقة.",
-   "summary_en": "A 48-hour New Year truce between Russia and Ukraine, the second of three, took effect amid mutual accusations of violations. It coincided with two days of exchanges of 350 prisoners per side under UAE-US mediation, while parts of Ukraine suffered power cuts after earlier strikes.",
-   "first_seen": "2026-12-30T15:55:09Z",
-   "last_updated": "2026-12-31T16:24:04Z",
-   "article_count": 8,
-   "outlet_count": 5,
-   "coverage": {
-    "uae": 4,
-    "saudi-arabia": 1,
-    "united-states": 2,
-    "european": 1
-   },
-   "missing_camps": [
-    "qatar",
-    "iran-allies",
-    "israel",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 25,
-   "emotion_by_camp": {
-    "uae": 25,
-    "saudi-arabia": 25,
-    "united-states": 32,
-    "european": 10
-   },
-   "tags": [
-    "Russia",
-    "Ukraine",
-    "Ceasefire",
-    "Prisoner Exchange"
-   ],
-   "tags_ar": [
-    "روسيا",
-    "أوكرانيا",
-    "وقف إطلاق النار",
-    "تبادل الأسرى"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/61aa0b0c-0511-11f2-a0de-59ec80bf33d0/w:1024/p:16x9/AR-20261231-120805-120944-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%AA%D9%87%D9%85-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A8%D8%AE%D8%B1%D9%82-%D9%87%D8%AF%D9%86%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9"
+    "url": "https://static.dw.com/image/80314602_6.jpg",
+    "outlet_id": "dw-arabic",
+    "article_url": "https://www.dw.com/ar/سي-أي-أيه-تشكك-في-قدرة-مسيَرات-كوبا-على-الوصول-إلى-البر-الأمريكي/live-80303133?maca=ara-rss-ar-all-1125-xml-mrss"
    }
   },
   {
    "id": "0187bda4cc78",
-   "headline_ar": "اليونيفيل تبدأ انسحابها من جنوب لبنان بعد نحو نصف قرن",
-   "headline_en": "UNIFIL begins withdrawing from southern Lebanon after nearly half a century",
-   "summary_ar": "انتهت في 31 ديسمبر 2026 ولاية قوة الأمم المتحدة المؤقتة في لبنان بعد نحو 48 عاماً من انتشارها، لتبدأ انسحاباً تدريجياً يُتوقع اكتماله بنهاية 2027. وتركز التغطية الأوروبية على مخاوف الفراغ الأمني واستمرار الوجود الإسرائيلي، فيما تقلل التغطية الإسرائيلية من هذه المخاوف وتبرز دور الجيش الإسرائيلي والآلية الأمريكية.",
-   "summary_en": "UNIFIL's mandate ended on 31 December 2026 after about 48 years of deployment, starting a gradual withdrawal expected to finish by the end of 2027. European coverage stresses fears of a security vacuum and the ongoing Israeli presence, while Israeli coverage plays down those fears and highlights the Israeli army and a US-led mechanism.",
+   "headline_ar": "اليونيفيل تبدأ انسحابًا تدريجيًا من جنوب لبنان بعد نحو نصف قرن",
+   "headline_en": "UNIFIL begins gradual withdrawal from south Lebanon after nearly half a century",
+   "summary_ar": "انتهت ولاية قوة الأمم المتحدة المؤقتة في لبنان (اليونيفيل) نهاية عام 2026، لتبدأ انسحابًا تدريجيًا يُتوقع اكتماله بنهاية 2027. وتتباين التغطية بين من يحذّر من فراغ أمني في الجنوب ومن يرى أن غياب القوة لن يخلق فراغًا.",
+   "summary_en": "UNIFIL's mandate ended at the close of 2026, starting a gradual withdrawal expected to finish by the end of 2027. Coverage splits between warnings of a security vacuum in the south and the view that the force's absence will create none.",
    "first_seen": "2026-12-31T10:36:45Z",
    "last_updated": "2026-12-31T17:57:00Z",
-   "article_count": 5,
-   "outlet_count": 4,
+   "article_count": 6,
+   "outlet_count": 5,
    "coverage": {
     "european": 3,
+    "uae": 1,
     "israel": 2
    },
    "missing_camps": [
     "saudi-arabia",
     "qatar",
-    "uae",
     "iran-allies",
     "united-states",
     "independent"
    ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "israel",
-     "european"
-    ],
-    "note_en": "Covered almost only by Israeli outlets and European public broadcasters.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام الإسرائيلية وهيئات البث العامة الأوروبية."
-   },
-   "emotion_avg": 26,
+   "blindspot": null,
+   "emotion_avg": 25,
    "emotion_by_camp": {
-    "european": 28,
-    "israel": 22
+    "european": 30,
+    "uae": 30,
+    "israel": 15
    },
    "tags": [
     "Lebanon",
@@ -620,269 +512,208 @@
    }
   },
   {
-   "id": "8c21aeeab025",
-   "headline_ar": "العراق: فصائل مسلحة تعلن التزامها بتنظيم السلاح بيد الدولة",
-   "headline_en": "Iraq: armed factions pledge to place weapons under state control",
-   "summary_ar": "أعلنت فصائل مسلحة عراقية، بينها كتائب حزب الله، التزامها بتنظيم السلاح بيد الدولة بعد تصعيد مع حكومة رئيس الوزراء علي الزيدي. وتختلف التغطيات في تفسير الاتفاق: هل هو حصر للسلاح بيد الدولة، أم تنظيم له تحت إشراف الحشد الشعبي، أم صفقة مؤقتة غير مباشرة مع إيران.",
-   "summary_en": "Iraqi armed factions, including Kataib Hezbollah, announced a commitment to organise weapons under state control after an escalation with Prime Minister Ali al-Zaidi's government. Coverage differs on what the deal means: state control of arms, regulation under Popular Mobilization Forces supervision, or a temporary indirect deal with Iran.",
-   "first_seen": "2026-12-30T09:59:33Z",
-   "last_updated": "2026-12-31T16:18:17Z",
+   "id": "da6a44e6195b",
+   "headline_ar": "روايات متباينة لاتفاق حصر سلاح الفصائل في العراق",
+   "headline_en": "Competing readings of Iraq's deal on faction weapons",
+   "summary_ar": "تتناول التغطية اتفاقاً بين الحكومة العراقية برئاسة علي الزيدي وفصائل مسلحة بشأن سلاحها. وتختلف الروايات حول ما إذا كان الاتفاق يعني تسليم السلاح للدولة أم تنظيمه تحت مظلة الحشد الشعبي، وحول دور إيران فيه.",
+   "summary_en": "Coverage concerns a deal between Iraq's government under Ali al-Zaidi and armed factions over their weapons. Accounts differ on whether it means handing weapons to the state or organising them under the Popular Mobilisation Forces, and on Iran's role.",
+   "first_seen": "2026-12-30T20:18:42Z",
+   "last_updated": "2027-01-01T02:38:39Z",
    "article_count": 4,
    "outlet_count": 4,
    "coverage": {
+    "saudi-arabia": 1,
+    "qatar": 1,
     "european": 1,
-    "united-states": 1,
-    "iran-allies": 1,
-    "independent": 1
+    "iran-allies": 1
    },
    "missing_camps": [
-    "saudi-arabia",
-    "qatar",
     "uae",
-    "israel"
+    "israel",
+    "united-states",
+    "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 18,
+   "emotion_avg": 24,
    "emotion_by_camp": {
-    "european": 25,
-    "united-states": 5,
-    "iran-allies": 20,
-    "independent": 20
+    "saudi-arabia": 20,
+    "qatar": 30,
+    "european": 30,
+    "iran-allies": 15
    },
    "tags": [
     "Iraq",
     "Armed factions",
-    "Popular Mobilization Forces",
-    "Iran"
+    "Iran",
+    "Disarmament"
    ],
    "tags_ar": [
     "العراق",
     "الفصائل المسلحة",
-    "الحشد الشعبي",
-    "إيران"
+    "إيران",
+    "نزع السلاح"
    ],
    "image": {
-    "url": "https://daraj.media/wp-content/uploads/2026/12/30_dec_iraq.jpg",
-    "outlet_id": "daraj-media",
-    "article_url": "https://daraj.media/%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%83%d8%aa%d8%a7%d8%a6%d8%a8-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%84%d9%87-%d8%aa%d8%ad%d8%af%d9%8a%d8%af%d8%a7%d9%8b%d8%9f/?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a7%25d9%2584%25d8%25b9%25d8%25b1%25d8%25a7%25d9%2582-%25d9%2584%25d9%2585%25d8%25a7%25d8%25b0%25d8%25a7-%25d9%2583%25d8%25aa%25d8%25a7%25d8%25a6%25d8%25a8-%25d8%25ad%25d8%25b2%25d8%25a8-%25d8%25a7%25d9%2584%25d9%2584%25d9%2587-%25d8%25aa%25d8%25ad%25d8%25af%25d9%258a%25d8%25af%25d8%25a7%25d9%258b%25d8%259f"
+    "url": "https://s.france24.com/media/display/b7725f8e-0454-11f2-9c47-dda51d11c6f2/w:1024/p:16x9/AR-20261230-130807-131302-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%85%D8%B9-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%B5%D9%81%D9%82%D8%A9-%D9%84%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A5%D9%84%D9%89-%D8%AD%D9%8A%D9%86"
    }
   },
   {
-   "id": "497d8d332319",
-   "headline_ar": "غارة إسرائيلية بمسيّرة على حافلة سورية اللوحة في طرابلس شمال لبنان",
-   "headline_en": "Israeli drone strike hits Syrian-plated bus in Tripoli, northern Lebanon",
-   "summary_ar": "استهدفت غارة إسرائيلية الأربعاء حافلة تحمل لوحة سورية في منطقة البداوي بطرابلس، وقال الجيش الإسرائيلي إنها كانت تنقل شحنة أسلحة لحزب الله. لم تُسجَّل إصابات، واحتجزت الأجهزة الأمنية اللبنانية السائق ومساعده. أفادت بعض التغطيات بأن الجيش اللبناني لم يعثر على أسلحة في الحافلة.",
-   "summary_en": "An Israeli strike on Wednesday hit a Syrian-plated bus in the Beddawi area of Tripoli; the Israeli army said it was carrying a Hezbollah weapons shipment. No injuries were reported and Lebanese security detained the driver and his assistant. Some coverage reports the Lebanese army found no weapons on the bus.",
-   "first_seen": "2026-12-30T15:39:44Z",
-   "last_updated": "2026-12-31T16:06:10Z",
+   "id": "a098fd780b21",
+   "headline_ar": "التحالف بقيادة السعودية يعلن إزالة ألغام بحرية في جنوب البحر الأحمر ويتهم الحوثيين بزرعها، والحوثيون ينفون",
+   "headline_en": "Saudi-led coalition says it removed naval mines in southern Red Sea and blames Houthis, who deny it",
+   "summary_ar": "أعلن التحالف بقيادة السعودية أن جماعة الحوثي بدأت نشر ألغام بحرية في جنوب البحر الأحمر، وأن قواته البحرية اكتشفت وأزالت عدداً منها، محذراً من تهديدها للملاحة وسلاسل الإمداد. ونقلت فرانس 24 نفي القيادي الحوثي محمد البخيتي زرع أي ألغام.",
+   "summary_en": "The Saudi-led coalition announced that the Houthis had begun deploying naval mines in the southern Red Sea and that its naval forces found and removed a number of them, warning of the threat to shipping and supply chains. France 24 reported Houthi official Mohammed al-Bukhaiti's denial that the group laid any mines.",
+   "first_seen": "2026-12-31T14:48:59Z",
+   "last_updated": "2027-01-01T02:02:18Z",
    "article_count": 5,
    "outlet_count": 4,
    "coverage": {
     "saudi-arabia": 1,
-    "iran-allies": 2,
-    "united-states": 1,
+    "european": 2,
+    "uae": 1,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "iran-allies",
+    "israel",
+    "independent"
+   ],
+   "blindspot": null,
+   "emotion_avg": 33,
+   "emotion_by_camp": {
+    "saudi-arabia": 45,
+    "european": 12,
+    "uae": 45,
+    "united-states": 50
+   },
+   "tags": [
+    "Yemen",
+    "Red Sea",
+    "Houthis",
+    "Maritime Security"
+   ],
+   "tags_ar": [
+    "اليمن",
+    "البحر الأحمر",
+    "الحوثيون",
+    "الأمن البحري"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/1d905bd6-0536-11f2-be72-b345180e84f4/w:1024/p:16x9/AR-20261231-170619-171142-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%AC%D9%85%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%AA%D9%86%D9%81%D9%8A-%D8%B2%D8%B1%D8%B9-%D8%A3%D9%84%D8%BA%D8%A7%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1"
+   }
+  },
+  {
+   "id": "3f434bad5052",
+   "headline_ar": "ترامب يؤكد تلقيه معلومات إسرائيلية عن هجوم محتمل بمسيّرات من كوبا على مقره في فلوريدا",
+   "headline_en": "Trump confirms Israeli intelligence on a possible drone attack from Cuba on his Florida residence",
+   "summary_ar": "قال ترامب لشبكة إن بي سي نيوز إنه تلقى إحاطة بمعلومات استخباراتية إسرائيلية عن احتمال استهداف مقره في مارالاغو بمسيّرات قادمة من كوبا، مؤكداً أن الأمر ليس خطيراً ما دامت واشنطن على علم به. وكانت رويترز قد أفادت بأن المعلومات تتعلق بإرسال إيران مسيّرات إلى كوبا، وهو ما نفته طهران. وتأتي التصريحات بعد ضربات أميركية على ميناء هافانا.",
+   "summary_en": "Trump told NBC News he was briefed on Israeli intelligence suggesting his Mar-a-Lago residence could be targeted by drones from Cuba, saying it is not serious as long as Washington knows. Reuters had reported the intelligence concerned Iran sending drones to Cuba, which Tehran denied. The remarks follow US strikes on Havana's port.",
+   "first_seen": "2026-12-31T12:29:53Z",
+   "last_updated": "2026-12-31T23:09:47Z",
+   "article_count": 4,
+   "outlet_count": 4,
+   "coverage": {
+    "uae": 1,
+    "saudi-arabia": 1,
+    "qatar": 1,
     "israel": 1
    },
    "missing_camps": [
-    "qatar",
-    "uae",
+    "iran-allies",
     "european",
+    "united-states",
     "independent"
    ],
    "blindspot": null,
-   "emotion_avg": 38,
+   "emotion_avg": 22,
    "emotion_by_camp": {
-    "saudi-arabia": 30,
-    "iran-allies": 58,
-    "united-states": 20,
-    "israel": 25
+    "uae": 12,
+    "saudi-arabia": 20,
+    "qatar": 25,
+    "israel": 30
    },
    "tags": [
-    "Lebanon",
-    "Israel",
-    "Hezbollah",
-    "Tripoli"
+    "Cuba",
+    "United States",
+    "Iran",
+    "Israel"
    ],
    "tags_ar": [
-    "لبنان",
-    "إسرائيل",
-    "حزب الله",
-    "طرابلس"
+    "كوبا",
+    "الولايات المتحدة",
+    "إيران",
+    "إسرائيل"
    ],
    "image": {
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1931314.jpeg.webp?VersionId=VA66BUhBNKEX3HXMBZTYWX88hkHVFMe7",
-    "outlet_id": "asharq-al-awsat",
-    "article_url": "https://aawsat.com/node/5358957"
+    "url": "https://www.aljazeera.net/wp-content/uploads/2027/01/ap_6b36e8b106833-1798760625.jpg?resize=1920%2C1440",
+    "outlet_id": "al-jazeera-arabic",
+    "article_url": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%aa%d8%ad%d8%af%d8%ab-%d8%b9%d9%86-%d9%85%d8%b9%d9%84%d9%88%d9%85%d8%a7%d8%aa-%d8%a7%d8%b3%d8%aa%d8%ae%d8%a8%d8%a7%d8%b1%d9%8a%d8%a9?traffic_source=rss"
    }
   },
   {
-   "id": "adb3e0202a87",
-   "headline_ar": "ترامب يوقع قانوناً يحظر السيارات الصينية في الولايات المتحدة",
-   "headline_en": "Trump signs law banning Chinese cars in the US",
-   "summary_ar": "وقّع الرئيس الأمريكي دونالد ترامب قانوناً يحظر استيراد وتصنيع وبيع السيارات المرتبطة بالصين في الولايات المتحدة لمدة 15 عاماً، ويشمل أيضاً روسيا وإيران وكوريا الشمالية. أُقرّ القانون بدعم من الحزبين، وأعربت الصين عن رفضها الشديد له وتعهدت بالدفاع عن مصالحها.",
-   "summary_en": "US President Donald Trump signed a law banning the import, manufacture and sale of China-linked vehicles in the US for 15 years, also covering Russia, Iran and North Korea. The law passed with bipartisan support, and China voiced strong opposition and vowed to defend its interests.",
-   "first_seen": "2026-12-31T07:33:38Z",
-   "last_updated": "2026-12-31T14:56:30Z",
+   "id": "656a9ca71413",
+   "headline_ar": "هدنة رأس السنة بين روسيا وأوكرانيا تصمد إلى حد بعيد وسط اتهامات متبادلة بخرقها",
+   "headline_en": "Russia-Ukraine New Year truce largely holds amid mutual accusations of violations",
+   "summary_ar": "بدأت هدنة مدتها 48 ساعة بين روسيا وأوكرانيا بمناسبة رأس السنة، وهي الثانية ضمن سلسلة من ثلاث هدن توسطت فيها الولايات المتحدة. اتهمت كييف القوات الروسية بآلاف الانتهاكات وأعلنت مقتل ثلاثة، فيما اتهمت موسكو كييف بمئات الانتهاكات. وسبقت الهدنة ضربات دامية متبادلة واستهداف لقطاع الطاقة الأوكراني.",
+   "summary_en": "A 48-hour New Year truce between Russia and Ukraine took effect, the second of three US-mediated truces. Kyiv accused Russian forces of thousands of violations and reported three killed, while Moscow accused Kyiv of hundreds of violations. The truce was preceded by deadly mutual strikes and attacks on Ukraine's energy sector.",
+   "first_seen": "2026-12-31T01:00:11Z",
+   "last_updated": "2026-12-31T20:23:21Z",
    "article_count": 5,
    "outlet_count": 4,
    "coverage": {
-    "uae": 3,
-    "united-states": 1,
-    "qatar": 1
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "iran-allies",
-    "israel",
-    "european",
-    "independent"
-   ],
-   "blindspot": null,
-   "emotion_avg": 18,
-   "emotion_by_camp": {
-    "uae": 22,
-    "united-states": 15,
-    "qatar": 10
-   },
-   "tags": [
-    "United States",
-    "China",
-    "Trade",
-    "Automotive"
-   ],
-   "tags_ar": [
-    "الولايات المتحدة",
-    "الصين",
-    "التجارة",
-    "صناعة السيارات"
-   ],
-   "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/31/1914743/1200/630/1-1914743.JPG",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/business/1914875-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%BA%D9%84%D9%82-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AD%D8%AA%D9%89-2042"
-   }
-  },
-  {
-   "id": "3a56e9fec0c1",
-   "headline_ar": "مقتل مصور الجزيرة الطيب حسن في هجوم بمسيرات على فندق في القضارف",
-   "headline_en": "Al Jazeera cameraman Al-Tayeb Hassan killed in drone attack on Gedaref hotel",
-   "summary_ar": "قُتل مصور قناة الجزيرة الطيب حسن في هجوم بطائرات مسيرة استهدف فندقا في مدينة القضارف شرق السودان قرب الحدود الإثيوبية. ونسبت مصادر عسكرية وحكومية سودانية الهجوم إلى قوات الدعم السريع، وقالت إن المسيرة أطلقت من إثيوبيا، فيما لم تعلق الدعم السريع ونفت إثيوبيا السماح بشن هجمات من أراضيها.",
-   "summary_en": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone attack on a hotel in Gedaref, eastern Sudan, near the Ethiopian border. Sudanese military and government sources blamed the Rapid Support Forces and said the drone was launched from Ethiopia; the RSF did not comment and Ethiopia denies allowing attacks from its soil.",
-   "first_seen": "2026-12-31T10:36:07Z",
-   "last_updated": "2026-12-31T16:36:52Z",
-   "article_count": 4,
-   "outlet_count": 3,
-   "coverage": {
-    "qatar": 2,
-    "european": 2
-   },
-   "missing_camps": [
-    "saudi-arabia",
-    "uae",
-    "iran-allies",
-    "israel",
-    "united-states",
-    "independent"
-   ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "qatar",
-     "european"
-    ],
-    "note_en": "Covered almost only by Qatari-backed outlets and European public broadcasters.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر وهيئات البث العامة الأوروبية."
-   },
-   "emotion_avg": 31,
-   "emotion_by_camp": {
-    "qatar": 48,
-    "european": 15
-   },
-   "tags": [
-    "Sudan",
-    "Press Freedom",
-    "RSF",
-    "Ethiopia"
-   ],
-   "tags_ar": [
-    "السودان",
-    "حرية الصحافة",
-    "الدعم السريع",
-    "إثيوبيا"
-   ],
-   "image": {
-    "url": "https://s.france24.com/media/display/91d9f7b6-04fc-11f2-89a8-595a5dbdf734/w:1024/p:16x9/AR-20261231-070931-071525-CS.jpg",
-    "outlet_id": "france-24-arabic",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%81%D9%86%D8%AF%D9%82-%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D9%85%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9"
-   }
-  },
-  {
-   "id": "8457c411f2b4",
-   "headline_ar": "هتافات عنصرية في مباراة بيتار القدس وسخنين تقود إلى شكوى لدى فيفا",
-   "headline_en": "Racist chants at Beitar Jerusalem–Sakhnin match lead to FIFA complaint",
-   "summary_ar": "ردد مشجعون لبيتار القدس هتافات معادية للعرب ومسيئة لعضو الكنيست أحمد الطيبي خلال مباراة أمام أبناء سخنين في ملعب تيدي انتهت بفوز بيتار. وتقدمت القائمة المشتركة بشكوى إلى فيفا، فيما أدان مسؤولون إسرائيليون في الرياضة والثقافة الهتافات وتعهدوا بالرد.",
-   "summary_en": "Beitar Jerusalem fans chanted anti-Arab slogans and insults against MK Ahmad Tibi during a match against Bnei Sakhnin at Teddy Stadium, which Beitar won. The Joint List filed a complaint with FIFA, while Israeli sports and culture officials condemned the chants and vowed a response.",
-   "first_seen": "2026-12-30T08:07:25Z",
-   "last_updated": "2026-12-31T16:01:28Z",
-   "article_count": 5,
-   "outlet_count": 3,
-   "coverage": {
-    "israel": 4,
+    "saudi-arabia": 1,
+    "united-states": 2,
+    "european": 1,
     "uae": 1
    },
    "missing_camps": [
-    "saudi-arabia",
     "qatar",
     "iran-allies",
-    "european",
-    "united-states",
+    "israel",
     "independent"
    ],
-   "blindspot": {
-    "kind": "only",
-    "camps": [
-     "uae",
-     "israel"
-    ],
-    "note_en": "Covered almost only by Emirati-backed outlets and Israeli outlets.",
-    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الإسرائيلية."
-   },
-   "emotion_avg": 38,
+   "blindspot": null,
+   "emotion_avg": 24,
    "emotion_by_camp": {
-    "israel": 39,
-    "uae": 35
+    "saudi-arabia": 35,
+    "united-states": 28,
+    "european": 10,
+    "uae": 20
    },
    "tags": [
-    "Israel",
-    "Football",
-    "Racism",
-    "FIFA"
+    "Russia",
+    "Ukraine",
+    "Ceasefire"
    ],
    "tags_ar": [
-    "إسرائيل",
-    "كرة القدم",
-    "العنصرية",
-    "فيفا"
+    "روسيا",
+    "أوكرانيا",
+    "وقف إطلاق النار"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/12/31/1914839/1200/630/1-1914839.jpg",
-    "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/sport/1914841-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%AD%D8%B6%D8%B1%D9%87%D8%A7-%D8%A8%D9%86-%D8%BA%D9%81%D9%8A%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D8%AA%D8%B5%D9%84-%D9%84-%D9%81%D9%8A%D9%81%D8%A7"
+    "url": "https://s.france24.com/media/display/61aa0b0c-0511-11f2-a0de-59ec80bf33d0/w:1024/p:16x9/AR-20261231-120805-120944-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%AA%D9%87%D9%85-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A8%D8%AE%D8%B1%D9%82-%D9%87%D8%AF%D9%86%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9"
    }
   },
   {
-   "id": "e577922aecd3",
-   "headline_ar": "ارتفاع أسعار النفط أكثر من 5% في آخر جلسات 2026",
-   "headline_en": "Oil prices jump over 5% in final session of 2026",
-   "summary_ar": "قفزت أسعار النفط بأكثر من 5% يوم الخميس في آخر جلسات تداول 2026، لتنهي العام بأكبر مكاسب سنوية منذ 2021. وربطت التغطية الإماراتية الصعود بتقرير لنيويورك تايمز عن دراسة ترامب استئناف الهجمات على إيران وباضطراب الملاحة في مضيق هرمز، فيما اكتفت التغطية القطرية بعناوين عن تصدّر النفط للسلع وارتفاع الدولار.",
-   "summary_en": "Oil prices jumped more than 5% on Thursday in the last trading session of 2026, closing the year with the biggest annual gains since 2021. UAE-backed coverage tied the rise to a New York Times report that Trump is weighing renewed attacks on Iran and to Hormuz shipping disruption, while Qatari-backed coverage ran headlines on oil leading commodities and a stronger dollar.",
-   "first_seen": "2026-12-31T07:33:33Z",
-   "last_updated": "2026-12-31T13:02:31Z",
-   "article_count": 4,
+   "id": "8031c377f379",
+   "headline_ar": "كوبا تدعو إلى حوار قائم على الاحترام مع واشنطن بعد الضربات الأمريكية على هافانا",
+   "headline_en": "Cuba calls for respectful dialogue with Washington after US strikes on Havana",
+   "summary_ar": "بعد أيام من ضربات أمريكية أمر بها الرئيس ترامب واستهدفت منشأة في ميناء هافانا، أبدى مسؤولون كوبيون استعداداً لحوار «جاد ومسؤول» مع الولايات المتحدة، مع التمسك بالسيادة ورفض الضغوط. وتتباين التغطية في التركيز: فبعضها يبرز ردود الفعل الدولية، وبعضها يناقش صحة المبررات الأمريكية والمعلومات الاستخبارية.",
+   "summary_en": "Days after US strikes ordered by President Trump hit a facility in Havana's port, Cuban officials signalled readiness for a 'serious and responsible' dialogue with the United States while insisting on sovereignty and rejecting pressure. Coverage differs in focus: some highlights international reactions, some examines the US justification and intelligence.",
+   "first_seen": "2026-12-31T22:31:14Z",
+   "last_updated": "2027-01-01T03:25:17Z",
+   "article_count": 3,
    "outlet_count": 3,
    "coverage": {
-    "qatar": 2,
-    "uae": 2
+    "uae": 2,
+    "qatar": 1
    },
    "missing_camps": [
     "saudi-arabia",
@@ -901,27 +732,187 @@
     "note_en": "Covered almost only by Qatari-backed outlets and Emirati-backed outlets.",
     "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من قطر ووسائل الإعلام المدعومة من الإمارات."
    },
-   "emotion_avg": 18,
+   "emotion_avg": 30,
    "emotion_by_camp": {
-    "qatar": 10,
-    "uae": 25
+    "uae": 30,
+    "qatar": 30
    },
    "tags": [
-    "Oil",
-    "Markets",
-    "Iran",
-    "Strait of Hormuz"
+    "Cuba",
+    "United States",
+    "Diplomacy",
+    "Military strikes"
    ],
    "tags_ar": [
-    "النفط",
-    "الأسواق",
-    "إيران",
-    "مضيق هرمز"
+    "كوبا",
+    "الولايات المتحدة",
+    "دبلوماسية",
+    "ضربات عسكرية"
    ],
    "image": {
-    "url": "https://www.skynewsarabia.com/images/v1/2026/09/11/1891321/1200/630/1-1891321.JPG",
+    "url": "https://www.skynewsarabia.com/images/v1/2027/01/01/1914980/1200/630/1-1914980.jpg",
     "outlet_id": "sky-news-arabia",
-    "article_url": "https://www.skynewsarabia.com/business/1914862-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D9%82%D9%81%D8%B2-5-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-%D9%88%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%AA%D8%AF%D9%81%D8%B9%D9%87-90-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7"
+    "article_url": "https://www.skynewsarabia.com/world/1914981-%D9%83%D9%88%D8%A8%D8%A7-%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D8%AC%D8%A7%D8%AF-%D9%88%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9"
+   }
+  },
+  {
+   "id": "72f65db66722",
+   "headline_ar": "الرئيس الكوبي يتعهد في رسالة العام الجديد بعدم الخضوع لواشنطن",
+   "headline_en": "Cuban president vows in New Year message not to submit to Washington",
+   "summary_ar": "وجّه الرئيس الكوبي ميغيل دياز كانيل رسالة بمناسبة العام الجديد دعا فيها إلى الوحدة الوطنية، وتضمنت رسالة موجهة إلى الولايات المتحدة. وأفادت فرانس 24 بأنه تعهد بعدم الخضوع لـ\"إمبراطورية\" الولايات المتحدة بعد ضربات أمريكية استهدفت حوضاً لبناء السفن في هافانا، بينما ركزت عناوين وسائل إعلام حليفة لإيران على تجاوز عام من \"العدوان والحصار\".",
+   "summary_en": "Cuban President Miguel Díaz-Canel issued a New Year message calling for national unity, with a message aimed at the United States. France 24 reported he vowed never to submit to the US \"empire\" after US strikes on a Havana shipyard, while Iran-allied outlets' headlines focused on overcoming a year of \"aggression and blockade\".",
+   "first_seen": "2026-12-31T10:01:49Z",
+   "last_updated": "2026-12-31T15:26:46Z",
+   "article_count": 4,
+   "outlet_count": 3,
+   "coverage": {
+    "iran-allies": 3,
+    "european": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "uae",
+    "israel",
+    "united-states",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "iran-allies",
+     "european"
+    ],
+    "note_en": "Covered almost only by outlets aligned with Iran and its allies and European public broadcasters.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها وهيئات البث العامة الأوروبية."
+   },
+   "emotion_avg": 26,
+   "emotion_by_camp": {
+    "iran-allies": 28,
+    "european": 20
+   },
+   "tags": [
+    "Cuba",
+    "United States",
+    "Latin America"
+   ],
+   "tags_ar": [
+    "كوبا",
+    "الولايات المتحدة",
+    "أمريكا اللاتينية"
+   ],
+   "image": {
+    "url": "https://s.france24.com/media/display/faec138e-04fb-11f2-9a44-c96e65c7c051/w:1024/p:16x9/AR-20261231-061222-061348-CS.jpg",
+    "outlet_id": "france-24-arabic",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%83%D9%88%D8%A8%D9%8A-%D9%8A%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D8%A3%D9%86-%D8%A8%D9%84%D8%A7%D8%AF%D9%87-%D9%84%D9%86-%D8%AA%D8%AE%D8%B6%D8%B9-%D8%A3%D8%A8%D8%AF%D8%A7-%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9"
+   }
+  },
+  {
+   "id": "a8e399733626",
+   "headline_ar": "ترامب يوقع قانوناً يحظر السيارات المرتبطة بالصين لمدة 15 عاماً وبكين تعترض",
+   "headline_en": "Trump signs law banning Chinese-linked cars for 15 years; Beijing objects",
+   "summary_ar": "وقّع الرئيس الأمريكي دونالد ترامب قانون أمن المركبات المتصلة الذي يحظر استيراد وتصنيع وبيع السيارات المرتبطة بالصين في الولايات المتحدة لمدة 15 عاماً. ويشمل القانون أيضاً روسيا وإيران وكوريا الشمالية. وردّت الصين بمعارضة شديدة، معتبرة أنه حمائية تنتهك قواعد السوق.",
+   "summary_en": "US President Donald Trump signed the Connected Vehicle Security Act, banning the import, manufacture and sale of China-linked cars in the US for 15 years. The law also covers Russia, Iran and North Korea. China responded with strong opposition, calling it protectionism that violates market rules.",
+   "first_seen": "2026-12-31T11:29:46Z",
+   "last_updated": "2026-12-31T14:56:30Z",
+   "article_count": 4,
+   "outlet_count": 3,
+   "coverage": {
+    "uae": 3,
+    "united-states": 1
+   },
+   "missing_camps": [
+    "saudi-arabia",
+    "qatar",
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "uae",
+     "united-states"
+    ],
+    "note_en": "Covered almost only by Emirati-backed outlets and US-based outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
+   },
+   "emotion_avg": 21,
+   "emotion_by_camp": {
+    "uae": 23,
+    "united-states": 15
+   },
+   "tags": [
+    "US-China",
+    "Trade",
+    "Automotive",
+    "Trump"
+   ],
+   "tags_ar": [
+    "العلاقات الأمريكية الصينية",
+    "التجارة",
+    "صناعة السيارات",
+    "ترامب"
+   ],
+   "image": {
+    "url": "https://www.skynewsarabia.com/images/v1/2026/12/31/1914743/1200/630/1-1914743.JPG",
+    "outlet_id": "sky-news-arabia",
+    "article_url": "https://www.skynewsarabia.com/business/1914875-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%BA%D9%84%D9%82-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AD%D8%AA%D9%89-2042"
+   }
+  },
+  {
+   "id": "0c73bb1f1039",
+   "headline_ar": "سنتكوم تصادر عملات مشفرة مرتبطة بإيران وتوزع أموالها على عسكريين أمريكيين",
+   "headline_en": "CENTCOM seizes Iran-linked cryptocurrency and distributes the funds to US service members",
+   "summary_ar": "أعلنت القيادة المركزية الأمريكية مصادرة عملات مشفرة مرتبطة بإيران، وتوزيع أموالها على عسكريين أمريكيين. وعلّق وزير الخزانة الأمريكي على الإعلان. وأوردت الشرق الأوسط أن القيمة نحو 475 مليون دولار، وأن التوزيع يتم تنفيذاً لأحكام قضائية فيدرالية.",
+   "summary_en": "US Central Command announced the seizure of Iran-linked cryptocurrency and the distribution of the funds to US military personnel. The US Treasury Secretary commented on the announcement. Asharq Al-Awsat put the total at about $475 million and said the payouts follow federal court rulings.",
+   "first_seen": "2026-12-31T20:00:48Z",
+   "last_updated": "2027-01-01T04:23:46Z",
+   "article_count": 3,
+   "outlet_count": 2,
+   "coverage": {
+    "united-states": 2,
+    "saudi-arabia": 1
+   },
+   "missing_camps": [
+    "qatar",
+    "uae",
+    "iran-allies",
+    "israel",
+    "european",
+    "independent"
+   ],
+   "blindspot": {
+    "kind": "only",
+    "camps": [
+     "saudi-arabia",
+     "united-states"
+    ],
+    "note_en": "Covered almost only by Saudi-backed outlets and US-based outlets.",
+    "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من السعودية ووسائل الإعلام الأمريكية."
+   },
+   "emotion_avg": 17,
+   "emotion_by_camp": {
+    "united-states": 10,
+    "saudi-arabia": 30
+   },
+   "tags": [
+    "Iran",
+    "United States",
+    "Sanctions",
+    "Cryptocurrency"
+   ],
+   "tags_ar": [
+    "إيران",
+    "الولايات المتحدة",
+    "العقوبات",
+    "العملات المشفرة"
+   ],
+   "image": {
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1932022.jpeg.webp?VersionId=230rs1lPFvPNUneF55qQmSJ1mg.HWaU8",
+    "outlet_id": "asharq-al-awsat",
+    "article_url": "https://aawsat.com/node/5359021"
    }
   }
  ],
