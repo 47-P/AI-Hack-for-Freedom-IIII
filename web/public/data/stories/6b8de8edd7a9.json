@@ -1,0 +1,622 @@
+{
+ "id": "6b8de8edd7a9",
+ "headline_ar": "ارتفاع حصيلة الانهيارات الثلجية في كشمير الخاضعة لإدارة الهند",
+ "headline_en": "Death toll rises from avalanches in Indian-administered Kashmir",
+ "summary_ar": "ضربت انهيارات ثلجية قرى معزولة في الجزء الخاضع لإدارة الهند من كشمير إثر عاصفة شتوية قياسية، ما أسفر عن عشرات القتلى والمفقودين. وتتراوح الحصيلة في التغطيات بين 30 و72 قتيلاً بحسب توقيت النشر، فيما تعيق الثلوج الكثيفة وانقطاع الاتصالات عمليات الإنقاذ.",
+ "summary_en": "Avalanches struck isolated villages in Indian-administered Kashmir after a record winter storm, leaving dozens dead and missing. Reported tolls range from 30 to 72 depending on when outlets published, while heavy snow and cut communications hamper rescue efforts.",
+ "first_seen": "2027-01-01T09:35:59Z",
+ "last_updated": "2027-01-01T19:07:47Z",
+ "article_count": 7,
+ "outlet_count": 7,
+ "coverage": {
+  "saudi-arabia": 1,
+  "european": 2,
+  "uae": 1,
+  "iran-allies": 1,
+  "united-states": 1,
+  "qatar": 1
+ },
+ "missing_camps": [
+  "israel",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 16,
+ "emotion_by_camp": {
+  "saudi-arabia": 12,
+  "european": 16,
+  "uae": 12,
+  "iran-allies": 15,
+  "united-states": 30,
+  "qatar": 8
+ },
+ "tags": [
+  "Kashmir",
+  "India",
+  "Natural Disasters",
+  "Weather"
+ ],
+ "tags_ar": [
+  "كشمير",
+  "الهند",
+  "كوارث طبيعية",
+  "الطقس"
+ ],
+ "image": {
+  "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/a895/live/7532b1e0-05db-11f2-857b-116d6e26972c.jpg",
+  "outlet_id": "bbc-news-arabic",
+  "article_url": "https://www.bbc.com/arabic/articles/c5evvd7lg43vo?at_medium=RSS&at_campaign=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5359307",
+   "title": "72 قتيلاً حصيلة جديدة للانهيار الثلجي في كشمير",
+   "title_en": "72 dead, new toll for the avalanche in Kashmir",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2027-01/1932923.jpeg.webp?VersionId=q.nzKIWDq_CfyUXYbcyNM71Qsg.GI.AT",
+   "published_at": "2027-01-01T19:07:47Z",
+   "via": "rss",
+   "emotion": 12,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير إخباري مفصل يركز على الحصيلة الرسمية وجهود الإنقاذ الهندية وقسوة الطقس.",
+   "framing_en": "Detailed wire-style report focused on the official toll, Indian rescue efforts and extreme weather."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D8%A2%D8%B3%D9%8A%D8%A7/20270101-%D8%A7%D9%84%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%84%D8%AC%D9%8A%D8%A9-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D9%83%D8%B4%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A%D8%A9",
+   "title": "الانهيارات الثلجية تخلف 72 قتيلا على الأقل في كشمير الهندية",
+   "title_en": "Avalanches leave at least 72 dead in Indian Kashmir",
+   "image": "https://s.france24.com/media/display/14dec534-05ab-11f2-87c9-b345180e84f4/w:1024/p:16x9/a2fca05e48b68d1100fc0da39db821a5e1b0e6d4.jpg",
+   "published_at": "2027-01-01T18:56:12Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "موجز يقدم الحدث ككارثة طبيعية بحصيلة مرشحة للارتفاع.",
+   "framing_en": "Brief framing the event as a natural disaster with a toll likely to rise."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1915132-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AB%D9%84%D8%AC%D9%8A%D8%A9-%D9%83%D8%B4%D9%85%D9%8A%D8%B1-%D8%AA%D8%AE%D9%84%D9%81-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%A7%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86",
+   "title": "انهيارات ثلجية في كشمير تخلف عشرات القتلى والمفقودين",
+   "title_en": "Avalanches in Kashmir leave dozens dead and missing",
+   "image": "https://www.skynewsarabia.com/images/v1/2027/01/01/1915136/1200/630/1-1915136.JPG",
+   "published_at": "2027-01-01T18:10:00Z",
+   "via": "rss",
+   "emotion": 12,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يعرض الكارثة مع سياق مناخي ونزاع كشمير بين الهند وباكستان.",
+   "framing_en": "Presents the disaster with climate context and background on the India-Pakistan Kashmir dispute."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxPTVk3c0p2Q3BJcmtlUmxDTmF4RHJWRzU1WDhQNGFmVTMwLTV2VzhVaWQ4d3RhMWdMQjhGVHlmcUtaMkRSWlZLVUJwb1pYNGYzd2cxVHlYNmttWjBjWVd2VzlpUHNidnJWbFRscHNrZHhIeVE5bXFTWng3a0JPemxXVHVUbFRXS3VJWlJrZm8xdG0yelRyQjM0ZEtVYVo4QXRHQ3Z1OHhCVG44YjJkcmlhZ1gxVHU0MVdHMnNmQWNPQjB5R0ZDdzRvN1ZfNVZsRHhNb3dyZnlTVnB4Q0ZqZ0tVaDRpSE05Q2g1RWYwZURrcjVudG02Slc5cEVlZ0pubWc0LTdTUzhHcUFfZ2lZZGJxN1ZzZ1pjU2VYWUNCbERjYUVBVVZBR2t2aU1lWTY4RUpJOS1faEc2RTU1SG1LTGJJOW9DS0JCSXZjX0VJUUFVNEp2NnNNVlYxRGx0VmdqREEyRUhFVjNYaFQwQ01yWlVTOUxNOHVOTHZFZk5oSGtVSDRpQnp2b29XUEZKX2RLd1RjWlhFemxRQm1KSkhRRk0wejg4YTJxY3BXbmJ2V3VZNWp5VHByWjczMWJiVnBCVzY0dDZSa2hMTlhUWWp6YXZ4eWpSbVpPMnEyczIxejFHanhpcU03TV9xanc2MFVld2NuN1NWYmZCaw?oc=5",
+   "title": "كشمير: الثلوج الكثيفة تعرقل إنقاذ ضحايا انهيار ثلجي أودى بحياة 65 شخصاً على الأقل",
+   "title_en": "Kashmir: heavy snow hampers rescue of victims of avalanche that claimed at least 65 lives",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/news/politics/%D9%83%D8%B4%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D8%AB%D9%84%D9%88%D8%AC-%D8%A7%D9%84%D9%83%D8%AB%D9%8A%D9%81%D8%A9-%D8%AA%D8%B9%D8%B1%D9%82%D9%84-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%AB%D9%84%D8%AC%D9%8A-%D8%A3%D9%88%D8%AF%D9%89-%D8%A8%D8%AD%D9%8A%D8%A7",
+   "published_at": "2027-01-01T13:58:14Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز العنوان على صعوبة الإنقاذ بسبب الثلوج.",
+   "framing_en": "Headline stresses the difficulty of rescue due to snow.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c5evvd7lg43vo?at_medium=RSS&at_campaign=rss",
+   "title": "مصرع 40 شخصاً على الأقل في انهيار ثلجي يدفن قرية في كشمير",
+   "title_en": "At least 40 perish in avalanche that buries a village in Kashmir",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/a895/live/7532b1e0-05db-11f2-857b-116d6e26972c.jpg",
+   "published_at": "2027-01-01T12:06:41Z",
+   "via": "rss",
+   "emotion": 22,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "أنباء مروعة ترد من منطقة غوريز",
+     "text_en": "horrifying news coming from Gurez",
+     "why_ar": "اقتباس عاطفي من مسؤول محلي.",
+     "why_en": "Emotive quote from a local official."
+    }
+   ],
+   "framing_ar": "تقرير ميداني يبرز عزلة القرية وصعوبات الإنقاذ والاستجابة الرسمية الهندية.",
+   "framing_en": "On-the-ground report highlighting the village's isolation, rescue obstacles and Indian official response."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVZaMHh0ckJqdi1mdm5feGRDYVZscy1KZzVDVEc1ZDVJdk9qbGk3Nmc4MllYV1JwTkVvMUZEQURienJLbDBKS2lubDFwdmRuR3MtN2ZQS19SVk9XUzlpZmEwMzhnOUVJWmZGWFBpNDV2UklvZjhNZU5HaERJZ1Y1ZG9JSzJDQzVqbnoySVRUZEg3T3RwcG9NX2ZzbVFuS0lBY3dJM01DMFdpZw?oc=5",
+   "title": "انهيار جليدي يدفن قرية في كشمير.. وسباق مع الزمن لإنقاذ المفقودين",
+   "title_en": "Avalanche buries a village in Kashmir... and a race against time to save the missing",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/miscellaneous/video/2027/01/01/v208011-dozens-killed-avalanche-hits-kashmir-village",
+   "published_at": "2027-01-01T11:40:52Z",
+   "via": "google_news",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "سباق مع الزمن",
+     "text_en": "race against time",
+     "why_ar": "تعبير درامي يضفي إلحاحاً.",
+     "why_en": "Dramatic phrase adding urgency."
+    }
+   ],
+   "framing_ar": "يؤطر الحدث كسباق إنقاذ عاجل للمفقودين.",
+   "framing_en": "Frames the event as an urgent rescue race for the missing.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxQTW9JZGZsblRpSlg5cXZRSEtHNl9YZS12STZQUVVraUFJSWU1UWJ4RGo3bXNiNlBRbTBxTmhaSDVpQnBxWkgzLTIwcUxHUS1iNi1WS2c5OXN3aDhwZ3hFbXVJUXJjQmxuRWY4SVM1b3VEZHM0NDRMTFRHU0NpNDRSaTRmM2FNTExtYmZ3SHZQWExocnNWLThUUXZBZG44cTJUZGEtUkxVR0hzUGltQmlFMUFnbUJjemQweUhGVGVUZ2VNeUkwS1FMRkQ0V19rRUp5a01tVWhqUlNWRjlpT09aTE5CejdMQVF1T2ZSZ1h3aUZwSG02Qm5mb3J2cm5HTzV1UnVpdkM3YVVTUHl6Z1hESXB4cFI3bGxOVFkxSlNBTk5BN1o5Z3Y1RjdkNFJXcU9uM3hBRWRacklRUVJ2VjczbnZwcU0xRmYxdDJCeElVUlpwMWU1WnBWVGNrV1pKTGNaTEhQMllJZXprd2VYY0kyelFMeUh4RmhSanNSdnNGNzBmcDZZZUZzZ0xDbzZlcFFnN1lnNGhVbTlPVlY4aVQ4cXNoa0lBUzFBSEk1SV9Fbm5lY0NrWjhKR2xYQnMwZjJody1EdGNGZHNZQTBNeHpIQ0NyczJjaVEtejJ2bnNZUnhmRDV1TW5rSXo5T1N4YW9WcTFJYUZPT29IRlZUSFFhWkFDbjVDUQ?oc=5",
+   "title": "ارتفاع حصيلة ضحايا الانهيار الثلجي في كشمير إلى 30 قتيلا و26 مفقوداً",
+   "title_en": "Kashmir avalanche death toll rises to 30 dead and 26 missing",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/society/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D8%A7%D9%84%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%AB%D9%84%D8%AC%D9%8A-%D9%81%D9%8A-%D9%83%D8%B4%D9%85%D9%8A%D8%B1-%D8%A5%D9%84%D9%89-30-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D9%8826-%D9%85%D9%81%D9%82%D9%88%D8%AF%D8%A7%D9%8B",
+   "published_at": "2027-01-01T09:35:59Z",
+   "via": "google_news",
+   "emotion": 8,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عنوان مقتضب يركز على أرقام الضحايا والمفقودين.",
+   "framing_en": "Terse headline focused on casualty and missing figures.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "انهيار ثلجي في كشمير الخاضعة لإدارة الهند أودى بحياة عشرات الأشخاص.",
+   "text_en": "An avalanche in Indian-administered Kashmir killed dozens of people.",
+   "highlights_ar": [
+    "انهيار ثلجي",
+    "كشمير الخاضعة لإدارة الهند",
+    "عشرات الأشخاص"
+   ],
+   "highlights_en": [
+    "avalanche",
+    "Indian-administered Kashmir",
+    "dozens of people"
+   ]
+  },
+  {
+   "text_ar": "لا يزال أشخاص مفقودين وتتواصل عمليات البحث والإنقاذ.",
+   "text_en": "People remain missing and search and rescue operations continue.",
+   "highlights_ar": [
+    "أشخاص مفقودين",
+    "عمليات البحث والإنقاذ"
+   ],
+   "highlights_en": [
+    "People remain missing",
+    "search and rescue operations"
+   ]
+  },
+  {
+   "text_ar": "الثلوج الكثيفة والطقس القاسي أعاقا جهود الإنقاذ.",
+   "text_en": "Heavy snow and harsh weather hampered rescue efforts.",
+   "highlights_ar": [
+    "الثلوج الكثيفة",
+    "أعاقا جهود الإنقاذ"
+   ],
+   "highlights_en": [
+    "Heavy snow",
+    "hampered rescue efforts"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "بلغت حصيلة القتلى 72 قتيلاً مع 10 مفقودين وفق الشرطة.",
+   "claim_en": "The death toll reached 72 with 10 missing, according to police.",
+   "asserted_by": [
+    "european",
+    "saudi-arabia",
+    "uae"
+   ],
+   "disputed_by": [
+    "european",
+    "iran-allies",
+    "qatar"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat",
+    "france-24-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-araby-tv-al-araby-al-jadeed",
+    "al-mayadeen",
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الحصيلة 65 قتيلاً على الأقل.",
+   "claim_en": "The toll is at least 65 dead.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "european",
+    "qatar",
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "al-araby-tv-al-araby-al-jadeed",
+    "asharq-al-awsat",
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الحصيلة 40 قتيلاً على الأقل في قرية واحدة، مع توقع وصولها إلى 65.",
+   "claim_en": "At least 40 dead in one village, with the toll expected to reach 65.",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [
+    "qatar",
+    "saudi-arabia",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-araby-tv-al-araby-al-jadeed",
+    "asharq-al-awsat",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "الحصيلة 30 قتيلاً و26 مفقوداً.",
+   "claim_en": "The toll is 30 dead and 26 missing.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "european",
+    "saudi-arabia",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-araby-tv-al-araby-al-jadeed"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat",
+    "france-24-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "التغير المناخي الناجم عن النشاط البشري يزيد من حدة الظواهر الجوية المتطرفة.",
+   "claim_en": "Human-caused climate change increases the intensity of extreme weather.",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "تسمية المنطقة",
+   "concept_en": "Naming the region",
+   "terms": [
+    {
+     "term": "كشمير الهندية",
+     "term_en": "Indian Kashmir",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "الجزء الخاضع لسيطرة الهند من كشمير",
+     "term_en": "the part of Kashmir under Indian control",
+     "camps": [
+      "european",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "france-24-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "كشمير الخاضعة للإدارة الهندية",
+     "term_en": "Indian-administered Kashmir",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "كشمير",
+     "term_en": "Kashmir",
+     "camps": [
+      "iran-allies",
+      "qatar",
+      "united-states"
+     ],
+     "outlets": [
+      "al-araby-tv-al-araby-al-jadeed",
+      "al-mayadeen",
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الكارثة",
+   "concept_en": "Describing the disaster",
+   "terms": [
+    {
+     "term": "انهيار ثلجي",
+     "term_en": "snow avalanche",
+     "camps": [
+      "european",
+      "iran-allies",
+      "qatar",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "al-araby-tv-al-araby-al-jadeed",
+      "al-mayadeen",
+      "asharq-al-awsat",
+      "bbc-news-arabic",
+      "france-24-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "انهيار جليدي",
+     "term_en": "ice avalanche",
+     "camps": [
+      "european",
+      "united-states"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "cnn-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الوفيات",
+   "concept_en": "Describing the deaths",
+   "terms": [
+    {
+     "term": "قتيل",
+     "term_en": "killed",
+     "camps": [
+      "european",
+      "qatar",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "al-araby-tv-al-araby-al-jadeed",
+      "asharq-al-awsat",
+      "france-24-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "مصرع",
+     "term_en": "perished",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    },
+    {
+     "term": "أودى بحياة",
+     "term_en": "claimed the lives of",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد (الطقس القاسي)",
+   "villain_en": "none (harsh weather)",
+   "victim_ar": "سكان القرى المعزولة",
+   "victim_en": "Residents of isolated villages",
+   "hero_ar": "الجيش والقوات الجوية الهندية وفرق الإنقاذ",
+   "hero_en": "Indian army, air force and rescue teams"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد (الطقس القاسي)",
+   "villain_en": "none (harsh weather)",
+   "victim_ar": "سكان قرية جي جي شيخ",
+   "victim_en": "Residents of Gagi Sheikh village",
+   "hero_ar": "فرق الإنقاذ والشرطة المحلية",
+   "hero_en": "Rescue teams and local police"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد (الطقس القاسي والتغير المناخي)",
+   "villain_en": "none (harsh weather, climate change)",
+   "victim_ar": "سكان القرى المطمورة",
+   "victim_en": "Residents of buried villages",
+   "hero_ar": "الجيش والقوات الجوية الهندية وفرق الإنقاذ",
+   "hero_en": "Indian army, air force and rescue teams"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "ضحايا الانهيار",
+   "victim_en": "Avalanche victims",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "سكان القرية المدفونة",
+   "victim_en": "Residents of the buried village",
+   "hero_ar": "المنقذون",
+   "hero_en": "Rescuers"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "القتلى والمفقودون",
+   "victim_en": "The dead and missing",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "france-24-arabic",
+  "camp": "european",
+  "headline": "الانهيارات الثلجية تخلف 72 قتيلا على الأقل في كشمير الهندية",
+  "headline_en": "Avalanches leave at least 72 dead in Indian Kashmir",
+  "why_en": "The headline uses the label \"Indian Kashmir\" (كشمير الهندية), a geographic qualifier the other headlines omit, which specifies the administered territory in a way typical of European wire-service style.",
+  "why_ar": "يستخدم العنوان وصف \"كشمير الهندية\"، وهو تحديد جغرافي تغفله العناوين الأخرى، ويحدد الإقليم الخاضع للإدارة بأسلوب معتاد لدى وكالات الأنباء الأوروبية."
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat and Sky News Arabia show uniformed personnel escorting survivors through snow, France 24 Arabic shows troops beside a military helicopter, and BBC News Arabic shows rescuers digging through a flattened village. None of the four photos shows casualties.",
+  "summary_ar": "تعرض الشرق الأوسط وسكاي نيوز عربية عناصر بالزي الرسمي يرافقون ناجين عبر الثلوج، وتعرض فرانس 24 عربي جنوداً بجوار مروحية عسكرية، بينما تعرض بي بي سي عربي منقذين يحفرون في أنقاض قرية مدمرة. لا تُظهر أي من الصور الأربع ضحايا.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed uniformed personnel helping women and a girl carry belongings along a snowy road, centring evacuation.",
+    "line_ar": "عرضت الشرق الأوسط عناصر بالزي الرسمي يساعدون نساءً وفتاة في حمل أمتعتهن على طريق مغطى بالثلوج، مبرزةً عملية الإجلاء.ุ"
+   },
+   {
+    "camp": "european",
+    "line_en": "France 24 Arabic showed the military airlift, while BBC News Arabic showed rescuers searching a crushed village, putting destruction at the centre.",
+    "line_ar": "عرضت فرانس 24 عربي عمليات النقل الجوي العسكري، فيما عرضت بي بي سي عربي منقذين يبحثون في قرية مدمرة، فوضعت الدمار في الواجهة."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed police and soldiers supporting survivors as they walk through snow, emphasising rescue.",
+    "line_ar": "عرضت سكاي نيوز عربية عناصر من الشرطة والجيش يسندون ناجين يسيرون في الثلج، مبرزةً جهود الإنقاذ."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2027-01/1932923.jpeg.webp?VersionId=q.nzKIWDq_CfyUXYbcyNM71Qsg.GI.AT",
+    "article_url": "https://aawsat.com/node/5359307",
+    "depicts": [
+     "security_forces",
+     "everyday_life"
+    ],
+    "description_en": "Uniformed personnel escort two women and a girl carrying a large bag along a snowy mountain road.",
+    "description_ar": "عناصر بالزي الرسمي يرافقون امرأتين وفتاة يحملون حقيبة كبيرة على طريق جبلي مكسو بالثلوج.",
+    "emphasis_en": "Puts the evacuation of civilians by security forces in front of the reader.",
+    "emphasis_ar": "تضع إجلاء المدنيين على يد قوات الأمن أمام القارئ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/14dec534-05ab-11f2-87c9-b345180e84f4/w:1024/p:16x9/a2fca05e48b68d1100fc0da39db821a5e1b0e6d4.jpg",
+    "article_url": "https://www.france24.com/ar/%D8%A2%D8%B3%D9%8A%D8%A7/20270101-%D8%A7%D9%84%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%84%D8%AC%D9%8A%D8%A9-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D9%83%D8%B4%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A%D8%A9",
+    "depicts": [
+     "military_hardware",
+     "security_forces"
+    ],
+    "description_en": "A line of soldiers walks beside a large military helicopter on a snow-covered landing area.",
+    "description_ar": "صف من الجنود يسير بجوار مروحية عسكرية كبيرة في منطقة هبوط مغطاة بالثلوج.",
+    "emphasis_en": "Emphasises the scale of the military rescue operation rather than victims.",
+    "emphasis_ar": "تبرز حجم عملية الإنقاذ العسكرية بدلاً من الضحايا.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2027/01/01/1915136/1200/630/1-1915136.JPG",
+    "article_url": "https://www.skynewsarabia.com/world/1915132-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AB%D9%84%D8%AC%D9%8A%D8%A9-%D9%83%D8%B4%D9%85%D9%8A%D8%B1-%D8%AA%D8%AE%D9%84%D9%81-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%A7%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86",
+    "depicts": [
+     "security_forces",
+     "everyday_life"
+    ],
+    "description_en": "Police and soldiers support survivors in traditional cloaks as they walk through deep snow.",
+    "description_ar": "عناصر من الشرطة والجيش يسندون ناجين يرتدون عباءات تقليدية أثناء سيرهم في ثلوج كثيفة.",
+    "emphasis_en": "Puts rescued survivors and the people helping them at the centre.",
+    "emphasis_ar": "تضع الناجين ومن يساعدونهم في صدارة المشهد.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/a895/live/7532b1e0-05db-11f2-857b-116d6e26972c.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c5evvd7lg43vo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "destruction",
+     "security_forces"
+    ],
+    "description_en": "Rescuers and soldiers dig through snow and the wreckage of collapsed houses in a mountain village.",
+    "description_ar": "منقذون وجنود يحفرون في الثلوج وأنقاض منازل منهارة في قرية جبلية.",
+    "emphasis_en": "Puts the physical destruction and the search for the missing in front of the reader.",
+    "emphasis_ar": "تضع الدمار المادي والبحث عن المفقودين أمام القارئ.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

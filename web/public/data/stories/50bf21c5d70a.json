@@ -1,0 +1,454 @@
+{
+ "id": "50bf21c5d70a",
+ "headline_ar": "غارة على سكن عمال مصنع أسمنت عمران شمالي صنعاء وسط تصعيد سعودي حوثي",
+ "headline_en": "Strike hits cement factory workers' housing in Amran north of Sanaa amid Saudi-Houthi escalation",
+ "summary_ar": "أفادت وسائل إعلام حوثية بأن غارة جوية نُسبت إلى السعودية استهدفت مساكن مصنع أسمنت عمران شمالي صنعاء، موقعةً 28 بين قتيل وجريح. وتحدثت المنابر المحسوبة على محور إيران عن مئات الغارات خلال 24 ساعة، فيما أشارت بي بي سي إلى عدم صدور تعليق سعودي، وإلى اتهامات حكومية للحوثيين باستهداف مسجد في تعز وإلى هجمات حوثية على السعودية.",
+ "summary_en": "Houthi media reported that an airstrike attributed to Saudi Arabia hit housing at the Amran cement factory north of Sanaa, leaving 28 killed and wounded. Iran-aligned outlets spoke of hundreds of strikes in 24 hours, while the BBC noted no Saudi comment, pro-government accusations that the Houthis hit a mosque in Taiz, and Houthi attacks on Saudi Arabia.",
+ "first_seen": "2026-12-31T21:24:01Z",
+ "last_updated": "2027-01-01T17:58:25Z",
+ "article_count": 4,
+ "outlet_count": 3,
+ "coverage": {
+  "iran-allies": 3,
+  "european": 1
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "uae",
+  "israel",
+  "united-states",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "iran-allies",
+   "european"
+  ],
+  "note_en": "Covered almost only by outlets aligned with Iran and its allies and European public broadcasters.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المحسوبة على إيران وحلفائها وهيئات البث العامة الأوروبية."
+ },
+ "emotion_avg": 42,
+ "emotion_by_camp": {
+  "iran-allies": 53,
+  "european": 10
+ },
+ "tags": [
+  "Yemen",
+  "Saudi Arabia",
+  "Houthis",
+  "Airstrikes"
+ ],
+ "tags_ar": [
+  "اليمن",
+  "السعودية",
+  "الحوثيون",
+  "غارات جوية"
+ ],
+ "image": {
+  "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b7ad/live/a91e4130-05d2-11f2-8284-810c579fb08b.jpg",
+  "outlet_id": "bbc-news-arabic",
+  "article_url": "https://www.bbc.com/arabic/articles/c8zxx1yq2lv9o?at_medium=RSS&at_campaign=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1qT0FnbWE5Vl9nTlYwTHNWVnduaGp3Y2cyVmx4alNJZ3hJdUxrTFdlcVRHNjc5XzR2elJzd0M0dnIxeEtMTkdReA?oc=5",
+   "title": "163 غارة وصاروخًا خلال الساعات الماضية ومصدر عسكري يكشف تفاصيل العدوان على سكن مصنع أسمنت عمران",
+   "title_en": "163 strikes and missiles in recent hours; military source reveals details of the aggression on Amran cement factory housing",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/317501",
+   "published_at": "2027-01-01T17:58:25Z",
+   "via": "google_news",
+   "emotion": 55,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "العدوان",
+     "text_en": "the aggression",
+     "why_ar": "يصف الغارة بمصطلح اتهامي",
+     "why_en": "Labels the strike with an accusatory term"
+    }
+   ],
+   "framing_ar": "يقدّم الغارة جزءاً من عدوان واسع بأرقام ضخمة.",
+   "framing_en": "Frames the strike as part of a massive aggression with large figures.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wMzQwM2NEbVR2SnVIVmtneHI1NENEQk83Nm9lalFzYi1QTjRMNEs4Q1JKaVpzSUtnSmJvZWF6T3lWeVNlWXhQaA?oc=5",
+   "title": "ارتفاع حصيلة جريمة سكن عمال مصنع أسمنت عمران إلى 28 شهيداً وجريحاً",
+   "title_en": "Toll of the Amran cement factory workers' housing crime rises to 28 martyrs and wounded",
+   "image": "",
+   "publisher_url": "https://masirahtv.net/post/317479",
+   "published_at": "2027-01-01T16:30:00Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "جريمة",
+     "text_en": "crime",
+     "why_ar": "يحكم على الحدث بأنه جريمة",
+     "why_en": "Judges the event as a crime"
+    },
+    {
+     "text": "شهيداً",
+     "text_en": "martyrs",
+     "why_ar": "يضفي صفة دينية تمجيدية على القتلى",
+     "why_en": "Gives the dead a religious, glorifying status"
+    }
+   ],
+   "framing_ar": "يصوّر الحدث جريمة بحق عمال مدنيين.",
+   "framing_en": "Portrays the event as a crime against civilian workers.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c8zxx1yq2lv9o?at_medium=RSS&at_campaign=rss",
+   "title": "مقتل 11 يمنياً في غارة شمالي صنعاء، واستهداف مسجد في تعز",
+   "title_en": "11 Yemenis killed in strike north of Sanaa, and a mosque targeted in Taiz",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b7ad/live/a91e4130-05d2-11f2-8284-810c579fb08b.jpg",
+   "published_at": "2027-01-01T11:48:35Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينسب الروايات لمصادرها ويضع الغارة ضمن تصعيد متبادل بين الحوثيين والسعودية.",
+   "framing_en": "Attributes claims to their sources and places the strike in a mutual Houthi-Saudi escalation."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxNWTJqaDVRMnJvX0p5Z2ktNWZwNEdGcHNVUXAwcUN5dHhTV2w4QUJtVXVmOVJSQWpMRGgwcDNZOEVGLW9zeUdpVWtMZEpMRXdFZVVQZVk1NnN0V19TVW5CX2lUZmRPTlVYd1NPNWcweGFuVXdtcWpyOXp1LWZUOFR0ZDdYYUZpYlppc25MNVZqU1R6dC1vN1ZEWHljczNMRFpzUWVpTVZsLVE4UzdQSW4ycjBnTFhFT05hVUFXQmJRMm10T3lxZ3dxNGgwV2ZzZGFVTGlGbXV3dFNXajBhNjktN0wxcUFNSkxaZVhweTVxNEE4R0QwYVI0TTFacVpVTkFNMjVhbTNaaFl4OF9xeWVpUC14ZWlFRWJMeHlSenJQb0dkbllZaElrT3R6LWZWRW5YNlJueEFTa3JtNU95TVlfczV4dU5TVTFicF9GamUtc191UDNMTEYtVmJ3M2FKSWR2QjV4QjctNDJCRE5SRURObjlmYjhXQXBjYkFZbnBkZTI3Q1FKYUJrdFhva2ZmelpNVFQ3UzM3bDVkcExVakVuZ3VRLWk1bDAtWlEwTHBTQmlNNm00bHpHWWlYM0Rsa2lkVDJOUl85am9vSXhKUmliMkF0X1l6SHMz?oc=5",
+   "title": "سريع: 206 غارات سعودية خلال 24 ساعة استهدفت صنعاء وعدة محافظات",
+   "title_en": "Saree: 206 Saudi strikes in 24 hours targeted Sanaa and several provinces",
+   "image": "",
+   "publisher_url": "https://staging-ar.almayadeen.net/news/politics/%D8%B3%D8%B1%D9%8A%D8%B9-206-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-24-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D9%88%D8%B9%D8%AF%D8%A9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA",
+   "photo": "https://media-front.almayadeen.net/media/image/2026/6/8/f71d0c79-282b-4424-b0a7-2adae0fdddbf.png?v=5&width=1000",
+   "published_at": "2026-12-31T21:24:01Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الأعيان المدنية",
+     "text_en": "civilian objects",
+     "why_ar": "يؤكد أن الأهداف مدنية دون تحقق مستقل",
+     "why_en": "Asserts targets were civilian without independent verification"
+    },
+    {
+     "text": "تمّ تحرير محافظة تعز",
+     "text_en": "Taiz province has been liberated",
+     "why_ar": "يصف السيطرة العسكرية بالتحرير",
+     "why_en": "Describes military capture as liberation"
+    }
+   ],
+   "framing_ar": "يقدّم رواية الحوثيين عن قصف سعودي مكثف على المدنيين وتقدم عسكري حوثي.",
+   "framing_en": "Presents the Houthi account of intense Saudi bombing of civilians and Houthi military gains."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "استهدفت غارة جوية مساكن مصنع أسمنت في عمران شمالي صنعاء.",
+   "text_en": "An airstrike hit housing at a cement factory in Amran, north of Sanaa.",
+   "highlights_ar": [
+    "مساكن مصنع أسمنت",
+    "عمران"
+   ],
+   "highlights_en": [
+    "housing at a cement factory",
+    "Amran"
+   ]
+  },
+  {
+   "text_ar": "بلغت الحصيلة 28 بين قتيل وجريح (11 قتيلاً و17 جريحاً بحسب المسيرة).",
+   "text_en": "The toll reached 28 killed and wounded (11 dead and 17 injured, per Al-Masirah).",
+   "highlights_ar": [
+    "28 بين قتيل وجريح"
+   ],
+   "highlights_en": [
+    "28 killed and wounded"
+   ]
+  },
+  {
+   "text_ar": "اتهم الحوثيون السعودية بتنفيذ الغارة.",
+   "text_en": "The Houthis accused Saudi Arabia of carrying out the strike.",
+   "highlights_ar": [
+    "الحوثيون",
+    "السعودية"
+   ],
+   "highlights_en": [
+    "The Houthis",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "text_ar": "شهد اليمن موجة غارات واسعة على عدة محافظات.",
+   "text_en": "Yemen saw a wide wave of airstrikes on several provinces.",
+   "highlights_ar": [
+    "موجة غارات واسعة"
+   ],
+   "highlights_en": [
+    "wide wave of airstrikes"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "السعودية نفذت الغارة على سكن مصنع عمران.",
+   "claim_en": "Saudi Arabia carried out the strike on the Amran factory housing.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الحوثيون استهدفوا مسجداً في تعز أثناء صلاة الجمعة.",
+   "claim_en": "The Houthis targeted a mosque in Taiz during Friday prayers.",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-mayadeen"
+   ]
+  },
+  {
+   "claim_ar": "عدد الغارات خلال الساعات الماضية: 163 غارة وصاروخاً مقابل 206 غارات.",
+   "claim_en": "Number of strikes in recent hours: 163 strikes and missiles versus 206 strikes.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah"
+   ],
+   "disputed_by_outlets": [
+    "al-mayadeen"
+   ]
+  },
+  {
+   "claim_ar": "الغارات استهدفت الأعيان المدنية.",
+   "claim_en": "The strikes targeted civilian objects.",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الضحايا",
+   "concept_en": "The dead",
+   "terms": [
+    {
+     "term": "شهيداً",
+     "term_en": "martyrs",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "مقتل / قتلوا",
+     "term_en": "killed",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الغارة",
+   "concept_en": "The strike",
+   "terms": [
+    {
+     "term": "العدوان",
+     "term_en": "the aggression",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "جريمة",
+     "term_en": "crime",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "غارة جوية",
+     "term_en": "airstrike",
+     "camps": [
+      "european",
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "القوات الحوثية",
+   "concept_en": "Houthi forces",
+   "terms": [
+    {
+     "term": "القوات المسلحة اليمنية",
+     "term_en": "Yemeni Armed Forces",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    },
+    {
+     "term": "جماعة أنصار الله الحوثية / الحوثيين المدعومين من إيران",
+     "term_en": "the Houthi Ansarallah group / Iran-backed Houthis",
+     "camps": [
+      "european"
+     ],
+     "outlets": [
+      "bbc-news-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "iran-allies",
+   "villain_ar": "السعودية",
+   "villain_en": "Saudi Arabia",
+   "victim_ar": "المدنيون اليمنيون وعمال مصنع الأسمنت",
+   "victim_en": "Yemeni civilians and cement factory workers",
+   "hero_ar": "القوات المسلحة اليمنية (الحوثيون)",
+   "hero_en": "Yemeni Armed Forces (Houthis)"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "المدنيون في اليمن والسعودية",
+   "victim_en": "Civilians in Yemen and Saudi Arabia",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-masirah",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthi movement, owner of Al-Masirah, is a party to the war with Saudi Arabia).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (جماعة الحوثي، مالكة المسيرة، طرف في الحرب مع السعودية)."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (The Houthi movement, owner of Al-Masirah, is a party to the war with Saudi Arabia).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (جماعة الحوثي، مالكة المسيرة، طرف في الحرب مع السعودية)."
+  }
+ ],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "ارتفاع حصيلة جريمة سكن عمال مصنع أسمنت عمران إلى 28 شهيداً وجريحاً",
+  "headline_en": "Toll of the Amran cement factory workers' housing crime rises to 28 martyrs and wounded",
+  "why_en": "The headline calls the strike a \"crime\" and counts the victims as \"martyrs\", wording typical of Houthi-aligned outlets.",
+  "why_ar": "يصف العنوان الغارة بـ\"جريمة\" ويعدّ الضحايا \"شهداء\"، وهي صياغة معتادة في الإعلام المتحالف مع الحوثيين."
+ },
+ "visuals": {
+  "summary_en": "BBC News Arabic showed the physical aftermath of a strike: a wrecked car, rubble and residents standing in a damaged street. Al-Mayadeen instead showed the Houthi armed forces spokesman at a podium, putting the official military statement rather than the scene at the centre.",
+  "summary_ar": "عرضت بي بي سي عربي آثار غارة ميدانياً: سيارة محطمة وركام وسكان في شارع متضرر. أما الميادين فعرضت المتحدث باسم القوات المسلحة التابعة للحوثيين على منصة، فوضعت البيان العسكري الرسمي في الواجهة بدل مشهد الموقع.",
+  "by_camp": [
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic showed a destroyed car and rubble in a residential street with local men looking on, with no visible casualties.",
+    "line_ar": "عرضت بي بي سي عربي سيارة مدمرة وركاماً في شارع سكني يقف فيه رجال من السكان، دون ظهور ضحايا."
+   },
+   {
+    "camp": "iran-allies",
+    "line_en": "Al-Mayadeen showed the Houthi military spokesman Yahya Saree delivering a statement, foregrounding the official account of the strikes.",
+    "line_ar": "عرضت الميادين المتحدث العسكري الحوثي يحيى سريع وهو يلقي بياناً، مقدّمةً الرواية الرسمية عن الغارات."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 2,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/b7ad/live/a91e4130-05d2-11f2-8284-810c579fb08b.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c8zxx1yq2lv9o?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "destruction",
+     "everyday_life"
+    ],
+    "description_en": "Men in traditional Yemeni dress stand in a rubble-strewn street beside a burnt-out, mangled car and damaged buildings.",
+    "description_ar": "رجال بالزي اليمني التقليدي يقفون في شارع مليء بالركام قرب سيارة محترقة ومحطمة ومبانٍ متضررة.",
+    "emphasis_en": "Puts material destruction in a civilian neighbourhood and residents surveying it in front of the reader.",
+    "emphasis_ar": "يضع أمام القارئ الدمار المادي في حي مدني والسكان وهم يتفقدونه.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "al-mayadeen",
+    "camp": "iran-allies",
+    "url": "https://media-front.almayadeen.net/media/image/2026/6/8/f71d0c79-282b-4424-b0a7-2adae0fdddbf.png?v=5&width=1000",
+    "article_url": "https://staging-ar.almayadeen.net/news/politics/%D8%B3%D8%B1%D9%8A%D8%B9-206-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-24-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D9%88%D8%B9%D8%AF%D8%A9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA",
+    "depicts": [
+     "officials",
+     "security_forces"
+    ],
+    "description_en": "A uniformed military spokesman in a red beret speaks at a podium labelled 'Spokesman of the Yemeni Armed Forces', with a Yemeni flag and eagle emblem behind him.",
+    "description_ar": "متحدث عسكري بزي رسمي وقبعة حمراء يتحدث من منصة مكتوب عليها «متحدث القوات المسلحة اليمنية» وخلفه علم اليمن وشعار النسر.",
+    "emphasis_en": "Centres the Houthi military's official statement and authority rather than the strike scene.",
+    "emphasis_ar": "يركز على البيان الرسمي للقوات الحوثية وسلطتها بدلاً من مشهد الغارة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

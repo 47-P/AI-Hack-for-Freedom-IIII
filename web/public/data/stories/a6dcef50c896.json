@@ -1,41 +1,32 @@
 {
  "id": "a6dcef50c896",
- "headline_ar": "تقارير: ترامب يدرس استئناف الضربات على إيران بعد اجتماع مارالاغو",
- "headline_en": "Reports: Trump weighs renewed strikes on Iran after Mar-a-Lago meeting",
- "summary_ar": "أفادت تقارير إعلامية أميركية بأن الرئيس ترامب عقد اجتماعاً مع فريقه للأمن القومي في مارالاغو يوم الأربعاء لبحث استئناف العمل العسكري ضد إيران. ولم يُتخذ قرار نهائي بعد، وتتباين التغطيات في أسباب الخطوة ودور إسرائيل فيها.",
- "summary_en": "US media reported that President Trump met his national security team at Mar-a-Lago on Wednesday to discuss resuming military action against Iran. No final decision has been made, and coverage differs on the reasons and on Israel's role.",
+ "headline_ar": "ترامب يدرس مع مستشاريه في مارالاغو استئناف الضربات على إيران دون حسم قراره",
+ "headline_en": "Trump weighs resuming strikes on Iran with advisers at Mar-a-Lago, no decision yet",
+ "summary_ar": "بحث الرئيس الأمريكي دونالد ترامب مع كبار مستشاريه في مارالاغو خيارات عسكرية تجاه إيران، من بينها استئناف الضربات، ولم يتخذ قراراً نهائياً بعد. وتربط التغطية الإسرائيلية ذلك بتصاعد الهجمات الإيرانية في مضيق هرمز، فيما تشير التغطية الفرنسية إلى استعداد طهران للتصدي وإلى اجتماع إقليمي لخفض التصعيد.",
+ "summary_en": "US President Donald Trump discussed military options on Iran, including resuming strikes, with senior advisers at Mar-a-Lago and has not made a final decision. Israeli coverage links this to rising Iranian attacks in the Strait of Hormuz, while French coverage notes Tehran's readiness to respond and a planned regional de-escalation meeting.",
  "first_seen": "2026-12-31T04:40:39Z",
- "last_updated": "2027-01-01T02:34:25Z",
- "article_count": 10,
- "outlet_count": 7,
+ "last_updated": "2027-01-01T16:26:43Z",
+ "article_count": 7,
+ "outlet_count": 5,
  "coverage": {
-  "saudi-arabia": 1,
-  "qatar": 1,
   "united-states": 2,
-  "israel": 3,
-  "european": 2,
-  "uae": 1
+  "european": 1,
+  "qatar": 1,
+  "israel": 3
  },
  "missing_camps": [
+  "saudi-arabia",
+  "uae",
   "iran-allies",
   "independent"
  ],
- "blindspot": {
-  "kind": "ignored",
-  "camps": [
-   "iran-allies"
-  ],
-  "note_en": "Widely covered, but not by outlets aligned with Iran and its allies.",
-  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها."
- },
+ "blindspot": null,
  "emotion_avg": 20,
  "emotion_by_camp": {
-  "saudi-arabia": 40,
+  "united-states": 12,
+  "european": 10,
   "qatar": 25,
-  "united-states": 10,
-  "israel": 22,
-  "european": 12,
-  "uae": 20
+  "israel": 27
  },
  "tags": [
   "Iran",
@@ -50,52 +41,25 @@
   "مضيق هرمز"
  ],
  "image": {
-  "url": "https://s.france24.com/media/display/4c2a9598-04fe-11f2-bac6-59ec80bf33d0/w:1024/p:16x9/AR-20261231-081628-082209-CS.jpg",
+  "url": "https://s.france24.com/media/display/49d5410a-05dd-11f2-92d0-c96e65c7c051/w:1024/p:16x9/AR-20270101-120610-120808-CS.jpg",
   "outlet_id": "france-24-arabic",
-  "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A5%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86"
+  "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF%D9%91-%D9%84%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A"
  },
  "articles": [
   {
-   "outlet_id": "asharq-al-awsat",
-   "url": "https://aawsat.com/node/5359091",
-   "title": "إيران أمام شبح تجدد الحرب",
-   "title_en": "Iran faces the specter of renewed war",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2027-01/1932112_0.jpeg.webp?VersionId=9wAB_d8QknzDCz57hjdEX3kFPwUG4hC4",
-   "published_at": "2027-01-01T02:34:25Z",
-   "via": "rss",
-   "emotion": 40,
-   "emotion_label": "charged",
-   "loaded_phrases": [
-    {
-     "text": "شبح تجدد الحرب",
-     "text_en": "the specter of renewed war",
-     "why_ar": "صورة مجازية تثير الخوف",
-     "why_en": "Ominous metaphor evoking fear"
-    },
-    {
-     "text": "مؤلمة وشاملة وعابرة للمنطقة",
-     "text_en": "painful, comprehensive and region-crossing",
-     "why_ar": "اقتباس تهديد إيراني بلغة تصعيدية",
-     "why_en": "Quoted Iranian threat in escalatory language"
-    }
-   ],
-   "framing_ar": "تؤطر الخبر كتهديد وشيك بالحرب مع إبراز التهديدات الإيرانية والتنسيق الأميركي الإسرائيلي.",
-   "framing_en": "Frames the story as an imminent war threat, highlighting Iranian threats and US-Israeli coordination."
-  },
-  {
-   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNzgzYUp3bGRxT3lTS1pfd3l0Y2o0YzNFM0tzZ05iY2RqNkh0YzFsNGhUazhFVUdreVFYMVlNQ3I2bkdYVVJOTlIxekdVNzJmbXRDMHpScHZNVTJkNGJiMDhGWFhockRfNW9BQ09FZzd1SHIwRWZ5NGRRY2plQTFhQi1teDFTYjYtekpJdnVCbzd5M0E?oc=5",
-   "title": "ترامب يدرس هجومًا واسعًا على إيران",
-   "title_en": "Trump weighs a wide-scale attack on Iran",
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHVqWDVLTGtDbmNKSHF0alVEVmlwSndBaTZUdnBPWTVzTklnN1lTdzVNbVRUcWtmTE01OEVHeTEwWlF4MGUtRnpKdUE1Q3ZGMXdpcVBqVmV2UHpyYXhpd1RDMUdrM2pBRFFIejhQWGp0dkZDUUJ3QXlTRndqT2VyVzFKSWNBZVNMYnVGMXFtNlBiYUpKVTZ3MDlWN050QklqYU5Sa0U4SDVqQVBENVNHTE5hUVFXVkZnOHZF?oc=5",
+   "title": "أول تعليق لترامب عن اجتماع إدارته \"رفيع المستوى\" بشأن إيران",
+   "title_en": "Trump's first comment on his administration's \"high-level\" meeting on Iran",
    "image": "",
-   "publisher_url": "https://www.alaraby.co.uk/sites/default/files/pdf-imports/01-01-2027/global-Fullpaper.pdf",
-   "published_at": "2027-01-01T01:00:10Z",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2027/01/01/iran-threatens-painful-middle-east-war-as-trump-mulls-new-strikes",
+   "published_at": "2027-01-01T16:26:43Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "عنوان يركز على حجم الهجوم المحتمل.",
-   "framing_en": "Headline stresses the scale of the possible attack.",
+   "framing_ar": "يركز على تصريح ترامب بشأن الاجتماع دون تفاصيل.",
+   "framing_en": "Focuses on Trump's own comment about the meeting, without detail.",
    "photo": "",
    "photo_tries": 1
   },
@@ -108,28 +72,49 @@
    "publisher_url": "https://arabic.cnn.com/middle-east/article/2027/01/01/why-trump-is-considering-new-strikes-on-iran",
    "published_at": "2027-01-01T00:01:22Z",
    "via": "google_news",
-   "emotion": 10,
+   "emotion": 15,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تؤطر الخبر كسؤال تحليلي عن دوافع ترامب.",
-   "framing_en": "Frames the story as an analytical question about Trump's motives.",
+   "framing_ar": "يطرح السؤال عن دوافع ترامب بصيغة تفسيرية.",
+   "framing_en": "Frames the story as an explainer on Trump's motives.",
    "photo": "",
    "photo_tries": 1
   },
   {
-   "outlet_id": "cnn-arabic",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT3lQQy1zbUppMzFrbHF4U1NaWlBNZ2NkU2lHMWgyREtabUhfa2lVTjJSTVhtNGJndWFLZjhwWmdsZy1ycUQ3UW1od2U2UmtNcXd4S3ZRYlRNMEV1M1Q1d05XNUlEbEtMWmxyWFhLRlVicXJvZkVGa1lZTXUyWi1Ja3FPcDFpaWdzVkQzRkREQ3o4cWVQSXV6Y0g4ZE5TcHJFaU9PZUVVd1BhLXYzVFdSODlDcFpnREd5eDNTd1lfS3hUUlJB?oc=5",
-   "title": "اجتماع \"رفيع المستوى\" لإدارة ترامب بشأن إيران.. ومصدران يوضحان لـCNN التفاصيل",
-   "title_en": "\"High-level\" Trump administration meeting on Iran.. two sources explain details to CNN",
-   "image": "",
-   "publisher_url": "https://arabic.cnn.com/middle-east/article/2026/12/31/trump-and-cabinet-officials-meet-wednesday-to-discuss-next-steps-on-iran",
-   "published_at": "2026-12-31T21:15:21Z",
-   "via": "google_news",
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF%D9%91-%D9%84%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A",
+   "title": "ترامب يدرس تجديد الضربات على إيران وطهران تستعدّ لاستضافة اجتماع إقليمي",
+   "title_en": "Trump weighs renewing strikes on Iran as Tehran prepares to host a regional meeting",
+   "image": "https://s.france24.com/media/display/49d5410a-05dd-11f2-92d0-c96e65c7c051/w:1024/p:16x9/AR-20270101-120610-120808-CS.jpg",
+   "published_at": "2027-01-01T15:03:06Z",
+   "via": "rss",
    "emotion": 10,
    "emotion_label": "calm",
    "loaded_phrases": [],
-   "framing_ar": "تركز على الاجتماع ومصادرها الخاصة.",
-   "framing_en": "Focuses on the meeting and its own sources.",
+   "framing_ar": "يوازن بين خيارات ترامب العسكرية ومساعي طهران لخفض التصعيد والقيود الداخلية في الكونغرس.",
+   "framing_en": "Balances Trump's military options with Tehran's de-escalation effort and congressional constraints."
+  },
+  {
+   "outlet_id": "al-araby-tv-al-araby-al-jadeed",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNzgzYUp3bGRxT3lTS1pfd3l0Y2o0YzNFM0tzZ05iY2RqNkh0YzFsNGhUazhFVUdreVFYMVlNQ3I2bkdYVVJOTlIxekdVNzJmbXRDMHpScHZNVTJkNGJiMDhGWFhockRfNW9BQ09FZzd1SHIwRWZ5NGRRY2plQTFhQi1teDFTYjYtekpJdnVCbzd5M0E?oc=5",
+   "title": "ترامب يدرس هجومًا واسعًا على إيران",
+   "title_en": "Trump weighs a wide-scale attack on Iran",
+   "image": "",
+   "publisher_url": "https://www.alaraby.co.uk/sites/default/files/pdf-imports/01-01-2027/global-Fullpaper.pdf",
+   "published_at": "2027-01-01T01:00:10Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "هجومًا واسعًا",
+     "text_en": "a wide-scale attack",
+     "why_ar": "يبرز حجم الهجوم المحتمل.",
+     "why_en": "Emphasises the potential scale of the attack."
+    }
+   ],
+   "framing_ar": "يقدم الخبر كتهديد بهجوم كبير على إيران.",
+   "framing_en": "Presents the story as a threat of a major attack on Iran.",
    "photo": "",
    "photo_tries": 1
   },
@@ -137,111 +122,60 @@
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcGIyR2pObjRURHNRbkVzeU9XTV9qazNxYTROcDIwS1l1ZzE4R1FRMXFpNnpzbFRxcUFOYUVfb2I0cEkyaURIbi1SWVBVUVVqc01BM0ZXWWVGanBZMktTZFNLMHY0c19aWWlXeDdxdHJXRGYzQ3NZRUF5eFhtTEJScmE5bUFFeURMZWc?oc=5",
    "title": "مصادر أمريكية لـi24NEWS: قرار ترامب بشأن ضرب إيران بات وشيكاً",
-   "title_en": "US sources to i24NEWS: Trump's decision on striking Iran is imminent",
+   "title_en": "US sources to i24NEWS: Trump's decision on striking Iran is now imminent",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-3b446595",
    "photo": "https://cdn.i24news.tv/uploads/2d/4a/1c/e1/ae/87/8d/d3/4b/fb/62/15/02/2f/76/a0/2d4a1ce1ae878dd34bfb6215022f76a0.png",
    "published_at": "2026-12-31T23:18:34Z",
    "via": "google_news",
-   "emotion": 25,
+   "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
+     "text": "بات وشيكاً",
+     "text_en": "is now imminent",
+     "why_ar": "يوحي بقرب الهجوم رغم عدم حسم القرار.",
+     "why_en": "Suggests an attack is near though no decision has been made."
+    },
+    {
      "text": "صعّد الإيرانيون هجماتهم في مضيق هرمز",
-     "text_en": "the Iranians escalated their attacks in the Strait of Hormuz",
-     "why_ar": "يقدم إيران كطرف مبادر بالتصعيد",
-     "why_en": "Presents Iran as the party initiating escalation"
+     "text_en": "The Iranians escalated their attacks in the Strait of Hormuz",
+     "why_ar": "يحمّل إيران مسؤولية التصعيد.",
+     "why_en": "Places responsibility for escalation on Iran."
+    },
+    {
+     "text": "بذلت ... كل ما بوسعها لتعقيد أي هجوم",
+     "text_en": "did everything in its power to complicate any attack",
+     "why_ar": "يصور إيران كطرف يتحصن ويخفي شيئاً.",
+     "why_en": "Portrays Iran as bunkering down and concealing something."
     }
    ],
-   "framing_ar": "تؤطر القرار كوشيك ومبرر بالهجمات الإيرانية مع التنسيق الكامل مع إسرائيل.",
-   "framing_en": "Frames a decision as imminent, justified by Iranian attacks, with full coordination with Israel."
+   "framing_ar": "يصور القرار كقريب ويربطه بالتصعيد الإيراني والتنسيق الأمريكي الإسرائيلي الوثيق.",
+   "framing_en": "Frames the decision as near, tied to Iranian escalation and close US-Israeli coordination."
   },
   {
    "outlet_id": "i24news-arabic",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdTJhdlBZb3l1ejlJZTFNbTF3aks4UERnMl81Nnp2Z1RBOVYxZ1k1cVloSWUwWi15X2Z4cGFWSDNCb1dmdFdpVlFvQVRFZXdQTHJwNS16U25nZTdqZFAzcTY5aGJpQ05COUUyZXFKRVdrUkpsQnE0SDIwOUNId1dUUXpWUnNRc3c4c3JGM1FfS0lCMXpJall5aUN2SU9FQ2RhdUQ3SnFqMUlkbllDMjRVWkotajZHQlg0dUNDVGtfS2l5aGRDQmRxd1FyZGk?oc=5",
    "title": "ضربة إيران تثير انقساماً.. خلافات داخل إدارة ترامب بعد اجتماع مارالاغو",
-   "title_en": "Iran strike causes division.. disputes inside Trump administration after Mar-a-Lago meeting",
+   "title_en": "Iran strike sparks division.. disagreements inside Trump administration after Mar-a-Lago meeting",
    "image": "",
    "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7/artc-4859729f",
-   "photo": "https://cdn.i24news.tv/uploads/5d/d1/ce/94/6c/ba/c5/07/4a/bf/28/99/1b/3c/10/8d/5dd1ce946cbac5074abf28991b3c108d.jpg",
    "published_at": "2026-12-31T09:06:10Z",
    "via": "google_news",
    "emotion": 30,
    "emotion_label": "calm",
    "loaded_phrases": [
     {
-     "text": "حالة تأهب قصوى",
-     "text_en": "maximum alert",
-     "why_ar": "يبرز أجواء الطوارئ",
-     "why_en": "Emphasises an emergency atmosphere"
+     "text": "تثير انقساماً",
+     "text_en": "sparks division",
+     "why_ar": "يبرز الخلاف داخل الإدارة.",
+     "why_en": "Highlights internal discord in the administration."
     }
    ],
-   "framing_ar": "تؤطر الخبر كانقسام داخل الإدارة ردّاً على هجمات إيران مع مشاركة إسرائيلية محتملة.",
-   "framing_en": "Frames the story as an administration split over responding to Iranian attacks, with likely Israeli participation."
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D8%AF%D9%81%D8%B9%D9%87%D8%A7-%D9%86%D8%AD%D9%88-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA",
-   "title": "هل تنفذ أمريكا ضربات جديدة على إيران؟",
-   "title_en": "Will America carry out new strikes on Iran?",
-   "image": "https://s.france24.com/media/display/76d2b2e6-0510-11f2-842b-dda51d11c6f2/w:1024/p:16x9/AR-20261231-120232-120417-CS.jpg",
-   "published_at": "2026-12-31T12:21:47Z",
-   "via": "rss",
-   "emotion": 15,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "لإجبارها على المفاوضات",
-     "text_en": "to force it into negotiations",
-     "why_ar": "يصور الضربات كأداة ضغط تفاوضي",
-     "why_en": "Casts strikes as a coercive negotiating tool"
-    }
-   ],
-   "framing_ar": "تطرح الخبر كسؤال مرتبط بالاستياء الأميركي من هجمات هرمز وغياب الرد الإيراني.",
-   "framing_en": "Poses the story as a question tied to US frustration over Hormuz attacks and Iran's silence on talks."
-  },
-  {
-   "outlet_id": "france-24-arabic",
-   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A5%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-   "title": "ترامب يدرس توجيه ضربات جديدة إلى إيران",
-   "title_en": "Trump weighs launching new strikes on Iran",
-   "image": "https://s.france24.com/media/display/4c2a9598-04fe-11f2-bac6-59ec80bf33d0/w:1024/p:16x9/AR-20261231-081628-082209-CS.jpg",
-   "published_at": "2026-12-31T10:28:10Z",
-   "via": "rss",
-   "emotion": 10,
-   "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "نقل إخباري يربط الخبر بقصف كوبا واللقاء مع وفد إسرائيلي.",
-   "framing_en": "Wire-style report linking the story to the Cuba strike and a meeting with an Israeli delegation."
-  },
-  {
-   "outlet_id": "al-ain-news",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Wc2l0c2xlXzR4WVowSkZfcGZFc0tBUXIxQmUzdWs2R21yNmtaTjQ3Nk9tTXZJUGVWS2xIcnE3NWdIS0NRV1U3NlA5d1JCU21oeXc3QkhYWkVjVGs?oc=5",
-   "title": "اجتماع في مارالاغو.. ترامب يدرس خيارات التصعيد العسكري ضد إيران",
-   "title_en": "Meeting at Mar-a-Lago.. Trump weighs military escalation options against Iran",
-   "image": "",
-   "publisher_url": "https://al-ain.com/article/trump-usa-iran-war-1",
-   "photo": "https://cdn.al-ain.com/images/2026/12/31/204-090844-trump-usa-iran-war_700x400.jpg",
-   "published_at": "2026-12-31T05:08:44Z",
-   "via": "google_news",
-   "emotion": 20,
-   "emotion_label": "calm",
-   "loaded_phrases": [
-    {
-     "text": "الحرب الأمريكية على إيران",
-     "text_en": "the American war on Iran",
-     "why_ar": "ينسب الحرب صراحة إلى الولايات المتحدة",
-     "why_en": "Explicitly attributes the war to the US"
-    },
-    {
-     "text": "عبئا سياسيا على الجمهوريين",
-     "text_en": "a political burden on Republicans",
-     "why_ar": "يبرز الكلفة الداخلية للحرب",
-     "why_en": "Highlights the war's domestic cost"
-    }
-   ],
-   "framing_ar": "تؤطر الخبر في سياق السياسة الأميركية الداخلية ورقابة الكونغرس وملف كوبا.",
-   "framing_en": "Frames the story through US domestic politics, congressional scrutiny and the Cuba file."
+   "framing_ar": "يركز على الانقسام داخل الإدارة الأمريكية حول الضربة.",
+   "framing_en": "Focuses on splits within the US administration over the strike.",
+   "photo": "https://cdn.i24news.tv/uploads/5d/d1/ce/94/6c/ba/c5/07/4a/bf/28/99/1b/3c/10/8d/5dd1ce946cbac5074abf28991b3c108d.jpg",
+   "photo_tries": 1
   },
   {
    "outlet_id": "makan-33",
@@ -250,147 +184,147 @@
    "title_en": "Report: Trump weighs resuming large-scale military attacks on Iran",
    "image": "",
    "publisher_url": "https://www.makan.org.il/content/news/makan-news/p-11693/1135713/",
+   "photo": "https://www.kan.org.il/media/zz2pqwpc/%d8%af%d9%88%d9%86%d8%a7%d9%84%d8%af-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8.jpg?rmode=pad&width=1200&height=630",
    "published_at": "2026-12-31T04:40:39Z",
    "via": "google_news",
-   "emotion": 10,
+   "emotion": 20,
    "emotion_label": "calm",
-   "loaded_phrases": [],
-   "framing_ar": "عنوان إخباري يركز على احتمال هجمات واسعة.",
-   "framing_en": "News headline focused on possible large-scale attacks.",
-   "photo": "",
-   "photo_tries": 1
+   "loaded_phrases": [
+    {
+     "text": "جيش الدفاع",
+     "text_en": "the Defense Army",
+     "why_ar": "تسمية الجيش الإسرائيلي الرسمية بذاته، تضفي طابعاً دفاعياً.",
+     "why_en": "The Israeli army's self-designation, lending a defensive connotation."
+    }
+   ],
+   "framing_ar": "ينقل تقرير نيويورك تايمز بتفصيل، مع عرض دوافع الضربة ومخاوف الإدارة وخلافاتها.",
+   "framing_en": "Relays the NYT report in detail, laying out motives, administration fears and internal disagreements."
   }
  ],
  "agreed_facts": [
   {
-   "text_ar": "ترامب يدرس استئناف الضربات العسكرية على إيران.",
-   "text_en": "Trump is weighing resuming military strikes on Iran.",
+   "text_ar": "ترامب يدرس استئناف الضربات على إيران.",
+   "text_en": "Trump is weighing resuming strikes on Iran.",
    "highlights_ar": [
-    "ترامب يدرس",
-    "الضربات العسكرية على إيران"
+    "ترامب",
+    "استئناف الضربات",
+    "إيران"
    ],
    "highlights_en": [
-    "Trump is weighing",
-    "military strikes on Iran"
+    "Trump",
+    "resuming strikes",
+    "Iran"
    ]
   },
   {
-   "text_ar": "عقد ترامب اجتماعاً مع فريق الأمن القومي يوم الأربعاء لبحث الملف الإيراني.",
-   "text_en": "Trump held a meeting with his national security team on Wednesday on Iran.",
+   "text_ar": "عُقد اجتماع رفيع المستوى لكبار مسؤولي الإدارة في مارالاغو لبحث الخيارات.",
+   "text_en": "A high-level meeting of senior administration officials took place at Mar-a-Lago to discuss options.",
    "highlights_ar": [
-    "اجتماعاً مع فريق الأمن القومي",
-    "الأربعاء"
+    "رفيع المستوى",
+    "مارالاغو"
    ],
    "highlights_en": [
-    "meeting with his national security team",
-    "Wednesday"
+    "high-level",
+    "Mar-a-Lago"
    ]
   },
   {
-   "text_ar": "لم يُتخذ قرار نهائي بعد بشأن الهجوم.",
-   "text_en": "No final decision on an attack has been made yet.",
+   "text_ar": "ترامب لم يتخذ قراراً نهائياً بعد، وفق تقارير نيويورك تايمز وأكسيوس.",
+   "text_en": "Trump has not made a final decision yet, according to reports in The New York Times and Axios.",
    "highlights_ar": [
-    "لم يُتخذ قرار نهائي"
+    "لم يتخذ قراراً نهائياً",
+    "نيويورك تايمز",
+    "أكسيوس"
    ],
    "highlights_en": [
-    "No final decision"
+    "not made a final decision",
+    "The New York Times",
+    "Axios"
    ]
   }
  ],
  "disputed_claims": [
   {
-   "claim_ar": "أي هجوم أميركي سيكون مشتركاً مع إسرائيل أو بمشاركتها.",
-   "claim_en": "Any US attack would be joint with, or include, Israel.",
+   "claim_ar": "قرار ترامب بات وشيكاً وسيُتخذ خلال أيام قليلة",
+   "claim_en": "Trump's decision is imminent and will come within a few days",
    "asserted_by": [
-    "israel",
-    "saudi-arabia"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "asharq-al-awsat",
-    "i24news-arabic"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "الهجمات الإيرانية في مضيق هرمز دافع رئيسي لدراسة الضربات.",
-   "claim_en": "Iranian attacks in the Strait of Hormuz are a key driver for considering strikes.",
-   "asserted_by": [
-    "european",
     "israel"
    ],
    "disputed_by": [
-    "uae"
+    "european",
+    "israel"
    ],
    "asserted_by_outlets": [
-    "france-24-arabic",
     "i24news-arabic"
    ],
    "disputed_by_outlets": [
-    "al-ain-news"
+    "france-24-arabic",
+    "makan-33"
    ]
   },
   {
-   "claim_ar": "الضربات تهدف إلى دفع إيران للعودة إلى المفاوضات.",
-   "claim_en": "The strikes aim to push Iran back to negotiations.",
+   "claim_ar": "تصعيد الهجمات الإيرانية في مضيق هرمز هو دافع رئيسي للتفكير في الضربات",
+   "claim_en": "Escalating Iranian attacks in the Strait of Hormuz are a main driver of the strike deliberations",
    "asserted_by": [
-    "european",
+    "israel"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "i24news-arabic",
+    "makan-33"
+   ],
+   "disputed_by_outlets": [
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "طهران تعتزم استضافة اجتماع إقليمي لبحث خفض التصعيد",
+   "claim_en": "Tehran plans to host a regional meeting on de-escalation",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "france-24-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "توجد خلافات داخل إدارة ترامب حول جدوى الهجوم",
+   "claim_en": "There are divisions within the Trump administration over the usefulness of an attack",
+   "asserted_by": [
     "israel"
    ],
    "disputed_by": [],
    "asserted_by_outlets": [
-    "france-24-arabic",
-    "i24news-arabic"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "المستشارون منقسمون بين مواصلة الحصار البحري والعودة إلى عمليات قتالية كبرى.",
-   "claim_en": "Advisers are split between continuing the naval blockade and returning to major combat.",
-   "asserted_by": [
-    "israel",
-    "saudi-arabia"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "asharq-al-awsat",
-    "i24news-arabic"
-   ],
-   "disputed_by_outlets": []
-  },
-  {
-   "claim_ar": "الحرب على إيران أصبحت عبئاً سياسياً وأسهمت في خسارة الجمهوريين للكونغرس.",
-   "claim_en": "The Iran war became a political burden and helped Republicans lose Congress.",
-   "asserted_by": [
-    "uae"
-   ],
-   "disputed_by": [],
-   "asserted_by_outlets": [
-    "al-ain-news"
+    "i24news-arabic",
+    "makan-33"
    ],
    "disputed_by_outlets": []
   }
  ],
  "word_choices": [
   {
-   "concept_ar": "الخطوة العسكرية المحتملة",
-   "concept_en": "The possible military action",
+   "concept_ar": "العمل العسكري المحتمل ضد إيران",
+   "concept_en": "The possible US military action against Iran",
    "terms": [
     {
-     "term": "استئناف الضربات",
-     "term_en": "resumption of strikes",
+     "term": "الضربات",
+     "term_en": "strikes",
      "camps": [
-      "israel",
-      "saudi-arabia"
+      "european",
+      "united-states"
      ],
      "outlets": [
-      "asharq-al-awsat",
-      "i24news-arabic"
+      "cnn-arabic",
+      "france-24-arabic"
      ]
     },
     {
-     "term": "هجومًا واسعًا",
-     "term_en": "a wide-scale attack",
+     "term": "هجوم واسع",
+     "term_en": "wide-scale attack",
      "camps": [
       "qatar"
      ],
@@ -399,18 +333,18 @@
      ]
     },
     {
-     "term": "التصعيد العسكري",
-     "term_en": "military escalation",
+     "term": "الهجمات العسكرية واسعة النطاق",
+     "term_en": "large-scale military attacks",
      "camps": [
-      "uae"
+      "israel"
      ],
      "outlets": [
-      "al-ain-news"
+      "makan-33"
      ]
     },
     {
      "term": "حملة عسكرية جديدة",
-     "term_en": "a new military campaign",
+     "term_en": "new military campaign",
      "camps": [
       "israel"
      ],
@@ -421,19 +355,9 @@
    ]
   },
   {
-   "concept_ar": "الموقع النووي قرب نطنز",
-   "concept_en": "The nuclear site near Natanz",
+   "concept_ar": "الموقع الإيراني المستهدف المحتمل",
+   "concept_en": "The possible Iranian target site",
    "terms": [
-    {
-     "term": "جبل الفأس",
-     "term_en": "Axe Mountain",
-     "camps": [
-      "saudi-arabia"
-     ],
-     "outlets": [
-      "asharq-al-awsat"
-     ]
-    },
     {
      "term": "جبل المعول",
      "term_en": "Pickaxe Mountain",
@@ -443,31 +367,15 @@
      "outlets": [
       "i24news-arabic"
      ]
-    }
-   ]
-  },
-  {
-   "concept_ar": "الحرب السابقة",
-   "concept_en": "The earlier war",
-   "terms": [
-    {
-     "term": "الحرب الأمريكية على إيران",
-     "term_en": "the American war on Iran",
-     "camps": [
-      "uae"
-     ],
-     "outlets": [
-      "al-ain-news"
-     ]
     },
     {
-     "term": "تجدد الحرب",
-     "term_en": "renewal of the war",
+     "term": "جبل الفأس",
+     "term_en": "Axe Mountain",
      "camps": [
-      "saudi-arabia"
+      "israel"
      ],
      "outlets": [
-      "asharq-al-awsat"
+      "makan-33"
      ]
     }
    ]
@@ -475,7 +383,16 @@
  ],
  "blame_map": [
   {
-   "camp": "saudi-arabia",
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
    "villain_ar": "لا أحد",
    "villain_en": "none",
    "victim_ar": "لا أحد",
@@ -493,38 +410,11 @@
    "hero_en": "none"
   },
   {
-   "camp": "united-states",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
    "camp": "israel",
-   "villain_ar": "إيران بهجماتها في هرمز",
-   "villain_en": "Iran, via its Hormuz attacks",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "european",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
-   "hero_ar": "لا أحد",
-   "hero_en": "none"
-  },
-  {
-   "camp": "uae",
-   "villain_ar": "لا أحد",
-   "villain_en": "none",
-   "victim_ar": "لا أحد",
-   "victim_en": "none",
+   "villain_ar": "إيران بهجماتها في مضيق هرمز وتجاهلها المفاوضات",
+   "villain_en": "Iran, through its Hormuz attacks and ignoring negotiations",
+   "victim_ar": "السفن في مضيق هرمز وإسرائيل كهدف محتمل",
+   "victim_en": "Ships in the Strait of Hormuz and Israel as a potential target",
    "hero_ar": "لا أحد",
    "hero_en": "none"
   }
@@ -532,84 +422,58 @@
  "conflict_flags": [
   {
    "outlet_id": "i24news-arabic",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel raises readiness and coordinates a possible joint attack).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (إسرائيل ترفع جاهزيتها وتنسق لهجوم مشترك محتمل)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Coordinates with Washington on Iran and raised military readiness ahead of a possible attack).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (تنسق مع واشنطن بشأن إيران ورفعت جاهزيتها تحسباً لهجوم)."
   },
   {
    "outlet_id": "makan-33",
-   "reason_en": "Backed by the Israeli state, a party to this story (Israel raises readiness and coordinates a possible joint attack).",
-   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (إسرائيل ترفع جاهزيتها وتنسق لهجوم مشترك محتمل)."
+   "reason_en": "Backed by the Israeli state, a party to this story (Coordinates with Washington on Iran and raised military readiness ahead of a possible attack).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (تنسق مع واشنطن بشأن إيران ورفعت جاهزيتها تحسباً لهجوم)."
   }
  ],
  "quiz": {
-  "article_index": 4,
-  "outlet_id": "i24news-arabic",
-  "camp": "israel",
-  "headline": "مصادر أمريكية لـi24NEWS: قرار ترامب بشأن ضرب إيران بات وشيكاً",
-  "headline_en": "US sources to i24NEWS: Trump's decision on striking Iran is imminent",
-  "why_en": "The headline cites American sources speaking to the outlet and says Trump's decision to strike Iran has become imminent, presenting a strike as close at hand rather than merely under consideration.",
-  "why_ar": "يستند العنوان إلى مصادر أمريكية تحدثت إلى الوسيلة نفسها، ويقول إن قرار ترامب بضرب إيران بات وشيكاً، فيقدّم الضربة على أنها قريبة لا مجرد خيار قيد الدراسة."
- },
- "blindspot_check": {
-  "checked": true,
-  "found": [],
-  "blindspot": {
-   "kind": "ignored",
-   "camps": [
-    "iran-allies"
-   ],
-   "note_en": "Widely covered, but our search of outlets aligned with Iran and its allies we track found no report.",
-   "note_ar": "حظيت بتغطية واسعة، لكن بحثنا في وسائل الإعلام المحسوبة على إيران وحلفائها التي نتابعها لم يعثر على أي تقرير عنها."
-  },
-  "missing_camps": [
-   "iran-allies",
-   "independent"
-  ]
+  "article_index": 2,
+  "outlet_id": "france-24-arabic",
+  "camp": "european",
+  "headline": "ترامب يدرس تجديد الضربات على إيران وطهران تستعدّ لاستضافة اجتماع إقليمي",
+  "headline_en": "Trump weighs renewing strikes on Iran as Tehran prepares to host a regional meeting",
+  "why_en": "The headline pairs Trump's deliberations with Tehran preparing to host a regional meeting, giving Iran's diplomatic side equal weight in one balanced sentence.",
+  "why_ar": "يقرن العنوان دراسة ترامب للضربات باستعداد طهران لاستضافة اجتماع إقليمي، فيمنح الجانب الدبلوماسي الإيراني وزناً مساوياً في جملة واحدة متوازنة."
  },
  "visuals": {
-  "summary_en": "Asharq Al-Awsat showed military hardware, a fighter jet refuelling mid-air, while i24NEWS, France 24 and Al-Ain centred Trump as the decision-maker. France 24 also showed Trump beside an Israeli official under US and Israeli flags, and i24NEWS paired him with ships at sea. None of these photos show casualties or damage.",
-  "summary_ar": "عرضت الشرق الأوسط عتاداً عسكرياً، هو مقاتلة تتزود بالوقود جواً، بينما ركّزت i24NEWS وفرانس 24 والعين على ترامب بوصفه صاحب القرار. وأظهرت فرانس 24 أيضاً ترامب إلى جانب مسؤول إسرائيلي أمام العلمين الأمريكي والإسرائيلي، وقرنت i24NEWS صورته بسفن في البحر. لا تُظهر أي من هذه الصور ضحايا أو دماراً.",
+  "summary_en": "All four photos centre on Donald Trump; France 24 Arabic shows him at a formal evening event at what appears to be Mar-a-Lago with Melania Trump, while the Israeli outlets show him speaking at microphones, one pairing him with ships near a shoreline that evoke the Strait of Hormuz.",
+  "summary_ar": "تتمحور الصور الأربع حول دونالد ترامب؛ إذ تُظهره فرانس 24 عربي في مناسبة مسائية رسمية يبدو أنها في مارالاغو برفقة ميلانيا ترامب، بينما تُظهره المنافذ الإسرائيلية متحدثاً أمام الميكروفونات، وتقرن إحداها صورته بسفن قرب الساحل توحي بمضيق هرمز.",
   "by_camp": [
    {
-    "camp": "saudi-arabia",
-    "line_en": "Asharq Al-Awsat showed a fighter jet refuelling mid-air at night, putting military capability in front of the reader.",
-    "line_ar": "عرضت الشرق الأوسط مقاتلة تتزود بالوقود جواً ليلاً، فوضعت القدرة العسكرية أمام القارئ."
+    "camp": "european",
+    "line_en": "France 24 Arabic showed Trump in a tuxedo beside Melania at an evening event, tying the story to the Mar-a-Lago setting rather than to military action.",
+    "line_ar": "عرضت فرانس 24 عربي ترامب ببدلة سهرة إلى جانب ميلانيا في مناسبة مسائية، فربطت الخبر بأجواء مارالاغو لا بالعمل العسكري."
    },
    {
     "camp": "israel",
-    "line_en": "i24NEWS Arabic showed Trump speaking, once alone and once beside cargo ships at sea, focusing on his pending decision.",
-    "line_ar": "عرضت i24NEWS ترامب متحدثاً، مرة منفرداً ومرة إلى جانب سفن شحن في البحر، مركّزة على قراره المرتقب."
-   },
-   {
-    "camp": "european",
-    "line_en": "France 24 Arabic showed Trump beside an Israeli official under both flags, and Trump at a table next to its Tehran correspondent.",
-    "line_ar": "عرضت فرانس 24 ترامب إلى جانب مسؤول إسرائيلي أمام علمي البلدين، وترامب إلى طاولة بجانب مراسلها في طهران."
-   },
-   {
-    "camp": "uae",
-    "line_en": "Al-Ain News showed Trump seated with a pensive expression, framing the story around his deliberation.",
-    "line_ar": "عرضت العين الإخبارية ترامب جالساً بتعبير متأمل، فأطّرت القصة حول مداولاته."
+    "line_en": "i24NEWS Arabic and Makan 33 showed Trump speaking at microphones, with one i24NEWS image adding cargo ships offshore that point to the Hormuz shipping angle.",
+    "line_ar": "عرضت i24NEWS عربي ومكان 33 ترامب متحدثاً أمام الميكروفونات، وأضافت إحدى صور i24NEWS سفن شحن قرب الساحل تشير إلى زاوية الملاحة في هرمز."
    }
   ],
   "images": [
    {
-    "article_index": 0,
-    "outlet_id": "asharq-al-awsat",
-    "camp": "saudi-arabia",
-    "url": "https://static.srpcdigital.com/styles/1200x600/public/2027-01/1932112_0.jpeg.webp?VersionId=9wAB_d8QknzDCz57hjdEX3kFPwUG4hC4",
-    "article_url": "https://aawsat.com/node/5359091",
+    "article_index": 2,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/49d5410a-05dd-11f2-92d0-c96e65c7c051/w:1024/p:16x9/AR-20270101-120610-120808-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF%D9%91-%D9%84%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A",
     "depicts": [
-     "military_hardware"
+     "officials"
     ],
-    "description_en": "A stealth fighter jet refuels from a tanker aircraft above clouds at night.",
-    "description_ar": "مقاتلة شبحية تتزود بالوقود من طائرة صهريج فوق الغيوم ليلاً.",
-    "emphasis_en": "Puts military readiness and air power at the centre.",
-    "emphasis_ar": "يضع الجاهزية العسكرية والقوة الجوية في الواجهة.",
-    "intensity": 1,
+    "description_en": "Trump in a tuxedo stands beside Melania Trump at an evening event, with an on-screen caption naming him.",
+    "description_ar": "ترامب ببدلة سهرة يقف إلى جانب ميلانيا ترامب في مناسبة مسائية، مع تعليق على الشاشة يُعرّف به.",
+    "emphasis_en": "Puts the decision-maker and the social setting where talks took place in front of the reader.",
+    "emphasis_ar": "يضع صانع القرار والأجواء الاجتماعية التي جرت فيها المباحثات أمام القارئ.",
+    "intensity": 0,
     "graphic": false,
     "children_harmed": false,
     "older_photo": null,
-    "matches_story": "unclear"
+    "matches_story": "yes"
    },
    {
     "article_index": 4,
@@ -620,10 +484,10 @@
     "depicts": [
      "officials"
     ],
-    "description_en": "Close-up of Trump speaking into a microphone in front of national flags.",
-    "description_ar": "لقطة قريبة لترامب يتحدث أمام ميكروفون وخلفه أعلام وطنية.",
-    "emphasis_en": "Centres Trump personally as the one who will decide.",
-    "emphasis_ar": "يجعل ترامب شخصياً محور القرار.",
+    "description_en": "Close-up of Trump speaking at a microphone in front of national flags.",
+    "description_ar": "لقطة مقرّبة لترامب يتحدث أمام ميكروفون وخلفه أعلام دول.",
+    "emphasis_en": "Centres Trump personally as the one about to decide on strikes.",
+    "emphasis_ar": "يجعل ترامب شخصياً محور الخبر بوصفه من سيحسم قرار الضربات.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -641,9 +505,9 @@
      "other"
     ],
     "description_en": "Split image: cargo ships off a rocky shore on one side, Trump speaking at a podium on the other.",
-    "description_ar": "صورة مقسومة: سفن شحن قرب شاطئ صخري من جهة، وترامب يتحدث على منصة من جهة أخرى.",
-    "emphasis_en": "Links Trump's decision to maritime shipping in the region.",
-    "emphasis_ar": "يربط قرار ترامب بالملاحة البحرية في المنطقة.",
+    "description_ar": "صورة مزدوجة: سفن شحن قبالة شاطئ صخري في جانب، وترامب يتحدث على منصة في الجانب الآخر.",
+    "emphasis_en": "Links Trump's decision to maritime shipping, evoking tensions in the Strait of Hormuz.",
+    "emphasis_ar": "يربط قرار ترامب بالملاحة البحرية، مستحضراً التوتر في مضيق هرمز.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
@@ -652,55 +516,17 @@
    },
    {
     "article_index": 6,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/76d2b2e6-0510-11f2-842b-dda51d11c6f2/w:1024/p:16x9/AR-20261231-120232-120417-CS.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D8%AF%D9%81%D8%B9%D9%87%D8%A7-%D9%86%D8%AD%D9%88-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA",
+    "outlet_id": "makan-33",
+    "camp": "israel",
+    "url": "https://www.kan.org.il/media/zz2pqwpc/%d8%af%d9%88%d9%86%d8%a7%d9%84%d8%af-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8.jpg?rmode=pad&width=1200&height=630",
+    "article_url": "https://www.makan.org.il/content/news/makan-news/p-11693/1135713/",
     "depicts": [
      "officials"
     ],
-    "description_en": "Trump stands beside an Israeli official in front of US and Israeli flags.",
-    "description_ar": "ترامب يقف إلى جانب مسؤول إسرائيلي أمام العلمين الأمريكي والإسرائيلي.",
-    "emphasis_en": "Highlights US-Israeli coordination in the story.",
-    "emphasis_ar": "يبرز التنسيق الأمريكي الإسرائيلي في القصة.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 7,
-    "outlet_id": "france-24-arabic",
-    "camp": "european",
-    "url": "https://s.france24.com/media/display/4c2a9598-04fe-11f2-bac6-59ec80bf33d0/w:1024/p:16x9/AR-20261231-081628-082209-CS.jpg",
-    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A5%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "TV split screen of Trump at a table with flags, beside France 24's correspondent in Tehran.",
-    "description_ar": "شاشة تلفزيونية مقسومة تُظهر ترامب إلى طاولة أمام أعلام، بجانب مراسل فرانس 24 في طهران.",
-    "emphasis_en": "Pairs Washington's deliberations with a view from Tehran.",
-    "emphasis_ar": "يقرن مداولات واشنطن بصوت من طهران.",
-    "intensity": 0,
-    "graphic": false,
-    "children_harmed": false,
-    "older_photo": null,
-    "matches_story": "yes"
-   },
-   {
-    "article_index": 8,
-    "outlet_id": "al-ain-news",
-    "camp": "uae",
-    "url": "https://cdn.al-ain.com/images/2026/12/31/204-090844-trump-usa-iran-war_700x400.jpg",
-    "article_url": "https://al-ain.com/article/trump-usa-iran-war-1",
-    "depicts": [
-     "officials"
-    ],
-    "description_en": "Trump sits at a table with a microphone and flags behind him, looking pensive.",
-    "description_ar": "ترامب جالس إلى طاولة أمام ميكروفون وخلفه أعلام، ويبدو متأملاً.",
-    "emphasis_en": "Presents Trump as weighing his options.",
-    "emphasis_ar": "يقدم ترامب في صورة من يوازن خياراته.",
+    "description_en": "Trump speaking at a microphone against a dark background.",
+    "description_ar": "ترامب يتحدث أمام ميكروفون على خلفية داكنة.",
+    "emphasis_en": "Focuses on Trump as the figure weighing wider military action.",
+    "emphasis_ar": "يركّز على ترامب بوصفه الشخص الذي يدرس عملاً عسكرياً أوسع.",
     "intensity": 0,
     "graphic": false,
     "children_harmed": false,
