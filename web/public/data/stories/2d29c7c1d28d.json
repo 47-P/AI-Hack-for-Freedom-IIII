@@ -1,0 +1,680 @@
+{
+ "id": "2d29c7c1d28d",
+ "headline_ar": "مواجهات بين مناصري حزب الله والجيش اللبناني في بيروت ليلة رأس السنة",
+ "headline_en": "Clashes between Hezbollah supporters and the Lebanese army in Beirut on New Year's Eve",
+ "summary_ar": "قطع مناصرو حزب الله طرقاً رئيسية في بيروت ليلة رأس السنة، ضمن احتجاجات على قرارات حكومية منها إحالة قضية متفجرات إلى المجلس العدلي. وقال الجيش إن عناصره تعرضوا لاعتداءات بأسلحة حربية وقنبلة يدوية، وتوعّد بالتعامل بحزم مع المشاغبين. وتتباين الأرقام المنشورة للإصابات، فيما أفادت الميادين بمقتل عنصر من قوى الأمن الداخلي.",
+ "summary_en": "Hezbollah supporters blocked main roads in Beirut on New Year's Eve, protesting government decisions including referring an explosives case to the Judicial Council. The army said its personnel were attacked with military weapons and a hand grenade, and vowed to deal firmly with rioters. Reported casualty figures vary, and Al-Mayadeen reported the death of an Internal Security Forces member.",
+ "first_seen": "2027-01-01T11:13:54Z",
+ "last_updated": "2027-01-02T00:40:23Z",
+ "article_count": 7,
+ "outlet_count": 7,
+ "coverage": {
+  "saudi-arabia": 1,
+  "european": 2,
+  "iran-allies": 1,
+  "uae": 1,
+  "israel": 1,
+  "united-states": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+ },
+ "emotion_avg": 31,
+ "emotion_by_camp": {
+  "saudi-arabia": 45,
+  "european": 15,
+  "iran-allies": 40,
+  "uae": 60,
+  "israel": 25,
+  "united-states": 15
+ },
+ "tags": [
+  "Lebanon",
+  "Hezbollah",
+  "Beirut",
+  "Protests"
+ ],
+ "tags_ar": [
+  "لبنان",
+  "حزب الله",
+  "بيروت",
+  "احتجاجات"
+ ],
+ "image": {
+  "url": "https://s.france24.com/media/display/2b4ad502-05c8-11f2-978a-b345180e84f4/w:1024/p:16x9/AR-20270101-080942-081205-CS.jpg",
+  "outlet_id": "france-24-arabic",
+  "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D9%8A%D9%86-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%84%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5359358",
+   "title": "لبنان: «حزب الله» يصعّد... والجيش يحذّر «المشاغبين»",
+   "title_en": "Lebanon: 'Hezbollah' escalates... and the army warns 'rioters'",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2027-01/1933034_0.jpeg.webp?VersionId=gu..M.PrbyPrcaybBzDHbuMSKzf8mDd4",
+   "published_at": "2027-01-02T00:40:23Z",
+   "via": "rss",
+   "emotion": 45,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "«حزب الله» يصعّد",
+     "text_en": "'Hezbollah' escalates",
+     "why_ar": "يحمّل الحزب مسؤولية التصعيد في العنوان",
+     "why_en": "Headline casts Hezbollah as the escalating side"
+    },
+    {
+     "text": "رسالة تحمل تهديداً بتوسيع التحركات",
+     "text_en": "a message carrying a threat to expand the moves",
+     "why_ar": "يفسّر تصريح المسؤول على أنه تهديد",
+     "why_en": "Interprets the official's words as a threat"
+    }
+   ],
+   "framing_ar": "يصوّر الحزب مصعّداً والجيش حازماً في مواجهته.",
+   "framing_en": "Frames Hezbollah as escalating and the army as standing firm."
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cmgqq3v7v83qo?at_medium=RSS&at_campaign=rss",
+   "title": "الجيش اللبناني يتحدث عن إصابات بين صفوفه في احتجاجات لمناصرين لحزب الله",
+   "title_en": "Lebanese army reports casualties among its ranks in protests by Hezbollah supporters",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/d62b/live/624ce150-0607-11f2-9482-1fe8b740ebf2.jpg",
+   "published_at": "2027-01-01T18:12:48Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "ينقل رواية الجيش مع سياق قانوني وسياسي ومطالب الحزب.",
+   "framing_en": "Relays the army's account with legal and political context and Hezbollah's demands."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GV090WnRqUHV5SUwxemg4bVlQNG9QQ2d1bzZIaXh5SDJ2OTZaTzJwaDdDQmctYVEwRlJIdm9FTzMwdXhsa0lsWF9Yb2lhZEYteUZTU2ZUQ3hlZDUt?oc=5",
+   "title": "استشهاد عنصر من قوى الأمن الداخلي خلال الاحتجاجات في وسط بيروت",
+   "title_en": "Martyrdom of an Internal Security Forces member during protests in central Beirut",
+   "image": "",
+   "published_at": "2027-01-01T17:56:34Z",
+   "via": "google_news",
+   "emotion": 40,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "استشهاد",
+     "text_en": "martyrdom",
+     "why_ar": "مصطلح ديني تكريمي للوفاة",
+     "why_en": "Honorific religious term for the death"
+    }
+   ],
+   "framing_ar": "يركّز على وفاة عنصر أمني دون تحديد المسؤول.",
+   "framing_en": "Focuses on a security member's death without naming who caused it."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNN0tDSm9lbVZQYUo1bmpqdU9QZnpCNEFia2pLYmd0MkhkcXQ1WlVab2RNRHA3OTBiZ1FoN3FoRFoxZjNhTlNCbGo2RXU1RExKUEEzX2ZQU2lYTHBCaFprb0hZcEo?oc=5",
+   "title": "«شغب» حزب الله.. جيش لبنان يتوعّد بالحزم بعد ليلة دامية",
+   "title_en": "Hezbollah's 'riot'.. Lebanon's army vows firmness after a bloody night",
+   "image": "",
+   "publisher_url": "https://al-ain.com/article/lebanon-army-killed-persons",
+   "photo": "https://cdn.al-ain.com/images/2027/1/01/113-180303-lebanon-army-killed-persons_700x400.jpg",
+   "published_at": "2027-01-01T14:03:03Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "«شغب» حزب الله",
+     "text_en": "Hezbollah's 'riot'",
+     "why_ar": "ينسب الشغب مباشرة إلى الحزب",
+     "why_en": "Directly attributes rioting to the party"
+    },
+    {
+     "text": "ليلة دامية",
+     "text_en": "bloody night",
+     "why_ar": "وصف درامي للأحداث",
+     "why_en": "Dramatic description of the events"
+    },
+    {
+     "text": "يحرّك حزب الله مناصريه",
+     "text_en": "Hezbollah mobilises its supporters",
+     "why_ar": "يصوّر المحتجين أدوات بيد الحزب",
+     "why_en": "Portrays protesters as directed by the party"
+    }
+   ],
+   "framing_ar": "يصوّر الحزب مصدر فوضى ويبرز منتقديه ومطالب الحزم.",
+   "framing_en": "Frames Hezbollah as a source of disorder, amplifying critics calling for firmness."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeUhzeFY0VUxuMDJURkxnZ1pGREROd2pubUZlUGtMWlAtVWptazd4Rms4aGtTUGhMMUxITzdTcEhvUXN5MnpoQzc3X2xXRzc5aFR4Q05ieDNWNlp4WE1DQjBTUHNtZnBxZGhvelgySGZxVGZTaG5mTzRyT1ZYTmZjVjVTZ2ExU0JNMXc?oc=5",
+   "title": "لبنان: إصابة 24 عنصراً أمنياً في احتجاجات ليلة رأس السنة",
+   "title_en": "Lebanon: 24 security personnel injured in New Year's Eve protests",
+   "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-dae7420b",
+   "photo": "https://cdn.i24news.tv/uploads/84/4b/c8/59/11/cc/4e/86/dd/95/29/51/5b/a1/95/d6/844bc85911cc4e86dd9529515ba195d6.jpeg",
+   "published_at": "2027-01-01T13:40:25Z",
+   "via": "google_news",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "حزب الله المدعوم من إيران",
+     "text_en": "Iran-backed Hezbollah",
+     "why_ar": "يربط الحزب بإيران",
+     "why_en": "Ties the party to Iran"
+    }
+   ],
+   "framing_ar": "يضع الأحداث في سياق صراع الحكومة مع حزب الله المدعوم إيرانياً والحرب الإقليمية.",
+   "framing_en": "Places events within the government's standoff with Iran-backed Hezbollah and the regional war."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0h1OElpcTdIdnpONF9GVWdkYzlicXhYdlktQjM0dkdOM0FsckZoNzdncDYtSWcyZDNlNzNGbHhmb3ljYlQ3RHFrSDh5aGRFNlJyM0xNNGRqWXdwM0VlY0htcVJTNVByZ2o4UlRRZjZQOFZwR2lNX1pSMVE5T1JIQ21tSGxSQWE2WlJjV01jeGVRcS1Ob3dwYXpDZFp0cjZhS3VYZjVmbEd3QmFFVE42N2lBTlE?oc=5",
+   "title": "لبنان.. تصاعد احتجاجات بيروت والجيش يعلن إصابة 24 عسكريا",
+   "title_en": "Lebanon.. Beirut protests escalate and the army announces 24 soldiers injured",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2027/01/01/lebanon-protests-in-beirut-escalate-army-24-soldiers-injured",
+   "published_at": "2027-01-01T12:21:14Z",
+   "via": "google_news",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يبرز تصاعد الاحتجاجات وحصيلة الجيش.",
+   "framing_en": "Highlights escalating protests and the army's casualty count.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D9%8A%D9%86-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%84%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+   "title": "لبنان: إصابة أربعة عسكريين خلال احتجاجات لمناصري حزب الله في بيروت",
+   "title_en": "Lebanon: four soldiers injured during protests by Hezbollah supporters in Beirut",
+   "image": "https://s.france24.com/media/display/2b4ad502-05c8-11f2-978a-b345180e84f4/w:1024/p:16x9/AR-20270101-080942-081205-CS.jpg",
+   "published_at": "2027-01-01T11:13:54Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير ميداني موجز يعرض مطالب الحزب وموقف الحكومة.",
+   "framing_en": "Brief field report presenting Hezbollah's demands and the government's stance."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "شهدت بيروت احتجاجات لـمناصري حزب الله ليلة رأس السنة.",
+   "text_en": "Beirut saw protests by Hezbollah supporters on New Year's Eve.",
+   "highlights_ar": [
+    "بيروت",
+    "مناصري حزب الله",
+    "رأس السنة"
+   ],
+   "highlights_en": [
+    "Beirut",
+    "Hezbollah supporters",
+    "New Year's Eve"
+   ]
+  },
+  {
+   "text_ar": "سقط ضحايا في صفوف قوى الأمن والجيش خلال الاحتجاجات.",
+   "text_en": "Army and security personnel were casualties during the protests.",
+   "highlights_ar": [
+    "ضحايا في صفوف قوى الأمن والجيش"
+   ],
+   "highlights_en": [
+    "Army and security personnel",
+    "casualties"
+   ]
+  },
+  {
+   "text_ar": "الجيش اللبناني حذّر من أنه سيتعامل بحزم مع المعتدين على عناصره.",
+   "text_en": "The Lebanese army warned it would deal firmly with those attacking its personnel.",
+   "highlights_ar": [
+    "الجيش اللبناني",
+    "بحزم"
+   ],
+   "highlights_en": [
+    "Lebanese army",
+    "firmly"
+   ]
+  },
+  {
+   "text_ar": "الاحتجاجات مرتبطة بخلاف مع الحكومة حول قضية المتفجرات وأنشطة الحزب.",
+   "text_en": "The protests stem from a dispute with the government over an explosives case and the party's activities.",
+   "highlights_ar": [
+    "الحكومة",
+    "قضية المتفجرات"
+   ],
+   "highlights_en": [
+    "government",
+    "explosives case"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "أُصيب 24 عسكرياً، بينهم اثنان بحالة خطيرة",
+   "claim_en": "24 soldiers were injured, two seriously",
+   "asserted_by": [
+    "european",
+    "israel",
+    "uae",
+    "united-states"
+   ],
+   "disputed_by": [
+    "european",
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-ain-news",
+    "bbc-news-arabic",
+    "cnn-arabic",
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat",
+    "france-24-arabic"
+   ]
+  },
+  {
+   "claim_ar": "أُصيب أربعة عسكريين إثر إلقاء قنبلة في شارع بلس",
+   "claim_en": "Four soldiers were injured by a bomb thrown in Bliss Street",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [
+    "european",
+    "israel",
+    "uae",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "france-24-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news",
+    "bbc-news-arabic",
+    "cnn-arabic",
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "استشهد عنصر من قوى الأمن الداخلي خلال الاحتجاجات",
+   "claim_en": "An Internal Security Forces member was martyred during the protests",
+   "asserted_by": [
+    "iran-allies"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "al-mayadeen"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "حزب الله يتجه نحو مزيد من التصعيد",
+   "claim_en": "Hezbollah is heading toward further escalation",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "israel"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "i24news-arabic"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "المحتجون",
+   "concept_en": "The protesters",
+   "terms": [
+    {
+     "term": "المشاغبين",
+     "term_en": "the rioters",
+     "camps": [
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "مناصرو حزب الله",
+     "term_en": "Hezbollah supporters",
+     "camps": [
+      "european",
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "bbc-news-arabic",
+      "france-24-arabic"
+     ]
+    },
+    {
+     "term": "المحتجين",
+     "term_en": "the protesters",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "طبيعة الأحداث",
+   "concept_en": "Nature of the events",
+   "terms": [
+    {
+     "term": "«شغب» حزب الله",
+     "term_en": "Hezbollah's 'riot'",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "ليلة دامية",
+     "term_en": "bloody night",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    },
+    {
+     "term": "مواجهات",
+     "term_en": "clashes",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    },
+    {
+     "term": "احتجاجات",
+     "term_en": "protests",
+     "camps": [
+      "european",
+      "iran-allies",
+      "israel",
+      "united-states"
+     ],
+     "outlets": [
+      "al-mayadeen",
+      "bbc-news-arabic",
+      "cnn-arabic",
+      "france-24-arabic",
+      "i24news-arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وفاة عنصر أمني",
+   "concept_en": "Death of a security member",
+   "terms": [
+    {
+     "term": "استشهاد",
+     "term_en": "martyrdom",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف حزب الله",
+   "concept_en": "Describing Hezbollah",
+   "terms": [
+    {
+     "term": "حزب الله المدعوم من إيران",
+     "term_en": "Iran-backed Hezbollah",
+     "camps": [
+      "israel"
+     ],
+     "outlets": [
+      "i24news-arabic"
+     ]
+    },
+    {
+     "term": "حزب الله",
+     "term_en": "Hezbollah",
+     "camps": [
+      "european",
+      "saudi-arabia",
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news",
+      "asharq-al-awsat",
+      "bbc-news-arabic",
+      "france-24-arabic"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "حزب الله ومناصروه",
+   "villain_en": "Hezbollah and its supporters",
+   "victim_ar": "عناصر الأمن",
+   "victim_en": "Security personnel",
+   "hero_ar": "الجيش اللبناني",
+   "hero_en": "The Lebanese army"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "المعتدون على الجيش، وفق بيانه",
+   "villain_en": "Attackers of the army, per its statement",
+   "victim_ar": "العسكريون المصابون",
+   "victim_en": "Injured soldiers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "عنصر قوى الأمن الداخلي",
+   "victim_en": "The Internal Security Forces member",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "حزب الله ومشاغبوه",
+   "villain_en": "Hezbollah and its rioters",
+   "victim_ar": "العسكريون والمسافرون",
+   "victim_en": "Soldiers and travellers",
+   "hero_ar": "الجيش اللبناني",
+   "hero_en": "The Lebanese army"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "حزب الله المدعوم من إيران",
+   "villain_en": "Iran-backed Hezbollah",
+   "victim_ar": "العناصر الأمنية والمسافرون",
+   "victim_en": "Security personnel and travellers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "العسكريون المصابون",
+   "victim_en": "Injured soldiers",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "al-mayadeen",
+   "reason_en": "Backed by Iran and its allies, a party to this story (Hezbollah, an Iran ally, organises the protests).",
+   "reason_ar": "مدعومة من إيران وحلفائها، وهي طرف في هذه القصة (حزب الله، حليف إيران، هو من ينظم الاحتجاجات)."
+  }
+ ],
+ "quiz": {
+  "article_index": 2,
+  "outlet_id": "al-mayadeen",
+  "camp": "iran-allies",
+  "headline": "استشهاد عنصر من قوى الأمن الداخلي خلال الاحتجاجات في وسط بيروت",
+  "headline_en": "Martyrdom of an Internal Security Forces member during protests in central Beirut",
+  "why_en": "The headline uses the honorific term \"martyrdom\" (استشهاد) for the security member's death and omits any mention of Hezbollah or the army's accusations, framing the event around the loss rather than the protesters' actions.",
+  "why_ar": "يستخدم العنوان كلمة «استشهاد» لوصف وفاة عنصر الأمن ولا يذكر حزب الله ولا اتهامات الجيش، فيركّز على الخسارة بدل أفعال المحتجين."
+ },
+ "visuals": {
+  "summary_en": "All five photos show night-time fires and smoke on Beirut streets; Asharq Al-Awsat and Al-Ain foreground masked or flag-waving Hezbollah supporters, while BBC, i24NEWS and France 24 show wider scenes of burning roads without identifiable individuals.",
+  "summary_ar": "تُظهر الصور الخمس حرائق ودخاناً ليلاً في شوارع بيروت؛ إذ تُبرز «الشرق الأوسط» و«العين» مناصرين ملثمين أو يرفعون راية حزب الله، بينما تعرض بي بي سي وi24NEWS وفرانس 24 مشاهد أوسع لطرق مشتعلة دون أفراد واضحين.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed a masked protester in a white suit holding a fighter's portrait before a fire, putting the protesters' Hezbollah allegiance up front.",
+    "line_ar": "عرضت «الشرق الأوسط» محتجاً ملثماً ببزة بيضاء يحمل صورة مقاتل أمام النار، مُبرزةً انتماء المحتجين لحزب الله."
+   },
+   {
+    "camp": "european",
+    "line_en": "BBC Arabic and France 24 showed burning roads, smoke and fireworks at night, with France 24 adding its correspondent, focusing on the disorder rather than on people.",
+    "line_ar": "عرضت بي بي سي عربي وفرانس 24 طرقاً مشتعلة ودخاناً وألعاباً نارية ليلاً، وأضافت فرانس 24 مراسلها، مركّزتين على الفوضى لا على الأشخاص."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Al-Ain News showed a man waving a Hezbollah flag in front of a fire, linking the unrest directly to the party.",
+    "line_ar": "عرضت «العين الإخبارية» رجلاً يلوّح براية حزب الله أمام النار، رابطةً الاضطرابات بالحزب مباشرة."
+   },
+   {
+    "camp": "israel",
+    "line_en": "i24NEWS showed a wide shot of a crowd around a burning fire on a dark street.",
+    "line_ar": "عرضت i24NEWS لقطة واسعة لحشد حول نار مشتعلة في شارع مظلم."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2027-01/1933034_0.jpeg.webp?VersionId=gu..M.PrbyPrcaybBzDHbuMSKzf8mDd4",
+    "article_url": "https://aawsat.com/node/5359358",
+    "depicts": [
+     "crowds_protest",
+     "destruction"
+    ],
+    "description_en": "Masked men in white protective suits, one holding a portrait of a bearded man in military uniform, stand by street fires at night.",
+    "description_ar": "رجال ملثمون ببزات واقية بيضاء، أحدهم يحمل صورة رجل ملتحٍ بزي عسكري، يقفون قرب حرائق في الشارع ليلاً.",
+    "emphasis_en": "Puts masked, defiant Hezbollah supporters and their fighter imagery at the centre.",
+    "emphasis_ar": "تضع مناصري حزب الله الملثمين المتحدّين وصورة مقاتلهم في الواجهة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/d62b/live/624ce150-0607-11f2-9482-1fe8b740ebf2.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cmgqq3v7v83qo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "destruction",
+     "other"
+    ],
+    "description_en": "An empty street at night with small fires, thick smoke and fireworks bursting above.",
+    "description_ar": "شارع خالٍ ليلاً تشتعل فيه نيران صغيرة مع دخان كثيف وألعاب نارية تنفجر في الأعلى.",
+    "emphasis_en": "Shows the scene as chaotic street disorder without identifying participants.",
+    "emphasis_ar": "تُظهر المشهد فوضى في الشارع دون تحديد المشاركين.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 3,
+    "outlet_id": "al-ain-news",
+    "camp": "uae",
+    "url": "https://cdn.al-ain.com/images/2027/1/01/113-180303-lebanon-army-killed-persons_700x400.jpg",
+    "article_url": "https://al-ain.com/article/lebanon-army-killed-persons",
+    "depicts": [
+     "crowds_protest",
+     "destruction"
+    ],
+    "description_en": "A man waves a yellow Hezbollah flag beside a large fire in a street at night as another man walks toward it.",
+    "description_ar": "رجل يلوّح براية حزب الله الصفراء قرب نار كبيرة في شارع ليلاً بينما يسير رجل آخر نحوها.",
+    "emphasis_en": "Ties the street fires visibly to Hezbollah through its flag.",
+    "emphasis_ar": "تربط حرائق الشارع بحزب الله بصرياً عبر رايته.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 4,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/84/4b/c8/59/11/cc/4e/86/dd/95/29/51/5b/a1/95/d6/844bc85911cc4e86dd9529515ba195d6.jpeg",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-dae7420b",
+    "depicts": [
+     "crowds_protest",
+     "destruction"
+    ],
+    "description_en": "A wide night view of a street with a fire, smoke and groups of people and motorbikes.",
+    "description_ar": "منظر ليلي واسع لشارع فيه نار ودخان ومجموعات من الناس والدراجات النارية.",
+    "emphasis_en": "Presents the event as a broad street confrontation seen from a distance.",
+    "emphasis_ar": "تقدّم الحدث مواجهة واسعة في الشارع من مسافة بعيدة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/2b4ad502-05c8-11f2-978a-b345180e84f4/w:1024/p:16x9/AR-20270101-080942-081205-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D9%8A%D9%86-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%84%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+    "depicts": [
+     "destruction",
+     "other"
+    ],
+    "description_en": "A TV frame showing burning road barricades at night beside the outlet's correspondent in Beirut.",
+    "description_ar": "لقطة تلفزيونية تعرض حواجز طرق مشتعلة ليلاً إلى جانب مراسل القناة في بيروت.",
+    "emphasis_en": "Frames the blocked, burning roads as a news report with a correspondent's commentary.",
+    "emphasis_ar": "تؤطّر الطرق المقطوعة والمشتعلة كتقرير إخباري مع تعليق المراسل.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

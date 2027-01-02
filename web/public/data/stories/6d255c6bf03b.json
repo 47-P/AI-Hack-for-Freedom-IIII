@@ -1,0 +1,832 @@
+{
+ "id": "6d255c6bf03b",
+ "headline_ar": "مقتل ما بين 15 و20 فلسطينياً في غارات إسرائيلية على غزة في أول أيام 2027",
+ "headline_en": "Between 15 and 20 Palestinians killed in Israeli strikes on Gaza on the first day of 2027",
+ "summary_ar": "شنت إسرائيل غارات وقصفاً مدفعياً على مناطق متفرقة من قطاع غزة في الأول من يناير 2027، ما أسفر عن مقتل عدد من الفلسطينيين، بينهم أفراد من عائلة واحدة في حي التفاح. وتتراوح الحصيلة المعلنة بين 15 و20 قتيلاً بحسب المصدر، وتأتي الغارات رغم اتفاق وقف إطلاق النار ووسط ضغوط لنزع سلاح حماس.",
+ "summary_en": "Israel carried out air and artillery strikes across the Gaza Strip on 1 January 2027, killing Palestinians including members of one family in the Tuffah neighbourhood. Reported tolls range from 15 to 20 depending on the source, and the strikes came despite a ceasefire and amid pressure to disarm Hamas.",
+ "first_seen": "2027-01-01T11:04:36Z",
+ "last_updated": "2027-01-02T00:58:58Z",
+ "article_count": 13,
+ "outlet_count": 9,
+ "coverage": {
+  "saudi-arabia": 1,
+  "iran-allies": 6,
+  "european": 3,
+  "uae": 1,
+  "israel": 1,
+  "united-states": 1
+ },
+ "missing_camps": [
+  "qatar",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "qatar"
+  ],
+  "note_en": "Widely covered, but not by Qatari-backed outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المدعومة من قطر."
+ },
+ "emotion_avg": 43,
+ "emotion_by_camp": {
+  "saudi-arabia": 35,
+  "iran-allies": 71,
+  "european": 15,
+  "uae": 30,
+  "israel": 10,
+  "united-states": 10
+ },
+ "tags": [
+  "Gaza",
+  "Israel",
+  "Ceasefire",
+  "Hamas"
+ ],
+ "tags_ar": [
+  "غزة",
+  "إسرائيل",
+  "وقف إطلاق النار",
+  "حماس"
+ ],
+ "image": {
+  "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/06b1/live/7527e1a0-05c9-11f2-a0fd-d55129ceb920.jpg",
+  "outlet_id": "bbc-news-arabic",
+  "article_url": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&at_campaign=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5359361",
+   "title": "غزة: بداية دامية لـ2027 حصيلتها 19 قتيلاً فلسطينياً",
+   "title_en": "Gaza: A bloody start to 2027 with a toll of 19 Palestinians killed",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2027-01/1933045_0.jpeg.webp?VersionId=ceiegjhdpcMskb_rnmxdQ6_EOtlqOIDg",
+   "published_at": "2027-01-02T00:58:58Z",
+   "via": "rss",
+   "emotion": 35,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "بداية دامية",
+     "text_en": "a bloody start",
+     "why_ar": "وصف انفعالي في العنوان",
+     "why_en": "Emotive description in the headline"
+    }
+   ],
+   "framing_ar": "تقدم الحدث كأكبر حصيلة منذ تولي آيزنكوت وتربطه بمفاوضات التهدئة المتعثرة.",
+   "framing_en": "Frames it as the highest toll since Eisenkot took office, tied to stalled truce talks."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNZmRhOVAxMV81ZTlNTF8tNGcyaVpHeGFHWHd6RGxuQXVtbE9BYng0OFRkVDlLRnNSQnA2dHpDdG9pTW9TQ0FkaA?oc=5",
+   "title": "العدو الصهيوني يفتتح العام الجديد بمجازر دموية في غزة: 20 شهيداً وأكثر من 20 جريحاً منذ فجر اليوم",
+   "title_en": "The Zionist enemy opens the new year with bloody massacres in Gaza: 20 martyrs and over 20 wounded since dawn",
+   "image": "",
+   "published_at": "2027-01-01T23:00:01Z",
+   "via": "google_news",
+   "emotion": 85,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "العدو الصهيوني",
+     "text_en": "the Zionist enemy",
+     "why_ar": "تسمية عدائية لإسرائيل",
+     "why_en": "Hostile label for Israel"
+    },
+    {
+     "text": "مجازر دموية",
+     "text_en": "bloody massacres",
+     "why_ar": "توصيف مشحون للغارات",
+     "why_en": "Charged characterisation of strikes"
+    },
+    {
+     "text": "شهيداً",
+     "text_en": "martyrs",
+     "why_ar": "مصطلح ديني تمجيدي للقتلى",
+     "why_en": "Religious, honorific term for the dead"
+    }
+   ],
+   "framing_ar": "تصور الغارات كمجازر متعمدة يرتكبها عدو.",
+   "framing_en": "Portrays the strikes as deliberate massacres by an enemy."
+  },
+  {
+   "outlet_id": "al-masirah",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iQm1aalFRR2JCMWJCNExUMW56eGExVzFxdllNYUhUUExuUnpWUE8tNk0xbTR1VDVKTnRFVzNWS0NGRjl5eVRKMg?oc=5",
+   "title": "حماس: غارات العدو الإسرائيلي على غزة ودير البلح فجر اليوم تصعيد خطير",
+   "title_en": "Hamas: Israeli enemy strikes on Gaza and Deir al-Balah at dawn a dangerous escalation",
+   "image": "",
+   "published_at": "2027-01-01T19:07:01Z",
+   "via": "google_news",
+   "emotion": 60,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "العدو الإسرائيلي",
+     "text_en": "the Israeli enemy",
+     "why_ar": "وصف عدائي لإسرائيل",
+     "why_en": "Hostile label for Israel"
+    }
+   ],
+   "framing_ar": "تنقل موقف حماس الذي يعد الغارات تصعيداً خطيراً.",
+   "framing_en": "Relays Hamas's view of the strikes as a dangerous escalation."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxNSXhxV2p0X052S25VZ1ZFY19jZ0Y0aVdkdmlkcHp1NGhsbmlJaVJoY3hCVWc0RWFoN0hkZEVYVWh3YVdOQmdTVU9OcWZCVVlGNUQwWWRqUkdGVGU5M0oxTGFYOGd3OThHMmVnSVA3SW4wVHlULVVKTEJlOTIzand2aVp0LWFaT2xZVXRIN1VOdjFnbF9vOC1iYU1RWEMxZHpxMUpaeXdseV9HdlJKX0lhM1NHNGtzT3BLYUFEQ1NQZEJ6dDNoMVRlNFpaNTNOeEhYQ3dnQVJlcFg1OG5XUmtVd1lkMF84N1VUNm5mRGlTOTVpNzVBei00Q0FQaFpFcG9WTTJhWEZNYzhfdE93SkNRaHhrdHZPNXlvMVVNbURfdTlxVGtIOHdUdWV6YnRub1BZN2pJVGJaRXBmV21COXhCSUdfNnlxdjIxaENMLXVjRFNoNGtvdWQtSF9IRlJ0MEVMcnI1NHd4dEtqMUNWZHBjdndtTW91QUgwUnBvYlZId3VoNTlHZ2JuMnJyY09FQ1ZIUjFRRGJqWkVGVk1CU3ZDZzM1a0phZWMtcmhuYkZjSXJPalBiWklxQVZHb3hNWmJJU0w5MFVzLXRzQ1JZc3VFRkZoMEkyVjdqSlYzeGpGSGJ3b3BSUGxMbFZRNmhFR1d5bElPbjhIY2FCa1hSMXc?oc=5",
+   "title": "حماس: الاحتلال يستقبل العام الجديد بمواصلة جرائمه بحق المدنيين",
+   "title_en": "Hamas: The occupation greets the new year by continuing its crimes against civilians",
+   "image": "",
+   "published_at": "2027-01-01T20:30:44Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الاحتلال",
+     "text_en": "the occupation",
+     "why_ar": "تسمية تنزع الشرعية عن إسرائيل",
+     "why_en": "Label delegitimising Israel"
+    },
+    {
+     "text": "جرائمه بحق المدنيين",
+     "text_en": "its crimes against civilians",
+     "why_ar": "اتهام جنائي مباشر",
+     "why_en": "Direct criminal accusation"
+    }
+   ],
+   "framing_ar": "تعرض الغارات كاستمرار لجرائم ضد المدنيين عبر صوت حماس.",
+   "framing_en": "Presents the strikes as continuing crimes against civilians via Hamas's voice."
+  },
+  {
+   "outlet_id": "al-alam",
+   "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPd3dldmI2R19DcVNNd3hTZGZwcWRmX2VWd0hNTHU1MklIWDZ1ZlNOZ0FVSV94VXZTTFB5VWRmaUFsSWFHZDhDQU5TcU03aWhiZG90cXMza0FIT2pjOENNZWtaWDZFZUh3Qmk5VmtkY09Jc0ZUQUhtR2ZoZU9na1diQmJfak1ScTVVQ2hkX0cxa0VhNkIzYWVOLVQ3T2wzWGR3S2JTQVg4X05UQkNVNzhQYjUyVGQ3bzVfeklTV2ROM3BYZFB0TkV1TXh6UExpQ1QxVlhORERhS1p6bkhJanZIa0RQOHFuQl9hYlF4aUk3OUxPZ0o5X3N0M09EUHNZbkh1V1JSNDZ1dVdhd0N3T2d1ay1uT0NmN204STJwaU5kVUdoWk5GTzdMTDR1b0QyblhPVS0tQ2k2ZlBhXzdsUmU2SEpxRWpuRkJsaFBZaFRCVzNIekx3Nnpid3REWHRTN3kzaXlrWFl4QmdEYmNvTmo0QWVlVWFDdkhGWGdnRlJLNXRJTTVUX0pzUFhuOG1pcGhMX1NsYzBsQTVQUjFIUWc2Mmt5NkVmYXFXMWEtTGdmUFNvN1h6?oc=5",
+   "title": "شهداء بمجازر إسرائيلية دامية بغزة في أول أيام العام 2027",
+   "title_en": "Martyrs in bloody Israeli massacres in Gaza on the first day of 2027",
+   "image": "",
+   "publisher_url": "https://www.alalam.ir/news/7731838/%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%85%D8%AC%D8%A7%D8%B2%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AF%D8%A7%D9%85%D9%8A%D8%A9-%D8%A8%D8%BA%D8%B2%D8%A9-%D9%81%D9%8A-%D8%A3%D9%88%D9%84-%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-2027",
+   "photo": "https://media.alalam.ir/uploads/855x495/2027/01/01/179882138001011200.jpg",
+   "published_at": "2027-01-01T17:59:54Z",
+   "via": "google_news",
+   "emotion": 80,
+   "emotion_label": "inflammatory",
+   "loaded_phrases": [
+    {
+     "text": "مجازر إسرائيلية دامية",
+     "text_en": "bloody Israeli massacres",
+     "why_ar": "توصيف مشحون للغارات",
+     "why_en": "Charged characterisation of strikes"
+    },
+    {
+     "text": "ساحات للقصف والموت",
+     "text_en": "arenas of bombardment and death",
+     "why_ar": "صورة بلاغية درامية",
+     "why_en": "Dramatic rhetorical imagery"
+    },
+    {
+     "text": "شهداء",
+     "text_en": "martyrs",
+     "why_ar": "مصطلح تمجيدي للقتلى",
+     "why_en": "Honorific term for the dead"
+    }
+   ],
+   "framing_ar": "تصور الغارات كمجازر بحق المدنيين وتؤكد عجز وقف إطلاق النار عن حمايتهم.",
+   "framing_en": "Depicts massacres of civilians and a ceasefire failing to protect them."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%BA%D8%B2%D8%A9-15-%D9%82%D8%AA%D9%8A%D9%84%D9%8B%D8%A7-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A3%D9%88%D9%84-%D8%A3%D9%8A%D8%A7%D9%85-2027",
+   "title": "غزة: 15 قتيلا بينهم طفلان في غارات إسرائيلية على غزة",
+   "title_en": "Gaza: 15 killed including two children in Israeli strikes on Gaza",
+   "image": "https://s.france24.com/media/display/a2df1716-0601-11f2-943c-b345180e84f4/w:1024/p:16x9/AR-20270101-160137-160308-CS.jpg",
+   "published_at": "2027-01-01T17:20:42Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تقرير طبي مقتضب مع لمسة إنسانية عن آمال السكان بنهاية الحرب.",
+   "framing_en": "Brief medical-source report with a human note on hopes for the war's end."
+  },
+  {
+   "outlet_id": "france-24-arabic",
+   "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%BA%D8%B2%D8%A9-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D9%88%D9%82%D8%B9-%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
+   "title": "غزة: ضربات إسرائيلية توقع قتلى وجرحى مع بداية العام الجديد",
+   "title_en": "Gaza: Israeli strikes cause deaths and injuries as the new year begins",
+   "image": "https://s.france24.com/media/display/a2c69ef4-05dc-11f2-ab75-b345180e84f4/w:1024/p:16x9/AR-20270101-120146-120322-CS.jpg",
+   "published_at": "2027-01-01T14:07:05Z",
+   "via": "rss",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "رواية صحفي ميداني عن الضحايا وصعوبات المستشفيات.",
+   "framing_en": "Field reporter's account of casualties and hospital strain."
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQVW53RnFWWWdJX1o4ZV9jcjYxS3ZSWUNOQ1dELU9FWDdvN1RQcWxrb0RwendjeWV2bmJQSDFETFprSUVmQW1tTkJnTVlMSGpETU1raVp2MnJWZkZhRnhjUEdjbHdudXkyNnRjdE1rM3Z0M1dKdjcxN2JXUTNnckU4M1NBYkZIaUhWWl9HSU5XaFNpYUxUQVh5bHhWb2dKUU5teTd0dzZvcUI4UmtFZ1NISXhOdDdMYjJjWnJRa25NLU85MWJOLTFVR1JJN204T0NQWXNZWW0ycXpCMGRMRHVjN1U2UXlNdEUyQTNEQU5TM1pIN0NfS3h2ZEFfdXdDaUFCdnVkNmU0Z2ZQcGt1SGJTdUN6dWZnWWZCXzJzVmc5SG1WN29uSUxadWlhSURoSjFjRmM5MnBaOVR3M3NTMFo5bGdEb1RXSmNnSk00QzUwbm52ZWVycUFOX0lXYlZVWk95TzRzSk1sdWpBYXFOYzgzQlh2Q1U2OERWZDBBVXlIWm1DUEtMYXBlUXNzMHc2blhsMk54a19hZm5yaDRpUXdZZXF3a2dKZw?oc=5",
+   "title": "غزة تفتتح العام الجديد بمزيد من المجازر",
+   "title_en": "Gaza opens the new year with more massacres",
+   "image": "",
+   "publisher_url": "https://www.almayadeen.net/episodes-tv/2027/1/1/%D8%BA%D8%B2%D8%A9-%D8%AA%D9%81%D8%AA%D8%AA%D8%AD-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A8%D9%85%D8%B2%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%B2%D8%B1/%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D8%A7%D8%AA",
+   "published_at": "2027-01-01T16:30:19Z",
+   "via": "google_news",
+   "emotion": 65,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "مزيد من المجازر",
+     "text_en": "more massacres",
+     "why_ar": "توصيف مشحون يوحي بالاستمرارية",
+     "why_en": "Charged term implying continuity"
+    }
+   ],
+   "framing_ar": "تقدم الحدث كحلقة جديدة في سلسلة مجازر.",
+   "framing_en": "Presents the event as another episode in a series of massacres.",
+   "photo": "",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "al-mayadeen",
+   "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQVThLUEcteDlPT0hUbERkZ2FVZHp2RkVMUG94c2RKMzlvT1FoRk1NZldTQi1kMUNUM2RMa3Rtd3NMQ05FR0xLSmV5QkVCOUhnZWVPVGI5aXotN3F2VzhRdnhuaWtzWmw0SEJnR1UtMWhuaVhfaEhMNWE5Q0tCOWpoRXkyNVk3b3I4WHNRTFJ5aFIxTVpfaEd2LXd4QnJuQTRVTHZOM0w5ampiNEFMUE4wSURBT3FpdzFvLTdQWDNDbEI4cTJwd1hxR0p5dFpxMlprU0docEpqZF9LcFZ0MTBhcGZ2MTVnRFZGME5JRml3WjI5RklZRWY4YkhHUnVvY0NySGRQOG9iUlZqbXcwTDFiOGhOU0oxeWVxR2c5RVJoR3NUNm5HOVRCNWY4eGdfczJlUFBRWmdmYVp0LXZUV3pGUzJCaVlpYlAtUXNObU9PYnQwSUhGNVlGWXRlWWVQNGJRN0xNWVd0Qk1YSW45ZW1pbGZYU3dOSXJkM1E0UXhRSkxOQ05GeUFZ?oc=5",
+   "title": "قطاع غزة يستقبل العام الجديد بمجازر الاحتلال",
+   "title_en": "The Gaza Strip greets the new year with the occupation's massacres",
+   "image": "",
+   "published_at": "2027-01-01T14:53:54Z",
+   "via": "google_news",
+   "emotion": 70,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "مجازر الاحتلال",
+     "text_en": "the occupation's massacres",
+     "why_ar": "يجمع بين وصفين مشحونين",
+     "why_en": "Combines two loaded labels"
+    }
+   ],
+   "framing_ar": "تنسب المجازر مباشرة إلى الاحتلال.",
+   "framing_en": "Attributes massacres directly to the occupation."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1915102-%D9%87%D8%AC%D9%88%D9%85-%D8%AF%D9%85%D9%88%D9%8A-%D8%A3%D8%B9%D9%84%D9%89-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D8%AA%D9%88%D9%84%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%86%D8%B5%D8%A8%D9%87",
+   "title": "هجوم دموي.. أعلى حصيلة قتلى في غزة منذ تولي آيزنكوت منصبه",
+   "title_en": "Bloody attack.. Highest death toll in Gaza since Eisenkot took office",
+   "image": "https://www.skynewsarabia.com/images/v1/2026/10/07/1896976/1200/630/1-1896976.jpg",
+   "published_at": "2027-01-01T15:29:23Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "هجوم دموي",
+     "text_en": "bloody attack",
+     "why_ar": "وصف انفعالي في العنوان",
+     "why_en": "Emotive headline description"
+    }
+   ],
+   "framing_ar": "تضع الغارات في سياق سياسي لحكومة آيزنكوت وضغوط نزع سلاح حماس.",
+   "framing_en": "Places the strikes in the political context of Eisenkot's government and disarmament pressure."
+  },
+  {
+   "outlet_id": "i24news-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNm90bkFsdktMNU9ia01kT2p0aVktU21EUVpIWElfeERrMnFRaTRrc245eU5rLWZwSlN6eFBVMjJ4VUdTQWFSYkU1QXFzQlE1aXk4b1lJZTZabUNkSWk0M2tHQTlCeEJ0T1loOTVfX255djVIZlFkQkFYVTBqWlRlQUhzc0xTeWJlaVE?oc=5",
+   "title": "15 قتيلا في غزة مع بداية 2027.. تفاصيل الغارات الإسرائيلية الأولى في العام الجديد",
+   "title_en": "15 killed in Gaza as 2027 begins.. Details of the first Israeli strikes of the new year",
+   "image": "",
+   "publisher_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-39b05a79",
+   "published_at": "2027-01-01T12:57:02Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عرض إخباري محايد للحصيلة وتفاصيل الغارات.",
+   "framing_en": "Neutral news presentation of the toll and strike details.",
+   "photo": "https://cdn.i24news.tv/uploads/10/4a/f9/8e/21/b6/a8/51/85/4f/a9/76/f8/30/f5/32/104af98e21b6a851854fa976f830f532.png",
+   "photo_tries": 1
+  },
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&at_campaign=rss",
+   "title": "مقتل 18 فلسطينياً في غزة، وحماس تدعو إلى عدم توفير \"غطاء سياسي لجرائم\" حكومة آيزنكوت",
+   "title_en": "18 Palestinians killed in Gaza, and Hamas calls for no \"political cover for the crimes\" of Eisenkot's government",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/06b1/live/7527e1a0-05c9-11f2-a0fd-d55129ceb920.jpg",
+   "published_at": "2027-01-01T12:29:35Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "غطاء سياسي لجرائم",
+     "text_en": "political cover for crimes",
+     "why_ar": "اقتباس اتهامي من حماس في العنوان",
+     "why_en": "Accusatory Hamas quote in the headline"
+    }
+   ],
+   "framing_ar": "تعرض رواية الدفاع المدني ورواية الجيش الإسرائيلي مع سياق نزع السلاح.",
+   "framing_en": "Balances civil defence and Israeli army accounts with disarmament context."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjhCYjlIMmU3MnN6b0JQcTFHNjFHZ0ZXdnctamJ4Qnd4OVpqYWJLZjdXWDNfTUpxOWVZbUNkMDBJdF95bUVqaFNaVlpjb09YTTNMQ2pkVEU3RVdIQ0tZTVFRQjRNQlo4V2xvX2g4YU9Kcnc5Zkp4cTl2bjRCcXZMcGdFcVQ5bUxTenk0cTBOWXVkZ0l2bmRxZFFRdGtfWXpRNXRWNk4yYnE0VWdvSEdqeDV2Yw?oc=5",
+   "title": "مسؤولون فلسطينيون: مقتل 15 شخصًا في غزة بينهم 7 من عائلة واحدة بضربات إسرائيلية",
+   "title_en": "Palestinian officials: 15 killed in Gaza including 7 from one family in Israeli strikes",
+   "image": "",
+   "publisher_url": "https://arabic.cnn.com/middle-east/article/2027/01/01/israeli-strikes-kill-15-gaza-palestinian-hospital-officials",
+   "published_at": "2027-01-01T11:04:36Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تنسب الحصيلة إلى مسؤولين فلسطينيين بلغة محايدة.",
+   "framing_en": "Attributes the toll to Palestinian officials in neutral language.",
+   "photo": "",
+   "photo_tries": 1
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "شنت إسرائيل غارات وقصفاً على مناطق متفرقة من قطاع غزة في أول أيام 2027.",
+   "text_en": "Israel carried out strikes and shelling on several areas of the Gaza Strip on the first day of 2027.",
+   "highlights_ar": [
+    "إسرائيل غارات وقصفاً",
+    "قطاع غزة",
+    "أول أيام 2027"
+   ],
+   "highlights_en": [
+    "Israel carried out strikes and shelling",
+    "Gaza Strip",
+    "first day of 2027"
+   ]
+  },
+  {
+   "text_ar": "استُهدف منزل عائلة في حي التفاح بمدينة غزة وقُتل عدد من أفرادها بينهم أطفال.",
+   "text_en": "A family home in Gaza City's Tuffah neighbourhood was hit, killing several family members including children.",
+   "highlights_ar": [
+    "منزل عائلة",
+    "حي التفاح",
+    "أطفال"
+   ],
+   "highlights_en": [
+    "family home",
+    "Tuffah neighbourhood",
+    "children"
+   ]
+  },
+  {
+   "text_ar": "طالت الضربات أيضاً وسط القطاع ومنها دير البلح.",
+   "text_en": "Strikes also hit central Gaza, including Deir al-Balah.",
+   "highlights_ar": [
+    "وسط القطاع",
+    "دير البلح"
+   ],
+   "highlights_en": [
+    "central Gaza",
+    "Deir al-Balah"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "بلغت حصيلة القتلى 15 شخصاً",
+   "claim_en": "The death toll was 15",
+   "asserted_by": [
+    "european",
+    "israel",
+    "united-states"
+   ],
+   "disputed_by": [
+    "european",
+    "iran-allies",
+    "saudi-arabia",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "cnn-arabic",
+    "france-24-arabic",
+    "i24news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-masirah",
+    "asharq-al-awsat",
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "بلغت حصيلة القتلى 20 شخصاً",
+   "claim_en": "The death toll was 20",
+   "asserted_by": [
+    "iran-allies",
+    "uae"
+   ],
+   "disputed_by": [
+    "european",
+    "israel",
+    "saudi-arabia",
+    "united-states"
+   ],
+   "asserted_by_outlets": [
+    "al-masirah",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat",
+    "bbc-news-arabic",
+    "cnn-arabic",
+    "france-24-arabic",
+    "i24news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "قُتل 7 من عائلة واحدة في حي التفاح",
+   "claim_en": "Seven members of one family were killed in Tuffah",
+   "asserted_by": [
+    "european",
+    "saudi-arabia",
+    "uae",
+    "united-states"
+   ],
+   "disputed_by": [
+    "european"
+   ],
+   "asserted_by_outlets": [
+    "asharq-al-awsat",
+    "cnn-arabic",
+    "france-24-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic"
+   ]
+  },
+  {
+   "claim_ar": "الغارات استهدفت \"إرهابيين\" بحسب الجيش الإسرائيلي",
+   "claim_en": "The strikes targeted \"terrorists\", according to the Israeli army",
+   "asserted_by": [
+    "european"
+   ],
+   "disputed_by": [
+    "iran-allies"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic"
+   ],
+   "disputed_by_outlets": [
+    "al-alam"
+   ]
+  },
+  {
+   "claim_ar": "اتفقت إسرائيل ومجلس السلام على وقف الغارات أسبوعين",
+   "claim_en": "Israel and the Board of Peace agreed to halt strikes for two weeks",
+   "asserted_by": [
+    "saudi-arabia"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "الفلسطينيون الذين قُتلوا",
+   "concept_en": "Palestinians who died",
+   "terms": [
+    {
+     "term": "قتيل",
+     "term_en": "killed",
+     "camps": [
+      "european",
+      "israel",
+      "saudi-arabia",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "bbc-news-arabic",
+      "cnn-arabic",
+      "france-24-arabic",
+      "i24news-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "شهيد",
+     "term_en": "martyr",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "الطرف المنفذ للغارات",
+   "concept_en": "The party carrying out the strikes",
+   "terms": [
+    {
+     "term": "إسرائيل / الجيش الإسرائيلي",
+     "term_en": "Israel / the Israeli army",
+     "camps": [
+      "european",
+      "israel",
+      "saudi-arabia",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "bbc-news-arabic",
+      "cnn-arabic",
+      "france-24-arabic",
+      "i24news-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "العدو الصهيوني",
+     "term_en": "the Zionist enemy",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-masirah"
+     ]
+    },
+    {
+     "term": "الاحتلال",
+     "term_en": "the occupation",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-mayadeen"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "وصف الهجمات",
+   "concept_en": "Describing the attacks",
+   "terms": [
+    {
+     "term": "غارات / ضربات",
+     "term_en": "strikes / raids",
+     "camps": [
+      "european",
+      "israel",
+      "saudi-arabia",
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "asharq-al-awsat",
+      "bbc-news-arabic",
+      "cnn-arabic",
+      "france-24-arabic",
+      "i24news-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "مجازر",
+     "term_en": "massacres",
+     "camps": [
+      "iran-allies"
+     ],
+     "outlets": [
+      "al-alam",
+      "al-masirah",
+      "al-mayadeen"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "الهجمات الإسرائيلية",
+   "villain_en": "Israeli attacks",
+   "victim_ar": "الفلسطينيون وعائلة في حي التفاح",
+   "victim_en": "Palestinians and a family in Tuffah",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "iran-allies",
+   "villain_ar": "العدو الصهيوني / الاحتلال",
+   "villain_en": "The Zionist enemy / the occupation",
+   "victim_ar": "المدنيون في غزة",
+   "victim_en": "Civilians in Gaza",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد صراحة",
+   "villain_en": "none explicitly",
+   "victim_ar": "الفلسطينيون بينهم المسعف وليد الخليلي وعائلته",
+   "victim_en": "Palestinians, including medic Walid al-Khalili and his family",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "الغارات الإسرائيلية في عهد آيزنكوت",
+   "villain_en": "Israeli strikes under Eisenkot",
+   "victim_ar": "الفلسطينيون بينهم نساء وأطفال",
+   "victim_en": "Palestinians, including women and children",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "israel",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "القتلى في غزة",
+   "victim_en": "Those killed in Gaza",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "القتلى بينهم عائلة واحدة",
+   "victim_en": "The dead, including one family",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "i24news-arabic",
+   "reason_en": "Backed by the Israeli state, a party to this story (Israel carried out the strikes).",
+   "reason_ar": "مدعومة من الدولة الإسرائيلية، وهي طرف في هذه القصة (إسرائيل هي الطرف المنفذ للغارات)."
+  }
+ ],
+ "quiz": {
+  "article_index": 1,
+  "outlet_id": "al-masirah",
+  "camp": "iran-allies",
+  "headline": "العدو الصهيوني يفتتح العام الجديد بمجازر دموية في غزة: 20 شهيداً وأكثر من 20 جريحاً منذ فجر اليوم",
+  "headline_en": "The Zionist enemy opens the new year with bloody massacres in Gaza: 20 martyrs and over 20 wounded since dawn",
+  "why_en": "The headline uses \"the Zionist enemy\" for Israel, \"martyrs\" for the dead and \"bloody massacres\" for the strikes.",
+  "why_ar": "يستخدم العنوان عبارة \"العدو الصهيوني\" للإشارة إلى إسرائيل، ويصف القتلى بـ\"الشهداء\" والغارات بـ\"مجازر دموية\"."
+ },
+ "visuals": {
+  "summary_en": "Asharq Al-Awsat centred personal grief; France 24 showed rescue and morgue scenes, and BBC showed children in ruins. Sky News Arabia and i24NEWS used dramatic explosion images that may be file photos.",
+  "summary_ar": "ركّزت الشرق الأوسط على الحزن الشخصي، وعرضت فرانس 24 مشاهد الإسعاف والمشرحة، وأظهرت بي بي سي أطفالاً بين الأنقاض. واستخدمت سكاي نيوز عربية وi24NEWS صور انفجارات لافتة قد تكون أرشيفية.",
+  "by_camp": [
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat showed a Palestinian man weeping, putting bereavement at the centre.",
+    "line_ar": "عرضت الشرق الأوسط رجلاً فلسطينياً يبكي، فوضعت الفقد في الواجهة."
+   },
+   {
+    "camp": "european",
+    "line_en": "France 24 showed crowds and stretchers at ambulances and a morgue. BBC showed children among rubble marked '2027'.",
+    "line_ar": "عرضت فرانس 24 حشوداً ونقالات عند سيارات الإسعاف ومشرحة، وأظهرت بي بي سي أطفالاً بين أنقاض كُتب عليها 2027."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia showed a large explosion engulfing a building, focusing on the strike itself.",
+    "line_ar": "عرضت سكاي نيوز عربية انفجاراً كبيراً يلتهم مبنى، مركّزة على الضربة نفسها."
+   },
+   {
+    "camp": "israel",
+    "line_en": "i24NEWS showed a blast behind a cemetery with people fleeing, emphasising the force of the strike.",
+    "line_ar": "عرضت i24NEWS انفجاراً خلف مقبرة وأشخاصاً يفرّون، مبرزة قوة الضربة."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2027-01/1933045_0.jpeg.webp?VersionId=ceiegjhdpcMskb_rnmxdQ6_EOtlqOIDg",
+    "article_url": "https://aawsat.com/node/5359361",
+    "depicts": [
+     "other"
+    ],
+    "description_en": "A man cries with his head tilted back against a white wall.",
+    "description_ar": "رجل يبكي ورأسه مائل إلى الخلف أمام جدار أبيض.",
+    "emphasis_en": "Puts individual grief at the centre of the story.",
+    "emphasis_ar": "يضع الحزن الفردي في صلب القصة.",
+    "intensity": 2,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/a2df1716-0601-11f2-943c-b345180e84f4/w:1024/p:16x9/AR-20270101-160137-160308-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%BA%D8%B2%D8%A9-15-%D9%82%D8%AA%D9%8A%D9%84%D9%8B%D8%A7-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A3%D9%88%D9%84-%D8%A3%D9%8A%D8%A7%D9%85-2027",
+    "depicts": [
+     "crowds_protest",
+     "other"
+    ],
+    "description_en": "At night, a crowd gathers around an ambulance as paramedics work at its open rear door.",
+    "description_ar": "حشد يتجمع ليلاً حول سيارة إسعاف بينما يعمل المسعفون عند بابها الخلفي المفتوح.",
+    "emphasis_en": "Shows the immediate aftermath and the rescue effort.",
+    "emphasis_ar": "يُظهر اللحظات التالية للغارات وجهود الإسعاف.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "france-24-arabic",
+    "camp": "european",
+    "url": "https://s.france24.com/media/display/a2c69ef4-05dc-11f2-ab75-b345180e84f4/w:1024/p:16x9/AR-20270101-120146-120322-CS.jpg",
+    "article_url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%BA%D8%B2%D8%A9-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D9%88%D9%82%D8%B9-%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
+    "depicts": [
+     "casualties",
+     "other"
+    ],
+    "description_en": "A TV split screen shows men carrying a stretcher into a Red Crescent facility beside a Gaza journalist, with a caption on 13 killed.",
+    "description_ar": "شاشة تلفزيونية مقسومة تُظهر رجالاً يحملون نقالة إلى منشأة للهلال الأحمر بجانب صحفي من غزة، مع شريط عن مقتل 13.",
+    "emphasis_en": "Pairs the handling of the dead with on-the-ground reporting and the family toll.",
+    "emphasis_ar": "يجمع بين نقل الضحايا والتغطية الميدانية وحصيلة العائلة.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 9,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2026/10/07/1896976/1200/630/1-1896976.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1915102-%D9%87%D8%AC%D9%88%D9%85-%D8%AF%D9%85%D9%88%D9%8A-%D8%A3%D8%B9%D9%84%D9%89-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D8%AA%D9%88%D9%84%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%86%D8%B5%D8%A8%D9%87",
+    "depicts": [
+     "destruction"
+    ],
+    "description_en": "A large fireball and black smoke erupt from a damaged residential building.",
+    "description_ar": "كرة نار ضخمة ودخان أسود يتصاعدان من مبنى سكني متضرر.",
+    "emphasis_en": "Puts the strike and its destructive force in front of the reader. It may be a file photo.",
+    "emphasis_ar": "يضع الضربة وقوتها التدميرية أمام القارئ، وقد تكون الصورة أرشيفية.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": {
+     "month": "2026-10"
+    },
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 10,
+    "outlet_id": "i24news-arabic",
+    "camp": "israel",
+    "url": "https://cdn.i24news.tv/uploads/10/4a/f9/8e/21/b6/a8/51/85/4f/a9/76/f8/30/f5/32/104af98e21b6a851854fa976f830f532.png",
+    "article_url": "https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-39b05a79",
+    "depicts": [
+     "destruction",
+     "other"
+    ],
+    "description_en": "An explosion rises behind buildings while people run or crouch among cemetery gravestones.",
+    "description_ar": "انفجار يتصاعد خلف مبانٍ بينما يركض أشخاص أو ينحنون بين شواهد مقبرة.",
+    "emphasis_en": "Highlights the violence of the blast and people in danger. It may be a file photo.",
+    "emphasis_ar": "يبرز عنف الانفجار والناس في خطر، وقد تكون الصورة أرشيفية.",
+    "intensity": 2,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "unclear"
+   },
+   {
+    "article_index": 11,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/06b1/live/7527e1a0-05c9-11f2-a0fd-d55129ceb920.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "children",
+     "destruction",
+     "everyday_life"
+    ],
+    "description_en": "Children and adults stand among rubble beside a collapsed mosque dome and a slab painted with '2027'.",
+    "description_ar": "أطفال وبالغون بين الأنقاض بجانب قبة مسجد منهارة ولوح إسمنتي كُتب عليه 2027.",
+    "emphasis_en": "Links the new year to ruined surroundings and to children living amid destruction.",
+    "emphasis_ar": "يربط العام الجديد بمحيط مدمّر وبأطفال يعيشون وسط الدمار.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   }
+  ]
+ }
+}

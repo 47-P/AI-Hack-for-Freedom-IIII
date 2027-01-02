@@ -1,0 +1,635 @@
+{
+ "id": "9e088de2c55c",
+ "headline_ar": "الولايات المتحدة تلقي \"أم القنابل\" على هدف إيراني لأول مرة في الحرب",
+ "headline_en": "US drops the 'Mother of All Bombs' on an Iranian target for the first time in the war",
+ "summary_ar": "أفادت التغطية بأن الجيش الأمريكي ألقى قنبلة GBU-43 المعروفة بـ\"أم القنابل\" على هدف إيراني لأول مرة منذ بدء الصراع، مع استئناف الضربات الأمريكية الإسرائيلية المشتركة على إيران. وتختلف الروايات حول الهدف والطائرة التي أسقطتها، فيما تناولت عدة وسائل خصائص القنبلة واستخدامها السابق في أفغانستان عام 2017.",
+ "summary_en": "Coverage reports that the US military dropped the GBU-43 'Mother of All Bombs' on an Iranian target for the first time in the conflict, as joint US-Israeli strikes on Iran resumed. Accounts differ on the target and the aircraft used, while several outlets explain the bomb's features and its earlier use in Afghanistan in 2017.",
+ "first_seen": "2027-01-01T22:31:46Z",
+ "last_updated": "2027-01-02T04:10:35Z",
+ "article_count": 8,
+ "outlet_count": 5,
+ "coverage": {
+  "european": 1,
+  "uae": 2,
+  "united-states": 2,
+  "saudi-arabia": 1,
+  "qatar": 2
+ },
+ "missing_camps": [
+  "iran-allies",
+  "israel",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "ignored",
+  "camps": [
+   "iran-allies",
+   "israel"
+  ],
+  "note_en": "Widely covered, but not by outlets aligned with Iran and its allies and Israeli outlets.",
+  "note_ar": "حظيت بتغطية واسعة، لكن غابت عنها وسائل الإعلام المحسوبة على إيران وحلفائها ووسائل الإعلام الإسرائيلية."
+ },
+ "emotion_avg": 18,
+ "emotion_by_camp": {
+  "european": 15,
+  "uae": 18,
+  "united-states": 10,
+  "saudi-arabia": 20,
+  "qatar": 28
+ },
+ "tags": [
+  "Iran",
+  "United States",
+  "Military",
+  "Israel"
+ ],
+ "tags_ar": [
+  "إيران",
+  "الولايات المتحدة",
+  "عسكري",
+  "إسرائيل"
+ ],
+ "image": {
+  "url": "https://www.aljazeera.net/wp-content/uploads/2026/04/GettyImages-2172176621-1775970858.jpg?resize=1920%2C1280&quality=80",
+  "outlet_id": "al-jazeera-arabic",
+  "article_url": "https://www.aljazeera.net/news/2027/1/2/%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d9%84%d9%82%d9%8a-%d8%a3%d9%85-%d8%a7%d9%84%d9%82%d9%86%d8%a7%d8%a8%d9%84?traffic_source=rss"
+ },
+ "articles": [
+  {
+   "outlet_id": "bbc-news-arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6ly0gdxd5jlo?at_medium=RSS&at_campaign=rss",
+   "title": "ما هي \"أم القنابل\"؟",
+   "title_en": "What is the 'Mother of All Bombs'?",
+   "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1649/live/7ce8c290-0661-11f2-85c0-1b240d488de3.jpg",
+   "published_at": "2027-01-02T04:10:35Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "شرح تقني للقنبلة مع نقل رواية سنتكوم والتشكيك في فاعليتها ومخاطرها على المدنيين.",
+   "framing_en": "Technical explainer relaying CENTCOM's account while noting doubts about effectiveness and civilian risk."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/world/1915184-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D9%87%D9%8A-%D9%82%D9%86%D8%A8%D9%84%D8%A9-gbu-43-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D8%A9-%D8%B6%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+   "title": "\"أم القنابل\".. ما هي قنبلة GBU-43 المستخدمة ضد إيران؟",
+   "title_en": "'Mother of All Bombs'.. What is the GBU-43 bomb used against Iran?",
+   "image": "https://www.skynewsarabia.com/images/v1/2017/04/16/940930/1200/630/1-940930.jpg",
+   "published_at": "2027-01-02T03:44:41Z",
+   "via": "rss",
+   "emotion": 15,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "تفسير عسكري للقنبلة ورسائلها السياسية مع التحفظ على نتائجها غير المؤكدة.",
+   "framing_en": "Military explainer on the bomb and its political signal, cautioning results are unverified."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1915172-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D9%82%D8%B5%D9%81-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9",
+   "title": "فيديو.. الجيش الأميركي يقصف إيران بـ\"أم القنابل\" لأول مرة",
+   "title_en": "Video.. US military bombs Iran with the 'Mother of All Bombs' for the first time",
+   "image": "https://www.skynewsarabia.com/images/v1/2027/01/02/1915181/1200/630/1-1915181.jpg",
+   "published_at": "2027-01-02T01:34:41Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "لتهديد دول الجوار وحركة الملاحة التجارية",
+     "text_en": "to threaten neighbouring states and commercial shipping",
+     "why_ar": "اقتباس من سنتكوم يبرر الضربة دون رأي مقابل",
+     "why_en": "CENTCOM quote justifying the strike, unbalanced"
+    }
+   ],
+   "framing_ar": "خبر يعتمد على بيان سنتكوم ويضع الضربة في سياق التصعيد والسياسة الأمريكية الداخلية.",
+   "framing_en": "News report built on CENTCOM's statement, set in the context of escalation and US domestic politics."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMUZUN3MwcVZRMW8zS2IwV2ZPUEEyRTFIUE5RUlZ5cWhzQjhydnVKS3JCOWdlQ0ZqQTUxWFBOaXdSLU44clRyRUxEWGlDS2JzZzlsUTBzdzFEVlBMX0JSQ3ZHNnZJNmtKdEI2b1lsWXFHYXVtTEtjUzdNcWExa2VLTkxJZDFLWE5vV3ZscWhXZDN0UUpocWZmbmsweDVjdThoR2dPYlVxSlYtb0c5dnVrelpkeTF0dw?oc=5",
+   "title": "فيديو لحظة إسقاط \"أم القنابل\" الأمريكية على جزيرة إيرانية",
+   "title_en": "Video of the moment the American 'Mother of All Bombs' was dropped on an Iranian island",
+   "image": "",
+   "published_at": "2027-01-02T03:22:24Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "عرض مرئي للحظة الإسقاط على جزيرة إيرانية.",
+   "framing_en": "Visual presentation of the drop on an Iranian island."
+  },
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTIyUk9aQk5PM1BoUGwxcm1nVXZmNVJQME1EeHkwQUIxZHM5YVFUYUhiQ0xwcUxCWHNHWGlsYmMxbG5wYXM1SmhEWnRXVFNMVzZ1MDVETl9wR1pQdll5MlpCQ09BZWtMT2R3Nm1CN2pvZVdrdzFuOFp5TEtEMThra29xQnFqMjdGVzBielpmS3BrdVk1MVZhQUlrdmE4ekpKaGdwNnZYU19zZ1l2a21GRTFRa3lMRVVkckFkR3k4QzNvMGs?oc=5",
+   "title": "مصدر لـCNN: أمريكا قصفت إيران بـ\"أم القنابل\" لأول مرة خلال الحرب",
+   "title_en": "Source to CNN: America bombed Iran with the 'Mother of All Bombs' for the first time in the war",
+   "image": "",
+   "published_at": "2027-01-02T01:01:29Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "سبق صحفي منسوب لمصدر مطلع.",
+   "framing_en": "Scoop attributed to an informed source."
+  },
+  {
+   "outlet_id": "asharq-al-awsat",
+   "url": "https://aawsat.com/node/5359363",
+   "title": "للمرة الأولى... قاذفات أميركية تلقي «أم القنابل» على مواقع إيرانية",
+   "title_en": "For the first time... US bombers drop the 'Mother of All Bombs' on Iranian sites",
+   "image": "https://static.srpcdigital.com/styles/1200x600/public/2027-01/1933048.jpeg.webp?VersionId=0pqsa2WscTGUbMKyxtHPkZLyPHtOY9zu",
+   "published_at": "2027-01-02T01:16:20Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الأعمال العدوانية",
+     "text_en": "acts of aggression",
+     "why_ar": "وصف إيراني منقول للضربات",
+     "why_en": "Iranian characterisation of the strikes, quoted"
+    }
+   ],
+   "framing_ar": "تغطية إخبارية شاملة تعرض أهداف الضربات الأمريكية والرد الإيراني وتأثر دبي.",
+   "framing_en": "Broad news coverage of US targets, Iran's response and the impact on Dubai."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2027/1/2/%d8%ad%d8%af%d9%8a%d8%ab-%d8%b9%d9%86-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-%d8%a3%d9%85-%d8%a7%d9%84%d9%82%d9%86%d8%a7%d8%a8%d9%84-%d9%85%d8%a7-%d8%af%d9%84%d8%a7%d9%84%d8%a7%d8%aa?traffic_source=rss",
+   "title": "حديث عن استخدام \"أم القنابل\".. ما دلالات الضربة الأمريكية الإسرائيلية على إيران؟",
+   "title_en": "Talk of 'Mother of All Bombs' use.. What does the US-Israeli strike on Iran signify?",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2027/01/image-1798854363.jpg?resize=1920%2C1080&quality=80",
+   "published_at": "2027-01-01T22:46:10Z",
+   "via": "rss",
+   "emotion": 30,
+   "emotion_label": "charged",
+   "loaded_phrases": [
+    {
+     "text": "الصدمة والترويع",
+     "text_en": "shock and awe",
+     "why_ar": "تعبير يضخم قوة الهجوم",
+     "why_en": "Term amplifying the attack's force"
+    },
+    {
+     "text": "كتلة نارية عمودية كبيرة",
+     "text_en": "a huge vertical mass of fire",
+     "why_ar": "صورة بلاغية مثيرة",
+     "why_en": "Vivid, dramatic imagery"
+    },
+    {
+     "text": "حزمة كبيرة من الاغتيالات",
+     "text_en": "a large package of assassinations",
+     "why_ar": "يصف الضربات بالاغتيالات",
+     "why_en": "Frames the strikes as assassinations"
+    }
+   ],
+   "framing_ar": "تحليل عسكري يصور الضربة تحولاً استراتيجياً يستهدف القيادة الإيرانية والمواقع المحصنة.",
+   "framing_en": "Military analysis casting the strike as a strategic shift targeting Iran's leadership and fortified sites."
+  },
+  {
+   "outlet_id": "al-jazeera-arabic",
+   "url": "https://www.aljazeera.net/news/2027/1/2/%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d9%84%d9%82%d9%8a-%d8%a3%d9%85-%d8%a7%d9%84%d9%82%d9%86%d8%a7%d8%a8%d9%84?traffic_source=rss",
+   "title": "إعلام أمريكي: واشنطن تلقي \"أم القنابل\" على إيران لأول مرة",
+   "title_en": "US media: Washington drops the 'Mother of All Bombs' on Iran for the first time",
+   "image": "https://www.aljazeera.net/wp-content/uploads/2026/04/GettyImages-2172176621-1775970858.jpg?resize=1920%2C1280&quality=80",
+   "published_at": "2027-01-01T22:31:46Z",
+   "via": "rss",
+   "emotion": 25,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "الحرب الأمريكية الإسرائيلية على إيران",
+     "text_en": "the American-Israeli war on Iran",
+     "why_ar": "يحدد واشنطن وتل أبيب كطرف مبادر",
+     "why_en": "Casts the US and Israel as initiators"
+    },
+    {
+     "text": "أخطر قنبلة غير نووية عرفها التاريخ العسكري الحديث",
+     "text_en": "the most dangerous non-nuclear bomb in modern military history",
+     "why_ar": "صيغة تفضيل مبالغ فيها",
+     "why_en": "Superlative emphasising menace"
+    }
+   ],
+   "framing_ar": "تجميع لروايات الإعلام الأمريكي مع التركيز على القوة التدميرية للقنبلة.",
+   "framing_en": "Compilation of US media accounts emphasising the bomb's destructive power."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "ألقت الولايات المتحدة قنبلة GBU-43 \"أم القنابل\" على هدف إيراني لأول مرة في هذا الصراع.",
+   "text_en": "The United States dropped the GBU-43 'Mother of All Bombs' on an Iranian target for the first time in this conflict.",
+   "highlights_ar": [
+    "الولايات المتحدة",
+    "GBU-43 \"أم القنابل\"",
+    "لأول مرة"
+   ],
+   "highlights_en": [
+    "The United States",
+    "GBU-43 'Mother of All Bombs'",
+    "for the first time"
+   ]
+  },
+  {
+   "text_ar": "تُعد القنبلة أقوى سلاح غير نووي في الترسانة الأمريكية.",
+   "text_en": "The bomb is described as the most powerful non-nuclear weapon in the US arsenal.",
+   "highlights_ar": [
+    "أقوى سلاح غير نووي"
+   ],
+   "highlights_en": [
+    "most powerful non-nuclear weapon"
+   ]
+  },
+  {
+   "text_ar": "استُخدمت القنبلة قتالياً مرة سابقة في أفغانستان عام 2017 ضد تنظيم الدولة.",
+   "text_en": "The bomb was previously used in combat in Afghanistan in 2017 against ISIS.",
+   "highlights_ar": [
+    "أفغانستان عام 2017",
+    "تنظيم الدولة"
+   ],
+   "highlights_en": [
+    "Afghanistan in 2017",
+    "ISIS"
+   ]
+  },
+  {
+   "text_ar": "جاء الاستخدام ضمن استئناف الضربات الأمريكية الإسرائيلية على إيران.",
+   "text_en": "The use came as part of resumed US-Israeli strikes on Iran.",
+   "highlights_ar": [
+    "استئناف الضربات الأمريكية الإسرائيلية"
+   ],
+   "highlights_en": [
+    "resumed US-Israeli strikes"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "استهدفت القنبلة جزيرة إيرانية يستخدمها الحرس الثوري قرب مضيق هرمز.",
+   "claim_en": "The bomb targeted an Iranian island used by the IRGC near the Strait of Hormuz.",
+   "asserted_by": [
+    "european",
+    "uae",
+    "united-states"
+   ],
+   "disputed_by": [
+    "qatar",
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "bbc-news-arabic",
+    "cnn-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-jazeera-arabic",
+    "asharq-al-awsat"
+   ]
+  },
+  {
+   "claim_ar": "ربما استُخدمت القنبلة لضرب \"جبل الفأس\" المحصّن قرب أصفهان.",
+   "claim_en": "The bomb may have been used to strike the fortified 'Jabal al-Fa's' site near Isfahan.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "european",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "أُلقيت القنبلة من قاذفات \"بي-1\".",
+   "claim_en": "The bomb was delivered by B-1 bombers.",
+   "asserted_by": [
+    "qatar",
+    "saudi-arabia"
+   ],
+   "disputed_by": [
+    "european",
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic",
+    "asharq-al-awsat"
+   ],
+   "disputed_by_outlets": [
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ]
+  },
+  {
+   "claim_ar": "فعالية القنبلة ضد المواقع النووية المحصنة تحت الأرض محدودة أو غير مؤكدة.",
+   "claim_en": "The bomb's effectiveness against deep underground nuclear sites is limited or unproven.",
+   "asserted_by": [
+    "european",
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "bbc-news-arabic",
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "ركزت الموجة الأولى من الضربات على الاغتيالات لا على المواقع العسكرية.",
+   "claim_en": "The first wave of strikes focused on assassinations rather than military sites.",
+   "asserted_by": [
+    "qatar"
+   ],
+   "disputed_by": [
+    "saudi-arabia"
+   ],
+   "asserted_by_outlets": [
+    "al-jazeera-arabic"
+   ],
+   "disputed_by_outlets": [
+    "asharq-al-awsat"
+   ]
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "اسم العملية العسكرية",
+   "concept_en": "Name of the military operation",
+   "terms": [
+    {
+     "term": "الغضب الملحمي",
+     "term_en": "Epic Fury",
+     "camps": [
+      "european",
+      "uae"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "التحالف الصادق",
+     "term_en": "Faithful Alliance",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    }
+   ]
+  },
+  {
+   "concept_ar": "توصيف المواجهة",
+   "concept_en": "Describing the confrontation",
+   "terms": [
+    {
+     "term": "الحرب الأمريكية الإسرائيلية على إيران",
+     "term_en": "the American-Israeli war on Iran",
+     "camps": [
+      "qatar"
+     ],
+     "outlets": [
+      "al-jazeera-arabic"
+     ]
+    },
+    {
+     "term": "الضربات العسكرية ضد إيران",
+     "term_en": "military strikes against Iran",
+     "camps": [
+      "european",
+      "uae"
+     ],
+     "outlets": [
+      "bbc-news-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "العمليات المشتركة مع إسرائيل",
+     "term_en": "joint operations with Israel",
+     "camps": [
+      "saudi-arabia"
+     ],
+     "outlets": [
+      "asharq-al-awsat"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "european",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "المدنيون المعرضون للخطر",
+   "victim_en": "civilians at risk",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "لا أحد",
+   "victim_en": "none",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "saudi-arabia",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "ضحايا الشظايا في دبي",
+   "victim_en": "shrapnel victims in Dubai",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "qatar",
+   "villain_ar": "لا أحد صراحةً",
+   "villain_en": "none explicitly",
+   "victim_ar": "إيران المستهدفة",
+   "victim_en": "Iran as target",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [
+  {
+   "outlet_id": "sky-news-arabia",
+   "reason_en": "Backed by the UAE, a party to this story (Interception debris in Dubai killed one person).",
+   "reason_ar": "مدعومة من الإمارات، وهي طرف في هذه القصة (سقوط شظايا اعتراض في دبي أوقع قتيلاً)."
+  }
+ ],
+ "quiz": {
+  "article_index": 6,
+  "outlet_id": "al-jazeera-arabic",
+  "camp": "qatar",
+  "headline": "حديث عن استخدام \"أم القنابل\".. ما دلالات الضربة الأمريكية الإسرائيلية على إيران؟",
+  "headline_en": "Talk of 'Mother of All Bombs' use.. What does the US-Israeli strike on Iran signify?",
+  "why_en": "The headline hedges the bomb's use as \"talk of\" and pivots to asking about the \"implications\" of a \"US-Israeli\" strike, an analytical, skeptical framing typical of Qatari coverage.",
+  "why_ar": "يصف العنوان استخدام القنبلة بأنه \"حديث عن\" ثم ينتقل إلى السؤال عن \"دلالات\" الضربة \"الأمريكية الإسرائيلية\"، وهو تأطير تحليلي متحفظ يميز التغطية القطرية."
+ },
+ "visuals": {
+  "summary_en": "All outlets here illustrated the story with the weapon or its delivery rather than its effects on the ground: BBC and Asharq Al-Awsat used the same orange bomb in a hangar, Sky News Arabia added thermal strike footage, and Al Jazeera showed a flag-draped MOAB display and a US Air Force transport plane. No photo shows casualties or damage on the ground.",
+  "summary_ar": "اختارت كل الوسائل هنا إبراز السلاح أو وسيلة إلقائه بدل آثاره على الأرض: استخدمت بي بي سي والشرق الأوسط الصورة نفسها للقنبلة البرتقالية في حظيرة، وأضافت سكاي نيوز عربية لقطة حرارية للضربة، وعرضت الجزيرة نموذجاً للقنبلة محاطاً بأعلام أمريكية وطائرة نقل تابعة لسلاح الجو الأمريكي. لا تُظهر أي صورة ضحايا أو دماراً على الأرض.",
+  "by_camp": [
+   {
+    "camp": "european",
+    "line_en": "BBC News Arabic showed a file photo of the bomb itself, fitting its explainer headline.",
+    "line_ar": "عرضت بي بي سي عربي صورة أرشيفية للقنبلة نفسها بما يتناسب مع عنوانها التفسيري."
+   },
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia paired a photo of the bomb on a trailer with grey thermal footage of the strike's blast.",
+    "line_ar": "جمعت سكاي نيوز عربية بين صورة القنبلة على مقطورة ولقطة حرارية رمادية لانفجار الضربة."
+   },
+   {
+    "camp": "saudi-arabia",
+    "line_en": "Asharq Al-Awsat used a file photo of the orange bomb in a hangar, focusing on the weapon.",
+    "line_ar": "استخدمت الشرق الأوسط صورة أرشيفية للقنبلة البرتقالية في حظيرة، مركّزة على السلاح."
+   },
+   {
+    "camp": "qatar",
+    "line_en": "Al Jazeera showed a MOAB display model framed by American flag bunting and a US Air Force C-130 in flight.",
+    "line_ar": "عرضت الجزيرة نموذجاً للقنبلة تحيط به زينة العلم الأمريكي وطائرة سي-130 تابعة لسلاح الجو الأمريكي أثناء الطيران."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 0,
+    "outlet_id": "bbc-news-arabic",
+    "camp": "european",
+    "url": "https://ichef.bbci.co.uk/news/1200/branded_arabic/1649/live/7ce8c290-0661-11f2-85c0-1b240d488de3.jpg",
+    "article_url": "https://www.bbc.com/arabic/articles/c6ly0gdxd5jlo?at_medium=RSS&at_campaign=rss",
+    "depicts": [
+     "military_hardware"
+    ],
+    "description_en": "An orange GBU-43 bomb casing rests on a metal cradle inside a hangar.",
+    "description_ar": "هيكل قنبلة GBU-43 برتقالي اللون على حامل معدني داخل حظيرة.",
+    "emphasis_en": "Puts the size and design of the weapon itself in front of the reader.",
+    "emphasis_ar": "يضع حجم السلاح وتصميمه أمام القارئ.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 1,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2017/04/16/940930/1200/630/1-940930.jpg",
+    "article_url": "https://www.skynewsarabia.com/world/1915184-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D9%87%D9%8A-%D9%82%D9%86%D8%A8%D9%84%D8%A9-gbu-43-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D8%A9-%D8%B6%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+    "depicts": [
+     "military_hardware"
+    ],
+    "description_en": "A green bomb marked MOAB with a US flag sits on a flatbed trailer under a shelter.",
+    "description_ar": "قنبلة خضراء مكتوب عليها MOAB مع علم أمريكي على مقطورة تحت مظلة.",
+    "emphasis_en": "Shows the bomb as a US military asset, labelled and flagged.",
+    "emphasis_ar": "يُظهر القنبلة سلاحاً أمريكياً موسوماً بالاسم والعلم.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": {
+     "month": "2017-04"
+    },
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 2,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v1/2027/01/02/1915181/1200/630/1-1915181.jpg",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1915172-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D9%82%D8%B5%D9%81-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9",
+    "depicts": [
+     "destruction",
+     "military_hardware"
+    ],
+    "description_en": "Grey thermal aerial footage credited to CENTCOM shows a dark plume rising from an explosion.",
+    "description_ar": "لقطة جوية حرارية رمادية منسوبة إلى القيادة المركزية الأمريكية تُظهر عموداً داكناً يتصاعد من انفجار.",
+    "emphasis_en": "Presents the strike from the attacker's targeting view, showing the blast without people on the ground.",
+    "emphasis_ar": "يعرض الضربة من منظور الاستهداف لدى الطرف المهاجم، مُظهراً الانفجار دون أشخاص على الأرض.",
+    "intensity": 1,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 5,
+    "outlet_id": "asharq-al-awsat",
+    "camp": "saudi-arabia",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2027-01/1933048.jpeg.webp?VersionId=0pqsa2WscTGUbMKyxtHPkZLyPHtOY9zu",
+    "article_url": "https://aawsat.com/node/5359363",
+    "depicts": [
+     "military_hardware"
+    ],
+    "description_en": "The same orange GBU-43 casing on a cradle in a hangar, in a wider frame.",
+    "description_ar": "هيكل قنبلة GBU-43 البرتقالي نفسه على حامل في حظيرة بلقطة أوسع.",
+    "emphasis_en": "Centres the weapon's scale rather than the strike or its target.",
+    "emphasis_ar": "يركّز على ضخامة السلاح لا على الضربة أو هدفها.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 6,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2027/01/image-1798854363.jpg?resize=1920%2C1080&quality=80",
+    "article_url": "https://www.aljazeera.net/news/2027/1/2/%d8%ad%d8%af%d9%8a%d8%ab-%d8%b9%d9%86-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-%d8%a3%d9%85-%d8%a7%d9%84%d9%82%d9%86%d8%a7%d8%a8%d9%84-%d9%85%d8%a7-%d8%af%d9%84%d8%a7%d9%84%d8%a7%d8%aa?traffic_source=rss",
+    "depicts": [
+     "military_hardware"
+    ],
+    "description_en": "An inert MOAB display model with a US flag is mounted above stands draped in American flag bunting.",
+    "description_ar": "نموذج عرض خامل لقنبلة MOAB يحمل علماً أمريكياً مثبت فوق منصات مزينة بأقمشة العلم الأمريكي.",
+    "emphasis_en": "Links the weapon closely to American national symbols.",
+    "emphasis_ar": "يربط السلاح بقوة بالرموز الوطنية الأمريكية.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": null,
+    "matches_story": "yes"
+   },
+   {
+    "article_index": 7,
+    "outlet_id": "al-jazeera-arabic",
+    "camp": "qatar",
+    "url": "https://www.aljazeera.net/wp-content/uploads/2026/04/GettyImages-2172176621-1775970858.jpg?resize=1920%2C1280&quality=80",
+    "article_url": "https://www.aljazeera.net/news/2027/1/2/%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d9%84%d9%82%d9%8a-%d8%a3%d9%85-%d8%a7%d9%84%d9%82%d9%86%d8%a7%d8%a8%d9%84?traffic_source=rss",
+    "depicts": [
+     "military_hardware"
+    ],
+    "description_en": "A grey US Air Force C-130 transport plane of the Montana Air Guard flies against a blue sky.",
+    "description_ar": "طائرة نقل رمادية من طراز سي-130 تابعة للحرس الجوي لولاية مونتانا تحلّق في سماء زرقاء.",
+    "emphasis_en": "Puts the US aircraft type associated with the drop in view; it appears to be a generic photo, not this mission.",
+    "emphasis_ar": "يُبرز نوع الطائرة الأمريكية المرتبط بإلقاء القنبلة، ويبدو أنها صورة عامة لا تخص هذه المهمة.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": {
+     "month": "2026-04"
+    },
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}
