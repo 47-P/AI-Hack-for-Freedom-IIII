@@ -1,0 +1,288 @@
+{
+ "id": "1a452757aefa",
+ "headline_ar": "ضربات تستهدف مواقع الحشد الشعبي في عدة محافظات عراقية وتوقع قتلى وجرحى",
+ "headline_en": "Strikes hit Popular Mobilization Forces sites across several Iraqi provinces, killing and wounding members",
+ "summary_ar": "تعرضت مواقع تابعة للحشد الشعبي في العراق لضربات أوقعت قتلى وجرحى، وأعلن الحشد مقتل 10 من عناصره وإصابة 10 آخرين في ست محافظات، دون تحديد الجهة المنفذة. وتناولت التغطية أيضاً تعليق مقتدى الصدر على الهجمات.",
+ "summary_en": "Sites belonging to Iraq's Popular Mobilization Forces were hit by strikes that caused deaths and injuries. The PMF said 10 members were killed and 10 wounded across six provinces, without naming who carried out the strikes. Coverage also noted Muqtada al-Sadr's reaction.",
+ "first_seen": "2027-01-02T05:14:38Z",
+ "last_updated": "2027-01-02T13:24:06Z",
+ "article_count": 3,
+ "outlet_count": 3,
+ "coverage": {
+  "united-states": 1,
+  "uae": 2
+ },
+ "missing_camps": [
+  "saudi-arabia",
+  "qatar",
+  "iran-allies",
+  "israel",
+  "european",
+  "independent"
+ ],
+ "blindspot": {
+  "kind": "only",
+  "camps": [
+   "uae",
+   "united-states"
+  ],
+  "note_en": "Covered almost only by Emirati-backed outlets and US-based outlets.",
+  "note_ar": "غطّتها بشكل شبه حصري وسائل الإعلام المدعومة من الإمارات ووسائل الإعلام الأمريكية."
+ },
+ "emotion_avg": 13,
+ "emotion_by_camp": {
+  "united-states": 10,
+  "uae": 15
+ },
+ "tags": [
+  "Iraq",
+  "Popular Mobilization Forces",
+  "Iran",
+  "Regional conflict"
+ ],
+ "tags_ar": [
+  "العراق",
+  "الحشد الشعبي",
+  "إيران",
+  "الصراع الإقليمي"
+ ],
+ "image": {
+  "url": "https://www.skynewsarabia.com/images/v2/2025/09/04/1818003/1200/630/1-1818003.png",
+  "outlet_id": "sky-news-arabia",
+  "article_url": "https://www.skynewsarabia.com/middle-east/1915201-%D8%A7%D9%84%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-10-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82"
+ },
+ "articles": [
+  {
+   "outlet_id": "cnn-arabic",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZTRoUzlTRUJmUUpMeWJ5ZkQ1R2xLVk81U05vMklUdWNtVmxHa04xWndYT3hyaW53R1ljVE5Tekg0eFFkUUJUeEdiWEJ5bS1ieEtMbk45NXQ2X3NOV29hYmlZWDFVdVdLS1o3U1BQME55a1VIb0UyWlNkYS1XZ2F6RmttYlktYVE1T3hXejJ5TjBFb2NtcG9JTlZQb0ZaYm8tM0pOVm9mLXhCbzQ?oc=5",
+   "title": "هكذا علق مقتدى الصدر على هجمات طالت مواقع الجيش والحشد الشعبي",
+   "title_en": "This is how Muqtada al-Sadr commented on attacks that hit army and Popular Mobilization sites",
+   "image": "",
+   "published_at": "2027-01-02T13:24:06Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "يركز على رد فعل مقتدى الصدر ويضع الجيش والحشد معاً كهدف للهجمات.",
+   "framing_en": "Focuses on Muqtada al-Sadr's reaction and presents the army and PMF together as targets."
+  },
+  {
+   "outlet_id": "sky-news-arabia",
+   "url": "https://www.skynewsarabia.com/middle-east/1915201-%D8%A7%D9%84%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-10-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+   "title": "الحشد الشعبي يعلن مقتل 10 من عناصره في ضربات بالعراق",
+   "title_en": "Popular Mobilization announces 10 of its members killed in strikes in Iraq",
+   "image": "https://www.skynewsarabia.com/images/v2/2025/09/04/1818003/1200/630/1-1818003.png",
+   "published_at": "2027-01-02T05:44:20Z",
+   "via": "rss",
+   "emotion": 20,
+   "emotion_label": "calm",
+   "loaded_phrases": [
+    {
+     "text": "انتهاكا خطيرا للسيادة العراقية",
+     "text_en": "a grave violation of Iraqi sovereignty",
+     "why_ar": "عبارة مشحونة منقولة عن بيان الحشد",
+     "why_en": "Charged wording quoted from the PMF statement"
+    }
+   ],
+   "framing_ar": "ينقل بيان الحشد بتفصيل ويربط الضربات باستئناف العمليات الأمريكية الإسرائيلية ضد إيران دون تحديد المنفذ.",
+   "framing_en": "Relays the PMF statement in detail and links the strikes to resumed US-Israeli operations against Iran without naming the attacker."
+  },
+  {
+   "outlet_id": "al-ain-news",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuV3FDeHo4Vkdjc3ZIczZNTHRYODMxZ2twZHRjbE1TYS1LUjBORDZtUWFGUHJ3LWhmUGJPaEN2ejFVYTZBN0Rfb0hoOFpUNTFmaThqUHNaMmstX1FnQ3N3REk5OENEWENSaURvUFBUYkdSejQ?oc=5",
+   "title": "قتلى وجرحى في هجوم على مقر للحشد الشعبي بالعراق",
+   "title_en": "Dead and wounded in an attack on a Popular Mobilization headquarters in Iraq",
+   "image": "",
+   "published_at": "2027-01-02T05:14:38Z",
+   "via": "google_news",
+   "emotion": 10,
+   "emotion_label": "calm",
+   "loaded_phrases": [],
+   "framing_ar": "خبر مقتضب يصف الحدث كهجوم على مقر واحد مع سقوط ضحايا.",
+   "framing_en": "Brief report describing a single attack on one headquarters with casualties."
+  }
+ ],
+ "agreed_facts": [
+  {
+   "text_ar": "استهدفت هجمات مواقع تابعة لـالحشد الشعبي في العراق.",
+   "text_en": "Attacks targeted sites belonging to the Popular Mobilization Forces in Iraq.",
+   "highlights_ar": [
+    "هجمات",
+    "الحشد الشعبي",
+    "العراق"
+   ],
+   "highlights_en": [
+    "Attacks",
+    "Popular Mobilization Forces",
+    "Iraq"
+   ]
+  },
+  {
+   "text_ar": "أسفرت الهجمات عن قتلى وجرحى.",
+   "text_en": "The attacks left people killed and wounded.",
+   "highlights_ar": [
+    "قتلى وجرحى"
+   ],
+   "highlights_en": [
+    "people killed and wounded"
+   ]
+  },
+  {
+   "text_ar": "لم تُحدَّد الجهة المنفذة للضربات في التغطية.",
+   "text_en": "The coverage did not identify who carried out the strikes.",
+   "highlights_ar": [
+    "الجهة المنفذة"
+   ],
+   "highlights_en": [
+    "who carried out"
+   ]
+  }
+ ],
+ "disputed_claims": [
+  {
+   "claim_ar": "الضربات طالت مواقع متعددة في ست محافظات، لا مقراً واحداً",
+   "claim_en": "The strikes hit multiple sites in six provinces, not a single headquarters",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [
+    "uae"
+   ],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": [
+    "al-ain-news"
+   ]
+  },
+  {
+   "claim_ar": "الهجمات طالت مواقع الجيش العراقي إلى جانب الحشد",
+   "claim_en": "The attacks also hit Iraqi army sites alongside the PMF",
+   "asserted_by": [
+    "united-states"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "cnn-arabic"
+   ],
+   "disputed_by_outlets": []
+  },
+  {
+   "claim_ar": "الحصيلة 10 قتلى و10 جرحى، وهي أولية",
+   "claim_en": "The toll is 10 killed and 10 wounded, a preliminary figure",
+   "asserted_by": [
+    "uae"
+   ],
+   "disputed_by": [],
+   "asserted_by_outlets": [
+    "sky-news-arabia"
+   ],
+   "disputed_by_outlets": []
+  }
+ ],
+ "word_choices": [
+  {
+   "concept_ar": "وصف العملية العسكرية",
+   "concept_en": "Describing the military action",
+   "terms": [
+    {
+     "term": "ضربات",
+     "term_en": "strikes",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "هجمات",
+     "term_en": "attacks",
+     "camps": [
+      "uae",
+      "united-states"
+     ],
+     "outlets": [
+      "cnn-arabic",
+      "sky-news-arabia"
+     ]
+    },
+    {
+     "term": "هجوم على مقر",
+     "term_en": "attack on a headquarters",
+     "camps": [
+      "uae"
+     ],
+     "outlets": [
+      "al-ain-news"
+     ]
+    }
+   ]
+  }
+ ],
+ "blame_map": [
+  {
+   "camp": "united-states",
+   "villain_ar": "لا أحد",
+   "villain_en": "none",
+   "victim_ar": "مواقع الجيش والحشد الشعبي",
+   "victim_en": "Army and PMF sites",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  },
+  {
+   "camp": "uae",
+   "villain_ar": "لا أحد (الجهة المنفذة غير محددة)",
+   "villain_en": "none (attacker unnamed)",
+   "victim_ar": "عناصر الحشد الشعبي ومواقع مدنية",
+   "victim_en": "PMF members and civilian sites",
+   "hero_ar": "لا أحد",
+   "hero_en": "none"
+  }
+ ],
+ "conflict_flags": [],
+ "quiz": {
+  "article_index": 0,
+  "outlet_id": "cnn-arabic",
+  "camp": "united-states",
+  "headline": "هكذا علق مقتدى الصدر على هجمات طالت مواقع الجيش والحشد الشعبي",
+  "headline_en": "This is how Muqtada al-Sadr commented on attacks that hit army and Popular Mobilization sites",
+  "why_en": "The headline centers on Muqtada al-Sadr's reaction and groups the targets as sites of \"the army and the PMF,\" presenting the strikes through an Iraqi political figure rather than reporting the casualty toll directly.",
+  "why_ar": "يركّز العنوان على تعليق مقتدى الصدر ويصف الأهداف بأنها مواقع \"الجيش والحشد الشعبي\"، فيقدّم الضربات من خلال موقف شخصية سياسية عراقية بدلاً من نقل حصيلة الضحايا مباشرة."
+ },
+ "visuals": {
+  "summary_en": "The only photo available, from Sky News Arabia, shows a large PMF military parade under the group's flag rather than the strike sites or casualties, presenting the target as an organised armed force.",
+  "summary_ar": "الصورة الوحيدة المتاحة، من سكاي نيوز عربية، تُظهر عرضاً عسكرياً كبيراً للحشد الشعبي تحت رايته بدلاً من مواقع الضربات أو الضحايا، فتقدّم الجهة المستهدفة قوةً مسلحة منظمة.",
+  "by_camp": [
+   {
+    "camp": "uae",
+    "line_en": "Sky News Arabia used an aerial screen grab of a PMF parade with the group's flag, showing the PMF as a large uniformed force rather than the aftermath of the strikes.",
+    "line_ar": "استخدمت سكاي نيوز عربية لقطة جوية لعرض عسكري للحشد الشعبي مع رايته، فأظهرت الحشد قوة نظامية كبيرة لا آثار الضربات."
+   }
+  ],
+  "images": [
+   {
+    "article_index": 1,
+    "outlet_id": "sky-news-arabia",
+    "camp": "uae",
+    "url": "https://www.skynewsarabia.com/images/v2/2025/09/04/1818003/1200/630/1-1818003.png",
+    "article_url": "https://www.skynewsarabia.com/middle-east/1915201-%D8%A7%D9%84%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-10-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+    "depicts": [
+     "security_forces",
+     "fighters_weapons"
+    ],
+    "description_en": "Aerial screen grab of rows of uniformed PMF members marching on a parade ground, with the PMF flag and Iraqi flags in the foreground.",
+    "description_ar": "لقطة جوية لصفوف من عناصر الحشد الشعبي بالزي العسكري في ساحة استعراض، مع راية الحشد وأعلام عراقية في المقدمة.",
+    "emphasis_en": "Puts the PMF's size and organisation in front of the reader, not the strike damage or casualties.",
+    "emphasis_ar": "تضع حجم الحشد وتنظيمه أمام القارئ، لا أضرار الضربات أو الضحايا.",
+    "intensity": 0,
+    "graphic": false,
+    "children_harmed": false,
+    "older_photo": {
+     "month": "2025-09"
+    },
+    "matches_story": "unclear"
+   }
+  ]
+ }
+}
